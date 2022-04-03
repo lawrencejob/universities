@@ -1,4 +1,4 @@
-import { readFile } from "fs/promises";
+import { readFile, writeFile } from "fs/promises";
 import { Institution } from "./institution";
 import { IsoAlpha3Country } from "./iso-alpha3-countries";
 
@@ -9,7 +9,7 @@ import { IsoAlpha3Country } from "./iso-alpha3-countries";
  * @returns Parsed university
  */
 export async function load(country: IsoAlpha3Country, id: string): Promise<Partial<Institution>> {
-    const json = await readFile(`../universities/${country}/${id}.json`);
+    const json = await readFile(path(country, id));
     return JSON.parse(json.toString()) as Partial<Institution>;
 }
 
@@ -20,5 +20,12 @@ export async function load(country: IsoAlpha3Country, id: string): Promise<Parti
  * @param institution What to save (the object)
  */
 export async function save(country: IsoAlpha3Country, id: string, institution: Partial<Institution>){
-    console.log(country, id, institution);
+    console.log(`Writing university: ${country}: ${id}`);
+    const json = JSON.stringify(institution, null, 2);
+    await writeFile(path(country, id), json);
+
+}
+
+function path(country: IsoAlpha3Country, id: string) {
+    return `../universities/${country}/${id}.json`;
 }
