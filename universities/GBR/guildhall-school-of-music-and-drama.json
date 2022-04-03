@@ -1,9 +1,13 @@
 {
   "id": "guildhall-school-of-music-and-drama",
   "countryIsoAlpha3": "GBR",
-  "name": "Guildhall School of Music and Drama",
+  "name": "Guildhall School of Music & Drama",
   "coord": [
     51.519517,
     -0.092374
-  ]
+  ],
+  "address": "Silk Street \nBarbican \nLondon \nEC2Y 8DT\nUnited Kingdom",
+  "email": "marketing@gsmd.ac.uk",
+  "UKPRN": "10007825",
+  "web": "https://www.gsmd.ac.uk/ "
 }

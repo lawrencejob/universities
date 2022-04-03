@@ -1,8 +1,8 @@
 {
   "id": "middlesex-university",
-  "name": "Middlesex University",
+  "name": "Middlesex University Higher Education Corporation",
   "shortName": "MU",
-  "web": "https://mdx.ac.uk",
+  "web": "https://www.mdx.ac.uk/ ",
   "founded": "1973",
   "approximatePopulaton": 16115,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "The Burroughs\nLondon\nNW4 4BT\nUnited Kingdom",
+  "email": "enquiries@mdx.ac.uk",
+  "UKPRN": "10004351"
 }

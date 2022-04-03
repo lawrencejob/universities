@@ -1,9 +1,13 @@
 {
   "id": "roehampton-university",
   "countryIsoAlpha3": "GBR",
-  "name": "Roehampton University ",
+  "name": "Roehampton University",
   "coord": [
     51.455585,
     -0.247673
-  ]
+  ],
+  "address": "Grove House \nRoehampton Lane \nLondon \nSW15 5PJ\nUnited Kingdom",
+  "email": "enquiries@roehampton.ac.uk",
+  "UKPRN": "10007776",
+  "web": "https://www.roehampton.ac.uk "
 }

@@ -22,21 +22,21 @@ async function main() {
     console.log(universitiesThatExistWithoutMatchInNewDoc);
 
 
-    // unisObviouslyRelated.forEach(id => {
-    //     updateInstitution('GBR', id, set => {
+    unisObviouslyRelated.forEach(id => {
+        updateInstitution('GBR', id, set => {
 
-    //         const row = unisMap.get(id)!;
+            const row = unisMap.get(id)!;
 
-    //         if(row.Legal_Name) {
-    //             set('name', row.Legal_Name);
-    //         }
+            if(row.Legal_Name) {
+                set('name', row.Legal_Name);
+            }
 
-    //         set('address', row.Contact_Address);
-    //         set('email', row.Email);
-    //         set('UKPRN', row.UKPRN);
-    //         set('web', row.Website);
-    //     })
-    // });
+            set('address', row.Contact_Address);
+            set('email', row.Email);
+            set('UKPRN', row.UKPRN);
+            set('web', row.Website);
+        })
+    });
     
 }
 

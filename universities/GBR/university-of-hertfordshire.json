@@ -1,8 +1,8 @@
 {
   "id": "university-of-hertfordshire",
-  "name": "University of Hertfordshire",
+  "name": "University of Hertfordshire Higher Education Corporation",
   "shortName": "UH",
-  "web": "https://herts.ac.uk",
+  "web": "https://www.herts.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 19530,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Hatfield\nHertfordshire\nAL10 9AB\nUnited Kingdom",
+  "email": "ask@herts.ac.uk",
+  "UKPRN": "10007147"
 }

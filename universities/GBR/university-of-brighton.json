@@ -1,9 +1,13 @@
 {
   "id": "university-of-brighton",
   "countryIsoAlpha3": "GBR",
-  "name": "The University of Brighton",
+  "name": "University of Brighton",
   "coord": [
     50.842454,
     -0.11917
-  ]
+  ],
+  "address": "Mithras House\nLewes Road\nBrighton\nBN2 4AT\nUnited Kingdom",
+  "email": "registrar@brighton.ac.uk",
+  "UKPRN": "10000886",
+  "web": "https://www.brighton.ac.uk"
 }

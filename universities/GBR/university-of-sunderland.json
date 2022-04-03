@@ -1,9 +1,13 @@
 {
   "id": "university-of-sunderland",
   "countryIsoAlpha3": "GBR",
-  "name": "The University of Sunderland",
+  "name": "University of Sunderland",
   "coord": [
     54.904456,
     -1.390973
-  ]
+  ],
+  "address": "4th Floor, Edinburgh Building\nChester Road, City Campus\nSunderland\nSR1 3SD\nUnited Kingdom",
+  "email": "student.helpline@sunderland.ac.uk",
+  "UKPRN": "10007159",
+  "web": "https://www.sunderland.ac.uk"
 }

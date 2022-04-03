@@ -2,7 +2,7 @@
   "id": "university-of-greenwich",
   "name": "University of Greenwich",
   "shortName": "UG",
-  "web": "https://gre.ac.uk",
+  "web": "https://www.gre.ac.uk/ ",
   "founded": "1890",
   "approximatePopulaton": 15480,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Old Royal Naval College\nPark Row\nLondon\nSE10 9LS\nUnited Kingdom",
+  "email": "courseinfo@gre.ac.uk",
+  "UKPRN": "10007146"
 }

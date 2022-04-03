@@ -1,8 +1,8 @@
 {
   "id": "university-of-reading",
-  "name": "University of Reading",
+  "name": "The University of Reading",
   "shortName": "N/A",
-  "web": "https://reading.ac.uk",
+  "web": "https://www.reading.ac.uk",
   "founded": "1926",
   "approximatePopulaton": 14520,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Whiteknights House\nWhiteknights\nPO Box 217\nReading\nRG6 6AH\nUnited Kingdom",
+  "email": "communications@reading.ac.uk",
+  "UKPRN": "10007802"
 }

@@ -1,9 +1,13 @@
 {
   "id": "goldsmiths-college",
   "countryIsoAlpha3": "GBR",
-  "name": "Goldsmiths College",
+  "name": "Goldsmiths' College",
   "coord": [
     51.474144,
     -0.035401
-  ]
+  ],
+  "address": "New Cross\nLondon\nSE14 6NW\nUnited Kingdom",
+  "email": "information@gold.ac.uk",
+  "UKPRN": "10002718",
+  "web": "https://www.gold.ac.uk"
 }

@@ -1,9 +1,13 @@
 {
   "id": "university-of-east-london",
   "countryIsoAlpha3": "GBR",
-  "name": "The University of East London",
+  "name": "University of East London",
   "coord": [
     51.507485,
     0.064759
-  ]
+  ],
+  "address": "4-6 University Way \nLondon \nE16 2RD\nUnited Kingdom",
+  "email": "gov&legal@uel.ac.uk",
+  "UKPRN": "10007144",
+  "web": "https://www.uel.ac.uk "
 }

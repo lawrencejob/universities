@@ -2,7 +2,7 @@
   "id": "manchester-metropolitan-university",
   "name": "Manchester Metropolitan University",
   "shortName": "MMU",
-  "web": "https://mmu.ac.uk",
+  "web": "https://www2.mmu.ac.uk/ ",
   "founded": "1824",
   "approximatePopulaton": 28895,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "All Saints Building\nAll Saints\nManchester\nM15 6BH\nUnited Kingdom",
+  "email": "enquiries@mmu.ac.uk ",
+  "UKPRN": "10004180"
 }

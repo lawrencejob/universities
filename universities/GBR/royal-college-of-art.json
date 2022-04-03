@@ -1,9 +1,13 @@
 {
   "id": "royal-college-of-art",
   "countryIsoAlpha3": "GBR",
-  "name": "Royal College of Art",
+  "name": "Royal College of Art (The)",
   "coord": [
     51.501354,
     -0.178473
-  ]
+  ],
+  "address": "Kensington Gore\nLondon\nSW7 2EU\nUnited Kingdom",
+  "email": "info@rca.ac.uk",
+  "UKPRN": "10007777",
+  "web": "https://www.rca.ac.uk/"
 }

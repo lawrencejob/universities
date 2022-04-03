@@ -1,9 +1,13 @@
 {
   "id": "bournemouth-university",
   "countryIsoAlpha3": "GBR",
-  "name": "Bournemouth University",
+  "name": "Bournemouth University Higher Education Corporation",
   "coord": [
     50.742979,
     -1.897168
-  ]
+  ],
+  "address": "Talbot Campus\nFern Barrow\nPoole\nBH12 5BB\nUnited Kingdom",
+  "email": "enquiries@bournemouth.ac.uk",
+  "UKPRN": "10000824",
+  "web": "https://www.bournemouth.ac.uk"
 }

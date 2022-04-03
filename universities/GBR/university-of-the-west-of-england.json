@@ -1,8 +1,8 @@
 {
   "id": "university-of-the-west-of-england",
-  "name": "University of the West of England",
+  "name": "University of the West of England, Bristol",
   "shortName": "UWE Bristol",
-  "web": "https://uwe.ac.uk",
+  "web": "https://www.uwe.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 22415,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Coldharbour Lane\nBristol\nBS16 1QY\nUnited Kingdom",
+  "email": "infopoint@uwe.ac.uk",
+  "UKPRN": "10007164"
 }

@@ -1,8 +1,8 @@
 {
   "id": "university-of-essex",
-  "name": "University of Essex",
+  "name": "The University of Essex",
   "shortName": "UE",
-  "web": "https://essex.ac.uk",
+  "web": "https://www.essex.ac.uk/ ",
   "founded": "1965",
   "approximatePopulaton": 13485,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Wivenhoe Park\nColchester\nEssex\nCO4 3SQ\nUnited Kingdom",
+  "email": "registrar@essex.ac.uk",
+  "UKPRN": "10007791"
 }

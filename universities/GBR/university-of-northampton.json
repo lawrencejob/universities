@@ -1,9 +1,13 @@
 {
   "id": "university-of-northampton",
   "countryIsoAlpha3": "GBR",
-  "name": "The University of Northampton",
+  "name": "University of Northampton, the",
   "coord": [
     52.271992,
     -0.883103
-  ]
+  ],
+  "address": "University Drive\nNorthampton\nNN1 5PH\nUnited Kingdom",
+  "email": "study@northampton.ac.uk",
+  "UKPRN": "10007138",
+  "web": "https://www.northampton.ac.uk "
 }

@@ -1,9 +1,13 @@
 {
   "id": "university-of-west-london",
   "countryIsoAlpha3": "GBR",
-  "name": "The University of West London ",
+  "name": "The University of West London",
   "coord": [
     51.507259,
     -0.303013
-  ]
+  ],
+  "address": "St Mary's Road\nEaling\nLondon\nW5 5RF\nUnited Kingdom",
+  "email": "communications@uwl.ac.uk",
+  "UKPRN": "10006566",
+  "web": "https://www.uwl.ac.uk"
 }

@@ -1,8 +1,8 @@
 {
   "id": "northumbria-university",
-  "name": "Northumbria University",
+  "name": "University of Northumbria at Newcastle",
   "shortName": "NU",
-  "web": "https://northumbria.ac.uk",
+  "web": "https://www.northumbria.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 22515,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Sutherland Building\nNewcastle-upon-Tyne\nNE1 8ST\nUnited Kingdom",
+  "email": "ask4help@northumbria.ac.uk",
+  "UKPRN": "10001282"
 }

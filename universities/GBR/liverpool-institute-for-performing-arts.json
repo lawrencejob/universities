@@ -1,9 +1,13 @@
 {
   "id": "liverpool-institute-for-performing-arts",
   "countryIsoAlpha3": "GBR",
-  "name": "The Liverpool Institute for Performing Arts ",
+  "name": "The Liverpool Institute for Performing Arts",
   "coord": [
     53.399657,
     -2.972271
-  ]
+  ],
+  "address": "Mount Street\nLiverpool\nL1 9HF\nUnited Kingdom",
+  "email": "enquiries@lipa.ac.uk",
+  "UKPRN": "10003945",
+  "web": "https://www.lipa.ac.uk"
 }

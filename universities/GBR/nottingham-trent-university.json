@@ -1,9 +1,13 @@
 {
   "id": "nottingham-trent-university",
   "countryIsoAlpha3": "GBR",
-  "name": "The Nottingham Trent University",
+  "name": "Nottingham Trent University",
   "coord": [
     52.956436,
     -1.152077
-  ]
+  ],
+  "address": "50 Shakespeare Street\nNottingham\nNG1 4FQ\nUnited Kingdom",
+  "email": "vice-chancellors.office@ntu.ac.uk",
+  "UKPRN": "10004797",
+  "web": "https://www.ntu.ac.uk"
 }

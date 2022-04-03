@@ -2,7 +2,7 @@
   "id": "loughborough-university",
   "name": "Loughborough University",
   "shortName": "Lough",
-  "web": "https://lboro.ac.uk",
+  "web": "https://www.lboro.ac.uk",
   "founded": "1966",
   "approximatePopulaton": 15990,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Epinal Way\nLoughborough\nLE11 3TU\nUnited Kingdom",
+  "email": "enquiries@lboro.ac.uk",
+  "UKPRN": "10004113"
 }

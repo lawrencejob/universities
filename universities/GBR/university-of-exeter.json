@@ -2,7 +2,7 @@
   "id": "university-of-exeter",
   "name": "University of Exeter",
   "shortName": "Exon",
-  "web": "https://exeter.ac.uk",
+  "web": "https://www.exeter.ac.uk/",
   "founded": "1955",
   "approximatePopulaton": 22435,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Mail Room, The Old Library\nPrince of Wales Road\nExeter\nDevon\nEX4 4SB\nUnited Kingdom",
+  "email": "sid@exeter.ac.uk",
+  "UKPRN": "10007792"
 }
