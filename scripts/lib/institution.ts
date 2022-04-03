@@ -1,6 +1,9 @@
+import { IsoAlpha3Country } from "./iso-alpha3-countries";
+
 export interface Institution {
     "id": string,
     "name": string,
+    "alternativeNames": string[],
     "web": string,
     "logo": null, // svg logo would be so nice to add
     "approximatePopulaton": number,
@@ -17,6 +20,7 @@ export interface Institution {
         "coord": coord,
         "name": string
     }[];
+    "countryIsoAlpha3": IsoAlpha3Country,
     
     // data reliability
     "curated": string, // date last updated by hand
