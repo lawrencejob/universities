@@ -3,10 +3,6 @@
   "name": "Tilburg University",
   "shortName": "TiU",
   "web": "https://tilburguniversity.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tilburg_University.png"
-  },
   "founded": "1927",
   "approximatePopulaton": 9380,
   "normalisedRanking": null,

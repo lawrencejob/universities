@@ -3,10 +3,6 @@
   "name": "Universiti Putra Malaysia",
   "shortName": "UPM",
   "web": "https://upm.edu.my",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universiti_Putra_Malaysia.png"
-  },
   "founded": "1931",
   "approximatePopulaton": 19937,
   "normalisedRanking": null,

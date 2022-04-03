@@ -3,10 +3,6 @@
   "name": "University of Oulu",
   "shortName": "UO",
   "web": "https://oulu.fi/english",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Oulu.jpg"
-  },
   "founded": "1958",
   "approximatePopulaton": 10086,
   "normalisedRanking": null,

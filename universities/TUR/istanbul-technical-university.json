@@ -3,10 +3,6 @@
   "name": "Istanbul Technical University",
   "shortName": "ITU ",
   "web": "https://itu.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Istanbul_Technical_University.png"
-  },
   "founded": "1773",
   "approximatePopulaton": 37861,
   "normalisedRanking": null,

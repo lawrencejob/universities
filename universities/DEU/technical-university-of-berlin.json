@@ -3,10 +3,6 @@
   "name": "Technical University of Berlin",
   "shortName": "TU Berlin",
   "web": "https://tu-berlin.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Technical_University_of_Berlin.png"
-  },
   "founded": "1946",
   "approximatePopulaton": 22695,
   "normalisedRanking": null,

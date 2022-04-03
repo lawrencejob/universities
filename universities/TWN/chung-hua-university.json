@@ -3,10 +3,6 @@
   "name": "Chung Hua University",
   "shortName": "CHU",
   "web": "https://chu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chung Hua University.png"
-  },
   "founded": "1990",
   "approximatePopulaton": 6722,
   "normalisedRanking": null,

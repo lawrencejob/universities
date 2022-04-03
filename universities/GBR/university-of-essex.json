@@ -3,10 +3,6 @@
   "name": "University of Essex",
   "shortName": "UE",
   "web": "https://essex.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Essex.png"
-  },
   "founded": "1965",
   "approximatePopulaton": 13485,
   "normalisedRanking": null,

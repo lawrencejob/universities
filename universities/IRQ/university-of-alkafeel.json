@@ -3,10 +3,6 @@
   "name": "University of Alkafeel",
   "shortName": "AUC",
   "web": "https://alkafeel.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Alkafel_University_College.jpg"
-  },
   "founded": "2005",
   "approximatePopulaton": 3621,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Chonbuk National University",
   "shortName": "CBNU",
   "web": "https://chonbuk.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chonbuk_National_University.png"
-  },
   "founded": "1947",
   "approximatePopulaton": 21984,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Auburn University",
   "shortName": "AU / Auburn",
   "web": "https://auburn.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Auburn_University.png"
-  },
   "founded": "1856",
   "approximatePopulaton": 26838,
   "normalisedRanking": null,

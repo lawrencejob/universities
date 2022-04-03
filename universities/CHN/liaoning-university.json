@@ -3,10 +3,6 @@
   "name": "Liaoning University",
   "shortName": "LU",
   "web": "https://lnu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Liaoning University.jpg"
-  },
   "founded": "1948",
   "approximatePopulaton": 24767,
   "normalisedRanking": null,

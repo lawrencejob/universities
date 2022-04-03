@@ -3,10 +3,6 @@
   "name": "National Central University",
   "shortName": "NCU",
   "web": "https://ncu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Central_University.png"
-  },
   "founded": "1962",
   "approximatePopulaton": 11233,
   "normalisedRanking": null,

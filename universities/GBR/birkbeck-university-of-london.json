@@ -3,10 +3,6 @@
   "name": "Birkbeck, University of London",
   "shortName": "BBK",
   "web": "https://bbk.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Birkbeck,_University_of_London.png"
-  },
   "founded": "1920",
   "approximatePopulaton": 8155,
   "normalisedRanking": null,

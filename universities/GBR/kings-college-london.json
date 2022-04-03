@@ -3,10 +3,6 @@
   "name": "King`s College London",
   "shortName": "King's",
   "web": "https://kcl.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_King`s_College_London.png"
-  },
   "founded": "1829",
   "approximatePopulaton": 27425,
   "normalisedRanking": null,

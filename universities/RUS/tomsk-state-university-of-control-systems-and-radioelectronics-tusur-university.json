@@ -3,10 +3,6 @@
   "name": "Tomsk State University of Control Systems and Radioelectronics (TUSUR University)",
   "shortName": "TUSUR",
   "web": "https://tusur.ru/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tomsk_State_University_of_Control_Systems_and_Radioelectronics_(TUSUR_University).jpg"
-  },
   "founded": "1962",
   "approximatePopulaton": 6409,
   "normalisedRanking": null,

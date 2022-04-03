@@ -3,10 +3,6 @@
   "name": "Rensselaer Polytechnic Institute",
   "shortName": "RPI",
   "web": "https://rpi.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Rensselaer_Polytechnic_Institute.jpg"
-  },
   "founded": "1824",
   "approximatePopulaton": 7417,
   "normalisedRanking": null,

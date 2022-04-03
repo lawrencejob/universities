@@ -3,10 +3,6 @@
   "name": "National Dong Hwa University",
   "shortName": "NDHU",
   "web": "https://ndhu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Dong_Hwa_University.jpg"
-  },
   "founded": "1994",
   "approximatePopulaton": 9928,
   "normalisedRanking": null,

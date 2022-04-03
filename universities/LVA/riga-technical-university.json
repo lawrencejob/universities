@@ -3,10 +3,6 @@
   "name": "Riga Technical University",
   "shortName": "RTU",
   "web": "https://rtu.lv",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Riga_Technical_University.png"
-  },
   "founded": "1862",
   "approximatePopulaton": 11134,
   "normalisedRanking": null,

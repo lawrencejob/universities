@@ -3,10 +3,6 @@
   "name": "Georgia Institute of Technology",
   "shortName": "Georgia Tech",
   "web": "https://gatech.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Georgia_Institute_of_Technology.png"
-  },
   "founded": "1885",
   "approximatePopulaton": 24695,
   "normalisedRanking": null,

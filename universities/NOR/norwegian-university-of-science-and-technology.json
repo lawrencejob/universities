@@ -3,10 +3,6 @@
   "name": "Norwegian University of Science and Technology",
   "shortName": "NTNU",
   "web": "https://ntnu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Norwegian_University_of_Science_and_Technology.png"
-  },
   "founded": "1996",
   "approximatePopulaton": 36050,
   "normalisedRanking": null,

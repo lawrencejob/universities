@@ -3,10 +3,6 @@
   "name": "Middle Technical University",
   "shortName": "MTU",
   "web": "https://mtu.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Middle_Technical_University.png"
-  },
   "founded": "2014",
   "approximatePopulaton": 41201,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Edinburgh",
   "shortName": "UOE",
   "web": "https://ed.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Edinburgh.png"
-  },
   "founded": "1583",
   "approximatePopulaton": 30450,
   "normalisedRanking": null,

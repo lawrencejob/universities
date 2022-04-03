@@ -3,10 +3,6 @@
   "name": "McGill University",
   "shortName": "McGill ",
   "web": "https://mcgill.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_McGill_University.png"
-  },
   "founded": "1821",
   "approximatePopulaton": 31578,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Ulm",
   "shortName": "Ulm University ",
   "web": "https://uni-ulm.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Ulm.png"
-  },
   "founded": "1967",
   "approximatePopulaton": 10503,
   "normalisedRanking": null,

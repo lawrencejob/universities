@@ -3,10 +3,6 @@
   "name": "Monash University",
   "shortName": "Monash",
   "web": "https://monash.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Monash_University.png"
-  },
   "founded": "1958",
   "approximatePopulaton": 57406,
   "normalisedRanking": null,

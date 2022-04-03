@@ -3,10 +3,6 @@
   "name": "Xidian University",
   "shortName": "No information",
   "web": "https://xidian.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Xidian_University.png"
-  },
   "founded": "1931",
   "approximatePopulaton": 35133,
   "normalisedRanking": null,

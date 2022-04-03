@@ -3,10 +3,6 @@
   "name": "East China University of Science and Technology",
   "shortName": "ECUST",
   "web": "https://ecust.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_East_China_University_of_Science_and_Technology.jpg"
-  },
   "founded": "1952",
   "approximatePopulaton": 25985,
   "normalisedRanking": null,

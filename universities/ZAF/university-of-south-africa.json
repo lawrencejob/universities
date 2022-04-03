@@ -3,10 +3,6 @@
   "name": "University of South Africa",
   "shortName": "Unisa",
   "web": "https://unisa.ac.za",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_South_Africa.png"
-  },
   "founded": "1873",
   "approximatePopulaton": 222065,
   "normalisedRanking": null,

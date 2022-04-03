@@ -3,10 +3,6 @@
   "name": "University of Miami",
   "shortName": "U Miami",
   "web": "https://miami.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Miami.png"
-  },
   "founded": "1925",
   "approximatePopulaton": 16179,
   "normalisedRanking": null,

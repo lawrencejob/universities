@@ -3,10 +3,6 @@
   "name": "University of AL-Qadisiyah",
   "shortName": "UAlQ",
   "web": "https://qu.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_AL-Qadisiyah.png"
-  },
   "founded": "1987",
   "approximatePopulaton": 23559,
   "normalisedRanking": null,

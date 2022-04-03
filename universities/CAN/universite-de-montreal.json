@@ -3,10 +3,6 @@
   "name": "Universite de Montreal",
   "shortName": "UdeM",
   "web": "https://umontreal.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite_de_Montreal.png"
-  },
   "founded": "1878",
   "approximatePopulaton": 36774,
   "normalisedRanking": null,

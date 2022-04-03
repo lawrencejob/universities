@@ -3,10 +3,6 @@
   "name": "Suranaree University of Technology",
   "shortName": "SUT",
   "web": "https://sut.ac.th",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Suranaree_University_of_Technology.jpg"
-  },
   "founded": "1990",
   "approximatePopulaton": 14329,
   "normalisedRanking": null,

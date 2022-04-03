@@ -3,10 +3,6 @@
   "name": "Northeast Federal University",
   "shortName": "NEFU",
   "web": "https://s-vfu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Northeast_Federal_University.jpg"
-  },
   "founded": "1956",
   "approximatePopulaton": 12806,
   "normalisedRanking": null,

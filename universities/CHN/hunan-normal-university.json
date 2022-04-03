@@ -3,10 +3,6 @@
   "name": "Hunan Normal University",
   "shortName": "HNU",
   "web": "https://hunnu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hunan Normal University.png"
-  },
   "founded": "1938",
   "approximatePopulaton": 32697,
   "normalisedRanking": null,

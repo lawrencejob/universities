@@ -3,10 +3,6 @@
   "name": "National University of Science and Technology MISiS",
   "shortName": "MISIS",
   "web": "https://en.misis.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_University_of_Science_and_Technology_MISiS_(Moscow_Institute_of_Steel_and_Alloys).png"
-  },
   "founded": "1918",
   "approximatePopulaton": 7168,
   "normalisedRanking": null,

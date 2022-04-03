@@ -3,10 +3,6 @@
   "name": "University of Memphis",
   "shortName": "UM",
   "web": "https://memphis.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Memphis.png"
-  },
   "founded": "1912",
   "approximatePopulaton": 16830,
   "normalisedRanking": null,

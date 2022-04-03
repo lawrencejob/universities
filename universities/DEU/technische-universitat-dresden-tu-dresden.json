@@ -3,10 +3,6 @@
   "name": "Technische Universitat Dresden (TU Dresden)",
   "shortName": "TU Dresde",
   "web": "https://tu-dresden.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Technische_Universitat_Dresden_(TU_Dresden).png"
-  },
   "founded": "1828",
   "approximatePopulaton": 32339,
   "normalisedRanking": null,

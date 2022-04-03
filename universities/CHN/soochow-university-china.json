@@ -3,10 +3,6 @@
   "name": "Soochow University (China)",
   "shortName": "SU",
   "web": "https://suda.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Soochow_University_(China).jpg"
-  },
   "founded": "1900",
   "approximatePopulaton": 49098,
   "normalisedRanking": null,

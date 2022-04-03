@@ -3,10 +3,6 @@
   "name": "University of Alcala",
   "shortName": "UAH",
   "web": "https://uah.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Alcala.png"
-  },
   "founded": "1977",
   "approximatePopulaton": 19400,
   "normalisedRanking": null,

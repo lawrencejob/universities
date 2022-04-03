@@ -3,10 +3,6 @@
   "name": "Durham University",
   "shortName": "Durham",
   "web": "https://dur.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Durham_University.png"
-  },
   "founded": "1832",
   "approximatePopulaton": 17360,
   "normalisedRanking": null,

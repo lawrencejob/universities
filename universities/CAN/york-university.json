@@ -3,10 +3,6 @@
   "name": "York University",
   "shortName": "YU",
   "web": "https://yorku.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_York_University.png"
-  },
   "founded": "1959",
   "approximatePopulaton": 49354,
   "normalisedRanking": null,

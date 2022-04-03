@@ -3,10 +3,6 @@
   "name": "Kazan Federal University",
   "shortName": "KFU",
   "web": "https://kpfu.ru/eng",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kazan_Federal_University.jpg"
-  },
   "founded": "1804",
   "approximatePopulaton": 25704,
   "normalisedRanking": null,

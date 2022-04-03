@@ -3,10 +3,6 @@
   "name": "University of Bath",
   "shortName": "Ubath",
   "web": "https://bath.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Bath.jpg"
-  },
   "founded": "1966",
   "approximatePopulaton": 16140,
   "normalisedRanking": null,

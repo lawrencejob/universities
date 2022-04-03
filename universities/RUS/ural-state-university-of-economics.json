@@ -3,10 +3,6 @@
   "name": "Ural State University of Economics",
   "shortName": "USUE",
   "web": "https://usue.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ural State University of Economics.png"
-  },
   "founded": "1967",
   "approximatePopulaton": 5230,
   "normalisedRanking": null,

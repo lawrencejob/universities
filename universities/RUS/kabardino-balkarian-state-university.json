@@ -3,10 +3,6 @@
   "name": "Kabardino-Balkarian State University",
   "shortName": "KBSU",
   "web": "https://pk.kbsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kabardino-Balkarian State University.jpg"
-  },
   "founded": "1957",
   "approximatePopulaton": 9258,
   "normalisedRanking": null,

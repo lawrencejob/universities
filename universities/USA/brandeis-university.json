@@ -3,10 +3,6 @@
   "name": "Brandeis University",
   "shortName": "Brandeis U",
   "web": "https://brandeis.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Brandeis_University.png"
-  },
   "founded": "1948",
   "approximatePopulaton": 5346,
   "normalisedRanking": null,

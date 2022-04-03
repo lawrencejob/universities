@@ -3,10 +3,6 @@
   "name": "University of Santiago de Compostela",
   "shortName": "USC",
   "web": "https://\\nusc.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Santiago_of_Compostela.jpg"
-  },
   "founded": "1495",
   "approximatePopulaton": 24968,
   "normalisedRanking": null,

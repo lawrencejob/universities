@@ -3,10 +3,6 @@
   "name": "Togliatti State University",
   "shortName": "TSU",
   "web": "https://tltsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Togliatti State University.png"
-  },
   "founded": "1951",
   "approximatePopulaton": 13899,
   "normalisedRanking": null,

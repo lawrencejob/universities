@@ -3,10 +3,6 @@
   "name": "National Taiwan University",
   "shortName": "NTU",
   "web": "https://ntu.edu.tw/english",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Taiwan_University.png"
-  },
   "founded": "1945",
   "approximatePopulaton": 24880,
   "normalisedRanking": null,

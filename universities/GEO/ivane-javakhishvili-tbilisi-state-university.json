@@ -3,10 +3,6 @@
   "name": "Ivane Javakhishvili Tbilisi State University",
   "shortName": "TSU",
   "web": "https://tsu.ge",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ivane_Javakhishvili_Tbilisi_State_University.jpg"
-  },
   "founded": "1918",
   "approximatePopulaton": 20319,
   "normalisedRanking": null,

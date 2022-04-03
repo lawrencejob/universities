@@ -3,10 +3,6 @@
   "name": "Moscow Pedagogical State University",
   "shortName": "MSPU",
   "web": "https://mpgu.su",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Moscow_State_Pedagogical_University.jpg"
-  },
   "founded": "1872",
   "approximatePopulaton": 21292,
   "normalisedRanking": null,

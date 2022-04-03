@@ -3,10 +3,6 @@
   "name": "Vyatka State University",
   "shortName": "VyatSU",
   "web": "https://vyatsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Vyatka State University.jpg"
-  },
   "founded": "1963",
   "approximatePopulaton": 11964,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Washington University in St. Louis",
   "shortName": "Wash. U. / WUSTL",
   "web": "https://\\nwustl.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Washington_University,_Saint_Louis.png"
-  },
   "founded": "1853",
   "approximatePopulaton": 13984,
   "normalisedRanking": null,

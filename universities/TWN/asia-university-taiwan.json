@@ -3,10 +3,6 @@
   "name": "Asia University (Taiwan)",
   "shortName": "AU",
   "web": "https://asia.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Asia_University_(Taiwan).png"
-  },
   "founded": "2001",
   "approximatePopulaton": 11627,
   "normalisedRanking": null,

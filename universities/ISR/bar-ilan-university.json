@@ -3,10 +3,6 @@
   "name": "Bar-Ilan University",
   "shortName": "BIU",
   "web": "https://www1.biu.ac.il",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Bar-Ilan_University.jpg"
-  },
   "founded": "1955",
   "approximatePopulaton": 16587,
   "normalisedRanking": null,

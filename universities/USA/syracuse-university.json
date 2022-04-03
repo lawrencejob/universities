@@ -3,10 +3,6 @@
   "name": "Syracuse University",
   "shortName": "SU",
   "web": "https://syr.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Syracuse_University.jpg"
-  },
   "founded": "1870",
   "approximatePopulaton": 20484,
   "normalisedRanking": null,

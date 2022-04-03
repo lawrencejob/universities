@@ -3,10 +3,6 @@
   "name": "Peter the Great St. Petersburg Polytechnic University",
   "shortName": "SPbSTU",
   "web": "https://spbstu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Peter_the_Great_St._Petersburg_Polytechnic_University.jpg"
-  },
   "founded": "1899",
   "approximatePopulaton": 16768,
   "normalisedRanking": null,

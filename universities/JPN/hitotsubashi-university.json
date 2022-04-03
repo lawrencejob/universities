@@ -3,10 +3,6 @@
   "name": "Hitotsubashi University",
   "shortName": "N/A",
   "web": "https://hit-u.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hitotsubashi_University.png"
-  },
   "founded": "1875",
   "approximatePopulaton": 6261,
   "normalisedRanking": null,

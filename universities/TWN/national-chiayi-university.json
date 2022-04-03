@@ -3,10 +3,6 @@
   "name": "National Chiayi University",
   "shortName": "NCYU",
   "web": "https://ncyu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Chiayi_University.jpg"
-  },
   "founded": "1915",
   "approximatePopulaton": 12070,
   "normalisedRanking": null,

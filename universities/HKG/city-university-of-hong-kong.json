@@ -3,10 +3,6 @@
   "name": "City University of Hong Kong",
   "shortName": "CityU",
   "web": "https://cityu.edu.hk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_City_University_Hong_Kong.png"
-  },
   "founded": "1984",
   "approximatePopulaton": 9513,
   "normalisedRanking": null,

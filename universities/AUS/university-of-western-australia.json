@@ -3,10 +3,6 @@
   "name": "University of Western Australia",
   "shortName": "UWA",
   "web": "https://uwa.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Western_Australia.png"
-  },
   "founded": "1911",
   "approximatePopulaton": 18451,
   "normalisedRanking": null,

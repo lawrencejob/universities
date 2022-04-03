@@ -3,10 +3,6 @@
   "name": "Western University",
   "shortName": "Western",
   "web": "https://uwo.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Western_University.jpg"
-  },
   "founded": "1878",
   "approximatePopulaton": 29865,
   "normalisedRanking": null,

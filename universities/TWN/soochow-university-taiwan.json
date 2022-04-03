@@ -3,10 +3,6 @@
   "name": "Soochow University (Taiwan)",
   "shortName": "SCU",
   "web": "https://scu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Soochow_University.jpg"
-  },
   "founded": "1900",
   "approximatePopulaton": 15665,
   "normalisedRanking": null,

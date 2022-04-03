@@ -3,10 +3,6 @@
   "name": "University of Geneva",
   "shortName": "UG",
   "web": "https://unige.ch",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Geneva.png"
-  },
   "founded": "1559",
   "approximatePopulaton": 17271,
   "normalisedRanking": null,

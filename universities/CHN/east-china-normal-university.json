@@ -3,10 +3,6 @@
   "name": "East China Normal University",
   "shortName": "ECNU",
   "web": "https://ecnu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_East_China_Normal_University.png"
-  },
   "founded": "1951",
   "approximatePopulaton": 27085,
   "normalisedRanking": null,

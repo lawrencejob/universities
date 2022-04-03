@@ -3,10 +3,6 @@
   "name": "Polytechnic University of Turin",
   "shortName": "PU Turin",
   "web": "https://polito.it",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Polytechnic_University_of_Turin.png"
-  },
   "founded": "1859",
   "approximatePopulaton": 29006,
   "normalisedRanking": null,

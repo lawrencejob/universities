@@ -3,10 +3,6 @@
   "name": "University of Samarra",
   "shortName": "US",
   "web": "https://uosamarra.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Samarra.png"
-  },
   "founded": "2012",
   "approximatePopulaton": 8030,
   "normalisedRanking": null,

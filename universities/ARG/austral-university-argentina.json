@@ -3,10 +3,6 @@
   "name": "Austral University (Argentina)",
   "shortName": "SAU",
   "web": "https://austral.edu.ar",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Austral_University_(Argentina).jpg"
-  },
   "founded": "1992",
   "approximatePopulaton": 4250,
   "normalisedRanking": null,

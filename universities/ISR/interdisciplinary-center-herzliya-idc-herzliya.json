@@ -3,10 +3,6 @@
   "name": "Interdisciplinary Center Herzliya (IDC Herzliya)",
   "shortName": "IDC Herzliya",
   "web": "https://idc.ac.il",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Interdisciplinary_Center_Herzliya.png"
-  },
   "founded": "1994",
   "approximatePopulaton": 7011,
   "normalisedRanking": null,

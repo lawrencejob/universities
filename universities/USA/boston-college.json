@@ -3,10 +3,6 @@
   "name": "Boston College",
   "shortName": "BC",
   "web": "https://bc.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Boston_College.png"
-  },
   "founded": "1863",
   "approximatePopulaton": 12921,
   "normalisedRanking": null,

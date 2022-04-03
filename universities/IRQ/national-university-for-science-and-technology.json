@@ -3,10 +3,6 @@
   "name": "National University for Science and Technology",
   "shortName": "NUST",
   "web": "https://nust.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_University_for_Science_and_Technology.png"
-  },
   "founded": "2015",
   "approximatePopulaton": 1797,
   "normalisedRanking": null,

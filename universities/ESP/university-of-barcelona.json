@@ -3,10 +3,6 @@
   "name": "University of Barcelona",
   "shortName": "UB",
   "web": "https://ub.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Barcelona.png"
-  },
   "founded": "1450",
   "approximatePopulaton": 45494,
   "normalisedRanking": null,

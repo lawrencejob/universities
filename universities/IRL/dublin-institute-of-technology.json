@@ -3,10 +3,6 @@
   "name": "Dublin Institute of Technology",
   "shortName": "DIT",
   "web": "https://dit.ie",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Dublin_Institute_of_Technology.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 20400,
   "normalisedRanking": null,

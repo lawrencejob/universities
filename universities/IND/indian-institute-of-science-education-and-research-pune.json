@@ -3,10 +3,6 @@
   "name": "Indian Institute of Science Education and Research, Pune",
   "shortName": "IISER PUNE",
   "web": "https://iiserpune.ac.in",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Indian_Institute_of_Science_Education_and_Research,_Pune.png"
-  },
   "founded": "2006",
   "approximatePopulaton": 1418,
   "normalisedRanking": null,

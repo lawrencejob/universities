@@ -3,10 +3,6 @@
   "name": "University of Brescia",
   "shortName": "UB",
   "web": "https://unibs.it",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Brescia.jpg"
-  },
   "founded": "1982",
   "approximatePopulaton": 14479,
   "normalisedRanking": null,

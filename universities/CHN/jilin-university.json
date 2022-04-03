@@ -3,10 +3,6 @@
   "name": "Jilin University",
   "shortName": "JU",
   "web": "https://jlu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Jilin_University.jpg"
-  },
   "founded": "1946",
   "approximatePopulaton": 71593,
   "normalisedRanking": null,

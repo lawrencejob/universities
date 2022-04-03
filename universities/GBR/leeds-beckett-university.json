@@ -3,10 +3,6 @@
   "name": "Leeds Beckett University",
   "shortName": "LBU",
   "web": "https://leedsbeckett.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Leeds_Beckett_University.jpg"
-  },
   "founded": "1992",
   "approximatePopulaton": 23275,
   "normalisedRanking": null,

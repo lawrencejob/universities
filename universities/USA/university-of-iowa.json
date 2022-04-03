@@ -3,10 +3,6 @@
   "name": "University of Iowa",
   "shortName": "UI / Iowa",
   "web": "https://uiowa.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Iowa.png"
-  },
   "founded": "1847",
   "approximatePopulaton": 29406,
   "normalisedRanking": null,

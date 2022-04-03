@@ -3,10 +3,6 @@
   "name": "Imperial College London",
   "shortName": "ICL",
   "web": "https://imperial.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Imperial_College_London.png"
-  },
   "founded": "1907",
   "approximatePopulaton": 17050,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Qingdao University",
   "shortName": "QU",
   "web": "https://qdu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Qingdao University.png"
-  },
   "founded": "1985",
   "approximatePopulaton": 44426,
   "normalisedRanking": null,

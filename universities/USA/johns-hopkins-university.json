@@ -3,10 +3,6 @@
   "name": "Johns Hopkins University",
   "shortName": "JHU / Hopkins",
   "web": "https://jhu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Johns_Hopkins_University.png"
-  },
   "founded": "1876",
   "approximatePopulaton": 16432,
   "normalisedRanking": null,

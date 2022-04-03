@@ -3,10 +3,6 @@
   "name": "University of Johannesburg",
   "shortName": "UJ",
   "web": "https://uj.ac.za",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University of Johannesburg.jpg"
-  },
   "founded": "2005",
   "approximatePopulaton": 27660,
   "normalisedRanking": null,

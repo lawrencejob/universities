@@ -3,10 +3,6 @@
   "name": "Rockefeller University",
   "shortName": "RU",
   "web": "https://rockefeller.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Rockefeller_University.jpg"
-  },
   "founded": "1901",
   "approximatePopulaton": 231,
   "normalisedRanking": null,

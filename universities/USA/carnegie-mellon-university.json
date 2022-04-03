@@ -3,10 +3,6 @@
   "name": "Carnegie Mellon University",
   "shortName": "CMU",
   "web": "https://cmu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Carnegie_Mellon_University.png"
-  },
   "founded": "1900",
   "approximatePopulaton": 13430,
   "normalisedRanking": null,

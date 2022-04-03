@@ -3,10 +3,6 @@
   "name": "Chang Gung University",
   "shortName": "CGU",
   "web": "https://cgu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chang_Gung_University.png"
-  },
   "founded": "1997",
   "approximatePopulaton": 7358,
   "normalisedRanking": null,

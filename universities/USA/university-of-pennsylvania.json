@@ -3,10 +3,6 @@
   "name": "University of Pennsylvania",
   "shortName": "Penn / UPenn",
   "web": "https://upenn.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Pennsylvania.png"
-  },
   "founded": "1740",
   "approximatePopulaton": 20771,
   "normalisedRanking": null,

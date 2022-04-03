@@ -3,10 +3,6 @@
   "name": "University of Reading",
   "shortName": "N/A",
   "web": "https://reading.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Reading.png"
-  },
   "founded": "1926",
   "approximatePopulaton": 14520,
   "normalisedRanking": null,

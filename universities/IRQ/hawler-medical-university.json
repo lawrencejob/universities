@@ -3,10 +3,6 @@
   "name": "Hawler Medical University",
   "shortName": "HMU",
   "web": "https://hmu.edu.krd",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hawler_Medical_University.jpg"
-  },
   "founded": "2005",
   "approximatePopulaton": 3531,
   "normalisedRanking": null,

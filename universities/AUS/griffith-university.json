@@ -3,10 +3,6 @@
   "name": "Griffith University",
   "shortName": "Griffith",
   "web": "https://griffith.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Griffith_University.jpg"
-  },
   "founded": "1971",
   "approximatePopulaton": 33645,
   "normalisedRanking": null,

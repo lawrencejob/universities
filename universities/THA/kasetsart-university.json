@@ -3,10 +3,6 @@
   "name": "Kasetsart University",
   "shortName": "KU",
   "web": "https://ku.ac.th",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kasetsart_University.png"
-  },
   "founded": "1943",
   "approximatePopulaton": 67668,
   "normalisedRanking": null,

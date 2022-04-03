@@ -3,10 +3,6 @@
   "name": "University of Wisconsin - Madison",
   "shortName": "UW?Madison",
   "web": "https://wisc.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Wisconsin_-_Madison.jpg"
-  },
   "founded": "1848",
   "approximatePopulaton": 39451,
   "normalisedRanking": null,

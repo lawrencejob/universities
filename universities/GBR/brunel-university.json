@@ -3,10 +3,6 @@
   "name": "Brunel University",
   "shortName": "Brunel",
   "web": "https://brunel.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Brunel_University.png"
-  },
   "founded": "1966",
   "approximatePopulaton": 12610,
   "normalisedRanking": null,

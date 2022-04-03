@@ -3,10 +3,6 @@
   "name": "University of Nova de Lisboa",
   "shortName": "NOVA ",
   "web": "https://unl.pt",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Nova_de_Lisboa.png"
-  },
   "founded": "1973",
   "approximatePopulaton": 19976,
   "normalisedRanking": null,

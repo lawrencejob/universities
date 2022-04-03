@@ -3,10 +3,6 @@
   "name": "Lancaster University",
   "shortName": "LU",
   "web": "https://lancaster.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Lancaster_University.png"
-  },
   "founded": "1964",
   "approximatePopulaton": 13150,
   "normalisedRanking": null,

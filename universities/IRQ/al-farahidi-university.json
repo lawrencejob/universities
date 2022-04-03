@@ -3,10 +3,6 @@
   "name": "Al-Farahidi University",
   "shortName": "AFU",
   "web": "https://alfarahidiuc.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Farahidi_University.jpg"
-  },
   "founded": "2013",
   "approximatePopulaton": 9839,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Colorado",
   "shortName": "UC",
   "web": "https://colorado.edu ",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Colorado.png"
-  },
   "founded": "1876",
   "approximatePopulaton": 34481,
   "normalisedRanking": null,

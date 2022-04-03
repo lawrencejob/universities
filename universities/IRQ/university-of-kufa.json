@@ -3,10 +3,6 @@
   "name": "University of Kufa",
   "shortName": "UK",
   "web": "https://uokufa.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Kufa.jpg"
-  },
   "founded": "1987",
   "approximatePopulaton": 28175,
   "normalisedRanking": null,

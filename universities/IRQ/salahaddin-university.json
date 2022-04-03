@@ -3,10 +3,6 @@
   "name": "Salahaddin University",
   "shortName": "SUE",
   "web": "https://su.edu.krd",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Salahaddin University.png"
-  },
   "founded": "1968",
   "approximatePopulaton": 25288,
   "normalisedRanking": null,

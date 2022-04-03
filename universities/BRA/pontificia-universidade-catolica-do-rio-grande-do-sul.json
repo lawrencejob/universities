@@ -3,10 +3,6 @@
   "name": "Pontificia Universidade Catolica do Rio Grande do Sul",
   "shortName": "PUCRS",
   "web": "https://pucrs.br",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Pontificia_Universidade_Catolica_do_Rio_Grande_do_Sul.jpg"
-  },
   "founded": "1948",
   "approximatePopulaton": 16812,
   "normalisedRanking": null,

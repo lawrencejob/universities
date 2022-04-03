@@ -3,10 +3,6 @@
   "name": "Jiangsu Normal University",
   "shortName": "JNU",
   "web": "https://xznu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Jiangsu Normal University.png"
-  },
   "founded": "1952",
   "approximatePopulaton": 22372,
   "normalisedRanking": null,

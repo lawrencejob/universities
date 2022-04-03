@@ -3,10 +3,6 @@
   "name": "Polytechnic University of Valencia",
   "shortName": "UPV",
   "web": "https://upv.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Polytechnic_University_of_Valencia.jpg"
-  },
   "founded": "1971",
   "approximatePopulaton": 22443,
   "normalisedRanking": null,

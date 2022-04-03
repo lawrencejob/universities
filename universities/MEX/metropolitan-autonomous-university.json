@@ -3,10 +3,6 @@
   "name": "Metropolitan Autonomous University",
   "shortName": "UAM",
   "web": "https://uam.mx",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Metropolitan_Autonomous_University.png"
-  },
   "founded": "1974",
   "approximatePopulaton": 58623,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Atilim University",
   "shortName": "AU",
   "web": "https://atilim.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Atilim_University.jpeg"
-  },
   "founded": "1997",
   "approximatePopulaton": 9385,
   "normalisedRanking": null,

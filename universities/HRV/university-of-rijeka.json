@@ -3,10 +3,6 @@
   "name": "University of Rijeka",
   "shortName": "UR",
   "web": "https://uniri.hr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Rijeka.png"
-  },
   "founded": "1973",
   "approximatePopulaton": 17493,
   "normalisedRanking": null,

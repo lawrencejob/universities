@@ -3,10 +3,6 @@
   "name": "Erciyes University",
   "shortName": "EU",
   "web": "https://erciyes.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Erciyes_University.jpg"
-  },
   "founded": "1978",
   "approximatePopulaton": 37580,
   "normalisedRanking": null,

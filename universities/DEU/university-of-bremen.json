@@ -3,10 +3,6 @@
   "name": "University of Bremen",
   "shortName": "UB",
   "web": "https://uni-bremen.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Bremen.jpg"
-  },
   "founded": "1971",
   "approximatePopulaton": 18843,
   "normalisedRanking": null,

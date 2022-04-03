@@ -3,10 +3,6 @@
   "name": "University of Manchester",
   "shortName": "UoM",
   "web": "https://manchester.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Manchester.png"
-  },
   "founded": "1824",
   "approximatePopulaton": 37575,
   "normalisedRanking": null,

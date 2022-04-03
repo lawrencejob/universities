@@ -3,10 +3,6 @@
   "name": "Nagoya University",
   "shortName": "NagoyaU",
   "web": "https://nagoya-u.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Nagoya_University.png"
-  },
   "founded": "1939",
   "approximatePopulaton": 15589,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Wenzhou University",
   "shortName": "WZU",
   "web": "https://wzu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Wenzhou University.jpg"
-  },
   "founded": "1984",
   "approximatePopulaton": 15780,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Northumbria University",
   "shortName": "NU",
   "web": "https://northumbria.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Northumbria_University.jpg"
-  },
   "founded": "1992",
   "approximatePopulaton": 22515,
   "normalisedRanking": null,

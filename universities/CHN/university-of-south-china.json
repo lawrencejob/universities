@@ -3,10 +3,6 @@
   "name": "University of South China",
   "shortName": "USCh",
   "web": "https://usc.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University of South China.jpg"
-  },
   "founded": "2000",
   "approximatePopulaton": 32903,
   "normalisedRanking": null,

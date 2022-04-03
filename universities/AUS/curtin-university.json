@@ -3,10 +3,6 @@
   "name": "Curtin University",
   "shortName": "CUT",
   "web": "https://curtin.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Curtin_University_of_Technology.png"
-  },
   "founded": "1986",
   "approximatePopulaton": 30130,
   "normalisedRanking": null,

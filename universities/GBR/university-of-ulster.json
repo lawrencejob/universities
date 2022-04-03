@@ -3,10 +3,6 @@
   "name": "University of Ulster",
   "shortName": "UU",
   "web": "https://ulster.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Ulster.png"
-  },
   "founded": "1984",
   "approximatePopulaton": 18493,
   "normalisedRanking": null,

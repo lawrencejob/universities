@@ -3,10 +3,6 @@
   "name": "Ataturk University",
   "shortName": "AU",
   "web": "https://atauni.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ataturk_University.png"
-  },
   "founded": "1957",
   "approximatePopulaton": 56219,
   "normalisedRanking": null,

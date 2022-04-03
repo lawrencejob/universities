@@ -3,10 +3,6 @@
   "name": "Kharkiv National University of Radio Electronics",
   "shortName": "NURE",
   "web": "https://nure.ua",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kharkiv_National_University_of_Radio_Electronics.png"
-  },
   "founded": "1930",
   "approximatePopulaton": 8058,
   "normalisedRanking": null,

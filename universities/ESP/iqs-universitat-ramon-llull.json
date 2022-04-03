@@ -3,10 +3,6 @@
   "name": "IQS Universitat Ramon Llull",
   "shortName": "IQS",
   "web": "https://url.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_IQS_Universitat_Ramon_Llull.jpg"
-  },
   "founded": "1990",
   "approximatePopulaton": 2134,
   "normalisedRanking": null,

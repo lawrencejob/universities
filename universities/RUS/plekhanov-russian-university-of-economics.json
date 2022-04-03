@@ -3,10 +3,6 @@
   "name": "Plekhanov Russian University of Economics",
   "shortName": "PRUE",
   "web": "https://rea.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Plekhanov_Russian_University_of_Economics.jpg"
-  },
   "founded": "1907",
   "approximatePopulaton": 14149,
   "normalisedRanking": null,

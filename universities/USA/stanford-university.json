@@ -3,10 +3,6 @@
   "name": "Stanford University",
   "shortName": "Stanford",
   "web": "https://stanford.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Stanford_University.png"
-  },
   "founded": "1891",
   "approximatePopulaton": 16223,
   "normalisedRanking": null,

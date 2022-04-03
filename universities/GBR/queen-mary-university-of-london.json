@@ -3,10 +3,6 @@
   "name": "Queen Mary, University of London",
   "shortName": "QMUL / QM",
   "web": "https://qmul.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Queen_Mary,_University_of_London.png"
-  },
   "founded": "1995",
   "approximatePopulaton": 19035,
   "normalisedRanking": null,

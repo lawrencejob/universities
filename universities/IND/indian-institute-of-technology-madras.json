@@ -3,10 +3,6 @@
   "name": "Indian Institute of Technology, Madras",
   "shortName": "IITM",
   "web": "https://iitm.ac.in",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Indian_Institute_of_Technology,_Madras.png"
-  },
   "founded": "1959",
   "approximatePopulaton": 9241,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Kaohsiung Medical University",
   "shortName": "KMU",
   "web": "https://kmu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kaohsiung_Medical_University.jpg"
-  },
   "founded": "1954",
   "approximatePopulaton": 6802,
   "normalisedRanking": null,

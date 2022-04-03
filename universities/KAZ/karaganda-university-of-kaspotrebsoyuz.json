@@ -3,10 +3,6 @@
   "name": "Karaganda University of Kaspotrebsoyuz",
   "shortName": "KEU",
   "web": "https://keu.kz",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Karaganda University of Kaspotrebsoyuz.jpg"
-  },
   "founded": "1966",
   "approximatePopulaton": 7601,
   "normalisedRanking": null,

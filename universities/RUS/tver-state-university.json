@@ -3,10 +3,6 @@
   "name": "Tver State University",
   "shortName": "TSU",
   "web": "https://tversu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tver_State_University.jpeg"
-  },
   "founded": "1870",
   "approximatePopulaton": 8554,
   "normalisedRanking": null,

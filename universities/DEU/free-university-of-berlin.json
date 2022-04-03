@@ -3,10 +3,6 @@
   "name": "Free University of Berlin",
   "shortName": "FU Berlin",
   "web": "https://fu-berlin.de/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Free_University_of_Berlin.png"
-  },
   "founded": "1948",
   "approximatePopulaton": 36380,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Medical University of Vienna",
   "shortName": "MedUni Wien",
   "web": "https://meduniwien.ac.at",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Medical_University_of_Vienna.jpg"
-  },
   "founded": "1365",
   "approximatePopulaton": 7466,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Maribor",
   "shortName": "UM",
   "web": "https://um.si",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Maribor.png"
-  },
   "founded": "1975",
   "approximatePopulaton": 13337,
   "normalisedRanking": null,

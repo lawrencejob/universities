@@ -3,10 +3,6 @@
   "name": "Manipal Academy of Higher Education",
   "shortName": "SMU",
   "web": "https://manipal.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Manipal_University.png"
-  },
   "founded": "1993",
   "approximatePopulaton": 22843,
   "normalisedRanking": null,

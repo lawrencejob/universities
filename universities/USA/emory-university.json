@@ -3,10 +3,6 @@
   "name": "Emory University",
   "shortName": "Emory",
   "web": "https://emory.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Emory_University.png"
-  },
   "founded": "1836",
   "approximatePopulaton": 12923,
   "normalisedRanking": null,

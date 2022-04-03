@@ -3,10 +3,6 @@
   "name": "Far Eastern Federal University",
   "shortName": "FEFU",
   "web": "https://dvfu.ru/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Far_Eastern_Federal_University.jpg"
-  },
   "founded": "1899",
   "approximatePopulaton": 15750,
   "normalisedRanking": null,

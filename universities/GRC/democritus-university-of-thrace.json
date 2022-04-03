@@ -3,10 +3,6 @@
   "name": "Democritus University of Thrace",
   "shortName": "DUTH",
   "web": "https://duth.gr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_ Democritus University of Thrace.jpg"
-  },
   "founded": "1973",
   "approximatePopulaton": 30414,
   "normalisedRanking": null,

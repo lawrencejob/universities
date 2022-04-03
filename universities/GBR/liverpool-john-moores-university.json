@@ -3,10 +3,6 @@
   "name": "Liverpool John Moores University",
   "shortName": "LJMU",
   "web": "https://ljmu.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Liverpool_John_Moores_University.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 20370,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Waseda University",
   "shortName": "Sodai",
   "web": "https://waseda.jp/top/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Waseda_University.png"
-  },
   "founded": "1882",
   "approximatePopulaton": 48260,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Sogang University",
   "shortName": "SU",
   "web": "https://sogang.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Sogang_University.png"
-  },
   "founded": "1960",
   "approximatePopulaton": 9749,
   "normalisedRanking": null,

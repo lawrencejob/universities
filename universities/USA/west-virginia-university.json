@@ -3,10 +3,6 @@
   "name": "West Virginia University",
   "shortName": "WVU",
   "web": "https://wvu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_West_Virginia_University.png"
-  },
   "founded": "1867",
   "approximatePopulaton": 27597,
   "normalisedRanking": null,

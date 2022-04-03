@@ -3,10 +3,6 @@
   "name": "ETH Zurich (Swiss Federal Institute of Technology)",
   "shortName": "ETH Zurich",
   "web": "https://ethz.ch",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_ETH_Zurich_(Swiss_Federal_Institute_of_Technology).png"
-  },
   "founded": "1855",
   "approximatePopulaton": 19043,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Oxford Brookes University",
   "shortName": "OBU",
   "web": "https://brookes.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Oxford_Brookes_University.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 14930,
   "normalisedRanking": null,

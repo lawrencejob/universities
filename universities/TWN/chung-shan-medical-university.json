@@ -3,10 +3,6 @@
   "name": "Chung Shan Medical University",
   "shortName": "CSMU",
   "web": "https://csmu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chung_Shan_Medical_University.jpeg"
-  },
   "founded": "1960",
   "approximatePopulaton": 7096,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Baku State University",
   "shortName": "BSU",
   "web": "https://bsu.edu.az/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Baku_State_University.png"
-  },
   "founded": "1919",
   "approximatePopulaton": 19994,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Murmansk Arctic State University",
   "shortName": "MASU",
   "web": "https://masu.edu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Murmansk Arctic State University.png"
-  },
   "founded": "1939",
   "approximatePopulaton": 3700,
   "normalisedRanking": null,

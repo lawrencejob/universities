@@ -3,10 +3,6 @@
   "name": "East Carolina University",
   "shortName": "ECU / East Carolina",
   "web": "https://ecu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_East_Carolina_University.png"
-  },
   "founded": "1907",
   "approximatePopulaton": 26230,
   "normalisedRanking": null,

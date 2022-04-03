@@ -3,10 +3,6 @@
   "name": "Fluminense Federal University",
   "shortName": "UFF",
   "web": "https://uff.br",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Fluminense_Federal_University.jpg"
-  },
   "founded": "1960",
   "approximatePopulaton": 54134,
   "normalisedRanking": null,

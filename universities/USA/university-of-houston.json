@@ -3,10 +3,6 @@
   "name": "University of Houston",
   "shortName": "UH",
   "web": "https://uh.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Houston.png"
-  },
   "founded": "1927",
   "approximatePopulaton": 46052,
   "normalisedRanking": null,

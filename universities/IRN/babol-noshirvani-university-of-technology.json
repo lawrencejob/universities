@@ -3,10 +3,6 @@
   "name": "Babol Noshirvani University of Technology",
   "shortName": "BNUT",
   "web": "https://en.nit.ac.ir",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Babol_Noshirvani_University_of_Technology.png"
-  },
   "founded": "1970",
   "approximatePopulaton": 5140,
   "normalisedRanking": null,

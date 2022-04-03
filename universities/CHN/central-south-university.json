@@ -3,10 +3,6 @@
   "name": "Central South University",
   "shortName": "CSU",
   "web": "https://csu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Central_South_University.jpg"
-  },
   "founded": "2000",
   "approximatePopulaton": 53277,
   "normalisedRanking": null,

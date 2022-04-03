@@ -3,10 +3,6 @@
   "name": "Yildiz Technical University",
   "shortName": "YTU",
   "web": "https://yildiz.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Yildiz_Technical_University.jpg"
-  },
   "founded": "1911",
   "approximatePopulaton": 34336,
   "normalisedRanking": null,

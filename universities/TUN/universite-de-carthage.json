@@ -3,10 +3,6 @@
   "name": "Universite de Carthage",
   "shortName": "UC",
   "web": "https://ucar.rnu.tn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite_de_Carthage.png"
-  },
   "founded": "1988",
   "approximatePopulaton": 31188,
   "normalisedRanking": null,

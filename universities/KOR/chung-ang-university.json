@@ -3,10 +3,6 @@
   "name": "Chung-Ang University",
   "shortName": "CAU",
   "web": "https://neweng.cau.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chung-Ang_University.png"
-  },
   "founded": "1953",
   "approximatePopulaton": 17599,
   "normalisedRanking": null,

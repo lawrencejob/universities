@@ -3,10 +3,6 @@
   "name": "Southern Cross University",
   "shortName": "SCU",
   "web": "https://scu.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Southern_Cross_University.png"
-  },
   "founded": "1994",
   "approximatePopulaton": 10491,
   "normalisedRanking": null,

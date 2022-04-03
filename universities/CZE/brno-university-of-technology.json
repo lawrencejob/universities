@@ -3,10 +3,6 @@
   "name": "Brno University of Technology",
   "shortName": "BUT/VUT",
   "web": "https://vutbr.cz/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Technology,_Brno.png"
-  },
   "founded": "1899",
   "approximatePopulaton": 19589,
   "normalisedRanking": null,

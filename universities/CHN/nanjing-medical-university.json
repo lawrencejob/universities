@@ -3,10 +3,6 @@
   "name": "Nanjing Medical University",
   "shortName": "NMU",
   "web": "https://njmu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Nanjing Medical University.jpg"
-  },
   "founded": "1934",
   "approximatePopulaton": 17046,
   "normalisedRanking": null,

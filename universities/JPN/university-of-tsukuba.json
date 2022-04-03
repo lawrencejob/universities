@@ -3,10 +3,6 @@
   "name": "University of Tsukuba",
   "shortName": "UT",
   "web": "https://tsukuba.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Tsukuba.png"
-  },
   "founded": "1973",
   "approximatePopulaton": 16633,
   "normalisedRanking": null,

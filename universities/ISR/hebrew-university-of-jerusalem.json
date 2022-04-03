@@ -3,10 +3,6 @@
   "name": "Hebrew University of Jerusalem",
   "shortName": "HUJI",
   "web": "https://huji.ac.il",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hebrew_University_of_Jerusalem.png"
-  },
   "founded": "1925",
   "approximatePopulaton": 16104,
   "normalisedRanking": null,

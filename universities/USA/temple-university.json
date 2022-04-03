@@ -3,10 +3,6 @@
   "name": "Temple University",
   "shortName": "Temple",
   "web": "https://temple.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Temple_University.png"
-  },
   "founded": "1884",
   "approximatePopulaton": 36398,
   "normalisedRanking": null,

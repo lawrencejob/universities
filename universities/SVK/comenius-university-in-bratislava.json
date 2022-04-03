@@ -3,10 +3,6 @@
   "name": "Comenius University in Bratislava",
   "shortName": "CU",
   "web": "https://uniba.sk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Comenius_University_in_Bratislava.png"
-  },
   "founded": "1919",
   "approximatePopulaton": 21141,
   "normalisedRanking": null,

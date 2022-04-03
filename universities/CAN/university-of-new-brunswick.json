@@ -3,10 +3,6 @@
   "name": "University of New Brunswick",
   "shortName": "UNB",
   "web": "https://unb.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_New_Brunswick.png"
-  },
   "founded": "1785",
   "approximatePopulaton": 8570,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Eskisehir Osmangazi University",
   "shortName": "ESOGU",
   "web": "https://ogu.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Eskisehir Osmangazi University.png"
-  },
   "founded": "1993",
   "approximatePopulaton": 30533,
   "normalisedRanking": null,

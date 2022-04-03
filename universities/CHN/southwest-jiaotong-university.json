@@ -3,10 +3,6 @@
   "name": "Southwest Jiaotong University",
   "shortName": "SWJTU",
   "web": "https://swjtu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Southwest Jiaotong University.jpg"
-  },
   "founded": "1986",
   "approximatePopulaton": 60674,
   "normalisedRanking": null,

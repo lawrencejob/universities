@@ -3,10 +3,6 @@
   "name": "Humboldt University of Berlin",
   "shortName": "HU Berlin",
   "web": "https://hu-berlin.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Humboldt_University_of_Berlin.png"
-  },
   "founded": "1810",
   "approximatePopulaton": 33388,
   "normalisedRanking": null,

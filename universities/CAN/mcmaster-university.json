@@ -3,10 +3,6 @@
   "name": "McMaster University",
   "shortName": "Mac",
   "web": "https://mcmaster.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_McMaster_University.png"
-  },
   "founded": "1887",
   "approximatePopulaton": 25285,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Xiangtan University",
   "shortName": "XTU",
   "web": "https://xtu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Xiangtan_University.png"
-  },
   "founded": "1958",
   "approximatePopulaton": 31340,
   "normalisedRanking": null,

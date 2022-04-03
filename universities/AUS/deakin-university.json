@@ -3,10 +3,6 @@
   "name": "Deakin University",
   "shortName": "DU",
   "web": "https://deakin.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Deakin_University.png"
-  },
   "founded": "1974",
   "approximatePopulaton": 41342,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Tunghai University",
   "shortName": "THU",
   "web": "https://thu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tunghai_University.png"
-  },
   "founded": "1955",
   "approximatePopulaton": 15783,
   "normalisedRanking": null,

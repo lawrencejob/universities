@@ -3,10 +3,6 @@
   "name": "Ohio State University",
   "shortName": "OSU",
   "web": "https://osu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ohio_State_University.png"
-  },
   "founded": "1870",
   "approximatePopulaton": 54650,
   "normalisedRanking": null,

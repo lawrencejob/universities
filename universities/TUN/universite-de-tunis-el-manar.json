@@ -3,10 +3,6 @@
   "name": "Universite de Tunis El Manar",
   "shortName": "UQAM",
   "web": "https://utm.rnu.tn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite_de_Tunis_El_Manar.jpg"
-  },
   "founded": "1969",
   "approximatePopulaton": 33923,
   "normalisedRanking": null,

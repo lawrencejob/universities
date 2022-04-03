@@ -3,10 +3,6 @@
   "name": "Texas Tech University",
   "shortName": "Texas Tech",
   "web": "https://ttu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Texas_Tech_University.png"
-  },
   "founded": "1923",
   "approximatePopulaton": 33464,
   "normalisedRanking": null,

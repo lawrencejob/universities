@@ -3,10 +3,6 @@
   "name": "Wuhan University of Technology",
   "shortName": "WUT / WHUT",
   "web": "https://whut.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Wuhan_University_of_Technology.png"
-  },
   "founded": "1948",
   "approximatePopulaton": 52910,
   "normalisedRanking": null,

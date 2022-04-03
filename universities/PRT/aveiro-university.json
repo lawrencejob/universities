@@ -3,10 +3,6 @@
   "name": "University of Aveiro",
   "shortName": "UAveiro",
   "web": "https://ua.pt",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Aveiro_University.png"
-  },
   "founded": "1973",
   "approximatePopulaton": 9936,
   "normalisedRanking": null,

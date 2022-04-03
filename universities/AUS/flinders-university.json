@@ -3,10 +3,6 @@
   "name": "Flinders University",
   "shortName": "FU",
   "web": "https://flinders.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Flinders_University.png"
-  },
   "founded": "1966",
   "approximatePopulaton": 17167,
   "normalisedRanking": null,

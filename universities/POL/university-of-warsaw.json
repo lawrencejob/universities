@@ -3,10 +3,6 @@
   "name": "University of Warsaw",
   "shortName": "UW",
   "web": "https://uw.edu.pl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Warsaw.png"
-  },
   "founded": "1816",
   "approximatePopulaton": 41344,
   "normalisedRanking": null,

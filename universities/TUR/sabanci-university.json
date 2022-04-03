@@ -3,10 +3,6 @@
   "name": "Sabanci University",
   "shortName": "SU",
   "web": "https://sabanciuniv.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Sabanci_University.png"
-  },
   "founded": "1994",
   "approximatePopulaton": 3687,
   "normalisedRanking": null,

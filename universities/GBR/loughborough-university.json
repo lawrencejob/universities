@@ -3,10 +3,6 @@
   "name": "Loughborough University",
   "shortName": "Lough",
   "web": "https://lboro.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Loughborough_University.png"
-  },
   "founded": "1966",
   "approximatePopulaton": 15990,
   "normalisedRanking": null,

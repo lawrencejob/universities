@@ -3,10 +3,6 @@
   "name": "University of Nebraska",
   "shortName": "Nebraska / UNL",
   "web": "https://unl.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Nebraska.png"
-  },
   "founded": "1869",
   "approximatePopulaton": 24677,
   "normalisedRanking": null,

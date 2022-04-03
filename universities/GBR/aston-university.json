@@ -3,10 +3,6 @@
   "name": "Aston University",
   "shortName": "Aston",
   "web": "https://aston.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Aston_University.png"
-  },
   "founded": "1895",
   "approximatePopulaton": 12750,
   "normalisedRanking": null,

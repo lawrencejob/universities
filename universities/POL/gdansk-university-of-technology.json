@@ -3,10 +3,6 @@
   "name": "Gdansk University of Technology",
   "shortName": "GUT",
   "web": "https://pg.edu.pl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Gdansk_University_of_Technology.jpeg"
-  },
   "founded": "1904",
   "approximatePopulaton": 14986,
   "normalisedRanking": null,

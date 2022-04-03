@@ -3,10 +3,6 @@
   "name": "University of Rovira i Virgili",
   "shortName": "URV",
   "web": "https://urv.cat",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Rovira_i_Virgili.png"
-  },
   "founded": "1991",
   "approximatePopulaton": 12562,
   "normalisedRanking": null,

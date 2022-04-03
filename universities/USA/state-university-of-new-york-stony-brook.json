@@ -3,10 +3,6 @@
   "name": "State University of New York, Stony Brook",
   "shortName": "SBU",
   "web": "https://stonybrook.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_State_University_of_New_York,_Stony_Brook.png"
-  },
   "founded": "1957",
   "approximatePopulaton": 24593,
   "normalisedRanking": null,

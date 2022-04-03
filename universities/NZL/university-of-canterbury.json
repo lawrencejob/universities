@@ -3,10 +3,6 @@
   "name": "University of Canterbury",
   "shortName": "Cantuar. / Cant.",
   "web": "https://canterbury.ac.nz",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Canterbury.png"
-  },
   "founded": "1873",
   "approximatePopulaton": 14069,
   "normalisedRanking": null,

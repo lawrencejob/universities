@@ -3,10 +3,6 @@
   "name": "University of York",
   "shortName": "Ebor",
   "web": "https://york.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_York.png"
-  },
   "founded": "1963",
   "approximatePopulaton": 17105,
   "normalisedRanking": null,

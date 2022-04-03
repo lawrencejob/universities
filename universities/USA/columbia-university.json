@@ -3,10 +3,6 @@
   "name": "Columbia University",
   "shortName": "Columbia",
   "web": "https://columbia.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Columbia_University.png"
-  },
   "founded": "1754",
   "approximatePopulaton": 27384,
   "normalisedRanking": null,

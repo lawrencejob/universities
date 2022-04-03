@@ -3,10 +3,6 @@
   "name": "IMT Atlantique",
   "shortName": "IMT",
   "web": "https://imt-atlantique.fr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_IMT_Atlantique.png"
-  },
   "founded": "1977",
   "approximatePopulaton": 1628,
   "normalisedRanking": null,

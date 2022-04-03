@@ -3,10 +3,6 @@
   "name": "California State University, Long Beach",
   "shortName": "CSULB / The Beach",
   "web": "https://csulb.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_California_State_University,_Long_Beach.png"
-  },
   "founded": "1949",
   "approximatePopulaton": 30440,
   "normalisedRanking": null,

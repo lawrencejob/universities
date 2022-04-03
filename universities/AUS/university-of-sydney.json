@@ -3,10 +3,6 @@
   "name": "University of Sydney",
   "shortName": "Usyd",
   "web": "https://sydney.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Sydney.png"
-  },
   "founded": "1850",
   "approximatePopulaton": 47719,
   "normalisedRanking": null,

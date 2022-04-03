@@ -3,10 +3,6 @@
   "name": "Coventry University",
   "shortName": "CU",
   "web": "https://coventry.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Coventry_University.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 30095,
   "normalisedRanking": null,

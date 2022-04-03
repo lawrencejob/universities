@@ -3,10 +3,6 @@
   "name": "Marmara University",
   "shortName": "MU",
   "web": "https://marmara.edu.tr/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Marmara_University.jpg"
-  },
   "founded": "1883",
   "approximatePopulaton": 63090,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Universidad Pontificia Bolivariana de Medellin-Colombia",
   "shortName": "UPB",
   "web": "https://upb.edu.co",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universidad_Pontificia_Bolivariana_de_Medellin-Colombia.gif"
-  },
   "founded": "1936",
   "approximatePopulaton": 15401,
   "normalisedRanking": null,

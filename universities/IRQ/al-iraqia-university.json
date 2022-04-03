@@ -3,10 +3,6 @@
   "name": "Al-Iraqia University",
   "shortName": "UI",
   "web": "https://aliraqia.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Iraqia_University.jpg"
-  },
   "founded": "1989",
   "approximatePopulaton": 22022,
   "normalisedRanking": null,

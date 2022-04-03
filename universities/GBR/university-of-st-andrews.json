@@ -3,10 +3,6 @@
   "name": "University of St. Andrews",
   "shortName": "St. Andrews",
   "web": "https://st-andrews.ac.uk/",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_St._Andrews.png"
-  },
   "founded": "1413",
   "approximatePopulaton": 9605,
   "normalisedRanking": null,

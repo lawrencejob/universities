@@ -3,10 +3,6 @@
   "name": "State University of Campinas (Unicamp)",
   "shortName": "Unicamp",
   "web": "https://unicamp.br",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_State_University_of_Campinas.png"
-  },
   "founded": "1966",
   "approximatePopulaton": 29082,
   "normalisedRanking": null,

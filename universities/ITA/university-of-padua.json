@@ -3,10 +3,6 @@
   "name": "University of Padua",
   "shortName": "UNIPD",
   "web": "https://unipd.it",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Padua.png"
-  },
   "founded": "1222",
   "approximatePopulaton": 46900,
   "normalisedRanking": null,

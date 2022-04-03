@@ -3,10 +3,6 @@
   "name": "Tokyo Institute of Technology",
   "shortName": "Tokyo Tech",
   "web": "https://titech.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tokyo_Institute_of_Technology.png"
-  },
   "founded": "1881",
   "approximatePopulaton": 9566,
   "normalisedRanking": null,

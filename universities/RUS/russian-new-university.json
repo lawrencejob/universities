@@ -3,10 +3,6 @@
   "name": "Russian New University",
   "shortName": "RosNOU",
   "web": "https://rosnou.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Russian_New_University.jpg"
-  },
   "founded": "1991",
   "approximatePopulaton": 3053,
   "normalisedRanking": null,

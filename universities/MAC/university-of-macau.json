@@ -3,10 +3,6 @@
   "name": "University of Macau",
   "shortName": "UM",
   "web": "https://umac.mo",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Macau.png"
-  },
   "founded": "1991",
   "approximatePopulaton": 9343,
   "normalisedRanking": null,

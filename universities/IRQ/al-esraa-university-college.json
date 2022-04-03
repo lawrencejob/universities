@@ -3,10 +3,6 @@
   "name": "Al-Esraa University College",
   "shortName": "AlEUC",
   "web": "https://esraa.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Esraa_University_College.jpg"
-  },
   "founded": "2011",
   "approximatePopulaton": 15245,
   "normalisedRanking": null,

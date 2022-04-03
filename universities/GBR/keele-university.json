@@ -3,10 +3,6 @@
   "name": "Keele University",
   "shortName": "KU",
   "web": "https://keele.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Keele_University.png"
-  },
   "founded": "1949",
   "approximatePopulaton": 9055,
   "normalisedRanking": null,

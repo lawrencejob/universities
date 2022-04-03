@@ -3,10 +3,6 @@
   "name": "University of Cape Town",
   "shortName": "UCT",
   "web": "https://uct.ac.za",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Cape_Town.png"
-  },
   "founded": "1829",
   "approximatePopulaton": 21647,
   "normalisedRanking": null,

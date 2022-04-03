@@ -3,10 +3,6 @@
   "name": "Odessa National Academy of Food Technologies",
   "shortName": "ONAFT",
   "web": "https://onaft.edu.ua",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Odessa National Academy of Food Technologies.png"
-  },
   "founded": "1902",
   "approximatePopulaton": 4090,
   "normalisedRanking": null,

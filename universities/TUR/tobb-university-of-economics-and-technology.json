@@ -3,10 +3,6 @@
   "name": "TOBB University of Economics and Technology",
   "shortName": "TOBB",
   "web": "https://etu.edu.tr/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_TOBB_Ekonomi_ve_Teknoloji_Universitesi.jpg"
-  },
   "founded": "2003",
   "approximatePopulaton": 5839,
   "normalisedRanking": null,

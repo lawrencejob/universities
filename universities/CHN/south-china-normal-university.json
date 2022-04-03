@@ -3,10 +3,6 @@
   "name": "South China Normal University",
   "shortName": "SCNU",
   "web": "https://english.scnu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_South China Normal University.png"
-  },
   "founded": "1933",
   "approximatePopulaton": 31465,
   "normalisedRanking": null,

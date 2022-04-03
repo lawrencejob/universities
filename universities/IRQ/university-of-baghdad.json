@@ -3,10 +3,6 @@
   "name": "University of Baghdad",
   "shortName": "UB",
   "web": "https://en.uobaghdad.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_U-Baghdad.jpg"
-  },
   "founded": "1957",
   "approximatePopulaton": 70590,
   "normalisedRanking": null,

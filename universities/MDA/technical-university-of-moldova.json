@@ -3,10 +3,6 @@
   "name": "Technical University of Moldova",
   "shortName": "TUM",
   "web": "https://utm.md",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Technical_University_of_Moldova.png"
-  },
   "founded": "1964",
   "approximatePopulaton": 8428,
   "normalisedRanking": null,

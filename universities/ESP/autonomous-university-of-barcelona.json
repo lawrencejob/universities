@@ -3,10 +3,6 @@
   "name": "Autonomous University of Barcelona",
   "shortName": "UAB",
   "web": "https://uab.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Autonomous_University_of_Barcelona.png"
-  },
   "founded": "1968",
   "approximatePopulaton": 31248,
   "normalisedRanking": null,

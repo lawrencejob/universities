@@ -3,10 +3,6 @@
   "name": "Hong Kong Baptist University",
   "shortName": "HKBU",
   "web": "https://hkbu.edu.hk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hong_Kong_Baptist_University.png"
-  },
   "founded": "1956",
   "approximatePopulaton": 8224,
   "normalisedRanking": null,

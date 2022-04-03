@@ -3,10 +3,6 @@
   "name": "University of Science and Technology of China",
   "shortName": "USTC",
   "web": "https://ustc.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Science_and_Technology_of_China.png"
-  },
   "founded": "1958",
   "approximatePopulaton": 16434,
   "normalisedRanking": null,

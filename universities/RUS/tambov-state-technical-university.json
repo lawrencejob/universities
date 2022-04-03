@@ -3,10 +3,6 @@
   "name": "Tambov State Technical University",
   "shortName": "TSTU",
   "web": "https://tstu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tambov State Technical University.jpg"
-  },
   "founded": "1965",
   "approximatePopulaton": 7480,
   "normalisedRanking": null,

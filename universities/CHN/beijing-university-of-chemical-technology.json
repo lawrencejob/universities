@@ -3,10 +3,6 @@
   "name": "Beijing University of Chemical Technology",
   "shortName": "BUCT",
   "web": "https://buct.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Beijing University of Chemical Technology.jpg"
-  },
   "founded": "1958",
   "approximatePopulaton": 25739,
   "normalisedRanking": null,

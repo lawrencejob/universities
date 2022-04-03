@@ -3,10 +3,6 @@
   "name": "RANEPA, The Russian Presidential Academy of National Economy and Public Administration",
   "shortName": "RANEPA",
   "web": "https://ranepa.ru/eng",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_RANEPA,_The_Russian_Presidential_Academy_of_National_Economy_and_Public_Administration.jpg"
-  },
   "founded": "1977",
   "approximatePopulaton": 15067,
   "normalisedRanking": null,

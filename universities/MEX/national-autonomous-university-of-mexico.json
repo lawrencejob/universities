@@ -3,10 +3,6 @@
   "name": "National Autonomous University of Mexico",
   "shortName": "UNAM",
   "web": "https://unam.mx",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Autonomous_University_of_Mexico.png"
-  },
   "founded": "1910",
   "approximatePopulaton": 166368,
   "normalisedRanking": null,

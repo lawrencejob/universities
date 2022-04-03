@@ -3,10 +3,6 @@
   "name": "Macquarie University",
   "shortName": "MU",
   "web": "https://mq.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Macquarie_University.png"
-  },
   "founded": "1964",
   "approximatePopulaton": 29835,
   "normalisedRanking": null,

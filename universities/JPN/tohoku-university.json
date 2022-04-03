@@ -3,10 +3,6 @@
   "name": "Tohoku University",
   "shortName": "TohokuU",
   "web": "https://tohoku.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tohoku_University.png"
-  },
   "founded": "1907",
   "approximatePopulaton": 17752,
   "normalisedRanking": null,

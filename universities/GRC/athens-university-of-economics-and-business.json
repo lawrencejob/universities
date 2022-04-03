@@ -3,10 +3,6 @@
   "name": "Athens University of Economics and Business",
   "shortName": "AUEB",
   "web": "https://aueb.gr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Athens_University_of_Economics_and_Business.jpg"
-  },
   "founded": "1920",
   "approximatePopulaton": 9620,
   "normalisedRanking": null,

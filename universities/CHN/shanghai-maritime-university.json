@@ -3,10 +3,6 @@
   "name": "Shanghai Maritime University",
   "shortName": "SMU",
   "web": "https://shmtu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Shanghai Maritime University.jpg"
-  },
   "founded": "1909",
   "approximatePopulaton": 21959,
   "normalisedRanking": null,

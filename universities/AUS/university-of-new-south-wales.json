@@ -3,10 +3,6 @@
   "name": "University of New South Wales",
   "shortName": "UNSW",
   "web": "https://unsw.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_New_South_Wales.png"
-  },
   "founded": "1949",
   "approximatePopulaton": 46234,
   "normalisedRanking": null,

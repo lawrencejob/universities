@@ -3,10 +3,6 @@
   "name": "Cochin University of Science and Technology",
   "shortName": " CUSAT",
   "web": "https://cusat.ac.in",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Cochin_University_of_Science_and_Technology.jpg"
-  },
   "founded": "1971",
   "approximatePopulaton": 8271,
   "normalisedRanking": null,

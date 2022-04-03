@@ -3,10 +3,6 @@
   "name": "Katholieke Universiteit Leuven (KU Leuven)",
   "shortName": "KU Leuven",
   "web": "https://kuleuven.be",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Katholieke_Universiteit_Leuven_(KU_Leuven).png"
-  },
   "founded": "1970",
   "approximatePopulaton": 45617,
   "normalisedRanking": null,

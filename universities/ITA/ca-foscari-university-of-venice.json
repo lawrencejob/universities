@@ -3,10 +3,6 @@
   "name": "Ca`Foscari University of Venice",
   "shortName": "Ca' Foscari",
   "web": "https://unive.it",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ca'_Foscari_University_of_Venice.png"
-  },
   "founded": "1868",
   "approximatePopulaton": 16187,
   "normalisedRanking": null,

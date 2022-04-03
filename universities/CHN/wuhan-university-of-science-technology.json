@@ -3,10 +3,6 @@
   "name": "Wuhan University of Science & Technology",
   "shortName": "WUT",
   "web": "https://wust.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Wuhan_University_of_Science_&_Technology.png"
-  },
   "founded": "1898",
   "approximatePopulaton": 29639,
   "normalisedRanking": null,

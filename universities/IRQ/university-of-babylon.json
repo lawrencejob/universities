@@ -3,10 +3,6 @@
   "name": "University of Babylon",
   "shortName": "UB",
   "web": "https://uobabylon.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Babylon_University.jpg"
-  },
   "founded": "1991",
   "approximatePopulaton": 24299,
   "normalisedRanking": null,

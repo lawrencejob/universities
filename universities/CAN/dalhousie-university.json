@@ -3,10 +3,6 @@
   "name": "Dalhousie University",
   "shortName": "Dal",
   "web": "https://dal.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Dalhousie_University.png"
-  },
   "founded": "1818",
   "approximatePopulaton": 15651,
   "normalisedRanking": null,

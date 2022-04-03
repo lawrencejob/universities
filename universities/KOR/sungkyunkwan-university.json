@@ -3,10 +3,6 @@
   "name": "Sungkyunkwan University",
   "shortName": "Seongdae",
   "web": "https://skku.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Sungkyunkwan_University.png"
-  },
   "founded": "1398",
   "approximatePopulaton": 23340,
   "normalisedRanking": null,

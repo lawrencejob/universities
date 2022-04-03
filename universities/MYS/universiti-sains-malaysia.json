@@ -3,10 +3,6 @@
   "name": "Universiti Sains Malaysia",
   "shortName": "USM",
   "web": "https://usm.my",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universiti_Sains_Malaysia.jpg"
-  },
   "founded": "1969",
   "approximatePopulaton": 21039,
   "normalisedRanking": null,

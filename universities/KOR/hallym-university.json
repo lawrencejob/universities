@@ -3,10 +3,6 @@
   "name": "Hallym University",
   "shortName": "HU",
   "web": "https://hallym.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hallym_University.png"
-  },
   "founded": "1982",
   "approximatePopulaton": 8383,
   "normalisedRanking": null,

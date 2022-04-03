@@ -3,10 +3,6 @@
   "name": "University of Mosul",
   "shortName": "UoM",
   "web": "https://uomosul.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University of Mosul.png"
-  },
   "founded": "1967",
   "approximatePopulaton": 40878,
   "normalisedRanking": null,

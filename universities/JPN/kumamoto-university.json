@@ -3,10 +3,6 @@
   "name": "Kumamoto University",
   "shortName": "KumU",
   "web": "https://ekumamoto-u.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kumamoto_University.png"
-  },
   "founded": "1949",
   "approximatePopulaton": 10045,
   "normalisedRanking": null,

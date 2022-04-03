@@ -3,10 +3,6 @@
   "name": "Lodz University of Technology",
   "shortName": "TUL",
   "web": "https://p.lodz.pl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Lodz_University_of_Technology.png"
-  },
   "founded": "1945",
   "approximatePopulaton": 13958,
   "normalisedRanking": null,

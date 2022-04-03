@@ -3,10 +3,6 @@
   "name": "University of Tromso",
   "shortName": "UTromso",
   "web": "https://uit.no",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Tromso.png"
-  },
   "founded": "1968",
   "approximatePopulaton": 16475,
   "normalisedRanking": null,

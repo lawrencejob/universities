@@ -3,10 +3,6 @@
   "name": "Orel State University",
   "shortName": "OSU",
   "web": "https://oreluniver.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Orel_State_University.jpg"
-  },
   "founded": "1931",
   "approximatePopulaton": 16636,
   "normalisedRanking": null,

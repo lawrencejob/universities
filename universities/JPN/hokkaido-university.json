@@ -3,10 +3,6 @@
   "name": "Hokkaido University",
   "shortName": "HU",
   "web": "https://hokudai.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hokkaido_University.png"
-  },
   "founded": "1876",
   "approximatePopulaton": 18483,
   "normalisedRanking": null,

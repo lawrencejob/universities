@@ -3,10 +3,6 @@
   "name": "University of Debrecen",
   "shortName": "UD",
   "web": "https://unideb.hu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Debrecen.png"
-  },
   "founded": "1538",
   "approximatePopulaton": 26938,
   "normalisedRanking": null,

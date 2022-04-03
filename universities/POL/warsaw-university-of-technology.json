@@ -3,10 +3,6 @@
   "name": "Warsaw University of Technology",
   "shortName": "WUT",
   "web": "https://pw.edu.pl/engpw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Warsaw_University_of_Technology.jpg"
-  },
   "founded": "1826",
   "approximatePopulaton": 28414,
   "normalisedRanking": null,

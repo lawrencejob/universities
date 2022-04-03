@@ -3,10 +3,6 @@
   "name": "Oakland University",
   "shortName": "OU",
   "web": "https://oakland.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Oakland_University.png"
-  },
   "founded": "1957",
   "approximatePopulaton": 15441,
   "normalisedRanking": null,

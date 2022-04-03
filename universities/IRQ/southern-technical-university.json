@@ -3,10 +3,6 @@
   "name": "Southern Technical University",
   "shortName": "STU",
   "web": "https://stu.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Southern_Technical_University.jpg"
-  },
   "founded": "2014",
   "approximatePopulaton": 14240,
   "normalisedRanking": null,

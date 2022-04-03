@@ -3,10 +3,6 @@
   "name": "University of Connecticut",
   "shortName": "Uconn",
   "web": "https://uconn.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Connecticut.png"
-  },
   "founded": "1881",
   "approximatePopulaton": 27996,
   "normalisedRanking": null,

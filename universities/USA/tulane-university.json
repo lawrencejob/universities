@@ -3,10 +3,6 @@
   "name": "Tulane University",
   "shortName": "TU",
   "web": "https://tulane.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tulane_University.png"
-  },
   "founded": "1834",
   "approximatePopulaton": 11224,
   "normalisedRanking": null,

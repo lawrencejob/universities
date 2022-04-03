@@ -3,10 +3,6 @@
   "name": "Yamagata University",
   "shortName": "YU, Yamadai",
   "web": "https://yamagata-u.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Yamagata_University.png"
-  },
   "founded": "1878",
   "approximatePopulaton": 8905,
   "normalisedRanking": null,

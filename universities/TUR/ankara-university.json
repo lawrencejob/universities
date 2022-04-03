@@ -3,10 +3,6 @@
   "name": "Ankara University",
   "shortName": "AU",
   "web": "https://ankara.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ankara_University.png"
-  },
   "founded": "1946",
   "approximatePopulaton": 76364,
   "normalisedRanking": null,

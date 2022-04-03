@@ -3,10 +3,6 @@
   "name": "Maritime University Szczecin",
   "shortName": "MUS",
   "web": "https://am.szczecin.pl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Maritime_University_of_Szczecin.png"
-  },
   "founded": "1947",
   "approximatePopulaton": 3063,
   "normalisedRanking": null,

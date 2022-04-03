@@ -3,10 +3,6 @@
   "name": "Cornell University",
   "shortName": "Cornell",
   "web": "https://cornell.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Cornell_University.png"
-  },
   "founded": "1865",
   "approximatePopulaton": 23016,
   "normalisedRanking": null,

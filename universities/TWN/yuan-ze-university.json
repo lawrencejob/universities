@@ -3,10 +3,6 @@
   "name": "Yuan Ze University",
   "shortName": "YZU",
   "web": "https://yzu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Yuan_Ze_University.png"
-  },
   "founded": "1989",
   "approximatePopulaton": 8188,
   "normalisedRanking": null,

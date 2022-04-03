@@ -3,10 +3,6 @@
   "name": "Karlsruhe Institute of Technology",
   "shortName": "KIT",
   "web": "https://kit.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Karlsruhe_Institute_of_Technology.png"
-  },
   "founded": "2009",
   "approximatePopulaton": 26903,
   "normalisedRanking": null,

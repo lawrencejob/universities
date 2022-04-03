@@ -3,10 +3,6 @@
   "name": "The Herzen State Pedagogical University of Russia",
   "shortName": "Herzen University",
   "web": "https://herzen.spb.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_The Herzen State Pedagogical University of Russia.jpg"
-  },
   "founded": "1797",
   "approximatePopulaton": 14413,
   "normalisedRanking": null,

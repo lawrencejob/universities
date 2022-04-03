@@ -3,10 +3,6 @@
   "name": "Madenat Alelem University College",
   "shortName": "MAUC",
   "web": "https://en.mauc.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Madenat_Alelem_University_College.jpg"
-  },
   "founded": "2005",
   "approximatePopulaton": 3312,
   "normalisedRanking": null,

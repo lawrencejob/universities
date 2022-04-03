@@ -3,10 +3,6 @@
   "name": "Bashkir State University",
   "shortName": "BSU",
   "web": "https://bashedu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Bashkir_State_University.jpg"
-  },
   "founded": "1909",
   "approximatePopulaton": 9111,
   "normalisedRanking": null,

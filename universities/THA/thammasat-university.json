@@ -3,10 +3,6 @@
   "name": "Thammasat University",
   "shortName": "TU",
   "web": "https://tu.ac.th",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Thammasat_University.png"
-  },
   "founded": "1934",
   "approximatePopulaton": 28359,
   "normalisedRanking": null,

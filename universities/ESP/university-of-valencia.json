@@ -3,10 +3,6 @@
   "name": "University of Valencia",
   "shortName": "UV",
   "web": "https://uv.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Valencia.png"
-  },
   "founded": "1499",
   "approximatePopulaton": 49822,
   "normalisedRanking": null,

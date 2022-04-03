@@ -3,10 +3,6 @@
   "name": "University of California, Davis",
   "shortName": "UC Davis",
   "web": "https://ucdavis.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_California,_Davis.png"
-  },
   "founded": "1959",
   "approximatePopulaton": 39164,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Manchester Metropolitan University",
   "shortName": "MMU",
   "web": "https://mmu.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Manchester Metropolitan University.png"
-  },
   "founded": "1824",
   "approximatePopulaton": 28895,
   "normalisedRanking": null,

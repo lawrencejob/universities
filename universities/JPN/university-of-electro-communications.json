@@ -3,10 +3,6 @@
   "name": "University of Electro-Communications",
   "shortName": "UEC",
   "web": "https://uec.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Electro-Communications.jpg"
-  },
   "founded": "1918",
   "approximatePopulaton": 4838,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Sarajevo",
   "shortName": "UNSA",
   "web": "https://unsa.ba",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Sarajevo.png"
-  },
   "founded": "1949",
   "approximatePopulaton": 25121,
   "normalisedRanking": null,

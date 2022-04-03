@@ -3,10 +3,6 @@
   "name": "Autonomous University of Madrid",
   "shortName": "UAM",
   "web": "https://uam.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Autonomous_University_of_Madrid.png"
-  },
   "founded": "1968",
   "approximatePopulaton": 29825,
   "normalisedRanking": null,

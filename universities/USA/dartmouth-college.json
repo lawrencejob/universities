@@ -3,10 +3,6 @@
   "name": "Dartmouth College",
   "shortName": "Dartmouth",
   "web": "https://dartmouth.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Dartmouth_College.png"
-  },
   "founded": "1769",
   "approximatePopulaton": 6336,
   "normalisedRanking": null,

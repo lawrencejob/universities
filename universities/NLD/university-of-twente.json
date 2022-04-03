@@ -3,10 +3,6 @@
   "name": "University of Twente",
   "shortName": "UT",
   "web": "https://utwente.nl/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Twente.png"
-  },
   "founded": "1961",
   "approximatePopulaton": 8207,
   "normalisedRanking": null,

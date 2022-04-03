@@ -3,10 +3,6 @@
   "name": "Aalto University",
   "shortName": "Aalto U",
   "web": "https://aalto.fi",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Aalto_University.png"
-  },
   "founded": "2010",
   "approximatePopulaton": 12506,
   "normalisedRanking": null,

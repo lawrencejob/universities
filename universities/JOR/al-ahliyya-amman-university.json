@@ -3,10 +3,6 @@
   "name": "Al-Ahliyya Amman University",
   "shortName": "AAU",
   "web": "https://ammanu.edu.jo",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Logo_Al-Ahliyya_Amman_University.png"
-  },
   "founded": "1989",
   "approximatePopulaton": 4169,
   "normalisedRanking": null,

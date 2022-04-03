@@ -3,10 +3,6 @@
   "name": "Xi`an Jiaotong University",
   "shortName": "XJTU",
   "web": "https://xjtu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Xi'an_Jiaotong_University.png"
-  },
   "founded": "1896",
   "approximatePopulaton": 36551,
   "normalisedRanking": null,

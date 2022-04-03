@@ -3,10 +3,6 @@
   "name": "Aristotle University of Thessaloniki",
   "shortName": "AUTh",
   "web": "https://auth.gr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Aristotle_University_of_Thessaloniki.jpg"
-  },
   "founded": "1925",
   "approximatePopulaton": 47133,
   "normalisedRanking": null,

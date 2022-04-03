@@ -3,10 +3,6 @@
   "name": "Samara State Technical University",
   "shortName": "SSTU",
   "web": "https://samgtu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Samara_State_Technical_University.png"
-  },
   "founded": "1914",
   "approximatePopulaton": 14139,
   "normalisedRanking": null,

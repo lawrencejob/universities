@@ -3,10 +3,6 @@
   "name": "University of Salamanca",
   "shortName": "USAL",
   "web": "https://usal.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Salamanca.png"
-  },
   "founded": "1218",
   "approximatePopulaton": 28709,
   "normalisedRanking": null,

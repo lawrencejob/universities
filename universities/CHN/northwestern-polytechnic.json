@@ -3,10 +3,6 @@
   "name": "Northwestern Polytechnic",
   "shortName": "NWPU",
   "web": "https://npu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Northwestern_Polytechnical_University.png"
-  },
   "founded": "1938",
   "approximatePopulaton": 27813,
   "normalisedRanking": null,

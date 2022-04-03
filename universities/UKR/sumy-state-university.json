@@ -3,10 +3,6 @@
   "name": "Sumy State University",
   "shortName": "SSU",
   "web": "https://sumdu.edu.ua",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Sumy_State_University.jpg"
-  },
   "founded": "1948",
   "approximatePopulaton": 8911,
   "normalisedRanking": null,

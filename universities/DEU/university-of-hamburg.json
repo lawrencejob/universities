@@ -3,10 +3,6 @@
   "name": "University of Hamburg",
   "shortName": "UH",
   "web": "https://uni-hamburg.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Hamburg.jpg"
-  },
   "founded": "1919",
   "approximatePopulaton": 30649,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "North Caucasus Federal University",
   "shortName": "NCFU",
   "web": "https://ncfu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_North_Caucasus_Federal_University.png"
-  },
   "founded": "2012",
   "approximatePopulaton": 22847,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Laval University",
   "shortName": "LU",
   "web": "https://ulaval.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Laval_University.png"
-  },
   "founded": "1663",
   "approximatePopulaton": 28855,
   "normalisedRanking": null,

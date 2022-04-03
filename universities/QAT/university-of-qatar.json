@@ -3,10 +3,6 @@
   "name": "University of Qatar",
   "shortName": "UQ",
   "web": "https://qu.edu.qa",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Qatar.png"
-  },
   "founded": "1973",
   "approximatePopulaton": 8808,
   "normalisedRanking": null,

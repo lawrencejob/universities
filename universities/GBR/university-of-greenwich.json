@@ -3,10 +3,6 @@
   "name": "University of Greenwich",
   "shortName": "UG",
   "web": "https://gre.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Greenwich.png"
-  },
   "founded": "1890",
   "approximatePopulaton": 15480,
   "normalisedRanking": null,

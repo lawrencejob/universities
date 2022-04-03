@@ -3,10 +3,6 @@
   "name": "King Saud University",
   "shortName": "KSU",
   "web": "https://ksu.edu.sa",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_King_Saud_University.png"
-  },
   "founded": "1957",
   "approximatePopulaton": 40184,
   "normalisedRanking": null,

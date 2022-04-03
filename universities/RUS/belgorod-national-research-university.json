@@ -3,10 +3,6 @@
   "name": "Belgorod National Research University",
   "shortName": "BelSU",
   "web": "https://bsu.edu.ru/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Belgorod_National_Research_University.jpg"
-  },
   "founded": "1876",
   "approximatePopulaton": 12994,
   "normalisedRanking": null,

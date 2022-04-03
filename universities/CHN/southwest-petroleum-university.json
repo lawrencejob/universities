@@ -3,10 +3,6 @@
   "name": "Southwest Petroleum University",
   "shortName": "SWPU",
   "web": "https://swpu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Southwest Petroleum University.jpg"
-  },
   "founded": "1958",
   "approximatePopulaton": 35001,
   "normalisedRanking": null,

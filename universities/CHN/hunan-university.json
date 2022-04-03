@@ -3,10 +3,6 @@
   "name": "Hunan University",
   "shortName": "Hunan",
   "web": "https://www-en.hnu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hunan_University.png"
-  },
   "founded": "976",
   "approximatePopulaton": 41210,
   "normalisedRanking": null,

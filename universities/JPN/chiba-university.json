@@ -3,10 +3,6 @@
   "name": "Chiba University",
   "shortName": "CU",
   "web": "https://chiba-u.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chiba_University.png"
-  },
   "founded": "1949",
   "approximatePopulaton": 13764,
   "normalisedRanking": null,

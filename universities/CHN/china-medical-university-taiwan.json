@@ -3,10 +3,6 @@
   "name": "China Medical University (Taiwan)",
   "shortName": "CMU",
   "web": "https://cmu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_China_Medical_University_Taiwan.png"
-  },
   "founded": "1958",
   "approximatePopulaton": 7633,
   "normalisedRanking": null,

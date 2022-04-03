@@ -3,10 +3,6 @@
   "name": "Kyiv National Economic University",
   "shortName": "KNEU",
   "web": "https://kneu.edu.ua",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kyiv_National_Economic_University.png"
-  },
   "founded": "1906",
   "approximatePopulaton": 11359,
   "normalisedRanking": null,

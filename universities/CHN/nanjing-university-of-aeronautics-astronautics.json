@@ -3,10 +3,6 @@
   "name": "Nanjing University of Aeronautics & Astronautics",
   "shortName": "NUAA",
   "web": "https://nuaa.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Nanjing_University_of_Aeronautics_&_Astronautics.png"
-  },
   "founded": "1952",
   "approximatePopulaton": 28653,
   "normalisedRanking": null,

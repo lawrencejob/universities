@@ -3,10 +3,6 @@
   "name": "American University in Cairo",
   "shortName": "AUC",
   "web": "https://aucegypt.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_American_University_in_Cairo.jpg"
-  },
   "founded": "1919",
   "approximatePopulaton": 5936,
   "normalisedRanking": null,

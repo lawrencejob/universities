@@ -3,10 +3,6 @@
   "name": "Osaka City University",
   "shortName": "OCU",
   "web": "https://osaka-cu.ac.jp/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Osaka_City_University.png"
-  },
   "founded": "1880",
   "approximatePopulaton": 8019,
   "normalisedRanking": null,

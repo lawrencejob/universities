@@ -3,10 +3,6 @@
   "name": "Al-Toosi University College",
   "shortName": "TUC",
   "web": "https://altoosi.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Toosi University College.png"
-  },
   "founded": "2005",
   "approximatePopulaton": 1011,
   "normalisedRanking": null,

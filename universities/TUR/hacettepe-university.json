@@ -3,10 +3,6 @@
   "name": "Hacettepe University",
   "shortName": "HU",
   "web": "https://hacettepe.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hacettepe_University.png"
-  },
   "founded": "1967",
   "approximatePopulaton": 51530,
   "normalisedRanking": null,

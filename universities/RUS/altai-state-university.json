@@ -3,10 +3,6 @@
   "name": "Altai State University",
   "shortName": "ASU",
   "web": "https://asu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Altai_State_University.jpg"
-  },
   "founded": "1973",
   "approximatePopulaton": 8323,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Stevens Institute of Technology",
   "shortName": "SIT",
   "web": "https://stevens.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Stevens_Institute_of_Technology.jpg"
-  },
   "founded": "1870",
   "approximatePopulaton": 6178,
   "normalisedRanking": null,

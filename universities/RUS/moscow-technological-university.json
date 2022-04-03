@@ -3,10 +3,6 @@
   "name": "Moscow Technological University",
   "shortName": "MIREA",
   "web": "https://mirea.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Moscow Technological University.png"
-  },
   "founded": "1947",
   "approximatePopulaton": 19965,
   "normalisedRanking": null,

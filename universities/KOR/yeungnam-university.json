@@ -3,10 +3,6 @@
   "name": "Yeungnam University",
   "shortName": "No information",
   "web": "https://yu.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Yeungnam_University.jpg"
-  },
   "founded": "1967",
   "approximatePopulaton": 19494,
   "normalisedRanking": null,

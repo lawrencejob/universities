@@ -3,10 +3,6 @@
   "name": "University of Alaska",
   "shortName": "UAF",
   "web": "https://uaf.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Alaska.png"
-  },
   "founded": "1917",
   "approximatePopulaton": 3342,
   "normalisedRanking": null,

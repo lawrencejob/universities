@@ -3,10 +3,6 @@
   "name": "Moscow State University of Food Production",
   "shortName": "MSUFP",
   "web": "https://mgupp.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Moscow State University of Food Production.png"
-  },
   "founded": "1930",
   "approximatePopulaton": 4182,
   "normalisedRanking": null,

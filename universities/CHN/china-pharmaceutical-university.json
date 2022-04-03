@@ -3,10 +3,6 @@
   "name": "China Pharmaceutical University",
   "shortName": "CPU",
   "web": "https://cpu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_China_Pharmaceutical_University.jpeg"
-  },
   "founded": "1936",
   "approximatePopulaton": 16470,
   "normalisedRanking": null,

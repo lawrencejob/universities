@@ -3,10 +3,6 @@
   "name": "University of Texas at Dallas",
   "shortName": "UT Dallas",
   "web": "https://utdallas.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Texas_at_Dallas.png"
-  },
   "founded": "1969",
   "approximatePopulaton": 23587,
   "normalisedRanking": null,

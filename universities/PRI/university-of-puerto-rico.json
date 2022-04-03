@@ -3,10 +3,6 @@
   "name": "University of Puerto Rico",
   "shortName": "UPR",
   "web": "https://upr.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Puerto_Rico.png"
-  },
   "founded": "1903",
   "approximatePopulaton": 43680,
   "normalisedRanking": null,

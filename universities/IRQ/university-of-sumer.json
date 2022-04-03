@@ -3,10 +3,6 @@
   "name": "University of Sumer",
   "shortName": "SU",
   "web": "https://uos.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Sumer_Univeristy.png"
-  },
   "founded": "2014",
   "approximatePopulaton": 1598,
   "normalisedRanking": null,

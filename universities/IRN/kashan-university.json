@@ -3,10 +3,6 @@
   "name": "Kashan University",
   "shortName": "KasU",
   "web": "https://kashanu.ac.ir",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kashan_University.jpeg"
-  },
   "founded": "1974",
   "approximatePopulaton": 8245,
   "normalisedRanking": null,

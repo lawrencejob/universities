@@ -3,10 +3,6 @@
   "name": "Tra Vinh University",
   "shortName": "TVU",
   "web": "https://tvu.edu.vn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tra Vinh University.png"
-  },
   "founded": "2006",
   "approximatePopulaton": 12223,
   "normalisedRanking": null,

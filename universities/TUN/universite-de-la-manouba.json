@@ -3,10 +3,6 @@
   "name": "Universite de la Manouba",
   "shortName": "UM",
   "web": "https://uma.rnu.tn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite_de_la_Manouba.png"
-  },
   "founded": "2000",
   "approximatePopulaton": 16894,
   "normalisedRanking": null,

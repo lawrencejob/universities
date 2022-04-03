@@ -3,10 +3,6 @@
   "name": "Gebze Technical University",
   "shortName": "GTU",
   "web": "https://gtu.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Gebze_Technical_University.jpg"
-  },
   "founded": "1992",
   "approximatePopulaton": 7492,
   "normalisedRanking": null,

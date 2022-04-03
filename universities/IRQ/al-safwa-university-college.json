@@ -3,10 +3,6 @@
   "name": "Al-Safwa University College",
   "shortName": "ASUC",
   "web": "https://alsafwa.edu.iq/en/",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Safwa_University_College.jpg"
-  },
   "founded": "2013",
   "approximatePopulaton": 3538,
   "normalisedRanking": null,

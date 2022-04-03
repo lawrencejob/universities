@@ -3,10 +3,6 @@
   "name": "Konkuk University",
   "shortName": "KU",
   "web": "https://konkuk.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Konkuk_University.jpg"
-  },
   "founded": "1931",
   "approximatePopulaton": 12047,
   "normalisedRanking": null,

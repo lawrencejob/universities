@@ -3,10 +3,6 @@
   "name": "Beijing Forestry University",
   "shortName": "BJFU",
   "web": "https://m.bjfu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Beijing Forestry University.jpg"
-  },
   "founded": "1952",
   "approximatePopulaton": 19387,
   "normalisedRanking": null,

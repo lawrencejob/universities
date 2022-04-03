@@ -3,10 +3,6 @@
   "name": "University of Oxford",
   "shortName": "Oxford",
   "web": "https://ox.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Oxford.png"
-  },
   "founded": "1096",
   "approximatePopulaton": 20630,
   "normalisedRanking": null,

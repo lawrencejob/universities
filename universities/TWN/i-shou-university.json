@@ -3,10 +3,6 @@
   "name": "I-Shou University",
   "shortName": "ISU",
   "web": "https://isu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_I-Shou_University.jpg"
-  },
   "founded": "1990",
   "approximatePopulaton": 13419,
   "normalisedRanking": null,

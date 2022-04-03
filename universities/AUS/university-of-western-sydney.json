@@ -3,10 +3,6 @@
   "name": "University of Western Sydney",
   "shortName": "UWS",
   "web": "https://uws.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Western_Sydney.png"
-  },
   "founded": "1989",
   "approximatePopulaton": 34750,
   "normalisedRanking": null,

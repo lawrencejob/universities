@@ -3,10 +3,6 @@
   "name": "Dublin City University",
   "shortName": "DCU",
   "web": "https://dcu.ie",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Dublin_City_University.png"
-  },
   "founded": "1989",
   "approximatePopulaton": 12619,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Masaryk University",
   "shortName": "MU",
   "web": "https://muni.cz",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Masaryk_University.png"
-  },
   "founded": "1919",
   "approximatePopulaton": 31107,
   "normalisedRanking": null,

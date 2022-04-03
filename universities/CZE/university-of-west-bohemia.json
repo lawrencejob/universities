@@ -3,10 +3,6 @@
   "name": "University of West Bohemia",
   "shortName": "ZCU",
   "web": "https://zcu.cz/en/",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_West_Bohemia.png"
-  },
   "founded": "1991",
   "approximatePopulaton": 11730,
   "normalisedRanking": null,

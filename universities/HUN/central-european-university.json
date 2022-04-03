@@ -3,10 +3,6 @@
   "name": "Central European University",
   "shortName": "CEU",
   "web": "https://ceu.hu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Central_European_University.png"
-  },
   "founded": "1991",
   "approximatePopulaton": 1369,
   "normalisedRanking": null,

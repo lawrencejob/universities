@@ -3,10 +3,6 @@
   "name": "Perm State University",
   "shortName": "PSU",
   "web": "https://en.psu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Perm_State_University.jpg"
-  },
   "founded": "1916",
   "approximatePopulaton": 9274,
   "normalisedRanking": null,

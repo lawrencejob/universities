@@ -3,10 +3,6 @@
   "name": "William & Mary",
   "shortName": "W&M",
   "web": "https://wm.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_College_of_William_&_Mary.gif"
-  },
   "founded": "1693",
   "approximatePopulaton": 8278,
   "normalisedRanking": null,

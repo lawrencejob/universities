@@ -3,10 +3,6 @@
   "name": "Polytechnic University of Madrid",
   "shortName": "UPM",
   "web": "https://upm.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Polytechnic_University_of_Madrid.png"
-  },
   "founded": "1971",
   "approximatePopulaton": 40592,
   "normalisedRanking": null,

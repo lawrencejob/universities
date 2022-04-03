@@ -3,10 +3,6 @@
   "name": "Complutense University of Madrid",
   "shortName": "UCM",
   "web": "https://ucm.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Complutense_University_of_Madrid.png"
-  },
   "founded": "1499",
   "approximatePopulaton": 61732,
   "normalisedRanking": null,

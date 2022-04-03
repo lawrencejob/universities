@@ -3,10 +3,6 @@
   "name": "Universiti Kebangsaan Malaysia",
   "shortName": "UKM",
   "web": "https://ukm.my",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universiti_Kebangsaan_Malaysia.jpg"
-  },
   "founded": "1970",
   "approximatePopulaton": 17180,
   "normalisedRanking": null,

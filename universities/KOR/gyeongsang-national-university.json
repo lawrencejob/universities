@@ -3,10 +3,6 @@
   "name": "Gyeongsang National University",
   "shortName": "GNU",
   "web": "https://gnu.ac.kr/main",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Gyeongsang National University.png"
-  },
   "founded": "1948",
   "approximatePopulaton": 13397,
   "normalisedRanking": null,

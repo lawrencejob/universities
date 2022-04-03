@@ -3,10 +3,6 @@
   "name": "Gifu University",
   "shortName": "GU",
   "web": "https://gifu-u.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Gifu_University.jpg"
-  },
   "founded": "1949",
   "approximatePopulaton": 7405,
   "normalisedRanking": null,

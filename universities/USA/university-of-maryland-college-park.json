@@ -3,10 +3,6 @@
   "name": "University of Maryland, College Park",
   "shortName": "Maryland CP",
   "web": "https://umd.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Maryland,_College_Park.png"
-  },
   "founded": "1856",
   "approximatePopulaton": 33671,
   "normalisedRanking": null,

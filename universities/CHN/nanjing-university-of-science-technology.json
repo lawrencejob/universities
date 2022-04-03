@@ -3,10 +3,6 @@
   "name": "Nanjing University of Science & Technology",
   "shortName": "NUST",
   "web": "https://njust.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Nanjing_University_of_Science_and_Technology.png"
-  },
   "founded": "1953",
   "approximatePopulaton": 33452,
   "normalisedRanking": null,

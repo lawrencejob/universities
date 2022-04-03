@@ -3,10 +3,6 @@
   "name": "University of New Mexico",
   "shortName": "UNM",
   "web": "https://unm.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_New_Mexico.jpg"
-  },
   "founded": "1889",
   "approximatePopulaton": 20241,
   "normalisedRanking": null,

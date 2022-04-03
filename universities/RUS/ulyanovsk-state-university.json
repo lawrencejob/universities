@@ -3,10 +3,6 @@
   "name": "Ulyanovsk State University",
   "shortName": "USU",
   "web": "https://ulsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ulyanovsk_State_University.png"
-  },
   "founded": "1988",
   "approximatePopulaton": 10670,
   "normalisedRanking": null,

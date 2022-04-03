@@ -3,10 +3,6 @@
   "name": "University of Tasmania",
   "shortName": "UTAS",
   "web": "https://utas.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Tasmania.png"
-  },
   "founded": "1890",
   "approximatePopulaton": 18328,
   "normalisedRanking": null,

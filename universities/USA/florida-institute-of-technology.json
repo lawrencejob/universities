@@ -3,10 +3,6 @@
   "name": "Florida Institute of Technology",
   "shortName": "Florida Tech / FIT",
   "web": "https://fit.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Florida_Institute_of_Technology.png"
-  },
   "founded": "1958",
   "approximatePopulaton": 5477,
   "normalisedRanking": null,

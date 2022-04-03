@@ -3,10 +3,6 @@
   "name": "University of Jyvaskyla",
   "shortName": "U Jyvaskyla",
   "web": "https://jyu.fi",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Jyvaskyla.png"
-  },
   "founded": "1934",
   "approximatePopulaton": 10262,
   "normalisedRanking": null,

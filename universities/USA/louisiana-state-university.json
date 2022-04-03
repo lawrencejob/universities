@@ -3,10 +3,6 @@
   "name": "Louisiana State University",
   "shortName": "LSU",
   "web": "https://lsu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Louisiana_State_University.jpg"
-  },
   "founded": "1860",
   "approximatePopulaton": 28221,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Witwatersrand",
   "shortName": "WITS",
   "web": "https://wits.ac.za",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Witwatersrand.png"
-  },
   "founded": "1896",
   "approximatePopulaton": 27839,
   "normalisedRanking": null,

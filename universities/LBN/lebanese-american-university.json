@@ -3,10 +3,6 @@
   "name": "Lebanese American University",
   "shortName": "LAU",
   "web": "https://lau.edu.lb",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Lebanese_American_University.jpg"
-  },
   "founded": "1835",
   "approximatePopulaton": 7861,
   "normalisedRanking": null,

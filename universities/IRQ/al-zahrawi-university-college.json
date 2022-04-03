@@ -3,10 +3,6 @@
   "name": "Al-Zahrawi University College",
   "shortName": "AZUC",
   "web": "https://alzahu.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Zahrawi University College.png"
-  },
   "founded": "2009",
   "approximatePopulaton": 2701,
   "normalisedRanking": null,

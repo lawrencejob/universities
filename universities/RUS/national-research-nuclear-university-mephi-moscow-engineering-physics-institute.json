@@ -3,10 +3,6 @@
   "name": "National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)",
   "shortName": "MEPHI",
   "web": "https://mephi.ru/eng",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Research_Nuclear_University_MEPhI_(Moscow_Engineering_Physics_Institute).png"
-  },
   "founded": "1942",
   "approximatePopulaton": 5797,
   "normalisedRanking": null,

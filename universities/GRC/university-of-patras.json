@@ -3,10 +3,6 @@
   "name": "University of Patras",
   "shortName": "No information",
   "web": "https://upatras.gr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Patras.jpg"
-  },
   "founded": "1964",
   "approximatePopulaton": 25636,
   "normalisedRanking": null,

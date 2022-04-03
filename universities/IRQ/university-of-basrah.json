@@ -3,10 +3,6 @@
   "name": "University of Basrah",
   "shortName": "UBr",
   "web": "https://uobasrah.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Basrah.jpeg"
-  },
   "founded": "1964",
   "approximatePopulaton": 30690,
   "normalisedRanking": null,

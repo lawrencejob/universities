@@ -3,10 +3,6 @@
   "name": "Polytechnic University of Catalonia",
   "shortName": "UPC / IPA",
   "web": "https://upc.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Polytechnic_University_of_Catalonia.png"
-  },
   "founded": "1971",
   "approximatePopulaton": 22824,
   "normalisedRanking": null,

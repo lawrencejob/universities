@@ -3,10 +3,6 @@
   "name": "Princeton University",
   "shortName": "Princeton",
   "web": "https://princeton.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Princeton_University.png"
-  },
   "founded": "1746",
   "approximatePopulaton": 8091,
   "normalisedRanking": null,

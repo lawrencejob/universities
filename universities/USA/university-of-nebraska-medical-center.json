@@ -3,10 +3,6 @@
   "name": "University of Nebraska Medical Center",
   "shortName": "UNMC",
   "web": "https://unmc.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Nebraska_Medical_Center.jpg"
-  },
   "founded": "1880",
   "approximatePopulaton": 3675,
   "normalisedRanking": null,

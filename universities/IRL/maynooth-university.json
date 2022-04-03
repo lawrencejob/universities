@@ -3,10 +3,6 @@
   "name": "Maynooth University",
   "shortName": "MU",
   "web": "https://nuim.ie",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Maynooth_University.png"
-  },
   "founded": "1997",
   "approximatePopulaton": 10107,
   "normalisedRanking": null,

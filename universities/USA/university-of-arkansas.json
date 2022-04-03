@@ -3,10 +3,6 @@
   "name": "University of Arkansas",
   "shortName": "UARK / UA",
   "web": "https://uark.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Arkansas.png"
-  },
   "founded": "1871",
   "approximatePopulaton": 25238,
   "normalisedRanking": null,

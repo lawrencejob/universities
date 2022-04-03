@@ -3,10 +3,6 @@
   "name": "Ghent University",
   "shortName": "Ugent",
   "web": "https://ugent.be/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ghent_University.png"
-  },
   "founded": "1817",
   "approximatePopulaton": 37587,
   "normalisedRanking": null,

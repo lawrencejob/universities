@@ -3,10 +3,6 @@
   "name": "Federation University Australia",
   "shortName": "FUA",
   "web": "https://federation.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Federation University Australia.png"
-  },
   "founded": "1870",
   "approximatePopulaton": 11888,
   "normalisedRanking": null,

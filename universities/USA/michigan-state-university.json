@@ -3,10 +3,6 @@
   "name": "Michigan State University",
   "shortName": "MSU",
   "web": "https://msu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Michigan_State_University.png"
-  },
   "founded": "1855",
   "approximatePopulaton": 45678,
   "normalisedRanking": null,

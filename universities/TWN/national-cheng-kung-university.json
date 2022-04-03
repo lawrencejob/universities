@@ -3,10 +3,6 @@
   "name": "National Cheng Kung University",
   "shortName": "NCKU",
   "web": "https://web.ncku.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Cheng_Kung_University.png"
-  },
   "founded": "1931",
   "approximatePopulaton": 20659,
   "normalisedRanking": null,

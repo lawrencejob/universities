@@ -3,10 +3,6 @@
   "name": "American University of Beirut",
   "shortName": "AUB",
   "web": "https://aub.edu.lb",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_American_University_of_Beirut.png"
-  },
   "founded": "1866",
   "approximatePopulaton": 8603,
   "normalisedRanking": null,

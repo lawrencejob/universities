@@ -3,10 +3,6 @@
   "name": "Cardiff University",
   "shortName": "CU",
   "web": "https://cardiff.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Cardiff_University.png"
-  },
   "founded": "1997",
   "approximatePopulaton": 26735,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Bilkent University",
   "shortName": "Bilkent",
   "web": "https://bilkent.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Bilkent_University.png"
-  },
   "founded": "1984",
   "approximatePopulaton": 10094,
   "normalisedRanking": null,

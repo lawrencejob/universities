@@ -3,10 +3,6 @@
   "name": "Fudan University",
   "shortName": "FU",
   "web": "https://fudan.edu.cn/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Fudan_University.png"
-  },
   "founded": "1905",
   "approximatePopulaton": 32597,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Virginia Polytechnic Institute and State University",
   "shortName": "Virginia Tech",
   "web": "https://vt.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Virginia_Polytechnic_Institute_and_State_University.png"
-  },
   "founded": "1872",
   "approximatePopulaton": 34155,
   "normalisedRanking": null,

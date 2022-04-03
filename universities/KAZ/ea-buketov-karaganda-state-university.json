@@ -3,10 +3,6 @@
   "name": "EA Buketov Karaganda State University",
   "shortName": "KSU",
   "web": "https://e.ksu.kz",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_EA_Buketov_Karaganda_State_University.png"
-  },
   "founded": "1972",
   "approximatePopulaton": 9902,
   "normalisedRanking": null,

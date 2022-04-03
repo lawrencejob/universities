@@ -3,10 +3,6 @@
   "name": "Radboud University Nijmegen",
   "shortName": "RU",
   "web": "https://ru.nl/english",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Radboud_University_Nijmegen.png"
-  },
   "founded": "1923",
   "approximatePopulaton": 20752,
   "normalisedRanking": null,

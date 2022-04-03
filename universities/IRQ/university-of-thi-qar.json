@@ -3,10 +3,6 @@
   "name": "University of Thi-Qar",
   "shortName": "TQU",
   "web": "https://utq.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Thi-Qar.jpg"
-  },
   "founded": "2000",
   "approximatePopulaton": 18840,
   "normalisedRanking": null,

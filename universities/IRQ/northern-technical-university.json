@@ -3,10 +3,6 @@
   "name": "Northern Technical University",
   "shortName": "NTU",
   "web": "https://ntu.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Northern_Technical_University.png"
-  },
   "founded": "2014",
   "approximatePopulaton": 20000,
   "normalisedRanking": null,

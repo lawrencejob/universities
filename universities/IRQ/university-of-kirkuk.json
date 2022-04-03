@@ -3,10 +3,6 @@
   "name": "University of Kirkuk",
   "shortName": "UK",
   "web": "https://uokirkuk.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Kirkuk.jpg"
-  },
   "founded": "2003",
   "approximatePopulaton": 22323,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "RUDN University",
   "shortName": "RUDN University",
   "web": "https://rudn.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_RUDN.png"
-  },
   "founded": "1960",
   "approximatePopulaton": 20455,
   "normalisedRanking": null,

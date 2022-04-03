@@ -3,10 +3,6 @@
   "name": "Technical University of Darmstadt",
   "shortName": "TU Darmstadt",
   "web": "https://www.tu-darmstadt.de/index.en.jsp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Darmstadt_University_of_Technology.png"
-  },
   "founded": "1877",
   "approximatePopulaton": 17814,
   "normalisedRanking": null,

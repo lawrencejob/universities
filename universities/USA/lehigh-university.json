@@ -3,10 +3,6 @@
   "name": "Lehigh University",
   "shortName": "Lehigh",
   "web": "https://lehigh.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Lehigh_University.png"
-  },
   "founded": "1865",
   "approximatePopulaton": 6545,
   "normalisedRanking": null,

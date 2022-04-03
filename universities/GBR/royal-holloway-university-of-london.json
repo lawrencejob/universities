@@ -3,10 +3,6 @@
   "name": "Royal Holloway, University of London",
   "shortName": "RHC / RHUL",
   "web": "https://royalholloway.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Royal_Holloway,_University_of_London.png"
-  },
   "founded": "1985",
   "approximatePopulaton": 9790,
   "normalisedRanking": null,

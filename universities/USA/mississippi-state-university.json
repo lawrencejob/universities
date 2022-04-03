@@ -3,10 +3,6 @@
   "name": "Mississippi State University",
   "shortName": "MSU",
   "web": "https://msstate.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Mississippi_State_University.png"
-  },
   "founded": "1878",
   "approximatePopulaton": 21007,
   "normalisedRanking": null,

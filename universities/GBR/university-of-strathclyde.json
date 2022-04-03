@@ -3,10 +3,6 @@
   "name": "University of Strathclyde",
   "shortName": "N/A",
   "web": "https://strath.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Strathclyde.png"
-  },
   "founded": "1964",
   "approximatePopulaton": 18465,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Makerere University",
   "shortName": "MUK",
   "web": "https://mak.ac.ug",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Makerere_University.png"
-  },
   "founded": "1922",
   "approximatePopulaton": 31932,
   "normalisedRanking": null,

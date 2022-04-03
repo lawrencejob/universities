@@ -3,10 +3,6 @@
   "name": "Al-Amarah University College",
   "shortName": "AAUC",
   "web": "https://alamarahcollege.net",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Amarah_University_College.png"
-  },
   "founded": "2017",
   "approximatePopulaton": 1076,
   "normalisedRanking": null,

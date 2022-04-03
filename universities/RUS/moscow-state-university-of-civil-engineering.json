@@ -3,10 +3,6 @@
   "name": "Moscow State University of Civil Engineering",
   "shortName": "MSUCI",
   "web": "https://mgsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Moscow State University of Civil Engineering.png"
-  },
   "founded": "1921",
   "approximatePopulaton": 9466,
   "normalisedRanking": null,

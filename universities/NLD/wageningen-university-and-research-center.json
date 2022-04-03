@@ -3,10 +3,6 @@
   "name": "Wageningen University & Research Center",
   "shortName": "Wageningen UR",
   "web": "https://wur.nl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Wageningen_University_and_Research_Center.png"
-  },
   "founded": "1918",
   "approximatePopulaton": 14356,
   "normalisedRanking": null,

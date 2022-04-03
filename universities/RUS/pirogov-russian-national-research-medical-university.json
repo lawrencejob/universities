@@ -3,10 +3,6 @@
   "name": "Pirogov Russian National Research Medical University",
   "shortName": "RSMU",
   "web": "https://rsmu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Pirogov_Russian_National_Research_Medical_University.jpg"
-  },
   "founded": "1930",
   "approximatePopulaton": 8225,
   "normalisedRanking": null,

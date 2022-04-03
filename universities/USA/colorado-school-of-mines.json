@@ -3,10 +3,6 @@
   "name": "Colorado School of Mines",
   "shortName": "Mines / CSM",
   "web": "https://mines.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Colorado_School_of_Mines.png"
-  },
   "founded": "1874",
   "approximatePopulaton": 5898,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Bauman Moscow State Technical University",
   "shortName": "BMSTU",
   "web": "https://bmstu.ru/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Bauman_Moscow_State_Technical_University.png"
-  },
   "founded": "1830",
   "approximatePopulaton": 19501,
   "normalisedRanking": null,

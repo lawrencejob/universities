@@ -3,10 +3,6 @@
   "name": "Bilad Alrafidain University College",
   "shortName": "BAUC",
   "web": "https://bauc14.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Bilad Alrafidain University College.jpg"
-  },
   "founded": "2014",
   "approximatePopulaton": 10622,
   "normalisedRanking": null,

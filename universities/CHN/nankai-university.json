@@ -3,10 +3,6 @@
   "name": "Nankai University",
   "shortName": "NU",
   "web": "https://nankai.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Nankai_University.png"
-  },
   "founded": "1919",
   "approximatePopulaton": 29500,
   "normalisedRanking": null,

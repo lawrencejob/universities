@@ -3,10 +3,6 @@
   "name": "Portland State University",
   "shortName": "PSU",
   "web": "https://pdx.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Portland_State_University.jpg"
-  },
   "founded": "1946",
   "approximatePopulaton": 20202,
   "normalisedRanking": null,

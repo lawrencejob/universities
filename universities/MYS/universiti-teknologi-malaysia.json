@@ -3,10 +3,6 @@
   "name": "Universiti Teknologi Malaysia",
   "shortName": "UTM",
   "web": "https://utm.my",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universiti_Teknologi_Malaysia.gif"
-  },
   "founded": "1904",
   "approximatePopulaton": 19988,
   "normalisedRanking": null,

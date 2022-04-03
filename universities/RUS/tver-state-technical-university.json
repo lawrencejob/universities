@@ -3,10 +3,6 @@
   "name": "Tver State Technical University",
   "shortName": "TvSTU",
   "web": "https://tstu.tver.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tver_State_Technical_University.jpg"
-  },
   "founded": "1922",
   "approximatePopulaton": 3482,
   "normalisedRanking": null,

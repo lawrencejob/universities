@@ -3,10 +3,6 @@
   "name": "University of Coimbra",
   "shortName": "UC",
   "web": "https://uc.pt",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Coimbra.png"
-  },
   "founded": "1290",
   "approximatePopulaton": 21332,
   "normalisedRanking": null,

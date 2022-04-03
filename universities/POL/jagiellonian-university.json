@@ -3,10 +3,6 @@
   "name": "Jagiellonian University",
   "shortName": "JU",
   "web": "https://uj.edu.pl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Jagiellonian_University.png"
-  },
   "founded": "1364",
   "approximatePopulaton": 37975,
   "normalisedRanking": null,

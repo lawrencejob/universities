@@ -3,10 +3,6 @@
   "name": "Nanjing University of Technology",
   "shortName": "NJTech",
   "web": "https://njtech.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Nanjing_University_of_Technology.png"
-  },
   "founded": "1902",
   "approximatePopulaton": 34424,
   "normalisedRanking": null,

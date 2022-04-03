@@ -3,10 +3,6 @@
   "name": "University of Idaho",
   "shortName": "UI / U of I",
   "web": "https://uidaho.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Idaho.png"
-  },
   "founded": "1889",
   "approximatePopulaton": 9778,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "London School of Economics and Political Science",
   "shortName": "LSE",
   "web": "https://lse.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_London_School_of_Economics_and_Political_Science.png"
-  },
   "founded": "1895",
   "approximatePopulaton": 10750,
   "normalisedRanking": null,

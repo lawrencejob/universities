@@ -3,10 +3,6 @@
   "name": "Saint Petersburg State University",
   "shortName": "SPbSU",
   "web": "https://eng.spbu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Saint_Petersburg_State_University.png"
-  },
   "founded": "1724 (1819)",
   "approximatePopulaton": 21865,
   "normalisedRanking": null,

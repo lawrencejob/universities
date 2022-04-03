@@ -3,10 +3,6 @@
   "name": "Lipetsk State Technical University",
   "shortName": "LSTU",
   "web": "https://stu.lipetsk.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Lipetsk State Technical University.jpg"
-  },
   "founded": "1956",
   "approximatePopulaton": 3962,
   "normalisedRanking": null,

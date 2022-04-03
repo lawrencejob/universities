@@ -3,10 +3,6 @@
   "name": "Murdoch University",
   "shortName": "MU",
   "web": "https://murdoch.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Murdoch_University.png"
-  },
   "founded": "1975",
   "approximatePopulaton": 15009,
   "normalisedRanking": null,

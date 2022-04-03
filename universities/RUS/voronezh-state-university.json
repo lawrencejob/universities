@@ -3,10 +3,6 @@
   "name": "Voronezh State University",
   "shortName": "VSU",
   "web": "https://vsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Voronezh_State_University.png"
-  },
   "founded": "1918",
   "approximatePopulaton": 16823,
   "normalisedRanking": null,

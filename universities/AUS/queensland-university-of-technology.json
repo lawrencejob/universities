@@ -3,10 +3,6 @@
   "name": "Queensland University of Technology",
   "shortName": "QUT",
   "web": "https://qut.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Queensland_University_of_Technology.png"
-  },
   "founded": "1989",
   "approximatePopulaton": 37431,
   "normalisedRanking": null,

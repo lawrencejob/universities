@@ -3,10 +3,6 @@
   "name": "State University of New York, Albany",
   "shortName": "SUNY Albany",
   "web": "https://albany.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_State_University_of_New_York,_Albany.png"
-  },
   "founded": "1844",
   "approximatePopulaton": 15814,
   "normalisedRanking": null,

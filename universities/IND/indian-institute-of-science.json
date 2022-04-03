@@ -3,10 +3,6 @@
   "name": "Indian Institute of Science",
   "shortName": "IISc",
   "web": "https://iisc.ac.in",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Indian_Institute_of_Science.png"
-  },
   "founded": "1909",
   "approximatePopulaton": 4038,
   "normalisedRanking": null,

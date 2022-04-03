@@ -3,10 +3,6 @@
   "name": "Pontificia University Catolica de Chile",
   "shortName": "PUC",
   "web": "https://uc.cl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Pontificia_University_Catolica_de_Chile_.png"
-  },
   "founded": "1888",
   "approximatePopulaton": 29071,
   "normalisedRanking": null,

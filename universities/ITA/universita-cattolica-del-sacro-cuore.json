@@ -3,10 +3,6 @@
   "name": "Universita Cattolica del Sacro Cuore",
   "shortName": "UCSC",
   "web": "https://unicatt.it",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universita_Cattolica_del_Sacro_Cuore.jpg"
-  },
   "founded": "1921",
   "approximatePopulaton": 28725,
   "normalisedRanking": null,

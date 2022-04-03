@@ -3,10 +3,6 @@
   "name": "Northwestern University",
   "shortName": "NU",
   "web": "https://northwestern.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Northwestern_University.png"
-  },
   "founded": "1851",
   "approximatePopulaton": 17951,
   "normalisedRanking": null,

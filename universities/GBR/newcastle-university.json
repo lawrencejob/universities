@@ -3,10 +3,6 @@
   "name": "Newcastle University",
   "shortName": "NU",
   "web": "https://ncl.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Newcastle_University.png"
-  },
   "founded": "1963",
   "approximatePopulaton": 25235,
   "normalisedRanking": null,

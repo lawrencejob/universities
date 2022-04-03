@@ -3,10 +3,6 @@
   "name": "Jeonbuk National University",
   "shortName": "JBNU",
   "web": "https://jbnu.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Jeonbuk National University.png"
-  },
   "founded": "1947",
   "approximatePopulaton": 21839,
   "normalisedRanking": null,

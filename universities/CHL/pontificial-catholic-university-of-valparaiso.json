@@ -3,10 +3,6 @@
   "name": "Pontificial Catholic University of Valparaiso",
   "shortName": "PUCV",
   "web": "https://pucv.cl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Pontificial_Catholic_University_of_Valparaiso.jpg"
-  },
   "founded": "1928",
   "approximatePopulaton": 15935,
   "normalisedRanking": null,

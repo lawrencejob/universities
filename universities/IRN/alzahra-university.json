@@ -3,10 +3,6 @@
   "name": "Alzahra University",
   "shortName": "AzU",
   "web": "https://alzahra.ac.ir",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Alzahra_University.jpg"
-  },
   "founded": "1964",
   "approximatePopulaton": 9616,
   "normalisedRanking": null,

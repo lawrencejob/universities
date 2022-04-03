@@ -3,10 +3,6 @@
   "name": "Lomonosov Moscow State University",
   "shortName": "Lomonosov MSU",
   "web": "https://msu.ru/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Lomonosov_Moscow_State_University.png"
-  },
   "founded": "1755",
   "approximatePopulaton": 29235,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Kuwait University",
   "shortName": "KU",
   "web": "https://kuniv.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kuwait_University.png"
-  },
   "founded": "1966",
   "approximatePopulaton": 36853,
   "normalisedRanking": null,

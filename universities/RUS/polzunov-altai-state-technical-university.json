@@ -3,10 +3,6 @@
   "name": "Polzunov Altai State Technical University",
   "shortName": "PASTU",
   "web": "https://altstu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Polzunov Altai State Technical University.jpg"
-  },
   "founded": "1942",
   "approximatePopulaton": 7757,
   "normalisedRanking": null,

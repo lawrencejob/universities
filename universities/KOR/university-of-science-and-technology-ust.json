@@ -3,10 +3,6 @@
   "name": "University of Science and Technology (UST)",
   "shortName": "UST",
   "web": "https://ust.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University of Science and Technology (UST).jpg"
-  },
   "founded": "2003",
   "approximatePopulaton": 1298,
   "normalisedRanking": null,

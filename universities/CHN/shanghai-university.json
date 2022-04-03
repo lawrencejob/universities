@@ -3,10 +3,6 @@
   "name": "Shanghai University",
   "shortName": "SHU / Shangda",
   "web": "https://shu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Shanghai_University.png"
-  },
   "founded": "1994",
   "approximatePopulaton": 37395,
   "normalisedRanking": null,

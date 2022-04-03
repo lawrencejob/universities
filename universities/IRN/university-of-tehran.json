@@ -3,10 +3,6 @@
   "name": "University of Tehran",
   "shortName": "UT",
   "web": "https://ut.ac.ir/",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Tehran.jpg"
-  },
   "founded": "1934",
   "approximatePopulaton": 44960,
   "normalisedRanking": null,

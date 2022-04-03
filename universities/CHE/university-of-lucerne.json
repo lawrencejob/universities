@@ -3,10 +3,6 @@
   "name": "University of Lucerne",
   "shortName": "UNILU",
   "web": "https://unilu.ch",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Lucerne.png"
-  },
   "founded": "2000",
   "approximatePopulaton": 2780,
   "normalisedRanking": null,

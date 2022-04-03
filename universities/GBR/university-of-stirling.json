@@ -3,10 +3,6 @@
   "name": "University of Stirling",
   "shortName": "N/A",
   "web": "https://stir.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Stirling.png"
-  },
   "founded": "1967",
   "approximatePopulaton": 9620,
   "normalisedRanking": null,

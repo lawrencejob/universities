@@ -3,10 +3,6 @@
   "name": "Yokohama National University",
   "shortName": "Yokokoku",
   "web": "https://ynu.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Yokohama_National_University.png"
-  },
   "founded": "1876",
   "approximatePopulaton": 10120,
   "normalisedRanking": null,

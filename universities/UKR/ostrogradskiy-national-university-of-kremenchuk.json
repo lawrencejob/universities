@@ -3,10 +3,6 @@
   "name": "Ostrogradskiy National University of Kremenchuk",
   "shortName": "ONUK",
   "web": "https://kdu.edu.ua",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ostrogradskiy_National_University_of_Kremenchuk.png"
-  },
   "founded": "1960",
   "approximatePopulaton": 4422,
   "normalisedRanking": null,

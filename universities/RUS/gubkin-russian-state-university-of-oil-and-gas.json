@@ -3,10 +3,6 @@
   "name": "Gubkin Russian State University of Oil and Gas",
   "shortName": "GUBKIN",
   "web": "https://gubkin.ru/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Gubkin_Russian_State_University_of_Oil_and_Gas.jpg"
-  },
   "founded": "1930",
   "approximatePopulaton": 9553,
   "normalisedRanking": null,

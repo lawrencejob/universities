@@ -3,10 +3,6 @@
   "name": "Lappeenranta University of Technology",
   "shortName": "LUT",
   "web": "https://lut.fi",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Lappeenranta_University_of_Technology.png"
-  },
   "founded": "1969",
   "approximatePopulaton": 4099,
   "normalisedRanking": null,

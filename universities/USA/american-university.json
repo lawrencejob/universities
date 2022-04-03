@@ -3,10 +3,6 @@
   "name": "American University",
   "shortName": "AU / American",
   "web": "https://american.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_American_University.png"
-  },
   "founded": "1893",
   "approximatePopulaton": 11442,
   "normalisedRanking": null,

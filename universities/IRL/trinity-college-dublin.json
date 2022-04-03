@@ -3,10 +3,6 @@
   "name": "Trinity College Dublin",
   "shortName": "TCD",
   "web": "https://tcd.ie",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Trinity_College_Dublin.png"
-  },
   "founded": "1592",
   "approximatePopulaton": 17154,
   "normalisedRanking": null,

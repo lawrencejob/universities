@@ -3,10 +3,6 @@
   "name": "Arizona State University",
   "shortName": "ASU / Arizona State",
   "web": "https://asu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Arizona_State_University.png"
-  },
   "founded": "1885",
   "approximatePopulaton": 45827,
   "normalisedRanking": null,

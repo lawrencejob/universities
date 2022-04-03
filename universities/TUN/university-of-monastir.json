@@ -3,10 +3,6 @@
   "name": "University of Monastir",
   "shortName": "UM",
   "web": "https://um.rnu.tn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Monastir.png"
-  },
   "founded": "2004",
   "approximatePopulaton": 18876,
   "normalisedRanking": null,

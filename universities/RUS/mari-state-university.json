@@ -3,10 +3,6 @@
   "name": "Mari State University",
   "shortName": "MSU",
   "web": "https://marsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Mari State University.jpg"
-  },
   "founded": "1972",
   "approximatePopulaton": 8262,
   "normalisedRanking": null,

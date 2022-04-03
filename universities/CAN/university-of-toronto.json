@@ -3,10 +3,6 @@
   "name": "University of Toronto",
   "shortName": "Utoronto",
   "web": "https://utoronto.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Toronto.png"
-  },
   "founded": "1827",
   "approximatePopulaton": 74502,
   "normalisedRanking": null,

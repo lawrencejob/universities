@@ -3,10 +3,6 @@
   "name": "Heriot-Watt University",
   "shortName": "Heriot-Watt",
   "web": "https://hw.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Heriot-Watt_University.png"
-  },
   "founded": "1966",
   "approximatePopulaton": 9615,
   "normalisedRanking": null,

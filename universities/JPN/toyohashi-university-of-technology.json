@@ -3,10 +3,6 @@
   "name": "Toyohashi University of Technology",
   "shortName": "Toyohashi Tech, TUT",
   "web": "https://tut.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Toyohashi_University_of_Technology.png"
-  },
   "founded": "1976",
   "approximatePopulaton": 2059,
   "normalisedRanking": null,

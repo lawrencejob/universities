@@ -3,10 +3,6 @@
   "name": "University de Lorraine",
   "shortName": "UL",
   "web": "https://inpl-nancy.fr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University de Lorraine.png"
-  },
   "founded": "2012",
   "approximatePopulaton": 59690,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Sevastopol State University",
   "shortName": "Sevgu",
   "web": "https://sevsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Sevastopol State University.jpg"
-  },
   "founded": "2014",
   "approximatePopulaton": 9663,
   "normalisedRanking": null,

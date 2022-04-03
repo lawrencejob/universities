@@ -3,10 +3,6 @@
   "name": "Beijing University of Technology",
   "shortName": "Bei Gong Da",
   "web": "https://bjut.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Beijing_University_of_Technology.jpg"
-  },
   "founded": "1960",
   "approximatePopulaton": 21899,
   "normalisedRanking": null,

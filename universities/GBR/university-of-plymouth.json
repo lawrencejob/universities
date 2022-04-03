@@ -3,10 +3,6 @@
   "name": "University of Plymouth",
   "shortName": "N/A",
   "web": "https://plymouth.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Plymouth.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 18055,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Northeastern University",
   "shortName": "NU",
   "web": "https://northeastern.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Northeastern_University.png"
-  },
   "founded": "1898",
   "approximatePopulaton": 20711,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Brown University",
   "shortName": "Brown",
   "web": "https://brown.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Brown_University.png"
-  },
   "founded": "1764",
   "approximatePopulaton": 9695,
   "normalisedRanking": null,

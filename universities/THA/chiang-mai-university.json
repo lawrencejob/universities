@@ -3,10 +3,6 @@
   "name": "Chiang Mai University",
   "shortName": "CMU",
   "web": "https://cmu.ac.th",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chiang_Mai_University.png"
-  },
   "founded": "1964",
   "approximatePopulaton": 36296,
   "normalisedRanking": null,

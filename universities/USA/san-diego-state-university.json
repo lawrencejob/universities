@@ -3,10 +3,6 @@
   "name": "San Diego State University",
   "shortName": "SDSU / State",
   "web": "https://sdsu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_San_Diego_State_University.png"
-  },
   "founded": "1897",
   "approximatePopulaton": 31109,
   "normalisedRanking": null,

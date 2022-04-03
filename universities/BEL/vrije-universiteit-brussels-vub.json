@@ -3,10 +3,6 @@
   "name": "Vrije Universiteit Brussels (VUB)",
   "shortName": "VUB",
   "web": "https://vub.ac.be",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_VUB.jpg"
-  },
   "founded": "1969",
   "approximatePopulaton": 11371,
   "normalisedRanking": null,

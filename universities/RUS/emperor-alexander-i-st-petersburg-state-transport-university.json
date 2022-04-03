@@ -3,10 +3,6 @@
   "name": "Emperor Alexander I St.Petersburg State Transport University",
   "shortName": "PGUPS",
   "web": "https://pgups.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Staint Petersburg State Transport University.jpg"
-  },
   "founded": "1809",
   "approximatePopulaton": 9445,
   "normalisedRanking": null,

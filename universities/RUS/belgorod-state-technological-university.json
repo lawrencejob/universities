@@ -3,10 +3,6 @@
   "name": "Belgorod State Technological University",
   "shortName": "BSTU",
   "web": "https://en.bstu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Belgorod_State_Technological_University.jpg"
-  },
   "founded": "1954",
   "approximatePopulaton": 15647,
   "normalisedRanking": null,

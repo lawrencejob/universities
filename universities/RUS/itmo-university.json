@@ -3,10 +3,6 @@
   "name": "ITMO University",
   "shortName": "ITMO",
   "web": "https://en.ifmo.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_ITMO_University.jpg"
-  },
   "founded": "1900",
   "approximatePopulaton": 10094,
   "normalisedRanking": null,

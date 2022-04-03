@@ -3,10 +3,6 @@
   "name": "University of Vigo",
   "shortName": "UVIGO",
   "web": "https://uvigo.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Vigo.png"
-  },
   "founded": "1990",
   "approximatePopulaton": 18868,
   "normalisedRanking": null,

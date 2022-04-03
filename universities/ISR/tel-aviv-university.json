@@ -3,10 +3,6 @@
   "name": "Tel Aviv University",
   "shortName": "TAU",
   "web": "https://tau.ac.il",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tel_Aviv_University.png"
-  },
   "founded": "1956",
   "approximatePopulaton": 22635,
   "normalisedRanking": null,

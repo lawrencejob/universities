@@ -3,10 +3,6 @@
   "name": "Samara University",
   "shortName": "SSAU",
   "web": "https://ssau.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Samara_University.jpg"
-  },
   "founded": "1942",
   "approximatePopulaton": 9806,
   "normalisedRanking": null,

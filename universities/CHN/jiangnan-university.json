@@ -3,10 +3,6 @@
   "name": "Jiangnan University",
   "shortName": "JU",
   "web": "https://jiangnan.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Jiangnan_University.jpg"
-  },
   "founded": "1902",
   "approximatePopulaton": 20191,
   "normalisedRanking": null,

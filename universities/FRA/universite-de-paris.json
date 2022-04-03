@@ -3,10 +3,6 @@
   "name": "Universite de Paris",
   "shortName": "DUP",
   "web": "https://u-paris.fr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite de Paris (University of Paris).png"
-  },
   "founded": "2019",
   "approximatePopulaton": 63219,
   "normalisedRanking": null,

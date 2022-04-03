@@ -3,10 +3,6 @@
   "name": "Ludwig Maximilian University of Munich",
   "shortName": "LMU",
   "web": "https://en.uni-muenchen.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ludwig_Maximilian_University_of_Munich.png"
-  },
   "founded": "1472",
   "approximatePopulaton": 34252,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Tatung University",
   "shortName": "TTU",
   "web": "https://en.ttu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tatung_University.jpg"
-  },
   "founded": "1956",
   "approximatePopulaton": 4497,
   "normalisedRanking": null,

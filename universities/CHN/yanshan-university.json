@@ -3,10 +3,6 @@
   "name": "Yanshan University",
   "shortName": "YSU",
   "web": "https://ysu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Yanshan_University.png"
-  },
   "founded": "1920",
   "approximatePopulaton": 35554,
   "normalisedRanking": null,

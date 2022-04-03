@@ -3,10 +3,6 @@
   "name": "Al-Karkh University of Science",
   "shortName": "AlKUS",
   "web": "https://kus.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Karkh_University_of_Science.jpg"
-  },
   "founded": "2014",
   "approximatePopulaton": 264,
   "normalisedRanking": null,

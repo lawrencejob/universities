@@ -3,10 +3,6 @@
   "name": "Beijing Normal University",
   "shortName": "BJNU",
   "web": "https://bnu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Beijing Normal University.jpg"
-  },
   "founded": "1902",
   "approximatePopulaton": 23365,
   "normalisedRanking": null,

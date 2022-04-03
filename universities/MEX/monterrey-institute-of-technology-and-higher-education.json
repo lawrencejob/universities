@@ -3,10 +3,6 @@
   "name": "Monterrey Institute of Technology and Higher Education",
   "shortName": "ITESM",
   "web": "https://itesm.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Monterrey_Institute_of_Technology_and_Higher_Education.png"
-  },
   "founded": "1943",
   "approximatePopulaton": 14683,
   "normalisedRanking": null,

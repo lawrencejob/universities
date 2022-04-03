@@ -3,10 +3,6 @@
   "name": "Dijlah University College",
   "shortName": "DUC",
   "web": "https://duc.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Diljan_University.png"
-  },
   "founded": "2004",
   "approximatePopulaton": 6864,
   "normalisedRanking": null,

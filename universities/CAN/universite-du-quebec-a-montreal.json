@@ -3,10 +3,6 @@
   "name": "Universite du Quebec a Montreal",
   "shortName": "UQAM",
   "web": "https://uqam.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite_du_Quebec_a_Montreal.png"
-  },
   "founded": "1969",
   "approximatePopulaton": 32990,
   "normalisedRanking": null,

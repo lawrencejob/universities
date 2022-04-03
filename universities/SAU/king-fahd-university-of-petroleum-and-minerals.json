@@ -3,10 +3,6 @@
   "name": "King Fahd University of Petroleum and Minerals",
   "shortName": "KFUPM",
   "web": "https://kfupm.edu.sa",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_King_Fahd_University_of_Petroleum_and_Minerals.png"
-  },
   "founded": "1963",
   "approximatePopulaton": 6948,
   "normalisedRanking": null,

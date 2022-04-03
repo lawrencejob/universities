@@ -3,10 +3,6 @@
   "name": "Concordia University",
   "shortName": "Concordia",
   "web": "https://concordia.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Concordia_University.png"
-  },
   "founded": "1974",
   "approximatePopulaton": 34710,
   "normalisedRanking": null,

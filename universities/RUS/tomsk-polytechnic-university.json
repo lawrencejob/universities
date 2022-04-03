@@ -3,10 +3,6 @@
   "name": "Tomsk Polytechnic University",
   "shortName": "TPU",
   "web": "https://tpu.ru/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tomsk_Polytechnic_University.png"
-  },
   "founded": "1896",
   "approximatePopulaton": 9118,
   "normalisedRanking": null,

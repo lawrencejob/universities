@@ -3,10 +3,6 @@
   "name": "Al Muthanna University",
   "shortName": "AlMU",
   "web": "https://mu.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al Muthanna University.png"
-  },
   "founded": "2007",
   "approximatePopulaton": 11436,
   "normalisedRanking": null,

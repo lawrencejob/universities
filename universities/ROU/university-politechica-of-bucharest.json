@@ -3,10 +3,6 @@
   "name": "University Politechica of Bucharest",
   "shortName": "UPB",
   "web": "https://upb.ro",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_Politechica_of_Bucharest.png"
-  },
   "founded": "1818",
   "approximatePopulaton": 29526,
   "normalisedRanking": null,

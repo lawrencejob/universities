@@ -3,10 +3,6 @@
   "name": "Prince of Songkla University",
   "shortName": "PSU",
   "web": "https://psu.ac.th",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Prince_of_Songkla_University.png"
-  },
   "founded": "1967",
   "approximatePopulaton": 37788,
   "normalisedRanking": null,

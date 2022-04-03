@@ -3,10 +3,6 @@
   "name": "Tamkang University",
   "shortName": "TKU",
   "web": "https://tku.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tamkang_University.png"
-  },
   "founded": "1950",
   "approximatePopulaton": 25343,
   "normalisedRanking": null,

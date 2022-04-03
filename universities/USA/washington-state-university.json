@@ -3,10 +3,6 @@
   "name": "Washington State University",
   "shortName": "WSU",
   "web": "https://wsu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Washington_State_University.png"
-  },
   "founded": "1890",
   "approximatePopulaton": 28482,
   "normalisedRanking": null,

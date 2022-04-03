@@ -3,10 +3,6 @@
   "name": "Northern Arizona University",
   "shortName": "NAU",
   "web": "https://nau.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Northern_Arizona_University.jpg"
-  },
   "founded": "2016",
   "approximatePopulaton": 30222,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Hannover",
   "shortName": "LUH",
   "web": "https://uni-hannover.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Hannover.png"
-  },
   "founded": "1831",
   "approximatePopulaton": 28742,
   "normalisedRanking": null,

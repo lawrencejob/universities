@@ -3,10 +3,6 @@
   "name": "Savannah College of Art and Design",
   "shortName": "SCAD",
   "web": "https://scad.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Savannah_College_of_Art_and_Design_.jpg"
-  },
   "founded": "1978",
   "approximatePopulaton": 12147,
   "normalisedRanking": null,

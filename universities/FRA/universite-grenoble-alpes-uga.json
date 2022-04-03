@@ -3,10 +3,6 @@
   "name": "Universite Grenoble Alpes (UGA)",
   "shortName": "UGA",
   "web": "https://univ-grenoble-alpes.fr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite_Grenoble_Alpes_(UGA).jpg"
-  },
   "founded": "1339",
   "approximatePopulaton": 40486,
   "normalisedRanking": null,

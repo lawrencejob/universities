@@ -3,10 +3,6 @@
   "name": "University of Notre Dame",
   "shortName": "Notre Dame",
   "web": "https://nd.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Notre_Dame.png"
-  },
   "founded": "1842",
   "approximatePopulaton": 12149,
   "normalisedRanking": null,

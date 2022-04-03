@@ -3,10 +3,6 @@
   "name": "Ufa State Aviation Technical University",
   "shortName": "USATU",
   "web": "https://ugatu.su",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ufa_State_Aviation_Technical_University.jpg"
-  },
   "founded": "1932",
   "approximatePopulaton": 14111,
   "normalisedRanking": null,

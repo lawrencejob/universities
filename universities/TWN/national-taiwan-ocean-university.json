@@ -3,10 +3,6 @@
   "name": "National Taiwan Ocean University",
   "shortName": "NTOU",
   "web": "https://ntou.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Taiwan_Ocean_University.png"
-  },
   "founded": "1989",
   "approximatePopulaton": 8655,
   "normalisedRanking": null,

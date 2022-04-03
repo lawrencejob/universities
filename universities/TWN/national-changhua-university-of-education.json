@@ -3,10 +3,6 @@
   "name": "National Changhua University of Education",
   "shortName": "NCUE",
   "web": "https://ncue.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Changhua_University_of_Education.jpg"
-  },
   "founded": "1971",
   "approximatePopulaton": 8333,
   "normalisedRanking": null,

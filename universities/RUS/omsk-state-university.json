@@ -3,10 +3,6 @@
   "name": "Omsk State University",
   "shortName": "OMSU",
   "web": "https://omsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Omsk State University.jpeg"
-  },
   "founded": "1974",
   "approximatePopulaton": 7074,
   "normalisedRanking": null,

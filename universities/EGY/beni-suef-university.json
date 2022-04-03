@@ -3,10 +3,6 @@
   "name": "Beni-Suef University",
   "shortName": "BSU",
   "web": "https://bsu.edu.eg",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Beni-Suef_University.jpg"
-  },
   "founded": "2005",
   "approximatePopulaton": 71669,
   "normalisedRanking": null,

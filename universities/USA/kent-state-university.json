@@ -3,10 +3,6 @@
   "name": "Kent State University",
   "shortName": "Kent State/ KSU",
   "web": "https://kent.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kent_State_University.png"
-  },
   "founded": "1910",
   "approximatePopulaton": 23764,
   "normalisedRanking": null,

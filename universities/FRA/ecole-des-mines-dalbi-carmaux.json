@@ -3,10 +3,6 @@
   "name": "IMT Mines Albi-Carmaux",
   "shortName": "EdMA",
   "web": "https://mines-albi.fr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ecole des mines d_Albi-Carmaux.png"
-  },
   "founded": "1993",
   "approximatePopulaton": 976,
   "normalisedRanking": null,

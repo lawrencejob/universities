@@ -3,10 +3,6 @@
   "name": "Sorbonne University",
   "shortName": "UPMC / Paris 6",
   "web": "https://upmc.fr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Pierre_and_Marie_Curie_University.png"
-  },
   "founded": "1971",
   "approximatePopulaton": 43585,
   "normalisedRanking": null,

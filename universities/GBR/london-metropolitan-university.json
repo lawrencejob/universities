@@ -3,10 +3,6 @@
   "name": "London Metropolitan University",
   "shortName": "London Met",
   "web": "https://londonmet.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_London_Metropolitan_University.jpg"
-  },
   "founded": "2002",
   "approximatePopulaton": 9225,
   "normalisedRanking": null,

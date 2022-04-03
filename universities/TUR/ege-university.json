@@ -3,10 +3,6 @@
   "name": "Ege University",
   "shortName": "EU",
   "web": "https://ege.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ege_University.png"
-  },
   "founded": "1955",
   "approximatePopulaton": 42173,
   "normalisedRanking": null,

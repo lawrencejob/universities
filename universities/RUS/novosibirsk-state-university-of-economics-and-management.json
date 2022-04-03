@@ -3,10 +3,6 @@
   "name": "Novosibirsk State University of Economics and Management",
   "shortName": "NSUEM",
   "web": "https://nsuem.com",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Novosibirsk_State_University_of_Economics_and_Management.png"
-  },
   "founded": "1929",
   "approximatePopulaton": 9103,
   "normalisedRanking": null,

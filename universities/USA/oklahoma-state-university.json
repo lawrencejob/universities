@@ -3,10 +3,6 @@
   "name": "Oklahoma State University",
   "shortName": "OSU",
   "web": "https://go.okstate.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Oklahoma_State_University.png"
-  },
   "founded": "1890",
   "approximatePopulaton": 22047,
   "normalisedRanking": null,

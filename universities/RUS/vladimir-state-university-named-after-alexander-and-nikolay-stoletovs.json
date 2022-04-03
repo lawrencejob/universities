@@ -3,10 +3,6 @@
   "name": "Vladimir State University named after Alexander and Nikolay Stoletovs",
   "shortName": "VLSU",
   "web": "https://vlsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Vladimir State University.jpg"
-  },
   "founded": "1969",
   "approximatePopulaton": 18128,
   "normalisedRanking": null,

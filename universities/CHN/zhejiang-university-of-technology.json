@@ -3,10 +3,6 @@
   "name": "Zhejiang University of Technology",
   "shortName": "ZUT",
   "web": "https://zjut.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Zhejiang University of Technology.jpg"
-  },
   "founded": "1953",
   "approximatePopulaton": 30732,
   "normalisedRanking": null,

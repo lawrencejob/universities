@@ -3,10 +3,6 @@
   "name": "Moscow Institute of Physics and Technology",
   "shortName": "Phystech / MIPT",
   "web": "https://mipt.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Moscow_Institute_of_Physics_and_Technology.png"
-  },
   "founded": "1946",
   "approximatePopulaton": 5736,
   "normalisedRanking": null,

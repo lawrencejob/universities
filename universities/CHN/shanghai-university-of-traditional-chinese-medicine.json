@@ -3,10 +3,6 @@
   "name": "Shanghai University of Traditional Chinese Medicine",
   "shortName": "SHUTCM",
   "web": "https://shutcm.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Shanghai University of Traditional Chinese Medicine.jpg"
-  },
   "founded": "1956",
   "approximatePopulaton": 11757,
   "normalisedRanking": null,

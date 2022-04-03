@@ -3,10 +3,6 @@
   "name": "University of Aberdeen",
   "shortName": "UA",
   "web": "https://abdn.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Aberdeen.png"
-  },
   "founded": "1495",
   "approximatePopulaton": 12615,
   "normalisedRanking": null,

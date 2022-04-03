@@ -3,10 +3,6 @@
   "name": "University of the West of England",
   "shortName": "UWE Bristol",
   "web": "https://uwe.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_the_West_of_England.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 22415,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University College Cork",
   "shortName": "UCC",
   "web": "https://ucc.ie",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_College_Cork.png"
-  },
   "founded": "1845",
   "approximatePopulaton": 17727,
   "normalisedRanking": null,

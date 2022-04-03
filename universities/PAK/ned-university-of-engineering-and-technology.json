@@ -3,10 +3,6 @@
   "name": "NED University of Engineering and Technology",
   "shortName": "NEDUET",
   "web": "https://neduet.edu.pk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_NED_University_of_Engineering_and_Technology.png"
-  },
   "founded": "1921",
   "approximatePopulaton": 11907,
   "normalisedRanking": null,

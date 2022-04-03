@@ -3,10 +3,6 @@
   "name": "Rostov State University of Economics",
   "shortName": "RSUE",
   "web": "https://en.rsue.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Rostov_State_University_of_Economics.png"
-  },
   "founded": "1931",
   "approximatePopulaton": 19255,
   "normalisedRanking": null,

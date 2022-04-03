@@ -3,10 +3,6 @@
   "name": "Istanbul University",
   "shortName": "IU",
   "web": "https://istanbul.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Istanbul_University.png"
-  },
   "founded": "1933",
   "approximatePopulaton": 87146,
   "normalisedRanking": null,

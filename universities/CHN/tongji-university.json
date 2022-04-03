@@ -3,10 +3,6 @@
   "name": "Tongji University",
   "shortName": "Tongji ",
   "web": "https://tongji.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tongji_University.png"
-  },
   "founded": "1907",
   "approximatePopulaton": 33740,
   "normalisedRanking": null,

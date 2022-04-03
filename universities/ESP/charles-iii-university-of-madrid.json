@@ -3,10 +3,6 @@
   "name": "Charles III University of Madrid",
   "shortName": "UC3M",
   "web": "https://uc3m.es",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Charles_III_University_of_Madrid.png"
-  },
   "founded": "1989",
   "approximatePopulaton": 17652,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Stellenbosch University",
   "shortName": "SU",
   "web": "https://sun.ac.za",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Stellenbosch_University.png"
-  },
   "founded": "1866",
   "approximatePopulaton": 24525,
   "normalisedRanking": null,

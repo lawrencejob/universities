@@ -3,10 +3,6 @@
   "name": "Novosibirsk State Technical University",
   "shortName": "NSTU",
   "web": "https://nstu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Novosibirsk_State_Technical_University.jpg"
-  },
   "founded": "1950",
   "approximatePopulaton": 11589,
   "normalisedRanking": null,

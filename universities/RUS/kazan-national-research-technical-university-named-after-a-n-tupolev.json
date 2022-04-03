@@ -3,10 +3,6 @@
   "name": "Kazan National Research Technical University named after A.N. Tupolev",
   "shortName": "KNRTU-KAI",
   "web": "https://kai.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kazan_National_Research_Technical_University_named_after_A.jpg"
-  },
   "founded": "1932",
   "approximatePopulaton": 5892,
   "normalisedRanking": null,

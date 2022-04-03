@@ -3,10 +3,6 @@
   "name": "University of Quebec at Chicoutimi",
   "shortName": "UQAC",
   "web": "https://uqac.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Quebec_at_Chicoutimi.png"
-  },
   "founded": "1969",
   "approximatePopulaton": 5155,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Hong Kong Polytechnic University",
   "shortName": "PolyU",
   "web": "https://polyu.edu.hk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Hong_Kong_Polytechnic_University.png"
-  },
   "founded": "1994",
   "approximatePopulaton": 22778,
   "normalisedRanking": null,

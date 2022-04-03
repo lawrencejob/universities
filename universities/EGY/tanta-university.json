@@ -3,10 +3,6 @@
   "name": "Tanta University",
   "shortName": "TU",
   "web": "https://tanta.edu.eg",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tanta University.jpg"
-  },
   "founded": "1972",
   "approximatePopulaton": 115169,
   "normalisedRanking": null,

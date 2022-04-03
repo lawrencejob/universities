@@ -3,10 +3,6 @@
   "name": "University of Alabama Birmingham",
   "shortName": "UAB",
   "web": "https://uab.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Alabama_Birmingham.jpg"
-  },
   "founded": "1969",
   "approximatePopulaton": 44731,
   "normalisedRanking": null,

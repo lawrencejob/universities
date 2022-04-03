@@ -3,10 +3,6 @@
   "name": "Umea University",
   "shortName": "UMU",
   "web": "https://umu.se",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Umea_University.png"
-  },
   "founded": "1965",
   "approximatePopulaton": 17055,
   "normalisedRanking": null,

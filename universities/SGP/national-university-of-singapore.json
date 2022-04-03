@@ -3,10 +3,6 @@
   "name": "National University of Singapore",
   "shortName": "NUS",
   "web": "https://nus.edu.sg",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_University_of_Singapore.png"
-  },
   "founded": "1905",
   "approximatePopulaton": 30943,
   "normalisedRanking": null,

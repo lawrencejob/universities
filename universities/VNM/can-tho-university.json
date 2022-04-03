@@ -3,10 +3,6 @@
   "name": "Can Tho University",
   "shortName": "CTU / Tho",
   "web": "https://ctu.edu.vn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Can_Tho_University.png"
-  },
   "founded": "1966",
   "approximatePopulaton": 45104,
   "normalisedRanking": null,

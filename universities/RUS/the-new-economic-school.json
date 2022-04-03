@@ -3,10 +3,6 @@
   "name": "New Economic School (NES)",
   "shortName": "NES",
   "web": "https://nes.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_The_New_Economic_School.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 424,
   "normalisedRanking": null,

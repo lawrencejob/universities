@@ -3,10 +3,6 @@
   "name": "South Ural State University",
   "shortName": "SUSU",
   "web": "https://susu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_South_Ural_State_University.jpg"
-  },
   "founded": "1943",
   "approximatePopulaton": 22313,
   "normalisedRanking": null,

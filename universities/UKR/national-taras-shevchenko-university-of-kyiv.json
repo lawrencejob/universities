@@ -3,10 +3,6 @@
   "name": "National Taras Shevchenko University of Kyiv",
   "shortName": "KNU",
   "web": "https://univ.kiev.ua",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Taras_Shevchenko_University_of_Kyiv.png"
-  },
   "founded": "1834",
   "approximatePopulaton": 23687,
   "normalisedRanking": null,

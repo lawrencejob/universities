@@ -3,10 +3,6 @@
   "name": "Florida International University",
   "shortName": "FIU",
   "web": "https://fiu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Florida_International_University.png"
-  },
   "founded": "1965",
   "approximatePopulaton": 33974,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Sussex",
   "shortName": "US",
   "web": "https://sussex.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Sussex.png"
-  },
   "founded": "1961",
   "approximatePopulaton": 16375,
   "normalisedRanking": null,

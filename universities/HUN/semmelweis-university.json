@@ -3,10 +3,6 @@
   "name": "Semmelweis University",
   "shortName": "SE",
   "web": "https://sote.hu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Semmelweis_University.png"
-  },
   "founded": "1769",
   "approximatePopulaton": 10945,
   "normalisedRanking": null,

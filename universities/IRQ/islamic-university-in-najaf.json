@@ -3,10 +3,6 @@
   "name": "Islamic University in Najaf",
   "shortName": "IU",
   "web": "https://iunajaf.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Islamic_University_in_Najaf.jpg"
-  },
   "founded": "2003",
   "approximatePopulaton": 3547,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Tehran University of Medical Sciences",
   "shortName": "TUMS",
   "web": "https://tums.ac.ir ",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tehran_University_of_Medical_Sciences.png"
-  },
   "founded": "1934",
   "approximatePopulaton": 11748,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Swinburne University of Technology",
   "shortName": "SUT",
   "web": "https://swinburne.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Swinburne_University_of_Technology.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 15604,
   "normalisedRanking": null,

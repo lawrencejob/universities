@@ -3,10 +3,6 @@
   "name": "Tokyo Medical and Dental University",
   "shortName": "TMDU",
   "web": "https://tmd.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tokyo_Medical_and_Dental_University.png"
-  },
   "founded": "1928",
   "approximatePopulaton": 2999,
   "normalisedRanking": null,

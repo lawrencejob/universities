@@ -3,10 +3,6 @@
   "name": "National University of Ostroh Academy",
   "shortName": "NUOA",
   "web": "https://oa.edu.ua",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_University_of_Ostroh_Academy.png"
-  },
   "founded": "1576",
   "approximatePopulaton": 2973,
   "normalisedRanking": null,

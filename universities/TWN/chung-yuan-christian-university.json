@@ -3,10 +3,6 @@
   "name": "Chung Yuan Christian University",
   "shortName": "CYCU",
   "web": "https://cycu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chung_Yuan_Christian_University.png"
-  },
   "founded": "1955",
   "approximatePopulaton": 15978,
   "normalisedRanking": null,

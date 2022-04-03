@@ -3,10 +3,6 @@
   "name": "Universidade Federal do Ceara",
   "shortName": "UFC",
   "web": "https://ufc.br",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universidade_Federal_do_Ceara.jpg"
-  },
   "founded": "1954",
   "approximatePopulaton": 36345,
   "normalisedRanking": null,

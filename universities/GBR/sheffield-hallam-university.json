@@ -3,10 +3,6 @@
   "name": "Sheffield Hallam University",
   "shortName": "SHU",
   "web": "https://shu.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Sheffield_Hallam_University.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 26540,
   "normalisedRanking": null,

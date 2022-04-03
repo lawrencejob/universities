@@ -3,10 +3,6 @@
   "name": "Shahid Beheshti University",
   "shortName": "SBU",
   "web": "https://en.sbu.ac.ir",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Shahid_Beheshti_University.jpg"
-  },
   "founded": "1959",
   "approximatePopulaton": 18438,
   "normalisedRanking": null,

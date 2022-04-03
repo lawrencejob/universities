@@ -3,10 +3,6 @@
   "name": "University of Dundee",
   "shortName": "Dund.",
   "web": "https://dundee.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Dundee.png"
-  },
   "founded": "1967",
   "approximatePopulaton": 12060,
   "normalisedRanking": null,

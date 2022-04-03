@@ -3,10 +3,6 @@
   "name": "Tokai University",
   "shortName": "UT",
   "web": "https://u-tokai.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tokai University.png"
-  },
   "founded": "1942",
   "approximatePopulaton": 29644,
   "normalisedRanking": null,

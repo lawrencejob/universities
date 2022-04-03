@@ -3,10 +3,6 @@
   "name": "University of Malaysia Perlis",
   "shortName": "UniMAP",
   "web": "https://unimap.edu.my",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University of Malaysia Perlis.png"
-  },
   "founded": "2001",
   "approximatePopulaton": 11212,
   "normalisedRanking": null,

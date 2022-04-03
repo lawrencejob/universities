@@ -3,10 +3,6 @@
   "name": "Amity University",
   "shortName": "AmityUni",
   "web": "https://amity.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Amity_University.png"
-  },
   "founded": "2003",
   "approximatePopulaton": 31103,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Pacific National University",
   "shortName": "PNU",
   "web": "https://pnu.edu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Pacific_National_University.png"
-  },
   "founded": "1958",
   "approximatePopulaton": 13759,
   "normalisedRanking": null,

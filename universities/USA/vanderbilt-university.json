@@ -3,10 +3,6 @@
   "name": "Vanderbilt University",
   "shortName": "Vandy",
   "web": "https://vanderbilt.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Vanderbilt_University.png"
-  },
   "founded": "1873",
   "approximatePopulaton": 12139,
   "normalisedRanking": null,

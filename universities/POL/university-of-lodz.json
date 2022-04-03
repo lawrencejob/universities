@@ -3,10 +3,6 @@
   "name": "University of Lodz",
   "shortName": "UL",
   "web": "https://uni.lodz.pl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Lodz.png"
-  },
   "founded": "1945",
   "approximatePopulaton": 24758,
   "normalisedRanking": null,

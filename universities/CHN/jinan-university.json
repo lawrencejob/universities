@@ -3,10 +3,6 @@
   "name": "Jinan University",
   "shortName": "JNU",
   "web": "https://english.jnu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Jinan_University.jpg"
-  },
   "founded": "1906",
   "approximatePopulaton": 35124,
   "normalisedRanking": null,

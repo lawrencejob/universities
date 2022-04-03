@@ -3,10 +3,6 @@
   "name": "Texas Christian University",
   "shortName": "TCU",
   "web": "https://tcu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Texas_Christian_University.jpg"
-  },
   "founded": "1873",
   "approximatePopulaton": 10247,
   "normalisedRanking": null,

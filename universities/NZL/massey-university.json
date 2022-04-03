@@ -3,10 +3,6 @@
   "name": "Massey University",
   "shortName": "MU",
   "web": "https://massey.ac.nz",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Massey_University.png"
-  },
   "founded": "1927",
   "approximatePopulaton": 18696,
   "normalisedRanking": null,

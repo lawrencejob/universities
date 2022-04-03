@@ -3,10 +3,6 @@
   "name": "Nanyang Technological University",
   "shortName": "NTU",
   "web": "https://ntu.edu.sg",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Nanyang_Technological_University.png"
-  },
   "founded": "1991",
   "approximatePopulaton": 23902,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Aalborg University",
   "shortName": "AAU",
   "web": "https://en.aau.dk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Aalborg_University.png"
-  },
   "founded": "1974",
   "approximatePopulaton": 16227,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Belarusian State University",
   "shortName": "BSU",
   "web": "https://bsu.by/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Belarusian_State_University.png"
-  },
   "founded": "1921",
   "approximatePopulaton": 24451,
   "normalisedRanking": null,

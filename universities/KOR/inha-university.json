@@ -3,10 +3,6 @@
   "name": "Inha University",
   "shortName": "IIT",
   "web": "https://inha.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Inha_University.png"
-  },
   "founded": "1954",
   "approximatePopulaton": 19467,
   "normalisedRanking": null,

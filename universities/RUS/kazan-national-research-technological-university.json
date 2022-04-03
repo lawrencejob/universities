@@ -3,10 +3,6 @@
   "name": "Kazan National Research Technological University",
   "shortName": "KNRTU",
   "web": "https://knrtu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kazan_National_Research_Technological_University.jpg"
-  },
   "founded": "1890",
   "approximatePopulaton": 14266,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Beihang University",
   "shortName": "BUAA",
   "web": "https://buaa.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Beihang_University.jpg"
-  },
   "founded": "1952",
   "approximatePopulaton": 30172,
   "normalisedRanking": null,

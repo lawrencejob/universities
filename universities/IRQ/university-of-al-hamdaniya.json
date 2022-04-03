@@ -3,10 +3,6 @@
   "name": "University of Al-Hamdaniya",
   "shortName": "UAlH",
   "web": "https://uohamdaniya.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University of Al-Hamdaniya.jpg"
-  },
   "founded": "2014",
   "approximatePopulaton": 2524,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Sao Paulo",
   "shortName": "USP",
   "web": "https://usp.br",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Sao_Paulo.png"
-  },
   "founded": "1934",
   "approximatePopulaton": 82961,
   "normalisedRanking": null,

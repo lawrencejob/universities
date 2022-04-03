@@ -3,10 +3,6 @@
   "name": "Ninevah University",
   "shortName": "NU",
   "web": "https://uoninevah.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ninevah_University.jpg"
-  },
   "founded": "2014",
   "approximatePopulaton": 688,
   "normalisedRanking": null,

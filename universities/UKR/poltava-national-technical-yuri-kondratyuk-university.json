@@ -3,10 +3,6 @@
   "name": "Poltava National Technical Yuri Kondratyuk University",
   "shortName": "PNTU",
   "web": "https://pntu.edu.ua",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Poltava_National_Technical_Y_Kondratyuk_University.png"
-  },
   "founded": "1930",
   "approximatePopulaton": 4835,
   "normalisedRanking": null,

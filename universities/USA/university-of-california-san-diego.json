@@ -3,10 +3,6 @@
   "name": "University of California, San Diego",
   "shortName": "UC San Diego",
   "web": "https://ucsd.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_California,_San_Diego.png"
-  },
   "founded": "1960",
   "approximatePopulaton": 33579,
   "normalisedRanking": null,

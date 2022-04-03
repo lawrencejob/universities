@@ -3,10 +3,6 @@
   "name": "Creighton University",
   "shortName": "Creighton",
   "web": "https://creighton.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Creighton_University.png"
-  },
   "founded": "1878",
   "approximatePopulaton": 8430,
   "normalisedRanking": null,

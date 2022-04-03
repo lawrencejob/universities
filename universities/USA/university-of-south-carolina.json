@@ -3,10 +3,6 @@
   "name": "University of South Carolina",
   "shortName": "SC / South Carolina",
   "web": "https://sc.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_South_Carolina.png"
-  },
   "founded": "1801",
   "approximatePopulaton": 31547,
   "normalisedRanking": null,

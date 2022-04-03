@@ -3,10 +3,6 @@
   "name": "Indiana University",
   "shortName": "IU",
   "web": "https://indiana.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Indiana_University.png"
-  },
   "founded": "1820",
   "approximatePopulaton": 67054,
   "normalisedRanking": null,

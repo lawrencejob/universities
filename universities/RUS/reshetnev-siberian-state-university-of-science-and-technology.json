@@ -3,10 +3,6 @@
   "name": "Reshetnev Siberian State University of Science and Technology",
   "shortName": "Reshetnev University",
   "web": "https://sibsau.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Siberian_State_Aerospace_University.jpg"
-  },
   "founded": "1960",
   "approximatePopulaton": 12727,
   "normalisedRanking": null,

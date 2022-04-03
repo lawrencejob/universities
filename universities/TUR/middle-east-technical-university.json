@@ -3,10 +3,6 @@
   "name": "Middle East Technical University",
   "shortName": "METU",
   "web": "https://metu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Middle_East_Technical_University.png"
-  },
   "founded": "1956",
   "approximatePopulaton": 23330,
   "normalisedRanking": null,

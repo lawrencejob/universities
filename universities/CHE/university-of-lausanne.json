@@ -3,10 +3,6 @@
   "name": "University of Lausanne",
   "shortName": "UNIL",
   "web": "https://unil.ch",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Lausanne.png"
-  },
   "founded": "1537",
   "approximatePopulaton": 12685,
   "normalisedRanking": null,

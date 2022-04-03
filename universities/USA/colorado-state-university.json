@@ -3,10 +3,6 @@
   "name": "Colorado State University",
   "shortName": "CSU",
   "web": "https://colostate.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Colorado_State_University.png"
-  },
   "founded": "1870",
   "approximatePopulaton": 26178,
   "normalisedRanking": null,

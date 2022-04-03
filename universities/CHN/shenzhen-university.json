@@ -3,10 +3,6 @@
   "name": "Shenzhen University",
   "shortName": "SZU",
   "web": "https://szu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Shenzhen_University.png"
-  },
   "founded": "1983",
   "approximatePopulaton": 35396,
   "normalisedRanking": null,

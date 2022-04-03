@@ -3,10 +3,6 @@
   "name": "Eotvos Lorand University",
   "shortName": "ELTE",
   "web": "https://elte.hu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Eotvos_Lorand_University.png"
-  },
   "founded": "1635",
   "approximatePopulaton": 27199,
   "normalisedRanking": null,

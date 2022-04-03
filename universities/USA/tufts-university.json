@@ -3,10 +3,6 @@
   "name": "Tufts University",
   "shortName": "Tufts",
   "web": "https://tufts.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tufts_University.png"
-  },
   "founded": "1852",
   "approximatePopulaton": 11024,
   "normalisedRanking": null,

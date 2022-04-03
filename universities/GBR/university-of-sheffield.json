@@ -3,10 +3,6 @@
   "name": "University of Sheffield",
   "shortName": "N/A",
   "web": "https://sheffield.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Sheffield.png"
-  },
   "founded": "1905",
   "approximatePopulaton": 27065,
   "normalisedRanking": null,

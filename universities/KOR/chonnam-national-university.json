@@ -3,10 +3,6 @@
   "name": "Chonnam National University",
   "shortName": "CNU",
   "web": "https://global.jnu.ac.kr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chonnam_National_University.png"
-  },
   "founded": "1952",
   "approximatePopulaton": 22835,
   "normalisedRanking": null,

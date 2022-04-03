@@ -3,10 +3,6 @@
   "name": "Charles University in Prague",
   "shortName": "CUP",
   "web": "https://cuni.cz",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Charles_University_in_Prague.png"
-  },
   "founded": "1348",
   "approximatePopulaton": 47406,
   "normalisedRanking": null,

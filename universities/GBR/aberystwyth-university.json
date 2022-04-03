@@ -3,10 +3,6 @@
   "name": "Aberystwyth University",
   "shortName": "AU",
   "web": "https://aber.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Aberystwyth_University.png"
-  },
   "founded": "1872",
   "approximatePopulaton": 6800,
   "normalisedRanking": null,

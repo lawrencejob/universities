@@ -3,10 +3,6 @@
   "name": "George Mason University",
   "shortName": "GMU / Mason",
   "web": "https://gmu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_George_Mason_University.png"
-  },
   "founded": "1957",
   "approximatePopulaton": 30500,
   "normalisedRanking": null,

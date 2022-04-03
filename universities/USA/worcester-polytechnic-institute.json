@@ -3,10 +3,6 @@
   "name": "Worcester Polytechnic Institute",
   "shortName": "WPI",
   "web": "https://wpi.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Worcester_Polytechnic_Institute.png"
-  },
   "founded": "1865",
   "approximatePopulaton": 5761,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Kobe University",
   "shortName": "KoU",
   "web": "https://kobe-u.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kobe_University.png"
-  },
   "founded": "1949",
   "approximatePopulaton": 15676,
   "normalisedRanking": null,

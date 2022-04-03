@@ -3,10 +3,6 @@
   "name": "National Chiao Tung University",
   "shortName": "NCTU",
   "web": "https://nctu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Chiao_Tung_University.png"
-  },
   "founded": "1958",
   "approximatePopulaton": 12090,
   "normalisedRanking": null,

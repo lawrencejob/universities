@@ -3,10 +3,6 @@
   "name": "St George`s University of London",
   "shortName": "St George's",
   "web": "https://sgul.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_St_Georges_University_of_London.png"
-  },
   "founded": "1733",
   "approximatePopulaton": 3475,
   "normalisedRanking": null,

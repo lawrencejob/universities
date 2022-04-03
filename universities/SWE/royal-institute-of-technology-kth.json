@@ -3,10 +3,6 @@
   "name": "Royal Institute of Technology (KTH)",
   "shortName": "KTH",
   "web": "https://kth.se/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Royal_Institute_of_Technology_(KTH).png"
-  },
   "founded": "1827",
   "approximatePopulaton": 13482,
   "normalisedRanking": null,

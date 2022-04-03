@@ -3,10 +3,6 @@
   "name": "University of Florida",
   "shortName": "Florida / UF",
   "web": "https://ufl.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Florida.png"
-  },
   "founded": "1853",
   "approximatePopulaton": 46632,
   "normalisedRanking": null,

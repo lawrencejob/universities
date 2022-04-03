@@ -3,10 +3,6 @@
   "name": "University of Antwerp",
   "shortName": "UA",
   "web": "https://uantwerp.be",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Antwerp.png"
-  },
   "founded": "1852",
   "approximatePopulaton": 15272,
   "normalisedRanking": null,

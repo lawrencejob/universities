@@ -3,10 +3,6 @@
   "name": "University of Freiburg",
   "shortName": "Uni Freiburg",
   "web": "https://uni-freiburg.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Freiburg.png"
-  },
   "founded": "1457",
   "approximatePopulaton": 14878,
   "normalisedRanking": null,

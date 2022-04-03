@@ -3,10 +3,6 @@
   "name": "Boston University",
   "shortName": "BU / Boston U",
   "web": "https://bu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Boston_University.png"
-  },
   "founded": "1839",
   "approximatePopulaton": 26510,
   "normalisedRanking": null,

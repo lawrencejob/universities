@@ -3,10 +3,6 @@
   "name": "National Tsing Hua University",
   "shortName": "NTHU",
   "web": "https://nthu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Tsing_Hua_University.png"
-  },
   "founded": "1956",
   "approximatePopulaton": 14758,
   "normalisedRanking": null,

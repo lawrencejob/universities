@@ -3,10 +3,6 @@
   "name": "Tyumen State University",
   "shortName": "UT",
   "web": "https://utmn.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tyumen_State_University.jpg"
-  },
   "founded": "1930",
   "approximatePopulaton": 10885,
   "normalisedRanking": null,

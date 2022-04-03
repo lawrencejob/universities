@@ -3,10 +3,6 @@
   "name": "Case Western Reserve University",
   "shortName": "Case, / CWRU",
   "web": "https://case.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Case_Western_Reserve_University.png"
-  },
   "founded": "1826",
   "approximatePopulaton": 10774,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Technical University of Munich",
   "shortName": "TUM",
   "web": "https://tum.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Technical_University_of_Munich.png"
-  },
   "founded": "1868",
   "approximatePopulaton": 32377,
   "normalisedRanking": null,

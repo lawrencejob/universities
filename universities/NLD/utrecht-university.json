@@ -3,10 +3,6 @@
   "name": "Utrecht University",
   "shortName": "Utrecht",
   "web": "https://uu.nl",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Utrecht_University.png"
-  },
   "founded": "1636",
   "approximatePopulaton": 31833,
   "normalisedRanking": null,

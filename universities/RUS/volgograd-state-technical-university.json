@@ -3,10 +3,6 @@
   "name": "Volgograd State Technical University",
   "shortName": "VSTU",
   "web": "https://vstu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Volgograd_State_Technical_University.png"
-  },
   "founded": "1930",
   "approximatePopulaton": 14162,
   "normalisedRanking": null,

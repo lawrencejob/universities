@@ -3,10 +3,6 @@
   "name": "Saint-Petersburg State Electotechnical University ``LETI``",
   "shortName": "LETI",
   "web": "https://eltech.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Saint-Petersburg_State_Electotechnical_University_``LETI``.jpg"
-  },
   "founded": "1886",
   "approximatePopulaton": 8227,
   "normalisedRanking": null,

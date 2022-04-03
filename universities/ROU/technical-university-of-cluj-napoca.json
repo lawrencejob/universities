@@ -3,10 +3,6 @@
   "name": "Technical University of Cluj-Napoca",
   "shortName": "UTCN",
   "web": "https://admitereonline.utcluj.ro",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Technical University of Cluj-Napoca.png"
-  },
   "founded": "2011",
   "approximatePopulaton": 19136,
   "normalisedRanking": null,

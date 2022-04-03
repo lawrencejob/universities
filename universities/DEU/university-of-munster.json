@@ -3,10 +3,6 @@
   "name": "University of Munster",
   "shortName": "WWU",
   "web": "https://uni-muenster.de/en",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Munster.png"
-  },
   "founded": "1780",
   "approximatePopulaton": 44580,
   "normalisedRanking": null,

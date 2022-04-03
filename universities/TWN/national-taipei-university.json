@@ -3,10 +3,6 @@
   "name": "National Taipei University",
   "shortName": "NTPU",
   "web": "https://ntpu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Taipei_University.jpg"
-  },
   "founded": "1949",
   "approximatePopulaton": 8636,
   "normalisedRanking": null,

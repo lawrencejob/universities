@@ -3,10 +3,6 @@
   "name": "Keio University",
   "shortName": "KeU",
   "web": "https://keio.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Keio_University.png"
-  },
   "founded": "1858",
   "approximatePopulaton": 34498,
   "normalisedRanking": null,

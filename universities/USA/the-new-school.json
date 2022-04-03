@@ -3,10 +3,6 @@
   "name": "The New School",
   "shortName": "NS",
   "web": "https://newschool.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_The_New_School.jpg"
-  },
   "founded": "1919",
   "approximatePopulaton": 8823,
   "normalisedRanking": null,

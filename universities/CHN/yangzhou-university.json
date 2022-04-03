@@ -3,10 +3,6 @@
   "name": "Yangzhou University",
   "shortName": "YZU",
   "web": "https://yzu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Yangzhou_University.jpg"
-  },
   "founded": "1902",
   "approximatePopulaton": 33876,
   "normalisedRanking": null,

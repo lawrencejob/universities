@@ -3,10 +3,6 @@
   "name": "American University of Sharjah",
   "shortName": "AUS",
   "web": "https://aus.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_American_University_of_Sharjah.png"
-  },
   "founded": "1997",
   "approximatePopulaton": 4784,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Babes-Bolyai University",
   "shortName": "UBB",
   "web": "https://ubbcluj.ro",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Babes-Bolyai_University.png"
-  },
   "founded": "1959",
   "approximatePopulaton": 38974,
   "normalisedRanking": null,

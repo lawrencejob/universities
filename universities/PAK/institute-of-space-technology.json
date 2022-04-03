@@ -3,10 +3,6 @@
   "name": "Institute of Space Technology",
   "shortName": "IST",
   "web": "https://ist.edu.pk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Institute_of_Space_Technology.png"
-  },
   "founded": "2002",
   "approximatePopulaton": 1393,
   "normalisedRanking": null,

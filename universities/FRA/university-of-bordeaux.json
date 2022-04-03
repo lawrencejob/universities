@@ -3,10 +3,6 @@
   "name": "University of Bordeaux",
   "shortName": "UB",
   "web": "https://univ-bordeaux.fr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Bordeaux.jpg"
-  },
   "founded": "1441",
   "approximatePopulaton": 54812,
   "normalisedRanking": null,

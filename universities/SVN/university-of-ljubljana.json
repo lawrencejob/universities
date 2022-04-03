@@ -3,10 +3,6 @@
   "name": "University of Ljubljana",
   "shortName": "UL",
   "web": "https://uni-lj.si",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Ljubljana.png"
-  },
   "founded": "1919",
   "approximatePopulaton": 38762,
   "normalisedRanking": null,

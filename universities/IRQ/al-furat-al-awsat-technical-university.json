@@ -3,10 +3,6 @@
   "name": "Al-Furat Al-Awsat Technical  University",
   "shortName": "AFAATU",
   "web": "https://en.atu.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Furat_Al-Awsat_Technical_University.jpg"
-  },
   "founded": "1969",
   "approximatePopulaton": 17671,
   "normalisedRanking": null,

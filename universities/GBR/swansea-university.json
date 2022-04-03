@@ -3,10 +3,6 @@
   "name": "Swansea University",
   "shortName": "SwanseaU",
   "web": "https://swan.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Swansea_University.png"
-  },
   "founded": "1920",
   "approximatePopulaton": 17285,
   "normalisedRanking": null,

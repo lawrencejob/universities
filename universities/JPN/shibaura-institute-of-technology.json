@@ -3,10 +3,6 @@
   "name": "Shibaura Institute of Technology",
   "shortName": "SIT",
   "web": "https://shibaura-it.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Shibaura_Institute_of_Technology.jpg"
-  },
   "founded": "1927",
   "approximatePopulaton": 8864,
   "normalisedRanking": null,

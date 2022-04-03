@@ -3,10 +3,6 @@
   "name": "Allameh Tabataba`i University",
   "shortName": "ATU",
   "web": "https://atu.ac.ir",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Allameh_Tabatabai_University.jpg"
-  },
   "founded": "1957",
   "approximatePopulaton": 16456,
   "normalisedRanking": null,

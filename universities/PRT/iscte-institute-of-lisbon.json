@@ -3,10 +3,6 @@
   "name": "ISCTE – University Institute of Lisbon",
   "shortName": "ISCTE-IUL",
   "web": "https://iscte-iul.pt",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_Institute_of_Lisbon.png"
-  },
   "founded": "1972",
   "approximatePopulaton": 8868,
   "normalisedRanking": null,

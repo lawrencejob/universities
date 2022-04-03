@@ -3,10 +3,6 @@
   "name": "University of Warith Alanbiyaa",
   "shortName": "UOWA",
   "web": "https://uowa.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University of Warith Alanbiyaa.png"
-  },
   "founded": "2017",
   "approximatePopulaton": 987,
   "normalisedRanking": null,

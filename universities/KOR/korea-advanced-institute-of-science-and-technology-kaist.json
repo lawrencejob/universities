@@ -3,10 +3,6 @@
   "name": "Korea Advanced Institute of Science and Technology (KAIST)",
   "shortName": "KAIST",
   "web": "https://kaist.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Korea_Advanced_Institute_of_Science_and_Technology_(KAIST).png"
-  },
   "founded": "1971",
   "approximatePopulaton": 9514,
   "normalisedRanking": null,

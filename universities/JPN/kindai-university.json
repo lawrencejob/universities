@@ -3,10 +3,6 @@
   "name": "Kindai University",
   "shortName": "Kinki",
   "web": "https://kindai.ac.jp/english",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kindai_University.jpg"
-  },
   "founded": "1925",
   "approximatePopulaton": 33614,
   "normalisedRanking": null,

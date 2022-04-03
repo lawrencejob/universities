@@ -3,10 +3,6 @@
   "name": "Al-Manara College of Medical Sciences",
   "shortName": "AMCMS",
   "web": "https://uomanara.edu.iq/en/home/",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Manara_College_of_Medical_Sciences.png"
-  },
   "founded": "2017",
   "approximatePopulaton": 2388,
   "normalisedRanking": null,

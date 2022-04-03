@@ -3,10 +3,6 @@
   "name": "De Montfort University",
   "shortName": "DMU",
   "web": "https://dmu.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_De_Montfort_University.png"
-  },
   "founded": "1992",
   "approximatePopulaton": 21570,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Bielefeld University",
   "shortName": "Bielefeld U",
   "web": "https://uni-bielefeld.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Bielefeld_University.png"
-  },
   "founded": "1969",
   "approximatePopulaton": 25015,
   "normalisedRanking": null,

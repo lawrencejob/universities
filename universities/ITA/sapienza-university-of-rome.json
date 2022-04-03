@@ -3,10 +3,6 @@
   "name": "Sapienza University of Rome",
   "shortName": "La Sapienza",
   "web": "https://uniroma1.it",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Sapienza_University_of_Rome.png"
-  },
   "founded": "1303",
   "approximatePopulaton": 77548,
   "normalisedRanking": null,

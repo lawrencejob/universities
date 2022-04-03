@@ -3,10 +3,6 @@
   "name": "Chang`an University",
   "shortName": "CU",
   "web": "https://en.chd.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Chang_an University.jpg"
-  },
   "founded": "1951",
   "approximatePopulaton": 33044,
   "normalisedRanking": null,

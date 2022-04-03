@@ -3,10 +3,6 @@
   "name": "Alexandria University",
   "shortName": "ALEXU",
   "web": "https://alexu.edu.eg ",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Alexandria_University.png"
-  },
   "founded": "1938",
   "approximatePopulaton": 187170,
   "normalisedRanking": null,

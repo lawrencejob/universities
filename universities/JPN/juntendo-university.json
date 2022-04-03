@@ -3,10 +3,6 @@
   "name": "Juntendo University",
   "shortName": "Juntendo",
   "web": "https://juntendo.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Juntendo_University.png"
-  },
   "founded": "1838",
   "approximatePopulaton": 4953,
   "normalisedRanking": null,

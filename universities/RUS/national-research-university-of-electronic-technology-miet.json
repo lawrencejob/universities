@@ -3,10 +3,6 @@
   "name": "National Research University of Electronic Technology (MIET)",
   "shortName": "MIET",
   "web": "https://\\nmiet.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Research_University_of_Electronic_Technology.png"
-  },
   "founded": "1965",
   "approximatePopulaton": 4210,
   "normalisedRanking": null,

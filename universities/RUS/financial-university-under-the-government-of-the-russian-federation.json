@@ -3,10 +3,6 @@
   "name": "Financial University under the Government of the Russian Federation",
   "shortName": "FSBU",
   "web": "https://fa.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Financial_University_under_the_Government_of_the_Russian_Federation.png"
-  },
   "founded": "1919",
   "approximatePopulaton": 13155,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "New York University",
   "shortName": "NYU",
   "web": "https://nyu.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_New_York_University.png"
-  },
   "founded": "1831",
   "approximatePopulaton": 44474,
   "normalisedRanking": null,

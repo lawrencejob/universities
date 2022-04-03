@@ -3,10 +3,6 @@
   "name": "Volgograd State University",
   "shortName": "VSU",
   "web": "https://volsu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Volgograd_State_University.png"
-  },
   "founded": "1980",
   "approximatePopulaton": 7685,
   "normalisedRanking": null,

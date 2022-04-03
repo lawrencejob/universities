@@ -3,10 +3,6 @@
   "name": "Al-Farabi Kazakh National University",
   "shortName": "KazNU",
   "web": "https://kaznu.kz",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Farabi_Kazakh_National_University.png"
-  },
   "founded": "1934",
   "approximatePopulaton": 21138,
   "normalisedRanking": null,

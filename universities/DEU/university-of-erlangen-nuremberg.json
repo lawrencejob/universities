@@ -3,10 +3,6 @@
   "name": "University of Erlangen Nuremberg",
   "shortName": "FAU",
   "web": "https://fau.eu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Erlangen_Nuremberg.png"
-  },
   "founded": "1743",
   "approximatePopulaton": 38052,
   "normalisedRanking": null,

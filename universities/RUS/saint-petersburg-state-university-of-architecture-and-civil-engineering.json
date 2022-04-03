@@ -3,10 +3,6 @@
   "name": "Saint Petersburg State University of Architecture and Civil Engineering",
   "shortName": "SPbGASU",
   "web": "https://spbgasu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_SPb_state_Univer_of_Architecture_and_Construction.png"
-  },
   "founded": "1832",
   "approximatePopulaton": 11357,
   "normalisedRanking": null,

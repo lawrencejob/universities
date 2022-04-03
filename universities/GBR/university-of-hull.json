@@ -3,10 +3,6 @@
   "name": "University of Hull",
   "shortName": "UH",
   "web": "https://hull.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Hull.png"
-  },
   "founded": "1954",
   "approximatePopulaton": 14000,
   "normalisedRanking": null,

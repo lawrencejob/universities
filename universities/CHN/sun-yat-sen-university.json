@@ -3,10 +3,6 @@
   "name": "Sun Yat-sen University",
   "shortName": "Sun Yat-sen U",
   "web": "https://sysu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Sun_Yat-sen_University.png"
-  },
   "founded": "1924",
   "approximatePopulaton": 53734,
   "normalisedRanking": null,

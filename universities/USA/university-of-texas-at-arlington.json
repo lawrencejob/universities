@@ -3,10 +3,6 @@
   "name": "University of Texas at Arlington",
   "shortName": "UTA",
   "web": "https://uta.edu/uta/",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Texas_Arlington.jpg"
-  },
   "founded": "1895",
   "approximatePopulaton": 29817,
   "normalisedRanking": null,

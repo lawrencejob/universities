@@ -3,10 +3,6 @@
   "name": "Macau University of Science and Technology",
   "shortName": "M.U.S.T.",
   "web": "https://must.edu.mo",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Macau University of Science and Technology.png"
-  },
   "founded": "2000",
   "approximatePopulaton": 10596,
   "normalisedRanking": null,

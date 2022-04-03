@@ -3,10 +3,6 @@
   "name": "Pompeu Fabra University",
   "shortName": "UPF",
   "web": "https://upf.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Pompeu_Fabra_University.png"
-  },
   "founded": "1990",
   "approximatePopulaton": 11914,
   "normalisedRanking": null,

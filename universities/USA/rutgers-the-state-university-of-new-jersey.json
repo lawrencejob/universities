@@ -3,10 +3,6 @@
   "name": "Rutgers the State University of New Jersey",
   "shortName": "Rutgers / RU",
   "web": "https://rutgers.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Rutgers_the_State_University_of_New_Jersey.png"
-  },
   "founded": "1766",
   "approximatePopulaton": 44655,
   "normalisedRanking": null,

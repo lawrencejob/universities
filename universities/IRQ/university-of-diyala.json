@@ -3,10 +3,6 @@
   "name": "University of Diyala",
   "shortName": "UD",
   "web": "https://uodiyala.edu.iq/",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Diyala.jpg"
-  },
   "founded": "1999",
   "approximatePopulaton": 21469,
   "normalisedRanking": null,

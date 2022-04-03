@@ -3,10 +3,6 @@
   "name": "Harbin Institute of Technology",
   "shortName": "HIT",
   "web": "https://en.hit.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Harbin_Institute_of_Technology.png"
-  },
   "founded": "1920",
   "approximatePopulaton": 31513,
   "normalisedRanking": null,

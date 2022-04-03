@@ -3,10 +3,6 @@
   "name": "Tottori University",
   "shortName": "TU",
   "web": "https://tottori-u.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Tottori_University.jpg"
-  },
   "founded": "1949",
   "approximatePopulaton": 6040,
   "normalisedRanking": null,

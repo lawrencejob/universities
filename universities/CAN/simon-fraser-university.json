@@ -3,10 +3,6 @@
   "name": "Simon Fraser University",
   "shortName": "SFU",
   "web": "https://sfu.ca",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Simon_Fraser_University.png"
-  },
   "founded": "1965",
   "approximatePopulaton": 26778,
   "normalisedRanking": null,

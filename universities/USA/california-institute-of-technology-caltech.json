@@ -3,10 +3,6 @@
   "name": "California Institute of Technology (Caltech)",
   "shortName": "Caltech",
   "web": "https://caltech.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_California_Institute_of_Technology_(Caltech).png"
-  },
   "founded": "1891",
   "approximatePopulaton": 2238,
   "normalisedRanking": null,

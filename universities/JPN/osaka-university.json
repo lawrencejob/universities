@@ -3,10 +3,6 @@
   "name": "Osaka University",
   "shortName": "OsakaU",
   "web": "https://osaka-u.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Osaka_University.png"
-  },
   "founded": "1931",
   "approximatePopulaton": 22867,
   "normalisedRanking": null,

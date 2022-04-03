@@ -3,10 +3,6 @@
   "name": "National Taiwan Normal University",
   "shortName": "NTNU",
   "web": "https://ntnu.edu.tw",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Taiwan_Normal_University.png"
-  },
   "founded": "1946",
   "approximatePopulaton": 9854,
   "normalisedRanking": null,

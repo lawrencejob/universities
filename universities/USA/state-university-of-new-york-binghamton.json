@@ -3,10 +3,6 @@
   "name": "State University of New York, Binghamton",
   "shortName": "SUNY Binhhamton",
   "web": "https://binghamton.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_State_University_of_New_York,_Binghamton.png"
-  },
   "founded": "1946",
   "approximatePopulaton": 17959,
   "normalisedRanking": null,

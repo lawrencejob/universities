@@ -3,10 +3,6 @@
   "name": "University of Hawaii",
   "shortName": "U.H.",
   "web": "https://hawaii.edu",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Hawaii.jpg"
-  },
   "founded": "1907",
   "approximatePopulaton": 14873,
   "normalisedRanking": null,

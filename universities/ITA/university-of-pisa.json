@@ -3,10 +3,6 @@
   "name": "University of Pisa",
   "shortName": "UNIPI",
   "web": "https://unipi.it",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Pisa.png"
-  },
   "founded": "1343",
   "approximatePopulaton": 32974,
   "normalisedRanking": null,

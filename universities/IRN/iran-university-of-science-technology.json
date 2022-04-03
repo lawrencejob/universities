@@ -3,10 +3,6 @@
   "name": "Iran University of Science & Technology",
   "shortName": "IUST",
   "web": "https://iust.ac.ir",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Iran_University_of_Science_&_Technology.png"
-  },
   "founded": "1929",
   "approximatePopulaton": 14067,
   "normalisedRanking": null,

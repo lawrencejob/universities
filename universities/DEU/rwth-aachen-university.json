@@ -3,10 +3,6 @@
   "name": "RWTH Aachen University",
   "shortName": "RWTH Aachen ",
   "web": "https://rwth-aachen.de",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_RWTH_Aachen_University.png"
-  },
   "founded": "1870",
   "approximatePopulaton": 45256,
   "normalisedRanking": null,

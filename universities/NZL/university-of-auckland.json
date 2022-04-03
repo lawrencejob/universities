@@ -3,10 +3,6 @@
   "name": "University of Auckland",
   "shortName": "UOA",
   "web": "https://auckland.ac.nz",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Auckland.png"
-  },
   "founded": "1883",
   "approximatePopulaton": 32596,
   "normalisedRanking": null,

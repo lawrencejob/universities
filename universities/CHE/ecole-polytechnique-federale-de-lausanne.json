@@ -3,10 +3,6 @@
   "name": "Ecole Polytechnique Federale de Lausanne",
   "shortName": "EPFL",
   "web": "https://epfl.ch",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ecole_Polytechnique_Federale_of_Lausanne.png"
-  },
   "founded": "1853",
   "approximatePopulaton": 10942,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "Nanjing University",
   "shortName": "NJU",
   "web": "https://nju.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Nanjing_University.png"
-  },
   "founded": "1949",
   "approximatePopulaton": 37457,
   "normalisedRanking": null,

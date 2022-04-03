@@ -3,10 +3,6 @@
   "name": "Northeast Normal University (China)",
   "shortName": "NENU",
   "web": "https://nenu.edu.cn",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Northeast_Normal_University_(China).jpg"
-  },
   "founded": "1946",
   "approximatePopulaton": 26862,
   "normalisedRanking": null,

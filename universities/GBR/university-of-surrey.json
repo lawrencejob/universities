@@ -3,10 +3,6 @@
   "name": "University of Surrey",
   "shortName": "N/A",
   "web": "https://surrey.ac.uk",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Surrey.png"
-  },
   "founded": "1966",
   "approximatePopulaton": 15090,
   "normalisedRanking": null,

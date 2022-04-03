@@ -3,10 +3,6 @@
   "name": "Dunarea de Jos University of Galati",
   "shortName": "UG",
   "web": "https://ugal.ro",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Dunarea de Jos University of Galati.jpg"
-  },
   "founded": "1974",
   "approximatePopulaton": 12383,
   "normalisedRanking": null,

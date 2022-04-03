@@ -3,10 +3,6 @@
   "name": "Kyushu Institute of Technology",
   "shortName": "KIT",
   "web": "https://kyutech.ac.jp",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Kyushu_Institute_of_Technology.png"
-  },
   "founded": "1949",
   "approximatePopulaton": 5649,
   "normalisedRanking": null,

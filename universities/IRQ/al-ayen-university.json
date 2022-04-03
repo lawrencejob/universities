@@ -3,10 +3,6 @@
   "name": "Al-Ayen University",
   "shortName": "AAU",
   "web": "https://alayen.edu.iq",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Ayen_University.jpg"
-  },
   "founded": "2016",
   "approximatePopulaton": 3680,
   "normalisedRanking": null,

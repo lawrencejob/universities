@@ -3,10 +3,6 @@
   "name": "Vilnius University",
   "shortName": "VU",
   "web": "https://vu.lt",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Vilnius_University.png"
-  },
   "founded": "1579",
   "approximatePopulaton": 16216,
   "normalisedRanking": null,

@@ -3,10 +3,6 @@
   "name": "University of Wollongong",
   "shortName": "UOW",
   "web": "https://uow.edu.au",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Wollongong.png"
-  },
   "founded": "1975",
   "approximatePopulaton": 19703,
   "normalisedRanking": null,

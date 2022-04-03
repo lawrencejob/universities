@@ -3,10 +3,6 @@
   "name": "Universite Libre de Bruxelles",
   "shortName": "ULB",
   "web": "https://ulb.ac.be",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite_Libre_de_Bruxelles.png"
-  },
   "founded": "1834",
   "approximatePopulaton": 24157,
   "normalisedRanking": null,

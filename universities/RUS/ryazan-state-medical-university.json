@@ -3,10 +3,6 @@
   "name": "Ryazan State Medical University",
   "shortName": "RSMU",
   "web": "https://rzgmu.ru",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ryazan_State_Medical_University.png"
-  },
   "founded": "1943",
   "approximatePopulaton": 5812,
   "normalisedRanking": null,

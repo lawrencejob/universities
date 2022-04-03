@@ -3,10 +3,6 @@
   "name": "Cairo University",
   "shortName": "CU",
   "web": "https://cu.edu.eg",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Cairo_University.png"
-  },
   "founded": "1908",
   "approximatePopulaton": 204412,
   "normalisedRanking": null,

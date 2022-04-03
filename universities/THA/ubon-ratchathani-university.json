@@ -3,10 +3,6 @@
   "name": "Ubon Ratchathani University",
   "shortName": "UBU",
   "web": "https://ubu.ac.th",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Ubon Ratchathani University.png"
-  },
   "founded": "1987",
   "approximatePopulaton": 12834,
   "normalisedRanking": null,

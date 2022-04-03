@@ -3,10 +3,6 @@
   "name": "Koc University",
   "shortName": "Koc",
   "web": "https://ku.edu.tr",
-  "logo": {
-    "type": "insecure_reference",
-    "url": "http://roundranking.com/images_rur/Logo/Logo_Koc_University.png"
-  },
   "founded": "1993",
   "approximatePopulaton": 5440,
   "normalisedRanking": null,
