@@ -1,9 +1,13 @@
 {
   "id": "university-of-nottingham",
   "countryIsoAlpha3": "GBR",
-  "name": "University of Nottingham",
+  "name": "University of Nottingham, the",
   "coord": [
     52.938184,
     -1.19438
-  ]
+  ],
+  "address": "University Park\nNottingham\nNG7 2RD\nUnited Kingdom",
+  "email": "externalrelations@nottingham.ac.uk",
+  "UKPRN": "10007154",
+  "web": "https://www.nottingham.ac.uk"
 }

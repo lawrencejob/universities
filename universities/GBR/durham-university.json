@@ -1,8 +1,8 @@
 {
   "id": "durham-university",
-  "name": "Durham University",
+  "name": "University of Durham",
   "shortName": "Durham",
-  "web": "https://dur.ac.uk",
+  "web": "https://www.durham.ac.uk ",
   "founded": "1832",
   "approximatePopulaton": 17360,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "The Palatine Centre\nStockton Road\nDurham\nCounty Durham\nDH1 3LE\nUnited Kingdom",
+  "email": "university.secretary@durham.ac.uk",
+  "UKPRN": "10007143"
 }

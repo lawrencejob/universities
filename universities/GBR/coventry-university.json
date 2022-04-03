@@ -2,7 +2,7 @@
   "id": "coventry-university",
   "name": "Coventry University",
   "shortName": "CU",
-  "web": "https://coventry.ac.uk",
+  "web": "https://www.coventry.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 30095,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Alan Berry Building\nPriory Street\nCoventry\nCV1 5FB\nUnited Kingdom",
+  "email": "info.reg@coventry.ac.uk",
+  "UKPRN": "10001726"
 }

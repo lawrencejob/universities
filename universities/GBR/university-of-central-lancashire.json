@@ -2,7 +2,7 @@
   "id": "university-of-central-lancashire",
   "name": "University of Central Lancashire",
   "shortName": "UCLan",
-  "web": "https://uclan.ac.uk",
+  "web": "https://www.uclan.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 18685,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Preston\nLancashire\nPR1 2HE\nUnited Kingdom",
+  "email": "cenquiries@uclan.ac.uk",
+  "UKPRN": "10007141"
 }

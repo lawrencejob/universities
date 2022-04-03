@@ -1,9 +1,13 @@
 {
   "id": "university-of-winchester",
   "countryIsoAlpha3": "GBR",
-  "name": "The University of Winchester",
+  "name": "University of Winchester",
   "coord": [
     51.060002,
     -1.32674
-  ]
+  ],
+  "address": "Sparkford Road\nWinchester\nHampshire\nSO22 4NR\nUnited Kingdom",
+  "email": "enquiries@winchester.ac.uk",
+  "UKPRN": "10003614",
+  "web": "https://www.winchester.ac.uk "
 }

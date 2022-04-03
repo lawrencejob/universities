@@ -1,8 +1,8 @@
 {
   "id": "university-of-bath",
-  "name": "University of Bath",
+  "name": "The University of Bath",
   "shortName": "Ubath",
-  "web": "https://bath.ac.uk",
+  "web": "https://www.bath.ac.uk",
   "founded": "1966",
   "approximatePopulaton": 16140,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Claverton Down\nBath\nBA2 7AY\nUnited Kingdom",
+  "email": "http://www.bath.ac.uk/guides/contacting-the-university/",
+  "UKPRN": "10007850"
 }

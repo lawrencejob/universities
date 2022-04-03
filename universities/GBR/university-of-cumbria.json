@@ -1,9 +1,13 @@
 {
   "id": "university-of-cumbria",
   "countryIsoAlpha3": "GBR",
-  "name": "University of Cumbria",
+  "name": "The University of Cumbria",
   "coord": [
     54.891163,
     -2.921417
-  ]
+  ],
+  "address": "Fusehill Street\nCarlisle\nCumbria\nCA1 2HH\nUnited Kingdom",
+  "email": "enquirycentre@cumbria.ac.uk",
+  "UKPRN": "10007842",
+  "web": "https://www.cumbria.ac.uk "
 }

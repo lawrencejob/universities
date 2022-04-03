@@ -1,9 +1,13 @@
 {
   "id": "royal-agricultural-university",
   "countryIsoAlpha3": "GBR",
-  "name": "Royal Agricultural University",
+  "name": "The Royal Agricultural University",
   "coord": [
     51.709508,
     -1.994916
-  ]
+  ],
+  "address": "Stroud Road\nCirencester\nGloucestershire\nGL7 6JS\nUnited Kingdom",
+  "email": "",
+  "UKPRN": "10005545",
+  "web": "https://www.rau.ac.uk"
 }

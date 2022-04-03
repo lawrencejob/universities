@@ -1,9 +1,13 @@
 {
   "id": "university-of-st-mark-and-st-john",
   "countryIsoAlpha3": "GBR",
-  "name": "University of St Mark and St John",
+  "name": "University of St Mark & St John",
   "coord": [
     50.420866,
     -4.110758
-  ]
+  ],
+  "address": "Derriford Road \nPlymouth \nDevon \nPL6 8BH\nUnited Kingdom",
+  "email": "splant@marjon.ac.uk",
+  "UKPRN": "10037449",
+  "web": "https://www.marjon.ac.uk"
 }

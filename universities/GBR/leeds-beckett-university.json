@@ -2,7 +2,7 @@
   "id": "leeds-beckett-university",
   "name": "Leeds Beckett University",
   "shortName": "LBU",
-  "web": "https://leedsbeckett.ac.uk",
+  "web": "https://www.leedsbeckett.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 23275,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Old Broadcasting Place\nWoodhouse Lane\nLeeds\nLS2 9EN\nUnited Kingdom",
+  "email": "governance@leedsbeckett.ac.uk",
+  "UKPRN": "10003861"
 }

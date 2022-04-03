@@ -1,8 +1,8 @@
 {
   "id": "university-of-hull",
-  "name": "University of Hull",
+  "name": "The University of Hull",
   "shortName": "UH",
-  "web": "https://hull.ac.uk",
+  "web": "https://www.hull.ac.uk",
   "founded": "1954",
   "approximatePopulaton": 14000,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Cottingham Road\nHull\nHU6 7RX\nUnited Kingdom",
+  "email": "ofs-enquiries@hull.ac.uk",
+  "UKPRN": "10007149"
 }

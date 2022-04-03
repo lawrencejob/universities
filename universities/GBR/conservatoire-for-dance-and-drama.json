@@ -1,9 +1,13 @@
 {
   "id": "conservatoire-for-dance-and-drama",
   "countryIsoAlpha3": "GBR",
-  "name": "Conservatoire for Dance and Drama",
+  "name": "The Conservatoire for Dance and Drama",
   "coord": [
     51.526206,
     -0.129115
-  ]
+  ],
+  "address": "WeWork\n14-16 Great Chapel Street\nLondon\nW1F 8FL\nUnited Kingdom",
+  "email": "info@cdd.ac.uk",
+  "UKPRN": "10001653",
+  "web": "https://www.cdd.ac.uk"
 }

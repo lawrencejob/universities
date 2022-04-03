@@ -1,0 +1,12 @@
+{
+  "id": "university-of-london",
+  "countryIsoAlpha3": "GBR",
+  "name": "University of London",
+  "coord": [
+    51.520642,
+    -0.128724
+  ],
+  "address": "Senate House\nMalet Street\nLondon\nWC1E 7HU\nUnited Kingdom",
+  "UKPRN": "10007797",
+  "web": "https://www.london.ac.uk"
+}

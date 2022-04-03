@@ -1,9 +1,13 @@
 {
   "id": "university-of-southampton",
   "countryIsoAlpha3": "GBR",
-  "name": "The University of Southampton",
+  "name": "University of Southampton",
   "coord": [
     50.934099,
     -1.395714
-  ]
+  ],
+  "address": "Highfield Campus\nSouthampton\nSO17 1BJ\nUnited Kingdom",
+  "email": "",
+  "UKPRN": "10007158",
+  "web": "https://www.southampton.ac.uk"
 }

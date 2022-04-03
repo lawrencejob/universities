@@ -7,7 +7,7 @@
     -0.472856
   ],
   "shortName": "Brunel",
-  "web": "https://brunel.ac.uk",
+  "web": "https://www.brunel.ac.uk",
   "founded": "1966",
   "approximatePopulaton": 12610,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Kingston Lane\nUxbridge\nMiddlesex\nUB8 3PH\nUnited Kingdom",
+  "email": "enquiries@brunel.ac.uk",
+  "UKPRN": "10000961"
 }

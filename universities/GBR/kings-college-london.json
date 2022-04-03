@@ -2,7 +2,7 @@
   "id": "kings-college-london",
   "name": "King's College London",
   "shortName": "King's",
-  "web": "https://kcl.ac.uk",
+  "web": "https://www.kcl.ac.uk/",
   "founded": "1829",
   "approximatePopulaton": 27425,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "c/o Office of the Chairman and College Secretariat\nStrand\nLondon\nWC2R 2LS\nUnited Kingdom",
+  "email": "",
+  "UKPRN": "10003645"
 }

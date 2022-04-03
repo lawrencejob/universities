@@ -1,9 +1,13 @@
 {
   "id": "national-film-and-television-school",
   "countryIsoAlpha3": "GBR",
-  "name": "The National Film and Television School",
+  "name": "National Film and Television School (the)",
   "coord": [
     51.604752,
     -0.638385
-  ]
+  ],
+  "address": "Beaconsfield Studios \nStation Road \nBeaconsfield \nBucks \nHP9 1LG\nUnited Kingdom",
+  "email": "Info@nfts.co.uk",
+  "UKPRN": "10004511",
+  "web": "https://www.nfts.co.uk"
 }

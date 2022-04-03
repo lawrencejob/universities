@@ -1,8 +1,8 @@
 {
   "id": "lancaster-university",
-  "name": "Lancaster University",
+  "name": "The University of Lancaster",
   "shortName": "LU",
-  "web": "https://lancaster.ac.uk",
+  "web": "https://www.lancaster.ac.uk",
   "founded": "1964",
   "approximatePopulaton": 13150,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Bailrigg\nLancaster\nLA1 4YW\nUnited Kingdom",
+  "email": "ugadmissions@lancaster.ac.uk",
+  "UKPRN": "10007768"
 }

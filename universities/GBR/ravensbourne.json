@@ -1,9 +1,13 @@
 {
   "id": "ravensbourne",
   "countryIsoAlpha3": "GBR",
-  "name": "Ravensbourne",
+  "name": "Ravensbourne University London",
   "coord": [
     51.501677,
     0.005651
-  ]
+  ],
+  "address": "6 Penrose Way\nLondon\n\nSE10 0EW\nUnited Kingdom",
+  "email": "info@rave.ac.uk",
+  "UKPRN": "10005389",
+  "web": "https://www.ravensbourne.ac.uk"
 }

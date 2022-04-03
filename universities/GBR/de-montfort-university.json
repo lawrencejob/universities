@@ -1,8 +1,8 @@
 {
   "id": "de-montfort-university",
-  "name": "De Montfort University",
+  "name": "De Montfort University Higher Education Corporation",
   "shortName": "DMU",
-  "web": "https://dmu.ac.uk",
+  "web": "https://www.dmu.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 21570,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "The Gateway\nLeicester \nLE1 9BH\nUnited Kingdom",
+  "email": "askus@dmu.ac.uk",
+  "UKPRN": "10001883"
 }

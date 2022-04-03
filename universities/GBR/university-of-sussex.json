@@ -2,7 +2,7 @@
   "id": "university-of-sussex",
   "name": "University of Sussex",
   "shortName": "US",
-  "web": "https://sussex.ac.uk",
+  "web": "https://www.sussex.ac.uk",
   "founded": "1961",
   "approximatePopulaton": 16375,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Sussex House\nFalmer\nBrighton\nBN1 9RH\nUnited Kingdom",
+  "email": "information@sussex.ac.uk",
+  "UKPRN": "10007806"
 }

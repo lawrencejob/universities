@@ -1,8 +1,8 @@
 {
   "id": "university-of-bradford",
-  "name": "University of Bradford",
+  "name": "The University of Bradford",
   "shortName": "Ubradford",
-  "web": "https://bradford.ac.uk",
+  "web": "https://www.brad.ac.uk ",
   "founded": "1966",
   "approximatePopulaton": 8490,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Richmond Road\nBradford\nWest Yorkshire\nBD7 1DP\nUnited Kingdom",
+  "email": "universitysecretary@bradford.ac.uk",
+  "UKPRN": "10007785"
 }

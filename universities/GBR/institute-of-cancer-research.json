@@ -1,9 +1,13 @@
 {
   "id": "institute-of-cancer-research",
   "countryIsoAlpha3": "GBR",
-  "name": "The Institute of Cancer Research",
+  "name": "Institute of Cancer Research: Royal Cancer Hospital (The)",
   "coord": [
     51.490831,
     -0.181284
-  ]
+  ],
+  "address": "123 Old Brompton Road\nLondon\nSW7 3RP\nUnited Kingdom",
+  "email": "registry@icr.ac.uk",
+  "UKPRN": "10003324",
+  "web": "https://www.icr.ac.uk "
 }

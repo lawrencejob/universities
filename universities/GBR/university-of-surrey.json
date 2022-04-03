@@ -1,8 +1,8 @@
 {
   "id": "university-of-surrey",
-  "name": "University of Surrey",
+  "name": "The University of Surrey",
   "shortName": "N/A",
-  "web": "https://surrey.ac.uk",
+  "web": "https://www.surrey.ac.uk",
   "founded": "1966",
   "approximatePopulaton": 15090,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Guildford\nSurrey\nGU2 7XH\nUnited Kingdom",
+  "email": "",
+  "UKPRN": "10007160"
 }

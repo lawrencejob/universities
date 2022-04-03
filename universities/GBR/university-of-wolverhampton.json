@@ -1,9 +1,13 @@
 {
   "id": "university-of-wolverhampton",
   "countryIsoAlpha3": "GBR",
-  "name": "The University of Wolverhampton",
+  "name": "University of Wolverhampton",
   "coord": [
     52.587529,
     -2.12806
-  ]
+  ],
+  "address": "Wulfruna Street\nWolverhampton\nWest Midlands\nWV1 1LY\nUnited Kingdom",
+  "email": "enquiries@wlv.ac.uk",
+  "UKPRN": "10007166",
+  "web": "https://www.wlv.ac.uk"
 }

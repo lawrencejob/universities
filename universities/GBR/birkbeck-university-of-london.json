@@ -1,8 +1,8 @@
 {
   "id": "birkbeck-university-of-london",
-  "name": "Birkbeck, University of London",
+  "name": "Birkbeck College",
   "shortName": "BBK",
-  "web": "https://bbk.ac.uk",
+  "web": "https://www.bbk.ac.uk",
   "founded": "1920",
   "approximatePopulaton": 8155,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Malet Street\nLondon\nWC1E 7HX\nUnited Kingdom",
+  "email": "https://www.bbk.ac.uk/ask",
+  "UKPRN": "10007760"
 }
