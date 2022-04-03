@@ -52,7 +52,8 @@ export async function listInstitutions(country: IsoAlpha3Country): Promise<strin
     return dirContents
         .filter(item => item.isFile)
         .filter(file => file.name.endsWith('.json'))
-        .map(item => item.name);
+        .map(item => item.name)
+        .map(name => name.replace('.json', ''));
 }
 
 function path(country: IsoAlpha3Country, id: string) {
