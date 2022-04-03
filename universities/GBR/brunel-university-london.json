@@ -1,19 +1,19 @@
 {
-  "id": "brunel-university",
-  "name": "Brunel University",
+  "id": "brunel-university-london",
+  "countryIsoAlpha3": "GBR",
+  "name": "Brunel University London",
+  "coord": [
+    51.532838,
+    -0.472856
+  ],
   "shortName": "Brunel",
   "web": "https://brunel.ac.uk",
   "founded": "1966",
   "approximatePopulaton": 12610,
   "normalisedRanking": null,
   "modesOfStudy": [],
-  "coord": [
-    51.53327,
-    -0.46922
-  ],
   "campusType": null,
   "region": null,
-  "countryIsoAlpha3": "GBR",
   "nearestCity": "Uxbridge, Middlesex",
   "airports": [],
   "weatherSummary": null,
