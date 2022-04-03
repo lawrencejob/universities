@@ -1,0 +1,27 @@
+{
+  "id": "polytechnic-university-of-turin",
+  "name": "Polytechnic University of Turin",
+  "shortName": "PU Turin",
+  "web": "https://polito.it",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Polytechnic_University_of_Turin.png"
+  },
+  "founded": "1859",
+  "approximatePopulaton": 29006,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    45.06245,
+    7.66227
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ITA",
+  "nearestCity": "Torino",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

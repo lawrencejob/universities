@@ -1,0 +1,27 @@
+{
+  "id": "universiti-putra-malaysia",
+  "name": "Universiti Putra Malaysia",
+  "shortName": "UPM",
+  "web": "https://upm.edu.my",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Universiti_Putra_Malaysia.png"
+  },
+  "founded": "1931",
+  "approximatePopulaton": 19937,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    2.9917,
+    101.71627
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "MYS",
+  "nearestCity": "Serdang, Selangor",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

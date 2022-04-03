@@ -1,0 +1,27 @@
+{
+  "id": "northeastern-university-china",
+  "name": "Northeastern University (China)",
+  "shortName": "NEU",
+  "web": "https://neu.edu.cn",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Northeastern_University_(China).jpg"
+  },
+  "founded": "1923",
+  "approximatePopulaton": 37339,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    41.76875,
+    123.41882
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Shenyang",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

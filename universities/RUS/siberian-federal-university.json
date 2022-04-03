@@ -1,0 +1,27 @@
+{
+  "id": "siberian-federal-university",
+  "name": "Siberian Federal University",
+  "shortName": "SFU",
+  "web": "https://sfu-kras.ru",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Siberian_Federal_University.png"
+  },
+  "founded": "2006",
+  "approximatePopulaton": 20993,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    56.00435,
+    92.77175
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Krasnoyarsk",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

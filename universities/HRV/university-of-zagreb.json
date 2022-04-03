@@ -1,0 +1,27 @@
+{
+  "id": "university-of-zagreb",
+  "name": "University of Zagreb",
+  "shortName": "UZ",
+  "web": "https://unizg.hr",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Zagreb.png"
+  },
+  "founded": "1669",
+  "approximatePopulaton": 59336,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    45.81047,
+    15.96981
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "HRV",
+  "nearestCity": "Zagreb, Croatia",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

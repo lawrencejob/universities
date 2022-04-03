@@ -1,0 +1,27 @@
+{
+  "id": "mahidol-university",
+  "name": "Mahidol University",
+  "shortName": "MU",
+  "web": "https://mahidol.ac.th",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Mahidol_University.png"
+  },
+  "founded": "1943",
+  "approximatePopulaton": 29296,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    13.79456,
+    100.32325
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "THA",
+  "nearestCity": "Bangkok",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

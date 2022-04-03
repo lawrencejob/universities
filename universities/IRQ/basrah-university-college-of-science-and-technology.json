@@ -1,0 +1,27 @@
+{
+  "id": "basrah-university-college-of-science-and-technology",
+  "name": "Basrah University College of Science and Technology",
+  "shortName": "BUSCT",
+  "web": "https://basrah-college.edu.iq",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Basrah University College of Science and Technology.jpg"
+  },
+  "founded": "2015",
+  "approximatePopulaton": 471,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    30.51623,
+    47.83903
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "IRQ",
+  "nearestCity": "Basrah, Iraq",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

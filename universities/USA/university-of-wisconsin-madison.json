@@ -1,0 +1,27 @@
+{
+  "id": "university-of-wisconsin-madison",
+  "name": "University of Wisconsin - Madison",
+  "shortName": "UW?Madison",
+  "web": "https://wisc.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Wisconsin_-_Madison.jpg"
+  },
+  "founded": "1848",
+  "approximatePopulaton": 39451,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    43.07661,
+    -89.4125
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Madison, WI",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

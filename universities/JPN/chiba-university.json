@@ -1,0 +1,27 @@
+{
+  "id": "chiba-university",
+  "name": "Chiba University",
+  "shortName": "CU",
+  "web": "https://chiba-u.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Chiba_University.png"
+  },
+  "founded": "1949",
+  "approximatePopulaton": 13764,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    35.62622,
+    140.1024
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Chiba, Chiba",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

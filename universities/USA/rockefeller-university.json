@@ -1,0 +1,27 @@
+{
+  "id": "rockefeller-university",
+  "name": "Rockefeller University",
+  "shortName": "RU",
+  "web": "https://rockefeller.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Rockefeller_University.jpg"
+  },
+  "founded": "1901",
+  "approximatePopulaton": 231,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    40.76255,
+    -73.95568
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "New York City",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

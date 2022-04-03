@@ -1,0 +1,27 @@
+{
+  "id": "tokyo-medical-and-dental-university",
+  "name": "Tokyo Medical and Dental University",
+  "shortName": "TMDU",
+  "web": "https://tmd.ac.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Tokyo_Medical_and_Dental_University.png"
+  },
+  "founded": "1928",
+  "approximatePopulaton": 2999,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    35.70131,
+    139.76447
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Bunkyo, Tokyo",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

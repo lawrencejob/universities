@@ -1,0 +1,27 @@
+{
+  "id": "university-of-arizona",
+  "name": "University of Arizona",
+  "shortName": "U Arizona",
+  "web": "https://arizona.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Arizona.png"
+  },
+  "founded": "1885",
+  "approximatePopulaton": 39635,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    32.23188,
+    -110.95009
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Tucson, AZ",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

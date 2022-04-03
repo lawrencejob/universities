@@ -1,0 +1,27 @@
+{
+  "id": "ca-foscari-university-of-venice",
+  "name": "Ca`Foscari University of Venice",
+  "shortName": "Ca' Foscari",
+  "web": "https://unive.it",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Ca'_Foscari_University_of_Venice.png"
+  },
+  "founded": "1868",
+  "approximatePopulaton": 16187,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    45.4345,
+    12.32619
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ITA",
+  "nearestCity": "Venice",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

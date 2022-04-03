@@ -1,0 +1,27 @@
+{
+  "id": "erasmus-university-rotterdam",
+  "name": "Erasmus University Rotterdam",
+  "shortName": "EUR",
+  "web": "https://eur.nl",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Erasmus_University_Rotterdam.png"
+  },
+  "founded": "1913",
+  "approximatePopulaton": 23167,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    51.91756,
+    4.5255
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "NLD",
+  "nearestCity": "Rotterdam",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

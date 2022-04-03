@@ -1,0 +1,27 @@
+{
+  "id": "birkbeck-university-of-london",
+  "name": "Birkbeck, University of London",
+  "shortName": "BBK",
+  "web": "https://bbk.ac.uk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Birkbeck,_University_of_London.png"
+  },
+  "founded": "1920",
+  "approximatePopulaton": 8155,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    51.5219,
+    -0.13026
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "GBR",
+  "nearestCity": "Bloomsbury, London",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

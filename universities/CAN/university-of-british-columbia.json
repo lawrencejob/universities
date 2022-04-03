@@ -1,0 +1,27 @@
+{
+  "id": "university-of-british-columbia",
+  "name": "University of British Columbia",
+  "shortName": "UBC",
+  "web": "https://ubc.ca",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_British_Columbia.png"
+  },
+  "founded": "1908",
+  "approximatePopulaton": 55359,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    49.26051,
+    -123.24608
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CAN",
+  "nearestCity": "Vancouve, BC",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

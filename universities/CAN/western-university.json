@@ -1,0 +1,27 @@
+{
+  "id": "western-university",
+  "name": "Western University",
+  "shortName": "Western",
+  "web": "https://uwo.ca",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Western_University.jpg"
+  },
+  "founded": "1878",
+  "approximatePopulaton": 29865,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    43.00964,
+    -81.27368
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CAN",
+  "nearestCity": "London, ON ",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

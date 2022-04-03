@@ -1,0 +1,27 @@
+{
+  "id": "universite-cote-dazur-comue",
+  "name": "Universite Cote d`Azur (ComUE)",
+  "shortName": "UCtA",
+  "web": "https://univ-cotedazur.fr",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite_Cote_d`Azur_(ComUE).png"
+  },
+  "founded": "2015",
+  "approximatePopulaton": 36706,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    43.61564,
+    7.07171
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "FRA",
+  "nearestCity": "Nice",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

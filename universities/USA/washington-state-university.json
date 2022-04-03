@@ -1,0 +1,27 @@
+{
+  "id": "washington-state-university",
+  "name": "Washington State University",
+  "shortName": "WSU",
+  "web": "https://wsu.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Washington_State_University.png"
+  },
+  "founded": "1890",
+  "approximatePopulaton": 28482,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    46.73191,
+    -117.15426
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Pullman, WA",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

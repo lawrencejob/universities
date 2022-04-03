@@ -1,0 +1,27 @@
+{
+  "id": "al-safwa-university-college",
+  "name": "Al-Safwa University College",
+  "shortName": "ASUC",
+  "web": "https://alsafwa.edu.iq/en/",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Safwa_University_College.jpg"
+  },
+  "founded": "2013",
+  "approximatePopulaton": 3538,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    32.6238,
+    44.00664
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "IRQ",
+  "nearestCity": "Karbala, Iraq",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

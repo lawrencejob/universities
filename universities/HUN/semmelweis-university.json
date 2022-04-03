@@ -1,0 +1,27 @@
+{
+  "id": "semmelweis-university",
+  "name": "Semmelweis University",
+  "shortName": "SE",
+  "web": "https://sote.hu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Semmelweis_University.png"
+  },
+  "founded": "1769",
+  "approximatePopulaton": 10945,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    47.4873,
+    19.06746
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "HUN",
+  "nearestCity": "Budapest",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

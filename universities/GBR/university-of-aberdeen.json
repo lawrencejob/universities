@@ -1,0 +1,27 @@
+{
+  "id": "university-of-aberdeen",
+  "name": "University of Aberdeen",
+  "shortName": "UA",
+  "web": "https://abdn.ac.uk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Aberdeen.png"
+  },
+  "founded": "1495",
+  "approximatePopulaton": 12615,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    57.16475,
+    -2.10153
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "GBR",
+  "nearestCity": "Aberdeen",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

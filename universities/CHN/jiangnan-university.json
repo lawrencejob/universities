@@ -1,0 +1,27 @@
+{
+  "id": "jiangnan-university",
+  "name": "Jiangnan University",
+  "shortName": "JU",
+  "web": "https://jiangnan.edu.cn",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Jiangnan_University.jpg"
+  },
+  "founded": "1902",
+  "approximatePopulaton": 20191,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    31.48254,
+    120.27761
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Wuxi, Jiangsu",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

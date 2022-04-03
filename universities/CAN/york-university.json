@@ -1,0 +1,27 @@
+{
+  "id": "york-university",
+  "name": "York University",
+  "shortName": "YU",
+  "web": "https://yorku.ca",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_York_University.png"
+  },
+  "founded": "1959",
+  "approximatePopulaton": 49354,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    43.77345,
+    -79.50186
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CAN",
+  "nearestCity": "Toronto, ON ",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

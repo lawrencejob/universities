@@ -1,0 +1,27 @@
+{
+  "id": "university-of-birmingham",
+  "name": "University of Birmingham",
+  "shortName": "Ubirmingham",
+  "web": "https://birmingham.ac.uk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Birmingham.png"
+  },
+  "founded": "1900",
+  "approximatePopulaton": 31390,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    52.45086,
+    -1.93047
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "GBR",
+  "nearestCity": "Birmingham, West Midlands",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

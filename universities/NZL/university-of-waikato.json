@@ -1,0 +1,27 @@
+{
+  "id": "university-of-waikato",
+  "name": "University of Waikato",
+  "shortName": "UW",
+  "web": "https://waikato.ac.nz",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Waikato.png"
+  },
+  "founded": "1964",
+  "approximatePopulaton": 10257,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    -37.78684,
+    175.31844
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "NZL",
+  "nearestCity": "Hamilton, Waikato",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

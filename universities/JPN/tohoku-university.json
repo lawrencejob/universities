@@ -1,0 +1,27 @@
+{
+  "id": "tohoku-university",
+  "name": "Tohoku University",
+  "shortName": "TohokuU",
+  "web": "https://tohoku.ac.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Tohoku_University.png"
+  },
+  "founded": "1907",
+  "approximatePopulaton": 17752,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    38.25382,
+    140.87409
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Sendai, Miyagi",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

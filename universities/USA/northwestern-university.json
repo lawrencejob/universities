@@ -1,0 +1,27 @@
+{
+  "id": "northwestern-university",
+  "name": "Northwestern University",
+  "shortName": "NU",
+  "web": "https://northwestern.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Northwestern_University.png"
+  },
+  "founded": "1851",
+  "approximatePopulaton": 17951,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    42.05646,
+    -87.67523
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Evanston, IL",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

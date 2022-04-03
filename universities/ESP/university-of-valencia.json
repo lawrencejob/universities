@@ -1,0 +1,27 @@
+{
+  "id": "university-of-valencia",
+  "name": "University of Valencia",
+  "shortName": "UV",
+  "web": "https://uv.es",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Valencia.png"
+  },
+  "founded": "1499",
+  "approximatePopulaton": 49822,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    39.47933,
+    -0.35936
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ESP",
+  "nearestCity": "Valencia, Valencian Community",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

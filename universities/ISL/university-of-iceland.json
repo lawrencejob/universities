@@ -1,0 +1,27 @@
+{
+  "id": "university-of-iceland",
+  "name": "University of Iceland",
+  "shortName": "UICE",
+  "web": "https://hi.is",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Iceland.png"
+  },
+  "founded": "1911",
+  "approximatePopulaton": 8309,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    64.13967,
+    -21.95192
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ISL",
+  "nearestCity": "Reykjavik",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

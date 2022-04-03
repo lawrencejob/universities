@@ -1,0 +1,27 @@
+{
+  "id": "tobb-university-of-economics-and-technology",
+  "name": "TOBB University of Economics and Technology",
+  "shortName": "TOBB",
+  "web": "https://etu.edu.tr/en",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_TOBB_Ekonomi_ve_Teknoloji_Universitesi.jpg"
+  },
+  "founded": "2003",
+  "approximatePopulaton": 5839,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    39.92131,
+    32.79882
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "TUR",
+  "nearestCity": "Ankara",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

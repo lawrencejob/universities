@@ -1,0 +1,27 @@
+{
+  "id": "university-of-guelph",
+  "name": "University of Guelph",
+  "shortName": "U of G",
+  "web": "https://uoguelph.ca",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Guelph.png"
+  },
+  "founded": "1964",
+  "approximatePopulaton": 22384,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    43.53213,
+    -80.22686
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CAN",
+  "nearestCity": "Guelph, ON",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

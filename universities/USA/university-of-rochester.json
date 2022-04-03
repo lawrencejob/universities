@@ -1,0 +1,27 @@
+{
+  "id": "university-of-rochester",
+  "name": "University of Rochester",
+  "shortName": "U of R / UR",
+  "web": "https://rochester.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Rochester.png"
+  },
+  "founded": "1850",
+  "approximatePopulaton": 10017,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    43.13051,
+    -77.62602
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Rochester, NY",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

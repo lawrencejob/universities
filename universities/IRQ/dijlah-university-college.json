@@ -1,0 +1,27 @@
+{
+  "id": "dijlah-university-college",
+  "name": "Dijlah University College",
+  "shortName": "DUC",
+  "web": "https://duc.edu.iq",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Diljan_University.png"
+  },
+  "founded": "2004",
+  "approximatePopulaton": 6864,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    33.82582,
+    44.24452
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "IRQ",
+  "nearestCity": "Baghdad / Dorah / Al-masafi Street",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "polytechnic-university-of-milan",
+  "name": "Polytechnic University of Milan",
+  "shortName": "PU Milan",
+  "web": "https://english.polimi.it",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Polytechnic_University_of_Milan.png"
+  },
+  "founded": "1863",
+  "approximatePopulaton": 36828,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    45.47809,
+    9.22734
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ITA",
+  "nearestCity": "Milan",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

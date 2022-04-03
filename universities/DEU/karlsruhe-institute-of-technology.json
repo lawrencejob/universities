@@ -1,0 +1,27 @@
+{
+  "id": "karlsruhe-institute-of-technology",
+  "name": "Karlsruhe Institute of Technology",
+  "shortName": "KIT",
+  "web": "https://kit.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Karlsruhe_Institute_of_Technology.png"
+  },
+  "founded": "2009",
+  "approximatePopulaton": 26903,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    49.01193,
+    8.4171
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "DEU",
+  "nearestCity": "Karlsruhe, Baden-Wurttemberg ",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

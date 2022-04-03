@@ -1,0 +1,27 @@
+{
+  "id": "osaka-prefecture-university",
+  "name": "Osaka Prefecture University",
+  "shortName": "OPU",
+  "web": "https://osakafu-u.ac.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Osaka_Prefecture_University.png"
+  },
+  "founded": "1949",
+  "approximatePopulaton": 7710,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    34.54789,
+    135.50799
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Sakai, Osaka",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

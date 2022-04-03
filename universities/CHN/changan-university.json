@@ -1,0 +1,27 @@
+{
+  "id": "changan-university",
+  "name": "Chang`an University",
+  "shortName": "CU",
+  "web": "https://en.chd.edu.cn",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Chang_an University.jpg"
+  },
+  "founded": "1951",
+  "approximatePopulaton": 33044,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    34.23211,
+    108.95665
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Xi`an, Shaanxi, China",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "juntendo-university",
+  "name": "Juntendo University",
+  "shortName": "Juntendo",
+  "web": "https://juntendo.ac.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Juntendo_University.png"
+  },
+  "founded": "1838",
+  "approximatePopulaton": 4953,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    35.70211,
+    139.76087
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Bunkyj, Tokyo",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

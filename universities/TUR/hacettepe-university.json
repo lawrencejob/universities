@@ -1,0 +1,27 @@
+{
+  "id": "hacettepe-university",
+  "name": "Hacettepe University",
+  "shortName": "HU",
+  "web": "https://hacettepe.edu.tr",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Hacettepe_University.png"
+  },
+  "founded": "1967",
+  "approximatePopulaton": 51530,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    39.93176,
+    32.86261
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "TUR",
+  "nearestCity": "Ankara",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

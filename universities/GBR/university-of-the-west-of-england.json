@@ -1,0 +1,27 @@
+{
+  "id": "university-of-the-west-of-england",
+  "name": "University of the West of England",
+  "shortName": "UWE Bristol",
+  "web": "https://uwe.ac.uk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_the_West_of_England.png"
+  },
+  "founded": "1992",
+  "approximatePopulaton": 22415,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    51.50059,
+    -2.54738
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "GBR",
+  "nearestCity": "Bristol",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "king-mongkuts-university-of-technology-thonburi",
+  "name": "King Mongkut`s University of Technology Thonburi",
+  "shortName": "KMUTT",
+  "web": "https://kmutt.ac.th",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_King_Mongkut's_University_of_Technology_Thonburi.png"
+  },
+  "founded": "1960",
+  "approximatePopulaton": 16498,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    13.6517,
+    100.49496
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "THA",
+  "nearestCity": "Bangkok",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

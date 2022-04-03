@@ -1,0 +1,27 @@
+{
+  "id": "university-of-navarra",
+  "name": "University of Navarra",
+  "shortName": "UNAV",
+  "web": "https://unav.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Navarra.png"
+  },
+  "founded": "1952",
+  "approximatePopulaton": 10544,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    42.80142,
+    -1.65971
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ESP",
+  "nearestCity": "Pamplona",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

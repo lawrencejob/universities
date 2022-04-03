@@ -1,0 +1,27 @@
+{
+  "id": "xiamen-university",
+  "name": "Xiamen University",
+  "shortName": "Xia Da",
+  "web": "https://xmu.edu.cn",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/logo_Xiamen_University.jpg"
+  },
+  "founded": "1921",
+  "approximatePopulaton": 41546,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.43727,
+    118.09783
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Xiamen, Fujian",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

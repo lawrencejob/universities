@@ -1,0 +1,27 @@
+{
+  "id": "university-of-dubrovnik",
+  "name": "University of Dubrovnik",
+  "shortName": "UNIDU",
+  "web": "https://unidu.hr",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University of Dubrovnik.jpg"
+  },
+  "founded": "2003",
+  "approximatePopulaton": 1424,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    42.64437,
+    18.10208
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "HRV",
+  "nearestCity": "Dubrovnik, Croatia",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

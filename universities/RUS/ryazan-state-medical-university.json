@@ -1,0 +1,27 @@
+{
+  "id": "ryazan-state-medical-university",
+  "name": "Ryazan State Medical University",
+  "shortName": "RSMU",
+  "web": "https://rzgmu.ru",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Ryazan_State_Medical_University.png"
+  },
+  "founded": "1943",
+  "approximatePopulaton": 5812,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    54.60666,
+    39.73581
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Ryazan",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

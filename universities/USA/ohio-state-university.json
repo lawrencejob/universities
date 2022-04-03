@@ -1,0 +1,27 @@
+{
+  "id": "ohio-state-university",
+  "name": "Ohio State University",
+  "shortName": "OSU",
+  "web": "https://osu.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Ohio_State_University.png"
+  },
+  "founded": "1870",
+  "approximatePopulaton": 54650,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    40.01422,
+    -83.03069
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Columbus, OH",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

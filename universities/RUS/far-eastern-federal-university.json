@@ -1,0 +1,27 @@
+{
+  "id": "far-eastern-federal-university",
+  "name": "Far Eastern Federal University",
+  "shortName": "FEFU",
+  "web": "https://dvfu.ru/en",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Far_Eastern_Federal_University.jpg"
+  },
+  "founded": "1899",
+  "approximatePopulaton": 15750,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    43.11732,
+    131.89263
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Vladivostok",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

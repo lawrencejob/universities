@@ -1,0 +1,27 @@
+{
+  "id": "university-of-sofia",
+  "name": "University of Sofia",
+  "shortName": "No information",
+  "web": "https://uni-sofia.bg/",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Sofia.png"
+  },
+  "founded": "1888",
+  "approximatePopulaton": 21735,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    42.69349,
+    23.33476
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "BGR",
+  "nearestCity": "Sofia",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

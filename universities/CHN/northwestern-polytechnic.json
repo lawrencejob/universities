@@ -1,0 +1,27 @@
+{
+  "id": "northwestern-polytechnic",
+  "name": "Northwestern Polytechnic",
+  "shortName": "NWPU",
+  "web": "https://npu.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Northwestern_Polytechnical_University.png"
+  },
+  "founded": "1938",
+  "approximatePopulaton": 27813,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    34.24363,
+    108.91388
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Xi'an, Shaanxi",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

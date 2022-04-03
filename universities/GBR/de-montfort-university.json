@@ -1,0 +1,27 @@
+{
+  "id": "de-montfort-university",
+  "name": "De Montfort University",
+  "shortName": "DMU",
+  "web": "https://dmu.ac.uk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_De_Montfort_University.png"
+  },
+  "founded": "1992",
+  "approximatePopulaton": 21570,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    52.62921,
+    -1.13972
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "GBR",
+  "nearestCity": "Leicester",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

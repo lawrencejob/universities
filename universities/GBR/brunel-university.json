@@ -1,0 +1,27 @@
+{
+  "id": "brunel-university",
+  "name": "Brunel University",
+  "shortName": "Brunel",
+  "web": "https://brunel.ac.uk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Brunel_University.png"
+  },
+  "founded": "1966",
+  "approximatePopulaton": 12610,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    51.53327,
+    -0.46922
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "GBR",
+  "nearestCity": "Uxbridge, Middlesex",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

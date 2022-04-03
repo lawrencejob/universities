@@ -1,0 +1,27 @@
+{
+  "id": "university-of-pittsburgh",
+  "name": "University of Pittsburgh",
+  "shortName": "Pitt",
+  "web": "https://pitt.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Pittsburgh.png"
+  },
+  "founded": "1787",
+  "approximatePopulaton": 26761,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    40.44437,
+    -79.9608
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Pittsburgh, PA",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

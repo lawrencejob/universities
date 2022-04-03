@@ -1,0 +1,27 @@
+{
+  "id": "waseda-university",
+  "name": "Waseda University",
+  "shortName": "Sodai",
+  "web": "https://waseda.jp/top/en",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Waseda_University.png"
+  },
+  "founded": "1882",
+  "approximatePopulaton": 48260,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    35.70873,
+    139.71967
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Shinjuku, Tokyo",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "chinese-university-hong-kong",
+  "name": "Chinese University Hong Kong",
+  "shortName": "CUHK",
+  "web": "https://cuhk.edu.hk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Chinese_University_Hong_Kong.png"
+  },
+  "founded": "1963",
+  "approximatePopulaton": 18675,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    22.41624,
+    114.21099
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "HKG",
+  "nearestCity": "Shatin",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "bashkirian-state-medical-university",
+  "name": "Bashkirian State Medical University",
+  "shortName": "BSMU",
+  "web": "https://bashgmu.ru",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Bashkirian_State_Medical_University.png"
+  },
+  "founded": "1932",
+  "approximatePopulaton": 7673,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    54.72115,
+    55.94423
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Ufa",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

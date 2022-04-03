@@ -1,0 +1,27 @@
+{
+  "id": "north-dakota-state-university",
+  "name": "North Dakota State University",
+  "shortName": "NDSU",
+  "web": "https://ndsu.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_North_Dakota_State_University.png"
+  },
+  "founded": "1890",
+  "approximatePopulaton": 12731,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    46.89775,
+    -96.80244
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Fargo, ND",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

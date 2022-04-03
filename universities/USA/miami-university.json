@@ -1,0 +1,27 @@
+{
+  "id": "miami-university",
+  "name": "Miami University",
+  "shortName": "Miami U",
+  "web": "https://miamioh.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Miami_University.png"
+  },
+  "founded": "1809",
+  "approximatePopulaton": 18301,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    39.51013,
+    -84.7314
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Oxford, OH",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

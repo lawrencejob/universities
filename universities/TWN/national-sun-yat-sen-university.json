@@ -1,0 +1,27 @@
+{
+  "id": "national-sun-yat-sen-university",
+  "name": "National Sun Yat-Sen University",
+  "shortName": "NSYSU",
+  "web": "https://nsysu.edu.tw",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Sun_Yat-Sen_University.png"
+  },
+  "founded": "1980",
+  "approximatePopulaton": 8374,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    22.62642,
+    120.26584
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "TWN",
+  "nearestCity": "Gushan, Kaohsiung",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

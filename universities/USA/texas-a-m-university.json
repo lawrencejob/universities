@@ -1,0 +1,27 @@
+{
+  "id": "texas-a-m-university",
+  "name": "Texas A&M University",
+  "shortName": "Texas A&M",
+  "web": "https://tamu.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Texas_A&M_University.png"
+  },
+  "founded": "1876",
+  "approximatePopulaton": 62070,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    30.61854,
+    -96.33644
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "College Station, TX",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

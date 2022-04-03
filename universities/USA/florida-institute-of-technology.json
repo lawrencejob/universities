@@ -1,0 +1,27 @@
+{
+  "id": "florida-institute-of-technology",
+  "name": "Florida Institute of Technology",
+  "shortName": "Florida Tech / FIT",
+  "web": "https://fit.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Florida_Institute_of_Technology.png"
+  },
+  "founded": "1958",
+  "approximatePopulaton": 5477,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    28.06469,
+    -80.623
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Melbourne, FL",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

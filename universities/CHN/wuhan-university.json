@@ -1,0 +1,27 @@
+{
+  "id": "wuhan-university",
+  "name": "Wuhan University",
+  "shortName": "WHU",
+  "web": "https://whu.edu.cn/",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Wuhan_University.png"
+  },
+  "founded": "1893",
+  "approximatePopulaton": 53956,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    30.53605,
+    114.3644
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Wuhan, Hubei",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

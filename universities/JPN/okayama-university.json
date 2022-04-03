@@ -1,0 +1,27 @@
+{
+  "id": "okayama-university",
+  "name": "Okayama University",
+  "shortName": "OkayamaU",
+  "web": "https://okayama-u.ac.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Okayama_University.png"
+  },
+  "founded": "1922",
+  "approximatePopulaton": 13136,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    34.68736,
+    133.92222
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Okayama, Okayama",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "aberystwyth-university",
+  "name": "Aberystwyth University",
+  "shortName": "AU",
+  "web": "https://aber.ac.uk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Aberystwyth_University.png"
+  },
+  "founded": "1872",
+  "approximatePopulaton": 6800,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    52.41537,
+    -4.06325
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "GBR",
+  "nearestCity": "Aberystwyth, Wales",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "university-of-porto",
+  "name": "University of Porto",
+  "shortName": "UP",
+  "web": "https://up.pt",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Porto.png"
+  },
+  "founded": "1911",
+  "approximatePopulaton": 32586,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    41.14653,
+    -8.61572
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "PRT",
+  "nearestCity": "Porto",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "tufts-university",
+  "name": "Tufts University",
+  "shortName": "Tufts",
+  "web": "https://tufts.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Tufts_University.png"
+  },
+  "founded": "1852",
+  "approximatePopulaton": 11024,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    42.40748,
+    -71.11901
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Medford, MA",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

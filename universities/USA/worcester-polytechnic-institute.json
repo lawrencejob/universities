@@ -1,0 +1,27 @@
+{
+  "id": "worcester-polytechnic-institute",
+  "name": "Worcester Polytechnic Institute",
+  "shortName": "WPI",
+  "web": "https://wpi.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Worcester_Polytechnic_Institute.png"
+  },
+  "founded": "1865",
+  "approximatePopulaton": 5761,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    42.27464,
+    -71.80634
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Worcester, Massachusetts",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

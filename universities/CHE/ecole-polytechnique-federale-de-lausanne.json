@@ -1,0 +1,27 @@
+{
+  "id": "ecole-polytechnique-federale-de-lausanne",
+  "name": "Ecole Polytechnique Federale de Lausanne",
+  "shortName": "EPFL",
+  "web": "https://epfl.ch",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Ecole_Polytechnique_Federale_of_Lausanne.png"
+  },
+  "founded": "1853",
+  "approximatePopulaton": 10942,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    46.51904,
+    6.56674
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHE",
+  "nearestCity": "Lausanne",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

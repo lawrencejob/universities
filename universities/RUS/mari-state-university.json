@@ -1,0 +1,27 @@
+{
+  "id": "mari-state-university",
+  "name": "Mari State University",
+  "shortName": "MSU",
+  "web": "https://marsu.ru",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Mari State University.jpg"
+  },
+  "founded": "1972",
+  "approximatePopulaton": 8262,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    56.63205,
+    47.88957
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Yoshkar Ola, Russia",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

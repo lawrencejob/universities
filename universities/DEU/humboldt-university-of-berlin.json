@@ -1,0 +1,27 @@
+{
+  "id": "humboldt-university-of-berlin",
+  "name": "Humboldt University of Berlin",
+  "shortName": "HU Berlin",
+  "web": "https://hu-berlin.de",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Humboldt_University_of_Berlin.png"
+  },
+  "founded": "1810",
+  "approximatePopulaton": 33388,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    52.51788,
+    13.39362
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "DEU",
+  "nearestCity": "Berlin",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

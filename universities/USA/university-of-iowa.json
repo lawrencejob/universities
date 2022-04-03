@@ -1,0 +1,27 @@
+{
+  "id": "university-of-iowa",
+  "name": "University of Iowa",
+  "shortName": "UI / Iowa",
+  "web": "https://uiowa.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Iowa.png"
+  },
+  "founded": "1847",
+  "approximatePopulaton": 29406,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    41.66264,
+    -91.55484
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Iowa City, IA",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

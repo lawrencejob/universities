@@ -1,0 +1,27 @@
+{
+  "id": "aalborg-university",
+  "name": "Aalborg University",
+  "shortName": "AAU",
+  "web": "https://en.aau.dk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Aalborg_University.png"
+  },
+  "founded": "1974",
+  "approximatePopulaton": 16227,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    57.01458,
+    9.98191
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "DNK",
+  "nearestCity": "Aalborg",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

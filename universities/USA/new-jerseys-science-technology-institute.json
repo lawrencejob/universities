@@ -1,0 +1,27 @@
+{
+  "id": "new-jerseys-science-technology-institute",
+  "name": "New Jersey Institute of Technology (NJIT)",
+  "shortName": "NJIT",
+  "web": "https://njit.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_New_Jersey's_Science_&_Technology_Institute.png"
+  },
+  "founded": "1881",
+  "approximatePopulaton": 9284,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    40.74237,
+    -74.17922
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Newark, NJ",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

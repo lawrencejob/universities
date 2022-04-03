@@ -1,0 +1,27 @@
+{
+  "id": "nanyang-technological-university",
+  "name": "Nanyang Technological University",
+  "shortName": "NTU",
+  "web": "https://ntu.edu.sg",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Nanyang_Technological_University.png"
+  },
+  "founded": "1991",
+  "approximatePopulaton": 23902,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    1.34837,
+    103.68313
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SGP",
+  "nearestCity": "Nanyang Avenue",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

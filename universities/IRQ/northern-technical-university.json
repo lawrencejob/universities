@@ -1,0 +1,27 @@
+{
+  "id": "northern-technical-university",
+  "name": "Northern Technical University",
+  "shortName": "NTU",
+  "web": "https://ntu.edu.iq",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Northern_Technical_University.png"
+  },
+  "founded": "2014",
+  "approximatePopulaton": 20000,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    30.45747,
+    47.76795
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "IRQ",
+  "nearestCity": "Mosul",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

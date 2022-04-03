@@ -1,0 +1,27 @@
+{
+  "id": "university-of-texas-at-san-antonio",
+  "name": "University of Texas at San Antonio",
+  "shortName": "UT San Antonio",
+  "web": "https://utsa.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Texas_at_San_Antonio.png"
+  },
+  "founded": "1969",
+  "approximatePopulaton": 25892,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    29.58234,
+    -98.62122
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "San Antonio, TX",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

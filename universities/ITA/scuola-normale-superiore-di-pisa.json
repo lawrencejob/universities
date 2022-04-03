@@ -1,0 +1,27 @@
+{
+  "id": "scuola-normale-superiore-di-pisa",
+  "name": "Scuola Normale Superiore di Pisa",
+  "shortName": "SNS",
+  "web": "https://sns.it",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Scuola_Normale_Superiore_di_Pisa.jpg"
+  },
+  "founded": "1810",
+  "approximatePopulaton": 557,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    43.7196,
+    10.40033
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ITA",
+  "nearestCity": "Pisa",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

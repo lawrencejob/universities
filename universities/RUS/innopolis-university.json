@@ -1,0 +1,27 @@
+{
+  "id": "innopolis-university",
+  "name": "Innopolis University",
+  "shortName": "IU",
+  "web": "https://innopolis.university",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Innopolis_University.jpg"
+  },
+  "founded": "2012",
+  "approximatePopulaton": 771,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    55.75345,
+    48.74337
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Innopolis",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

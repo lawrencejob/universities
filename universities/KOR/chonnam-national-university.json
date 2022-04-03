@@ -1,0 +1,27 @@
+{
+  "id": "chonnam-national-university",
+  "name": "Chonnam National University",
+  "shortName": "CNU",
+  "web": "https://global.jnu.ac.kr",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Chonnam_National_University.png"
+  },
+  "founded": "1952",
+  "approximatePopulaton": 22835,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    35.17592,
+    126.90862
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "KOR",
+  "nearestCity": "Gwangju, Chonnam (Jeonnam) Province",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

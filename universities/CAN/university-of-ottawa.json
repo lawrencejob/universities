@@ -1,0 +1,27 @@
+{
+  "id": "university-of-ottawa",
+  "name": "University of Ottawa",
+  "shortName": "Ottawa U",
+  "web": "https://uottawa.ca",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Ottawa.png"
+  },
+  "founded": "1848",
+  "approximatePopulaton": 35140,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    45.42311,
+    -75.68315
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CAN",
+  "nearestCity": "Ottawa, ON ",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "university-of-st-gallen",
+  "name": "University of St. Gallen",
+  "shortName": "HSG",
+  "web": "https://unisg.ch",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_St._Gallen.png"
+  },
+  "founded": "1898",
+  "approximatePopulaton": 7759,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    47.43216,
+    9.37559
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHE",
+  "nearestCity": "St. Gallen",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

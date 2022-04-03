@@ -1,0 +1,27 @@
+{
+  "id": "samara-state-technical-university",
+  "name": "Samara State Technical University",
+  "shortName": "SSTU",
+  "web": "https://samgtu.ru",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Samara_State_Technical_University.png"
+  },
+  "founded": "1914",
+  "approximatePopulaton": 14139,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    53.21003,
+    50.12475
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Samara",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

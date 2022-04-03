@@ -1,0 +1,27 @@
+{
+  "id": "kyushu-institute-of-technology",
+  "name": "Kyushu Institute of Technology",
+  "shortName": "KIT",
+  "web": "https://kyutech.ac.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Kyushu_Institute_of_Technology.png"
+  },
+  "founded": "1949",
+  "approximatePopulaton": 5649,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    33.89415,
+    130.83925
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Kitakyushu and Iizuka, Fukuoka",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

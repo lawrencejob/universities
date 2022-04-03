@@ -1,0 +1,27 @@
+{
+  "id": "national-university-of-science-and-technology-misis",
+  "name": "National University of Science and Technology MISiS",
+  "shortName": "MISIS",
+  "web": "https://en.misis.ru",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_National_University_of_Science_and_Technology_MISiS_(Moscow_Institute_of_Steel_and_Alloys).png"
+  },
+  "founded": "1918",
+  "approximatePopulaton": 7168,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    55.72831,
+    37.60905
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Moscow",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

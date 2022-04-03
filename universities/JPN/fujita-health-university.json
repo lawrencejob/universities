@@ -1,0 +1,27 @@
+{
+  "id": "fujita-health-university",
+  "name": "Fujita Health University",
+  "shortName": "FHU",
+  "web": "https://fujita-hu.ac.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Fujita Health University.png"
+  },
+  "founded": "1964",
+  "approximatePopulaton": 3490,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    35.07184,
+    137.00127
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Toyoake, Aichi, Japan",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

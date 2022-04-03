@@ -1,0 +1,27 @@
+{
+  "id": "vellore-institute-of-technology",
+  "name": "Vellore Institute of Technology",
+  "shortName": "VIT",
+  "web": "https://vit.ac.in",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_VIT_University.jpg"
+  },
+  "founded": "1984",
+  "approximatePopulaton": 32943,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    12.97153,
+    79.15877
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "IND",
+  "nearestCity": "Vellore, Chennai",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "national-taiwan-normal-university",
+  "name": "National Taiwan Normal University",
+  "shortName": "NTNU",
+  "web": "https://ntnu.edu.tw",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Taiwan_Normal_University.png"
+  },
+  "founded": "1946",
+  "approximatePopulaton": 9854,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.02604,
+    121.52753
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "TWN",
+  "nearestCity": "Taipei",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

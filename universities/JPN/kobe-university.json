@@ -1,0 +1,27 @@
+{
+  "id": "kobe-university",
+  "name": "Kobe University",
+  "shortName": "KoU",
+  "web": "https://kobe-u.ac.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Kobe_University.png"
+  },
+  "founded": "1949",
+  "approximatePopulaton": 15676,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    34.72557,
+    135.23542
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Kobe",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

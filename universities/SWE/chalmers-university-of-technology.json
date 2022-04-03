@@ -1,0 +1,27 @@
+{
+  "id": "chalmers-university-of-technology",
+  "name": "Chalmers University of Technology",
+  "shortName": "Chalmers",
+  "web": "https://chalmers.se",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Chalmers_University_of_Technology.png"
+  },
+  "founded": "1829",
+  "approximatePopulaton": 8910,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    57.68837,
+    11.97764
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SWE",
+  "nearestCity": "Gothenburg",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

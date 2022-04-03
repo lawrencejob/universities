@@ -1,0 +1,27 @@
+{
+  "id": "al-kut-university-college",
+  "name": "Al-Kut University College",
+  "shortName": "AKUC",
+  "web": "https://alkutcollege.edu.iq",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Al_Kut_University_College.jpg"
+  },
+  "founded": "2012",
+  "approximatePopulaton": 4839,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    32.51034,
+    45.82179
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "IRQ",
+  "nearestCity": "Wasit, Iraq",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

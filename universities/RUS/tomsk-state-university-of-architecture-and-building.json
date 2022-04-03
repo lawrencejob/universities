@@ -1,0 +1,27 @@
+{
+  "id": "tomsk-state-university-of-architecture-and-building",
+  "name": "Tomsk State University of Architecture and Building",
+  "shortName": "TSUAB",
+  "web": "https://tsuab.ru",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Tomsk_State_University_of_Architecture_and_Building.png"
+  },
+  "founded": "1931",
+  "approximatePopulaton": 4137,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    56.49713,
+    84.95768
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Tomsk",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "kursk-state-medical-university",
+  "name": "Kursk State Medical University",
+  "shortName": "KSMU",
+  "web": "https://kurskmed.com",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Kursk_State_Medical_University.png"
+  },
+  "founded": "1935",
+  "approximatePopulaton": 7058,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    51.74906,
+    36.19481
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Kursk",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

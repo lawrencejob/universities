@@ -1,0 +1,27 @@
+{
+  "id": "jiangsu-university",
+  "name": "Jiangsu University",
+  "shortName": "SJU",
+  "web": "https://ujs.edu.cn",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Jiangsu_University.png"
+  },
+  "founded": "1902",
+  "approximatePopulaton": 36125,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    32.19932,
+    119.51428
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Zhenjiang",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

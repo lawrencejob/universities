@@ -1,0 +1,27 @@
+{
+  "id": "university-of-bergen",
+  "name": "University of Bergen",
+  "shortName": "UBergen",
+  "web": "https://uib.no",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Bergen.png"
+  },
+  "founded": "1946",
+  "approximatePopulaton": 14297,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    60.38783,
+    5.3218
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "NOR",
+  "nearestCity": "Bergen",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

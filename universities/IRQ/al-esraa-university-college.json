@@ -1,0 +1,27 @@
+{
+  "id": "al-esraa-university-college",
+  "name": "Al-Esraa University College",
+  "shortName": "AlEUC",
+  "web": "https://esraa.edu.iq",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Al-Esraa_University_College.jpg"
+  },
+  "founded": "2011",
+  "approximatePopulaton": 15245,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    33.31673,
+    44.42678
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "IRQ",
+  "nearestCity": "Baghdad",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

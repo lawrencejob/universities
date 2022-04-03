@@ -1,0 +1,27 @@
+{
+  "id": "national-technical-university-kharkiv-polytechnic-institute",
+  "name": "National Technical University Kharkiv Polytechnic Institute",
+  "shortName": "KhPI",
+  "web": "https://kpi.kharkov.ua",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Technical_University_Kharkiv_Polytechnic_Institute.png"
+  },
+  "founded": "1885",
+  "approximatePopulaton": 12141,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    50.00081,
+    36.24938
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "UKR",
+  "nearestCity": "Kharkiv",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

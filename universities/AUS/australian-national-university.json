@@ -1,0 +1,27 @@
+{
+  "id": "australian-national-university",
+  "name": "Australian National University",
+  "shortName": "ANU",
+  "web": "https://anu.edu.au",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Australian_National_University.png"
+  },
+  "founded": "1946",
+  "approximatePopulaton": 18801,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    -35.27773,
+    149.11852
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "AUS",
+  "nearestCity": "Canberra, ACT",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

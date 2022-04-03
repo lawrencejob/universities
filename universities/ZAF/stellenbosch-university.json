@@ -1,0 +1,27 @@
+{
+  "id": "stellenbosch-university",
+  "name": "Stellenbosch University",
+  "shortName": "SU",
+  "web": "https://sun.ac.za",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Stellenbosch_University.png"
+  },
+  "founded": "1866",
+  "approximatePopulaton": 24525,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    -33.93282,
+    18.86448
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ZAF",
+  "nearestCity": "Stellenbosch, Western Cape",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

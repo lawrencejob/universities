@@ -1,0 +1,27 @@
+{
+  "id": "hong-kong-university-of-science-and-technology",
+  "name": "Hong Kong University of Science and Technology",
+  "shortName": "HKUST",
+  "web": "https://ust.hk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Hong_Kong_University_of_Science_and_Technology.png"
+  },
+  "founded": "1991",
+  "approximatePopulaton": 9976,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    22.33643,
+    114.26547
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "HKG",
+  "nearestCity": "Clear Water Bay, New Territories",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

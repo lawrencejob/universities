@@ -1,0 +1,27 @@
+{
+  "id": "national-university-of-ostroh-academy",
+  "name": "National University of Ostroh Academy",
+  "shortName": "NUOA",
+  "web": "https://oa.edu.ua",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_National_University_of_Ostroh_Academy.png"
+  },
+  "founded": "1576",
+  "approximatePopulaton": 2973,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    50.32929,
+    26.51268
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "UKR",
+  "nearestCity": "Ostroh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

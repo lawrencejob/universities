@@ -1,0 +1,27 @@
+{
+  "id": "university-of-canterbury",
+  "name": "University of Canterbury",
+  "shortName": "Cantuar. / Cant.",
+  "web": "https://canterbury.ac.nz",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Canterbury.png"
+  },
+  "founded": "1873",
+  "approximatePopulaton": 14069,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    -43.52351,
+    172.58397
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "NZL",
+  "nearestCity": "Christchurch, Canterbury",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

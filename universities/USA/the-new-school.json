@@ -1,0 +1,27 @@
+{
+  "id": "the-new-school",
+  "name": "The New School",
+  "shortName": "NS",
+  "web": "https://newschool.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_The_New_School.jpg"
+  },
+  "founded": "1919",
+  "approximatePopulaton": 8823,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    40.7355,
+    -73.99712
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "New York City",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

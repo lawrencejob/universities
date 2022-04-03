@@ -1,0 +1,27 @@
+{
+  "id": "irkutsk-state-university",
+  "name": "Irkutsk State University",
+  "shortName": "ISU",
+  "web": "https://isu.ru",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Irkutsk_State_University.jpg"
+  },
+  "founded": "1918",
+  "approximatePopulaton": 12577,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    52.27659,
+    104.27779
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Irkutsk",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

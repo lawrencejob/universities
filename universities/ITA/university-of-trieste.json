@@ -1,0 +1,27 @@
+{
+  "id": "university-of-trieste",
+  "name": "University of Trieste",
+  "shortName": "UNITS",
+  "web": "https://units.it/",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Trieste.png"
+  },
+  "founded": "1924",
+  "approximatePopulaton": 16217,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    45.65865,
+    13.79348
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ITA",
+  "nearestCity": "Trieste",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

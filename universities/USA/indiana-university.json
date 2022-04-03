@@ -1,0 +1,27 @@
+{
+  "id": "indiana-university",
+  "name": "Indiana University",
+  "shortName": "IU",
+  "web": "https://indiana.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Indiana_University.png"
+  },
+  "founded": "1820",
+  "approximatePopulaton": 67054,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    39.17658,
+    -86.51304
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Bloomington, IN",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

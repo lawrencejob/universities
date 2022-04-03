@@ -1,0 +1,27 @@
+{
+  "id": "yokohama-national-university",
+  "name": "Yokohama National University",
+  "shortName": "Yokokoku",
+  "web": "https://ynu.ac.jp",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Yokohama_National_University.png"
+  },
+  "founded": "1876",
+  "approximatePopulaton": 10120,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    35.47466,
+    139.58816
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "JPN",
+  "nearestCity": "Yokohama, Kanagawa",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

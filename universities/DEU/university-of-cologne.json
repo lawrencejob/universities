@@ -1,0 +1,27 @@
+{
+  "id": "university-of-cologne",
+  "name": "University of Cologne",
+  "shortName": "U Cologne",
+  "web": "https://uni-koeln.de",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Cologne.png"
+  },
+  "founded": "1919",
+  "approximatePopulaton": 36965,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    50.92809,
+    6.92873
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "DEU",
+  "nearestCity": "Cologne, NRW",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

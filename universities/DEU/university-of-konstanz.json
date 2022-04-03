@@ -1,0 +1,27 @@
+{
+  "id": "university-of-konstanz",
+  "name": "University of Konstanz",
+  "shortName": "UK",
+  "web": "https://uni-konstanz.de",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Konstanz.png"
+  },
+  "founded": "1966",
+  "approximatePopulaton": 11553,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    47.68941,
+    9.18688
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "DEU",
+  "nearestCity": "Konstanz",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

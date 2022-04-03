@@ -1,0 +1,27 @@
+{
+  "id": "glasgow-caledonian-university",
+  "name": "Glasgow Caledonian University",
+  "shortName": "GCU",
+  "web": "https://gcu.ac.uk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Glasgow_Caledonian_University.png"
+  },
+  "founded": "1993",
+  "approximatePopulaton": 13880,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    55.86616,
+    -4.25079
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "GBR",
+  "nearestCity": "Glasgow",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

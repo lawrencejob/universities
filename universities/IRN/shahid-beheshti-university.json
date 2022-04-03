@@ -1,0 +1,27 @@
+{
+  "id": "shahid-beheshti-university",
+  "name": "Shahid Beheshti University",
+  "shortName": "SBU",
+  "web": "https://en.sbu.ac.ir",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Shahid_Beheshti_University.jpg"
+  },
+  "founded": "1959",
+  "approximatePopulaton": 18438,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    35.79898,
+    51.39469
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "IRN",
+  "nearestCity": "Tehran",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

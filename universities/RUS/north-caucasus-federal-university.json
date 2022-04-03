@@ -1,0 +1,27 @@
+{
+  "id": "north-caucasus-federal-university",
+  "name": "North Caucasus Federal University",
+  "shortName": "NCFU",
+  "web": "https://ncfu.ru",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_North_Caucasus_Federal_University.png"
+  },
+  "founded": "2012",
+  "approximatePopulaton": 22847,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    45.04288,
+    41.96217
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "RUS",
+  "nearestCity": "Stavropol",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

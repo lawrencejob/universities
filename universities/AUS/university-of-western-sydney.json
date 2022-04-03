@@ -1,0 +1,27 @@
+{
+  "id": "university-of-western-sydney",
+  "name": "University of Western Sydney",
+  "shortName": "UWS",
+  "web": "https://uws.edu.au",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Western_Sydney.png"
+  },
+  "founded": "1989",
+  "approximatePopulaton": 34750,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    -33.81202,
+    151.02515
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "AUS",
+  "nearestCity": "Sydney, NSW",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

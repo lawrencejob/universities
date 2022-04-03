@@ -1,0 +1,27 @@
+{
+  "id": "arab-american-university-aaup",
+  "name": "Arab American University (AAUP)",
+  "shortName": "AAUP",
+  "web": "https://aaup.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Arab American University (AAUP).png"
+  },
+  "founded": "2000",
+  "approximatePopulaton": 11346,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    32.46674,
+    35.29372
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "PSE",
+  "nearestCity": "Jenin - Palestine",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

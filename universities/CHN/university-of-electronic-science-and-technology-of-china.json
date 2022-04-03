@@ -1,0 +1,27 @@
+{
+  "id": "university-of-electronic-science-and-technology-of-china",
+  "name": "University of Electronic Science and Technology of China",
+  "shortName": "UESTC",
+  "web": "https://uestc.edu.cn",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Electronic_Science_and_Technology_of_China.jpg"
+  },
+  "founded": "1956",
+  "approximatePopulaton": 32932,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    30.67514,
+    104.1004
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Chengdu",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

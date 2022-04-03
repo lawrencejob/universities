@@ -1,0 +1,27 @@
+{
+  "id": "victoria-university-of-wellington",
+  "name": "Victoria University of Wellington",
+  "shortName": "VUW",
+  "web": "https://victoria.ac.nz",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Victoria_University_of_Wellington.png"
+  },
+  "founded": "1897",
+  "approximatePopulaton": 17442,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    -41.29047,
+    174.76876
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "NZL",
+  "nearestCity": "Wellington",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

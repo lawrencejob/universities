@@ -1,0 +1,27 @@
+{
+  "id": "dunarea-de-jos-university-of-galati",
+  "name": "Dunarea de Jos University of Galati",
+  "shortName": "UG",
+  "web": "https://ugal.ro",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Dunarea de Jos University of Galati.jpg"
+  },
+  "founded": "1974",
+  "approximatePopulaton": 12383,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    45.43934,
+    28.05596
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ROU",
+  "nearestCity": "Romania\\n",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "universite-libre-de-bruxelles",
+  "name": "Universite Libre de Bruxelles",
+  "shortName": "ULB",
+  "web": "https://ulb.ac.be",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Universite_Libre_de_Bruxelles.png"
+  },
+  "founded": "1834",
+  "approximatePopulaton": 24157,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    50.81319,
+    4.38218
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "BEL",
+  "nearestCity": "Brussels",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

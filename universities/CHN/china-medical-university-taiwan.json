@@ -1,0 +1,27 @@
+{
+  "id": "china-medical-university-taiwan",
+  "name": "China Medical University (Taiwan)",
+  "shortName": "CMU",
+  "web": "https://cmu.edu.tw",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_China_Medical_University_Taiwan.png"
+  },
+  "founded": "1958",
+  "approximatePopulaton": 7633,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.15632,
+    120.6801
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Taichung",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

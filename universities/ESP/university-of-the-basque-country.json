@@ -1,0 +1,27 @@
+{
+  "id": "university-of-the-basque-country",
+  "name": "University of the Basque Country",
+  "shortName": "UPV/EHU",
+  "web": "https://ehu.eus",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_the_Basque_Country.png"
+  },
+  "founded": "1980",
+  "approximatePopulaton": 42724,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    43.33093,
+    -2.96786
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ESP",
+  "nearestCity": "San Sebastian",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

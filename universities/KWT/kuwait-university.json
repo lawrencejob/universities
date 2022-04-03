@@ -1,0 +1,27 @@
+{
+  "id": "kuwait-university",
+  "name": "Kuwait University",
+  "shortName": "KU",
+  "web": "https://kuniv.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Kuwait_University.png"
+  },
+  "founded": "1966",
+  "approximatePopulaton": 36853,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    29.33991,
+    47.91809
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "KWT",
+  "nearestCity": "Kuwait City",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

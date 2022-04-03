@@ -1,0 +1,27 @@
+{
+  "id": "university-college-cork",
+  "name": "University College Cork",
+  "shortName": "UCC",
+  "web": "https://ucc.ie",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_College_Cork.png"
+  },
+  "founded": "1845",
+  "approximatePopulaton": 17727,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    51.8921,
+    -8.49322
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "IRL",
+  "nearestCity": "Cork",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

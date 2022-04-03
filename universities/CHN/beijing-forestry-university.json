@@ -1,0 +1,27 @@
+{
+  "id": "beijing-forestry-university",
+  "name": "Beijing Forestry University",
+  "shortName": "BJFU",
+  "web": "https://m.bjfu.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Beijing Forestry University.jpg"
+  },
+  "founded": "1952",
+  "approximatePopulaton": 19387,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    40.00521,
+    116.35006
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Haidian, Beijing",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

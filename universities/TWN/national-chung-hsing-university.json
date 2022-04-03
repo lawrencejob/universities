@@ -1,0 +1,27 @@
+{
+  "id": "national-chung-hsing-university",
+  "name": "National Chung Hsing University",
+  "shortName": "NCHU",
+  "web": "https://nchu.edu.tw",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_National_Chung_Hsing_University.png"
+  },
+  "founded": "1919",
+  "approximatePopulaton": 15184,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.12353,
+    120.67533
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "TWN",
+  "nearestCity": "South District, Taichung",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

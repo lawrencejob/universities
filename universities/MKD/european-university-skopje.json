@@ -1,0 +1,27 @@
+{
+  "id": "european-university-skopje",
+  "name": "European University Skopje",
+  "shortName": "EU",
+  "web": "https://eu.edu.mk",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_European_University_-_Republic_of_Macedonia.png"
+  },
+  "founded": "2001",
+  "approximatePopulaton": 781,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    41.99519,
+    21.42397
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "MKD",
+  "nearestCity": "Skopje",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

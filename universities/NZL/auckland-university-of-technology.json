@@ -1,0 +1,27 @@
+{
+  "id": "auckland-university-of-technology",
+  "name": "Auckland University of Technology",
+  "shortName": "AUT",
+  "web": "https://aut.ac.nz",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Auckland_University_of_Technology.png"
+  },
+  "founded": "2000",
+  "approximatePopulaton": 17909,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    -36.85323,
+    174.76734
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "NZL",
+  "nearestCity": "Auckland",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

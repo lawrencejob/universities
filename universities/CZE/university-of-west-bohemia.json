@@ -1,0 +1,27 @@
+{
+  "id": "university-of-west-bohemia",
+  "name": "University of West Bohemia",
+  "shortName": "ZCU",
+  "web": "https://zcu.cz/en/",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_West_Bohemia.png"
+  },
+  "founded": "1991",
+  "approximatePopulaton": 11730,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    49.7236,
+    13.35154
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CZE",
+  "nearestCity": "Pilsen ",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "flinders-university",
+  "name": "Flinders University",
+  "shortName": "FU",
+  "web": "https://flinders.edu.au",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Flinders_University.png"
+  },
+  "founded": "1966",
+  "approximatePopulaton": 17167,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    -35.02266,
+    138.56944
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "AUS",
+  "nearestCity": "Adelaide, SA",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

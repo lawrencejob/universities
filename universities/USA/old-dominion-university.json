@@ -1,0 +1,27 @@
+{
+  "id": "old-dominion-university",
+  "name": "Old Dominion University",
+  "shortName": "ODU",
+  "web": "https://odu.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Old_Dominion_University.png"
+  },
+  "founded": "1930",
+  "approximatePopulaton": 19237,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    36.88555,
+    -76.30678
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Norfolk, VA",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

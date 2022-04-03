@@ -1,0 +1,27 @@
+{
+  "id": "hanyang-university",
+  "name": "Hanyang University",
+  "shortName": "NYU",
+  "web": "https://hanyang.ac.kr",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Hanyang_University.png"
+  },
+  "founded": "1939",
+  "approximatePopulaton": 20019,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    37.55721,
+    127.0453
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "KOR",
+  "nearestCity": "Seoul",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

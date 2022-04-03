@@ -1,0 +1,27 @@
+{
+  "id": "johns-hopkins-university",
+  "name": "Johns Hopkins University",
+  "shortName": "JHU / Hopkins",
+  "web": "https://jhu.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Johns_Hopkins_University.png"
+  },
+  "founded": "1876",
+  "approximatePopulaton": 16432,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    39.32991,
+    -76.62049
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Baltimore, MD",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

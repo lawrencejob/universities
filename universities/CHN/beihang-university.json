@@ -1,0 +1,27 @@
+{
+  "id": "beihang-university",
+  "name": "Beihang University",
+  "shortName": "BUAA",
+  "web": "https://buaa.edu.cn",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Beihang_University.jpg"
+  },
+  "founded": "1952",
+  "approximatePopulaton": 30172,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    39.98091,
+    116.34729
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "CHN",
+  "nearestCity": "Beijing",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

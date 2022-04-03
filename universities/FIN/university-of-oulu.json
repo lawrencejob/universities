@@ -1,0 +1,27 @@
+{
+  "id": "university-of-oulu",
+  "name": "University of Oulu",
+  "shortName": "UO",
+  "web": "https://oulu.fi/english",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Oulu.jpg"
+  },
+  "founded": "1958",
+  "approximatePopulaton": 10086,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    65.05931,
+    25.46636
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "FIN",
+  "nearestCity": "Oulu",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

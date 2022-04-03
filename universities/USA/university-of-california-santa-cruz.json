@@ -1,0 +1,27 @@
+{
+  "id": "university-of-california-santa-cruz",
+  "name": "University of California, Santa Cruz",
+  "shortName": "UC Santa Cruz",
+  "web": "https://ucsc.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_California,_Santa_Cruz.png"
+  },
+  "founded": "1965",
+  "approximatePopulaton": 19457,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    36.99142,
+    -122.06087
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "USA",
+  "nearestCity": "Santa Cruz, CA",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

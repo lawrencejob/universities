@@ -1,0 +1,27 @@
+{
+  "id": "monterrey-institute-of-technology-and-higher-education",
+  "name": "Monterrey Institute of Technology and Higher Education",
+  "shortName": "ITESM",
+  "web": "https://itesm.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Monterrey_Institute_of_Technology_and_Higher_Education.png"
+  },
+  "founded": "1943",
+  "approximatePopulaton": 14683,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.65153,
+    -100.28959
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "MEX",
+  "nearestCity": "Monterrey, Nuevo Leon",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

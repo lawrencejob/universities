@@ -1,0 +1,27 @@
+{
+  "id": "esic-business-and-marketing-school",
+  "name": "ESIC Business and Marketing School",
+  "shortName": "ESIC",
+  "web": "https://esic.edu",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_ESIC_Business_and_Marketing_School.jpg"
+  },
+  "founded": "1965",
+  "approximatePopulaton": 5618,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    41.39613,
+    2.14591
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ESP",
+  "nearestCity": "Madrid",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

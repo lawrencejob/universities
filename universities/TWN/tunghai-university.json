@@ -1,0 +1,27 @@
+{
+  "id": "tunghai-university",
+  "name": "Tunghai University",
+  "shortName": "THU",
+  "web": "https://thu.edu.tw",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_Tunghai_University.png"
+  },
+  "founded": "1955",
+  "approximatePopulaton": 15783,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.18159,
+    120.60312
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "TWN",
+  "nearestCity": "Xitun, Taichung",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

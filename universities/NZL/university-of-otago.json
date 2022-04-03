@@ -1,0 +1,27 @@
+{
+  "id": "university-of-otago",
+  "name": "University of Otago",
+  "shortName": "UO",
+  "web": "https://otago.ac.nz",
+  "logo": {
+    "type": "insecure_reference",
+    "url": "http://roundranking.com/images_rur/Logo/Logo_University_of_Otago.png"
+  },
+  "founded": "1869",
+  "approximatePopulaton": 18571,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    -45.86468,
+    170.5144
+  ],
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "NZL",
+  "nearestCity": "Dunedin, Otago",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}
