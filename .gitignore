@@ -1,2 +1,3 @@
 scripts/node_modules
-scripts/rr*/
+scripts/importers/rr*/
+.DS_Store
