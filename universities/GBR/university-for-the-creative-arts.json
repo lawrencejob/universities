@@ -1,9 +1,13 @@
 {
   "id": "university-for-the-creative-arts",
   "countryIsoAlpha3": "GBR",
-  "name": "University for the Creative Arts ",
+  "name": "University for the Creative Arts",
   "coord": [
     51.215684,
     -0.805973
-  ]
+  ],
+  "address": "Falkner Road\nFarnham\nSurrey\nGU9 7DS\nUnited Kingdom",
+  "email": "enquiries@uca.ac.uk",
+  "UKPRN": "10006427",
+  "web": "https://www.uca.ac.uk"
 }

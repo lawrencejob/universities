@@ -1,7 +1,11 @@
 {
   "id": "city-university",
   "countryIsoAlpha3": "GBR",
-  "name": "The City University",
+  "name": "City, University of London",
+  "UKPRN": "10001478",
+  "address": "Northampton Square\nLondon\nEC1V 0HB\nUnited Kingdom",
+  "email": "enquiries@city.ac.uk",
+  "web": "https://www.city.ac.uk",
   "coord": [
     51.527704,
     -0.102614

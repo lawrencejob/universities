@@ -10,6 +10,9 @@ export interface Institution {
     "normalisedRanking": number,
     "modesOfStudy": ("undergraduate" | "postgraduate-taught" | "postgraduate-research")[], // discriminate between postgrad-taught and postgrad-research?
 
+
+    "UKPRN"?: string,
+
     // vague position on the map where their main marker should appear (center of operations)
     "coord": coord,
     "campusType": "city" | "campus", // city or campus
@@ -21,6 +24,8 @@ export interface Institution {
         "name": string
     }[];
     "countryIsoAlpha3": IsoAlpha3Country,
+    "address": string,
+    "email": string,
     
     // data reliability
     "curated": string, // date last updated by hand

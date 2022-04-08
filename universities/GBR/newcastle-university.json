@@ -1,8 +1,8 @@
 {
   "id": "newcastle-university",
-  "name": "Newcastle University",
+  "name": "University of Newcastle upon Tyne",
   "shortName": "NU",
-  "web": "https://ncl.ac.uk",
+  "web": "https://www.ncl.ac.uk",
   "founded": "1963",
   "approximatePopulaton": 25235,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Newcastle Upon Tyne\nTyne and Wear\nNE1 7RU\nUnited Kingdom",
+  "email": "press.office@ncl.ac.uk",
+  "UKPRN": "10007799"
 }

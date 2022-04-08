@@ -1,8 +1,8 @@
 {
   "id": "university-of-sheffield",
-  "name": "University of Sheffield",
+  "name": "The University of Sheffield",
   "shortName": "N/A",
-  "web": "https://sheffield.ac.uk",
+  "web": "https://www.sheffield.ac.uk/",
   "founded": "1905",
   "approximatePopulaton": 27065,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Western Bank\nSheffield\nSouth Yorkshire\nS10 2TN\nUnited Kingdom",
+  "email": "uso-admin@sheffield.ac.uk",
+  "UKPRN": "10007157"
 }

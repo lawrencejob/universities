@@ -2,7 +2,7 @@
   "id": "university-of-plymouth",
   "name": "University of Plymouth",
   "shortName": "N/A",
-  "web": "https://plymouth.ac.uk",
+  "web": "https://www.plymouth.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 18055,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Drake Circus\nPlymouth\nDevon\nPL4 8AA\nUnited Kingdom",
+  "email": "generalenquiries@plymouth.ac.uk",
+  "UKPRN": "10007801"
 }

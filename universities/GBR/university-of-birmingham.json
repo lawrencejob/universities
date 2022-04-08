@@ -1,8 +1,8 @@
 {
   "id": "university-of-birmingham",
-  "name": "University of Birmingham",
+  "name": "The University of Birmingham",
   "shortName": "Ubirmingham",
-  "web": "https://birmingham.ac.uk",
+  "web": "https://www.birmingham.ac.uk",
   "founded": "1900",
   "approximatePopulaton": 31390,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "University of Birmingham\nEdgbaston\nBirmingham\nB15 2TT\nUnited Kingdom",
+  "email": "https://www.birmingham.ac.uk/contact/index.aspx",
+  "UKPRN": "10006840"
 }

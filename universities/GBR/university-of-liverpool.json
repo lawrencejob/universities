@@ -1,8 +1,8 @@
 {
   "id": "university-of-liverpool",
-  "name": "University of Liverpool",
+  "name": "The University of Liverpool",
   "shortName": "UOLe",
-  "web": "https://liv.ac.uk",
+  "web": "https://www.liverpool.ac.uk",
   "founded": "1903",
   "approximatePopulaton": 26035,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Foundation Building\n765 Brownlow Hill\nLiverpool\nL69 7ZX\nUnited Kingdom",
+  "email": "enquiries@liverpool.ac.uk",
+  "UKPRN": "10006842"
 }

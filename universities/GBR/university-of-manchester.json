@@ -1,8 +1,8 @@
 {
   "id": "university-of-manchester",
-  "name": "University of Manchester",
+  "name": "The University of Manchester",
   "shortName": "UoM",
-  "web": "https://manchester.ac.uk",
+  "web": "https://www.manchester.ac.uk",
   "founded": "1824",
   "approximatePopulaton": 37575,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Oxford Road\nManchester\nM13 9PL\nUnited Kingdom",
+  "email": "https://www.manchester.ac.uk/connect/contact-us",
+  "UKPRN": "10007798"
 }

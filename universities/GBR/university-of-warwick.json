@@ -1,8 +1,8 @@
 {
   "id": "university-of-warwick",
-  "name": "University of Warwick",
+  "name": "The University of Warwick",
   "shortName": "Warwick",
-  "web": "https://warwick.ac.uk",
+  "web": "https://www.warwick.ac.uk",
   "founded": "1965",
   "approximatePopulaton": 22430,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "University House\nKirby Corner Road\nCoventry\nCV4 8UW\nUnited Kingdom",
+  "email": "",
+  "UKPRN": "10007163"
 }

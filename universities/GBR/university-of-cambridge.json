@@ -1,8 +1,8 @@
 {
   "id": "university-of-cambridge",
-  "name": "University of Cambridge",
+  "name": "The Chancellor, Masters, and Scholars of the University of Cambridge",
   "shortName": "Cambridge",
-  "web": "https://cam.ac.uk",
+  "web": "https://www.cam.ac.uk/",
   "founded": "1209",
   "approximatePopulaton": 19580,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "The Old Schools\nTrinity Lane\nCambridge\nCambridgeshire\nCB2 1TN\nUnited Kingdom",
+  "email": "communications@admin.cam.ac.uk",
+  "UKPRN": "10007788"
 }

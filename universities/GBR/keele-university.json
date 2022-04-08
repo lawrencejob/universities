@@ -1,8 +1,8 @@
 {
   "id": "keele-university",
-  "name": "Keele University",
+  "name": "University of Keele",
   "shortName": "KU",
-  "web": "https://keele.ac.uk",
+  "web": "https://www.keele.ac.uk",
   "founded": "1949",
   "approximatePopulaton": 9055,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Keele\nStaffordshire\nST5 5BG\nUnited Kingdom",
+  "email": "governance@keele.ac.uk",
+  "UKPRN": "10007767"
 }

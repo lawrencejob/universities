@@ -1,0 +1,13 @@
+{
+  "id": "solent-university",
+  "countryIsoAlpha3": "GBR",
+  "name": "Solent University",
+  "coord": [
+    50.907747,
+    -1.400166
+  ],
+  "address": "East Park Terrace\nSouthampton\nSO14 0YN\nUnited Kingdom",
+  "email": "ask@solent.ac.uk",
+  "UKPRN": "10006022",
+  "web": "https://www.solent.ac.uk"
+}

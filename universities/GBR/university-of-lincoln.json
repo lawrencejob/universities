@@ -1,9 +1,13 @@
 {
   "id": "university-of-lincoln",
   "countryIsoAlpha3": "GBR",
-  "name": "The University of Lincoln",
+  "name": "University of Lincoln",
   "coord": [
     53.228709,
     -0.548641
-  ]
+  ],
+  "address": "Brayford Pool\nLincoln\nLN6 7TS \nUnited Kingdom",
+  "email": "enquiries@lincoln.ac.uk",
+  "UKPRN": "10007151",
+  "web": "https://www.lincoln.ac.uk"
 }

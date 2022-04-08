@@ -1,9 +1,13 @@
 {
-  "id": "university-campus-suffolk",
+  "id": "university-of-suffolk",
   "countryIsoAlpha3": "GBR",
-  "name": "University Campus Suffolk",
+  "name": "University of Suffolk",
   "coord": [
     52.052392,
     1.163459
-  ]
+  ],
+  "address": "Waterfront Building\nNeptune Quay\nIpswich\nSuffolk\nIP4 1QJ\nUnited Kingdom",
+  "email": "infozone@uos.ac.uk",
+  "UKPRN": "10014001",
+  "web": "https://www.uos.ac.uk"
 }

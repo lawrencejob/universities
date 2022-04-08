@@ -2,7 +2,7 @@
   "id": "university-college-london",
   "name": "University College London",
   "shortName": "UCL",
-  "web": "https://ucl.ac.uk",
+  "web": "https://www.ucl.ac.uk/",
   "founded": "1826",
   "approximatePopulaton": 34785,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Gower Street\nLondon\nWC1E 6BT\nUnited Kingdom",
+  "email": "study@ucl.ac.uk",
+  "UKPRN": "10007784"
 }

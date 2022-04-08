@@ -2,7 +2,7 @@
   "id": "liverpool-john-moores-university",
   "name": "Liverpool John Moores University",
   "shortName": "LJMU",
-  "web": "https://ljmu.ac.uk",
+  "web": "https://www.ljmu.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 20370,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Student Life Building\n10 Copperas Hill\nLiverpool\nL3 5AH\nUnited Kingdom",
+  "email": "communications@ljmu.ac.uk",
+  "UKPRN": "10003957"
 }

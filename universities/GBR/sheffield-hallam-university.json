@@ -2,7 +2,7 @@
   "id": "sheffield-hallam-university",
   "name": "Sheffield Hallam University",
   "shortName": "SHU",
-  "web": "https://shu.ac.uk",
+  "web": "https://www.shu.ac.uk",
   "founded": "1992",
   "approximatePopulaton": 26540,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Howard Street \nCity Campus \nSheffield \nS1 1WB\nUnited Kingdom",
+  "email": "enquiries@shu.ac.uk",
+  "UKPRN": "10005790"
 }

@@ -1,9 +1,13 @@
 {
   "id": "royal-academy-of-music",
   "countryIsoAlpha3": "GBR",
-  "name": "Royal Academy of Music",
+  "name": "The Royal Academy of Music",
   "coord": [
     51.523497,
     -0.1517
-  ]
+  ],
+  "address": "Marylebone Road\nLondon\nNW1 5HT\nUnited Kingdom",
+  "email": "registry@ram.ac.uk",
+  "UKPRN": "10007835",
+  "web": "https://www.ram.ac.uk"
 }

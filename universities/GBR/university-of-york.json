@@ -2,7 +2,7 @@
   "id": "university-of-york",
   "name": "University of York",
   "shortName": "Ebor",
-  "web": "https://york.ac.uk",
+  "web": "https://www.york.ac.uk",
   "founded": "1963",
   "approximatePopulaton": 17105,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Heslington\nYork\nYO10 5DD\nUnited Kingdom",
+  "email": "admissions@york.ac.uk",
+  "UKPRN": "10007167"
 }

@@ -1,8 +1,8 @@
 {
   "id": "imperial-college-london",
-  "name": "Imperial College London",
+  "name": "Imperial College of Science, Technology and Medicine",
   "shortName": "ICL",
-  "web": "https://imperial.ac.uk",
+  "web": "https://www.imperial.ac.uk",
   "founded": "1907",
   "approximatePopulaton": 17050,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Exhibition Road\nLondon\nSW7 2AZ\nUnited Kingdom",
+  "email": "",
+  "UKPRN": "10003270"
 }

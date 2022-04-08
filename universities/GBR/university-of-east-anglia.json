@@ -1,8 +1,8 @@
 {
   "id": "university-of-east-anglia",
-  "name": "University of East Anglia",
+  "name": "The University of East Anglia",
   "shortName": "UEA",
-  "web": "https://uea.ac.uk",
+  "web": "https://www.uea.ac.uk",
   "founded": "1963",
   "approximatePopulaton": 16190,
   "normalisedRanking": null,
@@ -19,5 +19,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "address": "Norwich Research Park\nNorwich\nNR4 7TJ\nUnited Kingdom",
+  "email": "communications@uea.ac.uk",
+  "UKPRN": "10007789"
 }
