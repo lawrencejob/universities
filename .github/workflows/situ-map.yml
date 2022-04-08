@@ -15,7 +15,8 @@ jobs:
 
     - name: Setup PNPM
       uses: pnpm/action-setup@v2.2.1
-      working-directory: './scripts'
+      with:
+        dest: './scripts'
 
     - name: Use Node.js 16
       uses: actions/setup-node@v3
