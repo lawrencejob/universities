@@ -1,0 +1,258 @@
+[
+    {
+        "id": "accounting-and-finance",
+        "name": "Accounting and Finance"
+    },
+    {
+        "id": "aeronautical-and-manufacturing-engineering",
+        "name": "Aeronautical and Manufacturing Engineering"
+    },
+    {
+        "id": "agriculture-and-forestry",
+        "name": "Agriculture and Forestry"
+    },
+    {
+        "id": "anatomy-and-physiology",
+        "name": "Anatomy and Physiology"
+    },
+    {
+        "id": "anthropology",
+        "name": "Anthropology"
+    },
+    {
+        "id": "archaeology",
+        "name": "Archaeology"
+    },
+    {
+        "id": "architecture",
+        "name": "Architecture"
+    },
+    {
+        "id": "art-and-design",
+        "name": "Art and Design"
+    },
+    {
+        "id": "biological-sciences",
+        "name": "Biological Sciences"
+    },
+    {
+        "id": "building",
+        "name": "Building"
+    },
+    {
+        "id": "business-and-management-studies",
+        "name": "Business and Management Studies"
+    },
+    {
+        "id": "chemical-engineering",
+        "name": "Chemical Engineering"
+    },
+    {
+        "id": "chemistry",
+        "name": "Chemistry"
+    },
+    {
+        "id": "civil-engineering",
+        "name": "Civil Engineering"
+    },
+    {
+        "id": "classics-and-ancient-history",
+        "name": "Classics and Ancient History"
+    },
+    {
+        "id": "communication-and-media-studies",
+        "name": "Communication and Media Studies"
+    },
+    {
+        "id": "complementary-medicine",
+        "name": "Complementary Medicine"
+    },
+    {
+        "id": "computer-science",
+        "name": "Computer Science"
+    },
+    {
+        "id": "counselling",
+        "name": "Counselling"
+    },
+    {
+        "id": "creative-writing",
+        "name": "Creative Writing"
+    },
+    {
+        "id": "criminology",
+        "name": "Criminology"
+    },
+    {
+        "id": "dentistry",
+        "name": "Dentistry"
+    },
+    {
+        "id": "drama-dance-and-cinematics",
+        "name": "Drama Dance and Cinematics"
+    },
+    {
+        "id": "economics",
+        "name": "Economics"
+    },
+    {
+        "id": "education",
+        "name": "Education"
+    },
+    {
+        "id": "electrical-and-electronic-engineering",
+        "name": "Electrical and Electronic Engineering"
+    },
+    {
+        "id": "english",
+        "name": "English"
+    },
+    {
+        "id": "fashion",
+        "name": "Fashion"
+    },
+    {
+        "id": "film-making",
+        "name": "Film Making"
+    },
+    {
+        "id": "food-science",
+        "name": "Food Science"
+    },
+    {
+        "id": "forensic-science",
+        "name": "Forensic Science"
+    },
+    {
+        "id": "general-engineering",
+        "name": "General Engineering"
+    },
+    {
+        "id": "geography-and-environmental-sciences",
+        "name": "Geography and Environmental Sciences"
+    },
+    {
+        "id": "geology",
+        "name": "Geology"
+    },
+    {
+        "id": "health-and-social-care",
+        "name": "Health And Social Care"
+    },
+    {
+        "id": "history",
+        "name": "History"
+    },
+    {
+        "id": "history-of-art-architecture-and-design",
+        "name": "History of Art Architecture and Design"
+    },
+    {
+        "id": "hospitality-leisure-recreation-and-tourism",
+        "name": "Hospitality Leisure Recreation and Tourism"
+    },
+    {
+        "id": "information-technology",
+        "name": "Information Technology"
+    },
+    {
+        "id": "land-and-property-management",
+        "name": "Land and Property Management"
+    },
+    {
+        "id": "law",
+        "name": "Law"
+    },
+    {
+        "id": "linguistics",
+        "name": "Linguistics"
+    },
+    {
+        "id": "marketing",
+        "name": "Marketing"
+    },
+    {
+        "id": "materials-technology",
+        "name": "Materials Technology"
+    },
+    {
+        "id": "mathematics",
+        "name": "Mathematics"
+    },
+    {
+        "id": "mechanical-engineering",
+        "name": "Mechanical Engineering"
+    },
+    {
+        "id": "medical-technology",
+        "name": "Medical Technology"
+    },
+    {
+        "id": "medicine",
+        "name": "Medicine"
+    },
+    {
+        "id": "music",
+        "name": "Music"
+    },
+    {
+        "id": "nursing",
+        "name": "Nursing"
+    },
+    {
+        "id": "occupational-therapy",
+        "name": "Occupational Therapy"
+    },
+    {
+        "id": "pharmacology-and-pharmacy",
+        "name": "Pharmacology and Pharmacy"
+    },
+    {
+        "id": "philosophy",
+        "name": "Philosophy"
+    },
+    {
+        "id": "physics-and-astronomy",
+        "name": "Physics and Astronomy"
+    },
+    {
+        "id": "physiotherapy",
+        "name": "Physiotherapy"
+    },
+    {
+        "id": "politics",
+        "name": "Politics"
+    },
+    {
+        "id": "psychology",
+        "name": "Psychology"
+    },
+    {
+        "id": "robotics",
+        "name": "Robotics"
+    },
+    {
+        "id": "social-policy",
+        "name": "Social Policy"
+    },
+    {
+        "id": "social-work",
+        "name": "Social Work"
+    },
+    {
+        "id": "sociology",
+        "name": "Sociology"
+    },
+    {
+        "id": "sports-science",
+        "name": "Sports Science"
+    },
+    {
+        "id": "veterinary-medicine",
+        "name": "Veterinary Medicine"
+    },
+    {
+        "id": "youth-work",
+        "name": "Youth Work"
+    }
+]
