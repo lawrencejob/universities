@@ -30,3 +30,9 @@ jobs:
       run: |
         pnpm install
         pnpm run export:situ-map
+
+    - name: Publish
+      uses: actions/upload-artifact@v3
+      with:
+        name: situ-map-data
+        path: ./scripts/situ-map.export.json

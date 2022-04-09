@@ -1,3 +1,4 @@
+import { stdout } from "process";
 import { Institution } from "../lib/institution";
 import { listCountryFolders, listInstitutions, load } from "../lib/persistent-institutions";
 
@@ -17,23 +18,20 @@ async function main() {
     const mapUniversities = universities
         .filter(uni => !!uni.coord)
         .map<SituMapObject>(uni => ({
-        lat: uni.coord![0],
-        lon: uni.coord![1],
-        name: uni.name!,
-        url: uni.web,
-        uid: uni.id!,
-        state: !!uni.UKPRN ? 'full' : 'partial'
-    }));
+            lat: uni.coord![0],
+            lon: uni.coord![1],
+            name: uni.name!,
+            url: uni.web,
+            uid: uni.id!,
+            state: !!uni.UKPRN ? 'full' : 'partial'
+        }));
 
-    console.log(universities);
-    console.log(universities.length);
-
-    console.log(mapUniversities);
+    stdout.write(JSON.stringify(mapUniversities));
 
     
 }
 
-main().then(_ => console.log('---'));
+main().then();
 
 async function assembleUniversities(): Promise<Partial<Institution>[]> {
 
