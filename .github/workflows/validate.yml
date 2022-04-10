@@ -1,0 +1,32 @@
+name: "Validate Data"
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Setup PNPM
+      uses: pnpm/action-setup@v2.2.1
+      with:
+        version: 'latest'
+
+    - name: Use Node.js 16
+      uses: actions/setup-node@v3
+      with:
+        node-version: '16'
+        cache: 'pnpm'
+        cache-dependency-path: './scripts/pnpm-lock.yaml'
+
+    - name: Validate
+      working-directory: './scripts'
+      run: |
+        pnpm install
+        pnpm run validate

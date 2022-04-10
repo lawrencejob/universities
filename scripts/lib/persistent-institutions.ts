@@ -31,7 +31,6 @@ export async function save(country: IsoAlpha3Country, id: string, institution: P
  */
 export async function listCountryFolders(): Promise<IsoAlpha3Country[]> {
 
-    console.log('reading countries');
     const dirContents = await readdir('../universities/', { withFileTypes: true });
 
     return dirContents

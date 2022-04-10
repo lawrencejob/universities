@@ -1,4 +1,4 @@
-import { updateInstitution } from "./lib/manage-institution";
+import { updateInstitution } from "../lib/manage-institution";
 
 async function main() {
 

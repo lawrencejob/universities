@@ -1,0 +1,36 @@
+name: "Export: SITU Map"
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Setup PNPM
+      uses: pnpm/action-setup@v2.2.1
+      with:
+        version: 'latest'
+
+    - name: Use Node.js 16
+      uses: actions/setup-node@v3
+      with:
+        node-version: '16'
+        cache: 'pnpm'
+        cache-dependency-path: './scripts/pnpm-lock.yaml'
+
+    - name: Build
+      working-directory: './scripts'
+      run: |
+        pnpm install
+        pnpm run export:situ-map
+
+    - name: Publish
+      uses: actions/upload-artifact@v3
+      with:
+        name: situ-map-data
+        path: ./scripts/situ-map.export.json

@@ -1,0 +1,296 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema",
+    "$id": "http://example.com/example.json",
+    "type": "object",
+    "title": "Institution (University)",
+    "description": "Somewhere a student can study for an undergraduate or postgraduate degree.",
+    "default": {},
+    "examples": [
+        {
+            "id": "university-of-sussex",
+            "name": "University of Sussex",
+            "shortName": "US",
+            "web": "https://www.sussex.ac.uk",
+            "founded": "1961",
+            "approximatePopulaton": 16375,
+            "normalisedRanking": null,
+            "modesOfStudy": [],
+            "coord": [
+                50.86705,
+                -0.08802
+            ],
+            "campusType": null,
+            "region": null,
+            "countryIsoAlpha3": "GBR",
+            "nearestCity": "Falmer, East Sussex, England",
+            "airports": [],
+            "weatherSummary": null,
+            "vibe": null,
+            "facts": [],
+            "campuses": [],
+            "address": "Sussex House\nFalmer\nBrighton\nBN1 9RH\nUnited Kingdom",
+            "email": "information@sussex.ac.uk",
+            "UKPRN": "10007806"
+        }
+    ],
+    "required": [
+        "id",
+        "name",
+        "countryIsoAlpha3"
+    ],
+    "properties": {
+        "id": {
+            "$id": "#/properties/id",
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "title": "ID",
+            "description": "URL-friendly ID for a institution",
+            "default": "",
+            "examples": [
+                "university-of-sussex"
+            ]
+        },
+        "name": {
+            "$id": "#/properties/name",
+            "type": "string",
+            "title": "Name",
+            "description": "The full name of the university/instition",
+            "default": "",
+            "examples": [
+                "University of Sussex"
+            ]
+        },
+        "shortName": {
+            "$id": "#/properties/shortName",
+            "type": "string",
+            "title": "The shortName schema",
+            "description": "An explanation about the purpose of this instance.",
+            "default": "",
+            "examples": [
+                "US"
+            ]
+        },
+        "web": {
+            "$id": "#/properties/web",
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://",
+            "title": "The web schema",
+            "description": "An explanation about the purpose of this instance.",
+            "default": "",
+            "examples": [
+                "https://www.sussex.ac.uk"
+            ]
+        },
+        "founded": {
+            "$id": "#/properties/founded",
+            "type": "string",
+            "pattern": "[0-9]{4}",
+            "title": "Year founded",
+            "description": "The year the university was founded. Optional.",
+            "default": "",
+            "examples": [
+                "1961"
+            ]
+        },
+        "approximatePopulaton": {
+            "$id": "#/properties/approximatePopulaton",
+            "type": "integer",
+            "title": "Last known student population count",
+            "description": "Best guess of the number of students studying at this university when last checked.",
+            "examples": [
+                16375
+            ]
+        },
+        "normalisedRanking": {
+            "$id": "#/properties/normalisedRanking",
+            "type": "null",
+            "title": "Normalised Ranking Score - Currently Unused",
+            "description": "An explanation about the purpose of this instance.",
+            "default": null,
+            "examples": [
+                null
+            ]
+        },
+        "region": {
+            "$id": "#/properties/region",
+            "type": "null",
+            "title": "Region",
+            "description": "In future ISO subregions e.g. GB-ENG to identify state",
+            "default": null,
+            "examples": [
+                null
+            ]
+        },
+        "modesOfStudy": {
+            "$id": "#/properties/modesOfStudy",
+            "type": "array",
+            "title": "Modes of Study",
+            "description": "The modes of study that the university is known to provide (generally).",
+            "default": [],
+            "examples": [
+                ["undergraduate"]
+            ],
+            "uniqueItems": true,
+            "items": {
+                "$id": "#properties/modesOfStudy/items",
+                "type": "string",
+                "enum": ["undergraduate", "postgraduate-taught", "postgraduate-research"]
+            }
+        },
+        "coord": {
+            "$id": "#/properties/coord",
+            "type": "array",
+            "title": "'Central' Location of the Institution",
+            "description": "Coordinates as numbers in form: Latitude, Longitude",
+            "default": [],
+            "examples": [
+                [
+                    50.86705,
+                    -0.08802
+                ]
+            ],
+            "additionalItems": false,
+            "items": [
+                { "type": "number" },
+                { "type": "number" }
+            ]
+        },
+        "campusType": {
+            "$id": "#/properties/campusType",
+            "type": ["string", "null"],
+            "enum": ["city", "campus", null],
+            "title": "Campus type",
+            "description": "A summary of the campus type for the university",
+            "default": null,
+            "examples": [
+                null,
+                "city",
+                "campus"
+            ]
+        },
+        "countryIsoAlpha3": {
+            "$id": "#/properties/countryIsoAlpha3",
+            "type": "string",
+            "pattern": "[A-Z]{3}",
+            "title": "Country (ISO Alpha 3)",
+            "description": "The country code that the institution is primarily established in.",
+            "default": "",
+            "examples": [
+                "GBR"
+            ]
+        },
+        "nearestCity": {
+            "$id": "#/properties/nearestCity",
+            "type": "string",
+            "title": "Nearest City",
+            "description": "The most significant major city near the university. For grouping. Currently unrestricted strings.",
+            "default": "",
+            "examples": [
+                "Falmer, East Sussex, England"
+            ]
+        },
+        "airports": {
+            "$id": "#/properties/airports",
+            "type": "array",
+            "title": "Airports of Note",
+            "description": "An explanation about the purpose of this instance.",
+            "default": [],
+            "examples": [
+                []
+            ],
+            "items": {
+                "$id": "#properties/airports/items",
+                "type": "object",
+                "properties": {
+                    "iata": { "type": "string" },
+                    "distanceMiles": { "type": "number" }
+                },
+                "required": [ "iata" ]
+            }
+        },
+        "weatherSummary": {
+            "$id": "#/properties/weatherSummary",
+            "type": "null",
+            "title": "Summary of Local Weather (deprecated - move to location)",
+            "description": "An explanation about the purpose of this instance.",
+            "default": null,
+            "examples": [
+                null
+            ]
+        },
+        "vibe": {
+            "$id": "#/properties/vibe",
+            "type": [ "array", "null" ],
+            "title": "Vibe",
+            "description": "Tags to explain the atmosphere that the university appeals to.",
+            "default": [],
+            "examples": [
+                null
+            ],
+            "items": {
+                "$id": "#properties/vibe/items",
+                "type": "string"
+            }
+        },
+        "facts": {
+            "$id": "#/properties/facts",
+            "type": "array",
+            "title": "The facts schema",
+            "description": "An explanation about the purpose of this instance.",
+            "default": [],
+            "examples": [
+                []
+            ],
+            "items": {
+                "$id": "#properties/facts/items",
+                "type": "string"
+            }
+        },
+        "campuses": {
+            "$id": "#/properties/campuses",
+            "type": "array",
+            "title": "Campuses",
+            "description": "A list of campuses known about for the university. These may be abroad or in different locations.",
+            "default": [],
+            "examples": [
+                []
+            ],
+            "items": {
+                "$id": "#/properties/campuses/items"
+            }
+        },
+        "address": {
+            "$id": "#/properties/address",
+            "type": "string",
+            "title": "Address",
+            "description": "Address for the HQ/main location of the institution",
+            "default": "",
+            "examples": [
+                "Sussex House\nFalmer\nBrighton\nBN1 9RH\nUnited Kingdom"
+            ]
+        },
+        "email": {
+            "$id": "#/properties/email",
+            "type": "string",
+            "title": "Contact Email",
+            "description": "Contact email for the HQ/main location of the institution.",
+            "default": "",
+            "examples": [
+                "information@sussex.ac.uk"
+            ]
+        },
+        "UKPRN": {
+            "$id": "#/properties/UKPRN",
+            "type": "string",
+            "pattern": "[0-9]{8}",
+            "title": "The UKPRN schema",
+            "description": "An explanation about the purpose of this instance.",
+            "default": "",
+            "examples": [
+                "10007806"
+            ]
+        }
+    },
+    "additionalProperties": true
+}
