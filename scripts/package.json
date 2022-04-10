@@ -6,12 +6,15 @@
   "packageManager": "pnpm@6.32.4",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "validate": "ts-node ./validators/university-json.ts",
     "export:situ-map": "ts-node ./exporters/for-situ-map.ts > situ-map.export.json"
   },
   "author": "Lawrence Job",
   "license": "UNLICENSED",
   "devDependencies": {
     "@types/node": "^17.0.23",
+    "ajv": "^8.11.0",
+    "ajv-formats": "^2.1.1",
     "fast-csv": "^4.3.6",
     "limax": "^3.0.0",
     "ts-node": "^10.7.0",
