@@ -40,13 +40,17 @@ async function main(): Promise<Map<string, any>> {
 }
 
 main().then(problems => {
-    const brokenUnis = Array.from(problems.keys());
 
-    for (const uniId of brokenUnis) {
-        const uniProblems = problems.get(uniId);
+    if(problems.size > 0) {
+        const brokenUnis = Array.from(problems.keys());
 
-        for(const problem of uniProblems) {
-            console.error(`❌ [${problem.keyword}]\t${uniId}\t\t${problem.instancePath} ${problem.message}`);
+        for (const uniId of brokenUnis) {
+            const uniProblems = problems.get(uniId);
+
+            for(const problem of uniProblems) {
+                console.error(`❌ [${problem.keyword}]\t${uniId}\t\t${problem.instancePath} ${problem.message}`);
+            }
         }
+        throw "There are invalid JSON institution objects.";
     }
 });
