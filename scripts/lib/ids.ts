@@ -14,9 +14,7 @@ export function generateSlugFromName(name: string, options?: Options): string {
     }
 
     if(options?.dropFollowingThe == true) {
-        console.log(name);
         name = name.replace(/(-the)$/,"");
-        console.log(name);
     }
 
     return name;

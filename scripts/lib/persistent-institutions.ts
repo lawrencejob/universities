@@ -1,5 +1,5 @@
 import { readdir, readFile, writeFile } from "fs/promises";
-import { Institution } from "./institution";
+import { Institution } from "./Institution";
 import { IsoAlpha3Country } from "./iso-alpha3-countries";
 
 /**

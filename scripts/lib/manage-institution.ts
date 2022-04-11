@@ -1,4 +1,4 @@
-import { Institution } from "./institution";
+import { Institution } from "./Institution";
 import { IsoAlpha3Country } from "./iso-alpha3-countries";
 import { load, save } from "./persistent-institutions";
 
