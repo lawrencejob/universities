@@ -26,6 +26,7 @@ async function main() {
         await addCity('GBR', cityId, set => {
             set('id', cityId);
             set('countryIsoAlpha3', 'GBR');
+            set('name', toProperCase(cityId));
         });
     }
 
@@ -54,3 +55,7 @@ async function assembleUniversities(): Promise<Partial<Institution>[]> {
 
     return universities;
 }
+
+function toProperCase(input: string) {
+    return input.replace(/\w\S*/g, function(txt){return txt.charAt(0).toUpperCase() + txt.substr(1).toLowerCase();});
+};
