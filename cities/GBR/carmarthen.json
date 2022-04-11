@@ -1,5 +1,9 @@
 {
   "id": "carmarthen",
   "countryIsoAlpha3": "GBR",
-  "name": "Carmarthen"
+  "name": "Carmarthen",
+  "coord": [
+    51.858,
+    4.312
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "id": "swansea",
   "countryIsoAlpha3": "GBR",
-  "name": "Swansea"
+  "name": "Swansea",
+  "coord": [
+    51.621,
+    3.944
+  ]
 }

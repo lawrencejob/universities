@@ -1,5 +1,9 @@
 {
   "id": "cambridge",
   "countryIsoAlpha3": "GBR",
-  "name": "Cambridge"
+  "name": "Cambridge",
+  "coord": [
+    52.195,
+    0.131
+  ]
 }

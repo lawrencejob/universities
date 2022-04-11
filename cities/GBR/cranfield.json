@@ -1,5 +1,9 @@
 {
   "id": "cranfield",
   "countryIsoAlpha3": "GBR",
-  "name": "Cranfield"
+  "name": "Cranfield",
+  "coord": [
+    52.069,
+    0.609
+  ]
 }
