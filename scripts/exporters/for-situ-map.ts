@@ -1,5 +1,5 @@
 import { stdout } from "process";
-import { Institution } from "../lib/institution";
+import { Institution } from "../lib/Institution";
 import { listCountryFolders, listInstitutions, load } from "../lib/persistent-institutions";
 
 type SituMapObject = {

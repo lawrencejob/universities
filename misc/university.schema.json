@@ -156,6 +156,12 @@
                 { "type": "number" }
             ]
         },
+        "city": {
+            "$id": "#/properties/city",
+            "type": "string",
+            "title": "City",
+            "description": "The city the university is primarily affiliated with or headquarters are located in"
+        },
         "campusType": {
             "$id": "#/properties/campusType",
             "type": ["string", "null"],

@@ -1,7 +1,7 @@
-import { addInstitution, updateInstitution } from "./lib/manage-institution";
+import { updateInstitution } from "./lib/manage-institution";
 import { listInstitutions } from "./lib/persistent-institutions";
 import * as csv from '@fast-csv/parse';
-import { generateSlugFromName } from "./lib/institution-ids";
+import { generateSlugFromName } from "./lib/ids";
 
 async function main() {
 
