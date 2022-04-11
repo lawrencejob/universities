@@ -5,4 +5,5 @@ export interface City extends HasPlace {
     id: string;
     name: string;
     countryIsoAlpha3: IsoAlpha3Country;
+    population: number;
 }

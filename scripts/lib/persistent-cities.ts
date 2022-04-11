@@ -29,7 +29,7 @@ export async function save(country: IsoAlpha3Country, id: string, institution: P
  * Get all country folders with known cities
  * @returns A list of 3-digit country codes for which cities are stored
  */
-export async function listCitycountries(): Promise<IsoAlpha3Country[]> {
+export async function listCityCountries(): Promise<IsoAlpha3Country[]> {
 
     const dirContents = await readdir('../cities/', { withFileTypes: true });
 
