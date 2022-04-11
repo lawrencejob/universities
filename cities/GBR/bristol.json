@@ -1,5 +1,9 @@
 {
   "id": "bristol",
   "countryIsoAlpha3": "GBR",
-  "name": "Bristol"
+  "name": "Bristol",
+  "coord": [
+    51.45,
+    -2.5833
+  ]
 }

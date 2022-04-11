@@ -1,5 +1,9 @@
 {
   "id": "paisley",
   "countryIsoAlpha3": "GBR",
-  "name": "Paisley"
+  "name": "Paisley",
+  "coord": [
+    55.8466,
+    -4.4236
+  ]
 }

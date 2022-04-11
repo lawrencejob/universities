@@ -1,5 +1,9 @@
 {
   "id": "glasgow",
   "countryIsoAlpha3": "GBR",
-  "name": "Glasgow"
+  "name": "Glasgow",
+  "coord": [
+    55.8609,
+    -4.2514
+  ]
 }

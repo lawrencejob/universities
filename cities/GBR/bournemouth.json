@@ -1,5 +1,9 @@
 {
   "id": "bournemouth",
   "countryIsoAlpha3": "GBR",
-  "name": "Bournemouth"
+  "name": "Bournemouth",
+  "coord": [
+    50.72,
+    -1.88
+  ]
 }

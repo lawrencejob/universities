@@ -1,5 +1,9 @@
 {
   "id": "dundee",
   "countryIsoAlpha3": "GBR",
-  "name": "Dundee"
+  "name": "Dundee",
+  "coord": [
+    56.462,
+    -2.9707
+  ]
 }

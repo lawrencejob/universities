@@ -1,5 +1,9 @@
 {
   "id": "bangor",
   "countryIsoAlpha3": "GBR",
-  "name": "Bangor"
+  "name": "Bangor",
+  "coord": [
+    53.228,
+    -4.128
+  ]
 }

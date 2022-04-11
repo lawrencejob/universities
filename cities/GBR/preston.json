@@ -1,5 +1,9 @@
 {
   "id": "preston",
   "countryIsoAlpha3": "GBR",
-  "name": "Preston"
+  "name": "Preston",
+  "coord": [
+    53.759,
+    -2.699
+  ]
 }

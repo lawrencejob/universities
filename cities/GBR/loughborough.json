@@ -1,5 +1,9 @@
 {
   "id": "loughborough",
   "countryIsoAlpha3": "GBR",
-  "name": "Loughborough"
+  "name": "Loughborough",
+  "coord": [
+    52.7705,
+    -1.2046
+  ]
 }

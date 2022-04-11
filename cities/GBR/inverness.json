@@ -1,5 +1,9 @@
 {
   "id": "inverness",
   "countryIsoAlpha3": "GBR",
-  "name": "Inverness"
+  "name": "Inverness",
+  "coord": [
+    57.4781,
+    -4.2233
+  ]
 }

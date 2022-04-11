@@ -1,5 +1,9 @@
 {
   "id": "chelmsford",
   "countryIsoAlpha3": "GBR",
-  "name": "Chelmsford"
+  "name": "Chelmsford",
+  "coord": [
+    51.7361,
+    0.4798
+  ]
 }

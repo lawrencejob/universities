@@ -1,5 +1,9 @@
 {
   "id": "plymouth",
   "countryIsoAlpha3": "GBR",
-  "name": "Plymouth"
+  "name": "Plymouth",
+  "coord": [
+    50.3714,
+    -4.1422
+  ]
 }

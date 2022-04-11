@@ -1,5 +1,9 @@
 {
   "id": "ormskirk",
   "countryIsoAlpha3": "GBR",
-  "name": "Ormskirk"
+  "name": "Ormskirk",
+  "coord": [
+    53.5665,
+    -2.8869
+  ]
 }

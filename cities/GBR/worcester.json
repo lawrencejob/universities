@@ -1,5 +1,9 @@
 {
   "id": "worcester",
   "countryIsoAlpha3": "GBR",
-  "name": "Worcester"
+  "name": "Worcester",
+  "coord": [
+    52.192,
+    -2.22
+  ]
 }

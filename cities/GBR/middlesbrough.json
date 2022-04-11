@@ -1,5 +1,9 @@
 {
   "id": "middlesbrough",
   "countryIsoAlpha3": "GBR",
-  "name": "Middlesbrough"
+  "name": "Middlesbrough",
+  "coord": [
+    54.5767,
+    -1.2355
+  ]
 }

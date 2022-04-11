@@ -1,5 +1,9 @@
 {
   "id": "canterbury",
   "countryIsoAlpha3": "GBR",
-  "name": "Canterbury"
+  "name": "Canterbury",
+  "coord": [
+    51.28,
+    1.08
+  ]
 }

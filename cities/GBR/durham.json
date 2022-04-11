@@ -1,5 +1,9 @@
 {
   "id": "durham",
   "countryIsoAlpha3": "GBR",
-  "name": "Durham"
+  "name": "Durham",
+  "coord": [
+    54.7761,
+    -1.5733
+  ]
 }

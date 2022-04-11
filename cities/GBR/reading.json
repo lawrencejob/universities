@@ -1,5 +1,9 @@
 {
   "id": "reading",
   "countryIsoAlpha3": "GBR",
-  "name": "Reading"
+  "name": "Reading",
+  "coord": [
+    51.4542,
+    -0.9731
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "id": "winchester",
   "countryIsoAlpha3": "GBR",
-  "name": "Winchester"
+  "name": "Winchester",
+  "coord": [
+    51.0632,
+    -1.308
+  ]
 }
