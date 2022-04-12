@@ -29,14 +29,18 @@ async function main() {
 
     const cities = await assembleCities();
 
+    // only process universities with coordinates (assuming that they're valid by this point)
     const universitiesWithCoordinates = universities
         .filter(uni => !!uni.coord);
 
+    // generate a map of id->MapCity but without universities
     const mapCities: Map<string, SituMapCity> = cities
         .reduce((map, basicCity) => map.set(buildMapCityId(basicCity.countryIsoAlpha3!, basicCity.id!), buildMapCity(basicCity)), new Map<string, SituMapCity>());
 
+
     const universitiesWithoutCities: SituMapInstitution[] = [];
 
+    // for every university, either add it to its city or collect it in a pile of unis without cities
     for (const mapUni of universitiesWithCoordinates) {
         if (!!mapUni.city && mapCities.has(buildMapCityId(mapUni.countryIsoAlpha3!, mapUni.city))) {
             mapCities.get(buildMapCityId(mapUni.countryIsoAlpha3!, mapUni.city))!.institutions.push(buildMapInstitution(mapUni));
@@ -45,7 +49,17 @@ async function main() {
         }
     }
 
-    const mapObjects = [ universitiesWithoutCities, (Array.from(mapCities.values()).flat()) ].flat();
+    // convert the map to a list
+    const mapCitiesList = Array.from(mapCities.values());
+
+    const universitiesAloneInTheirCities = mapCitiesList
+        .filter(city => city.institutions.length == 1)
+        .map(city => city.institutions[0]);
+
+    const citiesWithMultipleUniversities = mapCitiesList.filter(c => c.institutions.length > 1);
+
+    // combine all the universities and city-grouped universities
+    const mapObjects = [ ...universitiesWithoutCities, ...universitiesAloneInTheirCities, ...citiesWithMultipleUniversities ];
 
     stdout.write(JSON.stringify(mapObjects));
 
