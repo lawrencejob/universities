@@ -20,7 +20,47 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "whiteknights",
+      "name": "Whiteknights",
+      "city": "reading",
+      "coord": [
+        51.440,
+        -0.947
+      ]
+    },
+    {
+      "id": "london-road",
+      "name": "London Road",
+      "city": "reading",
+      "coord": [
+        51.449,
+        -0.963
+      ]
+    },
+    {
+      "id": "greenlands",
+      "name": "Greenlands",
+      "city": "henley-on-thames",
+      "coord": [
+        51.563,
+        -0.886
+      ]
+    },
+    {
+      "id": "uorm",
+      "name": "University of Reading Malaysia (UoRM)",
+      "country": "MYS",
+      "city": "iskandar-puteri",
+      "type": "branch",
+      "development": "educity",
+      "coord": [
+        1.4301,
+        103.6154
+      ]
+    }
+  ],
   "address": "Whiteknights House\nWhiteknights\nPO Box 217\nReading\nRG6 6AH\nUnited Kingdom",
   "email": "communications@reading.ac.uk",
   "UKPRN": "10007802"

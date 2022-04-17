@@ -2,3 +2,4 @@ scripts/node_modules
 scripts/importers/rr*/
 .DS_Store
 scripts/*.export.json
+scripts/*.export.csv

@@ -20,7 +20,16 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "falmer",
+      "name": "Falmer",
+      "coord": [
+        50.86705,
+        -0.08802
+      ]
+    }
+  ],
   "address": "Sussex House\nFalmer\nBrighton\nBN1 9RH\nUnited Kingdom",
   "email": "information@sussex.ac.uk",
   "UKPRN": "10007806"

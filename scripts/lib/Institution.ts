@@ -38,8 +38,10 @@ export interface Institution extends HasPlace {
     facts: string[],
 
     campuses: ({
-        name: string,
-        type: "primary" | "secondary",
+        id: string,
+        name?: string,
+        city?: string,
+        type?: "primary" | "secondary" | "branch",
     } & HasPlace)[];
 }
 
