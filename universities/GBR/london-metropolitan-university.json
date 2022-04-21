@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "london-metropolitan-university",
   "name": "London Metropolitan University",
   "shortName": "London Met",
@@ -20,7 +21,28 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "holloway",
+      "name": "Holloway",
+      "city": "london",
+      "type": "primary",
+      "coord": [
+        51.5526,
+        -0.1113
+      ]
+    },
+    {
+      "id": "aldgate",
+      "name": "Aldgate",
+      "type": "primary",
+      "city": "london",
+      "coord": [
+        51.5153,
+        -0.0733
+      ]
+    }
+  ],
   "address": "166-220 Holloway Road\nLondon\nN7 8DB\nUnited Kingdom",
   "email": "uso@londonmet.ac.uk",
   "UKPRN": "10004048"

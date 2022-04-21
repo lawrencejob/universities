@@ -1,5 +1,7 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "st-marys-university-college",
+  "approximatePopulaton": 1000,
   "countryIsoAlpha3": "GBR",
   "name": "St Mary's University College",
   "coord": [

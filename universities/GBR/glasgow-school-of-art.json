@@ -1,10 +1,33 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "glasgow-school-of-art",
   "countryIsoAlpha3": "GBR",
   "name": "Glasgow School of Art",
   "coord": [
-    55.865958,
-    -4.263405
+    55.866,
+    -4.263
   ],
-  "city": "glasgow"
+  "city": "glasgow",
+  "campuses": [
+    {
+      "id": "garnethill",
+      "name": "Garnethill Campus",
+      "type": "primary",
+      "city": "glasgow",
+      "coord": [
+        55.866,
+        -4.264
+      ]
+    },
+    {
+      "id": "highlands-and-islands",
+      "name": "Highlands and Islands Campus",
+      "type": "primary",
+      "city": "iverness",
+      "coord": [
+        57.576,
+        -3.627
+      ]
+    }
+  ]
 }

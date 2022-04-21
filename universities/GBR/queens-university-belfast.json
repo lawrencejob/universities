@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "queens-university-belfast",
   "name": "Queen's University Belfast",
   "shortName": "QUB",

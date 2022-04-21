@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "plymouth-college-of-art",
   "countryIsoAlpha3": "GBR",
   "name": "Plymouth College of Art",

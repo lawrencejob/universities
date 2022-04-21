@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "leeds-beckett-university",
   "name": "Leeds Beckett University",
   "shortName": "LBU",
@@ -20,7 +21,28 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "city",
+      "name": "City Campus",
+      "city": "leeds",
+      "type": "primary",
+      "coord": [
+        53.804,
+        -1.548
+      ]
+    },
+    {
+      "id": "headingley",
+      "name": "Headingley Campus",
+      "city": "leeds",
+      "coord": [
+        53.8271,
+        -1.591
+      ]
+    }
+  ],
+  "notes": "This university has many partnerships worldwide which are not reflected in the campus list.",
   "address": "Old Broadcasting Place\nWoodhouse Lane\nLeeds\nLS2 9EN\nUnited Kingdom",
   "email": "governance@leedsbeckett.ac.uk",
   "UKPRN": "10003861"

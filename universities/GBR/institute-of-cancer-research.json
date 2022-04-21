@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "institute-of-cancer-research",
   "countryIsoAlpha3": "GBR",
   "name": "Institute of Cancer Research: Royal Cancer Hospital (The)",
@@ -10,5 +11,25 @@
   "address": "123 Old Brompton Road\nLondon\nSW7 3RP\nUnited Kingdom",
   "email": "registry@icr.ac.uk",
   "UKPRN": "10003324",
-  "web": "https://www.icr.ac.uk"
+  "web": "https://www.icr.ac.uk",
+  "campuses": [
+    {
+      "id": "chelsea",
+      "name": "Chelsea",
+      "city": "london",
+      "coord": [
+        51.490,
+        -0.175
+      ]
+    },
+    {
+      "id": "sutton",
+      "name": "Sutton",
+      "city": "london",
+      "coord": [
+        51.344,
+        -0.189
+      ]
+     }
+  ]
 }

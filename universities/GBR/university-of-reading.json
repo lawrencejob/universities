@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-reading",
   "name": "The University of Reading",
   "shortName": "N/A",

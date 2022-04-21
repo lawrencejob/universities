@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "swansea-university",
   "name": "Swansea University",
   "shortName": "SwanseaU",
@@ -20,5 +21,36 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "singleton-park",
+      "name": "Singleton Park Campus",
+      "type": "primary",
+      "city": "swansea",
+      "coord": [
+        51.609,
+        -3.980
+      ]
+    },
+    {
+      "id": "bay",
+      "name": "Bay Campus",
+      "type": "primary",
+      "city": "swansea",
+      "coord": [
+        51.6191,
+        -3.88
+      ]
+    },
+    {
+      "id": "st-davids-park",
+      "name": "St David's Park Campus",
+      "type": "secondary",
+      "city": "carmarthen",
+      "coord": [
+        51.8575,
+        -4.3328
+      ]
+    }
+]
 }

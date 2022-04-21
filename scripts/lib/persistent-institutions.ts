@@ -10,7 +10,11 @@ import { IsoAlpha3Country } from "./iso-alpha3-countries";
  */
 export async function load(country: IsoAlpha3Country, id: string): Promise<Partial<Institution>> {
     const json = await readFile(path(country, id));
-    return JSON.parse(json.toString()) as Partial<Institution>;
+    try {
+        return JSON.parse(json.toString()) as Partial<Institution>;
+    } catch (e: any) {
+        throw new Error(`Could not parse institution with name ${country}:${id}: ${e.message}`);
+    }
 }
 
 /**

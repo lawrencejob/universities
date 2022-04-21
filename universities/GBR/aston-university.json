@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "aston-university",
   "name": "Aston University",
   "shortName": "Aston",
@@ -20,7 +21,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
   "address": "Aston Triangle\nBirmingham\nWest Midlands\nB4 7ET\nUnited Kingdom",
   "email": "thehub@aston.ac.uk",
   "UKPRN": "10007759"

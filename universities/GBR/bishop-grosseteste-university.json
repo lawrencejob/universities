@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "bishop-grosseteste-university",
   "countryIsoAlpha3": "GBR",
   "name": "Bishop Grosseteste University",

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "school-of-oriental-and-african-studies",
   "name": "The School of Oriental and African Studies",
   "shortName": "SOAS",

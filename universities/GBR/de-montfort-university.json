@@ -1,6 +1,7 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "de-montfort-university",
-  "name": "De Montfort University Higher Education Corporation",
+  "name": "De Montfort University",
   "shortName": "DMU",
   "web": "https://www.dmu.ac.uk",
   "founded": "1992",

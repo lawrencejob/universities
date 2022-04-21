@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "bournemouth-university",
   "countryIsoAlpha3": "GBR",
   "name": "Bournemouth University Higher Education Corporation",
@@ -10,5 +11,25 @@
   "address": "Talbot Campus\nFern Barrow\nPoole\nBH12 5BB\nUnited Kingdom",
   "email": "enquiries@bournemouth.ac.uk",
   "UKPRN": "10000824",
-  "web": "https://www.bournemouth.ac.uk"
+  "web": "https://www.bournemouth.ac.uk",
+  "campuses": [
+    {
+      "id": "talbot",
+      "name": "Talbot Campus",
+      "city": "bournemouth",
+      "coord": [
+        50.743,
+        -1.894
+      ]
+    },
+    {
+      "id": "lansdowne",
+      "name": "Lansdowne Campus",
+      "city": "bournemouth",
+      "coord": [
+        50.7254,
+        -1.8661
+      ]
+    }
+  ]
 }

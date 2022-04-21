@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "norwich-university-of-the-arts",
   "countryIsoAlpha3": "GBR",
   "name": "Norwich University of the Arts",

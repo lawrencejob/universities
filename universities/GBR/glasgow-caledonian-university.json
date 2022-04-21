@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "glasgow-caledonian-university",
   "name": "Glasgow Caledonian University",
   "shortName": "GCU",
@@ -20,5 +21,35 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "gcu",
+      "name": "Glasgow",
+      "city": "glasgow",
+      "coord": [
+        55.867,
+        -4.250
+      ]
+    },
+    {
+      "id": "gcu-london",
+      "name": "GCU London",
+      "city": "london",
+      "coord": [
+        51.518,
+        -0.072
+      ]
+    },
+    {
+      "id": "gcnyc",
+      "name": "GCNYC (Glasgow Caledonian New York College)",
+      "type": "branch",
+      "country": "USA",
+      "city": "new-york-city",
+      "coord": [
+        40.723,
+        -74.002
+      ]
+    }
+  ]
 }

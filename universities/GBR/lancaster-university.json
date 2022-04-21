@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "lancaster-university",
   "name": "The University of Lancaster",
   "shortName": "LU",
@@ -20,7 +21,61 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "lancaster-university",
+      "name": "Lancaster University Campus",
+      "type": "primary",
+      "city": "lancaster",
+      "coord": [
+        54.010,
+        -2.788
+      ]
+    },
+    {
+      "id": "lancaster-university",
+      "name": "Lancaster University Ghana",
+      "type": "branch",
+      "country": "GHA",
+      "city": "accra",
+      "coord": [
+        5.645,
+        -0.253
+      ]
+    },
+    {
+      "id": "leipzig",
+      "name": "Lancaster University Leipzig",
+      "type": "branch",
+      "country": "DEU",
+      "city": "leipzig",
+      "coord": [
+        51.341,
+        12.378
+      ]
+    },
+    {
+      "id": "lucbjtu",
+      "name": "Lancaster University College - Beijing Jiaotong University, China",
+      "country": "CHN",
+      "city": "weihai",
+      "type": "partnership",
+      "coord": [
+        36.992,
+        121.933
+      ]
+    },
+    {
+      "id": "sunway-university",
+      "name": "Lancaster University and Sunway University",
+      "country": "MYS",
+      "city": "kuala-lumpur",
+      "coord": [
+        3.067,
+        101.604
+      ]
+    }
+  ],
   "address": "Bailrigg\nLancaster\nLA1 4YW\nUnited Kingdom",
   "email": "ugadmissions@lancaster.ac.uk",
   "UKPRN": "10007768"

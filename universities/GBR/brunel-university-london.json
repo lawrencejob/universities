@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "brunel-university-london",
   "countryIsoAlpha3": "GBR",
   "name": "Brunel University London",

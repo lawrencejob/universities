@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "royal-central-school-of-speech-and-drama",
   "countryIsoAlpha3": "GBR",
   "name": "The Royal Central School of Speech and Drama",
@@ -10,5 +11,6 @@
   "address": "Embassy Theatre\n62-64 Eton Avenue\nLondon\nNW3 3HY\nUnited Kingdom",
   "email": "enquiries@cssd.ac.uk",
   "UKPRN": "10007816",
-  "web": "https://www.cssd.ac.uk"
+  "web": "https://www.cssd.ac.uk",
+  "notes": "We became a constituent of the University of London in 2005 and are members of both the Federation of Drama Schools and Conservatoires UK."
 }

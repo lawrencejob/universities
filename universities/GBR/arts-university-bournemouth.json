@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "arts-university-bournemouth",
   "countryIsoAlpha3": "GBR",
   "name": "Arts University Bournemouth",
@@ -10,5 +11,16 @@
   "address": "Fern Barrow\nWallisdown\nPoole\nDorset\nBH12 5HH\nUnited Kingdom",
   "email": "hello@aub.ac.uk",
   "UKPRN": "10000385",
-  "web": "https://www.aub.ac.uk"
+  "web": "https://www.aub.ac.uk",
+  "campuses": [
+    {
+      "id": "aub",
+      "name": "AUB Campus",
+      "city": "bournemouth",
+      "coord": [
+        50.741,
+        -1.897
+      ]
+    }
+  ]
 }

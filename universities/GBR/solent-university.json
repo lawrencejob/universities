@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "solent-university",
   "countryIsoAlpha3": "GBR",
   "name": "Solent University",
@@ -10,5 +11,37 @@
   "address": "East Park Terrace\nSouthampton\nSO14 0YN\nUnited Kingdom",
   "email": "ask@solent.ac.uk",
   "UKPRN": "10006022",
-  "web": "https://www.solent.ac.uk"
+  "web": "https://www.solent.ac.uk",
+  "campuses": [
+    {
+      "id": "city",
+      "type": "primary",
+      "city": "southampton",
+      "name": "City Campus",
+      "coord": [
+        50.908,
+        -1.4003
+      ]
+    },
+    {
+      "id": "warsash",
+      "type": "primary",
+      "city": "southampton",
+      "name": "Warsash Maritime",
+      "coord": [
+        50.9024,
+        -1.3934
+      ]
+    },
+    {
+      "id": "timsbury-lake",
+      "name": "Timsbury Lake Ship Handling Centre",
+      "type": "secondary",
+      "city": "southampton",
+      "coord": [
+        51.0152,
+        -1.4957
+      ]
+    }
+  ]
 }

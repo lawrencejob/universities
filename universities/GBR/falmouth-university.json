@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "falmouth-university",
   "countryIsoAlpha3": "GBR",
   "name": "Falmouth University",
@@ -10,5 +11,25 @@
   "address": "Falmouth Campus\nFalmouth\nCornwall\nTR11 4RH\nUnited Kingdom",
   "email": "vcoffice@falmouth.ac.uk",
   "UKPRN": "10008640",
-  "web": "https://www.falmouth.ac.uk"
+  "web": "https://www.falmouth.ac.uk",
+  "campuses": [
+    {
+      "id": "falmouth",
+      "city": "falmouth",
+      "name": "Falmouth Campus",
+      "coord": [
+        50.149,
+        -5.071
+      ]
+    },
+    {
+      "id": "penryn",
+      "city": "falmouth",
+      "name": "Penyrn Campus",
+      "coord": [
+        50.171,
+        -5.124
+      ]
+    }
+  ]
 }

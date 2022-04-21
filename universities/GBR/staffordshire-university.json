@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "staffordshire-university",
   "countryIsoAlpha3": "GBR",
   "name": "Staffordshire University",
@@ -10,5 +11,26 @@
   "address": "College Road\nStoke on Trent\nStaffordshire\nST4 2DE\nUnited Kingdom",
   "email": "ofscontact@staffs.ac.uk",
   "UKPRN": "10006299",
-  "web": "https://www.staffs.ac.uk"
+  "web": "https://www.staffs.ac.uk",
+  "campuses": [
+    {
+      "id": "stoke-on-trent",
+      "city": "stoke-on-trent",
+      "name": "Stoke on Trent Campus",
+      "type": "primary",
+      "coord": [
+        53.009,
+        -2.176
+      ]
+    },
+    {
+      "id": "stafford-centre-for-excellence",
+      "name": "Stafford Centre for Excellence",
+      "city": "stafford",
+      "coord": [
+        52.8135,
+        -2.0729
+      ]
+    }
+  ]
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "edge-hill-university",
   "countryIsoAlpha3": "GBR",
   "name": "Edge Hill University",
@@ -8,7 +9,6 @@
   ],
   "city": "ormskirk",
   "address": "St. Helens Road\nOrmskirk\nLancashire\nL39 4QP\nUnited Kingdom",
-  "email": "",
   "UKPRN": "10007823",
   "web": "https://www.edgehill.ac.uk"
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "newman-university",
   "countryIsoAlpha3": "GBR",
   "name": "Newman University",

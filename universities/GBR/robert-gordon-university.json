@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "robert-gordon-university",
   "countryIsoAlpha3": "GBR",
   "name": "The Robert Gordon University",
@@ -6,5 +7,6 @@
     57.118344,
     -2.14474
   ],
-  "city": "aberdeen"
+  "city": "aberdeen",
+  "UKPRN": "10005500"
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "london-school-of-hygiene-and-tropical-medicine",
   "countryIsoAlpha3": "GBR",
   "name": "London School of Hygiene and Tropical Medicine",

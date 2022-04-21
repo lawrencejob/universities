@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "kings-college-london",
   "name": "King's College London",
   "shortName": "King's",
@@ -20,8 +21,67 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "strand",
+      "name": "Strand Campus",
+      "type": "primary",
+      "city": "london",
+      "coord": [
+        51.512,
+        -0.117
+      ]
+    },
+    {
+      "id": "guys",
+      "name": "Guy's Campus",
+      "type": "primary",
+      "city": "london",
+      "coord": [
+        51.503,
+        -0.089
+      ]
+    },
+    {
+      "id": "waterloo",
+      "name": "Waterloo Campus",
+      "city": "london",
+      "coord": [
+        51.506,
+        -0.114
+      ]
+    },
+    {
+      "id": "st-thomas",
+      "name": "St Thomas'",
+      "city": "london",
+      "type": "hospital",
+      "coord": [
+        51.496,
+        -0.120
+      ]
+    },
+    {
+      "id": "denmark-hill",
+      "name": "Denmark Hill",
+      "city": "london",
+      "type": "primary",
+      "coord": [
+        51.468,
+        -0.096
+      ]
+    },
+    {
+      "id": "shrivenham",
+      "type": "secondary",
+      "name": "King's College London at Shrivenham",
+      "city": "swindon",
+      "coord": [
+        51.614,
+        -1.636
+      ]
+    }
+  ],
   "address": "c/o Office of the Chairman and College Secretariat\nStrand\nLondon\nWC2R 2LS\nUnited Kingdom",
-  "email": "",
   "UKPRN": "10003645"
 }

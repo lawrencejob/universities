@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "city-university",
   "countryIsoAlpha3": "GBR",
   "name": "City, University of London",
@@ -10,5 +11,26 @@
     51.527704,
     -0.102614
   ],
-  "city": "london"
+  "city": "london",
+  "campuses": [
+    {
+      "id": "northampton-square",
+      "name": "Northampton Square",
+      "city": "london",
+      "type": "primary",
+      "coord": [
+        51.527,
+        -0.103
+      ]
+    },
+    {
+      "id": "the-business-school",
+      "name": "Bayes Business School",
+      "city": "london",
+      "coord": [
+        51.5221,
+        -0.090
+      ]
+    }
+  ]
 }

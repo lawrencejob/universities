@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "newcastle-university",
   "name": "University of Newcastle upon Tyne",
   "shortName": "NU",
@@ -20,7 +21,41 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "newcastle",
+      "type": "primary",
+      "city": "newcastle",
+      "name": "Newcastle",
+      "coord": [
+        54.979,
+        -1.6147
+      ]
+    },
+    {
+      "id": "singapore",
+      "name": "Newcastle University in Singapore",
+      "type": "partnership",
+      "country": "SGP",
+      "city": "singapore",
+      "coord": [
+        1.3774,
+        103.849
+      ],
+      "notes": "There is a second campus in Singapore not listed on this page."
+    },
+    {
+      "id": "numed",
+      "name": "NUMed Malaysia",
+      "type": "branch",
+      "country": "MYS",
+      "city": "iskandar-puteri",
+      "coord": [
+        1.4292,
+        103.614
+      ]
+    }
+  ],
   "address": "Newcastle Upon Tyne\nTyne and Wear\nNE1 7RU\nUnited Kingdom",
   "email": "press.office@ncl.ac.uk",
   "UKPRN": "10007799"

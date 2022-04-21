@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "courtauld-institute-of-art",
   "countryIsoAlpha3": "GBR",
   "name": "Courtauld Institute of Art",

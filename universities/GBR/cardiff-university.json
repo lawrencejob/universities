@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "cardiff-university",
   "name": "Cardiff University",
   "shortName": "CU",
@@ -20,5 +21,24 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "cathays-park",
+      "name": "Cathays Park",
+      "city": "cardiff",
+      "coord": [
+        51.489,
+        -3.180
+      ]
+    },
+    {
+      "id": "heath-park",
+      "name": "Heath Park",
+      "city": "cardiff",
+      "coord": [
+        51.5066,
+        -3.1851
+      ]
+    }
+  ]
 }

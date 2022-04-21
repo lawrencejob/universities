@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "national-film-and-television-school",
   "countryIsoAlpha3": "GBR",
   "name": "National Film and Television School (the)",
@@ -10,5 +11,57 @@
   "address": "Beaconsfield Studios \nStation Road \nBeaconsfield \nBucks \nHP9 1LG\nUnited Kingdom",
   "email": "Info@nfts.co.uk",
   "UKPRN": "10004511",
-  "web": "https://www.nfts.co.uk"
+  "web": "https://www.nfts.co.uk",
+  "campuses": [
+    {
+      "id": "nfts-beaconsfield",
+      "name": "Beaconsfield",
+      "city": "beaconsfield",
+      "type": "primary",
+      "coord": [
+        51.605,
+        -0.639
+      ]
+    },
+    {
+      "id": "nfts-london",
+      "name": "London",
+      "city": "london",
+      "type": "primary",
+      "coord": [
+        51.511,
+        -0.137
+      ]
+    },
+    {
+      "id": "nfts-leeds",
+      "name": "NFTS Leeds",
+      "city": "leeds",
+      "type": "primary",
+      "coord": [
+        53.802,
+        -1.5655
+      ]
+    },
+    {
+      "id": "nfts-scotland",
+      "name": "Scotland",
+      "city": "glasgow",
+      "type": "primary",
+      "coord": [
+        55.858,
+        -4.292
+      ]
+    },
+    {
+      "id": "nfts-cymru-wales",
+      "name": "Cymru Wales",
+      "city": "cardiff",
+      "type": "primary",
+      "coord": [
+        51.477,
+        -3.18
+      ]
+    }
+  ]
 }

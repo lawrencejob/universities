@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "durham-university",
   "name": "University of Durham",
   "shortName": "Durham",
@@ -20,7 +21,27 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "queens-campus",
+      "name": "Queen's Campus",
+      "city": "middlesborough",
+      "coord": [
+        54.562,
+        -1.302
+      ]
+    },
+    {
+      "id": "durham-city",
+      "name": "Durham City",
+      "city": "durham",
+      "type": "primary",
+      "coord": [
+        54.765,
+        -1.578
+      ]
+    }
+  ],
   "address": "The Palatine Centre\nStockton Road\nDurham\nCounty Durham\nDH1 3LE\nUnited Kingdom",
   "email": "university.secretary@durham.ac.uk",
   "UKPRN": "10007143"

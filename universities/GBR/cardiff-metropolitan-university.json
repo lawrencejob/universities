@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "cardiff-metropolitan-university",
   "countryIsoAlpha3": "GBR",
   "name": "Cardiff Metropolitan University",
@@ -6,5 +7,45 @@
     51.483608,
     -3.223624
   ],
-  "city": "cardiff"
+  "city": "cardiff",
+  "campuses": [
+    {
+      "id": "llandaff",
+      "name": "Llandaff Campus",
+      "city": "cardiff",
+      "coord": [
+        51.4964,
+        -3.2187
+      ],
+      "schools": [
+        "Cardiff School of Art & Design",
+        "Cardiff School of Management",
+        "Cardiff School of Sport & Health Sciences (Llandaff)",
+        "Cardiff School of Technologies"
+      ]
+    },
+    {
+      "id": "cyncoed",
+      "name": "Cyncoed Campus",
+      "city": "cardiff",
+      "coord": [
+        51.5109,
+        -3.1683
+      ],
+      "schools": [
+        "Cardiff School of Education and Social Policy",
+        "Cardiff School of Sport & Health Sciences (Cyncoed)"
+      ]
+    },
+    {
+      "id": "plas-gwyn",
+      "name": "Plas Gwyn",
+      "type": "residential",
+      "city": "cardiff",
+      "coord": [
+        51.4972,
+        -3.2324
+      ]
+    }
+  ]
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "liverpool-john-moores-university",
   "name": "Liverpool John Moores University",
   "shortName": "LJMU",
@@ -20,7 +21,38 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "city",
+      "name": "City Campus",
+      "city": "liverpool",
+      "type": "primary",
+      "coord": [
+        53.413,
+        -2.981
+      ]
+    },
+    {
+      "id": "copperas-hill",
+      "name": "Copperas Hill",
+      "city": "liverpool",
+      "type": "secondary",
+      "coord": [
+        53.407,
+        -2.975
+      ]
+    },
+    {
+      "id": "mount-pleasant",
+      "name": "Mount Pleasant",
+      "city": "liverpool",
+      "type": "primary",
+      "coord": [
+        53.404,
+        -2.973  
+      ]
+    }
+  ],
   "address": "Student Life Building\n10 Copperas Hill\nLiverpool\nL3 5AH\nUnited Kingdom",
   "email": "communications@ljmu.ac.uk",
   "UKPRN": "10003957"

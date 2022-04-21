@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "liverpool-school-of-tropical-medicine",
   "countryIsoAlpha3": "GBR",
   "name": "Liverpool School of Tropical Medicine",

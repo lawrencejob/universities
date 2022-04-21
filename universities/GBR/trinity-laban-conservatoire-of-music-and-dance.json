@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "trinity-laban-conservatoire-of-music-and-dance",
   "countryIsoAlpha3": "GBR",
   "name": "Trinity Laban Conservatoire of Music and Dance",

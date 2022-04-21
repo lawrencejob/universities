@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "sheffield-hallam-university",
   "name": "Sheffield Hallam University",
   "shortName": "SHU",
@@ -20,7 +21,28 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "city",
+      "name": "City Campus",
+      "city": "sheffield",
+      "type": "primary",
+      "coord": [
+        53.3785,
+        -1.4663
+      ]
+    },
+    {
+      "id": "collegiate-crescent",
+      "name": "Collegiate Crescent",
+      "city": "sheffield",
+      "type": "primary",
+      "coord": [
+        53.374,
+        -1.4936
+      ]
+    }
+  ],
   "address": "Howard Street \nCity Campus \nSheffield \nS1 1WB\nUnited Kingdom",
   "email": "enquiries@shu.ac.uk",
   "UKPRN": "10005790"

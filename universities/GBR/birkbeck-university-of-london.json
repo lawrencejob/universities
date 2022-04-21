@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "birkbeck-university-of-london",
   "name": "Birkbeck College",
   "shortName": "BBK",
@@ -12,6 +13,7 @@
     -0.13026
   ],
   "city": "london",
+  "memberOf": "university-of-london",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,7 +22,17 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "bloomsbury",
+      "name": "Bloomsbury",
+      "city": "london",
+      "coord": [
+        51.521,
+        -0.1302
+      ]
+    }
+  ],
   "address": "Malet Street\nLondon\nWC1E 7HX\nUnited Kingdom",
   "email": "https://www.bbk.ac.uk/ask",
   "UKPRN": "10007760"

@@ -1,6 +1,6 @@
 import { City } from "./City";
 import { IsoAlpha3Country } from "./iso-alpha3-countries";
-import { load, save } from "./persistent-cities";
+import { ensureCountryFolder, load, save } from "./persistent-cities";
 
 /**
  * Update a city on storage
@@ -40,7 +40,8 @@ export async function addCity<T extends City>(
     edit: (
         set: <K extends keyof T>(field: K, value: T[K]) => void,
         unset: <K extends keyof T>(field: K) => void
-    ) => Promise<void> | void
+    ) => Promise<void> | void,
+    options?: { createCountryFolder?: boolean}
     ): Promise<void> {
     
     const city = {
@@ -58,6 +59,10 @@ export async function addCity<T extends City>(
             delete city[field];
         }
     );
+
+    if (options?.createCountryFolder) {
+        await ensureCountryFolder(country);
+    }
 
     if (city.id && city.id.length > 0) {
         await save(country, id, city);

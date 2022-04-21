@@ -24,6 +24,7 @@
     {
       "id": "falmer",
       "name": "Falmer",
+      "city": "brighton",
       "coord": [
         50.86705,
         -0.08802

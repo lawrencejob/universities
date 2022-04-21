@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "royal-holloway-university-of-london",
   "name": "Royal Holloway and Bedford New College",
   "alternativeNames": [

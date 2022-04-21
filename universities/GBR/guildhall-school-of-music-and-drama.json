@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "guildhall-school-of-music-and-drama",
   "countryIsoAlpha3": "GBR",
   "name": "Guildhall School of Music & Drama",

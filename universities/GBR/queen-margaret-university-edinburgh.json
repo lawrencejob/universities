@@ -1,10 +1,11 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "queen-margaret-university-edinburgh",
   "countryIsoAlpha3": "GBR",
   "name": "Queen Margaret University, Edinburgh",
   "coord": [
-    55.931281,
-    -3.073057
+    55.9308,
+    -3.0736
   ],
   "city": "edinburgh"
 }

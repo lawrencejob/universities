@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "bangor-university",
   "countryIsoAlpha3": "GBR",
   "name": "Bangor University",

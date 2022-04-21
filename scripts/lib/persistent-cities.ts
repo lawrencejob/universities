@@ -1,4 +1,4 @@
-import { readdir, readFile, writeFile } from "fs/promises";
+import { readdir, readFile, writeFile, stat, mkdir, access } from "fs/promises";
 import { City } from "./City";
 import { IsoAlpha3Country } from "./iso-alpha3-countries";
 
@@ -55,6 +55,23 @@ export async function listCities(country: IsoAlpha3Country): Promise<string[]> {
         .map(name => name.replace('.json', ''));
 }
 
+export async function ensureCountryFolder(country: IsoAlpha3Country) {
+    const path = `../cities/${country}`;
+
+    if(!await folderExists(path)) {
+        await mkdir(path);
+    }
+}
+
 function path(country: IsoAlpha3Country, id: string) {
     return `../cities/${country}/${id}.json`;
+}
+
+async function folderExists(path: string): Promise<boolean> {
+    try {
+        await access(path);
+        return true;
+    } catch {
+        return false;
+    }
 }

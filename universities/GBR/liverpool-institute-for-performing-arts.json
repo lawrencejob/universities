@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "liverpool-institute-for-performing-arts",
   "countryIsoAlpha3": "GBR",
   "name": "The Liverpool Institute for Performing Arts",

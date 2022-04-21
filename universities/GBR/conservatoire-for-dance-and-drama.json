@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "conservatoire-for-dance-and-drama",
   "countryIsoAlpha3": "GBR",
   "name": "The Conservatoire for Dance and Drama",
@@ -10,5 +11,53 @@
   "address": "WeWork\n14-16 Great Chapel Street\nLondon\nW1F 8FL\nUnited Kingdom",
   "email": "info@cdd.ac.uk",
   "UKPRN": "10001653",
-  "web": "https://www.cdd.ac.uk"
+  "web": "https://www.cdd.ac.uk",
+  "campuses": [
+    {
+      "id": "bovts",
+      "name": "Bristol Old Vic Theatre School",
+      "city": "bristol",
+      "coord": [
+        51.466,
+        -2.619
+      ],
+      "notes": "This conservatoire school is affiliated with UWE. Degrees are validated by UWE."
+    },
+    {
+      "id": "central-school-of-ballet",
+      "name": "Central School of Ballet",
+      "city": "london",
+      "coord": [
+        51.506,
+        -0.106
+      ]
+    },
+    {
+      "id": "national-centre-for-circus-arts",
+      "name": "National Centre for Circus Arts",
+      "city": "bristol",
+      "coord": [
+        51.528,
+        -0.082
+      ]
+    },
+    {
+      "id": "northern-school-of-contemporary-dance",
+      "name": "Northern School of Contemporary Dance",
+      "city": "leeds",
+      "coord": [
+        53.8132,
+        -1.533
+      ]
+    },
+    {
+      "id": "rambert-school",
+      "name": "Rambert School",
+      "city": "london",
+      "coord": [
+        51.462,
+        -0.322
+      ]
+    }
+  ]
 }

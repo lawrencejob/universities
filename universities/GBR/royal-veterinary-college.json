@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "royal-veterinary-college",
   "countryIsoAlpha3": "GBR",
   "name": "The Royal Veterinary College",
@@ -10,5 +11,27 @@
   "address": "Royal College Street\nCamden\nLondon\nNW1 0TU\nUnited Kingdom",
   "email": "",
   "UKPRN": "10007779",
-  "web": "https://www.rvc.ac.uk"
+  "web": "https://www.rvc.ac.uk",
+  "campuses": [
+    {
+      "id": "camden",
+      "name": "Camden Campus",
+      "city": "london",
+      "type": "primary",
+      "coord": [
+        51.537,
+        -0.134
+      ]
+    },
+    {
+      "id": "hawkshead",
+      "name": "Hawkshead Campus",
+      "city": "hatfield",
+      "type": "primary",
+      "coord": [
+        51.7138,
+        -0.2103
+      ]
+    }
+  ]
 }

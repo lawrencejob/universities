@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "goldsmiths-college",
   "countryIsoAlpha3": "GBR",
   "name": "Goldsmiths' College",
