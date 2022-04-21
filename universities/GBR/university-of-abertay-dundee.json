@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-abertay-dundee",
   "countryIsoAlpha3": "GBR",
   "name": "Abertay University",

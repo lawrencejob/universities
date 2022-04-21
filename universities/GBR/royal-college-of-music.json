@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "royal-college-of-music",
   "countryIsoAlpha3": "GBR",
   "name": "Royal College of Music",

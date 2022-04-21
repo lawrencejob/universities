@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-birmingham",
   "name": "The University of Birmingham",
   "shortName": "Ubirmingham",
@@ -20,7 +21,49 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "edgbaston",
+      "type": "primary",
+      "name": "Edgbaston",
+      "city": "birmingham",
+      "coord": [
+        52.4508,
+        -1.9305
+      ]
+    },
+    {
+      "id": "selly-oak",
+      "type": "primary",
+      "city": "birmingham",
+      "name": "Selly Oak",
+      "coord": [
+        52.4353,
+        -1.9481
+      ]
+    },
+    {
+      "id": "the-vale",
+      "type": "secondary",
+      "city": "",
+      "name": "The Vale",
+      "coord": [
+        52.4627,
+        -1.9225
+      ]
+    },
+    {
+      "id": "dubai",
+      "country": "ARE",
+      "city": "dubai",
+      "name": "University of Birmingham Dubai",
+      "type": "branch",
+      "coord": [
+        25.1236,
+        55.4116
+      ]
+    }
+  ],
   "address": "University of Birmingham\nEdgbaston\nBirmingham\nB15 2TT\nUnited Kingdom",
   "email": "https://www.birmingham.ac.uk/contact/index.aspx",
   "UKPRN": "10006840"

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-aberdeen",
   "name": "University of Aberdeen",
   "shortName": "UA",
@@ -20,5 +21,61 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "old-aberdeen",
+      "name": "Old Aberdeen",
+      "city": "aberdeen",
+      "type": "primary",
+      "coord": [
+        57.165,
+        -2.102
+      ]
+    },
+    {
+      "id": "foresterhill",
+      "name": "Foresterhill",
+      "city": "aberdeen",
+      "type": "primary",
+      "coord": [
+        57.156,
+        -2.134
+      ]
+    },
+    {
+      "id": "cromarty",
+      "name": "Cromarty",
+      "city": "iverness",
+      "type": "secondary",
+      "coord": [
+        57.683035, -4.036695
+      ]
+    },
+    {
+      "id": "oceanlab",
+      "name": "Oceanlab",
+      "city": "aberdeen",
+      "type": "secondary",
+      "coord": [
+        57.325129, -2.001208
+      ]
+    },
+    {
+      "id": "qatar",
+      "name": "Qatar",
+      "city": "doha",
+      "country": "QAT",
+      "type": "partnership",
+      "coord": [
+        25.2607,
+        51.5013
+      ]
+    }
+  ]
 }
+
+
+
+
+
+

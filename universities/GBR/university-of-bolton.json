@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-bolton",
   "countryIsoAlpha3": "GBR",
   "name": "The University of Bolton",
@@ -10,5 +11,28 @@
   "address": "Deane Road\nBolton\nGreater Manchester\nBL3 5AB\nUnited Kingdom",
   "email": "enquiries@bolton.ac.uk",
   "UKPRN": "10006841",
-  "web": "https://www.bolton.ac.uk"
+  "web": "https://www.bolton.ac.uk",
+  "campuses": [
+    {
+      "id": "main",
+      "name": "Main",
+      "city": "bolton",
+      "type": "primary",
+      "coord": [
+        53.5742,
+        -2.4362
+      ]
+    },
+    {
+      "id": "rak",
+      "name": "Ras Al Khaimah",
+      "city": "ras-al-khaimah",
+      "type": "branch",
+      "country": "ARE",
+      "coord": [
+        25.788,
+        55.991
+      ]
+    }
+  ]
 }

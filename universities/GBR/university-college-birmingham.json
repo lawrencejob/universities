@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-college-birmingham",
   "countryIsoAlpha3": "GBR",
   "name": "University College Birmingham",
@@ -10,5 +11,52 @@
   "address": "Summer Row\nBirmingham\nWest Midlands\nB3 1JB\nUnited Kingdom",
   "email": "marketing@ucb.ac.uk",
   "UKPRN": "10000712",
-  "web": "https://www.ucb.ac.uk"
+  "web": "https://www.ucb.ac.uk",
+  "campuses": [
+    {
+      "id": "summer-row",
+      "name": "Summer Row",
+      "city": "birmingham",
+      "coord": [
+        52.481,
+        -1.906
+      ]
+    },
+    {
+      "id": "moss-house",
+      "name": "Moss House",
+      "city": "birmingham",
+      "coord": [
+        52.483,
+        -1.909
+      ]
+    },
+    {
+      "id": "mctntyre-house",
+      "name": "McIntyre House",
+      "city": "birmingham",
+      "coord": [
+        52.482,
+        -1.907
+      ]
+    },
+    {
+      "id": "the-link",
+      "name": "The Link",
+      "city": "birmingham",
+      "coord": [
+        52.481,
+        -1.909
+      ]
+    },
+    {
+      "id": "camden-house",
+      "name": "Camden House",
+      "city": "birmingham",
+      "coord": [
+        52.482,
+        -1.910
+      ]
+    }
+  ]
 }

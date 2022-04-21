@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-for-the-creative-arts",
   "countryIsoAlpha3": "GBR",
   "name": "University for the Creative Arts",
@@ -10,5 +11,74 @@
   "address": "Falkner Road\nFarnham\nSurrey\nGU9 7DS\nUnited Kingdom",
   "email": "enquiries@uca.ac.uk",
   "UKPRN": "10006427",
-  "web": "https://www.uca.ac.uk"
+  "web": "https://www.uca.ac.uk",
+  "campuses": [
+    {
+      "id": "canterbury",
+      "name": "Canterbury",
+      "city": "canterbury",
+      "coord": [
+        51.275,
+        1.091
+      ]
+    },
+    {
+      "id": "Epsom",
+      "name": "Epsom",
+      "city": "london",
+      "coord": [
+        51.330,
+        -0.263
+      ]
+    },
+    {
+      "id": "farnham",
+      "name": "Farnham",
+      "city": "farnham",
+      "coord": [
+        51.215,
+        -0.805
+      ]
+    },
+    {
+      "id": "rochester",
+      "name": "Rochester",
+      "city": "rochester",
+      "coord": [
+        51.382,
+        0.5144
+      ]
+    },
+    {
+      "id": "maidstone-tv-studios",
+      "name": "Maidstone TV Studios",
+      "city": "maidstone",
+      "type": "secondary",
+      "coord": [
+        51.279,
+        0.5491
+      ]
+    },
+    {
+      "id": "royal-school-of-needlework",
+      "name": "Royal School of Needlework",
+      "city": "london",
+      "type": "primary",
+      "coord": [
+        51.404,
+        -0.338
+      ]
+    },
+    {
+      "id": "ici",
+      "name": "ICI (The Institute for Creativity and Innovation",
+      "city": "xiamen",
+      "type": "partnership",
+      "country": "CHN",
+      "coord": [
+        24.4373,
+        118.097
+      ]
+    }
+  ]
 }

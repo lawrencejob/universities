@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-bradford",
   "name": "The University of Bradford",
   "shortName": "Ubradford",
@@ -20,7 +21,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
   "address": "Richmond Road\nBradford\nWest Yorkshire\nBD7 1DP\nUnited Kingdom",
   "email": "universitysecretary@bradford.ac.uk",
   "UKPRN": "10007785"
