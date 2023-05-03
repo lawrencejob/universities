@@ -1,8 +1,8 @@
 {
   "$schema": "../../misc/university.schema.json",
-  "id": "goldsmiths-college",
+  "id": "goldsmiths-university-of-london",
   "countryIsoAlpha3": "GBR",
-  "name": "Goldsmiths' College",
+  "name": "Goldsmiths University of London",
   "coord": [
     51.474144,
     -0.035401
