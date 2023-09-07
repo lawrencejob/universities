@@ -2,7 +2,6 @@
   "$schema": "../../misc/university.schema.json",
   "id": "university-of-reading",
   "name": "The University of Reading",
-  "shortName": "N/A",
   "web": "https://www.reading.ac.uk",
   "founded": "1926",
   "approximatePopulation": 14520,
