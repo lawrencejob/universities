@@ -1,7 +1,7 @@
 {
   "$schema": "../../misc/university.schema.json",
   "id": "stranmillis-university-college",
-  "approximatePopulaton": 1200,
+  "approximatePopulation": 1200,
   "countryIsoAlpha3": "GBR",
   "name": "Stranmillis University College",
   "coord": [

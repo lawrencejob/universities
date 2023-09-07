@@ -1,7 +1,7 @@
 {
   "$schema": "../../misc/university.schema.json",
   "id": "royal-agricultural-university",
-  "approximatePopulaton": 1125,
+  "approximatePopulation": 1125,
   "countryIsoAlpha3": "GBR",
   "name": "The Royal Agricultural University",
   "coord": [

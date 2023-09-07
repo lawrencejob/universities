@@ -1,10 +1,11 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-cambridge",
-  "name": "The Chancellor, Masters, and Scholars of the University of Cambridge",
+  "name": "University of Cambridge",
   "shortName": "Cambridge",
   "web": "https://www.cam.ac.uk/",
   "founded": "1209",
-  "approximatePopulaton": 19580,
+  "approximatePopulation": 19580,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [

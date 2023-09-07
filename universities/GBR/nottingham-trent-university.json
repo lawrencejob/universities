@@ -1,7 +1,7 @@
 {
   "$schema": "../../misc/university.schema.json",
   "id": "nottingham-trent-university",
-  "approximatePopulaton": 35000,
+  "approximatePopulation": 35000,
   "countryIsoAlpha3": "GBR",
   "name": "Nottingham Trent University",
   "coord": [
