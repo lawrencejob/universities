@@ -12,7 +12,7 @@
     51.60914,
     -3.98017
   ],
-  "city": "swansea",
+  "city": "geon:2636432",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -29,7 +29,7 @@
       "city": "swansea",
       "coord": [
         51.609,
-        -3.980
+        -3.98
       ]
     },
     {
@@ -52,5 +52,5 @@
         -4.3328
       ]
     }
-]
+  ]
 }

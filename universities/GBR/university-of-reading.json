@@ -11,7 +11,7 @@
     51.44139,
     -0.94179
   ],
-  "city": "reading",
+  "city": "geon:2639577",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -26,7 +26,7 @@
       "name": "Whiteknights",
       "city": "reading",
       "coord": [
-        51.440,
+        51.44,
         -0.947
       ]
     },

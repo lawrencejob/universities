@@ -11,7 +11,7 @@
     51.527704,
     -0.102614
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campuses": [
     {
       "id": "northampton-square",
@@ -29,7 +29,7 @@
       "city": "london",
       "coord": [
         51.5221,
-        -0.090
+        -0.09
       ]
     }
   ]

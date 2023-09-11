@@ -7,7 +7,7 @@
     51.498708,
     -0.101772
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "103 Borough Road\nLondon\nSE1 0AA\nUnited Kingdom",
   "email": "lsbuinfo@lsbu.ac.uk",
   "UKPRN": "10004078",
@@ -40,7 +40,7 @@
       "type": "secondary",
       "coord": [
         51.5923,
-        0.2260
+        0.226
       ]
     }
   ]

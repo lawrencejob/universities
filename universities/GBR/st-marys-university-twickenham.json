@@ -7,7 +7,7 @@
     51.436152,
     -0.335907
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "Waldegrave Road\nStrawberry Hill\nTwickenham\nTW1 4SX\nUnited Kingdom",
   "email": "marketing@stmarys.ac.uk",
   "UKPRN": "10007843",
@@ -29,7 +29,7 @@
       "type": "primary",
       "city": "london",
       "coord": [
-        51.4270,
+        51.427,
         -0.3219
       ]
     }

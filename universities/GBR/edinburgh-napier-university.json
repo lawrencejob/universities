@@ -5,9 +5,9 @@
   "name": "Edinburgh Napier University",
   "coord": [
     55.918,
-    -3.240
+    -3.24
   ],
-  "city": "edinburgh",
+  "city": "geon:2650225",
   "campuses": [
     {
       "id": "craiglockhart",
@@ -15,7 +15,7 @@
       "city": "edinburgh",
       "coord": [
         55.918,
-        -3.240
+        -3.24
       ]
     },
     {

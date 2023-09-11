@@ -12,7 +12,7 @@
     57.16475,
     -2.10153
   ],
-  "city": "aberdeen",
+  "city": "geon:2657832",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -48,7 +48,8 @@
       "city": "iverness",
       "type": "secondary",
       "coord": [
-        57.683035, -4.036695
+        57.683035,
+        -4.036695
       ]
     },
     {
@@ -57,7 +58,8 @@
       "city": "aberdeen",
       "type": "secondary",
       "coord": [
-        57.325129, -2.001208
+        57.325129,
+        -2.001208
       ]
     },
     {
@@ -73,9 +75,3 @@
     }
   ]
 }
-
-
-
-
-
-

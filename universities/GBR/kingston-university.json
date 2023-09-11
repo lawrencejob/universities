@@ -7,7 +7,7 @@
     51.406309,
     -0.30786
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "River House\n53-57 High Street\nKingston upon Thames\nSurrey\nKT1 1LQ\nUnited Kingdom",
   "email": "KU-Secretariat@kingston.ac.uk",
   "UKPRN": "10003678",
@@ -36,7 +36,7 @@
       "name": "Kingston School of Art at Knights Park",
       "city": "london",
       "coords": [
-        51.4050,
+        51.405,
         -0.2986
       ]
     },

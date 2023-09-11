@@ -12,7 +12,7 @@
     51.75499,
     -1.22427
   ],
-  "city": "oxford",
+  "city": "geon:2640729",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -25,7 +25,7 @@
       "type": "primary",
       "city": "oxford",
       "coord": [
-        51.7560,
+        51.756,
         -1.2283
       ]
     },
@@ -45,7 +45,7 @@
       "city": "swindon",
       "type": "secondary",
       "coord": [
-        51.560,
+        51.56,
         -1.817
       ]
     },

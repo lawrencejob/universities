@@ -6,12 +6,18 @@
   "web": "https://aber.ac.uk",
   "founded": "1872",
   "approximatePopulation": 7720,
-  "modesOfStudy": ["undergraduate", "postgraduate-taught", "postgraduate-research", "phd", "dprof"],
+  "modesOfStudy": [
+    "undergraduate",
+    "postgraduate-taught",
+    "postgraduate-research",
+    "phd",
+    "dprof"
+  ],
   "coord": [
     52.41537,
     -4.06325
   ],
-  "city": "aberystwyth",
+  "city": "geon:2657782",
   "campusType": null,
   "countryIsoAlpha3": "GBR",
   "nearestCity": "Aberystwyth, Wales",
@@ -34,7 +40,7 @@
       "city": "aberystwyth",
       "name": "Llanbadarn Campus",
       "coord": [
-        52.4110,
+        52.411,
         -4.0543
       ]
     },

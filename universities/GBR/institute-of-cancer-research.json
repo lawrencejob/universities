@@ -7,7 +7,7 @@
     51.490831,
     -0.181284
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "123 Old Brompton Road\nLondon\nSW7 3RP\nUnited Kingdom",
   "email": "registry@icr.ac.uk",
   "UKPRN": "10003324",
@@ -18,7 +18,7 @@
       "name": "Chelsea",
       "city": "london",
       "coord": [
-        51.490,
+        51.49,
         -0.175
       ]
     },
@@ -30,6 +30,6 @@
         51.344,
         -0.189
       ]
-     }
+    }
   ]
 }

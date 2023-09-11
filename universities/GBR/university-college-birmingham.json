@@ -7,7 +7,7 @@
     52.48184,
     -1.905939
   ],
-  "city": "birmingham",
+  "city": "geon:2655603",
   "address": "Summer Row\nBirmingham\nWest Midlands\nB3 1JB\nUnited Kingdom",
   "email": "marketing@ucb.ac.uk",
   "UKPRN": "10000712",
@@ -55,7 +55,7 @@
       "city": "birmingham",
       "coord": [
         52.482,
-        -1.910
+        -1.91
       ]
     }
   ]

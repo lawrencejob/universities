@@ -7,7 +7,7 @@
     51.215684,
     -0.805973
   ],
-  "city": "farnham",
+  "city": "geon:2649660",
   "address": "Falkner Road\nFarnham\nSurrey\nGU9 7DS\nUnited Kingdom",
   "email": "enquiries@uca.ac.uk",
   "UKPRN": "10006427",
@@ -27,7 +27,7 @@
       "name": "Epsom",
       "city": "london",
       "coord": [
-        51.330,
+        51.33,
         -0.263
       ]
     },
