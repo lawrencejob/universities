@@ -24,5 +24,7 @@
   "campuses": [],
   "address": "The Gateway\nLeicester \nLE1 9BH\nUnited Kingdom",
   "email": "askus@dmu.ac.uk",
-  "UKPRN": "10001883"
+  "references": [
+    "ukprn:10001883"
+  ]
 }

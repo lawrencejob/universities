@@ -9,6 +9,8 @@
   "city": "geon:2633352",
   "address": "Lord Mayor’s Walk\nYork\nYO31 7EX\nUnited Kingdom",
   "email": "marketing@yorksj.ac.uk",
-  "UKPRN": "10007713",
-  "web": "https://www.yorksj.ac.uk/"
+  "web": "https://www.yorksj.ac.uk/",
+  "references": [
+    "ukprn:10007713"
+  ]
 }

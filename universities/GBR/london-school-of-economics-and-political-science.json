@@ -18,5 +18,7 @@
   "address": "Houghton Street\nLondon\nWC2A 2AE\nUnited Kingdom",
   "email": "",
   "notes": "LSE GO is a big list of partnerships and exchange programs with other universities not reflected in the campuses list",
-  "UKPRN": "10004063"
+  "references": [
+    "ukprn:10004063"
+  ]
 }

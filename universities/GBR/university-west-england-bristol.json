@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Coldharbour Lane\nBristol\nBS16 1QY\nUnited Kingdom",
   "email": "infopoint@uwe.ac.uk",
-  "UKPRN": "10007164"
+  "references": [
+    "ukprn:10007164"
+  ]
 }

@@ -9,6 +9,8 @@
   "city": "geon:2633858",
   "address": "Sparkford Road\nWinchester\nHampshire\nSO22 4NR\nUnited Kingdom",
   "email": "enquiries@winchester.ac.uk",
-  "UKPRN": "10003614",
-  "web": "https://www.winchester.ac.uk"
+  "web": "https://www.winchester.ac.uk",
+  "references": [
+    "ukprn:10003614"
+  ]
 }

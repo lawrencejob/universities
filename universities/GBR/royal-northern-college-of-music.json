@@ -10,6 +10,8 @@
   "city": "geon:2643123",
   "address": "124 Oxford Road\nManchester\nM13 9RD\nUnited Kingdom",
   "email": "info@rncm.ac.uk",
-  "UKPRN": "10007837",
-  "web": "https://www.rncm.ac.uk"
+  "web": "https://www.rncm.ac.uk",
+  "references": [
+    "ukprn:10007837"
+  ]
 }

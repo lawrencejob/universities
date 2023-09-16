@@ -55,5 +55,7 @@
   ],
   "address": "Student Life Building\n10 Copperas Hill\nLiverpool\nL3 5AH\nUnited Kingdom",
   "email": "communications@ljmu.ac.uk",
-  "UKPRN": "10003957"
+  "references": [
+    "ukprn:10003957"
+  ]
 }

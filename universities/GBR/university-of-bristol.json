@@ -55,5 +55,7 @@
   ],
   "address": "Beacon House \nQueen’s Road\nBristol\nBS8 1QU\nUnited Kingdom",
   "email": "governance@bristol.ac.uk",
-  "UKPRN": "10007786"
+  "references": [
+    "ukprn:10007786"
+  ]
 }

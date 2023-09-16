@@ -10,7 +10,6 @@
   "city": "geon:2656173",
   "address": "Newton Park\nNewton St Loe\nBath\nBA2 9BN\nUnited Kingdom",
   "email": "enquiries@bathspa.ac.uk",
-  "UKPRN": "10000571",
   "web": "https://www.bathspa.ac.uk",
   "campuses": [
     {
@@ -49,5 +48,8 @@
         -2.3879
       ]
     }
+  ],
+  "references": [
+    "ukprn:10000571"
   ]
 }

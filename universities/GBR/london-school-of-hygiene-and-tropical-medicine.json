@@ -10,6 +10,8 @@
   "city": "geon:2643743",
   "address": "London School of Hygiene and Tropical Medicine\nKeppel Street\nLondon\nWC1E 7HT\nUnited Kingdom\n",
   "email": "study@lshtm.ac.uk",
-  "UKPRN": "10007771",
-  "web": "https://www.lshtm.ac.uk"
+  "web": "https://www.lshtm.ac.uk",
+  "references": [
+    "ukprn:10007771"
+  ]
 }

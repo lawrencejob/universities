@@ -10,7 +10,6 @@
   "city": "geon:2642607",
   "address": "The Curve \nMiddlesbrough \nTS1 3BX\nUnited Kingdom",
   "email": "enquiries@tees.ac.uk",
-  "UKPRN": "10007161",
   "web": "https://www.tees.ac.uk",
   "campuses": [
     {
@@ -43,5 +42,8 @@
         -1.542
       ]
     }
+  ],
+  "references": [
+    "ukprn:10007161"
   ]
 }

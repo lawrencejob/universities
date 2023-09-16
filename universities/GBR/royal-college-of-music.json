@@ -10,6 +10,8 @@
   "city": "geon:2643743",
   "address": "Prince Consort Road\nLondon\nSW7 2BS\nUnited Kingdom",
   "email": "info@rcm.ac.uk",
-  "UKPRN": "10007778",
-  "web": "https://www.rcm.ac.uk/"
+  "web": "https://www.rcm.ac.uk/",
+  "references": [
+    "ukprn:10007778"
+  ]
 }

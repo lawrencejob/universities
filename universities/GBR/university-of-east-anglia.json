@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Norwich Research Park\nNorwich\nNR4 7TJ\nUnited Kingdom",
   "email": "communications@uea.ac.uk",
-  "UKPRN": "10007789"
+  "references": [
+    "ukprn:10007789"
+  ]
 }

@@ -10,6 +10,8 @@
   "city": "geon:2655603",
   "address": "Genners Lane \nBartley Green \nBirmingham \nB32 3NT\nUnited Kingdom",
   "email": "ask@newman.ac.uk",
-  "UKPRN": "10007832",
-  "web": "https://www.newman.ac.uk"
+  "web": "https://www.newman.ac.uk",
+  "references": [
+    "ukprn:10007832"
+  ]
 }

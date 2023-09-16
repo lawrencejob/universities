@@ -11,6 +11,8 @@
   "city": "geon:2652995",
   "address": "Stroud Road\nCirencester\nGloucestershire\nGL7 6JS\nUnited Kingdom",
   "email": "",
-  "UKPRN": "10005545",
-  "web": "https://www.rau.ac.uk"
+  "web": "https://www.rau.ac.uk",
+  "references": [
+    "ukprn:10005545"
+  ]
 }

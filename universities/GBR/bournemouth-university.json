@@ -10,7 +10,6 @@
   "city": "geon:2655095",
   "address": "Talbot Campus\nFern Barrow\nPoole\nBH12 5BB\nUnited Kingdom",
   "email": "enquiries@bournemouth.ac.uk",
-  "UKPRN": "10000824",
   "web": "https://www.bournemouth.ac.uk",
   "campuses": [
     {
@@ -31,5 +30,8 @@
         -1.8661
       ]
     }
+  ],
+  "references": [
+    "ukprn:10000824"
   ]
 }

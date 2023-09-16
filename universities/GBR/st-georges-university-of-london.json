@@ -23,5 +23,7 @@
   "facts": [],
   "address": "St. George's Hospital\nCranmer Terrace\nLondon\nSW17 0RE\nUnited Kingdom",
   "email": "principal@sgul.ac.uk",
-  "UKPRN": "10007782"
+  "references": [
+    "ukprn:10007782"
+  ]
 }

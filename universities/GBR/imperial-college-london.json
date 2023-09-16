@@ -113,5 +113,7 @@
     }
   ],
   "address": "Exhibition Road\nLondon\nSW7 2AZ\nUnited Kingdom",
-  "UKPRN": "10003270"
+  "references": [
+    "ukprn:10003270"
+  ]
 }

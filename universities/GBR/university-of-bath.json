@@ -22,5 +22,7 @@
   "vibe": null,
   "facts": [],
   "address": "Claverton Down\nBath\nBA2 7AY\nUnited Kingdom",
-  "UKPRN": "10007850"
+  "references": [
+    "ukprn:10007850"
+  ]
 }

@@ -23,5 +23,7 @@
   "facts": [],
   "address": "Richmond Road\nBradford\nWest Yorkshire\nBD7 1DP\nUnited Kingdom",
   "email": "universitysecretary@bradford.ac.uk",
-  "UKPRN": "10007785"
+  "references": [
+    "ukprn:10007785"
+  ]
 }

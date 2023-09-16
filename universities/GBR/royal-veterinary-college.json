@@ -10,7 +10,6 @@
   "city": "geon:2643743",
   "address": "Royal College Street\nCamden\nLondon\nNW1 0TU\nUnited Kingdom",
   "email": "",
-  "UKPRN": "10007779",
   "web": "https://www.rvc.ac.uk",
   "campuses": [
     {
@@ -33,5 +32,8 @@
         -0.2103
       ]
     }
+  ],
+  "references": [
+    "ukprn:10007779"
   ]
 }

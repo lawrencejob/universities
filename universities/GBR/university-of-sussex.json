@@ -33,5 +33,7 @@
   ],
   "address": "Sussex House\nFalmer\nBrighton\nBN1 9RH\nUnited Kingdom",
   "email": "information@sussex.ac.uk",
-  "UKPRN": "10007806"
+  "references": [
+    "ukprn:10007806"
+  ]
 }

@@ -23,5 +23,7 @@
   "facts": [],
   "address": "Aston Triangle\nBirmingham\nWest Midlands\nB4 7ET\nUnited Kingdom",
   "email": "thehub@aston.ac.uk",
-  "UKPRN": "10007759"
+  "references": [
+    "ukprn:10007759"
+  ]
 }

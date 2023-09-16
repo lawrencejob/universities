@@ -10,6 +10,8 @@
   "city": "geon:2640194",
   "address": "Tavistock Place\nPlymouth\nDevon\nPL4 8AT\nUnited Kingdom",
   "email": "enquiries@pca.ac.uk",
-  "UKPRN": "10005127",
-  "web": "https://www.plymouthart.ac.uk"
+  "web": "https://www.plymouthart.ac.uk",
+  "references": [
+    "ukprn:10005127"
+  ]
 }

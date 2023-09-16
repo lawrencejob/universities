@@ -45,6 +45,8 @@
   ],
   "address": "Gower Street\nLondon\nWC1E 6BT\nUnited Kingdom",
   "email": "study@ucl.ac.uk",
-  "UKPRN": "10007784",
-  "notes": "{\"id\": \"institute-of-education\",\"countryIsoAlpha3\": \"GBR\",\"name\": \"Institute of Education (UCL)\",\"coord\": [  51.522977,  -0.127965],\"city\": \"london\"  }"
+  "notes": "{\"id\": \"institute-of-education\",\"countryIsoAlpha3\": \"GBR\",\"name\": \"Institute of Education (UCL)\",\"coord\": [  51.522977,  -0.127965],\"city\": \"london\"  }",
+  "references": [
+    "ukprn:10007784"
+  ]
 }

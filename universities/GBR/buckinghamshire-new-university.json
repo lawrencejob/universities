@@ -10,7 +10,6 @@
   "city": "geon:2646914",
   "address": "Queen Alexandra Road\nHigh Wycombe\nBuckinghamshire\nHP11 2JZ\nUnited Kingdom",
   "email": "Vice-Chancellors@Bucks.ac.uk",
-  "UKPRN": "10000975",
   "web": "https://www.bucks.ac.uk",
   "campuses": [
     {
@@ -41,5 +40,8 @@
         -0.809
       ]
     }
+  ],
+  "references": [
+    "ukprn:10000975"
   ]
 }

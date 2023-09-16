@@ -9,6 +9,8 @@
   "city": "geon:2644668",
   "address": "University Road\nLeicester\nLE1 7RH\nUnited Kingdom",
   "email": "community@leicester.ac.uk",
-  "UKPRN": "10007796",
-  "web": "https://www.le.ac.uk"
+  "web": "https://www.le.ac.uk",
+  "references": [
+    "ukprn:10007796"
+  ]
 }

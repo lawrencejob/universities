@@ -86,5 +86,7 @@
   ],
   "address": "Alan Berry Building\nPriory Street\nCoventry\nCV1 5FB\nUnited Kingdom",
   "email": "info.reg@coventry.ac.uk",
-  "UKPRN": "10001726"
+  "references": [
+    "ukprn:10001726"
+  ]
 }

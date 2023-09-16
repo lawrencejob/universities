@@ -63,5 +63,7 @@
   ],
   "address": "Whiteknights House\nWhiteknights\nPO Box 217\nReading\nRG6 6AH\nUnited Kingdom",
   "email": "communications@reading.ac.uk",
-  "UKPRN": "10007802"
+  "references": [
+    "ukprn:10007802"
+  ]
 }

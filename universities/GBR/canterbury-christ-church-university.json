@@ -10,7 +10,6 @@
   "city": "geon:2653877",
   "address": "Anselm Building\nNorth Holmes Road\nCanterbury\nKent \nCT1 1QU\nUnited Kingdom",
   "email": "i-zone@canterbury.ac.uk",
-  "UKPRN": "10001143",
   "web": "https://www.canterbury.ac.uk",
   "campuses": [
     {
@@ -41,5 +40,8 @@
         0.2642
       ]
     }
+  ],
+  "references": [
+    "ukprn:10001143"
   ]
 }

@@ -10,7 +10,6 @@
   "city": "geon:2642465",
   "address": "College Road \nCranfield \nMK43 0AL\nUnited Kingdom",
   "email": "info@cranfield.ac.uk",
-  "UKPRN": "10007822",
   "web": "https://www.cranfield.ac.uk",
   "campuses": [
     {
@@ -32,5 +31,8 @@
         -1.642
       ]
     }
+  ],
+  "references": [
+    "ukprn:10007822"
   ]
 }

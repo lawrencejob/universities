@@ -10,7 +10,6 @@
   "city": "geon:2643743",
   "address": "WeWork\n14-16 Great Chapel Street\nLondon\nW1F 8FL\nUnited Kingdom",
   "email": "info@cdd.ac.uk",
-  "UKPRN": "10001653",
   "web": "https://www.cdd.ac.uk",
   "campuses": [
     {
@@ -59,5 +58,8 @@
         -0.322
       ]
     }
+  ],
+  "references": [
+    "ukprn:10001653"
   ]
 }

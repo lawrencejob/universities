@@ -10,7 +10,6 @@
   "city": "geon:2643743",
   "address": "103 Borough Road\nLondon\nSE1 0AA\nUnited Kingdom",
   "email": "lsbuinfo@lsbu.ac.uk",
-  "UKPRN": "10004078",
   "web": "https://www.lsbu.ac.uk",
   "campuses": [
     {
@@ -43,5 +42,8 @@
         0.226
       ]
     }
+  ],
+  "references": [
+    "ukprn:10004078"
   ]
 }

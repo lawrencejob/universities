@@ -24,5 +24,7 @@
   "campuses": [],
   "address": "Thornhaugh Street\nRussell Square\nLondon\nWC1H 0XG\nUnited Kingdom",
   "email": "comms@soas.ac.uk",
-  "UKPRN": "10007780"
+  "references": [
+    "ukprn:10007780"
+  ]
 }

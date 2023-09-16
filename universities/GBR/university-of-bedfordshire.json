@@ -10,7 +10,6 @@
   "city": "geon:2643339",
   "address": "University Square\nLuton\nLU1 3JU\nUnited Kingdom",
   "email": "study@beds.ac.uk",
-  "UKPRN": "10007152",
   "web": "https://www.beds.ac.uk",
   "campuses": [
     {
@@ -63,5 +62,8 @@
         -0.3736
       ]
     }
+  ],
+  "references": [
+    "ukprn:10007152"
   ]
 }

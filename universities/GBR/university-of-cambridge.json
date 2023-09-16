@@ -24,5 +24,7 @@
   "campuses": [],
   "address": "The Old Schools\nTrinity Lane\nCambridge\nCambridgeshire\nCB2 1TN\nUnited Kingdom",
   "email": "communications@admin.cam.ac.uk",
-  "UKPRN": "10007788"
+  "references": [
+    "ukprn:10007788"
+  ]
 }

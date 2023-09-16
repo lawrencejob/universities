@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Preston\nLancashire\nPR1 2HE\nUnited Kingdom",
   "email": "cenquiries@uclan.ac.uk",
-  "UKPRN": "10007141"
+  "references": [
+    "ukprn:10007141"
+  ]
 }

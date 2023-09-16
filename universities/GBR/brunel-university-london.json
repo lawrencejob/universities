@@ -24,5 +24,7 @@
   "campuses": [],
   "address": "Kingston Lane\nUxbridge\nMiddlesex\nUB8 3PH\nUnited Kingdom",
   "email": "enquiries@brunel.ac.uk",
-  "UKPRN": "10000961"
+  "references": [
+    "ukprn:10000961"
+  ]
 }

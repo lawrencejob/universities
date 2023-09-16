@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Heslington\nYork\nYO10 5DD\nUnited Kingdom",
   "email": "admissions@york.ac.uk",
-  "UKPRN": "10007167"
+  "references": [
+    "ukprn:10007167"
+  ]
 }

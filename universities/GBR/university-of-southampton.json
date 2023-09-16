@@ -9,6 +9,8 @@
   "city": "geon:2637487",
   "address": "Highfield Campus\nSouthampton\nSO17 1BJ\nUnited Kingdom",
   "email": "",
-  "UKPRN": "10007158",
-  "web": "https://www.southampton.ac.uk"
+  "web": "https://www.southampton.ac.uk",
+  "references": [
+    "ukprn:10007158"
+  ]
 }

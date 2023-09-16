@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Wivenhoe Park\nColchester\nEssex\nCO4 3SQ\nUnited Kingdom",
   "email": "registrar@essex.ac.uk",
-  "UKPRN": "10007791"
+  "references": [
+    "ukprn:10007791"
+  ]
 }

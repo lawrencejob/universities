@@ -10,7 +10,6 @@
   "city": "geon:2643743",
   "address": "Kensington Gore\nLondon\nSW7 2EU\nUnited Kingdom",
   "email": "info@rca.ac.uk",
-  "UKPRN": "10007777",
   "web": "https://www.rca.ac.uk/",
   "campuses": [
     {
@@ -40,5 +39,8 @@
         -0.2286
       ]
     }
+  ],
+  "references": [
+    "ukprn:10007777"
   ]
 }

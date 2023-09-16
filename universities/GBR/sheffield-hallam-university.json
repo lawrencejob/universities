@@ -45,5 +45,7 @@
   ],
   "address": "Howard Street \nCity Campus \nSheffield \nS1 1WB\nUnited Kingdom",
   "email": "enquiries@shu.ac.uk",
-  "UKPRN": "10005790"
+  "references": [
+    "ukprn:10005790"
+  ]
 }

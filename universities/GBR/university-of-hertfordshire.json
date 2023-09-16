@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Hatfield\nHertfordshire\nAL10 9AB\nUnited Kingdom",
   "email": "ask@herts.ac.uk",
-  "UKPRN": "10007147"
+  "references": [
+    "ukprn:10007147"
+  ]
 }

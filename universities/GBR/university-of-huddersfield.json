@@ -9,6 +9,8 @@
   "city": "geon:2646458",
   "address": "Queensgate\nHuddersfield\nWest Yorkshire\nHD1 3DH\nUnited Kingdom",
   "email": "enquiriesvco@hud.ac.uk",
-  "UKPRN": "10007148",
-  "web": "https://www.hud.ac.uk"
+  "web": "https://www.hud.ac.uk",
+  "references": [
+    "ukprn:10007148"
+  ]
 }

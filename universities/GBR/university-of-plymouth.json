@@ -22,5 +22,7 @@
   "campuses": [],
   "address": "Drake Circus\nPlymouth\nDevon\nPL4 8AA\nUnited Kingdom",
   "email": "generalenquiries@plymouth.ac.uk",
-  "UKPRN": "10007801"
+  "references": [
+    "ukprn:10007801"
+  ]
 }

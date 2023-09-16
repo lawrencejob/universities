@@ -10,6 +10,8 @@
   "city": "geon:2643743",
   "address": "6 Penrose Way\nLondon\n\nSE10 0EW\nUnited Kingdom",
   "email": "info@rave.ac.uk",
-  "UKPRN": "10005389",
-  "web": "https://www.ravensbourne.ac.uk"
+  "web": "https://www.ravensbourne.ac.uk",
+  "references": [
+    "ukprn:10005389"
+  ]
 }

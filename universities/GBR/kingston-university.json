@@ -10,7 +10,6 @@
   "city": "geon:2643743",
   "address": "River House\n53-57 High Street\nKingston upon Thames\nSurrey\nKT1 1LQ\nUnited Kingdom",
   "email": "KU-Secretariat@kingston.ac.uk",
-  "UKPRN": "10003678",
   "web": "https://www.kingston.ac.uk",
   "campuses": [
     {
@@ -68,5 +67,8 @@
         -0.3078
       ]
     }
+  ],
+  "references": [
+    "ukprn:10003678"
   ]
 }

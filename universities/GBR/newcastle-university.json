@@ -58,5 +58,7 @@
   ],
   "address": "Newcastle Upon Tyne\nTyne and Wear\nNE1 7RU\nUnited Kingdom",
   "email": "press.office@ncl.ac.uk",
-  "UKPRN": "10007799"
+  "references": [
+    "ukprn:10007799"
+  ]
 }

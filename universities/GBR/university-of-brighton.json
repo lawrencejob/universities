@@ -10,7 +10,6 @@
   "city": "geon:2654710",
   "address": "Mithras House\nLewes Road\nBrighton\nBN2 4AT\nUnited Kingdom",
   "email": "registrar@brighton.ac.uk",
-  "UKPRN": "10000886",
   "web": "https://www.brighton.ac.uk",
   "campuses": [
     {
@@ -53,5 +52,8 @@
         0.2652
       ]
     }
+  ],
+  "references": [
+    "ukprn:10000886"
   ]
 }

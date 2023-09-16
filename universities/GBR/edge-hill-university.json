@@ -9,6 +9,8 @@
   ],
   "city": "geon:2640908",
   "address": "St. Helens Road\nOrmskirk\nLancashire\nL39 4QP\nUnited Kingdom",
-  "UKPRN": "10007823",
-  "web": "https://www.edgehill.ac.uk"
+  "web": "https://www.edgehill.ac.uk",
+  "references": [
+    "ukprn:10007823"
+  ]
 }

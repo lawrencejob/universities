@@ -10,6 +10,8 @@
   "city": "geon:2643743",
   "address": "New Cross\nLondon\nSE14 6NW\nUnited Kingdom",
   "email": "information@gold.ac.uk",
-  "UKPRN": "10002718",
-  "web": "https://www.gold.ac.uk"
+  "web": "https://www.gold.ac.uk",
+  "references": [
+    "ukprn:10002718"
+  ]
 }

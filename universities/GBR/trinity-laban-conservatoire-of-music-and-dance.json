@@ -10,6 +10,8 @@
   "city": "geon:2643743",
   "address": "King Charles Court\nOld Royal Naval College\nLondon\nSE10 9JF\nUnited Kingdom",
   "email": "info@trinitylaban.ac.uk",
-  "UKPRN": "10008017",
-  "web": "https://www.trinitylaban.ac.uk"
+  "web": "https://www.trinitylaban.ac.uk",
+  "references": [
+    "ukprn:10008017"
+  ]
 }

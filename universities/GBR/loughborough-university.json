@@ -45,5 +45,7 @@
   ],
   "address": "Epinal Way\nLoughborough\nLE11 3TU\nUnited Kingdom",
   "email": "enquiries@lboro.ac.uk",
-  "UKPRN": "10004113"
+  "references": [
+    "ukprn:10004113"
+  ]
 }

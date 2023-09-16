@@ -66,5 +66,7 @@
   ],
   "address": "Sutherland Building\nNewcastle-upon-Tyne\nNE1 8ST\nUnited Kingdom",
   "email": "ask4help@northumbria.ac.uk",
-  "UKPRN": "10001282"
+  "references": [
+    "ukprn:10001282"
+  ]
 }

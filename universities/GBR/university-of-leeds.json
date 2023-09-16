@@ -9,6 +9,8 @@
   "city": "geon:2644688",
   "address": "Woodhouse Lane\nLeeds\nLS2 9JT\nUnited Kingdom",
   "email": "enquiry@leeds.ac.uk",
-  "UKPRN": "10007795",
-  "web": "https://www.leeds.ac.uk"
+  "web": "https://www.leeds.ac.uk",
+  "references": [
+    "ukprn:10007795"
+  ]
 }

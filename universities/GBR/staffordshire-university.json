@@ -10,7 +10,6 @@
   "city": "geon:2637142",
   "address": "College Road\nStoke on Trent\nStaffordshire\nST4 2DE\nUnited Kingdom",
   "email": "ofscontact@staffs.ac.uk",
-  "UKPRN": "10006299",
   "web": "https://www.staffs.ac.uk",
   "campuses": [
     {
@@ -32,5 +31,8 @@
         -2.0729
       ]
     }
+  ],
+  "references": [
+    "ukprn:10006299"
   ]
 }

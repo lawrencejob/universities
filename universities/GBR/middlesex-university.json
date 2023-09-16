@@ -57,5 +57,7 @@
   ],
   "address": "The Burroughs\nLondon\nNW4 4BT\nUnited Kingdom",
   "email": "enquiries@mdx.ac.uk",
-  "UKPRN": "10004351"
+  "references": [
+    "ukprn:10004351"
+  ]
 }

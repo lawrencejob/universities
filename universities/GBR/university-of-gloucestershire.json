@@ -9,6 +9,8 @@
   "city": "geon:2653261",
   "address": "The Park\nCheltenham\nGL50 2RH\nUnited Kingdom",
   "email": "enquiries@glos.ac.uk",
-  "UKPRN": "10007145",
-  "web": "https://www.glos.ac.uk"
+  "web": "https://www.glos.ac.uk",
+  "references": [
+    "ukprn:10007145"
+  ]
 }

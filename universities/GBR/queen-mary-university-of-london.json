@@ -75,5 +75,7 @@
   ],
   "address": "327 Mile End Road\nLondon\nE1 4NS\nUnited Kingdom",
   "email": "studentenquiry@qmul.ac.uk",
-  "UKPRN": "10007775"
+  "references": [
+    "ukprn:10007775"
+  ]
 }

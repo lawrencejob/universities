@@ -10,6 +10,8 @@
   "city": "geon:2654410",
   "address": "Yeomanry House\nHunter Street\nBuckingham\nMK18 1EG\nUnited Kingdom",
   "email": "info@buckingham.ac.uk",
-  "UKPRN": "10007787",
-  "web": "https://www.buckingham.ac.uk"
+  "web": "https://www.buckingham.ac.uk",
+  "references": [
+    "ukprn:10007787"
+  ]
 }

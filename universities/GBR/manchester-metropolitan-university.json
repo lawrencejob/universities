@@ -45,5 +45,7 @@
   ],
   "address": "All Saints Building\nAll Saints\nManchester\nM15 6BH\nUnited Kingdom",
   "email": "enquiries@mmu.ac.uk",
-  "UKPRN": "10004180"
+  "references": [
+    "ukprn:10004180"
+  ]
 }

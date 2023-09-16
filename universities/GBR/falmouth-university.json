@@ -10,7 +10,6 @@
   "city": "geon:2649715",
   "address": "Falmouth Campus\nFalmouth\nCornwall\nTR11 4RH\nUnited Kingdom",
   "email": "vcoffice@falmouth.ac.uk",
-  "UKPRN": "10008640",
   "web": "https://www.falmouth.ac.uk",
   "campuses": [
     {
@@ -31,5 +30,8 @@
         -5.124
       ]
     }
+  ],
+  "references": [
+    "ukprn:10008640"
   ]
 }

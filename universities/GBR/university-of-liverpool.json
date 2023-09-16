@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Foundation Building\n765 Brownlow Hill\nLiverpool\nL69 7ZX\nUnited Kingdom",
   "email": "enquiries@liverpool.ac.uk",
-  "UKPRN": "10006842"
+  "references": [
+    "ukprn:10006842"
+  ]
 }

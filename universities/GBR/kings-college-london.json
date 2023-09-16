@@ -83,5 +83,7 @@
     }
   ],
   "address": "c/o Office of the Chairman and College Secretariat\nStrand\nLondon\nWC2R 2LS\nUnited Kingdom",
-  "UKPRN": "10003645"
+  "references": [
+    "ukprn:10003645"
+  ]
 }

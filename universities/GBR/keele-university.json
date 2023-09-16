@@ -45,5 +45,7 @@
   ],
   "address": "Keele\nStaffordshire\nST5 5BG\nUnited Kingdom",
   "email": "governance@keele.ac.uk",
-  "UKPRN": "10007767"
+  "references": [
+    "ukprn:10007767"
+  ]
 }

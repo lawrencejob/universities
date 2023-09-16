@@ -9,6 +9,8 @@
   "city": "geon:2651347",
   "address": "Kedleston Road\nDerby\nDE22 1GB\nUnited Kingdom",
   "email": "governance@derby.ac.uk",
-  "UKPRN": "10007851",
-  "web": "https://www.derby.ac.uk"
+  "web": "https://www.derby.ac.uk",
+  "references": [
+    "ukprn:10007851"
+  ]
 }

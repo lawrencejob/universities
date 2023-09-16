@@ -11,7 +11,6 @@
   "city": "geon:2641170",
   "address": "50 Shakespeare Street\nNottingham\nNG1 4FQ\nUnited Kingdom",
   "email": "vice-chancellors.office@ntu.ac.uk",
-  "UKPRN": "10004797",
   "web": "https://www.ntu.ac.uk",
   "campuses": [
     {
@@ -64,5 +63,8 @@
         -1.19
       ]
     }
+  ],
+  "references": [
+    "ukprn:10004797"
   ]
 }

@@ -10,6 +10,8 @@
   "city": "geon:2642465",
   "address": "Walton Hall\nMilton Keynes\nMK7 6AA\nUnited Kingdom",
   "email": "communications@open.ac.uk",
-  "UKPRN": "10007773",
-  "web": "https://www.open.ac.uk"
+  "web": "https://www.open.ac.uk",
+  "references": [
+    "ukprn:10007773"
+  ]
 }

@@ -8,6 +8,8 @@
   ],
   "city": "geon:2643743",
   "address": "Senate House\nMalet Street\nLondon\nWC1E 7HU\nUnited Kingdom",
-  "UKPRN": "10007797",
-  "web": "https://www.london.ac.uk"
+  "web": "https://www.london.ac.uk",
+  "references": [
+    "ukprn:10007797"
+  ]
 }

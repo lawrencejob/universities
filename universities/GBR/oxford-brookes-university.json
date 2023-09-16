@@ -62,5 +62,7 @@
   ],
   "address": "Gipsy Lane\nHeadington\nOxford\nOX3 0BP\nUnited Kingdom",
   "email": "query@brookes.ac.uk",
-  "UKPRN": "10004930"
+  "references": [
+    "ukprn:10004930"
+  ]
 }

@@ -10,6 +10,8 @@
   "city": "geon:2643743",
   "address": "Marylebone Road\nLondon\nNW1 5HT\nUnited Kingdom",
   "email": "registry@ram.ac.uk",
-  "UKPRN": "10007835",
-  "web": "https://www.ram.ac.uk"
+  "web": "https://www.ram.ac.uk",
+  "references": [
+    "ukprn:10007835"
+  ]
 }

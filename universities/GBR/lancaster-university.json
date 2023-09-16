@@ -78,5 +78,7 @@
   ],
   "address": "Bailrigg\nLancaster\nLA1 4YW\nUnited Kingdom",
   "email": "ugadmissions@lancaster.ac.uk",
-  "UKPRN": "10007768"
+  "references": [
+    "ukprn:10007768"
+  ]
 }

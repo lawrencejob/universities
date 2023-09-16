@@ -10,7 +10,6 @@
   "city": "geon:2656120",
   "address": "Beaconsfield Studios \nStation Road \nBeaconsfield \nBucks \nHP9 1LG\nUnited Kingdom",
   "email": "Info@nfts.co.uk",
-  "UKPRN": "10004511",
   "web": "https://www.nfts.co.uk",
   "campuses": [
     {
@@ -63,5 +62,8 @@
         -3.18
       ]
     }
+  ],
+  "references": [
+    "ukprn:10004511"
   ]
 }

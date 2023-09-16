@@ -9,6 +9,8 @@
   "city": "geon:2640194",
   "address": "Derriford Road \nPlymouth \nDevon \nPL6 8BH\nUnited Kingdom",
   "email": "splant@marjon.ac.uk",
-  "UKPRN": "10037449",
-  "web": "https://www.marjon.ac.uk"
+  "web": "https://www.marjon.ac.uk",
+  "references": [
+    "ukprn:10037449"
+  ]
 }

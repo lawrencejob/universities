@@ -10,6 +10,8 @@
   "city": "geon:2644688",
   "address": "Brownberrie Lane\nHorsforth\nLeeds\nWest Yorkshire\nLS18 5HD\nUnited Kingdom",
   "email": "hello@leedstrinity.ac.uk",
-  "UKPRN": "10003863",
-  "web": "https://www.leedstrinity.ac.uk"
+  "web": "https://www.leedstrinity.ac.uk",
+  "references": [
+    "ukprn:10003863"
+  ]
 }

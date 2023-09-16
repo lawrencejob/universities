@@ -10,6 +10,8 @@
   "city": "geon:2644210",
   "address": "Pembroke Place\nLiverpool\nL3 5QA\nUnited Kingdom\n",
   "email": "info@lstmed.ac.uk",
-  "UKPRN": "10003958",
-  "web": "https://www.lstmed.ac.uk"
+  "web": "https://www.lstmed.ac.uk",
+  "references": [
+    "ukprn:10003958"
+  ]
 }

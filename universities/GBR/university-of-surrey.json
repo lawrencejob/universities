@@ -22,5 +22,7 @@
   "campuses": [],
   "address": "Guildford\nSurrey\nGU2 7XH\nUnited Kingdom",
   "email": "",
-  "UKPRN": "10007160"
+  "references": [
+    "ukprn:10007160"
+  ]
 }

@@ -10,7 +10,6 @@
   "city": "geon:2644210",
   "address": "Hope Park\nLiverpool\nL16 9JD \nUnited Kingdom",
   "email": "enquiry@hope.ac.uk",
-  "UKPRN": "10003956",
   "web": "https://www.hope.ac.uk",
   "campuses": [
     {
@@ -52,5 +51,8 @@
         -4.002
       ]
     }
+  ],
+  "references": [
+    "ukprn:10003956"
   ]
 }

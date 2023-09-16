@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "University Offices\nWellington Square\nOxford\nOX1 2JD\nUnited Kingdom",
   "email": "public.affairs@admin.ox.ac.uk",
-  "UKPRN": "10007774"
+  "references": [
+    "ukprn:10007774"
+  ]
 }

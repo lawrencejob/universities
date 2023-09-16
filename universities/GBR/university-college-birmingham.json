@@ -10,7 +10,6 @@
   "city": "geon:2655603",
   "address": "Summer Row\nBirmingham\nWest Midlands\nB3 1JB\nUnited Kingdom",
   "email": "marketing@ucb.ac.uk",
-  "UKPRN": "10000712",
   "web": "https://www.ucb.ac.uk",
   "campuses": [
     {
@@ -58,5 +57,8 @@
         -1.91
       ]
     }
+  ],
+  "references": [
+    "ukprn:10000712"
   ]
 }

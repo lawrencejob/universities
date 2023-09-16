@@ -10,7 +10,6 @@
   "city": "geon:2655095",
   "address": "Fern Barrow\nWallisdown\nPoole\nDorset\nBH12 5HH\nUnited Kingdom",
   "email": "hello@aub.ac.uk",
-  "UKPRN": "10000385",
   "web": "https://www.aub.ac.uk",
   "campuses": [
     {
@@ -22,5 +21,8 @@
         -1.897
       ]
     }
+  ],
+  "references": [
+    "ukprn:10000385"
   ]
 }

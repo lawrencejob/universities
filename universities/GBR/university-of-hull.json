@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Cottingham Road\nHull\nHU6 7RX\nUnited Kingdom",
   "email": "ofs-enquiries@hull.ac.uk",
-  "UKPRN": "10007149"
+  "references": [
+    "ukprn:10007149"
+  ]
 }

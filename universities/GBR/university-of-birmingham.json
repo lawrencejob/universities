@@ -65,5 +65,7 @@
     }
   ],
   "address": "University of Birmingham\nEdgbaston\nBirmingham\nB15 2TT\nUnited Kingdom",
-  "UKPRN": "10006840"
+  "references": [
+    "ukprn:10006840"
+  ]
 }

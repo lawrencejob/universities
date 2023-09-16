@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Mail Room, The Old Library\nPrince of Wales Road\nExeter\nDevon\nEX4 4SB\nUnited Kingdom",
   "email": "sid@exeter.ac.uk",
-  "UKPRN": "10007792"
+  "references": [
+    "ukprn:10007792"
+  ]
 }

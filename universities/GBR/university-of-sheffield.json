@@ -22,5 +22,7 @@
   "campuses": [],
   "address": "Western Bank\nSheffield\nSouth Yorkshire\nS10 2TN\nUnited Kingdom",
   "email": "uso-admin@sheffield.ac.uk",
-  "UKPRN": "10007157"
+  "references": [
+    "ukprn:10007157"
+  ]
 }

@@ -10,7 +10,6 @@
   "city": "geon:2637487",
   "address": "East Park Terrace\nSouthampton\nSO14 0YN\nUnited Kingdom",
   "email": "ask@solent.ac.uk",
-  "UKPRN": "10006022",
   "web": "https://www.solent.ac.uk",
   "campuses": [
     {
@@ -43,5 +42,8 @@
         -1.4957
       ]
     }
+  ],
+  "references": [
+    "ukprn:10006022"
   ]
 }

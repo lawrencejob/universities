@@ -10,6 +10,8 @@
   "city": "geon:2643743",
   "address": "Somerset House\nStrand\nLondon\nWC2R 0RN\nUnited Kingdom",
   "email": "enquiries@courtauld.ac.uk",
-  "UKPRN": "10007761",
-  "web": "https://www.courtauld.ac.uk"
+  "web": "https://www.courtauld.ac.uk",
+  "references": [
+    "ukprn:10007761"
+  ]
 }

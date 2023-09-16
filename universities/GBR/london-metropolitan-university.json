@@ -45,5 +45,7 @@
   ],
   "address": "166-220 Holloway Road\nLondon\nN7 8DB\nUnited Kingdom",
   "email": "uso@londonmet.ac.uk",
-  "UKPRN": "10004048"
+  "references": [
+    "ukprn:10004048"
+  ]
 }
