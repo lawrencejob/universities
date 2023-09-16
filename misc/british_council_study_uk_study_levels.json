@@ -1,0 +1,50 @@
+[
+    {
+        "vrs_name": "Access/Foundation to Degree",
+        "study_uk_name": "Grade 11-12, Vocation and Access/Foundation to Degrees",
+        "name": "Foundation Degree",
+        "Term ID": "191"
+    },
+    {
+        "vrs_name": "Higher National Diploma / Higher National Certificate",
+        "study_uk_name": "Grade 11-12, Vocation and Access/Foundation to Degrees",
+        "name": "HND/HNC",
+        "Term ID": "190"
+    },
+    {
+        "vrs_name": "International Foundation",
+        "study_uk_name": "Grade 11-12, Vocation and Access/Foundation to Degrees",
+        "name": "International Foundation",
+        "Term ID": "188"
+    },
+    {
+        "vrs_name": "Masters / Post Graduate Certificate",
+        "study_uk_name": "Masters / Post Graduate Certificate",
+        "name": "Master",
+        "Term ID": "193"
+    },
+    {
+        "vrs_name": "National diploma",
+        "study_uk_name": "Grade 11-12, Vocation and Access/Foundation to Degrees",
+        "name": "National Diploma",
+        "Term ID": "189"
+    },
+    {
+        "vrs_name": "PhD / Professional Doctorates / Post Doc Award",
+        "study_uk_name": "PhD / Professional Doctorates / Post Doc Award",
+        "name": "PhD",
+        "Term ID": "194"
+    },
+    {
+        "vrs_name": "Undergraduate Degree/Vocational equivalent",
+        "study_uk_name": "Undergraduate Degree/Vocational equivalent",
+        "name": "UG",
+        "Term ID": "192"
+    },
+    {
+        "vrs_name": "Vocation qualification GCSE/A-level equivalent",
+        "study_uk_name": "Grade 11-12, Vocation and Access/Foundation to Degrees",
+        "name": "Vocation pre UG",
+        "Term ID": "195"
+    }
+]

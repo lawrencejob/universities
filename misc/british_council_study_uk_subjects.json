@@ -1,0 +1,571 @@
+[
+    {
+        "name": "Academic studies",
+        "Parent Term ID": "239",
+        "Term ID": "240"
+    },
+    {
+        "name": "Accounting",
+        "Parent Term ID": "215",
+        "Term ID": "216"
+    },
+    {
+        "name": "Aerospace engineering",
+        "Parent Term ID": "250",
+        "Term ID": "251"
+    },
+    {
+        "name": "Agriculture",
+        "Parent Term ID": "196",
+        "Term ID": "197"
+    },
+    {
+        "name": "Agriculture and related subjects",
+        "Term ID": "196"
+    },
+    {
+        "name": "Anatomy, physiology &amp; pathology",
+        "Parent Term ID": "267",
+        "Term ID": "268"
+    },
+    {
+        "name": "Anthropology",
+        "Parent Term ID": "294",
+        "Term ID": "295"
+    },
+    {
+        "name": "Applied &amp; pure sciences",
+        "Term ID": "201"
+    },
+    {
+        "name": "Archaeology",
+        "Parent Term ID": "285",
+        "Term ID": "286"
+    },
+    {
+        "name": "Architecture",
+        "Parent Term ID": "210",
+        "Term ID": "211"
+    },
+    {
+        "name": "Architecture, building &amp; planning",
+        "Term ID": "210"
+    },
+    {
+        "name": "Artificial intelligence",
+        "Parent Term ID": "223",
+        "Term ID": "224"
+    },
+    {
+        "name": "Astronomy",
+        "Parent Term ID": "201",
+        "Term ID": "202"
+    },
+    {
+        "name": "Biology",
+        "Parent Term ID": "267",
+        "Term ID": "269"
+    },
+    {
+        "name": "Biotechnology",
+        "Parent Term ID": "250",
+        "Term ID": "252"
+    },
+    {
+        "name": "Botany",
+        "Parent Term ID": "267",
+        "Term ID": "270"
+    },
+    {
+        "name": "Building",
+        "Parent Term ID": "210",
+        "Term ID": "212"
+    },
+    {
+        "name": "Business &amp; administrative studies",
+        "Term ID": "215"
+    },
+    {
+        "name": "Business studies",
+        "Parent Term ID": "215",
+        "Term ID": "217"
+    },
+    {
+        "name": "Ceramics &amp; glasses",
+        "Parent Term ID": "250",
+        "Term ID": "253"
+    },
+    {
+        "name": "Chemical, process &amp; energy engineering",
+        "Parent Term ID": "250",
+        "Term ID": "254"
+    },
+    {
+        "name": "Chemistry",
+        "Parent Term ID": "201",
+        "Term ID": "203"
+    },
+    {
+        "name": "Cinematics &amp; photography",
+        "Parent Term ID": "230",
+        "Term ID": "231"
+    },
+    {
+        "name": "Civil engineering",
+        "Parent Term ID": "250",
+        "Term ID": "255"
+    },
+    {
+        "name": "Classical studies",
+        "Parent Term ID": "239",
+        "Term ID": "241"
+    },
+    {
+        "name": "Comparative literary studies",
+        "Parent Term ID": "239",
+        "Term ID": "242"
+    },
+    {
+        "name": "Computer &amp; mathematical science",
+        "Term ID": "223"
+    },
+    {
+        "name": "Computer science",
+        "Parent Term ID": "223",
+        "Term ID": "225"
+    },
+    {
+        "name": "Crafts",
+        "Parent Term ID": "230",
+        "Term ID": "232"
+    },
+    {
+        "name": "Creative arts &amp; design",
+        "Term ID": "230"
+    },
+    {
+        "name": "Creative writing",
+        "Parent Term ID": "230",
+        "Term ID": "233"
+    },
+    {
+        "name": "Criminology",
+        "Parent Term ID": "294",
+        "Term ID": "296"
+    },
+    {
+        "name": "Dance",
+        "Parent Term ID": "230",
+        "Term ID": "234"
+    },
+    {
+        "name": "Dentistry",
+        "Parent Term ID": "267",
+        "Term ID": "271"
+    },
+    {
+        "name": "Design studies",
+        "Parent Term ID": "230",
+        "Term ID": "235"
+    },
+    {
+        "name": "Drama &amp; theatre studies",
+        "Parent Term ID": "230",
+        "Term ID": "236"
+    },
+    {
+        "name": "Economics",
+        "Parent Term ID": "294",
+        "Term ID": "297"
+    },
+    {
+        "name": "Education &amp; training",
+        "Term ID": "239"
+    },
+    {
+        "name": "Electronic &amp; electrical engineering",
+        "Parent Term ID": "250",
+        "Term ID": "256"
+    },
+    {
+        "name": "Engineering &amp; technology",
+        "Term ID": "250"
+    },
+    {
+        "name": "English as a foreign language",
+        "Parent Term ID": "312",
+        "Term ID": "313"
+    },
+    {
+        "name": "English as a foreign language (EFL)",
+        "Term ID": "312"
+    },
+    {
+        "name": "English studies",
+        "Parent Term ID": "239",
+        "Term ID": "243"
+    },
+    {
+        "name": "European studies",
+        "Parent Term ID": "239",
+        "Term ID": "244"
+    },
+    {
+        "name": "Finance",
+        "Parent Term ID": "215",
+        "Term ID": "218"
+    },
+    {
+        "name": "Fine art",
+        "Parent Term ID": "230",
+        "Term ID": "237"
+    },
+    {
+        "name": "Food &amp; beverage studies",
+        "Parent Term ID": "196",
+        "Term ID": "198"
+    },
+    {
+        "name": "Foreign language (non English)",
+        "Parent Term ID": "239",
+        "Term ID": "245"
+    },
+    {
+        "name": "Forensic &amp; archaeological science",
+        "Parent Term ID": "201",
+        "Term ID": "204"
+    },
+    {
+        "name": "Forestry",
+        "Parent Term ID": "196",
+        "Term ID": "199"
+    },
+    {
+        "name": "General engineering",
+        "Parent Term ID": "250",
+        "Term ID": "257"
+    },
+    {
+        "name": "Genetics",
+        "Parent Term ID": "267",
+        "Term ID": "272"
+    },
+    {
+        "name": "Geology",
+        "Parent Term ID": "201",
+        "Term ID": "205"
+    },
+    {
+        "name": "Hair &amp; beauty &amp; personal care",
+        "Parent Term ID": "265",
+        "Term ID": "266"
+    },
+    {
+        "name": "Hair, beauty &amp; personal care",
+        "Term ID": "265"
+    },
+    {
+        "name": "Health &amp; Medicine",
+        "Term ID": "267"
+    },
+    {
+        "name": "History",
+        "Parent Term ID": "285",
+        "Term ID": "287"
+    },
+    {
+        "name": "Horticulture",
+        "Parent Term ID": "196",
+        "Term ID": "200"
+    },
+    {
+        "name": "Hospitality",
+        "Parent Term ID": "308",
+        "Term ID": "309"
+    },
+    {
+        "name": "Human &amp; social geography",
+        "Parent Term ID": "294",
+        "Term ID": "298"
+    },
+    {
+        "name": "Human resource management",
+        "Parent Term ID": "215",
+        "Term ID": "219"
+    },
+    {
+        "name": "Humanities",
+        "Term ID": "285"
+    },
+    {
+        "name": "Information services",
+        "Parent Term ID": "294",
+        "Term ID": "299"
+    },
+    {
+        "name": "Information systems",
+        "Parent Term ID": "223",
+        "Term ID": "226"
+    },
+    {
+        "name": "Journalism",
+        "Parent Term ID": "294",
+        "Term ID": "300"
+    },
+    {
+        "name": "Landscape design",
+        "Parent Term ID": "210",
+        "Term ID": "213"
+    },
+    {
+        "name": "Languages",
+        "Parent Term ID": "239",
+        "Term ID": "246"
+    },
+    {
+        "name": "Law",
+        "Term ID": "290"
+    },
+    {
+        "name": "Law",
+        "Parent Term ID": "290",
+        "Term ID": "291"
+    },
+    {
+        "name": "Leisure",
+        "Parent Term ID": "308",
+        "Term ID": "310"
+    },
+    {
+        "name": "Linguistics",
+        "Parent Term ID": "239",
+        "Term ID": "247"
+    },
+    {
+        "name": "Management studies",
+        "Parent Term ID": "215",
+        "Term ID": "220"
+    },
+    {
+        "name": "Maritime technology",
+        "Parent Term ID": "250",
+        "Term ID": "258"
+    },
+    {
+        "name": "Marketing",
+        "Parent Term ID": "215",
+        "Term ID": "221"
+    },
+    {
+        "name": "Materials science",
+        "Parent Term ID": "201",
+        "Term ID": "206"
+    },
+    {
+        "name": "Mathematics",
+        "Parent Term ID": "223",
+        "Term ID": "227"
+    },
+    {
+        "name": "MBA",
+        "Term ID": "292"
+    },
+    {
+        "name": "MBA",
+        "Parent Term ID": "292",
+        "Term ID": "293"
+    },
+    {
+        "name": "Mechanical engineering",
+        "Parent Term ID": "250",
+        "Term ID": "259"
+    },
+    {
+        "name": "Media studies",
+        "Parent Term ID": "294",
+        "Term ID": "301"
+    },
+    {
+        "name": "Medical technology",
+        "Parent Term ID": "267",
+        "Term ID": "273"
+    },
+    {
+        "name": "Medicine",
+        "Parent Term ID": "267",
+        "Term ID": "274"
+    },
+    {
+        "name": "Metallurgy",
+        "Parent Term ID": "250",
+        "Term ID": "260"
+    },
+    {
+        "name": "Microbiology",
+        "Parent Term ID": "267",
+        "Term ID": "275"
+    },
+    {
+        "name": "Minerals technology",
+        "Parent Term ID": "250",
+        "Term ID": "261"
+    },
+    {
+        "name": "Molecular biology, biophysics &amp; biochemistry",
+        "Parent Term ID": "267",
+        "Term ID": "276"
+    },
+    {
+        "name": "Music",
+        "Parent Term ID": "230",
+        "Term ID": "238"
+    },
+    {
+        "name": "Naval architecture",
+        "Parent Term ID": "250",
+        "Term ID": "262"
+    },
+    {
+        "name": "Nursing",
+        "Parent Term ID": "267",
+        "Term ID": "277"
+    },
+    {
+        "name": "Nutrition",
+        "Parent Term ID": "267",
+        "Term ID": "278"
+    },
+    {
+        "name": "Ophthalmics",
+        "Parent Term ID": "267",
+        "Term ID": "279"
+    },
+    {
+        "name": "Pharmacology, toxicology &amp; pharmacy",
+        "Parent Term ID": "267",
+        "Term ID": "280"
+    },
+    {
+        "name": "Philosophy",
+        "Parent Term ID": "285",
+        "Term ID": "288"
+    },
+    {
+        "name": "Physical geographical sciences",
+        "Parent Term ID": "196",
+        "Term ID": "207"
+    },
+    {
+        "name": "Physics",
+        "Parent Term ID": "201",
+        "Term ID": "208"
+    },
+    {
+        "name": "Planning (urban, rural &amp; regional)",
+        "Parent Term ID": "210",
+        "Term ID": "214"
+    },
+    {
+        "name": "Politics",
+        "Parent Term ID": "294",
+        "Term ID": "302"
+    },
+    {
+        "name": "Polymers &amp; textiles",
+        "Parent Term ID": "250",
+        "Term ID": "263"
+    },
+    {
+        "name": "Production &amp; manufacturing engineering",
+        "Parent Term ID": "250",
+        "Term ID": "264"
+    },
+    {
+        "name": "Psychology",
+        "Parent Term ID": "267",
+        "Term ID": "281"
+    },
+    {
+        "name": "Publicity studies",
+        "Parent Term ID": "294",
+        "Term ID": "303"
+    },
+    {
+        "name": "Publishing",
+        "Parent Term ID": "294",
+        "Term ID": "304"
+    },
+    {
+        "name": "Research &amp; study skills",
+        "Parent Term ID": "239",
+        "Term ID": "248"
+    },
+    {
+        "name": "Science of aquatic and terrestrial environments",
+        "Parent Term ID": "201",
+        "Term ID": "209"
+    },
+    {
+        "name": "Social policy",
+        "Parent Term ID": "294",
+        "Term ID": "305"
+    },
+    {
+        "name": "Social studies &amp; communications",
+        "Term ID": "294"
+    },
+    {
+        "name": "Social work",
+        "Parent Term ID": "294",
+        "Term ID": "306"
+    },
+    {
+        "name": "Sociology",
+        "Parent Term ID": "294",
+        "Term ID": "307"
+    },
+    {
+        "name": "Software engineering",
+        "Parent Term ID": "223",
+        "Term ID": "228"
+    },
+    {
+        "name": "Sports science",
+        "Parent Term ID": "267",
+        "Term ID": "282"
+    },
+    {
+        "name": "Statistics",
+        "Parent Term ID": "223",
+        "Term ID": "229"
+    },
+    {
+        "name": "Teacher training",
+        "Parent Term ID": "239",
+        "Term ID": "249"
+    },
+    {
+        "name": "Theology &amp; religious studies",
+        "Parent Term ID": "285",
+        "Term ID": "289"
+    },
+    {
+        "name": "Tourism",
+        "Parent Term ID": "308",
+        "Term ID": "311"
+    },
+    {
+        "name": "Travel, tourism &amp; hospitality",
+        "Term ID": "308"
+    },
+    {
+        "name": "Veterinary science",
+        "Parent Term ID": "267",
+        "Term ID": "283"
+    },
+    {
+        "name": "Zoology",
+        "Parent Term ID": "267",
+        "Term ID": "284"
+    }
+]

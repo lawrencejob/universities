@@ -23,10 +23,10 @@ jobs:
       with:
         node-version: '16'
         cache: 'pnpm'
-        cache-dependency-path: './scripts/pnpm-lock.yaml'
+        cache-dependency-path: './_scripts/pnpm-lock.yaml'
 
     - name: Validate
-      working-directory: './scripts'
+      working-directory: './_scripts'
       run: |
         pnpm install
         pnpm run validate

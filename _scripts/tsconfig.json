@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "lib": ["ESNext"],
+    "module": "esnext",
+    "moduleResolution": "NodeNext",
+    "target": "esnext",
+    // "bun-types" is the important part
+    "types": ["bun-types"],
+    "baseUrl": "./",
+    "paths": {
+      "@lib/*": [ "lib/*" ],
+    }
+  }
+}

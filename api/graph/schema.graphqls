@@ -1,0 +1,27 @@
+# GraphQL schema example
+#
+# https://gqlgen.com/getting-started/
+
+type University {
+  id: ID!
+  name: String!
+  city: City!
+}
+
+type City {
+  id: ID!
+  name: String!
+}
+
+type Query {
+  universities: [University!]!
+}
+
+# input NewTodo {
+#   text: String!
+#   userId: String!
+# }
+
+# type Mutation {
+#   createTodo(input: NewTodo!): Todo!
+# }
