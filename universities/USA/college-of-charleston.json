@@ -1,0 +1,16 @@
+{
+  "id": "college-of-charleston",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Charleston",
+  "address": "66 George St\nCharleston\nSC\n29424-0001",
+  "city": "Charleston",
+  "coord": [
+    32.784225,
+    -79.939794
+  ],
+  "web": "www.cofc.edu/",
+  "references": [
+    "usunitid:217819",
+    "opeid:00342800"
+  ]
+}

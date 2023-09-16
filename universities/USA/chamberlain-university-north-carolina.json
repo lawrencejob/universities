@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-north-carolina",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-North Carolina",
+  "address": "2015 Ayrsley Town Boulevard, Suite 204\nCharlotte\nNC\n28273",
+  "city": "Charlotte",
+  "coord": [
+    35.13766,
+    -80.931971
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Charlotte"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:489344",
+    "opeid:00638519"
+  ]
+}

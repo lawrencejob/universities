@@ -1,0 +1,16 @@
+{
+  "id": "wilmington-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wilmington University",
+  "address": "320 Dupont Hwy\nNew Castle\nDE\n19720",
+  "city": "New Castle",
+  "coord": [
+    39.682299,
+    -75.586998
+  ],
+  "web": "www.wilmu.edu/",
+  "references": [
+    "usunitid:131113",
+    "opeid:00794800"
+  ]
+}

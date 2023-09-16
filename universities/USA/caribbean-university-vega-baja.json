@@ -1,0 +1,16 @@
+{
+  "id": "caribbean-university-vega-baja",
+  "countryIsoAlpha3": "USA",
+  "name": "Caribbean University-Vega Baja",
+  "address": "Carr 671 K.M. 5, Sector El Criollo, Bo. Algarrobo\nVega Baja\nPR\n00964",
+  "city": "Vega Baja",
+  "coord": [
+    18.444882,
+    -66.40315
+  ],
+  "web": "www.caribbean.edu/",
+  "references": [
+    "usunitid:363916",
+    "opeid:01252501"
+  ]
+}

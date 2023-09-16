@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-global-region",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Global Region",
+  "address": "1133 15th St NW, Suite 200\nWashington\nDC\n20005",
+  "city": "Washington",
+  "coord": [
+    38.90485,
+    -77.034001
+  ],
+  "web": "www.strayer.edu/",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:459994",
+    "opeid:00145900"
+  ]
+}

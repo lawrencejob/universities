@@ -1,0 +1,16 @@
+{
+  "id": "stanbridge-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Stanbridge University",
+  "address": "2041 Business Ctr Dr Ste 107\nIrvine\nCA\n92612",
+  "city": "Irvine",
+  "coord": [
+    33.678879,
+    -117.857636
+  ],
+  "web": "www.stanbridge.edu/",
+  "references": [
+    "usunitid:446561",
+    "opeid:03889300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "winthrop-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Winthrop University",
+  "address": "701 Oakland Ave\nRock Hill\nSC\n29733",
+  "city": "Rock Hill",
+  "coord": [
+    34.941515,
+    -81.031404
+  ],
+  "web": "www.winthrop.edu/",
+  "references": [
+    "usunitid:218964",
+    "opeid:00345600"
+  ]
+}

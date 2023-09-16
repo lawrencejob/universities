@@ -1,0 +1,16 @@
+{
+  "id": "american-college-of-the-building-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "American College of the Building Arts",
+  "address": "649 Meeting Street\nCharleston\nSC\n29403-4223",
+  "city": "Charleston",
+  "coord": [
+    32.805094,
+    -79.946888
+  ],
+  "web": "acba.edu/",
+  "references": [
+    "usunitid:485698",
+    "opeid:04283000"
+  ]
+}

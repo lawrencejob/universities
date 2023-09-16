@@ -1,0 +1,19 @@
+{
+  "id": "rabbinical-college-telshe",
+  "countryIsoAlpha3": "USA",
+  "name": "Rabbinical College Telshe",
+  "address": "28400 Euclid Ave\nWickliffe\nOH\n44092",
+  "city": "Wickliffe",
+  "coord": [
+    41.593533,
+    -81.485261
+  ],
+  "alternativeNames": [
+    "Telshe Yeshiva"
+  ],
+  "web": "independentrabbinicalcolleges.org/index.html",
+  "references": [
+    "usunitid:205124",
+    "opeid:00311500"
+  ]
+}

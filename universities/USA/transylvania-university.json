@@ -1,0 +1,16 @@
+{
+  "id": "transylvania-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Transylvania University",
+  "address": "300 N Broadway\nLexington\nKY\n40508-1797",
+  "city": "Lexington",
+  "coord": [
+    38.052983,
+    -84.493202
+  ],
+  "web": "https://www.transy.edu/",
+  "references": [
+    "usunitid:157818",
+    "opeid:00198700"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "university-of-tennessee-system-office",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Tennessee System Office",
+  "address": "1331 Circle Park Drive\nKnoxville\nTN\n37996",
+  "city": "Knoxville",
+  "coord": [
+    35.952781,
+    -83.925949
+  ],
+  "web": "www.tennessee.edu/",
+  "system": "university-of-tennessee-system-147020",
+  "references": [
+    "usunitid:492263",
+    "opeid:00353000"
+  ]
+}

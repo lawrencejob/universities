@@ -1,0 +1,16 @@
+{
+  "id": "virginia-university-of-lynchburg",
+  "countryIsoAlpha3": "USA",
+  "name": "Virginia University of Lynchburg",
+  "address": "2058 Garfield Ave\nLynchburg\nVA\n24501",
+  "city": "Lynchburg",
+  "coord": [
+    37.395187,
+    -79.151615
+  ],
+  "web": "www.vul.edu/",
+  "references": [
+    "usunitid:234137",
+    "opeid:00376200"
+  ]
+}

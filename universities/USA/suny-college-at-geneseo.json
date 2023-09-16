@@ -1,0 +1,20 @@
+{
+  "id": "suny-college-at-geneseo",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY College at Geneseo",
+  "address": "1 College Circle\nGeneseo\nNY\n14454-1465",
+  "city": "Geneseo",
+  "coord": [
+    42.796645,
+    -77.821894
+  ],
+  "alternativeNames": [
+    "SUNY Geneseo"
+  ],
+  "web": "www.geneseo.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196167",
+    "opeid:00284500"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "national-university-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "National University of Health Sciences",
+  "address": "200 E Roosevelt Rd\nLombard\nIL\n60148-4583",
+  "city": "Lombard",
+  "coord": [
+    41.861697,
+    -88.013171
+  ],
+  "alternativeNames": [
+    "National College of Chiropractic"
+  ],
+  "web": "https://www.nuhs.edu/",
+  "references": [
+    "usunitid:147590",
+    "opeid:00173200"
+  ]
+}

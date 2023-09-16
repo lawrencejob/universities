@@ -1,0 +1,17 @@
+{
+  "id": "inter-american-university-of-puerto-rico-arecibo",
+  "countryIsoAlpha3": "USA",
+  "name": "Inter American University of Puerto Rico-Arecibo",
+  "address": "Hwy 2 Km 80.4, Bo San Daniel Sector Las Canelas\nArecibo\nPR\n00614",
+  "city": "Arecibo",
+  "coord": [
+    18.47509,
+    -66.75901
+  ],
+  "web": "www.arecibo.inter.edu/",
+  "system": "uidpr-201530",
+  "references": [
+    "usunitid:242635",
+    "opeid:00502600"
+  ]
+}

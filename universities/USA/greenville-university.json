@@ -1,0 +1,16 @@
+{
+  "id": "greenville-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Greenville University",
+  "address": "315 E. College Ave.\nGreenville\nIL\n62246",
+  "city": "Greenville",
+  "coord": [
+    38.894162,
+    -89.40824
+  ],
+  "web": "www.greenville.edu/",
+  "references": [
+    "usunitid:145372",
+    "opeid:00168400"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "university-of-puerto-rico-humacao",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Puerto Rico-Humacao",
+  "address": "Call Box 860\nHumacao\nPR\n00792",
+  "city": "Humacao",
+  "coord": [
+    18.146589,
+    -65.838602
+  ],
+  "web": "www.upr.edu/humacao/",
+  "system": "university-of-puerto-rico-172020",
+  "references": [
+    "usunitid:243179",
+    "opeid:00394300"
+  ]
+}

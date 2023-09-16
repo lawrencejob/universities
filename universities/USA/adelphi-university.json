@@ -1,0 +1,16 @@
+{
+  "id": "adelphi-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Adelphi University",
+  "address": "South Ave\nGarden City\nNY\n11530-0701",
+  "city": "Garden City",
+  "coord": [
+    40.721439,
+    -73.653321
+  ],
+  "web": "www.adelphi.edu/",
+  "references": [
+    "usunitid:188429",
+    "opeid:00266600"
+  ]
+}

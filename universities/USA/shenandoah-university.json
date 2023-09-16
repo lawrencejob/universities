@@ -1,0 +1,19 @@
+{
+  "id": "shenandoah-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Shenandoah University",
+  "address": "1460 University Dr\nWinchester\nVA\n22601-5195",
+  "city": "Winchester",
+  "coord": [
+    39.167355,
+    -78.157433
+  ],
+  "alternativeNames": [
+    "SU"
+  ],
+  "web": "www.su.edu/",
+  "references": [
+    "usunitid:233541",
+    "opeid:00373700"
+  ]
+}

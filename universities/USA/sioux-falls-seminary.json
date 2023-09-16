@@ -1,0 +1,19 @@
+{
+  "id": "sioux-falls-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Sioux Falls Seminary",
+  "address": "2100 S Summit Ave\nSioux Falls\nSD\n57105",
+  "city": "Sioux Falls",
+  "coord": [
+    43.525446,
+    -96.735896
+  ],
+  "alternativeNames": [
+    "North American Baptist Seminary"
+  ],
+  "web": "www.sfseminary.edu/",
+  "references": [
+    "usunitid:219240",
+    "opeid:00405600"
+  ]
+}

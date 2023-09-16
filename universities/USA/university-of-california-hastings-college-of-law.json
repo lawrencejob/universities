@@ -1,0 +1,19 @@
+{
+  "id": "university-of-california-hastings-college-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-Hastings College of Law",
+  "address": "200 McAllister Street\nSan Francisco\nCA\n94102-4978",
+  "city": "San Francisco",
+  "coord": [
+    37.781137,
+    -122.4157
+  ],
+  "alternativeNames": [
+    "UC Hastings"
+  ],
+  "web": "www.uchastings.edu/",
+  "references": [
+    "usunitid:110398",
+    "opeid:00394700"
+  ]
+}

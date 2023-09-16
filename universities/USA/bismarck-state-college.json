@@ -1,0 +1,20 @@
+{
+  "id": "bismarck-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bismarck State College",
+  "address": "1500 Edwards Ave.\nBismarck\nND\n58506-5587",
+  "city": "Bismarck",
+  "coord": [
+    46.821459,
+    -100.816534
+  ],
+  "alternativeNames": [
+    "BSC"
+  ],
+  "web": "https://bismarckstate.edu/",
+  "system": "north-dakota-university-system-138010",
+  "references": [
+    "usunitid:200022",
+    "opeid:00298800"
+  ]
+}

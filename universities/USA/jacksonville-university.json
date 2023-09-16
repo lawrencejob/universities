@@ -1,0 +1,19 @@
+{
+  "id": "jacksonville-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Jacksonville University",
+  "address": "2800 University Blvd N\nJacksonville\nFL\n32211-3394",
+  "city": "Jacksonville",
+  "coord": [
+    30.353227,
+    -81.60458
+  ],
+  "alternativeNames": [
+    "JU"
+  ],
+  "web": "https://www.ju.edu/index.php",
+  "references": [
+    "usunitid:134945",
+    "opeid:00149500"
+  ]
+}

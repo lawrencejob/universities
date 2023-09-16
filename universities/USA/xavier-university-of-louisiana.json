@@ -1,0 +1,16 @@
+{
+  "id": "xavier-university-of-louisiana",
+  "countryIsoAlpha3": "USA",
+  "name": "Xavier University of Louisiana",
+  "address": "1 Drexel Drive\nNew Orleans\nLA\n70125-1098",
+  "city": "New Orleans",
+  "coord": [
+    29.964162,
+    -90.107307
+  ],
+  "web": "https://www.xula.edu/",
+  "references": [
+    "usunitid:160904",
+    "opeid:00203200"
+  ]
+}

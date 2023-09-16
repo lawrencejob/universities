@@ -1,0 +1,30 @@
+{
+  "id": "texas-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas State University",
+  "address": "601 University Dr\nSan Marcos\nTX\n78666",
+  "city": "San Marcos",
+  "coord": [
+    29.888885,
+    -97.943029
+  ],
+  "alternativeNames": [
+    "Texas State",
+    "Texas State University-San Marcos",
+    "Southwest Texas State University",
+    "Southwest Texas State",
+    "SWT",
+    "SWTSU",
+    "Texas State San Marcos",
+    "TxSt",
+    "TxState",
+    "TS",
+    ""
+  ],
+  "web": "www.txstate.edu/",
+  "system": "texas-state-university-system-148040",
+  "references": [
+    "usunitid:228459",
+    "opeid:00361500"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bennett-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bennett College",
+  "address": "900 E Washington St\nGreensboro\nNC\n27401-3239",
+  "city": "Greensboro",
+  "coord": [
+    36.067531,
+    -79.77998
+  ],
+  "alternativeNames": [
+    "Bennett College / Bennett"
+  ],
+  "web": "https://www.bennett.edu/",
+  "references": [
+    "usunitid:197993",
+    "opeid:00291100"
+  ]
+}

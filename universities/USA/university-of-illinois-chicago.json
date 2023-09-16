@@ -1,0 +1,25 @@
+{
+  "id": "university-of-illinois-chicago",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Illinois Chicago",
+  "address": "601 S Morgan\nChicago\nIL\n60607",
+  "city": "Chicago",
+  "coord": [
+    41.871837,
+    -87.650503
+  ],
+  "alternativeNames": [
+    "UIC",
+    "U of I-Chicago",
+    "Illinois-Chicago",
+    "U of I-Medical Center",
+    "University of Illinois-Medical Center",
+    ""
+  ],
+  "web": "www.uic.edu/",
+  "system": "uoibot-117040",
+  "references": [
+    "usunitid:145600",
+    "opeid:00177600"
+  ]
+}

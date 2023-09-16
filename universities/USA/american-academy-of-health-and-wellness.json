@@ -1,0 +1,16 @@
+{
+  "id": "american-academy-of-health-and-wellness",
+  "countryIsoAlpha3": "USA",
+  "name": "American Academy of Health and Wellness",
+  "address": "2233 Hamline Ave N, Suite 432\nRoseville\nMN\n55113",
+  "city": "Roseville",
+  "coord": [
+    45.008212,
+    -93.157929
+  ],
+  "web": "www.acupunctureschoolusa.com/",
+  "references": [
+    "usunitid:446002",
+    "opeid:03833300"
+  ]
+}

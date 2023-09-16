@@ -1,0 +1,20 @@
+{
+  "id": "fairmont-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Fairmont State University",
+  "address": "1201 Locust Ave\nFairmont\nWV\n26554-2470",
+  "city": "Fairmont",
+  "coord": [
+    39.483079,
+    -80.162433
+  ],
+  "alternativeNames": [
+    "Fairmont State   Fairmont State College"
+  ],
+  "web": "https://www.fairmontstate.edu/",
+  "system": "wvhepc-154080",
+  "references": [
+    "usunitid:237367",
+    "opeid:00381200"
+  ]
+}

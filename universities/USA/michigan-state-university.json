@@ -1,0 +1,23 @@
+{
+  "id": "michigan-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Michigan State University",
+  "address": " \nEast Lansing\nMI\n48824-1046",
+  "city": "East Lansing",
+  "coord": [
+    42.73212,
+    -84.476111
+  ],
+  "alternativeNames": [
+    "MSU",
+    "Spartans",
+    "MI State University",
+    "State",
+    "MI State U"
+  ],
+  "web": "https://www.msu.edu/",
+  "references": [
+    "usunitid:171100",
+    "opeid:00229000"
+  ]
+}

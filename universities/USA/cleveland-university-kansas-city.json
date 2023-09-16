@@ -1,0 +1,16 @@
+{
+  "id": "cleveland-university-kansas-city",
+  "countryIsoAlpha3": "USA",
+  "name": "Cleveland University-Kansas City",
+  "address": "10850 Lowell Avenue\nOverland Park\nKS\n66210",
+  "city": "Overland Park",
+  "coord": [
+    38.932019,
+    -94.679076
+  ],
+  "web": "www.cleveland.edu/",
+  "references": [
+    "usunitid:177038",
+    "opeid:02090700"
+  ]
+}

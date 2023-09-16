@@ -1,0 +1,17 @@
+{
+  "id": "university-of-north-carolina-at-asheville",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Carolina at Asheville",
+  "address": "One University Heights\nAsheville\nNC\n28804-8510",
+  "city": "Asheville",
+  "coord": [
+    35.617068,
+    -82.565392
+  ],
+  "web": "https://www.unca.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199111",
+    "opeid:00290700"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "southeastern-baptist-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Southeastern Baptist College",
+  "address": "4229 Hwy 15 N\nLaurel\nMS\n39440-9989",
+  "city": "Laurel",
+  "coord": [
+    31.748512,
+    -89.149373
+  ],
+  "web": "https://www.southeasternbaptist.edu/",
+  "references": [
+    "usunitid:176336",
+    "opeid:00243500"
+  ]
+}

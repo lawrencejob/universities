@@ -1,0 +1,19 @@
+{
+  "id": "new-england-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "New England Institute of Technology",
+  "address": "One New England Tech Boulevard\nEast Greenwich\nRI\n02818-1205",
+  "city": "East Greenwich",
+  "coord": [
+    41.661783,
+    -71.502892
+  ],
+  "alternativeNames": [
+    "New England Tech"
+  ],
+  "web": "https://www.neit.edu/",
+  "references": [
+    "usunitid:217305",
+    "opeid:00784500"
+  ]
+}

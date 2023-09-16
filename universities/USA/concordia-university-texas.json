@@ -1,0 +1,20 @@
+{
+  "id": "concordia-university-texas",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia University Texas",
+  "address": "11400 Concordia University Drive\nAustin\nTX\n78726",
+  "city": "Austin",
+  "coord": [
+    30.420232,
+    -97.835703
+  ],
+  "alternativeNames": [
+    "CTX"
+  ],
+  "web": "https://www.concordia.edu/",
+  "system": "concordia-university-system-200450",
+  "references": [
+    "usunitid:224004",
+    "opeid:00355700"
+  ]
+}

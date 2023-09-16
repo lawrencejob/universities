@@ -1,0 +1,19 @@
+{
+  "id": "university-of-vermont",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Vermont",
+  "address": "85 S Prospect St\nBurlington\nVT\n05405-0160",
+  "city": "Burlington",
+  "coord": [
+    44.477325,
+    -73.196646
+  ],
+  "alternativeNames": [
+    "UVM"
+  ],
+  "web": "www.uvm.edu/",
+  "references": [
+    "usunitid:231174",
+    "opeid:00369600"
+  ]
+}

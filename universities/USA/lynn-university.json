@@ -1,0 +1,19 @@
+{
+  "id": "lynn-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lynn University",
+  "address": "3601 N. Military Trail\nBoca Raton\nFL\n33431-5598",
+  "city": "Boca Raton",
+  "coord": [
+    26.385985,
+    -80.122806
+  ],
+  "alternativeNames": [
+    "Lynn University"
+  ],
+  "web": "www.lynn.edu/",
+  "references": [
+    "usunitid:132657",
+    "opeid:00150500"
+  ]
+}

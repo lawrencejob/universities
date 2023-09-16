@@ -1,0 +1,19 @@
+{
+  "id": "george-fox-university",
+  "countryIsoAlpha3": "USA",
+  "name": "George Fox University",
+  "address": "414 N Meridian St\nNewberg\nOR\n97132",
+  "city": "Newberg",
+  "coord": [
+    45.303629,
+    -122.967494
+  ],
+  "alternativeNames": [
+    "GFU"
+  ],
+  "web": "www.georgefox.edu/",
+  "references": [
+    "usunitid:208822",
+    "opeid:00319400"
+  ]
+}

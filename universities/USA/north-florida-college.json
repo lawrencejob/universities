@@ -1,0 +1,16 @@
+{
+  "id": "north-florida-college",
+  "countryIsoAlpha3": "USA",
+  "name": "North Florida College",
+  "address": "325 NW Turner Davis Dr\nMadison\nFL\n32340",
+  "city": "Madison",
+  "coord": [
+    30.473841,
+    -83.420732
+  ],
+  "web": "https://www.nfc.edu/",
+  "references": [
+    "usunitid:136145",
+    "opeid:00150800"
+  ]
+}

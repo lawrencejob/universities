@@ -1,0 +1,16 @@
+{
+  "id": "american-college-of-healthcare-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "American College of Healthcare Sciences",
+  "address": "5005 S. Macadam Ave\nPortland\nOR\n97239",
+  "city": "Portland",
+  "coord": [
+    45.486902,
+    -122.675858
+  ],
+  "web": "www.achs.edu/",
+  "references": [
+    "usunitid:443599",
+    "opeid:04194400"
+  ]
+}

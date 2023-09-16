@@ -1,0 +1,17 @@
+{
+  "id": "university-of-pittsburgh-greensburg",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Pittsburgh-Greensburg",
+  "address": "150 Finoli Drive\nGreensburg\nPA\n15601-5860",
+  "city": "Greensburg",
+  "coord": [
+    40.276447,
+    -79.532676
+  ],
+  "web": "www.greensburg.pitt.edu/",
+  "system": "university-of-pittsburgh-142070",
+  "references": [
+    "usunitid:215275",
+    "opeid:00337904"
+  ]
+}

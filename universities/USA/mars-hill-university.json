@@ -1,0 +1,16 @@
+{
+  "id": "mars-hill-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mars Hill University",
+  "address": "100 Athletic St\nMars Hill\nNC\n28754",
+  "city": "Mars Hill",
+  "coord": [
+    35.82752,
+    -82.551827
+  ],
+  "web": "www.mhu.edu/",
+  "references": [
+    "usunitid:198899",
+    "opeid:00294400"
+  ]
+}

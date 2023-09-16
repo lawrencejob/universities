@@ -1,0 +1,16 @@
+{
+  "id": "william-jewell-college",
+  "countryIsoAlpha3": "USA",
+  "name": "William Jewell College",
+  "address": "500 College Hill\nLiberty\nMO\n64068-1896",
+  "city": "Liberty",
+  "coord": [
+    39.247844,
+    -94.413126
+  ],
+  "web": "https://www.jewell.edu/",
+  "references": [
+    "usunitid:179955",
+    "opeid:00252400"
+  ]
+}

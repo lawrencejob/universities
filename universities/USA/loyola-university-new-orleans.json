@@ -1,0 +1,16 @@
+{
+  "id": "loyola-university-new-orleans",
+  "countryIsoAlpha3": "USA",
+  "name": "Loyola University New Orleans",
+  "address": "6363 Saint Charles Ave\nNew Orleans\nLA\n70118-6143",
+  "city": "New Orleans",
+  "coord": [
+    29.936141,
+    -90.120417
+  ],
+  "web": "www.loyno.edu/",
+  "references": [
+    "usunitid:159656",
+    "opeid:00201600"
+  ]
+}

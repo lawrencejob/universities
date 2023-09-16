@@ -1,0 +1,16 @@
+{
+  "id": "northwest-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwest University",
+  "address": "5520 108th Ave NE\nKirkland\nWA\n98083-0579",
+  "city": "Kirkland",
+  "coord": [
+    47.657945,
+    -122.192763
+  ],
+  "web": "www.northwestu.edu/",
+  "references": [
+    "usunitid:236133",
+    "opeid:00378300"
+  ]
+}

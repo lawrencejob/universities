@@ -1,0 +1,16 @@
+{
+  "id": "morehouse-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Morehouse College",
+  "address": "830 Westview Dr SW\nAtlanta\nGA\n30314",
+  "city": "Atlanta",
+  "coord": [
+    33.745982,
+    -84.414917
+  ],
+  "web": "www.morehouse.edu/",
+  "references": [
+    "usunitid:140553",
+    "opeid:00158200"
+  ]
+}

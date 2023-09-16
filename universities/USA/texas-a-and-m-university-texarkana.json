@@ -1,0 +1,20 @@
+{
+  "id": "texas-a-and-m-university-texarkana",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas A&M University-Texarkana",
+  "address": "7101 University Avenue\nTexarkana\nTX\n75503",
+  "city": "Texarkana",
+  "coord": [
+    33.490482,
+    -94.103617
+  ],
+  "alternativeNames": [
+    "A&M-Texarkana"
+  ],
+  "web": "www.tamut.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:224545",
+    "opeid:03170300"
+  ]
+}

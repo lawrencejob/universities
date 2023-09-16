@@ -1,0 +1,17 @@
+{
+  "id": "south-university-montgomery",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-Montgomery",
+  "address": "5355 Vaughn Rd\nMontgomery\nAL\n36116",
+  "city": "Montgomery",
+  "coord": [
+    32.342684,
+    -86.216488
+  ],
+  "web": "www.southuniversity.edu/",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:101116",
+    "opeid:01303906"
+  ]
+}

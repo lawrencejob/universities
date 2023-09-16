@@ -1,0 +1,16 @@
+{
+  "id": "ambria-college-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Ambria College of Nursing",
+  "address": "5210 Trillium Blvd\nHoffman Estates\nIL\n60192",
+  "city": "Hoffman Estates",
+  "coord": [
+    42.075628,
+    -88.2109
+  ],
+  "web": "ambria.edu/",
+  "references": [
+    "usunitid:457527",
+    "opeid:04124700"
+  ]
+}

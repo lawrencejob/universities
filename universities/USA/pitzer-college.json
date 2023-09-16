@@ -1,0 +1,23 @@
+{
+  "id": "pitzer-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pitzer College",
+  "address": "1050 North Mills Avenue\nClaremont\nCA\n91711-6101",
+  "city": "Claremont",
+  "coord": [
+    34.104107,
+    -117.706675
+  ],
+  "alternativeNames": [
+    "Pitzer",
+    "Pfizer",
+    "PZ",
+    "PTZ",
+    "PIT"
+  ],
+  "web": "https://www.pitzer.edu/",
+  "references": [
+    "usunitid:121257",
+    "opeid:00117200"
+  ]
+}

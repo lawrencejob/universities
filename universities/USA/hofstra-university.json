@@ -1,0 +1,16 @@
+{
+  "id": "hofstra-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Hofstra University",
+  "address": "100 Hofstra University\nHempstead\nNY\n11549",
+  "city": "Hempstead",
+  "coord": [
+    40.715959,
+    -73.60078
+  ],
+  "web": "www.hofstra.edu/",
+  "references": [
+    "usunitid:191649",
+    "opeid:00273200"
+  ]
+}

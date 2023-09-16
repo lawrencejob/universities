@@ -1,0 +1,19 @@
+{
+  "id": "dominican-college-of-blauvelt",
+  "countryIsoAlpha3": "USA",
+  "name": "Dominican College of Blauvelt",
+  "address": "470 Western Highway\nOrangeburg\nNY\n10962-1210",
+  "city": "Orangeburg",
+  "coord": [
+    41.047419,
+    -73.950555
+  ],
+  "alternativeNames": [
+    "Dominican College"
+  ],
+  "web": "www.dc.edu/",
+  "references": [
+    "usunitid:190761",
+    "opeid:00271300"
+  ]
+}

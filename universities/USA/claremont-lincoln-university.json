@@ -1,0 +1,16 @@
+{
+  "id": "claremont-lincoln-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Claremont Lincoln University",
+  "address": "150 West First Street\nClaremont\nCA\n91711-4744",
+  "city": "Claremont",
+  "coord": [
+    34.094273,
+    -117.716117
+  ],
+  "web": "https://claremontlincoln.edu/",
+  "references": [
+    "usunitid:488387",
+    "opeid:04253600"
+  ]
+}

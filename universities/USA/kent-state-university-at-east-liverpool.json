@@ -1,0 +1,17 @@
+{
+  "id": "kent-state-university-at-east-liverpool",
+  "countryIsoAlpha3": "USA",
+  "name": "Kent State University at East Liverpool",
+  "address": "400 E 4th St\nEast Liverpool\nOH\n43920",
+  "city": "East Liverpool",
+  "coord": [
+    40.616966,
+    -80.576702
+  ],
+  "web": "www.kent.edu/columbiana",
+  "system": "university-system-of-ohio-139090",
+  "references": [
+    "usunitid:203456",
+    "opeid:00305106"
+  ]
+}

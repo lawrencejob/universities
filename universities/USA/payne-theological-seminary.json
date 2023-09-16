@@ -1,0 +1,16 @@
+{
+  "id": "payne-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Payne Theological Seminary",
+  "address": "1230 Wilberforce-Clifton Rd.\nWilberforce\nOH\n45384",
+  "city": "Wilberforce",
+  "coord": [
+    39.715286,
+    -83.884871
+  ],
+  "web": "www.payne.edu/",
+  "references": [
+    "usunitid:204990",
+    "opeid:01001700"
+  ]
+}

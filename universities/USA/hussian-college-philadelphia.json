@@ -1,0 +1,17 @@
+{
+  "id": "hussian-college-philadelphia",
+  "countryIsoAlpha3": "USA",
+  "name": "Hussian College-Philadelphia",
+  "address": "1500 Spring Garden Street   Ste. 101\nPhiladelphia\nPA\n19130",
+  "city": "Philadelphia",
+  "coord": [
+    39.962505,
+    -75.164185
+  ],
+  "web": "www.hussiancollege.edu/",
+  "system": "hussian-college-inc-302380",
+  "references": [
+    "usunitid:212993",
+    "opeid:00746900"
+  ]
+}

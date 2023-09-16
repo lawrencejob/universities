@@ -1,0 +1,17 @@
+{
+  "id": "national-american-university-rapid-city",
+  "countryIsoAlpha3": "USA",
+  "name": "National American University-Rapid City",
+  "address": "5301 Mount Rushmore Road\nRapid City\nSD\n57701-2823",
+  "city": "Rapid City",
+  "coord": [
+    44.03152,
+    -103.250223
+  ],
+  "web": "www.national.edu/locations/campuses/rapid-city/",
+  "system": "dlorah-inc-301350",
+  "references": [
+    "usunitid:219204",
+    "opeid:00405700"
+  ]
+}

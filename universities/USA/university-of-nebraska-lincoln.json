@@ -1,0 +1,17 @@
+{
+  "id": "university-of-nebraska-lincoln",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Nebraska-Lincoln",
+  "address": "1400 R Street\nLincoln\nNE\n68588-0419",
+  "city": "Lincoln",
+  "coord": [
+    40.817598,
+    -96.700508
+  ],
+  "web": "www.unl.edu/",
+  "system": "university-of-nebraska-131020",
+  "references": [
+    "usunitid:181464",
+    "opeid:00256500"
+  ]
+}

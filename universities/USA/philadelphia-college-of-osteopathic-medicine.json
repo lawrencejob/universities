@@ -1,0 +1,16 @@
+{
+  "id": "philadelphia-college-of-osteopathic-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Philadelphia College of Osteopathic Medicine",
+  "address": "4170 City Ave\nPhiladelphia\nPA\n19131",
+  "city": "Philadelphia",
+  "coord": [
+    40.004885,
+    -75.216092
+  ],
+  "web": "www.pcom.edu/",
+  "references": [
+    "usunitid:215123",
+    "opeid:00335200"
+  ]
+}

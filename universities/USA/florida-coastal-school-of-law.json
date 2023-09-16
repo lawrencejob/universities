@@ -1,0 +1,17 @@
+{
+  "id": "florida-coastal-school-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida Coastal School of Law",
+  "address": "4600 Touchton Road E, Suite #1150\nJacksonville\nFL\n32246",
+  "city": "Jacksonville",
+  "coord": [
+    30.263653,
+    -81.550506
+  ],
+  "web": "www.fcsl.edu/",
+  "system": "infilaw-system-304530",
+  "references": [
+    "usunitid:434715",
+    "opeid:03374300"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "cuny-new-york-city-college-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY New York City College of Technology",
+  "address": "300 Jay St\nBrooklyn\nNY\n11201",
+  "city": "Brooklyn",
+  "coord": [
+    40.695483,
+    -73.987856
+  ],
+  "alternativeNames": [
+    "City Tech",
+    "NYCCT",
+    "New York City College of Technology",
+    "New York Technical College"
+  ],
+  "web": "www.citytech.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190655",
+    "opeid:00269600"
+  ]
+}

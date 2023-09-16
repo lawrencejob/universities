@@ -1,0 +1,19 @@
+{
+  "id": "college-of-new-jersey",
+  "countryIsoAlpha3": "USA",
+  "name": "The College of New Jersey",
+  "address": "2000 Pennington Road\nEwing\nNJ\n08628-7718",
+  "city": "Ewing",
+  "coord": [
+    40.268651,
+    -74.778791
+  ],
+  "alternativeNames": [
+    "TCNJ"
+  ],
+  "web": "https://www.tcnj.edu/",
+  "references": [
+    "usunitid:187134",
+    "opeid:00264200"
+  ]
+}

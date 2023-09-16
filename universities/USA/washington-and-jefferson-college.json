@@ -1,0 +1,20 @@
+{
+  "id": "washington-and-jefferson-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Washington & Jefferson College",
+  "address": "60 S Lincoln St\nWashington\nPA\n15301",
+  "city": "Washington",
+  "coord": [
+    40.170622,
+    -80.24049
+  ],
+  "alternativeNames": [
+    "W&J",
+    "Washington & Jefferson College"
+  ],
+  "web": "www.washjeff.edu/",
+  "references": [
+    "usunitid:216667",
+    "opeid:00338900"
+  ]
+}

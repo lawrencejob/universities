@@ -1,0 +1,20 @@
+{
+  "id": "university-of-california-santa-cruz",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-Santa Cruz",
+  "address": "1156 High St\nSanta Cruz\nCA\n95064-1011",
+  "city": "Santa Cruz",
+  "coord": [
+    36.995584,
+    -122.058801
+  ],
+  "alternativeNames": [
+    "UC Santa Cruz"
+  ],
+  "web": "www.ucsc.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110714",
+    "opeid:00132100"
+  ]
+}

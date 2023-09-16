@@ -1,0 +1,16 @@
+{
+  "id": "zane-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Zane State College",
+  "address": "1555 Newark Rd\nZanesville\nOH\n43701-2626",
+  "city": "Zanesville",
+  "coord": [
+    39.96241,
+    -82.031198
+  ],
+  "web": "www.zanestate.edu/",
+  "references": [
+    "usunitid:204255",
+    "opeid:00813300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "colorado-mountain-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Colorado Mountain College",
+  "address": "802 Grand Ave.\nGlenwood Springs\nCO\n81601-0233",
+  "city": "Glenwood Springs",
+  "coord": [
+    39.54636,
+    -107.324441
+  ],
+  "web": "coloradomtn.edu/",
+  "references": [
+    "usunitid:126711",
+    "opeid:00450600"
+  ]
+}

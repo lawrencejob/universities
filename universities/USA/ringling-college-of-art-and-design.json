@@ -1,0 +1,19 @@
+{
+  "id": "ringling-college-of-art-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Ringling College of Art and Design",
+  "address": "2700 North Tamiami Trail\nSarasota\nFL\n34234-5895",
+  "city": "Sarasota",
+  "coord": [
+    27.360931,
+    -82.547803
+  ],
+  "alternativeNames": [
+    "Ringling College"
+  ],
+  "web": "https://www.ringling.edu/",
+  "references": [
+    "usunitid:136774",
+    "opeid:01257400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bay-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bay State College",
+  "address": "31 St. James Avenue\nBoston\nMA\n02116",
+  "city": "Boston",
+  "coord": [
+    42.350966,
+    -71.071615
+  ],
+  "web": "www.baystate.edu/",
+  "references": [
+    "usunitid:164641",
+    "opeid:00396500"
+  ]
+}

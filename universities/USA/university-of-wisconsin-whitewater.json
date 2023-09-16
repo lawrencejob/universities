@@ -1,0 +1,17 @@
+{
+  "id": "university-of-wisconsin-whitewater",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-Whitewater",
+  "address": "800 W Main St\nWhitewater\nWI\n53190-1790",
+  "city": "Whitewater",
+  "coord": [
+    42.835563,
+    -88.742368
+  ],
+  "web": "www.uww.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:240189",
+    "opeid:00392600"
+  ]
+}

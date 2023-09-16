@@ -1,0 +1,23 @@
+{
+  "id": "pacific-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific University",
+  "address": "2043 College Way\nForest Grove\nOR\n97116",
+  "city": "Forest Grove",
+  "coord": [
+    45.521394,
+    -123.108777
+  ],
+  "alternativeNames": [
+    "Pacific",
+    "PU",
+    "Pac U",
+    "PacificU",
+    "Pacific University Oregon"
+  ],
+  "web": "https://www.pacificu.edu/",
+  "references": [
+    "usunitid:209612",
+    "opeid:00321200"
+  ]
+}

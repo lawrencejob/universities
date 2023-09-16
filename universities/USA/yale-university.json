@@ -1,0 +1,16 @@
+{
+  "id": "yale-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Yale University",
+  "address": "Woodbridge Hall\nNew Haven\nCT\n06520",
+  "city": "New Haven",
+  "coord": [
+    41.311158,
+    -72.926688
+  ],
+  "web": "https://www.yale.edu/",
+  "references": [
+    "usunitid:130794",
+    "opeid:00142600"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sierra-nevada-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Sierra Nevada University",
+  "address": "999 Tahoe Blvd.\nIncline Village\nNV\n89451",
+  "city": "Incline Village",
+  "coord": [
+    39.244278,
+    -119.939125
+  ],
+  "alternativeNames": [
+    "SNU"
+  ],
+  "web": "www.sierranevada.edu/",
+  "references": [
+    "usunitid:182458",
+    "opeid:00919200"
+  ]
+}

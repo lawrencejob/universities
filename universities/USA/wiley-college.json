@@ -1,0 +1,16 @@
+{
+  "id": "wiley-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wiley College",
+  "address": "711 Wiley Ave\nMarshall\nTX\n75670",
+  "city": "Marshall",
+  "coord": [
+    32.537641,
+    -94.376814
+  ],
+  "web": "wileyc.edu/",
+  "references": [
+    "usunitid:229887",
+    "opeid:00366900"
+  ]
+}

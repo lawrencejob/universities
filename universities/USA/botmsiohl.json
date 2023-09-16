@@ -1,0 +1,20 @@
+{
+  "id": "botmsiohl",
+  "countryIsoAlpha3": "USA",
+  "name": "Board of Trustees-Mississippi State Institutions of Higher Learning",
+  "address": "3825 Ridgewood Rd\nJackson\nMS\n39211",
+  "city": "Jackson",
+  "coord": [
+    32.338859,
+    -90.144689
+  ],
+  "alternativeNames": [
+    "IHL"
+  ],
+  "web": "www.mississippi.edu/",
+  "system": "miohl-128010",
+  "references": [
+    "usunitid:175999",
+    "opeid:00876400"
+  ]
+}

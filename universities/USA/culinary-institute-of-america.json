@@ -1,0 +1,19 @@
+{
+  "id": "culinary-institute-of-america",
+  "countryIsoAlpha3": "USA",
+  "name": "Culinary Institute of America",
+  "address": "1946 Campus Drive\nHyde Park\nNY\n12538-1499",
+  "city": "Hyde Park",
+  "coord": [
+    41.745806,
+    -73.933231
+  ],
+  "alternativeNames": [
+    "The Culinary Institute of America   CIA  The Culinary Institute of America at Greystone  The Culinary Institute of America at San Antonio"
+  ],
+  "web": "www.ciachef.edu/",
+  "references": [
+    "usunitid:190503",
+    "opeid:00730400"
+  ]
+}

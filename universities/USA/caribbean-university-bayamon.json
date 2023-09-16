@@ -1,0 +1,16 @@
+{
+  "id": "caribbean-university-bayamon",
+  "countryIsoAlpha3": "USA",
+  "name": "Caribbean University-Bayamon",
+  "address": "167 Ave.  Km 21.2\nBayamon\nPR\n00960-0493",
+  "city": "Bayamon",
+  "coord": [
+    18.383136,
+    -66.168315
+  ],
+  "web": "www.caribbean.edu/",
+  "references": [
+    "usunitid:241377",
+    "opeid:01252500"
+  ]
+}

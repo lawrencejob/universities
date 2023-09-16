@@ -1,0 +1,16 @@
+{
+  "id": "plaza-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Plaza College",
+  "address": "118-33 Queens Boulevard\nForest Hills\nNY\n11375",
+  "city": "Forest Hills",
+  "coord": [
+    40.714894,
+    -73.831156
+  ],
+  "web": "www.plazacollege.edu/",
+  "references": [
+    "usunitid:194499",
+    "opeid:01235800"
+  ]
+}

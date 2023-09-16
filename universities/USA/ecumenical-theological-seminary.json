@@ -1,0 +1,19 @@
+{
+  "id": "ecumenical-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Ecumenical Theological Seminary",
+  "address": "2930 Woodward Ave\nDetroit\nMI\n48201-3035",
+  "city": "Detroit",
+  "coord": [
+    42.344129,
+    -83.055266
+  ],
+  "alternativeNames": [
+    "ETS"
+  ],
+  "web": "www.etseminary.edu/",
+  "references": [
+    "usunitid:247162",
+    "opeid:04002400"
+  ]
+}

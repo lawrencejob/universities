@@ -1,0 +1,16 @@
+{
+  "id": "vanderbilt-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Vanderbilt University",
+  "address": "2101 West End Avenue\nNashville\nTN\n37240",
+  "city": "Nashville",
+  "coord": [
+    36.14659,
+    -86.803369
+  ],
+  "web": "www.vanderbilt.edu/",
+  "references": [
+    "usunitid:221999",
+    "opeid:00353500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mount-carmel-college-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Carmel College of Nursing",
+  "address": "127 So.  Davis Ave\nColumbus\nOH\n43222-1504",
+  "city": "Columbus",
+  "coord": [
+    39.956625,
+    -83.021501
+  ],
+  "web": "www.mccn.edu/",
+  "references": [
+    "usunitid:204176",
+    "opeid:03071900"
+  ]
+}

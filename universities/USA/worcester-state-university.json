@@ -1,0 +1,16 @@
+{
+  "id": "worcester-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Worcester State University",
+  "address": "486 Chandler St\nWorcester\nMA\n01602-2597",
+  "city": "Worcester",
+  "coord": [
+    42.267526,
+    -71.844018
+  ],
+  "web": "https://www.worcester.edu/",
+  "references": [
+    "usunitid:168430",
+    "opeid:00219000"
+  ]
+}

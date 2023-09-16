@@ -1,0 +1,16 @@
+{
+  "id": "emmaus-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Emmaus Bible College",
+  "address": "2570 Asbury Rd\nDubuque\nIA\n52001-3096",
+  "city": "Dubuque",
+  "coord": [
+    42.508307,
+    -90.706011
+  ],
+  "web": "https://www.emmaus.edu/",
+  "references": [
+    "usunitid:153302",
+    "opeid:02328900"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hebrew-union-college-jewish-institute-of-religion",
+  "countryIsoAlpha3": "USA",
+  "name": "Hebrew Union College-Jewish Institute of Religion",
+  "address": "One W 4th St\nNew York\nNY\n10012-1186",
+  "city": "New York",
+  "coord": [
+    40.728938,
+    -73.994499
+  ],
+  "alternativeNames": [
+    "HUC-JIR"
+  ],
+  "web": "www.huc.edu/",
+  "system": "hebrew-union-college-200640",
+  "references": [
+    "usunitid:203067",
+    "opeid:00405400"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "university-of-north-dakota",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Dakota",
+  "address": "264 Centennial Drive, Stop 8193\nGrand Forks\nND\n58202-8193",
+  "city": "Grand Forks",
+  "coord": [
+    47.921654,
+    -97.071738
+  ],
+  "web": "https://und.edu/",
+  "system": "north-dakota-university-system-138010",
+  "references": [
+    "usunitid:200280",
+    "opeid:00300500"
+  ]
+}

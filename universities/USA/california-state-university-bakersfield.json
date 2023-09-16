@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-bakersfield",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Bakersfield",
+  "address": "9001 Stockdale Hwy\nBakersfield\nCA\n93311-1099",
+  "city": "Bakersfield",
+  "coord": [
+    35.350005,
+    -119.104711
+  ],
+  "alternativeNames": [
+    "CSU Bakersfield"
+  ],
+  "web": "www.csub.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110486",
+    "opeid:00799300"
+  ]
+}

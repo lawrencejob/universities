@@ -1,0 +1,19 @@
+{
+  "id": "franciscan-school-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Franciscan School of Theology",
+  "address": "5998 Alcala Park\nSan Diego\nCA\n92110",
+  "city": "San Diego",
+  "coord": [
+    32.770816,
+    -117.192073
+  ],
+  "alternativeNames": [
+    "FST"
+  ],
+  "web": "www.fst.edu/",
+  "references": [
+    "usunitid:114734",
+    "opeid:01179200"
+  ]
+}

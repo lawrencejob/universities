@@ -1,0 +1,19 @@
+{
+  "id": "eastern-mennonite-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Mennonite University",
+  "address": "1200 Park Rd\nHarrisonburg\nVA\n22802-2462",
+  "city": "Harrisonburg",
+  "coord": [
+    38.471134,
+    -78.880326
+  ],
+  "alternativeNames": [
+    "Eastern mennonite univ  EMU university  EMU college  EMU  Eastern mennonite  Eastern mennonite college  EMC   Eastern mennonite seminary  Eastern menonite"
+  ],
+  "web": "https://emu.edu/",
+  "references": [
+    "usunitid:232043",
+    "opeid:00370800"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "centura-college-virginia-beach",
+  "countryIsoAlpha3": "USA",
+  "name": "Centura College-Virginia Beach",
+  "address": "2697 Dean Dr. Ste. 100\nVirginia Beach\nVA\n23452-7431",
+  "city": "Virginia Beach",
+  "coord": [
+    36.837648,
+    -76.064499
+  ],
+  "web": "https://www.centuracollege.edu/campuses/virginia-beach/",
+  "system": "employment-services-inc-301910",
+  "references": [
+    "usunitid:232016",
+    "opeid:02334400"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "new-york-college-of-podiatric-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "New York College of Podiatric Medicine",
+  "address": "53 East 124 Street\nNew York\nNY\n10035-1940",
+  "city": "New York",
+  "coord": [
+    40.805037,
+    -73.940496
+  ],
+  "alternativeNames": [
+    "The First Institute of Podiatry  Long Island College of Podiatry  New York College of Podiatry  M.J. Lewi College of Podiatry  New York College of Podiatric Medicine"
+  ],
+  "web": "www.nycpm.edu/",
+  "references": [
+    "usunitid:194073",
+    "opeid:00274900"
+  ]
+}

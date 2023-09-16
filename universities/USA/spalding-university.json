@@ -1,0 +1,19 @@
+{
+  "id": "spalding-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Spalding University",
+  "address": "901 S Fourth Street\nLouisville\nKY\n40203-2188",
+  "city": "Louisville",
+  "coord": [
+    38.242407,
+    -85.757725
+  ],
+  "alternativeNames": [
+    "Spalding"
+  ],
+  "web": "https://www.spalding.edu/",
+  "references": [
+    "usunitid:157757",
+    "opeid:00196000"
+  ]
+}

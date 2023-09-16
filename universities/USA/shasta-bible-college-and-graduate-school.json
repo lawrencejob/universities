@@ -1,0 +1,16 @@
+{
+  "id": "shasta-bible-college-and-graduate-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Shasta Bible College and Graduate School",
+  "address": "2951 Goodwater Ave.\nRedding\nCA\n96002",
+  "city": "Redding",
+  "coord": [
+    40.566034,
+    -122.314419
+  ],
+  "web": "www.shasta.edu/",
+  "references": [
+    "usunitid:123280",
+    "opeid:02359300"
+  ]
+}

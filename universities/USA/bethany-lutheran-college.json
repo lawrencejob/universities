@@ -1,0 +1,38 @@
+{
+  "id": "bethany-lutheran-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bethany Lutheran College",
+  "address": "700 Luther Dr\nMankato\nMN\n56001",
+  "city": "Mankato",
+  "coord": [
+    44.166649,
+    -93.990805
+  ],
+  "alternativeNames": [
+    "blc",
+    "bethany",
+    "bethnay",
+    "bethany lutheran",
+    "bethnay lutheran",
+    "bethany luthern",
+    "bethnay luthern",
+    "bethany college",
+    "bethnay college",
+    "bethany collage",
+    "bethnay collage",
+    "bethany lutheran college",
+    "bethnay lutheran college",
+    "bethany luthern college",
+    "bethnay luthern college",
+    "bethel lutheran college",
+    "bethany lutheran collage",
+    "bethnay lutheran collage",
+    "bethany luthern collage",
+    "bethnay luthern collage"
+  ],
+  "web": "https://www.blc.edu/",
+  "references": [
+    "usunitid:173142",
+    "opeid:00233700"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "university-of-sioux-falls",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Sioux Falls",
+  "address": "1101 W 22nd St\nSioux Falls\nSD\n57105-1699",
+  "city": "Sioux Falls",
+  "coord": [
+    43.531574,
+    -96.738229
+  ],
+  "web": "www.usiouxfalls.edu/",
+  "references": [
+    "usunitid:219383",
+    "opeid:00346900"
+  ]
+}

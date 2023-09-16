@@ -1,0 +1,19 @@
+{
+  "id": "stevens-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Stevens Institute of Technology",
+  "address": "Castle Point On Hudson\nHoboken\nNJ\n07030-5991",
+  "city": "Hoboken",
+  "coord": [
+    40.744776,
+    -74.025334
+  ],
+  "alternativeNames": [
+    "Stevens"
+  ],
+  "web": "www.stevens.edu/",
+  "references": [
+    "usunitid:186867",
+    "opeid:00263900"
+  ]
+}

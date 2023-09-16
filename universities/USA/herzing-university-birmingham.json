@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-birmingham",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-Birmingham",
+  "address": "280 West Valley Ave\nBirmingham\nAL\n35209",
+  "city": "Birmingham",
+  "coord": [
+    33.468466,
+    -86.832465
+  ],
+  "web": "https://www.herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:101365",
+    "opeid:00962107"
+  ]
+}

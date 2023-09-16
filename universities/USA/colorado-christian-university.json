@@ -1,0 +1,19 @@
+{
+  "id": "colorado-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Colorado Christian University",
+  "address": "8787 West Alameda Avenue\nLakewood\nCO\n80226",
+  "city": "Lakewood",
+  "coord": [
+    39.71388,
+    -105.09456
+  ],
+  "alternativeNames": [
+    "CCU"
+  ],
+  "web": "https://www.ccu.edu/",
+  "references": [
+    "usunitid:126669",
+    "opeid:00940100"
+  ]
+}

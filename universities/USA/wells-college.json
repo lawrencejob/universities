@@ -1,0 +1,16 @@
+{
+  "id": "wells-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wells College",
+  "address": "170 Main Street\nAurora\nNY\n13026-0500",
+  "city": "Aurora",
+  "coord": [
+    42.742943,
+    -76.696028
+  ],
+  "web": "www.wells.edu/",
+  "references": [
+    "usunitid:197230",
+    "opeid:00290100"
+  ]
+}

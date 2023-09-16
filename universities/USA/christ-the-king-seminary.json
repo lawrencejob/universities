@@ -1,0 +1,16 @@
+{
+  "id": "christ-the-king-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Christ the King Seminary",
+  "address": "711 Knox Rd\nEast Aurora\nNY\n14052-0607",
+  "city": "East Aurora",
+  "coord": [
+    42.77089,
+    -78.660311
+  ],
+  "web": "www.cks.edu/",
+  "references": [
+    "usunitid:189981",
+    "opeid:00282200"
+  ]
+}

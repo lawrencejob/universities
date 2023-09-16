@@ -1,0 +1,20 @@
+{
+  "id": "louisville-presbyterian-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Louisville Presbyterian Theological Seminary",
+  "address": "1044 Alta Vista Rd\nLouisville\nKY\n40205-1798",
+  "city": "Louisville",
+  "coord": [
+    38.237056,
+    -85.686411
+  ],
+  "alternativeNames": [
+    "Louisville Seminary",
+    "Louisville Presbyterian Seminary"
+  ],
+  "web": "www.lpts.edu/",
+  "references": [
+    "usunitid:157298",
+    "opeid:00197400"
+  ]
+}

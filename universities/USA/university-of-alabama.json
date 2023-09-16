@@ -1,0 +1,17 @@
+{
+  "id": "university-of-alabama",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Alabama",
+  "address": "739 University Blvd\nTuscaloosa\nAL\n35487-0100",
+  "city": "Tuscaloosa",
+  "coord": [
+    33.211875,
+    -87.545978
+  ],
+  "web": "www.ua.edu/",
+  "system": "university-of-alabama-system-101050",
+  "references": [
+    "usunitid:100751",
+    "opeid:00105100"
+  ]
+}

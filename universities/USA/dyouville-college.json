@@ -1,0 +1,16 @@
+{
+  "id": "dyouville-college",
+  "countryIsoAlpha3": "USA",
+  "name": "D'Youville College",
+  "address": "320 Porter Ave\nBuffalo\nNY\n14201-1084",
+  "city": "Buffalo",
+  "coord": [
+    42.902636,
+    -78.890868
+  ],
+  "web": "www.dyc.edu/",
+  "references": [
+    "usunitid:190716",
+    "opeid:00271200"
+  ]
+}

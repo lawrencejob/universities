@@ -1,0 +1,16 @@
+{
+  "id": "simmons-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Simmons University",
+  "address": "300 The Fenway\nBoston\nMA\n02115-5898",
+  "city": "Boston",
+  "coord": [
+    42.3393,
+    -71.099967
+  ],
+  "web": "www.simmons.edu/",
+  "references": [
+    "usunitid:167783",
+    "opeid:00220800"
+  ]
+}

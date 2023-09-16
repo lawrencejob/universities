@@ -1,0 +1,16 @@
+{
+  "id": "nebraska-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Nebraska Wesleyan University",
+  "address": "5000 St Paul Ave\nLincoln\nNE\n68504-2794",
+  "city": "Lincoln",
+  "coord": [
+    40.839098,
+    -96.64831
+  ],
+  "web": "https://www.nebrwesleyan.edu/",
+  "references": [
+    "usunitid:181446",
+    "opeid:00255500"
+  ]
+}

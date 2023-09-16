@@ -1,0 +1,16 @@
+{
+  "id": "central-yeshiva-tomchei-tmimim-lubavitz",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Yeshiva Tomchei Tmimim Lubavitz",
+  "address": "841 Ocean Pky\nBrooklyn\nNY\n11230-2798",
+  "city": "Brooklyn",
+  "coord": [
+    40.669694,
+    -73.938778
+  ],
+  "web": "https://cyttl.edu/",
+  "references": [
+    "usunitid:189857",
+    "opeid:00477600"
+  ]
+}

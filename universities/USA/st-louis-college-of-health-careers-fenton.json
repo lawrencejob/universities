@@ -1,0 +1,19 @@
+{
+  "id": "st-louis-college-of-health-careers-fenton",
+  "countryIsoAlpha3": "USA",
+  "name": "St Louis College of Health Careers-Fenton",
+  "address": "1297 North Highway Drive\nFenton\nMO\n63026",
+  "city": "Fenton",
+  "coord": [
+    38.544635,
+    -90.470904
+  ],
+  "alternativeNames": [
+    "SLCHC"
+  ],
+  "web": "www.slchc.edu/",
+  "references": [
+    "usunitid:442426",
+    "opeid:02340500"
+  ]
+}

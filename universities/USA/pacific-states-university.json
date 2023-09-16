@@ -1,0 +1,16 @@
+{
+  "id": "pacific-states-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific States University",
+  "address": "3424 Wilshire Blvd. 12th floor\nLos Angeles\nCA\n90010-2263",
+  "city": "Los Angeles",
+  "coord": [
+    34.061315,
+    -118.298408
+  ],
+  "web": "www.psuca.edu/",
+  "references": [
+    "usunitid:120838",
+    "opeid:03163300"
+  ]
+}

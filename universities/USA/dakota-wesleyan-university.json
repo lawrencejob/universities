@@ -1,0 +1,16 @@
+{
+  "id": "dakota-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Dakota Wesleyan University",
+  "address": "1200 W University Ave\nMitchell\nSD\n57301-4398",
+  "city": "Mitchell",
+  "coord": [
+    43.697432,
+    -98.031188
+  ],
+  "web": "www.dwu.edu/",
+  "references": [
+    "usunitid:219091",
+    "opeid:00346100"
+  ]
+}

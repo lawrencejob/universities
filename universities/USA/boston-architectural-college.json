@@ -1,0 +1,19 @@
+{
+  "id": "boston-architectural-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Boston Architectural College",
+  "address": "320 Newbury Street\nBoston\nMA\n02115-2703",
+  "city": "Boston",
+  "coord": [
+    42.348467,
+    -71.085786
+  ],
+  "alternativeNames": [
+    "Boston Architectural Center"
+  ],
+  "web": "www.the-bac.edu/",
+  "references": [
+    "usunitid:164872",
+    "opeid:00396600"
+  ]
+}

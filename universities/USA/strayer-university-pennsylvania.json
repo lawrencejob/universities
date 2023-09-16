@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Pennsylvania",
+  "address": "3800 Horizon Blvd Ste 100\nTrevose\nPA\n19053",
+  "city": "Trevose",
+  "coord": [
+    40.137976,
+    -74.965749
+  ],
+  "web": "https://www.strayer.edu/campus-locations/pennsylvania/lower-bucks-county",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:443784",
+    "opeid:00145935"
+  ]
+}

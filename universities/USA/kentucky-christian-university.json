@@ -1,0 +1,16 @@
+{
+  "id": "kentucky-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Kentucky Christian University",
+  "address": "100 Academic Pkwy\nGrayson\nKY\n41143-1199",
+  "city": "Grayson",
+  "coord": [
+    38.338805,
+    -82.945561
+  ],
+  "web": "www.kcu.edu/",
+  "references": [
+    "usunitid:157100",
+    "opeid:00196500"
+  ]
+}

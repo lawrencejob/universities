@@ -1,0 +1,20 @@
+{
+  "id": "xavier-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Xavier University",
+  "address": "3800 Victory Parkway\nCincinnati\nOH\n45207-1092",
+  "city": "Cincinnati",
+  "coord": [
+    39.149547,
+    -84.47465
+  ],
+  "alternativeNames": [
+    "XU",
+    "X"
+  ],
+  "web": "https://www.xavier.edu/",
+  "references": [
+    "usunitid:206622",
+    "opeid:00314400"
+  ]
+}

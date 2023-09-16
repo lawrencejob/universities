@@ -1,0 +1,19 @@
+{
+  "id": "career-networks-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Career Networks Institute",
+  "address": "1610 E. Saint Andrew Place Suite 200\nSanta Ana\nCA\n92705",
+  "city": "Santa Ana",
+  "coord": [
+    33.721058,
+    -117.8478
+  ],
+  "alternativeNames": [
+    "CNI College"
+  ],
+  "web": "www.cnicollege.edu/",
+  "references": [
+    "usunitid:433013",
+    "opeid:03242300"
+  ]
+}

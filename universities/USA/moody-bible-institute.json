@@ -1,0 +1,21 @@
+{
+  "id": "moody-bible-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Moody Bible Institute",
+  "address": "820 N LaSalle Blvd\nChicago\nIL\n60610-3284",
+  "city": "Chicago",
+  "coord": [
+    41.897822,
+    -87.633459
+  ],
+  "alternativeNames": [
+    "Moody Theological Seminary and Graduate School",
+    "Moody Theological Seminary and Graduate School--Michigan",
+    "Moody Bible Institute Aviation--Spokane"
+  ],
+  "web": "https://www.moody.edu/",
+  "references": [
+    "usunitid:147369",
+    "opeid:00172700"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "spring-hill-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Spring Hill College",
+  "address": "4000 Dauphin St\nMobile\nAL\n36608-1791",
+  "city": "Mobile",
+  "coord": [
+    30.694751,
+    -88.138199
+  ],
+  "alternativeNames": [
+    "Springhill",
+    "Springhill College",
+    "SHC",
+    "the Hill"
+  ],
+  "web": "https://www.shc.edu/",
+  "references": [
+    "usunitid:102234",
+    "opeid:00104100"
+  ]
+}

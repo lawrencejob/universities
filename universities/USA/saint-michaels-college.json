@@ -1,0 +1,16 @@
+{
+  "id": "saint-michaels-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Michael's College",
+  "address": "One Winooski Park\nColchester\nVT\n05439",
+  "city": "Colchester",
+  "coord": [
+    44.494558,
+    -73.167069
+  ],
+  "web": "www.smcvt.edu/",
+  "references": [
+    "usunitid:231059",
+    "opeid:00369400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "molloy-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Molloy College",
+  "address": "1000 Hempstead Ave\nRockville Centre\nNY\n11571-5002",
+  "city": "Rockville Centre",
+  "coord": [
+    40.685941,
+    -73.626183
+  ],
+  "web": "www.molloy.edu/",
+  "references": [
+    "usunitid:193292",
+    "opeid:00277500"
+  ]
+}

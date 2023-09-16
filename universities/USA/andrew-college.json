@@ -1,0 +1,16 @@
+{
+  "id": "andrew-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Andrew College",
+  "address": "501College St\nCuthbert\nGA\n39840-5550",
+  "city": "Cuthbert",
+  "coord": [
+    31.772321,
+    -84.795021
+  ],
+  "web": "www.andrewcollege.edu/",
+  "references": [
+    "usunitid:138761",
+    "opeid:00154500"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "fairleigh-dickinson-university-metropolitan-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Fairleigh Dickinson University-Metropolitan Campus",
+  "address": "1000 River Rd\nTeaneck\nNJ\n07666",
+  "city": "Teaneck",
+  "coord": [
+    40.897209,
+    -74.028986
+  ],
+  "alternativeNames": [
+    "FDU"
+  ],
+  "web": "www.fdu.edu/",
+  "references": [
+    "usunitid:184603",
+    "opeid:00260700"
+  ]
+}

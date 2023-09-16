@@ -1,0 +1,20 @@
+{
+  "id": "university-of-texas-medical-branch-at-galveston",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas Medical Branch at Galveston",
+  "address": "301 University Blvd\nGalveston\nTX\n77555-0129",
+  "city": "Galveston",
+  "coord": [
+    29.310758,
+    -94.775956
+  ],
+  "alternativeNames": [
+    "UTMB"
+  ],
+  "web": "https://www.utmb.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:228653",
+    "opeid:00495200"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "eagle-gate-college-layton",
+  "countryIsoAlpha3": "USA",
+  "name": "Eagle Gate College-Layton",
+  "address": "915 N 400 W\nLayton\nUT\n84041",
+  "city": "Layton",
+  "coord": [
+    41.073374,
+    -111.973885
+  ],
+  "web": "www.eaglegatecollege.edu/",
+  "system": "bullen-and-wilson-llc-300670",
+  "references": [
+    "usunitid:447421",
+    "opeid:02178501"
+  ]
+}

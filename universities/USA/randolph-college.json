@@ -1,0 +1,31 @@
+{
+  "id": "randolph-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Randolph College",
+  "address": "2500 Rivermont Ave\nLynchburg\nVA\n24503-1555",
+  "city": "Lynchburg",
+  "coord": [
+    37.437315,
+    -79.171887
+  ],
+  "alternativeNames": [
+    "Randolph",
+    "Randolph-Macon Woman's College",
+    "Randolph Macon Women's College",
+    "Randolph-Macon Womens College",
+    "Randolph Macon Womens College",
+    "R-MWC",
+    "RMWC",
+    "Randolf-Macon Women's College",
+    "Randolf Macon Women's College",
+    "Randolf",
+    "Randolph Lynchburg",
+    "RC",
+    "Lynchburg Randolph"
+  ],
+  "web": "www.randolphcollege.edu/",
+  "references": [
+    "usunitid:233301",
+    "opeid:00373400"
+  ]
+}

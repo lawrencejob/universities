@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-dominguez-hills",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Dominguez Hills",
+  "address": "1000 E Victoria St\nCarson\nCA\n90747-0005",
+  "city": "Carson",
+  "coord": [
+    33.864766,
+    -118.255917
+  ],
+  "alternativeNames": [
+    "CSUDH"
+  ],
+  "web": "https://www.csudh.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110547",
+    "opeid:00114100"
+  ]
+}

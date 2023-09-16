@@ -1,0 +1,16 @@
+{
+  "id": "reinhardt-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Reinhardt University",
+  "address": "7300 Reinhardt Circle\nWaleska\nGA\n30183-2981",
+  "city": "Waleska",
+  "coord": [
+    34.319756,
+    -84.554264
+  ],
+  "web": "www.reinhardt.edu/",
+  "references": [
+    "usunitid:140872",
+    "opeid:00158900"
+  ]
+}

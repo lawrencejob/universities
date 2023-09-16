@@ -1,0 +1,16 @@
+{
+  "id": "saint-augustines-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Augustine's University",
+  "address": "1315 Oakwood Avenue\nRaleigh\nNC\n27610-2298",
+  "city": "Raleigh",
+  "coord": [
+    35.785468,
+    -78.621301
+  ],
+  "web": "www.st-aug.edu/",
+  "references": [
+    "usunitid:199582",
+    "opeid:00296800"
+  ]
+}

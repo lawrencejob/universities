@@ -1,0 +1,20 @@
+{
+  "id": "saint-marys-college-of-california",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Mary's College of California",
+  "address": "1928 Saint Marys Road\nMoraga\nCA\n94575",
+  "city": "Moraga",
+  "coord": [
+    37.840731,
+    -122.109031
+  ],
+  "alternativeNames": [
+    "St. Marys College of California",
+    "St Marys College of California"
+  ],
+  "web": "https://www.stmarys-ca.edu/",
+  "references": [
+    "usunitid:123554",
+    "opeid:00130200"
+  ]
+}

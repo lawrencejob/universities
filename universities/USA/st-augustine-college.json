@@ -1,0 +1,19 @@
+{
+  "id": "st-augustine-college",
+  "countryIsoAlpha3": "USA",
+  "name": "St. Augustine College",
+  "address": "1345 W. Argyle St.\nChicago\nIL\n60640-3501",
+  "city": "Chicago",
+  "coord": [
+    41.972414,
+    -87.662806
+  ],
+  "alternativeNames": [
+    "St. Augustine College"
+  ],
+  "web": "www.staugustine.edu/",
+  "references": [
+    "usunitid:148876",
+    "opeid:02185400"
+  ]
+}

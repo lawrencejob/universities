@@ -1,0 +1,19 @@
+{
+  "id": "pacific-northwest-university-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific Northwest University of Health Sciences",
+  "address": "200 University Parkway\nYakima\nWA\n98901",
+  "city": "Yakima",
+  "coord": [
+    46.602872,
+    -120.45598
+  ],
+  "alternativeNames": [
+    "PNWU"
+  ],
+  "web": "https://www.pnwu.edu/",
+  "references": [
+    "usunitid:455406",
+    "opeid:04130500"
+  ]
+}

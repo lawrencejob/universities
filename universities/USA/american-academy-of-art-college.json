@@ -1,0 +1,16 @@
+{
+  "id": "american-academy-of-art-college",
+  "countryIsoAlpha3": "USA",
+  "name": "American Academy of Art College",
+  "address": "332 S Michigan Ave\nChicago\nIL\n60604-4302",
+  "city": "Chicago",
+  "coord": [
+    41.87742,
+    -87.624788
+  ],
+  "web": "https://www.aaart.edu/",
+  "references": [
+    "usunitid:142887",
+    "opeid:00162800"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-new-jersey",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-New Jersey",
+  "address": "517 Route 1 S, Ste 1000\nIselin\nNJ\n08830",
+  "city": "Iselin",
+  "coord": [
+    40.557503,
+    -74.311372
+  ],
+  "alternativeNames": [
+    "DeVry University-IselinDeVry University-Paramus"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482556",
+    "opeid:01072718"
+  ]
+}

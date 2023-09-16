@@ -1,0 +1,16 @@
+{
+  "id": "bellarmine-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bellarmine University",
+  "address": "2001 Newburg Rd\nLouisville\nKY\n40205-0671",
+  "city": "Louisville",
+  "coord": [
+    38.219279,
+    -85.704997
+  ],
+  "web": "https://www.bellarmine.edu/",
+  "references": [
+    "usunitid:156286",
+    "opeid:00195400"
+  ]
+}

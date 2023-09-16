@@ -1,0 +1,19 @@
+{
+  "id": "colorado-school-of-traditional-chinese-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Colorado School of Traditional Chinese Medicine",
+  "address": "1441 York St Ste 302\nDenver\nCO\n80206",
+  "city": "Denver",
+  "coord": [
+    39.739437,
+    -104.960118
+  ],
+  "alternativeNames": [
+    "CSTCM"
+  ],
+  "web": "www.cstcm.edu/",
+  "references": [
+    "usunitid:381352",
+    "opeid:03686300"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-kenosha",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-Kenosha",
+  "address": "5800 7th Avenue\nKenosha\nWI\n53140",
+  "city": "Kenosha",
+  "coord": [
+    42.582628,
+    -87.820105
+  ],
+  "web": "https://www.herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:459842",
+    "opeid:00962103"
+  ]
+}

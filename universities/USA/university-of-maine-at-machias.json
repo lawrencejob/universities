@@ -1,0 +1,15 @@
+{
+  "id": "university-of-maine-at-machias",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Maine at Machias",
+  "address": "116 O'Brien Ave\nMachias\nME\n04654-1397",
+  "city": "Machias",
+  "coord": [
+    44.708803,
+    -67.458025
+  ],
+  "references": [
+    "usunitid:161244",
+    "opeid:00205306"
+  ]
+}

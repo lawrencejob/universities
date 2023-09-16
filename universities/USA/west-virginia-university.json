@@ -1,0 +1,17 @@
+{
+  "id": "west-virginia-university",
+  "countryIsoAlpha3": "USA",
+  "name": "West Virginia University",
+  "address": "PO Box 6201\nMorgantown\nWV\n26506",
+  "city": "Morgantown",
+  "coord": [
+    39.634371,
+    -79.954391
+  ],
+  "web": "www.wvu.edu/",
+  "system": "wvhepc-154080",
+  "references": [
+    "usunitid:238032",
+    "opeid:00382700"
+  ]
+}

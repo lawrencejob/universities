@@ -1,0 +1,16 @@
+{
+  "id": "bluefield-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bluefield University",
+  "address": "3000 College Avenue\nBluefield\nVA\n24605",
+  "city": "Bluefield",
+  "coord": [
+    37.244557,
+    -81.246233
+  ],
+  "web": "www.bluefield.edu/",
+  "references": [
+    "usunitid:231554",
+    "opeid:00370300"
+  ]
+}

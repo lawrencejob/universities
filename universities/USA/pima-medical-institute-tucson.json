@@ -1,0 +1,16 @@
+{
+  "id": "pima-medical-institute-tucson",
+  "countryIsoAlpha3": "USA",
+  "name": "Pima Medical Institute-Tucson",
+  "address": "2121 N Craycroft Road, Bldg 1\nTucson\nAZ\n85712",
+  "city": "Tucson",
+  "coord": [
+    32.248067,
+    -110.878783
+  ],
+  "web": "pmi.edu/",
+  "references": [
+    "usunitid:105534",
+    "opeid:02217100"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "future-generations-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Future Generations University",
+  "address": "400 Road Less Traveled Rd\nFranklin\nWV\n26807-0000",
+  "city": "Franklin",
+  "coord": [
+    38.70907,
+    -79.405423
+  ],
+  "web": "www.future.edu/",
+  "references": [
+    "usunitid:481030",
+    "opeid:04139900"
+  ]
+}

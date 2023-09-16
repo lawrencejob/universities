@@ -1,0 +1,19 @@
+{
+  "id": "drake-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Drake University",
+  "address": "2507 University Avenue\nDes Moines\nIA\n50311-4505",
+  "city": "Des Moines",
+  "coord": [
+    41.60129,
+    -93.652163
+  ],
+  "alternativeNames": [
+    "Drake"
+  ],
+  "web": "www.drake.edu/",
+  "references": [
+    "usunitid:153269",
+    "opeid:00186000"
+  ]
+}

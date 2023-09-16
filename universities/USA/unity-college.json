@@ -1,0 +1,16 @@
+{
+  "id": "unity-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Unity College",
+  "address": "70 Farm View Drive, Suite 200\nNew Gloucester\nME\n04260",
+  "city": "New Gloucester",
+  "coord": [
+    44.603165,
+    -69.332276
+  ],
+  "web": "https://unity.edu/",
+  "references": [
+    "usunitid:161572",
+    "opeid:00685800"
+  ]
+}

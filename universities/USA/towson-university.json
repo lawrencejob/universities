@@ -1,0 +1,17 @@
+{
+  "id": "towson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Towson University",
+  "address": "8000 York Rd\nTowson\nMD\n21252-0001",
+  "city": "Towson",
+  "coord": [
+    39.393622,
+    -76.611164
+  ],
+  "web": "www.towson.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:164076",
+    "opeid:00209900"
+  ]
+}

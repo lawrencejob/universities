@@ -1,0 +1,16 @@
+{
+  "id": "reiss-davis-graduate-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Reiss-Davis Graduate School",
+  "address": "3200 Motor Ave.\nLos Angeles\nCA\n90034",
+  "city": "Los Angeles",
+  "coord": [
+    34.030844,
+    -118.41001
+  ],
+  "web": "https://www.reissdavis.edu/",
+  "references": [
+    "usunitid:492209",
+    "opeid:04281300"
+  ]
+}

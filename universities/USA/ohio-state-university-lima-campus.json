@@ -1,0 +1,17 @@
+{
+  "id": "ohio-state-university-lima-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio State University-Lima Campus",
+  "address": "4240 Campus Dr\nLima\nOH\n45804",
+  "city": "Lima",
+  "coord": [
+    40.738521,
+    -84.02384
+  ],
+  "web": "lima.osu.edu/",
+  "system": "tosumc-139065",
+  "references": [
+    "usunitid:204671",
+    "opeid:00309001"
+  ]
+}

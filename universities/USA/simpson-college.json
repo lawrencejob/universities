@@ -1,0 +1,16 @@
+{
+  "id": "simpson-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Simpson College",
+  "address": "701 North C St\nIndianola\nIA\n50125",
+  "city": "Indianola",
+  "coord": [
+    41.365503,
+    -93.563471
+  ],
+  "web": "simpson.edu/",
+  "references": [
+    "usunitid:154350",
+    "opeid:00188700"
+  ]
+}

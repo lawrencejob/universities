@@ -1,0 +1,19 @@
+{
+  "id": "lewis-and-clark-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lewis & Clark College",
+  "address": "615 S Palatine Hill Rd\nPortland\nOR\n97219-7899",
+  "city": "Portland",
+  "coord": [
+    45.450882,
+    -122.669137
+  ],
+  "alternativeNames": [
+    "Lewis and Clark College"
+  ],
+  "web": "www.lclark.edu/",
+  "references": [
+    "usunitid:209056",
+    "opeid:00319700"
+  ]
+}

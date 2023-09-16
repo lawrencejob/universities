@@ -1,0 +1,16 @@
+{
+  "id": "yeshivas-maharit-dsatmar",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshivas Maharit D'Satmar",
+  "address": "475 County Route 105\nMonroe\nNY\n10950",
+  "city": "Monroe",
+  "coord": [
+    41.33127,
+    -74.159642
+  ],
+  "web": "yeshivasmaharit.com/",
+  "references": [
+    "usunitid:488101",
+    "opeid:04245600"
+  ]
+}

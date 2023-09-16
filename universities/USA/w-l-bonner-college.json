@@ -1,0 +1,16 @@
+{
+  "id": "w-l-bonner-college",
+  "countryIsoAlpha3": "USA",
+  "name": "W L Bonner College",
+  "address": "4430 Argent Ct\nColumbia\nSC\n29203-5901",
+  "city": "Columbia",
+  "coord": [
+    34.039816,
+    -81.033046
+  ],
+  "web": "www.wlbc.edu/",
+  "references": [
+    "usunitid:446613",
+    "opeid:03856400"
+  ]
+}

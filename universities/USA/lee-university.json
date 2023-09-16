@@ -1,0 +1,16 @@
+{
+  "id": "lee-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lee University",
+  "address": "1120 N Ocoee St\nCleveland\nTN\n37311",
+  "city": "Cleveland",
+  "coord": [
+    35.166019,
+    -84.871399
+  ],
+  "web": "www.leeuniversity.edu/",
+  "references": [
+    "usunitid:220613",
+    "opeid:00350000"
+  ]
+}

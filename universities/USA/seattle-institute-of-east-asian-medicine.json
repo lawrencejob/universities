@@ -1,0 +1,19 @@
+{
+  "id": "seattle-institute-of-east-asian-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Seattle Institute of East Asian Medicine",
+  "address": "226 South Orcas Street\nSeattle\nWA\n98108",
+  "city": "Seattle",
+  "coord": [
+    47.552127,
+    -122.331171
+  ],
+  "alternativeNames": [
+    "SIEAM"
+  ],
+  "web": "www.sieam.edu/",
+  "references": [
+    "usunitid:439914",
+    "opeid:03280300"
+  ]
+}

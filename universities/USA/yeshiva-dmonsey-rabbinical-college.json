@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-dmonsey-rabbinical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva D'monsey Rabbinical College",
+  "address": "2 Roman Blvd\nMonsey\nNY\n10952",
+  "city": "Monsey",
+  "coord": [
+    41.114173,
+    -74.064721
+  ],
+  "web": "https://yeshivadmonsey.com/",
+  "references": [
+    "usunitid:420325",
+    "opeid:03147300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "midwestern-university-glendale",
+  "countryIsoAlpha3": "USA",
+  "name": "Midwestern University-Glendale",
+  "address": "19555 N 59th Ave\nGlendale\nAZ\n85308",
+  "city": "Glendale",
+  "coord": [
+    33.663853,
+    -112.183633
+  ],
+  "web": "https://www.midwestern.edu/",
+  "references": [
+    "usunitid:423643",
+    "opeid:00165701"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bryan-college-dayton",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryan College-Dayton",
+  "address": "721 Bryan Drive\nDayton\nTN\n37321",
+  "city": "Dayton",
+  "coord": [
+    35.497209,
+    -84.999552
+  ],
+  "alternativeNames": [
+    "William Jennings Bryan College"
+  ],
+  "web": "www.bryan.edu/",
+  "references": [
+    "usunitid:219790",
+    "opeid:00353600"
+  ]
+}

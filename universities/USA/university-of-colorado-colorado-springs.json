@@ -1,0 +1,20 @@
+{
+  "id": "university-of-colorado-colorado-springs",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Colorado Colorado Springs",
+  "address": "1420 Austin Bluffs Parkway\nColorado Springs\nCO\n80918",
+  "city": "Colorado Springs",
+  "coord": [
+    38.892735,
+    -104.800296
+  ],
+  "alternativeNames": [
+    "UCCS"
+  ],
+  "web": "https://www.uccs.edu/",
+  "system": "university-of-colorado-108040",
+  "references": [
+    "usunitid:126580",
+    "opeid:00450900"
+  ]
+}

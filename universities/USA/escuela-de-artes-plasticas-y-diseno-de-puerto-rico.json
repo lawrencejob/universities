@@ -1,0 +1,19 @@
+{
+  "id": "escuela-de-artes-plasticas-y-diseno-de-puerto-rico",
+  "countryIsoAlpha3": "USA",
+  "name": "Escuela de Artes Plasticas y Diseno de Puerto Rico",
+  "address": "Barrio Ballaja Campo Del Morro\nSan Juan\nPR\n00902-1112",
+  "city": "San Juan",
+  "coord": [
+    18.46778,
+    -66.121348
+  ],
+  "alternativeNames": [
+    "EAPD"
+  ],
+  "web": "www.eap.edu/",
+  "references": [
+    "usunitid:241951",
+    "opeid:02569400"
+  ]
+}

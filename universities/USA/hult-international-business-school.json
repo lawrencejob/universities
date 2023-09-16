@@ -1,0 +1,16 @@
+{
+  "id": "hult-international-business-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Hult International Business School",
+  "address": "1 Education Street\nCambridge\nMA\n02141",
+  "city": "Cambridge",
+  "coord": [
+    42.369968,
+    -71.070645
+  ],
+  "web": "www.hult.edu/",
+  "references": [
+    "usunitid:164368",
+    "opeid:04143200"
+  ]
+}

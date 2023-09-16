@@ -1,0 +1,17 @@
+{
+  "id": "san-francisco-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "San Francisco State University",
+  "address": "1600 Holloway Ave\nSan Francisco\nCA\n94132",
+  "city": "San Francisco",
+  "coord": [
+    37.721224,
+    -122.476799
+  ],
+  "web": "www.sfsu.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:122597",
+    "opeid:00115400"
+  ]
+}

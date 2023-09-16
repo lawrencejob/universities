@@ -1,0 +1,16 @@
+{
+  "id": "manor-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Manor College",
+  "address": "700 Fox Chase Rd\nJenkintown\nPA\n19046-3399",
+  "city": "Jenkintown",
+  "coord": [
+    40.08714,
+    -75.104786
+  ],
+  "web": "www.manor.edu/",
+  "references": [
+    "usunitid:213774",
+    "opeid:00329400"
+  ]
+}

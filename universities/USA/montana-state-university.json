@@ -1,0 +1,20 @@
+{
+  "id": "montana-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Montana State University",
+  "address": "Montana State University\nBozeman\nMT\n59717",
+  "city": "Bozeman",
+  "coord": [
+    45.666726,
+    -111.048812
+  ],
+  "alternativeNames": [
+    "MSU"
+  ],
+  "web": "www.montana.edu/",
+  "system": "montana-university-system-130020",
+  "references": [
+    "usunitid:180461",
+    "opeid:00253200"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "south-university-savannah",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-Savannah",
+  "address": "709 Mall Blvd\nSavannah\nGA\n31406",
+  "city": "Savannah",
+  "coord": [
+    31.999571,
+    -81.105435
+  ],
+  "web": "www.southuniversity.edu/savannah#location=Savannah, GA",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:139579",
+    "opeid:01303900"
+  ]
+}

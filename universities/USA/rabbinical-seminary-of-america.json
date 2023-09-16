@@ -1,0 +1,16 @@
+{
+  "id": "rabbinical-seminary-of-america",
+  "countryIsoAlpha3": "USA",
+  "name": "Rabbinical Seminary of America",
+  "address": "76-01 147th St\nFlushing\nNY\n11367",
+  "city": "Flushing",
+  "coord": [
+    40.72308,
+    -73.817161
+  ],
+  "web": "www.rabbinical.org/",
+  "references": [
+    "usunitid:194763",
+    "opeid:00397800"
+  ]
+}

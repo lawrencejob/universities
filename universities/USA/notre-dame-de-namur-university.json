@@ -1,0 +1,19 @@
+{
+  "id": "notre-dame-de-namur-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Notre Dame de Namur University",
+  "address": "1500 Ralston Ave\nBelmont\nCA\n94002-1908",
+  "city": "Belmont",
+  "coord": [
+    37.517111,
+    -122.284794
+  ],
+  "alternativeNames": [
+    "NDNU"
+  ],
+  "web": "www.ndnu.edu/",
+  "references": [
+    "usunitid:120184",
+    "opeid:00117900"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "wmutmcls",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Michigan University-Thomas M. Cooley Law School",
+  "address": "300 S Capitol Ave\nLansing\nMI\n48933",
+  "city": "Lansing",
+  "coord": [
+    42.731,
+    -84.554429
+  ],
+  "alternativeNames": [
+    "Western Michigan University Cooley Law School"
+  ],
+  "web": "cooley.edu/",
+  "references": [
+    "usunitid:172477",
+    "opeid:01262700"
+  ]
+}

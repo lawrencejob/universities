@@ -1,0 +1,22 @@
+{
+  "id": "cuny-system-office",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY System Office",
+  "address": "205 East 42nd Street\nNew York\nNY\n10017",
+  "city": "New York",
+  "coord": [
+    40.750845,
+    -73.973639
+  ],
+  "alternativeNames": [
+    "CUNY Central Office",
+    "CUNY Central",
+    "The City University of New York"
+  ],
+  "web": "www2.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190035",
+    "opeid:02506100"
+  ]
+}

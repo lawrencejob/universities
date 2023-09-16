@@ -1,0 +1,17 @@
+{
+  "id": "polytechnic-university-of-puerto-rico-miami",
+  "countryIsoAlpha3": "USA",
+  "name": "Polytechnic University of Puerto Rico-Miami",
+  "address": "8180 N.W. 36 St., Suite 401\nMiami\nFL\n33166",
+  "city": "Miami",
+  "coord": [
+    25.80915,
+    -80.328482
+  ],
+  "web": "www.pupr.edu/miami/",
+  "system": "polytechnic-university-201090",
+  "references": [
+    "usunitid:456481",
+    "opeid:02100001"
+  ]
+}

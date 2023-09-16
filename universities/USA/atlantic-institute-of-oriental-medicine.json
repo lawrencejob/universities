@@ -1,0 +1,16 @@
+{
+  "id": "atlantic-institute-of-oriental-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Atlantic Institute of Oriental Medicine",
+  "address": "100 E Broward Blvd, Suite 100\nFort Lauderdale\nFL\n33301-3510",
+  "city": "Fort Lauderdale",
+  "coord": [
+    26.121964,
+    -80.142235
+  ],
+  "web": "www.atom.edu/",
+  "references": [
+    "usunitid:439446",
+    "opeid:03429600"
+  ]
+}

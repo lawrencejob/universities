@@ -1,0 +1,20 @@
+{
+  "id": "louisiana-tech-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Louisiana Tech University",
+  "address": "1310 West Railroad Avenue\nRuston\nLA\n71272",
+  "city": "Ruston",
+  "coord": [
+    32.528297,
+    -92.649963
+  ],
+  "alternativeNames": [
+    "LA Tech, Louisiana Tech, Tech"
+  ],
+  "web": "https://www.latech.edu/",
+  "system": "university-of-louisiana-system-122040",
+  "references": [
+    "usunitid:159647",
+    "opeid:00200800"
+  ]
+}

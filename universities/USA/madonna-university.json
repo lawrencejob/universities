@@ -1,0 +1,16 @@
+{
+  "id": "madonna-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Madonna University",
+  "address": "36600 Schoolcraft Rd\nLivonia\nMI\n48150-1176",
+  "city": "Livonia",
+  "coord": [
+    42.384323,
+    -83.404722
+  ],
+  "web": "https://www.madonna.edu/",
+  "references": [
+    "usunitid:170806",
+    "opeid:00228200"
+  ]
+}

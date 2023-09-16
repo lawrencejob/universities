@@ -1,0 +1,16 @@
+{
+  "id": "dine-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Dine College",
+  "address": "Route 12, One Circle Drive\nTsaile\nAZ\n86556",
+  "city": "Tsaile",
+  "coord": [
+    36.293328,
+    -109.21684
+  ],
+  "web": "https://www.dinecollege.edu/",
+  "references": [
+    "usunitid:105297",
+    "opeid:00824600"
+  ]
+}

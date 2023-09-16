@@ -1,0 +1,17 @@
+{
+  "id": "bakersfield-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bakersfield College",
+  "address": "1801 Panorama Dr\nBakersfield\nCA\n93305-1299",
+  "city": "Bakersfield",
+  "coord": [
+    35.40911,
+    -118.973753
+  ],
+  "web": "www.bakersfieldcollege.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:109819",
+    "opeid:00111800"
+  ]
+}

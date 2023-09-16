@@ -1,0 +1,16 @@
+{
+  "id": "rice-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Rice University",
+  "address": "6100 S Main St\nHouston\nTX\n77005-1827",
+  "city": "Houston",
+  "coord": [
+    29.717897,
+    -95.402035
+  ],
+  "web": "www.rice.edu/",
+  "references": [
+    "usunitid:227757",
+    "opeid:00360400"
+  ]
+}

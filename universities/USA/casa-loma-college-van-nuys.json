@@ -1,0 +1,16 @@
+{
+  "id": "casa-loma-college-van-nuys",
+  "countryIsoAlpha3": "USA",
+  "name": "Casa Loma College-Van Nuys",
+  "address": "6725 Kester Ave\nVan Nuys\nCA\n91405",
+  "city": "Van Nuys",
+  "coord": [
+    34.192829,
+    -118.457781
+  ],
+  "web": "https://www.casalomacollege.edu/",
+  "references": [
+    "usunitid:111638",
+    "opeid:00673100"
+  ]
+}

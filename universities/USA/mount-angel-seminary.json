@@ -1,0 +1,16 @@
+{
+  "id": "mount-angel-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Angel Seminary",
+  "address": "1 Abbey Drive\nSaint Benedict\nOR\n97373",
+  "city": "Saint Benedict",
+  "coord": [
+    45.057871,
+    -122.775405
+  ],
+  "web": "https://www.mountangelabbey.org/seminary",
+  "references": [
+    "usunitid:209241",
+    "opeid:00320300"
+  ]
+}

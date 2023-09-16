@@ -1,0 +1,17 @@
+{
+  "id": "kutztown-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "Kutztown University of Pennsylvania",
+  "address": "15200 Kutztown Rd\nKutztown\nPA\n19530-0730",
+  "city": "Kutztown",
+  "coord": [
+    40.513561,
+    -75.783933
+  ],
+  "web": "https://www.kutztown.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:213349",
+    "opeid:00332200"
+  ]
+}

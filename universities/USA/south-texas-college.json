@@ -1,0 +1,16 @@
+{
+  "id": "south-texas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "South Texas College",
+  "address": "3201 W. Pecan\nMcAllen\nTX\n78501",
+  "city": "McAllen",
+  "coord": [
+    26.217591,
+    -98.253634
+  ],
+  "web": "https://www.southtexascollege.edu/",
+  "references": [
+    "usunitid:409315",
+    "opeid:03103400"
+  ]
+}

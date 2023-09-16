@@ -1,0 +1,20 @@
+{
+  "id": "nevada-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Nevada State College",
+  "address": "1300 Nevada State Drive\nHenderson\nNV\n89002",
+  "city": "Henderson",
+  "coord": [
+    35.982345,
+    -114.938044
+  ],
+  "alternativeNames": [
+    "NS"
+  ],
+  "web": "https://nsc.edu/",
+  "system": "nsohe-132010",
+  "references": [
+    "usunitid:441900",
+    "opeid:04114300"
+  ]
+}

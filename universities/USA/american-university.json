@@ -1,0 +1,16 @@
+{
+  "id": "american-university",
+  "countryIsoAlpha3": "USA",
+  "name": "American University",
+  "address": "4400 Massachusetts Ave NW\nWashington\nDC\n20016-8001",
+  "city": "Washington",
+  "coord": [
+    38.936005,
+    -77.088875
+  ],
+  "web": "www.american.edu/",
+  "references": [
+    "usunitid:131159",
+    "opeid:00143400"
+  ]
+}

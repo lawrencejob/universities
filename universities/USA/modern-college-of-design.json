@@ -1,0 +1,16 @@
+{
+  "id": "modern-college-of-design",
+  "countryIsoAlpha3": "USA",
+  "name": "The Modern College of Design",
+  "address": "1725 E David Rd\nKettering\nOH\n45440",
+  "city": "Kettering",
+  "coord": [
+    39.681305,
+    -84.134269
+  ],
+  "web": "https://themodern.edu/",
+  "references": [
+    "usunitid:205391",
+    "opeid:02553000"
+  ]
+}

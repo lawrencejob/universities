@@ -1,0 +1,16 @@
+{
+  "id": "hallmark-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Hallmark University",
+  "address": "10401 IH 10 W\nSan Antonio\nTX\n78230-1736",
+  "city": "San Antonio",
+  "coord": [
+    29.538442,
+    -98.568618
+  ],
+  "web": "https://www.hallmarkuniversity.edu/",
+  "references": [
+    "usunitid:225201",
+    "opeid:01050900"
+  ]
+}

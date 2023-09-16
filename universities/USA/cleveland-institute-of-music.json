@@ -1,0 +1,19 @@
+{
+  "id": "cleveland-institute-of-music",
+  "countryIsoAlpha3": "USA",
+  "name": "Cleveland Institute of Music",
+  "address": "11021 East Blvd\nCleveland\nOH\n44106-1776",
+  "city": "Cleveland",
+  "coord": [
+    41.512444,
+    -81.608878
+  ],
+  "alternativeNames": [
+    "CIM"
+  ],
+  "web": "www.cim.edu/",
+  "references": [
+    "usunitid:202073",
+    "opeid:00303100"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "warner-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Warner University",
+  "address": "13895 Hwy 27\nLake Wales\nFL\n33859-8797",
+  "city": "Lake Wales",
+  "coord": [
+    27.825751,
+    -81.599972
+  ],
+  "web": "www.warner.edu/academics/undergraduate_programs/admissions/criteria-for-admission/",
+  "references": [
+    "usunitid:138275",
+    "opeid:00884800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "harding-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Harding University",
+  "address": "915 E. Market Ave.\nSearcy\nAR\n72149-5615",
+  "city": "Searcy",
+  "coord": [
+    35.247386,
+    -91.726143
+  ],
+  "web": "www.harding.edu/",
+  "references": [
+    "usunitid:107044",
+    "opeid:00109700"
+  ]
+}

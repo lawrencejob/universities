@@ -1,0 +1,16 @@
+{
+  "id": "doane-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Doane University",
+  "address": "1014 Boswell Avenue\nCrete\nNE\n68333",
+  "city": "Crete",
+  "coord": [
+    40.622952,
+    -96.950932
+  ],
+  "web": "www.doane.edu/",
+  "references": [
+    "usunitid:181020",
+    "opeid:00254400"
+  ]
+}

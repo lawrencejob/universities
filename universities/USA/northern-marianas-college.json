@@ -1,0 +1,16 @@
+{
+  "id": "northern-marianas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Northern Marianas College",
+  "address": "As Terlaje Campus\nSaipan\nMP\n96950-1250",
+  "city": "Saipan",
+  "coord": [
+    15.152247,
+    145.721733
+  ],
+  "web": "www.marianas.edu/",
+  "references": [
+    "usunitid:240790",
+    "opeid:03033000"
+  ]
+}

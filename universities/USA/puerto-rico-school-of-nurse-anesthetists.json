@@ -1,0 +1,16 @@
+{
+  "id": "puerto-rico-school-of-nurse-anesthetists",
+  "countryIsoAlpha3": "USA",
+  "name": "Puerto Rico School of Nurse Anesthetists",
+  "address": "656 Ponce de Leon Ave Floor 1\nHato Rey\nPR\n00918-0000",
+  "city": "Hato Rey",
+  "coord": [
+    18.411332,
+    -66.054156
+  ],
+  "web": "https://www.eeapr.org/",
+  "references": [
+    "usunitid:493673",
+    "opeid:04278900"
+  ]
+}

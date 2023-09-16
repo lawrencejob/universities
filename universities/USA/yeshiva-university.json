@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva University",
+  "address": "500 W 185th St\nNew York\nNY\n10033-3299",
+  "city": "New York",
+  "coord": [
+    40.850605,
+    -73.929873
+  ],
+  "web": "www.yu.edu/",
+  "references": [
+    "usunitid:197708",
+    "opeid:00290300"
+  ]
+}

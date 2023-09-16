@@ -1,0 +1,16 @@
+{
+  "id": "saint-paul-school-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Paul School of Theology",
+  "address": "13720 Roe Avenue\nLeawood\nKS\n66224",
+  "city": "Leawood",
+  "coord": [
+    38.880458,
+    -94.641277
+  ],
+  "web": "www.spst.edu/",
+  "references": [
+    "usunitid:179317",
+    "opeid:00250900"
+  ]
+}

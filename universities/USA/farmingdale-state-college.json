@@ -1,0 +1,20 @@
+{
+  "id": "farmingdale-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Farmingdale State College",
+  "address": "2350 Broadhollow Road\nFarmingdale\nNY\n11735-1021",
+  "city": "Farmingdale",
+  "coord": [
+    40.754224,
+    -73.42832
+  ],
+  "alternativeNames": [
+    "SUNY College of Technology at Farmingdale"
+  ],
+  "web": "www.farmingdale.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196042",
+    "opeid:00285800"
+  ]
+}

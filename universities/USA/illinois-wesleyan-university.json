@@ -1,0 +1,20 @@
+{
+  "id": "illinois-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Illinois Wesleyan University",
+  "address": "1312 N Park St\nBloomington\nIL\n61702-2900",
+  "city": "Bloomington",
+  "coord": [
+    40.489901,
+    -88.992014
+  ],
+  "alternativeNames": [
+    "IWU",
+    "Wesleyan"
+  ],
+  "web": "www.iwu.edu/",
+  "references": [
+    "usunitid:145646",
+    "opeid:00169600"
+  ]
+}

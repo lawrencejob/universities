@@ -1,0 +1,16 @@
+{
+  "id": "maryville-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Maryville College",
+  "address": "502 E Lamar Alexander Pkwy\nMaryville\nTN\n37804-5907",
+  "city": "Maryville",
+  "coord": [
+    35.751505,
+    -83.964223
+  ],
+  "web": "www.maryvillecollege.edu/",
+  "references": [
+    "usunitid:220710",
+    "opeid:00350500"
+  ]
+}

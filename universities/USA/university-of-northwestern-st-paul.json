@@ -1,0 +1,20 @@
+{
+  "id": "university-of-northwestern-st-paul",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Northwestern-St Paul",
+  "address": "3003 Snelling Ave N\nSaint Paul\nMN\n55113-1598",
+  "city": "Saint Paul",
+  "coord": [
+    45.033703,
+    -93.167822
+  ],
+  "alternativeNames": [
+    "University of Northwestern (MN)",
+    "Northwestern"
+  ],
+  "web": "https://www.unwsp.edu/",
+  "references": [
+    "usunitid:174491",
+    "opeid:00237100"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "eastern-international-college-jersey-city",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern International College-Jersey City",
+  "address": "684 Newark Ave\nJersey City\nNJ\n07306",
+  "city": "Jersey City",
+  "coord": [
+    40.735178,
+    -74.060452
+  ],
+  "web": "www.eicollege.edu/",
+  "references": [
+    "usunitid:421878",
+    "opeid:03122600"
+  ]
+}

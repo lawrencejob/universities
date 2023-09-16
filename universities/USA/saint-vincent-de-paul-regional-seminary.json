@@ -1,0 +1,20 @@
+{
+  "id": "saint-vincent-de-paul-regional-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Vincent de Paul Regional Seminary",
+  "address": "10701 South Military Trail\nBoynton Beach\nFL\n33436-4899",
+  "city": "Boynton Beach",
+  "coord": [
+    26.516538,
+    -80.125185
+  ],
+  "alternativeNames": [
+    "St. Vincent de Paul Regional Seminary",
+    "St. Vincent de Paul Regional Seminary"
+  ],
+  "web": "www.svdp.edu/",
+  "references": [
+    "usunitid:136701",
+    "opeid:00822300"
+  ]
+}

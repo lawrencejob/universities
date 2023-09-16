@@ -1,0 +1,20 @@
+{
+  "id": "weber-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Weber State University",
+  "address": "3848 Harrison Blvd.\nOgden\nUT\n84408-1001",
+  "city": "Ogden",
+  "coord": [
+    41.192591,
+    -111.944845
+  ],
+  "alternativeNames": [
+    "WSU"
+  ],
+  "web": "https://www.weber.edu/",
+  "system": "usohe-149020",
+  "references": [
+    "usunitid:230782",
+    "opeid:00368000"
+  ]
+}

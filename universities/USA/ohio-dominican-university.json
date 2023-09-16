@@ -1,0 +1,19 @@
+{
+  "id": "ohio-dominican-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio Dominican University",
+  "address": "1216 Sunbury Road\nColumbus\nOH\n43219",
+  "city": "Columbus",
+  "coord": [
+    39.992764,
+    -82.940689
+  ],
+  "alternativeNames": [
+    "ODU"
+  ],
+  "web": "www.ohiodominican.edu/",
+  "references": [
+    "usunitid:204617",
+    "opeid:00303500"
+  ]
+}

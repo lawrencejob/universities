@@ -1,0 +1,19 @@
+{
+  "id": "brigham-young-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Brigham Young University",
+  "address": "Main Campus\nProvo\nUT\n84602",
+  "city": "Provo",
+  "coord": [
+    40.250851,
+    -111.649281
+  ],
+  "alternativeNames": [
+    "BYU"
+  ],
+  "web": "www.byu.edu/",
+  "references": [
+    "usunitid:230038",
+    "opeid:00367000"
+  ]
+}

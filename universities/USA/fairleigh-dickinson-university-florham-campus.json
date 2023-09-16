@@ -1,0 +1,19 @@
+{
+  "id": "fairleigh-dickinson-university-florham-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Fairleigh Dickinson University-Florham Campus",
+  "address": "285 Madison Ave\nMadison\nNJ\n07940",
+  "city": "Madison",
+  "coord": [
+    40.774498,
+    -74.432121
+  ],
+  "alternativeNames": [
+    "FDU"
+  ],
+  "web": "www.fdu.edu/",
+  "references": [
+    "usunitid:184694",
+    "opeid:00260701"
+  ]
+}

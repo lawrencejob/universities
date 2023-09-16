@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-mississippi",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Mississippi",
+  "address": "100 East Capitol Street Suite 100\nJackson\nMS\n39201",
+  "city": "Jackson",
+  "coord": [
+    32.300562,
+    -90.188097
+  ],
+  "web": "www.strayer.edu/campus-locations/mississippi/jackson",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:458955",
+    "opeid:00145991"
+  ]
+}

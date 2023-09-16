@@ -1,0 +1,19 @@
+{
+  "id": "bushnell-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bushnell University",
+  "address": "828 E. 11th Ave.\nEugene\nOR\n97401-3745",
+  "city": "Eugene",
+  "coord": [
+    44.047483,
+    -123.079754
+  ],
+  "alternativeNames": [
+    "Bushnell"
+  ],
+  "web": "www.bushnell.edu/",
+  "references": [
+    "usunitid:209409",
+    "opeid:00320800"
+  ]
+}

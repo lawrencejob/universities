@@ -1,0 +1,16 @@
+{
+  "id": "alvernia-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Alvernia University",
+  "address": "400 Saint Bernardine St\nReading\nPA\n19607-1799",
+  "city": "Reading",
+  "coord": [
+    40.310028,
+    -75.936754
+  ],
+  "web": "https://www.alvernia.edu/",
+  "references": [
+    "usunitid:210775",
+    "opeid:00323300"
+  ]
+}

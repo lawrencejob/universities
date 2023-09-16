@@ -1,0 +1,19 @@
+{
+  "id": "oblate-school-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Oblate School of Theology",
+  "address": "285 Oblate Dr\nSan Antonio\nTX\n78216-6693",
+  "city": "San Antonio",
+  "coord": [
+    29.505434,
+    -98.503113
+  ],
+  "alternativeNames": [
+    "Oblate"
+  ],
+  "web": "www.ost.edu/",
+  "references": [
+    "usunitid:227289",
+    "opeid:00359500"
+  ]
+}

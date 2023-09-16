@@ -1,0 +1,17 @@
+{
+  "id": "mgh-institute-of-health-professions",
+  "countryIsoAlpha3": "USA",
+  "name": "MGH Institute of Health Professions",
+  "address": "36 1st Avenue\nBoston\nMA\n02129-4557",
+  "city": "Boston",
+  "coord": [
+    42.375018,
+    -71.054002
+  ],
+  "web": "www.mghihp.edu/",
+  "system": "partners-health-care-201050",
+  "references": [
+    "usunitid:166869",
+    "opeid:02231600"
+  ]
+}

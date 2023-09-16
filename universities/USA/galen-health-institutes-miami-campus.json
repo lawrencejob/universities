@@ -1,0 +1,16 @@
+{
+  "id": "galen-health-institutes-miami-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Galen Health Institutes-Miami Campus",
+  "address": "1200 SW 145th Avenue\nPembroke Pines\nFL\n33027-6236",
+  "city": "Pembroke Pines",
+  "coord": [
+    25.997073,
+    -80.337924
+  ],
+  "web": "https://galencollege.edu/campuses/miami-fl",
+  "references": [
+    "usunitid:496991",
+    "opeid:03083705"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "nyack-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Nyack College",
+  "address": "2 Washington Street\nNew York\nNY\n10004",
+  "city": "New York",
+  "coord": [
+    40.705798,
+    -74.015605
+  ],
+  "web": "www.nyack.edu/consumerinfo",
+  "references": [
+    "usunitid:194161",
+    "opeid:00279000"
+  ]
+}

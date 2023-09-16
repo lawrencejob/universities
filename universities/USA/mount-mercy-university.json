@@ -1,0 +1,19 @@
+{
+  "id": "mount-mercy-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Mercy University",
+  "address": "1330 Elmhurst Dr NE\nCedar Rapids\nIA\n52402-4797",
+  "city": "Cedar Rapids",
+  "coord": [
+    42.001931,
+    -91.650991
+  ],
+  "alternativeNames": [
+    "Mount Mercy College"
+  ],
+  "web": "www.mtmercy.edu/",
+  "references": [
+    "usunitid:154013",
+    "opeid:00188000"
+  ]
+}

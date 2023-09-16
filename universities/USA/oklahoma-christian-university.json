@@ -1,0 +1,19 @@
+{
+  "id": "oklahoma-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oklahoma Christian University",
+  "address": "2501 E Memorial Rd\nEdmond\nOK\n73013",
+  "city": "Edmond",
+  "coord": [
+    35.611412,
+    -97.469526
+  ],
+  "alternativeNames": [
+    "OC, Oklahoma Christian, OCUSA, Oklahoma Christian University of Science and Arts, OCC, Oklahoma Christian College"
+  ],
+  "web": "www.oc.edu/",
+  "references": [
+    "usunitid:207324",
+    "opeid:00316500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "saint-francis-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Francis University",
+  "address": "117 Evergreen Dr\nLoretto\nPA\n15940",
+  "city": "Loretto",
+  "coord": [
+    40.506734,
+    -78.63904
+  ],
+  "web": "www.francis.edu/",
+  "references": [
+    "usunitid:215743",
+    "opeid:00336600"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "nicholls-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Nicholls State University",
+  "address": "University Station  La Hwy 1\nThibodaux\nLA\n70310",
+  "city": "Thibodaux",
+  "coord": [
+    29.794486,
+    -90.801571
+  ],
+  "web": "www.nicholls.edu/",
+  "system": "university-of-louisiana-system-122040",
+  "references": [
+    "usunitid:159966",
+    "opeid:00200500"
+  ]
+}

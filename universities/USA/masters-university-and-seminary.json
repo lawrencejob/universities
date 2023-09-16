@@ -1,0 +1,16 @@
+{
+  "id": "masters-university-and-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "The Master's University and Seminary",
+  "address": "21726 Placerita Canyon Road\nSanta Clarita\nCA\n91321-1200",
+  "city": "Santa Clarita",
+  "coord": [
+    34.381755,
+    -118.518193
+  ],
+  "web": "www.masters.edu/",
+  "references": [
+    "usunitid:117751",
+    "opeid:00122000"
+  ]
+}

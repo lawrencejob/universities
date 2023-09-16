@@ -1,0 +1,19 @@
+{
+  "id": "university-of-guam",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Guam",
+  "address": "303 University Drive, UOG Station\nMangilao\nGU\n96923",
+  "city": "Mangilao",
+  "coord": [
+    13.433047,
+    144.803978
+  ],
+  "alternativeNames": [
+    "UOG"
+  ],
+  "web": "https://www.uog.edu/",
+  "references": [
+    "usunitid:240754",
+    "opeid:00393500"
+  ]
+}

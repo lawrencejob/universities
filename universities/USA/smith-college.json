@@ -1,0 +1,16 @@
+{
+  "id": "smith-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Smith College",
+  "address": "Elm St\nNorthampton\nMA\n01063",
+  "city": "Northampton",
+  "coord": [
+    42.318111,
+    -72.638097
+  ],
+  "web": "www.smith.edu/",
+  "references": [
+    "usunitid:167835",
+    "opeid:00220900"
+  ]
+}

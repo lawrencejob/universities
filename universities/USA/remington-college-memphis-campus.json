@@ -1,0 +1,17 @@
+{
+  "id": "remington-college-memphis-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Remington College-Memphis Campus",
+  "address": "2710 Nonconnah Blvd\nMemphis\nTN\n38132",
+  "city": "Memphis",
+  "coord": [
+    35.071403,
+    -89.989881
+  ],
+  "web": "https://www.remingtoncollege.edu/locations/memphis/",
+  "system": "remington-college-inc-201170",
+  "references": [
+    "usunitid:412599",
+    "opeid:03026517"
+  ]
+}

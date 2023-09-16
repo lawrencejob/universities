@@ -1,0 +1,16 @@
+{
+  "id": "college-of-the-ozarks",
+  "countryIsoAlpha3": "USA",
+  "name": "College of the Ozarks",
+  "address": "100 Opportunity Avenue\nPoint Lookout\nMO\n65726-0017",
+  "city": "Point Lookout",
+  "coord": [
+    36.616019,
+    -93.238174
+  ],
+  "web": "www.cofo.edu/",
+  "references": [
+    "usunitid:178697",
+    "opeid:00250000"
+  ]
+}

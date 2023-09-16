@@ -1,0 +1,16 @@
+{
+  "id": "mitchell-hamline-school-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "Mitchell Hamline School of Law",
+  "address": "875 Summit Ave\nSaint Paul\nMN\n55105-3076",
+  "city": "Saint Paul",
+  "coord": [
+    44.94202,
+    -93.138224
+  ],
+  "web": "www.mitchellhamline.edu/",
+  "references": [
+    "usunitid:175281",
+    "opeid:00239100"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "arizona-college-of-nursing-tampa",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona College of Nursing-Tampa",
+  "address": "1411 N West Shore Blvd, Suite 200\nTampa\nFL\n33607",
+  "city": "Tampa",
+  "coord": [
+    27.955614,
+    -82.523369
+  ],
+  "web": "https://www.arizonacollege.edu/",
+  "references": [
+    "usunitid:495420",
+    "opeid:03115005"
+  ]
+}

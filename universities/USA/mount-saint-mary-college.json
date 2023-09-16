@@ -1,0 +1,19 @@
+{
+  "id": "mount-saint-mary-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Saint Mary College",
+  "address": "330 Powell Avenue\nNewburgh\nNY\n12550",
+  "city": "Newburgh",
+  "coord": [
+    41.513872,
+    -74.012655
+  ],
+  "alternativeNames": [
+    "The Mount/Mount Saint Mary College"
+  ],
+  "web": "www.msmc.edu/",
+  "references": [
+    "usunitid:193353",
+    "opeid:00277800"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "southern-illinois-university-system-office",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Illinois University-System Office",
+  "address": "1400 Douglas Drive\nCarbondale\nIL\n62901-6801",
+  "city": "Carbondale",
+  "coord": [
+    37.706473,
+    -89.232216
+  ],
+  "web": "siusystem.edu/",
+  "system": "southern-illinois-university-117030",
+  "references": [
+    "usunitid:149240",
+    "opeid:00823700"
+  ]
+}

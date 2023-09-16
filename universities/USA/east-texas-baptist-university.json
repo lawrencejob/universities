@@ -1,0 +1,16 @@
+{
+  "id": "east-texas-baptist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "East Texas Baptist University",
+  "address": "One Tiger Drive\nMarshall\nTX\n75670-1498",
+  "city": "Marshall",
+  "coord": [
+    32.557847,
+    -94.374488
+  ],
+  "web": "https://www.etbu.edu/",
+  "references": [
+    "usunitid:224527",
+    "opeid:00356400"
+  ]
+}

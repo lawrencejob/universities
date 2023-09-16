@@ -1,0 +1,23 @@
+{
+  "id": "university-of-arkansas-at-little-rock",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Arkansas at Little Rock",
+  "address": "2801 S University Ave\nLittle Rock\nAR\n72204",
+  "city": "Little Rock",
+  "coord": [
+    34.723254,
+    -92.339778
+  ],
+  "alternativeNames": [
+    "UA Little Rock",
+    "University of Arkansas-Little Rock",
+    "Arkansas Little Rock",
+    ""
+  ],
+  "web": "ualr.edu/www/",
+  "system": "university-of-arkansas-system-105030",
+  "references": [
+    "usunitid:106245",
+    "opeid:00110100"
+  ]
+}

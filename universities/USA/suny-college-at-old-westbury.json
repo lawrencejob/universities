@@ -1,0 +1,17 @@
+{
+  "id": "suny-college-at-old-westbury",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY College at Old Westbury",
+  "address": "223 Store Hill Rd\nOld Westbury\nNY\n11568-0210",
+  "city": "Old Westbury",
+  "coord": [
+    40.799021,
+    -73.571907
+  ],
+  "web": "www.oldwestbury.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196237",
+    "opeid:00710900"
+  ]
+}

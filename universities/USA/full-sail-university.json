@@ -1,0 +1,16 @@
+{
+  "id": "full-sail-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Full Sail University",
+  "address": "3300 University Blvd\nWinter Park\nFL\n32792-7429",
+  "city": "Winter Park",
+  "coord": [
+    28.596546,
+    -81.301286
+  ],
+  "web": "www.fullsail.edu/",
+  "references": [
+    "usunitid:134237",
+    "opeid:02362100"
+  ]
+}

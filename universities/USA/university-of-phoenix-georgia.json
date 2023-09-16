@@ -1,0 +1,15 @@
+{
+  "id": "university-of-phoenix-georgia",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Phoenix-Georgia",
+  "address": "859 Mount Vernon Highway\nAtlanta\nGA\n30328",
+  "city": "Atlanta",
+  "coord": [
+    33.928881,
+    -84.35887
+  ],
+  "references": [
+    "usunitid:484677",
+    "opeid:82098876"
+  ]
+}

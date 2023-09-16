@@ -1,0 +1,19 @@
+{
+  "id": "general-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "The General Theological Seminary",
+  "address": "440 West 21st Street\nNew York\nNY\n10011",
+  "city": "New York",
+  "coord": [
+    40.745563,
+    -74.00378
+  ],
+  "alternativeNames": [
+    "GTS"
+  ],
+  "web": "www.gts.edu/",
+  "references": [
+    "usunitid:191320",
+    "opeid:00272600"
+  ]
+}

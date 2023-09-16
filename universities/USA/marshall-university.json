@@ -1,0 +1,17 @@
+{
+  "id": "marshall-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Marshall University",
+  "address": "1 John Marshall Dr\nHuntington\nWV\n25755",
+  "city": "Huntington",
+  "coord": [
+    38.422482,
+    -82.428964
+  ],
+  "web": "https://www.marshall.edu/",
+  "system": "wvhepc-154080",
+  "references": [
+    "usunitid:237525",
+    "opeid:00381500"
+  ]
+}

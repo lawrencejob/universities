@@ -1,0 +1,17 @@
+{
+  "id": "rasmussen-university-illinois",
+  "countryIsoAlpha3": "USA",
+  "name": "Rasmussen University-Illinois",
+  "address": "6000 East State Street, 4th Floor\nRockford\nIL\n61108-2513",
+  "city": "Rockford",
+  "coord": [
+    42.267628,
+    -88.998854
+  ],
+  "web": "https://rasmussen.edu/",
+  "system": "rasmussen-college-llc-303910",
+  "references": [
+    "usunitid:448673",
+    "opeid:00869402"
+  ]
+}

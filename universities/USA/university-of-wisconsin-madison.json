@@ -1,0 +1,17 @@
+{
+  "id": "university-of-wisconsin-madison",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-Madison",
+  "address": "500 Lincoln Dr\nMadison\nWI\n53706-1380",
+  "city": "Madison",
+  "coord": [
+    43.075409,
+    -89.404098
+  ],
+  "web": "www.wisc.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:240444",
+    "opeid:00389500"
+  ]
+}

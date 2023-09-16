@@ -1,0 +1,19 @@
+{
+  "id": "mount-holyoke-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Holyoke College",
+  "address": "50 College Street\nSouth Hadley\nMA\n01075-1489",
+  "city": "South Hadley",
+  "coord": [
+    42.256838,
+    -72.575511
+  ],
+  "alternativeNames": [
+    "MHC"
+  ],
+  "web": "https://www.mtholyoke.edu/",
+  "references": [
+    "usunitid:166939",
+    "opeid:00219200"
+  ]
+}

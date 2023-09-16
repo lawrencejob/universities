@@ -1,0 +1,16 @@
+{
+  "id": "wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wesleyan University",
+  "address": "45 Wyllys Avenue\nMiddletown\nCT\n06459",
+  "city": "Middletown",
+  "coord": [
+    41.554665,
+    -72.657146
+  ],
+  "web": "www.wesleyan.edu/",
+  "references": [
+    "usunitid:130697",
+    "opeid:00142400"
+  ]
+}

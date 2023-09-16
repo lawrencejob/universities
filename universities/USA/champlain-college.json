@@ -1,0 +1,16 @@
+{
+  "id": "champlain-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Champlain College",
+  "address": "163 S Willard St\nBurlington\nVT\n05401",
+  "city": "Burlington",
+  "coord": [
+    44.473287,
+    -73.202746
+  ],
+  "web": "www.champlain.edu/",
+  "references": [
+    "usunitid:230852",
+    "opeid:00368400"
+  ]
+}

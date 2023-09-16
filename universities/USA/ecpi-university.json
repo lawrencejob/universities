@@ -1,0 +1,20 @@
+{
+  "id": "ecpi-university",
+  "countryIsoAlpha3": "USA",
+  "name": "ECPI University",
+  "address": "5555 Greenwich Rd\nVirginia Beach\nVA\n23462",
+  "city": "Virginia Beach",
+  "coord": [
+    36.842526,
+    -76.178773
+  ],
+  "alternativeNames": [
+    "ECPI"
+  ],
+  "web": "www.ecpi.edu/",
+  "system": "novateur-education-301600",
+  "references": [
+    "usunitid:248934",
+    "opeid:01019800"
+  ]
+}

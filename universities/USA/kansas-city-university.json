@@ -1,0 +1,20 @@
+{
+  "id": "kansas-city-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Kansas City University",
+  "address": "2901 St. John's Boulevard\nJoplin\nMO\n64804-1598",
+  "city": "Joplin",
+  "coord": [
+    37.057686,
+    -94.527028
+  ],
+  "alternativeNames": [
+    "KCU-Joplin"
+  ],
+  "web": "www.kansascity.edu/",
+  "system": "kcuomab-200787",
+  "references": [
+    "usunitid:490601",
+    "opeid:00247401"
+  ]
+}

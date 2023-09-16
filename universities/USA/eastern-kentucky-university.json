@@ -1,0 +1,19 @@
+{
+  "id": "eastern-kentucky-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Kentucky University",
+  "address": "521 Lancaster Ave\nRichmond\nKY\n40475-3102",
+  "city": "Richmond",
+  "coord": [
+    37.740845,
+    -84.300796
+  ],
+  "alternativeNames": [
+    "Eastern EKU"
+  ],
+  "web": "www.eku.edu/",
+  "references": [
+    "usunitid:156620",
+    "opeid:00196300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "notre-dame-of-maryland-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Notre Dame of Maryland University",
+  "address": "4701 N Charles St\nBaltimore\nMD\n21210-2476",
+  "city": "Baltimore",
+  "coord": [
+    39.350612,
+    -76.619739
+  ],
+  "alternativeNames": [
+    "NDMU"
+  ],
+  "web": "www.ndm.edu/",
+  "references": [
+    "usunitid:163578",
+    "opeid:00206500"
+  ]
+}

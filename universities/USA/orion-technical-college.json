@@ -1,0 +1,16 @@
+{
+  "id": "orion-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Orion Technical College",
+  "address": "3940 Elmore Ave\nDavenport\nIA\n52807",
+  "city": "Davenport",
+  "coord": [
+    41.56056,
+    -90.528333
+  ],
+  "web": "orion.edu/iowa",
+  "references": [
+    "usunitid:153427",
+    "opeid:01206400"
+  ]
+}

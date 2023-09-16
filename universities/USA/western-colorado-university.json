@@ -1,0 +1,19 @@
+{
+  "id": "western-colorado-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Colorado University",
+  "address": "1 Western Way\nGunnison\nCO\n81231",
+  "city": "Gunnison",
+  "coord": [
+    38.549936,
+    -106.919132
+  ],
+  "alternativeNames": [
+    "Western"
+  ],
+  "web": "www.western.edu/",
+  "references": [
+    "usunitid:128391",
+    "opeid:00137200"
+  ]
+}

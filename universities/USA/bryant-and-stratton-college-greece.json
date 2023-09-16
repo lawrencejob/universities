@@ -1,0 +1,17 @@
+{
+  "id": "bryant-and-stratton-college-greece",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryant & Stratton College-Greece",
+  "address": "854 Long Pond Road\nRochester\nNY\n14612",
+  "city": "Rochester",
+  "coord": [
+    43.240547,
+    -77.69559
+  ],
+  "web": "https://www.bryantstratton.edu/",
+  "system": "bryant-and-stratton-college-300650",
+  "references": [
+    "usunitid:189592",
+    "opeid:00267803"
+  ]
+}

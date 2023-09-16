@@ -1,0 +1,19 @@
+{
+  "id": "life-pacific-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Life Pacific University",
+  "address": "1100 W. Covina Blvd.\nSan Dimas\nCA\n91773-3298",
+  "city": "San Dimas",
+  "coord": [
+    34.098705,
+    -117.829388
+  ],
+  "alternativeNames": [
+    "LIFE Bible College"
+  ],
+  "web": "https://www.lifepacific.edu/",
+  "references": [
+    "usunitid:117104",
+    "opeid:02270600"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "broadview-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Broadview College",
+  "address": "1902 W 7800 S\nWest Jordan\nUT\n84088",
+  "city": "West Jordan",
+  "coord": [
+    40.609883,
+    -111.942296
+  ],
+  "web": "https://www.broadview.edu/",
+  "references": [
+    "usunitid:230056",
+    "opeid:01116600"
+  ]
+}

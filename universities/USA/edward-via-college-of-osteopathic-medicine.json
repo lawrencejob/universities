@@ -1,0 +1,16 @@
+{
+  "id": "edward-via-college-of-osteopathic-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Edward Via College of Osteopathic Medicine",
+  "address": "2265 Kraft Dr\nBlacksburg\nVA\n24060",
+  "city": "Blacksburg",
+  "coord": [
+    37.199659,
+    -80.406018
+  ],
+  "web": "www.vcom.edu/",
+  "references": [
+    "usunitid:442806",
+    "opeid:03709300"
+  ]
+}

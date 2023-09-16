@@ -1,0 +1,19 @@
+{
+  "id": "stone-child-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Stone Child College",
+  "address": "8294 Upper Box Elder Road\nBox Elder\nMT\n59521-9796",
+  "city": "Box Elder",
+  "coord": [
+    48.289808,
+    -109.870182
+  ],
+  "alternativeNames": [
+    "SCC"
+  ],
+  "web": "www.stonechild.edu/",
+  "references": [
+    "usunitid:366340",
+    "opeid:02610900"
+  ]
+}

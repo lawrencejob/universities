@@ -1,0 +1,20 @@
+{
+  "id": "stony-brook-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Stony Brook University",
+  "address": "310 Administration Building\nStony Brook\nNY\n11794-0701",
+  "city": "Stony Brook",
+  "coord": [
+    40.91476,
+    -73.12046
+  ],
+  "alternativeNames": [
+    "SUNY Stony Brook  State University of New York at Stony Brook"
+  ],
+  "web": "https://www.stonybrook.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196097",
+    "opeid:00283800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "interior-designers-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Interior Designers Institute",
+  "address": "1061 Camelback Street\nNewport Beach\nCA\n92660",
+  "city": "Newport Beach",
+  "coord": [
+    33.641393,
+    -117.865722
+  ],
+  "web": "https://www.idi.edu/",
+  "references": [
+    "usunitid:116226",
+    "opeid:02520300"
+  ]
+}

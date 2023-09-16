@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-gedolah-shaarei-shmuel",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedolah Shaarei Shmuel",
+  "address": "511 Ocean Avenue\nLakewood\nNJ\n08701-3623",
+  "city": "Lakewood",
+  "coord": [
+    40.091,
+    -74.197596
+  ],
+  "web": "https://yeshivagedolahshaareishmuel.com/",
+  "references": [
+    "usunitid:488350",
+    "opeid:04252000"
+  ]
+}

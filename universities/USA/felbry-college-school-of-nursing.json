@@ -1,0 +1,19 @@
+{
+  "id": "felbry-college-school-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Felbry College School of Nursing",
+  "address": "6055 Cleveland Avenue\nColumbus\nOH\n43231-2256",
+  "city": "Columbus",
+  "coord": [
+    40.09578,
+    -82.951066
+  ],
+  "alternativeNames": [
+    "FCSON"
+  ],
+  "web": "felbrycollege.edu/",
+  "references": [
+    "usunitid:487861",
+    "opeid:04235000"
+  ]
+}

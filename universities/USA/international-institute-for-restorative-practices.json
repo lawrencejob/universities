@@ -1,0 +1,19 @@
+{
+  "id": "international-institute-for-restorative-practices",
+  "countryIsoAlpha3": "USA",
+  "name": "International Institute for Restorative Practices",
+  "address": "531 Main Street\nBethlehem\nPA\n18018",
+  "city": "Bethlehem",
+  "coord": [
+    40.621324,
+    -75.382203
+  ],
+  "alternativeNames": [
+    "IIRP Graduate School"
+  ],
+  "web": "iirp.edu/",
+  "references": [
+    "usunitid:448691",
+    "opeid:04206100"
+  ]
+}

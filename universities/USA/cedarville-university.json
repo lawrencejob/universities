@@ -1,0 +1,16 @@
+{
+  "id": "cedarville-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Cedarville University",
+  "address": "251 N. Main Street\nCedarville\nOH\n45314-0601",
+  "city": "Cedarville",
+  "coord": [
+    39.749237,
+    -83.814692
+  ],
+  "web": "https://www.cedarville.edu/",
+  "references": [
+    "usunitid:201654",
+    "opeid:00302500"
+  ]
+}

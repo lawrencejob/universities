@@ -1,0 +1,17 @@
+{
+  "id": "bryant-and-stratton-college-wauwatosa",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryant & Stratton College-Wauwatosa",
+  "address": "10950 W Potter Road\nWauwatosa\nWI\n53226",
+  "city": "Wauwatosa",
+  "coord": [
+    43.043215,
+    -88.050983
+  ],
+  "web": "https://www.bryantstratton.edu/",
+  "system": "bryant-and-stratton-college-300650",
+  "references": [
+    "usunitid:451750",
+    "opeid:00267814"
+  ]
+}

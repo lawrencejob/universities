@@ -1,0 +1,16 @@
+{
+  "id": "ohr-hameir-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohr Hameir Theological Seminary",
+  "address": "141 Furnace Woods Rd\nPeekskill\nNY\n10566",
+  "city": "Peekskill",
+  "coord": [
+    41.268725,
+    -73.889793
+  ],
+  "web": "https://ohrhameir.com/",
+  "references": [
+    "usunitid:194189",
+    "opeid:01198400"
+  ]
+}

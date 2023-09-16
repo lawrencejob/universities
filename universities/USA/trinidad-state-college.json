@@ -1,0 +1,20 @@
+{
+  "id": "trinidad-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinidad State College",
+  "address": "600 Prospect Street\nTrinidad\nCO\n81082",
+  "city": "Trinidad",
+  "coord": [
+    37.172059,
+    -104.513451
+  ],
+  "alternativeNames": [
+    "TSC"
+  ],
+  "web": "www.trinidadstate.edu/",
+  "system": "cccs-108010",
+  "references": [
+    "usunitid:128258",
+    "opeid:00136800"
+  ]
+}

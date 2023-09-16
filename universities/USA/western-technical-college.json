@@ -1,0 +1,17 @@
+{
+  "id": "western-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Technical College",
+  "address": "9624 Plaza Circle\nEl Paso\nTX\n79927",
+  "city": "El Paso",
+  "coord": [
+    31.675953,
+    -106.319269
+  ],
+  "web": "www.westerntech.edu/",
+  "system": "eptsidwtc-301865",
+  "references": [
+    "usunitid:224679",
+    "opeid:02098300"
+  ]
+}

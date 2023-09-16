@@ -1,0 +1,16 @@
+{
+  "id": "bryant-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryant University",
+  "address": "1150 Douglas Pike\nSmithfield\nRI\n02917-1291",
+  "city": "Smithfield",
+  "coord": [
+    41.920092,
+    -71.539547
+  ],
+  "web": "https://www.bryant.edu/",
+  "references": [
+    "usunitid:217165",
+    "opeid:00340200"
+  ]
+}

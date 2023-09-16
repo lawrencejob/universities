@@ -1,0 +1,16 @@
+{
+  "id": "warner-pacific-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Warner Pacific University",
+  "address": "2219 SE 68th Ave\nPortland\nOR\n97215",
+  "city": "Portland",
+  "coord": [
+    45.506265,
+    -122.592498
+  ],
+  "web": "https://www.warnerpacific.edu/",
+  "references": [
+    "usunitid:210304",
+    "opeid:00322500"
+  ]
+}

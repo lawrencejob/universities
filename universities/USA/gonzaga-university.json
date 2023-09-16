@@ -1,0 +1,16 @@
+{
+  "id": "gonzaga-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Gonzaga University",
+  "address": "E 502 Boone Ave\nSpokane\nWA\n99258-0001",
+  "city": "Spokane",
+  "coord": [
+    47.666531,
+    -117.400625
+  ],
+  "web": "https://www.gonzaga.edu/",
+  "references": [
+    "usunitid:235316",
+    "opeid:00377800"
+  ]
+}

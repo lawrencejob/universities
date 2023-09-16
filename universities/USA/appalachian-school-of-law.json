@@ -1,0 +1,16 @@
+{
+  "id": "appalachian-school-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "Appalachian School of Law",
+  "address": "1169 Edgewater Drive\nGrundy\nVA\n24614",
+  "city": "Grundy",
+  "coord": [
+    37.277669,
+    -82.095648
+  ],
+  "web": "www.asl.edu/",
+  "references": [
+    "usunitid:432348",
+    "opeid:03559300"
+  ]
+}

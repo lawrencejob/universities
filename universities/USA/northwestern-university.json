@@ -1,0 +1,16 @@
+{
+  "id": "northwestern-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwestern University",
+  "address": "633 Clark St\nEvanston\nIL\n60208",
+  "city": "Evanston",
+  "coord": [
+    42.050356,
+    -87.679858
+  ],
+  "web": "www.northwestern.edu/",
+  "references": [
+    "usunitid:147767",
+    "opeid:00173900"
+  ]
+}

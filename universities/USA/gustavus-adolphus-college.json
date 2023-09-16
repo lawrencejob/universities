@@ -1,0 +1,16 @@
+{
+  "id": "gustavus-adolphus-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Gustavus Adolphus College",
+  "address": "800 West College Avenue\nSaint Peter\nMN\n56082-1498",
+  "city": "Saint Peter",
+  "coord": [
+    44.323626,
+    -93.972196
+  ],
+  "web": "gustavus.edu/",
+  "references": [
+    "usunitid:173647",
+    "opeid:00235300"
+  ]
+}

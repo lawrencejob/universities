@@ -1,0 +1,19 @@
+{
+  "id": "cbd-college",
+  "countryIsoAlpha3": "USA",
+  "name": "CBD College",
+  "address": "3699 Wilshire Blvd., Fourth Floor\nLos Angeles\nCA\n90010",
+  "city": "Los Angeles",
+  "coord": [
+    34.06231,
+    -118.306221
+  ],
+  "alternativeNames": [
+    "Community Based Education and Development"
+  ],
+  "web": "www.cbd.edu/",
+  "references": [
+    "usunitid:439367",
+    "opeid:03250300"
+  ]
+}

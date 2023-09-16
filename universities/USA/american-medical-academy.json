@@ -1,0 +1,16 @@
+{
+  "id": "american-medical-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "American Medical Academy",
+  "address": "12215 SW 112 Street\nMiami\nFL\n33186-4830",
+  "city": "Miami",
+  "coord": [
+    25.66273,
+    -80.393361
+  ],
+  "web": "www.ama.edu/",
+  "references": [
+    "usunitid:475714",
+    "opeid:04192100"
+  ]
+}

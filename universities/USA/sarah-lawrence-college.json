@@ -1,0 +1,16 @@
+{
+  "id": "sarah-lawrence-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Sarah Lawrence College",
+  "address": "One Meadway\nBronxville\nNY\n10708",
+  "city": "Bronxville",
+  "coord": [
+    40.9355,
+    -73.843727
+  ],
+  "web": "www.sarahlawrence.edu/",
+  "references": [
+    "usunitid:195304",
+    "opeid:00281300"
+  ]
+}

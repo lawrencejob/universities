@@ -1,0 +1,16 @@
+{
+  "id": "trinity-baptist-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity Baptist College",
+  "address": "800 Hammond Blvd\nJacksonville\nFL\n32221",
+  "city": "Jacksonville",
+  "coord": [
+    30.311171,
+    -81.79626
+  ],
+  "web": "www.tbc.edu/",
+  "references": [
+    "usunitid:137953",
+    "opeid:03101900"
+  ]
+}

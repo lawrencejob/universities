@@ -1,0 +1,19 @@
+{
+  "id": "pacific-union-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific Union College",
+  "address": "One Angwin Ave\nAngwin\nCA\n94508-9707",
+  "city": "Angwin",
+  "coord": [
+    38.570585,
+    -122.440308
+  ],
+  "alternativeNames": [
+    "PUC"
+  ],
+  "web": "https://www.puc.edu/",
+  "references": [
+    "usunitid:120865",
+    "opeid:00125800"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "college-of-coastal-georgia",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Coastal Georgia",
+  "address": "One College Drive\nBrunswick\nGA\n31520-3644",
+  "city": "Brunswick",
+  "coord": [
+    31.182745,
+    -81.485973
+  ],
+  "alternativeNames": [
+    "CCGA"
+  ],
+  "web": "https://www.ccga.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139250",
+    "opeid:00155800"
+  ]
+}

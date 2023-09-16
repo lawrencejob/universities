@@ -1,0 +1,16 @@
+{
+  "id": "wartburg-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wartburg College",
+  "address": "100 Wartburg Blvd.\nWaverly\nIA\n50677-0903",
+  "city": "Waverly",
+  "coord": [
+    42.7277,
+    -92.483387
+  ],
+  "web": "www.wartburg.edu/",
+  "references": [
+    "usunitid:154527",
+    "opeid:00189600"
+  ]
+}

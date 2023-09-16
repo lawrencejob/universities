@@ -1,0 +1,17 @@
+{
+  "id": "platt-college-ontario",
+  "countryIsoAlpha3": "USA",
+  "name": "Platt College-Ontario",
+  "address": "3700 Inland Empire Boulevard, Ste 400\nOntario\nCA\n91764",
+  "city": "Ontario",
+  "coord": [
+    34.068595,
+    -117.571744
+  ],
+  "web": "www.plattcollege.edu/",
+  "system": "platt-college-llc-303710",
+  "references": [
+    "usunitid:432384",
+    "opeid:03062701"
+  ]
+}

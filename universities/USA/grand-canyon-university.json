@@ -1,0 +1,19 @@
+{
+  "id": "grand-canyon-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Grand Canyon University",
+  "address": "3300 W Camelback Rd\nPhoenix\nAZ\n85017",
+  "city": "Phoenix",
+  "coord": [
+    33.513231,
+    -112.129929
+  ],
+  "alternativeNames": [
+    "GCU"
+  ],
+  "web": "www.gcu.edu/",
+  "references": [
+    "usunitid:104717",
+    "opeid:00107400"
+  ]
+}

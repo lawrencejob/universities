@@ -1,0 +1,16 @@
+{
+  "id": "holy-cross-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Holy Cross College",
+  "address": "54515 State Road 933 North\nNotre Dame\nIN\n46556-0308",
+  "city": "Notre Dame",
+  "coord": [
+    41.698996,
+    -86.253822
+  ],
+  "web": "www.hcc-nd.edu/",
+  "references": [
+    "usunitid:150774",
+    "opeid:00726300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "institute-for-clinical-social-work",
+  "countryIsoAlpha3": "USA",
+  "name": "Institute for Clinical Social Work",
+  "address": "1345 W Argyle Street\nChicago\nIL\n60640-1229",
+  "city": "Chicago",
+  "coord": [
+    41.972414,
+    -87.662806
+  ],
+  "web": "www.icsw.edu/",
+  "references": [
+    "usunitid:145886",
+    "opeid:02573700"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "martin-luther-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Martin Luther College",
+  "address": "1995 Luther Ct\nNew Ulm\nMN\n56073-3965",
+  "city": "New Ulm",
+  "coord": [
+    44.30526,
+    -94.472326
+  ],
+  "alternativeNames": [
+    "MLC"
+  ],
+  "web": "www.mlc-wels.edu/",
+  "references": [
+    "usunitid:173452",
+    "opeid:00236100"
+  ]
+}

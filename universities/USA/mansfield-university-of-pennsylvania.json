@@ -1,0 +1,20 @@
+{
+  "id": "mansfield-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "Mansfield University of Pennsylvania",
+  "address": "5 Swan Street\nMansfield\nPA\n16933",
+  "city": "Mansfield",
+  "coord": [
+    41.806949,
+    -77.07423
+  ],
+  "alternativeNames": [
+    "Mansfield University"
+  ],
+  "web": "www.mansfield.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:213783",
+    "opeid:00332400"
+  ]
+}

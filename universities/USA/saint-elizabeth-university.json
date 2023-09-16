@@ -1,0 +1,19 @@
+{
+  "id": "saint-elizabeth-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Elizabeth University",
+  "address": "2 Convent Road\nMorristown\nNJ\n07960",
+  "city": "Morristown",
+  "coord": [
+    40.78182,
+    -74.438221
+  ],
+  "alternativeNames": [
+    "SEU"
+  ],
+  "web": "www.steu.edu/",
+  "references": [
+    "usunitid:186618",
+    "opeid:00260000"
+  ]
+}

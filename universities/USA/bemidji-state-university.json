@@ -1,0 +1,17 @@
+{
+  "id": "bemidji-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bemidji State University",
+  "address": "1500 Birchmont Dr\nBemidji\nMN\n56601",
+  "city": "Bemidji",
+  "coord": [
+    47.482341,
+    -94.874119
+  ],
+  "web": "https://www.bemidjistate.edu/",
+  "system": "mscau-127010",
+  "references": [
+    "usunitid:173124",
+    "opeid:00233600"
+  ]
+}

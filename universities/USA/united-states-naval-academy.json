@@ -1,0 +1,19 @@
+{
+  "id": "united-states-naval-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "United States Naval Academy",
+  "address": "121 Blake Road\nAnnapolis\nMD\n21402-1300",
+  "city": "Annapolis",
+  "coord": [
+    38.980507,
+    -76.481692
+  ],
+  "alternativeNames": [
+    "USNA, Navy, Annapolis"
+  ],
+  "web": "www.usna.edu/",
+  "references": [
+    "usunitid:164155",
+    "opeid:00210100"
+  ]
+}

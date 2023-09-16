@@ -1,0 +1,16 @@
+{
+  "id": "presbyterian-theological-seminary-in-america",
+  "countryIsoAlpha3": "USA",
+  "name": "Presbyterian Theological Seminary in America",
+  "address": "15605 Carmenita Road\nSanta Fe Springs\nCA\n90670-5611",
+  "city": "Santa Fe Springs",
+  "coord": [
+    33.88856,
+    -118.047065
+  ],
+  "web": "ptsa.edu/en",
+  "references": [
+    "usunitid:490045",
+    "opeid:04122800"
+  ]
+}

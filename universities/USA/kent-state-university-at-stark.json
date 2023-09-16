@@ -1,0 +1,17 @@
+{
+  "id": "kent-state-university-at-stark",
+  "countryIsoAlpha3": "USA",
+  "name": "Kent State University at Stark",
+  "address": "6000 Frank Ave NW\nNorth Canton\nOH\n44720-7599",
+  "city": "North Canton",
+  "coord": [
+    40.868568,
+    -81.43731
+  ],
+  "web": "www.kent.edu/stark",
+  "system": "university-system-of-ohio-139090",
+  "references": [
+    "usunitid:203465",
+    "opeid:00305102"
+  ]
+}

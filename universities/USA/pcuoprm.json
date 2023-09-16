@@ -1,0 +1,20 @@
+{
+  "id": "pcuoprm",
+  "countryIsoAlpha3": "USA",
+  "name": "Pontifical Catholic University of Puerto Rico-Mayaguez",
+  "address": "482 Sur Calle Ramon Emerito Betances\nMayaguez\nPR\n00680-1713",
+  "city": "Mayaguez",
+  "coord": [
+    18.182375,
+    -67.145695
+  ],
+  "alternativeNames": [
+    "PUCPR-Mayaguez"
+  ],
+  "web": "https://mayaguez.pucpr.edu/",
+  "system": "pcuopri-201100",
+  "references": [
+    "usunitid:243586",
+    "opeid:00393603"
+  ]
+}

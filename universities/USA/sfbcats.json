@@ -1,0 +1,19 @@
+{
+  "id": "sfbcats",
+  "countryIsoAlpha3": "USA",
+  "name": "South Florida Bible College and Theological Seminary",
+  "address": "2200 SW 10th Street\nDeerfield Beach\nFL\n33442",
+  "city": "Deerfield Beach",
+  "coord": [
+    26.30294,
+    -80.134508
+  ],
+  "alternativeNames": [
+    "SFBC"
+  ],
+  "web": "www.sfbc.edu/",
+  "references": [
+    "usunitid:366003",
+    "opeid:03264300"
+  ]
+}

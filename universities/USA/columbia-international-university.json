@@ -1,0 +1,20 @@
+{
+  "id": "columbia-international-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbia International University",
+  "address": "7435 Monticello Rd\nColumbia\nSC\n29203-1513",
+  "city": "Columbia",
+  "coord": [
+    34.07551,
+    -81.07443
+  ],
+  "alternativeNames": [
+    "CIU"
+  ],
+  "web": "www.ciu.edu/",
+  "system": "ciu-200430",
+  "references": [
+    "usunitid:217925",
+    "opeid:00342900"
+  ]
+}

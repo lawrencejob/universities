@@ -1,0 +1,16 @@
+{
+  "id": "creighton-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Creighton University",
+  "address": "2500 California Plaza\nOmaha\nNE\n68178",
+  "city": "Omaha",
+  "coord": [
+    41.265361,
+    -95.947811
+  ],
+  "web": "https://www.creighton.edu/",
+  "references": [
+    "usunitid:181002",
+    "opeid:00254200"
+  ]
+}

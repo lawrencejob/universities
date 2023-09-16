@@ -1,0 +1,19 @@
+{
+  "id": "metropolitan-college-of-new-york",
+  "countryIsoAlpha3": "USA",
+  "name": "Metropolitan College of New York",
+  "address": "60 West Street\nNew York\nNY\n10006-1742",
+  "city": "New York",
+  "coord": [
+    40.708706,
+    -74.014702
+  ],
+  "alternativeNames": [
+    "MCNY"
+  ],
+  "web": "https://www.mcny.edu/",
+  "references": [
+    "usunitid:190114",
+    "opeid:00976900"
+  ]
+}

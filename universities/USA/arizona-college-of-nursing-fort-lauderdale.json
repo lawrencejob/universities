@@ -1,0 +1,16 @@
+{
+  "id": "arizona-college-of-nursing-fort-lauderdale",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona College of Nursing-Fort Lauderdale",
+  "address": "600 Corporate Drive Suite 200\nFort Lauderdale\nFL\n33334-3637",
+  "city": "Fort Lauderdale",
+  "coord": [
+    26.205783,
+    -80.138479
+  ],
+  "web": "https://www.arizonacollege.edu/",
+  "references": [
+    "usunitid:495439",
+    "opeid:03115006"
+  ]
+}

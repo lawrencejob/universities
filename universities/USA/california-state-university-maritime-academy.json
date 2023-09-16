@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-maritime-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University Maritime Academy",
+  "address": "200 Maritime Academy Dr\nVallejo\nCA\n94590-8181",
+  "city": "Vallejo",
+  "coord": [
+    38.069061,
+    -122.231551
+  ],
+  "alternativeNames": [
+    "California State University Maritime Academy"
+  ],
+  "web": "https://www.csum.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:111188",
+    "opeid:00113400"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hesston-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hesston College",
+  "address": "301 South Main\nHesston\nKS\n67062-2093",
+  "city": "Hesston",
+  "coord": [
+    38.134558,
+    -97.433883
+  ],
+  "alternativeNames": [
+    "Hesston"
+  ],
+  "web": "www.hesston.edu/",
+  "references": [
+    "usunitid:155177",
+    "opeid:00192000"
+  ]
+}

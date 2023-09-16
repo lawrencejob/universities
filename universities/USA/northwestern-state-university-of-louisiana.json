@@ -1,0 +1,24 @@
+{
+  "id": "northwestern-state-university-of-louisiana",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwestern State University of Louisiana",
+  "address": "175 Sam Sibley Drive\nNatchitoches\nLA\n71497-0002",
+  "city": "Natchitoches",
+  "coord": [
+    31.750666,
+    -93.097797
+  ],
+  "alternativeNames": [
+    "NSU",
+    "NSULA",
+    "Northwestern State University",
+    "Northwestern",
+    "NwSU"
+  ],
+  "web": "www.nsula.edu/",
+  "system": "university-of-louisiana-system-122040",
+  "references": [
+    "usunitid:160038",
+    "opeid:00202100"
+  ]
+}

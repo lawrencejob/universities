@@ -1,0 +1,19 @@
+{
+  "id": "alhambra-medical-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Alhambra Medical University",
+  "address": "2215 W. Mission Road\nAlhambra\nCA\n91803",
+  "city": "Alhambra",
+  "coord": [
+    34.080181,
+    -118.148684
+  ],
+  "alternativeNames": [
+    "Fen Wu University of Alternative Medicine"
+  ],
+  "web": "www.amu.edu/",
+  "references": [
+    "usunitid:487995",
+    "opeid:04243100"
+  ]
+}

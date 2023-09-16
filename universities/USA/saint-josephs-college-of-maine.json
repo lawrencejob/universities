@@ -1,0 +1,19 @@
+{
+  "id": "saint-josephs-college-of-maine",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Joseph's College of Maine",
+  "address": "278 Whites Bridge Rd\nStandish\nME\n04084-5236",
+  "city": "Standish",
+  "coord": [
+    43.826314,
+    -70.483373
+  ],
+  "alternativeNames": [
+    "Saint Joseph's College"
+  ],
+  "web": "www.sjcme.edu/",
+  "references": [
+    "usunitid:161518",
+    "opeid:00205100"
+  ]
+}

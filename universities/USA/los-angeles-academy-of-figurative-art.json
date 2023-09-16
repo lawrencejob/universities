@@ -1,0 +1,16 @@
+{
+  "id": "los-angeles-academy-of-figurative-art",
+  "countryIsoAlpha3": "USA",
+  "name": "Los Angeles Academy of Figurative Art",
+  "address": "16926 Saticoy Street\nVan Nuys\nCA\n91406-2127",
+  "city": "Van Nuys",
+  "coord": [
+    34.208209,
+    -118.5021
+  ],
+  "web": "laafa.edu/",
+  "references": [
+    "usunitid:490124",
+    "opeid:04248300"
+  ]
+}

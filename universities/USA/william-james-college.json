@@ -1,0 +1,19 @@
+{
+  "id": "william-james-college",
+  "countryIsoAlpha3": "USA",
+  "name": "William James College",
+  "address": "One Wells Avenue\nNewton\nMA\n02459",
+  "city": "Newton",
+  "coord": [
+    42.294995,
+    -71.203256
+  ],
+  "alternativeNames": [
+    "William James College"
+  ],
+  "web": "www.williamjames.edu/",
+  "references": [
+    "usunitid:166717",
+    "opeid:02163600"
+  ]
+}

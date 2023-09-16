@@ -1,0 +1,19 @@
+{
+  "id": "university-of-saint-francis-fort-wayne",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Saint Francis-Fort Wayne",
+  "address": "2701 Spring St\nFort Wayne\nIN\n46808-3994",
+  "city": "Fort Wayne",
+  "coord": [
+    41.087205,
+    -85.177246
+  ],
+  "alternativeNames": [
+    "University of Saint Francis of Fort Wayne, Indiana  University of Saint Francis  Saint Francis College  University of St. Francis-Fort Wayne   University of St Francis-Fort Wayne  USF"
+  ],
+  "web": "https://www.sf.edu/",
+  "references": [
+    "usunitid:152336",
+    "opeid:00183200"
+  ]
+}

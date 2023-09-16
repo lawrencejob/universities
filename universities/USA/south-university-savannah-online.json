@@ -1,0 +1,17 @@
+{
+  "id": "south-university-savannah-online",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-Savannah Online",
+  "address": "709 Mall Blvd\nSavannah\nGA\n31406",
+  "city": "Savannah",
+  "coord": [
+    31.999481,
+    -81.105531
+  ],
+  "web": "www.southuniversity.edu/online#location=Online Programs",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:475121",
+    "opeid:01303900"
+  ]
+}

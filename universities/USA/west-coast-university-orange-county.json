@@ -1,0 +1,17 @@
+{
+  "id": "west-coast-university-orange-county",
+  "countryIsoAlpha3": "USA",
+  "name": "West Coast University-Orange County",
+  "address": "1477 S Manchester Ave\nAnaheim\nCA\n92802",
+  "city": "Anaheim",
+  "coord": [
+    33.81104,
+    -117.911811
+  ],
+  "web": "westcoastuniversity.edu/",
+  "system": "west-coast-university-inc-304950",
+  "references": [
+    "usunitid:458210",
+    "opeid:03698301"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-indiana",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Indiana",
+  "address": "9100 Keystone Crossing, Suite 300\nIndianapolis\nIN\n46240",
+  "city": "Indianapolis",
+  "coord": [
+    39.91916,
+    -86.111061
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Indianapolis"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:475741",
+    "opeid:00638510"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hobart-william-smith-colleges",
+  "countryIsoAlpha3": "USA",
+  "name": "Hobart William Smith Colleges",
+  "address": "337 Pulteney Street\nGeneva\nNY\n14456",
+  "city": "Geneva",
+  "coord": [
+    42.858131,
+    -76.985516
+  ],
+  "web": "www.hws.edu/",
+  "references": [
+    "usunitid:191630",
+    "opeid:00273100"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rocky-mountain-university-of-health-professions",
+  "countryIsoAlpha3": "USA",
+  "name": "Rocky Mountain University of Health Professions",
+  "address": "122 East 1700 South\nProvo\nUT\n84606",
+  "city": "Provo",
+  "coord": [
+    40.211724,
+    -111.656188
+  ],
+  "alternativeNames": [
+    "RMUoHP"
+  ],
+  "web": "https://rm.edu/",
+  "references": [
+    "usunitid:475495",
+    "opeid:04193200"
+  ]
+}

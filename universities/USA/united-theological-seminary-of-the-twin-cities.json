@@ -1,0 +1,19 @@
+{
+  "id": "united-theological-seminary-of-the-twin-cities",
+  "countryIsoAlpha3": "USA",
+  "name": "United Theological Seminary of the Twin Cities",
+  "address": "767 Eustis St. Suite 140\nSt. Paul\nMN\n55114",
+  "city": "St. Paul",
+  "coord": [
+    44.962913,
+    -93.203624
+  ],
+  "alternativeNames": [
+    "United Theological Seminary of the Twin Cities"
+  ],
+  "web": "www.unitedseminary.edu/",
+  "references": [
+    "usunitid:175139",
+    "opeid:00238600"
+  ]
+}

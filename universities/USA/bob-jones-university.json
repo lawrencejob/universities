@@ -1,0 +1,16 @@
+{
+  "id": "bob-jones-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bob Jones University",
+  "address": "1700 Wade Hampton Boulavard\nGreenville\nSC\n29614-0001",
+  "city": "Greenville",
+  "coord": [
+    34.874016,
+    -82.365838
+  ],
+  "web": "www.bju.edu/",
+  "references": [
+    "usunitid:217749",
+    "opeid:00342100"
+  ]
+}

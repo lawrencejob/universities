@@ -1,0 +1,19 @@
+{
+  "id": "salish-kootenai-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Salish Kootenai College",
+  "address": "58138 US  Highway 93\nPablo\nMT\n59855",
+  "city": "Pablo",
+  "coord": [
+    47.598592,
+    -114.111635
+  ],
+  "alternativeNames": [
+    "SKC"
+  ],
+  "web": "www.skc.edu/",
+  "references": [
+    "usunitid:180647",
+    "opeid:02143400"
+  ]
+}

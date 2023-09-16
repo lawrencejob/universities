@@ -1,0 +1,16 @@
+{
+  "id": "keuka-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Keuka College",
+  "address": "141 Central Avenue\nKeuka Park\nNY\n14478",
+  "city": "Keuka Park",
+  "coord": [
+    42.615253,
+    -77.090562
+  ],
+  "web": "https://www.keuka.edu/",
+  "references": [
+    "usunitid:192192",
+    "opeid:00274400"
+  ]
+}

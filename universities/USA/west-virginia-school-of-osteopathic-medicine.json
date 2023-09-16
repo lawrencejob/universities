@@ -1,0 +1,20 @@
+{
+  "id": "west-virginia-school-of-osteopathic-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "West Virginia School of Osteopathic Medicine",
+  "address": "400 Lee Street North\nLewisburg\nWV\n24901",
+  "city": "Lewisburg",
+  "coord": [
+    37.804273,
+    -80.43782
+  ],
+  "alternativeNames": [
+    "WVSOM"
+  ],
+  "web": "www.wvsom.edu/",
+  "system": "wvhepc-154080",
+  "references": [
+    "usunitid:237880",
+    "opeid:01124500"
+  ]
+}

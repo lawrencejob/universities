@@ -1,0 +1,19 @@
+{
+  "id": "asa-college",
+  "countryIsoAlpha3": "USA",
+  "name": "ASA College",
+  "address": "151 Lawrence Street\nBrooklyn\nNY\n11201-9805",
+  "city": "Brooklyn",
+  "coord": [
+    40.691464,
+    -73.986076
+  ],
+  "alternativeNames": [
+    "ASA - The College for Excellence"
+  ],
+  "web": "https://www.asa.edu/",
+  "references": [
+    "usunitid:404994",
+    "opeid:03095500"
+  ]
+}

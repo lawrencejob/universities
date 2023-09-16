@@ -1,0 +1,16 @@
+{
+  "id": "macalester-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Macalester College",
+  "address": "1600 Grand Ave\nSaint Paul\nMN\n55105-1899",
+  "city": "Saint Paul",
+  "coord": [
+    44.938565,
+    -93.168053
+  ],
+  "web": "www.macalester.edu/",
+  "references": [
+    "usunitid:173902",
+    "opeid:00235800"
+  ]
+}

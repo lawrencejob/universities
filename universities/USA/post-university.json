@@ -1,0 +1,16 @@
+{
+  "id": "post-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Post University",
+  "address": "800 Country Club Rd\nWaterbury\nCT\n06723",
+  "city": "Waterbury",
+  "coord": [
+    41.535549,
+    -73.081497
+  ],
+  "web": "www.post.edu/",
+  "references": [
+    "usunitid:130183",
+    "opeid:00140100"
+  ]
+}

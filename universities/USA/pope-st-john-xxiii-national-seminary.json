@@ -1,0 +1,16 @@
+{
+  "id": "pope-st-john-xxiii-national-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Pope St John XXIII National Seminary",
+  "address": "558 South Ave\nWeston\nMA\n02493-2699",
+  "city": "Weston",
+  "coord": [
+    42.339408,
+    -71.311059
+  ],
+  "web": "www.psjs.edu/",
+  "references": [
+    "usunitid:167464",
+    "opeid:00220200"
+  ]
+}

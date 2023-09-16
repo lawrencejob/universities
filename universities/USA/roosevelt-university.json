@@ -1,0 +1,16 @@
+{
+  "id": "roosevelt-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Roosevelt University",
+  "address": "430 S Michigan Ave\nChicago\nIL\n60605-1394",
+  "city": "Chicago",
+  "coord": [
+    41.876055,
+    -87.624952
+  ],
+  "web": "www.roosevelt.edu/",
+  "references": [
+    "usunitid:148487",
+    "opeid:00174900"
+  ]
+}

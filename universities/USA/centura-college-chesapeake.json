@@ -1,0 +1,17 @@
+{
+  "id": "centura-college-chesapeake",
+  "countryIsoAlpha3": "USA",
+  "name": "Centura College-Chesapeake",
+  "address": "932 B Ventures Way\nChesapeake\nVA\n23320",
+  "city": "Chesapeake",
+  "coord": [
+    36.765954,
+    -76.227712
+  ],
+  "web": "https://www.centuracollege.edu/campuses/chesapeake/",
+  "system": "employment-services-inc-301910",
+  "references": [
+    "usunitid:420024",
+    "opeid:02334403"
+  ]
+}

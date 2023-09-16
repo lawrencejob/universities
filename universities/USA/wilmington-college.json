@@ -1,0 +1,16 @@
+{
+  "id": "wilmington-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wilmington College",
+  "address": "1870 Quaker Way\nWilmington\nOH\n45177",
+  "city": "Wilmington",
+  "coord": [
+    39.444744,
+    -83.818342
+  ],
+  "web": "https://www.wilmington.edu/",
+  "references": [
+    "usunitid:206507",
+    "opeid:00314200"
+  ]
+}

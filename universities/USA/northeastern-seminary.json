@@ -1,0 +1,16 @@
+{
+  "id": "northeastern-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Northeastern Seminary",
+  "address": "2265 Westside Dr\nRochester\nNY\n14624",
+  "city": "Rochester",
+  "coord": [
+    43.122873,
+    -77.8007
+  ],
+  "web": "www.nes.edu/",
+  "references": [
+    "usunitid:439817",
+    "opeid:03419400"
+  ]
+}

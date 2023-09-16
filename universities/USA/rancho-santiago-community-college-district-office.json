@@ -1,0 +1,20 @@
+{
+  "id": "rancho-santiago-community-college-district-office",
+  "countryIsoAlpha3": "USA",
+  "name": "Rancho Santiago Community College District Office",
+  "address": "2323 N Broadway\nSanta Ana\nCA\n92706-1640",
+  "city": "Santa Ana",
+  "coord": [
+    33.767331,
+    -117.868261
+  ],
+  "alternativeNames": [
+    "RSCCD"
+  ],
+  "web": "www.rsccd.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:438665",
+    "opeid:00699100"
+  ]
+}

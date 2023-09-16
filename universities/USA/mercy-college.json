@@ -1,0 +1,19 @@
+{
+  "id": "mercy-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Mercy College",
+  "address": "555 Broadway\nDobbs Ferry\nNY\n10522",
+  "city": "Dobbs Ferry",
+  "coord": [
+    41.021626,
+    -73.874447
+  ],
+  "alternativeNames": [
+    "Mercy"
+  ],
+  "web": "https://www.mercy.edu/",
+  "references": [
+    "usunitid:193016",
+    "opeid:00277200"
+  ]
+}

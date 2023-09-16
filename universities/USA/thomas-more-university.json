@@ -1,0 +1,19 @@
+{
+  "id": "thomas-more-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Thomas More University",
+  "address": "333 Thomas More Parkway\nCrestview Hills\nKY\n41017-3495",
+  "city": "Crestview Hills",
+  "coord": [
+    39.022963,
+    -84.568923
+  ],
+  "alternativeNames": [
+    "Thomas More"
+  ],
+  "web": "www.thomasmore.edu/",
+  "references": [
+    "usunitid:157809",
+    "opeid:00200100"
+  ]
+}

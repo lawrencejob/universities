@@ -1,0 +1,16 @@
+{
+  "id": "east-west-university",
+  "countryIsoAlpha3": "USA",
+  "name": "East-West University",
+  "address": "816 S Michigan Ave\nChicago\nIL\n60605",
+  "city": "Chicago",
+  "coord": [
+    41.871309,
+    -87.624793
+  ],
+  "web": "www.eastwest.edu/",
+  "references": [
+    "usunitid:144883",
+    "opeid:02168600"
+  ]
+}

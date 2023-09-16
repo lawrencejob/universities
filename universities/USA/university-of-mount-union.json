@@ -1,0 +1,16 @@
+{
+  "id": "university-of-mount-union",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Mount Union",
+  "address": "1972 Clark Ave.\nAlliance\nOH\n44601-3929",
+  "city": "Alliance",
+  "coord": [
+    40.905256,
+    -81.111029
+  ],
+  "web": "www.mountunion.edu/",
+  "references": [
+    "usunitid:204185",
+    "opeid:00308300"
+  ]
+}

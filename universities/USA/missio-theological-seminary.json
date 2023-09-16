@@ -1,0 +1,19 @@
+{
+  "id": "missio-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Missio Theological Seminary",
+  "address": "421 N. 7th Street, Suite 700\nPhiladelphia\nPA\n19123",
+  "city": "Philadelphia",
+  "coord": [
+    39.959026,
+    -75.150056
+  ],
+  "alternativeNames": [
+    "Missio Seminary"
+  ],
+  "web": "www.missio.edu/",
+  "references": [
+    "usunitid:211130",
+    "opeid:02323000"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "vermont-state-colleges-office-of-the-chancellor",
+  "countryIsoAlpha3": "USA",
+  "name": "Vermont State Colleges-Office of the Chancellor",
+  "address": "575 Stone Cutters Way, Suite 1\nMontpelier\nVT\n05602",
+  "city": "Montpelier",
+  "coord": [
+    44.25425,
+    -72.572581
+  ],
+  "alternativeNames": [
+    "VSC"
+  ],
+  "web": "www.vsc.edu/",
+  "system": "vermont-state-colleges-150010",
+  "references": [
+    "usunitid:231156",
+    "opeid:02916200"
+  ]
+}

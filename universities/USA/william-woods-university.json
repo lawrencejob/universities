@@ -1,0 +1,19 @@
+{
+  "id": "william-woods-university",
+  "countryIsoAlpha3": "USA",
+  "name": "William Woods University",
+  "address": "One University Avenue\nFulton\nMO\n65251-2388",
+  "city": "Fulton",
+  "coord": [
+    38.860287,
+    -91.950416
+  ],
+  "alternativeNames": [
+    "WWU/William Woods/The Woods"
+  ],
+  "web": "https://www.williamwoods.edu/",
+  "references": [
+    "usunitid:179964",
+    "opeid:00252500"
+  ]
+}

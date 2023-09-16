@@ -1,0 +1,17 @@
+{
+  "id": "lander-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lander University",
+  "address": "320 Stanley Avenue\nGreenwood\nSC\n29649-2099",
+  "city": "Greenwood",
+  "coord": [
+    34.199892,
+    -82.164736
+  ],
+  "web": "https://www.lander.edu/",
+  "system": "sccohe-145010",
+  "references": [
+    "usunitid:218229",
+    "opeid:00343500"
+  ]
+}

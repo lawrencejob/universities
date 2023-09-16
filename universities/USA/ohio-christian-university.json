@@ -1,0 +1,19 @@
+{
+  "id": "ohio-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio Christian University",
+  "address": "1476 Lancaster Pike\nCircleville\nOH\n43113-9487",
+  "city": "Circleville",
+  "coord": [
+    39.613155,
+    -82.904885
+  ],
+  "alternativeNames": [
+    "OCU"
+  ],
+  "web": "www.ohiochristian.edu/",
+  "references": [
+    "usunitid:201964",
+    "opeid:00303000"
+  ]
+}

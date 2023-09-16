@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-gedolah-tiferes-boruch",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedolah Tiferes Boruch",
+  "address": "21 Rockview Avenue\nNorth Plainfield\nNJ\n07060-0000",
+  "city": "North Plainfield",
+  "coord": [
+    40.619593,
+    -74.4346
+  ],
+  "web": "https://yeshivagedolahtiferesboruch.com/",
+  "references": [
+    "usunitid:491613",
+    "opeid:04264400"
+  ]
+}

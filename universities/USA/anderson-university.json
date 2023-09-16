@@ -1,0 +1,19 @@
+{
+  "id": "anderson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Anderson University",
+  "address": "316 Boulevard\nAnderson\nSC\n29621-4035",
+  "city": "Anderson",
+  "coord": [
+    34.5152,
+    -82.640358
+  ],
+  "alternativeNames": [
+    "AU"
+  ],
+  "web": "www.andersonuniversity.edu/",
+  "references": [
+    "usunitid:217633",
+    "opeid:00341800"
+  ]
+}

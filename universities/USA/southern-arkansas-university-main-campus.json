@@ -1,0 +1,16 @@
+{
+  "id": "southern-arkansas-university-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Arkansas University Main Campus",
+  "address": "100 E. University\nMagnolia\nAR\n71753",
+  "city": "Magnolia",
+  "coord": [
+    33.291618,
+    -93.235922
+  ],
+  "web": "https://www.saumag.edu/",
+  "references": [
+    "usunitid:107983",
+    "opeid:00110700"
+  ]
+}

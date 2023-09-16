@@ -1,0 +1,23 @@
+{
+  "id": "lock-haven-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lock Haven University",
+  "address": "401 North Fairview Street\nLock Haven\nPA\n17745-2390",
+  "city": "Lock Haven",
+  "coord": [
+    41.141517,
+    -77.460108
+  ],
+  "alternativeNames": [
+    "LHU",
+    "LHUP",
+    "Lock Haven",
+    "Lock Haven University of Pennsylvania"
+  ],
+  "web": "www.lockhaven.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:213613",
+    "opeid:00332300"
+  ]
+}

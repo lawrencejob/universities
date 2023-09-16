@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-georgia",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Georgia",
+  "address": "1 West Court Square, Ste. 600\nDecatur\nGA\n30030",
+  "city": "Decatur",
+  "coord": [
+    33.775112,
+    -84.297316
+  ],
+  "alternativeNames": [
+    "DeVry University-Alpharetta  DeVry University-Atlanta Cobb/Galleria  DeVry University-Decatur  DeVry University-Gwinnett  DeVry University-Henry County"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482468",
+    "opeid:01072714"
+  ]
+}

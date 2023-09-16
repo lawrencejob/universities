@@ -1,0 +1,16 @@
+{
+  "id": "st-marys-university",
+  "countryIsoAlpha3": "USA",
+  "name": "St. Mary's University",
+  "address": "One Camino Santa Maria\nSan Antonio\nTX\n78228",
+  "city": "San Antonio",
+  "coord": [
+    29.453244,
+    -98.562778
+  ],
+  "web": "www.stmarytx.edu/",
+  "references": [
+    "usunitid:228149",
+    "opeid:00362300"
+  ]
+}

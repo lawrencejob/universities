@@ -1,0 +1,20 @@
+{
+  "id": "university-of-maine-at-fort-kent",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Maine at Fort Kent",
+  "address": "23 University Drive\nFort Kent\nME\n04743-1292",
+  "city": "Fort Kent",
+  "coord": [
+    47.250389,
+    -68.589319
+  ],
+  "alternativeNames": [
+    "UMFK"
+  ],
+  "web": "www.umfk.maine.edu/",
+  "system": "university-of-maine-system-123020",
+  "references": [
+    "usunitid:161235",
+    "opeid:00204100"
+  ]
+}

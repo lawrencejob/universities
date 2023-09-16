@@ -1,0 +1,16 @@
+{
+  "id": "episcopal-theological-seminary-of-the-southwest",
+  "countryIsoAlpha3": "USA",
+  "name": "Episcopal Theological Seminary of the Southwest",
+  "address": "501 E. 32nd St.\nAustin\nTX\n78705",
+  "city": "Austin",
+  "coord": [
+    30.293092,
+    -97.732652
+  ],
+  "web": "ssw.edu/",
+  "references": [
+    "usunitid:224712",
+    "opeid:00356600"
+  ]
+}

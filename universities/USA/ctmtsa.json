@@ -1,0 +1,19 @@
+{
+  "id": "ctmtsa",
+  "countryIsoAlpha3": "USA",
+  "name": "Congregation Talmidei Mesivta Tiferes Shmiel Aleksander",
+  "address": "1535 63rd Street\nBrooklyn\nNY\n11219-5440",
+  "city": "Brooklyn",
+  "coord": [
+    40.624233,
+    -73.994778
+  ],
+  "alternativeNames": [
+    "Yeshiva Aleksander"
+  ],
+  "web": "yeshivaaleksander.org/",
+  "references": [
+    "usunitid:493600",
+    "opeid:04276900"
+  ]
+}

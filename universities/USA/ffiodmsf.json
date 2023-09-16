@@ -1,0 +1,20 @@
+{
+  "id": "ffiodmsf",
+  "countryIsoAlpha3": "USA",
+  "name": "FIDM-Fashion Institute of Design & Merchandising-San Francisco",
+  "address": "55 Stockton St\nSan Francisco\nCA\n94108-5805",
+  "city": "San Francisco",
+  "coord": [
+    37.786353,
+    -122.406651
+  ],
+  "alternativeNames": [
+    "FIDM-SF"
+  ],
+  "web": "www.fidm.edu/",
+  "system": "tfiodam-304520",
+  "references": [
+    "usunitid:114390",
+    "opeid:01111202"
+  ]
+}

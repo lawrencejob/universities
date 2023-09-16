@@ -1,0 +1,16 @@
+{
+  "id": "university-of-oklahoma-health-sciences-center",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Oklahoma-Health Sciences Center",
+  "address": "1105 Stonewall Avenue\nOklahoma City\nOK\n73117-1221",
+  "city": "Oklahoma City",
+  "coord": [
+    35.47928,
+    -97.496289
+  ],
+  "web": "ouhsc.edu/",
+  "references": [
+    "usunitid:207342",
+    "opeid:00318401"
+  ]
+}

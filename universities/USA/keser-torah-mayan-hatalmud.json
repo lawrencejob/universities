@@ -1,0 +1,16 @@
+{
+  "id": "keser-torah-mayan-hatalmud",
+  "countryIsoAlpha3": "USA",
+  "name": "Keser Torah-Mayan Hatalmud",
+  "address": "218 Joe Parker Road\nLakewood\nNJ\n08701-2758",
+  "city": "Lakewood",
+  "coord": [
+    40.098369,
+    -74.17029
+  ],
+  "web": "www.mayanhatalmud.org/",
+  "references": [
+    "usunitid:461847",
+    "opeid:04180300"
+  ]
+}

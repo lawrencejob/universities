@@ -1,0 +1,16 @@
+{
+  "id": "beacon-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Beacon College",
+  "address": "105 E Main St\nLeesburg\nFL\n34748",
+  "city": "Leesburg",
+  "coord": [
+    28.811281,
+    -81.87415
+  ],
+  "web": "https://www.beaconcollege.edu/",
+  "references": [
+    "usunitid:384254",
+    "opeid:03373300"
+  ]
+}

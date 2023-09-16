@@ -1,0 +1,19 @@
+{
+  "id": "american-international-college",
+  "countryIsoAlpha3": "USA",
+  "name": "American International College",
+  "address": "1000 State Street\nSpringfield\nMA\n01109",
+  "city": "Springfield",
+  "coord": [
+    42.112346,
+    -72.558338
+  ],
+  "alternativeNames": [
+    "AIC"
+  ],
+  "web": "www.aic.edu/",
+  "references": [
+    "usunitid:164447",
+    "opeid:00211400"
+  ]
+}

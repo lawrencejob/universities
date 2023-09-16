@@ -1,0 +1,16 @@
+{
+  "id": "baylor-college-of-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Baylor College of Medicine",
+  "address": "One Baylor Plaza\nHouston\nTX\n77030-3498",
+  "city": "Houston",
+  "coord": [
+    29.7106,
+    -95.395743
+  ],
+  "web": "www.bcm.edu/",
+  "references": [
+    "usunitid:223223",
+    "opeid:00494900"
+  ]
+}

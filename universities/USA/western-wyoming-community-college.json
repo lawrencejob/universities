@@ -1,0 +1,21 @@
+{
+  "id": "western-wyoming-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Wyoming Community College",
+  "address": "2500 College Dr\nRock Springs\nWY\n82901",
+  "city": "Rock Springs",
+  "coord": [
+    41.590964,
+    -109.237126
+  ],
+  "alternativeNames": [
+    "WWCC",
+    "Western",
+    "Western Wyoming College"
+  ],
+  "web": "https://www.westernwyoming.edu/",
+  "references": [
+    "usunitid:240693",
+    "opeid:00393300"
+  ]
+}

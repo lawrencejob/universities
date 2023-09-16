@@ -1,0 +1,19 @@
+{
+  "id": "university-of-rio-grande",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Rio Grande",
+  "address": "218 N College Ave\nRio Grande\nOH\n45674",
+  "city": "Rio Grande",
+  "coord": [
+    38.881764,
+    -82.378852
+  ],
+  "alternativeNames": [
+    "University of Rio Grande and Rio Grande Community College"
+  ],
+  "web": "https://www.rio.edu/",
+  "references": [
+    "usunitid:205203",
+    "opeid:00311600"
+  ]
+}

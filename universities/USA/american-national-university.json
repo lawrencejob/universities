@@ -1,0 +1,17 @@
+{
+  "id": "american-national-university",
+  "countryIsoAlpha3": "USA",
+  "name": "American National University",
+  "address": "1813 East Main Street\nSalem\nVA\n24153",
+  "city": "Salem",
+  "coord": [
+    37.299743,
+    -80.023602
+  ],
+  "web": "https://www.an.edu/locations/",
+  "system": "american-national-university-300032",
+  "references": [
+    "usunitid:232797",
+    "opeid:00372600"
+  ]
+}

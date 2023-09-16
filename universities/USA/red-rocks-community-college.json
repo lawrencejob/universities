@@ -1,0 +1,17 @@
+{
+  "id": "red-rocks-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Red Rocks Community College",
+  "address": "13300 W Sixth Ave\nLakewood\nCO\n80228-1255",
+  "city": "Lakewood",
+  "coord": [
+    39.720277,
+    -105.150094
+  ],
+  "web": "www.rrcc.edu/",
+  "system": "cccs-108010",
+  "references": [
+    "usunitid:127909",
+    "opeid:00954300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "dickinson-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Dickinson College",
+  "address": "College and Louther Streets\nCarlisle\nPA\n17013-2896",
+  "city": "Carlisle",
+  "coord": [
+    40.202796,
+    -77.197854
+  ],
+  "web": "https://www.dickinson.edu/",
+  "references": [
+    "usunitid:212009",
+    "opeid:00325300"
+  ]
+}

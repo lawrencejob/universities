@@ -1,0 +1,19 @@
+{
+  "id": "pennsylvania-college-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Pennsylvania College of Health Sciences",
+  "address": "850 Greenfield Road\nLancaster\nPA\n17601",
+  "city": "Lancaster",
+  "coord": [
+    40.060419,
+    -76.247035
+  ],
+  "alternativeNames": [
+    "PA College"
+  ],
+  "web": "https://www.pacollege.edu/",
+  "references": [
+    "usunitid:442356",
+    "opeid:00986300"
+  ]
+}

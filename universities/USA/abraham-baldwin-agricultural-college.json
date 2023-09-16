@@ -1,0 +1,20 @@
+{
+  "id": "abraham-baldwin-agricultural-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Abraham Baldwin Agricultural College",
+  "address": "2802 Moore Hwy\nTifton\nGA\n31793-2601",
+  "city": "Tifton",
+  "coord": [
+    31.481889,
+    -83.528281
+  ],
+  "alternativeNames": [
+    "ABAC"
+  ],
+  "web": "https://www.abac.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:138558",
+    "opeid:00154100"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "american-college-of-financial-services",
+  "countryIsoAlpha3": "USA",
+  "name": "American College of Financial Services",
+  "address": "630 Allendale Rd\nKing of Prussia\nPA\n19406",
+  "city": "King of Prussia",
+  "coord": [
+    40.101644,
+    -75.394652
+  ],
+  "alternativeNames": [
+    "The American College"
+  ],
+  "web": "https://www.theamericancollege.edu/",
+  "references": [
+    "usunitid:210809",
+    "opeid:03317300"
+  ]
+}

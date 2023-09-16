@@ -1,0 +1,20 @@
+{
+  "id": "montana-state-university-billings",
+  "countryIsoAlpha3": "USA",
+  "name": "Montana State University Billings",
+  "address": "1500 University Drive\nBillings\nMT\n59101-0298",
+  "city": "Billings",
+  "coord": [
+    45.796896,
+    -108.523009
+  ],
+  "alternativeNames": [
+    "MSU Billings"
+  ],
+  "web": "www.msubillings.edu/",
+  "system": "montana-university-system-130020",
+  "references": [
+    "usunitid:180179",
+    "opeid:00253000"
+  ]
+}

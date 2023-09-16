@@ -1,0 +1,20 @@
+{
+  "id": "florida-international-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida International University",
+  "address": "11200 S. W. 8 Street\nMiami\nFL\n33199",
+  "city": "Miami",
+  "coord": [
+    25.75732,
+    -80.373928
+  ],
+  "alternativeNames": [
+    "FIU"
+  ],
+  "web": "www.fiu.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:133951",
+    "opeid:00963500"
+  ]
+}

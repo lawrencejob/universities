@@ -1,0 +1,16 @@
+{
+  "id": "university-of-connecticut",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Connecticut",
+  "address": "352 Mansfield Road\nStorrs\nCT\n06269",
+  "city": "Storrs",
+  "coord": [
+    41.809098,
+    -72.249948
+  ],
+  "web": "uconn.edu/",
+  "references": [
+    "usunitid:129020",
+    "opeid:00141700"
+  ]
+}

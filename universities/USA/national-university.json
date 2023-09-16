@@ -1,0 +1,17 @@
+{
+  "id": "national-university",
+  "countryIsoAlpha3": "USA",
+  "name": "National University",
+  "address": "11255 North Torrey Pines Road\nLa Jolla\nCA\n92037-1011",
+  "city": "La Jolla",
+  "coord": [
+    32.909894,
+    -117.243026
+  ],
+  "web": "www.nu.edu/",
+  "system": "national-university-system-200930",
+  "references": [
+    "usunitid:119605",
+    "opeid:01146000"
+  ]
+}

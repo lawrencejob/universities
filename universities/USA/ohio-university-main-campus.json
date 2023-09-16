@@ -1,0 +1,16 @@
+{
+  "id": "ohio-university-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio University-Main Campus",
+  "address": "020 Chubb Hall\nAthens\nOH\n45701-2979",
+  "city": "Athens",
+  "coord": [
+    39.326798,
+    -82.100985
+  ],
+  "web": "https://www.ohio.edu/",
+  "references": [
+    "usunitid:204857",
+    "opeid:00310000"
+  ]
+}

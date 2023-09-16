@@ -1,0 +1,16 @@
+{
+  "id": "hackensack-meridian-school-of-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Hackensack Meridian School of Medicine",
+  "address": "123 Metro Boulevard\nNutley\nNJ\n07110-1912",
+  "city": "Nutley",
+  "coord": [
+    40.833902,
+    -74.155128
+  ],
+  "web": "www.hmsom.org/",
+  "references": [
+    "usunitid:495314",
+    "opeid:04293300"
+  ]
+}

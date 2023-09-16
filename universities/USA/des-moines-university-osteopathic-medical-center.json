@@ -1,0 +1,19 @@
+{
+  "id": "des-moines-university-osteopathic-medical-center",
+  "countryIsoAlpha3": "USA",
+  "name": "Des Moines University-Osteopathic Medical Center",
+  "address": "3200 Grand Ave\nDes Moines\nIA\n50312",
+  "city": "Des Moines",
+  "coord": [
+    41.583325,
+    -93.661686
+  ],
+  "alternativeNames": [
+    "Des Moines University"
+  ],
+  "web": "www.dmu.edu/",
+  "references": [
+    "usunitid:154156",
+    "opeid:00185500"
+  ]
+}

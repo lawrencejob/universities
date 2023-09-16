@@ -1,0 +1,16 @@
+{
+  "id": "ponce-health-sciences-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ponce Health Sciences University",
+  "address": "388 Calle Luis F. Sala\nPonce\nPR\n00716-2347",
+  "city": "Ponce",
+  "coord": [
+    17.993201,
+    -66.620307
+  ],
+  "web": "https://www.psm.edu/",
+  "references": [
+    "usunitid:243081",
+    "opeid:02482400"
+  ]
+}

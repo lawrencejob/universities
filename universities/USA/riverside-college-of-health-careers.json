@@ -1,0 +1,17 @@
+{
+  "id": "riverside-college-of-health-careers",
+  "countryIsoAlpha3": "USA",
+  "name": "Riverside College of Health Careers",
+  "address": "316 Main Street\nNewport News\nVA\n23601",
+  "city": "Newport News",
+  "coord": [
+    37.034972,
+    -76.456164
+  ],
+  "web": "https://www.riverside.edu/",
+  "system": "riverside-health-system-201220",
+  "references": [
+    "usunitid:233408",
+    "opeid:02140000"
+  ]
+}

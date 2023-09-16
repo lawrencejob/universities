@@ -1,0 +1,16 @@
+{
+  "id": "criswell-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Criswell College",
+  "address": "4010 Gaston Avenue\nDallas\nTX\n75246-1537",
+  "city": "Dallas",
+  "coord": [
+    32.793513,
+    -96.77669
+  ],
+  "web": "www.criswell.edu/",
+  "references": [
+    "usunitid:475608",
+    "opeid:04121800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "jacksonville-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Jacksonville State University",
+  "address": "700 Pelham Road North\nJacksonville\nAL\n36265",
+  "city": "Jacksonville",
+  "coord": [
+    33.822938,
+    -85.765321
+  ],
+  "web": "www.jsu.edu/",
+  "references": [
+    "usunitid:101480",
+    "opeid:00102000"
+  ]
+}

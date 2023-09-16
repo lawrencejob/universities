@@ -1,0 +1,16 @@
+{
+  "id": "quinnipiac-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Quinnipiac University",
+  "address": "Mt Carmel Ave\nHamden\nCT\n06518",
+  "city": "Hamden",
+  "coord": [
+    41.418915,
+    -72.894117
+  ],
+  "web": "www.qu.edu/",
+  "references": [
+    "usunitid:130226",
+    "opeid:00140200"
+  ]
+}

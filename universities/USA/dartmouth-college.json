@@ -1,0 +1,19 @@
+{
+  "id": "dartmouth-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Dartmouth College",
+  "address": "207 Parkhurst Hall\nHanover\nNH\n03755-3529",
+  "city": "Hanover",
+  "coord": [
+    43.704115,
+    -72.289949
+  ],
+  "alternativeNames": [
+    "Dartmouth, Big Green"
+  ],
+  "web": "www.dartmouth.edu/",
+  "references": [
+    "usunitid:182670",
+    "opeid:00257300"
+  ]
+}

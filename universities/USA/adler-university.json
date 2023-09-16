@@ -1,0 +1,16 @@
+{
+  "id": "adler-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Adler University",
+  "address": "17 North Dearborn Street\nChicago\nIL\n60602",
+  "city": "Chicago",
+  "coord": [
+    41.882414,
+    -87.629156
+  ],
+  "web": "https://www.adler.edu/",
+  "references": [
+    "usunitid:142832",
+    "opeid:02068100"
+  ]
+}

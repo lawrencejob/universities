@@ -1,0 +1,16 @@
+{
+  "id": "berklee-college-of-music",
+  "countryIsoAlpha3": "USA",
+  "name": "Berklee College of Music",
+  "address": "1140 Boylston St\nBoston\nMA\n02215",
+  "city": "Boston",
+  "coord": [
+    42.346646,
+    -71.089405
+  ],
+  "web": "www.berklee.edu/",
+  "references": [
+    "usunitid:164748",
+    "opeid:00212600"
+  ]
+}

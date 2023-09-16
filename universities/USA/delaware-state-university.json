@@ -1,0 +1,16 @@
+{
+  "id": "delaware-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Delaware State University",
+  "address": "1200 N. Dupont Highway\nDover\nDE\n19901",
+  "city": "Dover",
+  "coord": [
+    39.187173,
+    -75.54053
+  ],
+  "web": "www.desu.edu/",
+  "references": [
+    "usunitid:130934",
+    "opeid:00142800"
+  ]
+}

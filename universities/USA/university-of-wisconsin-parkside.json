@@ -1,0 +1,17 @@
+{
+  "id": "university-of-wisconsin-parkside",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-Parkside",
+  "address": "900 Wood Rd\nKenosha\nWI\n53144",
+  "city": "Kenosha",
+  "coord": [
+    42.647718,
+    -87.855231
+  ],
+  "web": "https://www.uwp.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:240374",
+    "opeid:00501500"
+  ]
+}

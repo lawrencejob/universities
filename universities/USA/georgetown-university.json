@@ -1,0 +1,20 @@
+{
+  "id": "georgetown-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Georgetown University",
+  "address": "37th and O St NW\nWashington\nDC\n20057-0001",
+  "city": "Washington",
+  "coord": [
+    38.908809,
+    -77.073463
+  ],
+  "alternativeNames": [
+    "Georgetown",
+    "GU"
+  ],
+  "web": "www.georgetown.edu/",
+  "references": [
+    "usunitid:131496",
+    "opeid:00144500"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "brconahs",
+  "countryIsoAlpha3": "USA",
+  "name": "Blessing Rieman College of Nursing and Health Sciences",
+  "address": "3609 North Marx Drive\nQuincy\nIL\n62305-7005",
+  "city": "Quincy",
+  "coord": [
+    39.949641,
+    -91.357497
+  ],
+  "alternativeNames": [
+    "BRCN/B-RCN/Blessing-Rieman"
+  ],
+  "web": "www.brcn.edu/",
+  "references": [
+    "usunitid:143297",
+    "opeid:00621400"
+  ]
+}

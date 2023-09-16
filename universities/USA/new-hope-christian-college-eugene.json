@@ -1,0 +1,16 @@
+{
+  "id": "new-hope-christian-college-eugene",
+  "countryIsoAlpha3": "USA",
+  "name": "New Hope Christian College-Eugene",
+  "address": "2155 Bailey Hill Rd\nEugene\nOR\n97405",
+  "city": "Eugene",
+  "coord": [
+    44.032674,
+    -123.15355
+  ],
+  "web": "www.newhope.edu/",
+  "references": [
+    "usunitid:208725",
+    "opeid:02159700"
+  ]
+}

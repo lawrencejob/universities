@@ -1,0 +1,16 @@
+{
+  "id": "sitting-bull-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Sitting Bull College",
+  "address": "9299 Hwy 24\nFort Yates\nND\n58538-9721",
+  "city": "Fort Yates",
+  "coord": [
+    46.085288,
+    -100.674735
+  ],
+  "web": "www.sittingbull.edu/",
+  "references": [
+    "usunitid:200466",
+    "opeid:02188200"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-alaska-system-of-higher-education",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Alaska System of Higher Education",
+  "address": "910 Yukon Drive, Suite 202 Butrovich Building\nFairbanks\nAK\n99775-5000",
+  "city": "Fairbanks",
+  "coord": [
+    64.857516,
+    -147.848969
+  ],
+  "alternativeNames": [
+    "University of Alaska System Office"
+  ],
+  "web": "www.alaska.edu/",
+  "system": "uoasohe-102010",
+  "references": [
+    "usunitid:103529",
+    "opeid:00800500"
+  ]
+}

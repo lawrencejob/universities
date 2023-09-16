@@ -1,0 +1,22 @@
+{
+  "id": "southwestern-oklahoma-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwestern Oklahoma State University",
+  "address": "100 Campus Dr\nWeatherford\nOK\n73096-3001",
+  "city": "Weatherford",
+  "coord": [
+    35.535281,
+    -98.707768
+  ],
+  "alternativeNames": [
+    "SWOSU",
+    "Southwestern",
+    "Southwestern Oklahoma State University Weatherford Campus",
+    "Southwestern Oklahoma State University Sayre Campus"
+  ],
+  "web": "https://www.swosu.edu/",
+  "references": [
+    "usunitid:207865",
+    "opeid:00318100"
+  ]
+}

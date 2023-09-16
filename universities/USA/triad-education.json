@@ -1,0 +1,16 @@
+{
+  "id": "triad-education",
+  "countryIsoAlpha3": "USA",
+  "name": "Triad Education",
+  "address": "3580 Wilshire Blvd., 4th Floor\nLos Angeles\nCA\n90010",
+  "city": "Los Angeles",
+  "coord": [
+    34.061409,
+    -118.302836
+  ],
+  "web": "wcui.edu/",
+  "references": [
+    "usunitid:441229",
+    "opeid:03639300"
+  ]
+}

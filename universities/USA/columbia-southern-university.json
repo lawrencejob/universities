@@ -1,0 +1,17 @@
+{
+  "id": "columbia-southern-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbia Southern University",
+  "address": "21982 University Lane\nOrange Beach\nAL\n36561-9000",
+  "city": "Orange Beach",
+  "coord": [
+    30.329288,
+    -87.653162
+  ],
+  "web": "www.columbiasouthern.edu/",
+  "system": "csegi-301110",
+  "references": [
+    "usunitid:450933",
+    "opeid:04121500"
+  ]
+}

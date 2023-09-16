@@ -1,0 +1,20 @@
+{
+  "id": "university-of-alabama-in-huntsville",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Alabama in Huntsville",
+  "address": "301 Sparkman Dr\nHuntsville\nAL\n35899",
+  "city": "Huntsville",
+  "coord": [
+    34.724557,
+    -86.640449
+  ],
+  "alternativeNames": [
+    "UAH  University of Alabama Huntsville"
+  ],
+  "web": "www.uah.edu/",
+  "system": "university-of-alabama-system-101050",
+  "references": [
+    "usunitid:100706",
+    "opeid:00105500"
+  ]
+}

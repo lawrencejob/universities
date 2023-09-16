@@ -1,0 +1,19 @@
+{
+  "id": "texas-chiropractic-college-foundation-inc",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas Chiropractic College Foundation Inc",
+  "address": "5912 Spencer Hwy\nPasadena\nTX\n77505-1699",
+  "city": "Pasadena",
+  "coord": [
+    29.663702,
+    -95.150135
+  ],
+  "alternativeNames": [
+    "TCC/TxChiroCollege/"
+  ],
+  "web": "www.txchiro.edu/",
+  "references": [
+    "usunitid:228866",
+    "opeid:00363500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "otterbein-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Otterbein University",
+  "address": "1 South Grove Street\nWesterville\nOH\n43081",
+  "city": "Westerville",
+  "coord": [
+    40.125327,
+    -82.936444
+  ],
+  "web": "https://www.otterbein.edu/",
+  "references": [
+    "usunitid:204936",
+    "opeid:00311000"
+  ]
+}

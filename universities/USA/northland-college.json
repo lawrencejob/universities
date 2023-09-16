@@ -1,0 +1,16 @@
+{
+  "id": "northland-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Northland College",
+  "address": "1411 Ellis Avenue\nAshland\nWI\n54806-3999",
+  "city": "Ashland",
+  "coord": [
+    46.579087,
+    -90.87476
+  ],
+  "web": "https://www.northland.edu/",
+  "references": [
+    "usunitid:239512",
+    "opeid:00387500"
+  ]
+}

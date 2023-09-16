@@ -1,0 +1,15 @@
+{
+  "id": "newu-university",
+  "countryIsoAlpha3": "USA",
+  "name": "NewU University",
+  "address": "1090 Vermont Ave NW\nWashington\nDC\n20005",
+  "city": "Washington",
+  "coord": [
+    38.903529,
+    -77.033557
+  ],
+  "web": "https://newu.university/",
+  "references": [
+    "usunitid:496803"
+  ]
+}

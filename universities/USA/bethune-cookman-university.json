@@ -1,0 +1,19 @@
+{
+  "id": "bethune-cookman-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bethune-Cookman University",
+  "address": "640 Dr Mary McLeod Bethune Blvd\nDaytona Beach\nFL\n32114-3099",
+  "city": "Daytona Beach",
+  "coord": [
+    29.207195,
+    -81.032946
+  ],
+  "alternativeNames": [
+    "Bethune-Cookman  Bethune-Cookman College  Bethune  Cookman  BCC  B-CC  B-CU"
+  ],
+  "web": "www.cookman.edu/",
+  "references": [
+    "usunitid:132602",
+    "opeid:00146700"
+  ]
+}

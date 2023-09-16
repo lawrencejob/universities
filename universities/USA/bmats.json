@@ -1,0 +1,19 @@
+{
+  "id": "bmats",
+  "countryIsoAlpha3": "USA",
+  "name": "Baptist Missionary Association Theological Seminary",
+  "address": "1530 E Pine St\nJacksonville\nTX\n75766-5407",
+  "city": "Jacksonville",
+  "coord": [
+    31.978961,
+    -95.255524
+  ],
+  "alternativeNames": [
+    "BMA Seminary"
+  ],
+  "web": "www.bmats.edu/",
+  "references": [
+    "usunitid:223117",
+    "opeid:02331200"
+  ]
+}

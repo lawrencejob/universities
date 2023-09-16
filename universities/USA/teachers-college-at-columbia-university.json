@@ -1,0 +1,19 @@
+{
+  "id": "teachers-college-at-columbia-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Teachers College at Columbia University",
+  "address": "525 W 120th St\nNew York\nNY\n10027",
+  "city": "New York",
+  "coord": [
+    40.810216,
+    -73.960194
+  ],
+  "alternativeNames": [
+    "Teachers College"
+  ],
+  "web": "www.tc.columbia.edu/",
+  "references": [
+    "usunitid:196468",
+    "opeid:00397900"
+  ]
+}

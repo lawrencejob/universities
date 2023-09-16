@@ -1,0 +1,16 @@
+{
+  "id": "hillsdale-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hillsdale College",
+  "address": "33 E College St\nHillsdale\nMI\n49242",
+  "city": "Hillsdale",
+  "coord": [
+    41.933682,
+    -84.633195
+  ],
+  "web": "https://www.hillsdale.edu/",
+  "references": [
+    "usunitid:170286",
+    "opeid:00227200"
+  ]
+}

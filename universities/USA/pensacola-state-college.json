@@ -1,0 +1,19 @@
+{
+  "id": "pensacola-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pensacola State College",
+  "address": "1000 College Blvd\nPensacola\nFL\n32504-8998",
+  "city": "Pensacola",
+  "coord": [
+    30.479267,
+    -87.200265
+  ],
+  "alternativeNames": [
+    "Pensacola State"
+  ],
+  "web": "www.pensacolastate.edu/",
+  "references": [
+    "usunitid:136473",
+    "opeid:00151300"
+  ]
+}

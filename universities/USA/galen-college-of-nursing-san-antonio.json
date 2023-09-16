@@ -1,0 +1,16 @@
+{
+  "id": "galen-college-of-nursing-san-antonio",
+  "countryIsoAlpha3": "USA",
+  "name": "Galen College of Nursing-San Antonio",
+  "address": "7411 John Smith Drive, Suite 300\nSan Antonio\nTX\n78229",
+  "city": "San Antonio",
+  "coord": [
+    29.507685,
+    -98.585653
+  ],
+  "web": "www.galencollege.edu/sanantonio/",
+  "references": [
+    "usunitid:406033",
+    "opeid:03083701"
+  ]
+}

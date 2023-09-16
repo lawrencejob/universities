@@ -1,0 +1,21 @@
+{
+  "id": "charleston-southern-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Charleston Southern University",
+  "address": "9200 University Blvd\nCharleston\nSC\n29406-9121",
+  "city": "Charleston",
+  "coord": [
+    32.983047,
+    -80.072587
+  ],
+  "alternativeNames": [
+    "CSU",
+    "CHARLESTON SOUTHERN",
+    ""
+  ],
+  "web": "https://www.charlestonsouthern.edu/",
+  "references": [
+    "usunitid:217688",
+    "opeid:00341900"
+  ]
+}

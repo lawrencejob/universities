@@ -1,0 +1,16 @@
+{
+  "id": "presidio-graduate-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Presidio Graduate School",
+  "address": "649 Mission Street, Suite 500\nSan Francisco\nCA\n94105",
+  "city": "San Francisco",
+  "coord": [
+    37.786891,
+    -122.400814
+  ],
+  "web": "www.presidio.edu/",
+  "references": [
+    "usunitid:486433",
+    "opeid:04235500"
+  ]
+}

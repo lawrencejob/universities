@@ -1,0 +1,19 @@
+{
+  "id": "hastings-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hastings College",
+  "address": "710 N Turner Ave\nHastings\nNE\n68901",
+  "city": "Hastings",
+  "coord": [
+    40.59025,
+    -98.374403
+  ],
+  "alternativeNames": [
+    "Hastings College"
+  ],
+  "web": "www.hastings.edu/",
+  "references": [
+    "usunitid:181127",
+    "opeid:00254800"
+  ]
+}

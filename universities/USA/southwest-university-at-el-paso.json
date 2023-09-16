@@ -1,0 +1,16 @@
+{
+  "id": "southwest-university-at-el-paso",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwest University at El Paso",
+  "address": "1414 Geronimo\nEl Paso\nTX\n79925",
+  "city": "El Paso",
+  "coord": [
+    31.788346,
+    -106.413158
+  ],
+  "web": "southwestuniversity.edu/",
+  "references": [
+    "usunitid:451556",
+    "opeid:04131700"
+  ]
+}

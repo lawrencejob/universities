@@ -1,0 +1,17 @@
+{
+  "id": "johnson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Johnson University",
+  "address": "7900 Johnson Dr\nKnoxville\nTN\n37998",
+  "city": "Knoxville",
+  "coord": [
+    35.937193,
+    -83.750273
+  ],
+  "web": "johnsonu.edu/",
+  "system": "johnson-university-200783",
+  "references": [
+    "usunitid:220473",
+    "opeid:00349500"
+  ]
+}

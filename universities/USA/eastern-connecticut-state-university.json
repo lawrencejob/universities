@@ -1,0 +1,21 @@
+{
+  "id": "eastern-connecticut-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Connecticut State University",
+  "address": "83 Windham St\nWillimantic\nCT\n06226",
+  "city": "Willimantic",
+  "coord": [
+    41.721673,
+    -72.218753
+  ],
+  "alternativeNames": [
+    "Eastern",
+    "ECSU"
+  ],
+  "web": "www.easternct.edu/",
+  "system": "cscau-109010",
+  "references": [
+    "usunitid:129215",
+    "opeid:00142500"
+  ]
+}

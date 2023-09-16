@@ -1,0 +1,16 @@
+{
+  "id": "bloomfield-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bloomfield College",
+  "address": "467 Franklin St\nBloomfield\nNJ\n07003",
+  "city": "Bloomfield",
+  "coord": [
+    40.795105,
+    -74.194309
+  ],
+  "web": "www.bloomfield.edu/",
+  "references": [
+    "usunitid:183822",
+    "opeid:00259700"
+  ]
+}

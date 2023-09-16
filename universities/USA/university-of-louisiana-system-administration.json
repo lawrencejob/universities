@@ -1,0 +1,17 @@
+{
+  "id": "university-of-louisiana-system-administration",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Louisiana-System Administration",
+  "address": "Claiborne Building, 1201 N. 3rd St., Suite 7-300\nBaton Rouge\nLA\n70802",
+  "city": "Baton Rouge",
+  "coord": [
+    30.459815,
+    -91.188679
+  ],
+  "web": "www.ulsystem.edu/",
+  "system": "university-of-louisiana-system-122040",
+  "references": [
+    "usunitid:247083",
+    "opeid:03344400"
+  ]
+}

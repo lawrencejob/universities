@@ -1,0 +1,16 @@
+{
+  "id": "georgia-military-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Georgia Military College",
+  "address": "201 E Greene St\nMilledgeville\nGA\n31061",
+  "city": "Milledgeville",
+  "coord": [
+    33.07944,
+    -83.224211
+  ],
+  "web": "https://www.gmc.edu/",
+  "references": [
+    "usunitid:485111",
+    "opeid:00157100"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "suny-college-of-environmental-science-and-forestry",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY College of Environmental Science and Forestry",
+  "address": "One Forestry Dr.\nSyracuse\nNY\n13210",
+  "city": "Syracuse",
+  "coord": [
+    43.034765,
+    -76.138724
+  ],
+  "alternativeNames": [
+    "ESF"
+  ],
+  "web": "www.esf.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196103",
+    "opeid:00285100"
+  ]
+}

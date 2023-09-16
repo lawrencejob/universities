@@ -1,0 +1,20 @@
+{
+  "id": "peru-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Peru State College",
+  "address": "600 Hoyt Street\nPeru\nNE\n68421-0010",
+  "city": "Peru",
+  "coord": [
+    40.474689,
+    -95.732731
+  ],
+  "alternativeNames": [
+    "Peru State"
+  ],
+  "web": "www.peru.edu/",
+  "system": "nebraska-state-college-system-131010",
+  "references": [
+    "usunitid:181534",
+    "opeid:00255900"
+  ]
+}

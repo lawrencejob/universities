@@ -1,0 +1,17 @@
+{
+  "id": "university-of-south-carolina-columbia",
+  "countryIsoAlpha3": "USA",
+  "name": "University of South Carolina-Columbia",
+  "address": "Columbia-Campus\nColumbia\nSC\n29208",
+  "city": "Columbia",
+  "coord": [
+    33.996788,
+    -81.026935
+  ],
+  "web": "www.sc.edu/",
+  "system": "university-of-south-carolina-145030",
+  "references": [
+    "usunitid:218663",
+    "opeid:00344800"
+  ]
+}

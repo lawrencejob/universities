@@ -1,0 +1,16 @@
+{
+  "id": "brandeis-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Brandeis University",
+  "address": "415 South St\nWaltham\nMA\n02454-9110",
+  "city": "Waltham",
+  "coord": [
+    42.365727,
+    -71.260155
+  ],
+  "web": "https://www.brandeis.edu/",
+  "references": [
+    "usunitid:165015",
+    "opeid:00213300"
+  ]
+}

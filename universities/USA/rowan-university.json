@@ -1,0 +1,19 @@
+{
+  "id": "rowan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Rowan University",
+  "address": "201 Mullica Hill Road\nGlassboro\nNJ\n08028",
+  "city": "Glassboro",
+  "coord": [
+    39.709108,
+    -75.119119
+  ],
+  "alternativeNames": [
+    "Rowan College of New Jersey   Glassboro State College"
+  ],
+  "web": "https://www.rowan.edu/",
+  "references": [
+    "usunitid:184782",
+    "opeid:00260900"
+  ]
+}

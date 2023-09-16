@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-orlando",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-Orlando",
+  "address": "1865 SR 436\nWinter Park\nFL\n32792",
+  "city": "Winter Park",
+  "coord": [
+    28.615784,
+    -81.312669
+  ],
+  "web": "https://www.herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:386472",
+    "opeid:00962111"
+  ]
+}

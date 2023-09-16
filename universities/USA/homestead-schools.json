@@ -1,0 +1,16 @@
+{
+  "id": "homestead-schools",
+  "countryIsoAlpha3": "USA",
+  "name": "Homestead Schools",
+  "address": "23800 Hawthorne Blvd. Ste 200\nTorrance\nCA\n90505",
+  "city": "Torrance",
+  "coord": [
+    33.809096,
+    -118.35009
+  ],
+  "web": "www.homesteadschools.net/",
+  "references": [
+    "usunitid:457086",
+    "opeid:04149700"
+  ]
+}

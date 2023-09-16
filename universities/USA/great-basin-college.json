@@ -1,0 +1,17 @@
+{
+  "id": "great-basin-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Great Basin College",
+  "address": "1500 College Parkway\nElko\nNV\n89801",
+  "city": "Elko",
+  "coord": [
+    40.84343,
+    -115.767274
+  ],
+  "web": "www.gbcnv.edu/",
+  "system": "nsohe-132010",
+  "references": [
+    "usunitid:182306",
+    "opeid:00697700"
+  ]
+}

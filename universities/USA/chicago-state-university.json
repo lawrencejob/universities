@@ -1,0 +1,19 @@
+{
+  "id": "chicago-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Chicago State University",
+  "address": "9501 S. King Drive\nChicago\nIL\n60628-1598",
+  "city": "Chicago",
+  "coord": [
+    41.718446,
+    -87.609384
+  ],
+  "alternativeNames": [
+    "CSU"
+  ],
+  "web": "www.csu.edu/",
+  "references": [
+    "usunitid:144005",
+    "opeid:00169400"
+  ]
+}

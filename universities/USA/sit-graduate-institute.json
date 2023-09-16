@@ -1,0 +1,20 @@
+{
+  "id": "sit-graduate-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "SIT Graduate Institute",
+  "address": "1 Kipling Rd\nBrattleboro\nVT\n05302-0676",
+  "city": "Brattleboro",
+  "coord": [
+    42.891035,
+    -72.56738
+  ],
+  "alternativeNames": [
+    "SIT",
+    "School for International Training"
+  ],
+  "web": "https://www.sit.edu/",
+  "references": [
+    "usunitid:231068",
+    "opeid:00886000"
+  ]
+}

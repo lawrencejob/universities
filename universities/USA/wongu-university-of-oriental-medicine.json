@@ -1,0 +1,19 @@
+{
+  "id": "wongu-university-of-oriental-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Wongu University of Oriental Medicine",
+  "address": "8620 South Eastern Avenue\nLas Vegas\nNV\n89123-2836",
+  "city": "Las Vegas",
+  "coord": [
+    36.03274,
+    -115.117581
+  ],
+  "alternativeNames": [
+    "Wongu University"
+  ],
+  "web": "www.wongu.edu/",
+  "references": [
+    "usunitid:488907",
+    "opeid:04248800"
+  ]
+}

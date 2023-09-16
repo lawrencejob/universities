@@ -1,0 +1,16 @@
+{
+  "id": "wingate-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wingate University",
+  "address": "301 E. Wilson Street\nWingate\nNC\n28174-0159",
+  "city": "Wingate",
+  "coord": [
+    34.986064,
+    -80.44305
+  ],
+  "web": "https://www.wingate.edu/",
+  "references": [
+    "usunitid:199962",
+    "opeid:00298500"
+  ]
+}

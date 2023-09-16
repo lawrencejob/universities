@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-california",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-California",
+  "address": "10971 Sun Center\nRancho Cordova\nCA\n95670",
+  "city": "Rancho Cordova",
+  "coord": [
+    38.596193,
+    -121.278258
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Sacramento Chamberlain College of Nursing-Irwindale"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:489353",
+    "opeid:00638520"
+  ]
+}

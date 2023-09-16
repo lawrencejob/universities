@@ -1,0 +1,19 @@
+{
+  "id": "lincoln-memorial-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lincoln Memorial University",
+  "address": "6965 Cumberland Gap Pkwy\nHarrogate\nTN\n37752-9900",
+  "city": "Harrogate",
+  "coord": [
+    36.578508,
+    -83.660198
+  ],
+  "alternativeNames": [
+    "LMU"
+  ],
+  "web": "www.lmunet.edu/",
+  "references": [
+    "usunitid:220631",
+    "opeid:00350200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "clark-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Clark University",
+  "address": "950 Main St\nWorcester\nMA\n01610-1477",
+  "city": "Worcester",
+  "coord": [
+    42.249987,
+    -71.823356
+  ],
+  "web": "www.clarku.edu/",
+  "references": [
+    "usunitid:165334",
+    "opeid:00213900"
+  ]
+}

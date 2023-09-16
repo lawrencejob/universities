@@ -1,0 +1,16 @@
+{
+  "id": "capital-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Capital University",
+  "address": "1 College and Main\nColumbus\nOH\n43209-2394",
+  "city": "Columbus",
+  "coord": [
+    39.954875,
+    -82.937867
+  ],
+  "web": "https://www.capital.edu/",
+  "references": [
+    "usunitid:201548",
+    "opeid:00302300"
+  ]
+}

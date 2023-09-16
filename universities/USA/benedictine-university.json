@@ -1,0 +1,16 @@
+{
+  "id": "benedictine-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Benedictine University",
+  "address": "5700 College Rd\nLisle\nIL\n60532-0900",
+  "city": "Lisle",
+  "coord": [
+    41.777569,
+    -88.097307
+  ],
+  "web": "www.ben.edu/",
+  "references": [
+    "usunitid:145619",
+    "opeid:00176700"
+  ]
+}

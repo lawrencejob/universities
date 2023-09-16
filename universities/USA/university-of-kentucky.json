@@ -1,0 +1,16 @@
+{
+  "id": "university-of-kentucky",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Kentucky",
+  "address": "South Limestone\nLexington\nKY\n40506-0032",
+  "city": "Lexington",
+  "coord": [
+    38.038911,
+    -84.504747
+  ],
+  "web": "www.uky.edu/",
+  "references": [
+    "usunitid:157085",
+    "opeid:00198900"
+  ]
+}

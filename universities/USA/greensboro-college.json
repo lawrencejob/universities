@@ -1,0 +1,16 @@
+{
+  "id": "greensboro-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Greensboro College",
+  "address": "815 W Market St\nGreensboro\nNC\n27401-1875",
+  "city": "Greensboro",
+  "coord": [
+    36.071082,
+    -79.800232
+  ],
+  "web": "https://www.greensboro.edu/",
+  "references": [
+    "usunitid:198598",
+    "opeid:00293000"
+  ]
+}

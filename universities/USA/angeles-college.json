@@ -1,0 +1,16 @@
+{
+  "id": "angeles-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Angeles College",
+  "address": "3440 Wilshire Blvd Ste 310\nLos Angeles\nCA\n90010",
+  "city": "Los Angeles",
+  "coord": [
+    34.061223,
+    -118.29903
+  ],
+  "web": "https://www.angelescollege.edu/",
+  "references": [
+    "usunitid:457299",
+    "opeid:04160400"
+  ]
+}

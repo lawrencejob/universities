@@ -1,0 +1,16 @@
+{
+  "id": "columbia-college-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbia College of Nursing",
+  "address": "4425 N Port Washington Rd\nGlendale\nWI\n53212",
+  "city": "Glendale",
+  "coord": [
+    43.097318,
+    -87.918283
+  ],
+  "web": "www.ccon.edu/",
+  "references": [
+    "usunitid:238573",
+    "opeid:04159400"
+  ]
+}

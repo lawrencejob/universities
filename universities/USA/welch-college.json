@@ -1,0 +1,16 @@
+{
+  "id": "welch-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Welch College",
+  "address": "1045 Bison Trail\nGallatin\nTN\n37066-8460",
+  "city": "Gallatin",
+  "coord": [
+    36.36719,
+    -86.549153
+  ],
+  "web": "www.welch.edu/",
+  "references": [
+    "usunitid:220206",
+    "opeid:03001800"
+  ]
+}

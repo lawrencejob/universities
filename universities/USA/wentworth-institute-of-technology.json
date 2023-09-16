@@ -1,0 +1,16 @@
+{
+  "id": "wentworth-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Wentworth Institute of Technology",
+  "address": "550 Huntington Ave\nBoston\nMA\n02115",
+  "city": "Boston",
+  "coord": [
+    42.336632,
+    -71.094983
+  ],
+  "web": "https://wit.edu/",
+  "references": [
+    "usunitid:168227",
+    "opeid:00222500"
+  ]
+}

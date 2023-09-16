@@ -1,0 +1,20 @@
+{
+  "id": "tuothscah",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas Health Science Center at Houston",
+  "address": "7000 Fannin\nHouston\nTX\n77030",
+  "city": "Houston",
+  "coord": [
+    29.702873,
+    -95.403183
+  ],
+  "alternativeNames": [
+    "UTHealth"
+  ],
+  "web": "www.uth.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:229300",
+    "opeid:00495100"
+  ]
+}

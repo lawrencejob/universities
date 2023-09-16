@@ -1,0 +1,16 @@
+{
+  "id": "maine-media-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Maine Media College",
+  "address": "70 Camden Street\nRockport\nME\n04856-5952",
+  "city": "Rockport",
+  "coord": [
+    44.193709,
+    -69.076508
+  ],
+  "web": "https://www.mainemedia.edu/college/",
+  "references": [
+    "usunitid:490753",
+    "opeid:04279800"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "muskingum-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Muskingum University",
+  "address": "10 College Drive\nNew Concord\nOH\n43762",
+  "city": "New Concord",
+  "coord": [
+    39.996585,
+    -81.737127
+  ],
+  "alternativeNames": [
+    "Muskingum"
+  ],
+  "web": "www.muskingum.edu/",
+  "references": [
+    "usunitid:204264",
+    "opeid:00308400"
+  ]
+}

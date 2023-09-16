@@ -1,0 +1,19 @@
+{
+  "id": "union-theological-seminary-in-the-city-of-new-york",
+  "countryIsoAlpha3": "USA",
+  "name": "Union Theological Seminary in the City of New York",
+  "address": "3041 Broadway\nNew York\nNY\n10027-5792",
+  "city": "New York",
+  "coord": [
+    40.811823,
+    -73.961549
+  ],
+  "alternativeNames": [
+    "Union Theological Seminary"
+  ],
+  "web": "utsnyc.edu/",
+  "references": [
+    "usunitid:196884",
+    "opeid:00289000"
+  ]
+}

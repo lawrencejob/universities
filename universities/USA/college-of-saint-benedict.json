@@ -1,0 +1,19 @@
+{
+  "id": "college-of-saint-benedict",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Saint Benedict",
+  "address": "37 S. College Ave.\nSaint Joseph\nMN\n56374",
+  "city": "Saint Joseph",
+  "coord": [
+    45.561792,
+    -94.319888
+  ],
+  "alternativeNames": [
+    "Saint Benedict"
+  ],
+  "web": "https://csbsju.edu/",
+  "references": [
+    "usunitid:174747",
+    "opeid:00234100"
+  ]
+}

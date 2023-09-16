@@ -1,0 +1,17 @@
+{
+  "id": "denver-college-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Denver College of Nursing",
+  "address": "1401 19th St\nDenver\nCO\n80202",
+  "city": "Denver",
+  "coord": [
+    39.75303,
+    -104.994725
+  ],
+  "web": "www.denvercollegeofnursing.edu/",
+  "system": "education-affiliates-inc-301720",
+  "references": [
+    "usunitid:454856",
+    "opeid:04148300"
+  ]
+}

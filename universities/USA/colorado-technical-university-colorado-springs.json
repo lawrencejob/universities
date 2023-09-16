@@ -1,0 +1,20 @@
+{
+  "id": "colorado-technical-university-colorado-springs",
+  "countryIsoAlpha3": "USA",
+  "name": "Colorado Technical University-Colorado Springs",
+  "address": "4435 N Chestnut Street\nColorado Springs\nCO\n80907-3812",
+  "city": "Colorado Springs",
+  "coord": [
+    38.894265,
+    -104.833928
+  ],
+  "alternativeNames": [
+    "Colorado Tech CTU"
+  ],
+  "web": "www.coloradotech.edu/Colorado-Springs",
+  "system": "perdoceo-education-corporation-300840",
+  "references": [
+    "usunitid:126827",
+    "opeid:01014800"
+  ]
+}

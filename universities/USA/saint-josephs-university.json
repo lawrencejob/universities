@@ -1,0 +1,16 @@
+{
+  "id": "saint-josephs-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Joseph's University",
+  "address": "5600 City Avenue\nPhiladelphia\nPA\n19131-1395",
+  "city": "Philadelphia",
+  "coord": [
+    39.994442,
+    -75.238343
+  ],
+  "web": "https://www.sju.edu/",
+  "references": [
+    "usunitid:215770",
+    "opeid:00336700"
+  ]
+}

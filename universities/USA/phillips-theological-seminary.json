@@ -1,0 +1,16 @@
+{
+  "id": "phillips-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Phillips Theological Seminary",
+  "address": "901 N Mingo Rd\nTulsa\nOK\n74116-5612",
+  "city": "Tulsa",
+  "coord": [
+    36.167983,
+    -95.868146
+  ],
+  "web": "https://www.ptstulsa.edu/",
+  "references": [
+    "usunitid:414966",
+    "opeid:02560200"
+  ]
+}

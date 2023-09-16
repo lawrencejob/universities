@@ -1,0 +1,19 @@
+{
+  "id": "northern-kentucky-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northern Kentucky University",
+  "address": "Nunn Drive\nHighland Heights\nKY\n41099",
+  "city": "Highland Heights",
+  "coord": [
+    39.029714,
+    -84.463483
+  ],
+  "alternativeNames": [
+    "NKU"
+  ],
+  "web": "www.nku.edu/",
+  "references": [
+    "usunitid:157447",
+    "opeid:00927500"
+  ]
+}

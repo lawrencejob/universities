@@ -1,0 +1,19 @@
+{
+  "id": "southern-methodist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Methodist University",
+  "address": "6425 Boaz St\nDallas\nTX\n75275-0221",
+  "city": "Dallas",
+  "coord": [
+    32.843612,
+    -96.783365
+  ],
+  "alternativeNames": [
+    "SMU"
+  ],
+  "web": "https://www.smu.edu/",
+  "references": [
+    "usunitid:228246",
+    "opeid:00361300"
+  ]
+}

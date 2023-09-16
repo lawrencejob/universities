@@ -1,0 +1,16 @@
+{
+  "id": "integrity-college-of-health",
+  "countryIsoAlpha3": "USA",
+  "name": "Integrity College of Health",
+  "address": "1460 N Lake Ave Suite 102\nPasadena\nCA\n91104",
+  "city": "Pasadena",
+  "coord": [
+    34.171252,
+    -118.131722
+  ],
+  "web": "https://ich.edu/",
+  "references": [
+    "usunitid:483373",
+    "opeid:04181600"
+  ]
+}

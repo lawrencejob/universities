@@ -1,0 +1,16 @@
+{
+  "id": "messenger-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Messenger College",
+  "address": "2701 Brown Trail, Suite 408\nBedford\nTX\n76021",
+  "city": "Bedford",
+  "coord": [
+    32.85076,
+    -97.161015
+  ],
+  "web": "www.messengercollege.edu/",
+  "references": [
+    "usunitid:417752",
+    "opeid:03092600"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "southern-baptist-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "The Southern Baptist Theological Seminary",
+  "address": "2825 Lexington Rd\nLouisville\nKY\n40280-0001",
+  "city": "Louisville",
+  "coord": [
+    38.248216,
+    -85.687649
+  ],
+  "alternativeNames": [
+    "SBTS, Southern Seminary, Boyce College"
+  ],
+  "web": "www.sbts.edu/",
+  "references": [
+    "usunitid:157748",
+    "opeid:00198200"
+  ]
+}

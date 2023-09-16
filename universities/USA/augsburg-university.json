@@ -1,0 +1,16 @@
+{
+  "id": "augsburg-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Augsburg University",
+  "address": "2211 Riverside Ave\nMinneapolis\nMN\n55454",
+  "city": "Minneapolis",
+  "coord": [
+    44.966307,
+    -93.240436
+  ],
+  "web": "www.augsburg.edu/",
+  "references": [
+    "usunitid:173045",
+    "opeid:00233400"
+  ]
+}

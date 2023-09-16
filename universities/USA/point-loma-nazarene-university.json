@@ -1,0 +1,19 @@
+{
+  "id": "point-loma-nazarene-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Point Loma Nazarene University",
+  "address": "3900 Lomaland Dr\nSan Diego\nCA\n92106-2899",
+  "city": "San Diego",
+  "coord": [
+    32.718391,
+    -117.250265
+  ],
+  "alternativeNames": [
+    "PLNU"
+  ],
+  "web": "www.pointloma.edu/",
+  "references": [
+    "usunitid:121309",
+    "opeid:00126200"
+  ]
+}

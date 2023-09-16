@@ -1,0 +1,20 @@
+{
+  "id": "ball-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ball State University",
+  "address": "2000 University Ave\nMuncie\nIN\n47306",
+  "city": "Muncie",
+  "coord": [
+    40.203431,
+    -85.409043
+  ],
+  "alternativeNames": [
+    "BSU",
+    "Ball U"
+  ],
+  "web": "www.bsu.edu/",
+  "references": [
+    "usunitid:150136",
+    "opeid:00178600"
+  ]
+}

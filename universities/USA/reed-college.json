@@ -1,0 +1,19 @@
+{
+  "id": "reed-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Reed College",
+  "address": "3203 SE Woodstock Blvd\nPortland\nOR\n97202-8199",
+  "city": "Portland",
+  "coord": [
+    45.480959,
+    -122.630348
+  ],
+  "alternativeNames": [
+    "Reed"
+  ],
+  "web": "https://www.reed.edu/",
+  "references": [
+    "usunitid:209922",
+    "opeid:00321700"
+  ]
+}

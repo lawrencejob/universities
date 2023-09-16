@@ -1,0 +1,20 @@
+{
+  "id": "university-of-alaska-fairbanks",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Alaska Fairbanks",
+  "address": "1731 South Chandalar Drive\nFairbanks\nAK\n99775",
+  "city": "Fairbanks",
+  "coord": [
+    64.85756,
+    -147.823146
+  ],
+  "alternativeNames": [
+    "UAF"
+  ],
+  "web": "www.uaf.edu/",
+  "system": "uoasohe-102010",
+  "references": [
+    "usunitid:102614",
+    "opeid:00106300"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "colorado-state-university-fort-collins",
+  "countryIsoAlpha3": "USA",
+  "name": "Colorado State University-Fort Collins",
+  "address": "102 Administration Building\nFort Collins\nCO\n80523-0100",
+  "city": "Fort Collins",
+  "coord": [
+    40.574805,
+    -105.080732
+  ],
+  "web": "colostate.edu/",
+  "system": "csus-108020",
+  "references": [
+    "usunitid:126818",
+    "opeid:00135000"
+  ]
+}

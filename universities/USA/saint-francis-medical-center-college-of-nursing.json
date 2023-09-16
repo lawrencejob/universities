@@ -1,0 +1,20 @@
+{
+  "id": "saint-francis-medical-center-college-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Francis Medical Center College of Nursing",
+  "address": "511 NE Greenleaf St\nPeoria\nIL\n61603-3783",
+  "city": "Peoria",
+  "coord": [
+    40.701241,
+    -89.590322
+  ],
+  "alternativeNames": [
+    "St. Francis Medical Center College of Nursing   St. Francis Medical Center College of Nursing  SFMCCoN"
+  ],
+  "web": "www.sfmccon.edu/",
+  "system": "osf-healthcare-201010",
+  "references": [
+    "usunitid:148575",
+    "opeid:00624000"
+  ]
+}

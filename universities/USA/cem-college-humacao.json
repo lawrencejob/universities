@@ -1,0 +1,16 @@
+{
+  "id": "cem-college-humacao",
+  "countryIsoAlpha3": "USA",
+  "name": "CEM College-Humacao",
+  "address": "8 Dr Vidal St\nHumacao\nPR\n00791-4210",
+  "city": "Humacao",
+  "coord": [
+    18.148771,
+    -65.821107
+  ],
+  "web": "https://www.cemcollege.edu/cem/",
+  "references": [
+    "usunitid:376224",
+    "opeid:02189101"
+  ]
+}

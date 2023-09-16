@@ -1,0 +1,19 @@
+{
+  "id": "life-chiropractic-college-west",
+  "countryIsoAlpha3": "USA",
+  "name": "Life Chiropractic College West",
+  "address": "25001 Industrial Blvd\nHayward\nCA\n94545-2800",
+  "city": "Hayward",
+  "coord": [
+    37.638099,
+    -122.117619
+  ],
+  "alternativeNames": [
+    "Life West"
+  ],
+  "web": "www.lifewest.edu/",
+  "references": [
+    "usunitid:117520",
+    "opeid:02228500"
+  ]
+}

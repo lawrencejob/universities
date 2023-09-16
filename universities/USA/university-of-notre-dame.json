@@ -1,0 +1,21 @@
+{
+  "id": "university-of-notre-dame",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Notre Dame",
+  "address": "400 Main Building\nNotre Dame\nIN\n46556",
+  "city": "Notre Dame",
+  "coord": [
+    41.703058,
+    -86.238959
+  ],
+  "alternativeNames": [
+    "Notre Dame",
+    "Fighting Irish",
+    "ND"
+  ],
+  "web": "www.nd.edu/",
+  "references": [
+    "usunitid:152080",
+    "opeid:00184000"
+  ]
+}

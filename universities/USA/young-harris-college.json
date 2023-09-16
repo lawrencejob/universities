@@ -1,0 +1,19 @@
+{
+  "id": "young-harris-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Young Harris College",
+  "address": "1 College Street\nYoung Harris\nGA\n30582",
+  "city": "Young Harris",
+  "coord": [
+    34.933523,
+    -83.84587
+  ],
+  "alternativeNames": [
+    "YHC  Young Harris"
+  ],
+  "web": "www.yhc.edu/",
+  "references": [
+    "usunitid:141361",
+    "opeid:00160400"
+  ]
+}

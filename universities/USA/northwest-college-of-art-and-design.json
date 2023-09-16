@@ -1,0 +1,19 @@
+{
+  "id": "northwest-college-of-art-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwest College of Art & Design",
+  "address": "1126 Pacific Avenue, Suite 101\nTacoma\nWA\n98402",
+  "city": "Tacoma",
+  "coord": [
+    47.25249,
+    -122.43885
+  ],
+  "alternativeNames": [
+    "NCAD"
+  ],
+  "web": "https://ncad.edu/",
+  "references": [
+    "usunitid:377546",
+    "opeid:02602100"
+  ]
+}

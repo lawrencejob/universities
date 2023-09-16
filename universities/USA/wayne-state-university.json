@@ -1,0 +1,19 @@
+{
+  "id": "wayne-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wayne State University",
+  "address": "42 W. Warren Ave.\nDetroit\nMI\n48202",
+  "city": "Detroit",
+  "coord": [
+    42.358994,
+    -83.068998
+  ],
+  "alternativeNames": [
+    "WSU"
+  ],
+  "web": "https://wayne.edu/",
+  "references": [
+    "usunitid:172644",
+    "opeid:00232900"
+  ]
+}

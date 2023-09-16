@@ -1,0 +1,17 @@
+{
+  "id": "florida-gulf-coast-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida Gulf Coast University",
+  "address": "10501 Fgcu Blvd S\nFort Myers\nFL\n33965-6565",
+  "city": "Fort Myers",
+  "coord": [
+    26.463638,
+    -81.7726
+  ],
+  "web": "www.fgcu.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:433660",
+    "opeid:03255300"
+  ]
+}

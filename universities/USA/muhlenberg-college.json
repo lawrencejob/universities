@@ -1,0 +1,16 @@
+{
+  "id": "muhlenberg-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Muhlenberg College",
+  "address": "2400 Chew Street\nAllentown\nPA\n18104",
+  "city": "Allentown",
+  "coord": [
+    40.596416,
+    -75.508502
+  ],
+  "web": "www.muhlenberg.edu/",
+  "references": [
+    "usunitid:214175",
+    "opeid:00330400"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "oregon-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Oregon Institute of Technology",
+  "address": "3201 Campus Drive\nKlamath Falls\nOR\n97601-8801",
+  "city": "Klamath Falls",
+  "coord": [
+    42.257152,
+    -121.785177
+  ],
+  "alternativeNames": [
+    "OIT",
+    "Oregon Tech"
+  ],
+  "web": "https://www.oit.edu/",
+  "references": [
+    "usunitid:209506",
+    "opeid:00321100"
+  ]
+}

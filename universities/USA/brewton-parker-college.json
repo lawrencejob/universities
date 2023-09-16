@@ -1,0 +1,19 @@
+{
+  "id": "brewton-parker-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Brewton-Parker College",
+  "address": "201 David-Eliza Fountain Circle\nMount Vernon\nGA\n30445",
+  "city": "Mount Vernon",
+  "coord": [
+    32.185718,
+    -82.586136
+  ],
+  "alternativeNames": [
+    "BPC"
+  ],
+  "web": "https://www.bpc.edu/",
+  "references": [
+    "usunitid:139205",
+    "opeid:00155700"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-missouri",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Missouri",
+  "address": "1310 E 104th St, Ste 120\nKansas City\nMO\n64131",
+  "city": "Kansas City",
+  "coord": [
+    38.939506,
+    -94.575014
+  ],
+  "alternativeNames": [
+    "DeVry University-Kansas City"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482538",
+    "opeid:01072717"
+  ]
+}

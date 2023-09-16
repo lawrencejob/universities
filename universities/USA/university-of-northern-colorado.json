@@ -1,0 +1,16 @@
+{
+  "id": "university-of-northern-colorado",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Northern Colorado",
+  "address": "Carter Hall - Rm 4000\nGreeley\nCO\n80639",
+  "city": "Greeley",
+  "coord": [
+    40.410855,
+    -104.692777
+  ],
+  "web": "https://www.unco.edu/",
+  "references": [
+    "usunitid:127741",
+    "opeid:00134900"
+  ]
+}

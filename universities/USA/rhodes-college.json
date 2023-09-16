@@ -1,0 +1,19 @@
+{
+  "id": "rhodes-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Rhodes College",
+  "address": "2000 North Parkway\nMemphis\nTN\n38112-1690",
+  "city": "Memphis",
+  "coord": [
+    35.154405,
+    -89.990803
+  ],
+  "alternativeNames": [
+    "Rhodes"
+  ],
+  "web": "www.rhodes.edu/",
+  "references": [
+    "usunitid:221351",
+    "opeid:00351900"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "high-tech-high-graduate-school-of-education",
+  "countryIsoAlpha3": "USA",
+  "name": "High Tech High Graduate School of Education",
+  "address": "2861 Womble Road\nSan Diego\nCA\n92106",
+  "city": "San Diego",
+  "coord": [
+    32.732001,
+    -117.217661
+  ],
+  "web": "https://hthgse.edu/",
+  "references": [
+    "usunitid:485403",
+    "opeid:04217400"
+  ]
+}

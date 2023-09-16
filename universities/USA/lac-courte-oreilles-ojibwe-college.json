@@ -1,0 +1,16 @@
+{
+  "id": "lac-courte-oreilles-ojibwe-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lac Courte Oreilles Ojibwe College",
+  "address": "13466 W Trepania Rd\nHayward\nWI\n54843",
+  "city": "Hayward",
+  "coord": [
+    45.942252,
+    -91.365002
+  ],
+  "web": "www.lco.edu/",
+  "references": [
+    "usunitid:260372",
+    "opeid:02532200"
+  ]
+}

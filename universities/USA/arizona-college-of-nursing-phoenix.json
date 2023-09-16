@@ -1,0 +1,16 @@
+{
+  "id": "arizona-college-of-nursing-phoenix",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona College of Nursing-Phoenix",
+  "address": "16404 North Black Canyon Highway, Suite 200\nPhoenix\nAZ\n85053-4058",
+  "city": "Phoenix",
+  "coord": [
+    33.635804,
+    -112.117327
+  ],
+  "web": "https://www.arizonacollege.edu/",
+  "references": [
+    "usunitid:495457",
+    "opeid:03115008"
+  ]
+}

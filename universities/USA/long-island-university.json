@@ -1,0 +1,16 @@
+{
+  "id": "long-island-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Long Island University",
+  "address": "720 Northern Blvd\nBrookville\nNY\n11548-1327",
+  "city": "Brookville",
+  "coord": [
+    40.820714,
+    -73.593678
+  ],
+  "web": "www.liu.edu/",
+  "references": [
+    "usunitid:192448",
+    "opeid:00275100"
+  ]
+}

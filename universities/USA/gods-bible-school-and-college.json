@@ -1,0 +1,16 @@
+{
+  "id": "gods-bible-school-and-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Gods Bible School and College",
+  "address": "1810 Young Street\nCincinnati\nOH\n45202-6838",
+  "city": "Cincinnati",
+  "coord": [
+    39.1153,
+    -84.505703
+  ],
+  "web": "www.gbs.edu/",
+  "references": [
+    "usunitid:202903",
+    "opeid:02220500"
+  ]
+}

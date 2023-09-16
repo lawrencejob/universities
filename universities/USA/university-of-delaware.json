@@ -1,0 +1,19 @@
+{
+  "id": "university-of-delaware",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Delaware",
+  "address": "104 Hullihen Hall\nNewark\nDE\n19716",
+  "city": "Newark",
+  "coord": [
+    39.679577,
+    -75.752822
+  ],
+  "alternativeNames": [
+    "UD"
+  ],
+  "web": "www.udel.edu/",
+  "references": [
+    "usunitid:130943",
+    "opeid:00143100"
+  ]
+}

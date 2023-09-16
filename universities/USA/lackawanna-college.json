@@ -1,0 +1,16 @@
+{
+  "id": "lackawanna-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lackawanna College",
+  "address": "501 Vine St\nScranton\nPA\n18509-3206",
+  "city": "Scranton",
+  "coord": [
+    41.411556,
+    -75.658963
+  ],
+  "web": "https://www.lackawanna.edu/",
+  "references": [
+    "usunitid:213376",
+    "opeid:00328300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "graduate-theological-union",
+  "countryIsoAlpha3": "USA",
+  "name": "Graduate Theological Union",
+  "address": "2400 Ridge Rd\nBerkeley\nCA\n94709",
+  "city": "Berkeley",
+  "coord": [
+    37.87554,
+    -122.261847
+  ],
+  "alternativeNames": [
+    "GTU"
+  ],
+  "web": "www.gtu.edu/",
+  "references": [
+    "usunitid:115214",
+    "opeid:00120700"
+  ]
+}

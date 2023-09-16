@@ -1,0 +1,19 @@
+{
+  "id": "university-of-saint-joseph",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Saint Joseph",
+  "address": "1678 Asylum Avenue\nWest Hartford\nCT\n06117",
+  "city": "West Hartford",
+  "coord": [
+    41.781041,
+    -72.72965
+  ],
+  "alternativeNames": [
+    "USJ"
+  ],
+  "web": "https://www.usj.edu/",
+  "references": [
+    "usunitid:130314",
+    "opeid:00140900"
+  ]
+}

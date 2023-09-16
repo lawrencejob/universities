@@ -1,0 +1,16 @@
+{
+  "id": "donnelly-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Donnelly College",
+  "address": "608 N 18th St\nKansas City\nKS\n66102",
+  "city": "Kansas City",
+  "coord": [
+    39.112256,
+    -94.650677
+  ],
+  "web": "www.donnelly.edu/",
+  "references": [
+    "usunitid:155007",
+    "opeid:00191400"
+  ]
+}

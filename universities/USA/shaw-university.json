@@ -1,0 +1,16 @@
+{
+  "id": "shaw-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Shaw University",
+  "address": "118 East South Street\nRaleigh\nNC\n27601",
+  "city": "Raleigh",
+  "coord": [
+    35.771181,
+    -78.637693
+  ],
+  "web": "www.shawu.edu/",
+  "references": [
+    "usunitid:199643",
+    "opeid:00296200"
+  ]
+}

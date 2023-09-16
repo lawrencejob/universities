@@ -1,0 +1,16 @@
+{
+  "id": "yeshivas-emek-hatorah",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshivas Emek Hatorah",
+  "address": "395 Kent Road\nHowell\nNJ\n07731-2444",
+  "city": "Howell",
+  "coord": [
+    40.112501,
+    -74.232083
+  ],
+  "web": "yeshivasemekhatorah.com/",
+  "references": [
+    "usunitid:491765",
+    "opeid:04270300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "talmudical-seminary-of-bobov",
+  "countryIsoAlpha3": "USA",
+  "name": "Talmudical Seminary of Bobov",
+  "address": "5120 New Utrecht Ave\nBrooklyn\nNY\n11219",
+  "city": "Brooklyn",
+  "coord": [
+    40.634485,
+    -73.995378
+  ],
+  "web": "www.independentrabbinicalcolleges.org/",
+  "references": [
+    "usunitid:451404",
+    "opeid:04115500"
+  ]
+}

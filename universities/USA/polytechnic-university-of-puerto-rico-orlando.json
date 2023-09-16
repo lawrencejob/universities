@@ -1,0 +1,20 @@
+{
+  "id": "polytechnic-university-of-puerto-rico-orlando",
+  "countryIsoAlpha3": "USA",
+  "name": "Polytechnic University of Puerto Rico-Orlando",
+  "address": "550 N Econlockhatchee Tr\nOrlando\nFL\n32825",
+  "city": "Orlando",
+  "coord": [
+    28.55158,
+    -81.253943
+  ],
+  "alternativeNames": [
+    "Polytechnic University of Puerto Rico-Orlando Campus"
+  ],
+  "web": "www.pupr.edu/orlando",
+  "system": "polytechnic-university-201090",
+  "references": [
+    "usunitid:456490",
+    "opeid:02100002"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "fuller-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Fuller Theological Seminary",
+  "address": "135 N Oakland Ave\nPasadena\nCA\n91182",
+  "city": "Pasadena",
+  "coord": [
+    34.14778,
+    -118.140261
+  ],
+  "web": "www.fuller.edu/",
+  "references": [
+    "usunitid:114840",
+    "opeid:00120000"
+  ]
+}

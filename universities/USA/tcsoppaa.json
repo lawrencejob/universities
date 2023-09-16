@@ -1,0 +1,17 @@
+{
+  "id": "tcsoppaa",
+  "countryIsoAlpha3": "USA",
+  "name": "The Chicago School of Professional Psychology at Anaheim",
+  "address": "2400 E. Katella Ave., Suite 1200\nAnaheim\nCA\n92806",
+  "city": "Anaheim",
+  "coord": [
+    33.804604,
+    -117.882312
+  ],
+  "web": "https://www.thechicagoschool.edu/anaheim/",
+  "system": "tcsopp-201460",
+  "references": [
+    "usunitid:455433",
+    "opeid:02155305"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "st-josephs-university-new-york",
+  "countryIsoAlpha3": "USA",
+  "name": "St. Joseph's University-New York",
+  "address": "245 Clinton Ave\nBrooklyn\nNY\n11205-3688",
+  "city": "Brooklyn",
+  "coord": [
+    40.690418,
+    -73.967664
+  ],
+  "web": "www.sjcny.edu/",
+  "references": [
+    "usunitid:195544",
+    "opeid:00282500"
+  ]
+}

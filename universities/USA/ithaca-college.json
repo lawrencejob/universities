@@ -1,0 +1,16 @@
+{
+  "id": "ithaca-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ithaca College",
+  "address": "953 Danby Road\nIthaca\nNY\n14850-7002",
+  "city": "Ithaca",
+  "coord": [
+    42.422154,
+    -76.494136
+  ],
+  "web": "www.ithaca.edu/",
+  "references": [
+    "usunitid:191968",
+    "opeid:00273900"
+  ]
+}

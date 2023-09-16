@@ -1,0 +1,16 @@
+{
+  "id": "carolina-college-of-biblical-studies",
+  "countryIsoAlpha3": "USA",
+  "name": "Carolina College of Biblical Studies",
+  "address": "817 South McPherson Church Road\nFayetteville\nNC\n28303-5157",
+  "city": "Fayetteville",
+  "coord": [
+    35.05141,
+    -78.939514
+  ],
+  "web": "ccbs.edu/",
+  "references": [
+    "usunitid:461032",
+    "opeid:04154200"
+  ]
+}

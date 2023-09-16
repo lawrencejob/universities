@@ -1,0 +1,16 @@
+{
+  "id": "robert-morris-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Robert Morris University",
+  "address": "6001 University Boulevard\nMoon Township\nPA\n15108-1189",
+  "city": "Moon Township",
+  "coord": [
+    40.520415,
+    -80.210468
+  ],
+  "web": "www.rmu.edu/",
+  "references": [
+    "usunitid:215655",
+    "opeid:00335900"
+  ]
+}

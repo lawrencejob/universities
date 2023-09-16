@@ -1,0 +1,19 @@
+{
+  "id": "kean-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Kean University",
+  "address": "1000 Morris Avenue\nUnion\nNJ\n07083",
+  "city": "Union",
+  "coord": [
+    40.677981,
+    -74.233503
+  ],
+  "alternativeNames": [
+    "Kean"
+  ],
+  "web": "https://www.kean.edu/",
+  "references": [
+    "usunitid:185262",
+    "opeid:00262200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pine-manor-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pine Manor College",
+  "address": "400 Heath St\nChestnut Hill\nMA\n02467",
+  "city": "Chestnut Hill",
+  "coord": [
+    42.320827,
+    -71.156464
+  ],
+  "web": "www.pmc.edu/",
+  "references": [
+    "usunitid:167455",
+    "opeid:00220100"
+  ]
+}

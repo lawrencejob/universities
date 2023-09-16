@@ -1,0 +1,17 @@
+{
+  "id": "pcuopra",
+  "countryIsoAlpha3": "USA",
+  "name": "Pontifical Catholic University of Puerto Rico-Arecibo",
+  "address": "Carretera 662 KM 2.3\nArecibo\nPR\n00614-4045",
+  "city": "Arecibo",
+  "coord": [
+    18.446006,
+    -66.679114
+  ],
+  "web": "www.pucpr.edu/arecibo",
+  "system": "pcuopri-201100",
+  "references": [
+    "usunitid:241395",
+    "opeid:00393601"
+  ]
+}

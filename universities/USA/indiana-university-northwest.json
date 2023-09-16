@@ -1,0 +1,21 @@
+{
+  "id": "indiana-university-northwest",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana University-Northwest",
+  "address": "3400 Broadway\nGary\nIN\n46408-1197",
+  "city": "Gary",
+  "coord": [
+    41.557324,
+    -87.337249
+  ],
+  "alternativeNames": [
+    "IUN",
+    "IU Northwest"
+  ],
+  "web": "www.iun.edu/",
+  "system": "indiana-university-118020",
+  "references": [
+    "usunitid:151360",
+    "opeid:00181500"
+  ]
+}

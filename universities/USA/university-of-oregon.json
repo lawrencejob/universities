@@ -1,0 +1,19 @@
+{
+  "id": "university-of-oregon",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Oregon",
+  "address": "110 Johnson Hall\nEugene\nOR\n97403",
+  "city": "Eugene",
+  "coord": [
+    44.045146,
+    -123.075792
+  ],
+  "alternativeNames": [
+    "UO"
+  ],
+  "web": "https://www.uoregon.edu/",
+  "references": [
+    "usunitid:209551",
+    "opeid:00322300"
+  ]
+}

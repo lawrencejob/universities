@@ -1,0 +1,19 @@
+{
+  "id": "bethesda-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bethesda University",
+  "address": "730 N. Euclid St\nAnaheim\nCA\n92801",
+  "city": "Anaheim",
+  "coord": [
+    33.842295,
+    -117.941323
+  ],
+  "alternativeNames": [
+    "Bethesda University"
+  ],
+  "web": "www.buc.edu/",
+  "references": [
+    "usunitid:110060",
+    "opeid:03266300"
+  ]
+}

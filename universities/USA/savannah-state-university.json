@@ -1,0 +1,17 @@
+{
+  "id": "savannah-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Savannah State University",
+  "address": "3219 College Street\nSavannah\nGA\n31404-5310",
+  "city": "Savannah",
+  "coord": [
+    32.024781,
+    -81.063377
+  ],
+  "web": "www.savannahstate.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:140960",
+    "opeid:00159000"
+  ]
+}

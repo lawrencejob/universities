@@ -1,0 +1,21 @@
+{
+  "id": "university-of-arkansas",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Arkansas",
+  "address": "Administration Bldg 425\nFayetteville\nAR\n72701",
+  "city": "Fayetteville",
+  "coord": [
+    36.070009,
+    -94.176981
+  ],
+  "alternativeNames": [
+    "University of Arkansas",
+    "Arkansas"
+  ],
+  "web": "https://www.uark.edu/",
+  "system": "university-of-arkansas-system-105030",
+  "references": [
+    "usunitid:106397",
+    "opeid:00110800"
+  ]
+}

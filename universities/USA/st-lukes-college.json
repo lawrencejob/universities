@@ -1,0 +1,17 @@
+{
+  "id": "st-lukes-college",
+  "countryIsoAlpha3": "USA",
+  "name": "St Luke's College",
+  "address": "2720 Stone Park Blvd\nSioux City\nIA\n51104-0263",
+  "city": "Sioux City",
+  "coord": [
+    42.520081,
+    -96.404724
+  ],
+  "web": "www.stlukescollege.edu/",
+  "system": "iowa-health-system-200740",
+  "references": [
+    "usunitid:154262",
+    "opeid:00729100"
+  ]
+}

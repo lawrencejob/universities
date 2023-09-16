@@ -1,0 +1,15 @@
+{
+  "id": "institute-of-buddhist-studies",
+  "countryIsoAlpha3": "USA",
+  "name": "Institute of Buddhist Studies",
+  "address": "2140 Durant Avenue\nBerkeley\nCA\n94704",
+  "city": "Berkeley",
+  "coord": [
+    37.866732,
+    -122.266105
+  ],
+  "web": "www.shin-ibs.edu/",
+  "references": [
+    "usunitid:489335"
+  ]
+}

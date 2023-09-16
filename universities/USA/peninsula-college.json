@@ -1,0 +1,17 @@
+{
+  "id": "peninsula-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Peninsula College",
+  "address": "1502 E Lauridsen Blvd\nPort Angeles\nWA\n98362",
+  "city": "Port Angeles",
+  "coord": [
+    48.101295,
+    -123.412865
+  ],
+  "web": "www.pencol.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:236258",
+    "opeid:00378600"
+  ]
+}

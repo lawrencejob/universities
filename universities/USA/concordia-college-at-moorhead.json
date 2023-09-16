@@ -1,0 +1,16 @@
+{
+  "id": "concordia-college-at-moorhead",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia College at Moorhead",
+  "address": "901 S 8th St\nMoorhead\nMN\n56562",
+  "city": "Moorhead",
+  "coord": [
+    46.862482,
+    -96.76749
+  ],
+  "web": "https://www.concordiacollege.edu/",
+  "references": [
+    "usunitid:173300",
+    "opeid:00234600"
+  ]
+}

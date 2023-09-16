@@ -1,0 +1,20 @@
+{
+  "id": "santa-barbara-business-college-bakersfield",
+  "countryIsoAlpha3": "USA",
+  "name": "Santa Barbara Business College-Bakersfield",
+  "address": "5300 California Avenue\nBakersfield\nCA\n93309",
+  "city": "Bakersfield",
+  "coord": [
+    35.359544,
+    -119.061264
+  ],
+  "alternativeNames": [
+    "sbbcollege  sbbc"
+  ],
+  "web": "sbbcollege.edu/",
+  "system": "sanbarcollbuscom-inc-304190",
+  "references": [
+    "usunitid:122834",
+    "opeid:02577900"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cottey-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Cottey College",
+  "address": "1000 W Austin\nNevada\nMO\n64772",
+  "city": "Nevada",
+  "coord": [
+    37.836127,
+    -94.371311
+  ],
+  "web": "https://www.cottey.edu/",
+  "references": [
+    "usunitid:177117",
+    "opeid:00245800"
+  ]
+}

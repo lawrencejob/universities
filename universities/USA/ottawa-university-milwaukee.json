@@ -1,0 +1,19 @@
+{
+  "id": "ottawa-university-milwaukee",
+  "countryIsoAlpha3": "USA",
+  "name": "Ottawa University-Milwaukee",
+  "address": "245 South Executive Drive, Suite 340\nBrookfield\nWI\n53005",
+  "city": "Brookfield",
+  "coord": [
+    43.02963,
+    -88.115185
+  ],
+  "alternativeNames": [
+    "Ottawa University - Milwaukee"
+  ],
+  "web": "www.ottawa.edu/",
+  "references": [
+    "usunitid:428259",
+    "opeid:00193704"
+  ]
+}

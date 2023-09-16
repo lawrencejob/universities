@@ -1,0 +1,19 @@
+{
+  "id": "nichols-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Nichols College",
+  "address": "Center Rd\nDudley\nMA\n01571-5000",
+  "city": "Dudley",
+  "coord": [
+    42.044033,
+    -71.930283
+  ],
+  "alternativeNames": [
+    "Nichols"
+  ],
+  "web": "www.nichols.edu/",
+  "references": [
+    "usunitid:167260",
+    "opeid:00219700"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-alabama",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Alabama",
+  "address": "2 20th Street North, #150\nBirmingham\nAL\n35203",
+  "city": "Birmingham",
+  "coord": [
+    33.513375,
+    -86.80574
+  ],
+  "web": "www.strayer.edu/campus-locations/alabama/birmingham",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:450377",
+    "opeid:00145953"
+  ]
+}

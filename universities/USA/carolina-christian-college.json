@@ -1,0 +1,16 @@
+{
+  "id": "carolina-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Carolina Christian College",
+  "address": "4209 Indiana Avenue\nWinston Salem\nNC\n27105",
+  "city": "Winston Salem",
+  "coord": [
+    36.146168,
+    -80.256252
+  ],
+  "web": "www.carolina.edu/",
+  "references": [
+    "usunitid:199971",
+    "opeid:03570300"
+  ]
+}

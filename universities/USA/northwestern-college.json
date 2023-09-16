@@ -1,0 +1,26 @@
+{
+  "id": "northwestern-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwestern College",
+  "address": "7725 South Harlem Avenue\nBridgeview\nIL\n60455",
+  "city": "Bridgeview",
+  "coord": [
+    41.751724,
+    -87.797406
+  ],
+  "alternativeNames": [
+    "NC",
+    "nc",
+    "NBC",
+    "nbc",
+    "NWBC",
+    "nwbc",
+    "Northwestern College",
+    "Southwestern College"
+  ],
+  "web": "www.nc.edu/",
+  "references": [
+    "usunitid:260992",
+    "opeid:01236200"
+  ]
+}

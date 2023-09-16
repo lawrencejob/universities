@@ -1,0 +1,16 @@
+{
+  "id": "wheeling-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wheeling University",
+  "address": "316 Washington Ave\nWheeling\nWV\n26003",
+  "city": "Wheeling",
+  "coord": [
+    40.070873,
+    -80.690804
+  ],
+  "web": "www.wheeling.edu/",
+  "references": [
+    "usunitid:238078",
+    "opeid:00383100"
+  ]
+}

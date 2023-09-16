@@ -1,0 +1,17 @@
+{
+  "id": "suny-morrisville",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY Morrisville",
+  "address": "80 Eaton Street\nMorrisville\nNY\n13408",
+  "city": "Morrisville",
+  "coord": [
+    42.893962,
+    -75.640583
+  ],
+  "web": "www.morrisville.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196051",
+    "opeid:00285900"
+  ]
+}

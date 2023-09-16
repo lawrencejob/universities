@@ -1,0 +1,19 @@
+{
+  "id": "ave-maria-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ave Maria University",
+  "address": "5050 Ave Maria Blvd\nAve Maria\nFL\n34142-9505",
+  "city": "Ave Maria",
+  "coord": [
+    26.335983,
+    -81.438945
+  ],
+  "alternativeNames": [
+    "AMU"
+  ],
+  "web": "www.avemaria.edu/",
+  "references": [
+    "usunitid:446048",
+    "opeid:03941300"
+  ]
+}

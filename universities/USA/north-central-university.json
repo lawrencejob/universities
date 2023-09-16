@@ -1,0 +1,16 @@
+{
+  "id": "north-central-university",
+  "countryIsoAlpha3": "USA",
+  "name": "North Central University",
+  "address": "910 Elliot Ave\nMinneapolis\nMN\n55404-1391",
+  "city": "Minneapolis",
+  "coord": [
+    44.968625,
+    -93.261511
+  ],
+  "web": "www.northcentral.edu/",
+  "references": [
+    "usunitid:174437",
+    "opeid:00236900"
+  ]
+}

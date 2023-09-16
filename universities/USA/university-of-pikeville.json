@@ -1,0 +1,19 @@
+{
+  "id": "university-of-pikeville",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Pikeville",
+  "address": "147 Sycamore St\nPikeville\nKY\n41501",
+  "city": "Pikeville",
+  "coord": [
+    37.479232,
+    -82.521063
+  ],
+  "alternativeNames": [
+    "UPIKE"
+  ],
+  "web": "www.upike.edu/",
+  "references": [
+    "usunitid:157535",
+    "opeid:00198000"
+  ]
+}

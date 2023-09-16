@@ -1,0 +1,20 @@
+{
+  "id": "modesto-junior-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Modesto Junior College",
+  "address": "435 College Ave\nModesto\nCA\n95350-5800",
+  "city": "Modesto",
+  "coord": [
+    37.651056,
+    -121.009792
+  ],
+  "alternativeNames": [
+    "MJC"
+  ],
+  "web": "https://www.mjc.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:118976",
+    "opeid:00124000"
+  ]
+}

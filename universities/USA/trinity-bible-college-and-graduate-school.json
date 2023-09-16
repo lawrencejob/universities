@@ -1,0 +1,16 @@
+{
+  "id": "trinity-bible-college-and-graduate-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity Bible College and Graduate School",
+  "address": "50 6th Ave S\nEllendale\nND\n58436-7105",
+  "city": "Ellendale",
+  "coord": [
+    46.001037,
+    -98.517906
+  ],
+  "web": "trinitybiblecollege.edu/",
+  "references": [
+    "usunitid:200484",
+    "opeid:01205900"
+  ]
+}

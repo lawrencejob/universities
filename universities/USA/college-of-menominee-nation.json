@@ -1,0 +1,19 @@
+{
+  "id": "college-of-menominee-nation",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Menominee Nation",
+  "address": "N172 State Highway 47&55\nKeshena\nWI\n54135-1179",
+  "city": "Keshena",
+  "coord": [
+    44.859044,
+    -88.625628
+  ],
+  "alternativeNames": [
+    "CMN"
+  ],
+  "web": "www.menominee.edu/",
+  "references": [
+    "usunitid:413617",
+    "opeid:03125100"
+  ]
+}

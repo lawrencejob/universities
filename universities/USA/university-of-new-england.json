@@ -1,0 +1,16 @@
+{
+  "id": "university-of-new-england",
+  "countryIsoAlpha3": "USA",
+  "name": "University of New England",
+  "address": "11 Hills Beach Rd\nBiddeford\nME\n04005-9599",
+  "city": "Biddeford",
+  "coord": [
+    43.458591,
+    -70.38535
+  ],
+  "web": "https://www.une.edu/",
+  "references": [
+    "usunitid:161457",
+    "opeid:00205000"
+  ]
+}

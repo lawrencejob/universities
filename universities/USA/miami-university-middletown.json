@@ -1,0 +1,16 @@
+{
+  "id": "miami-university-middletown",
+  "countryIsoAlpha3": "USA",
+  "name": "Miami University-Middletown",
+  "address": "4200 E University Blvd\nMiddletown\nOH\n45042",
+  "city": "Middletown",
+  "coord": [
+    39.523776,
+    -84.35724
+  ],
+  "web": "miamioh.edu/regionals/",
+  "references": [
+    "usunitid:204015",
+    "opeid:00307701"
+  ]
+}

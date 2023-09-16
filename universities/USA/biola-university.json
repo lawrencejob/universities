@@ -1,0 +1,16 @@
+{
+  "id": "biola-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Biola University",
+  "address": "13800 Biola Ave\nLa Mirada\nCA\n90639-0001",
+  "city": "La Mirada",
+  "coord": [
+    33.906203,
+    -118.014374
+  ],
+  "web": "https://www.biola.edu/",
+  "references": [
+    "usunitid:110097",
+    "opeid:00112200"
+  ]
+}

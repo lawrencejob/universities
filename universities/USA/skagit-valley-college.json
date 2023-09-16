@@ -1,0 +1,17 @@
+{
+  "id": "skagit-valley-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Skagit Valley College",
+  "address": "2405 E. College Way\nMount Vernon\nWA\n98273",
+  "city": "Mount Vernon",
+  "coord": [
+    48.437194,
+    -122.30894
+  ],
+  "web": "www.skagit.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:236638",
+    "opeid:00379200"
+  ]
+}

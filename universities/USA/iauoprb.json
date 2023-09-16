@@ -1,0 +1,17 @@
+{
+  "id": "iauoprb",
+  "countryIsoAlpha3": "USA",
+  "name": "Inter American University of Puerto Rico-Barranquitas",
+  "address": "Bo Helechal Highway 156 Intersection 719\nBarranquitas\nPR\n00794",
+  "city": "Barranquitas",
+  "coord": [
+    18.182777,
+    -66.303153
+  ],
+  "web": "www.br.inter.edu/",
+  "system": "uidpr-201530",
+  "references": [
+    "usunitid:242644",
+    "opeid:00502700"
+  ]
+}

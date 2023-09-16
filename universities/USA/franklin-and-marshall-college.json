@@ -1,0 +1,23 @@
+{
+  "id": "franklin-and-marshall-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Franklin and Marshall College",
+  "address": "College Ave\nLancaster\nPA\n17604-3003",
+  "city": "Lancaster",
+  "coord": [
+    40.048045,
+    -76.319037
+  ],
+  "alternativeNames": [
+    "Franklin & Marshall College",
+    "Franklin & Marshall",
+    "Franklin and Marshall",
+    "F&M",
+    "FandM"
+  ],
+  "web": "www.fandm.edu/",
+  "references": [
+    "usunitid:212577",
+    "opeid:00326500"
+  ]
+}

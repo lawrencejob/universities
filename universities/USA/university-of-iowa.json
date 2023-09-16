@@ -1,0 +1,19 @@
+{
+  "id": "university-of-iowa",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Iowa",
+  "address": "101 Jessup Hall\nIowa City\nIA\n52242-1316",
+  "city": "Iowa City",
+  "coord": [
+    41.661935,
+    -91.536425
+  ],
+  "alternativeNames": [
+    "Iowa"
+  ],
+  "web": "www.uiowa.edu/",
+  "references": [
+    "usunitid:153658",
+    "opeid:00189200"
+  ]
+}

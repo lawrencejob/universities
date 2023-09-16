@@ -1,0 +1,16 @@
+{
+  "id": "ozark-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ozark Christian College",
+  "address": "1111 N Main St\nJoplin\nMO\n64801",
+  "city": "Joplin",
+  "coord": [
+    37.103172,
+    -94.510622
+  ],
+  "web": "www.occ.edu/",
+  "references": [
+    "usunitid:178679",
+    "opeid:02202700"
+  ]
+}

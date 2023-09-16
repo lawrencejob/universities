@@ -1,0 +1,17 @@
+{
+  "id": "osucfhs",
+  "countryIsoAlpha3": "USA",
+  "name": "Oklahoma State University Center for Health Sciences",
+  "address": "1111 W 17th St\nTulsa\nOK\n74107-1898",
+  "city": "Tulsa",
+  "coord": [
+    36.137977,
+    -96.005702
+  ],
+  "web": "https://medicine.okstate.edu/",
+  "system": "ossohe-140030",
+  "references": [
+    "usunitid:207315",
+    "opeid:01128200"
+  ]
+}

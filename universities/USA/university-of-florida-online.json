@@ -1,0 +1,17 @@
+{
+  "id": "university-of-florida-online",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Florida-Online",
+  "address": "341 Tigert Hall  300 SW 13th St\nGainesville\nFL\n32611",
+  "city": "Gainesville",
+  "coord": [
+    29.649413,
+    -82.339848
+  ],
+  "web": "www.ufonline.ufl.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:484473",
+    "opeid:00153500"
+  ]
+}

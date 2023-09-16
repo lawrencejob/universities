@@ -1,0 +1,16 @@
+{
+  "id": "wake-forest-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wake Forest University",
+  "address": "1834 Wake Forest Road\nWinston-Salem\nNC\n27106",
+  "city": "Winston-Salem",
+  "coord": [
+    36.133609,
+    -80.277446
+  ],
+  "web": "www.wfu.edu/",
+  "references": [
+    "usunitid:199847",
+    "opeid:00297800"
+  ]
+}

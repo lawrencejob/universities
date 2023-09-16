@@ -1,0 +1,16 @@
+{
+  "id": "luther-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Luther Seminary",
+  "address": "2481 Como Ave\nSaint Paul\nMN\n55108-1496",
+  "city": "Saint Paul",
+  "coord": [
+    44.984629,
+    -93.196422
+  ],
+  "web": "https://www.luthersem.edu/",
+  "references": [
+    "usunitid:173896",
+    "opeid:00235700"
+  ]
+}

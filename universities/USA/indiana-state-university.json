@@ -1,0 +1,19 @@
+{
+  "id": "indiana-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana State University",
+  "address": "210 N 7th St\nTerre Haute\nIN\n47809",
+  "city": "Terre Haute",
+  "coord": [
+    39.469073,
+    -87.407846
+  ],
+  "alternativeNames": [
+    "Indiana State  ISU"
+  ],
+  "web": "https://www.indstate.edu/",
+  "references": [
+    "usunitid:151324",
+    "opeid:00180700"
+  ]
+}

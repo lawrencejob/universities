@@ -1,0 +1,16 @@
+{
+  "id": "ursuline-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ursuline College",
+  "address": "2550 Lander Rd\nPepper Pike\nOH\n44124",
+  "city": "Pepper Pike",
+  "coord": [
+    41.497035,
+    -81.465118
+  ],
+  "web": "www.ursuline.edu/",
+  "references": [
+    "usunitid:206349",
+    "opeid:00313400"
+  ]
+}

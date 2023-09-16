@@ -1,0 +1,17 @@
+{
+  "id": "fremont-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Fremont College",
+  "address": "18000 Studebaker Road Suite 900A\nCerritos\nCA\n90703",
+  "city": "Cerritos",
+  "coord": [
+    33.868382,
+    -118.097019
+  ],
+  "web": "https://www.fremont.edu/",
+  "system": "select-education-group-300580",
+  "references": [
+    "usunitid:372073",
+    "opeid:03039900"
+  ]
+}

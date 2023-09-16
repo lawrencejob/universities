@@ -1,0 +1,16 @@
+{
+  "id": "clarkson-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Clarkson College",
+  "address": "101 S 42nd St\nOmaha\nNE\n68131-2739",
+  "city": "Omaha",
+  "coord": [
+    41.259165,
+    -95.974847
+  ],
+  "web": "www.clarksoncollege.edu/",
+  "references": [
+    "usunitid:180832",
+    "opeid:00986200"
+  ]
+}

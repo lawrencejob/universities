@@ -1,0 +1,16 @@
+{
+  "id": "new-mexico-highlands-university",
+  "countryIsoAlpha3": "USA",
+  "name": "New Mexico Highlands University",
+  "address": "803 University Ave\nLas Vegas\nNM\n87701",
+  "city": "Las Vegas",
+  "coord": [
+    35.596233,
+    -105.219197
+  ],
+  "web": "www.nmhu.edu/",
+  "references": [
+    "usunitid:187897",
+    "opeid:00265300"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "mcmurry-university",
+  "countryIsoAlpha3": "USA",
+  "name": "McMurry University",
+  "address": "S 14th and Sayles Blvd\nAbilene\nTX\n79697",
+  "city": "Abilene",
+  "coord": [
+    32.429776,
+    -99.748682
+  ],
+  "alternativeNames": [
+    "McMurry College",
+    "McM",
+    "McM University",
+    "McM College",
+    "Mcmurry University",
+    "Mcmurry College",
+    "McMurry",
+    "Mcmurry"
+  ],
+  "web": "https://mcm.edu/",
+  "references": [
+    "usunitid:226587",
+    "opeid:00359100"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "kansas-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Kansas Christian College",
+  "address": "7401 Metcalf\nOverland Park\nKS\n66204-1975",
+  "city": "Overland Park",
+  "coord": [
+    38.994848,
+    -94.666878
+  ],
+  "web": "https://www.kansaschristian.edu/",
+  "references": [
+    "usunitid:155308",
+    "opeid:02168900"
+  ]
+}

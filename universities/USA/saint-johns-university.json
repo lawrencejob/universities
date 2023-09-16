@@ -1,0 +1,19 @@
+{
+  "id": "saint-johns-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Johns University",
+  "address": "2850 Abbey Plaza\nCollegeville\nMN\n56321",
+  "city": "Collegeville",
+  "coord": [
+    45.580075,
+    -94.393621
+  ],
+  "alternativeNames": [
+    "Saint John's"
+  ],
+  "web": "https://csbsju.edu/",
+  "references": [
+    "usunitid:174792",
+    "opeid:00237900"
+  ]
+}

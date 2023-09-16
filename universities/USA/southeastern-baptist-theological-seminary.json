@@ -1,0 +1,19 @@
+{
+  "id": "southeastern-baptist-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Southeastern Baptist Theological Seminary",
+  "address": "120 S. Wingate Street\nWake Forest\nNC\n27587-1889",
+  "city": "Wake Forest",
+  "coord": [
+    35.981858,
+    -78.513755
+  ],
+  "alternativeNames": [
+    "SEBTS"
+  ],
+  "web": "www.sebts.edu/",
+  "references": [
+    "usunitid:199759",
+    "opeid:00296300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "kenrick-glennon-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Kenrick Glennon Seminary",
+  "address": "5200 Glennon Dr\nSaint Louis\nMO\n63119-4399",
+  "city": "Saint Louis",
+  "coord": [
+    38.584608,
+    -90.324024
+  ],
+  "web": "www.kenrick.edu/",
+  "references": [
+    "usunitid:177816",
+    "opeid:00247600"
+  ]
+}

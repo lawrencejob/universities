@@ -1,0 +1,19 @@
+{
+  "id": "vpiasu",
+  "countryIsoAlpha3": "USA",
+  "name": "Virginia Polytechnic Institute and State University",
+  "address": "210 Burruss Hall, 800 Drillfield Dr.\nBlacksburg\nVA\n24061-0131",
+  "city": "Blacksburg",
+  "coord": [
+    37.229012,
+    -80.423675
+  ],
+  "alternativeNames": [
+    "Virginia Tech"
+  ],
+  "web": "www.vt.edu/",
+  "references": [
+    "usunitid:233921",
+    "opeid:00375400"
+  ]
+}

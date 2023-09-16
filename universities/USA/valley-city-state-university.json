@@ -1,0 +1,20 @@
+{
+  "id": "valley-city-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Valley City State University",
+  "address": "101 College St SW\nValley City\nND\n58072",
+  "city": "Valley City",
+  "coord": [
+    46.918517,
+    -98.00389
+  ],
+  "alternativeNames": [
+    "VCSU"
+  ],
+  "web": "www.vcsu.edu/",
+  "system": "north-dakota-university-system-138010",
+  "references": [
+    "usunitid:200572",
+    "opeid:00300800"
+  ]
+}

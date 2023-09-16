@@ -1,0 +1,19 @@
+{
+  "id": "new-saint-andrews-college",
+  "countryIsoAlpha3": "USA",
+  "name": "New Saint Andrews College",
+  "address": "405 S. Main Street\nMoscow\nID\n83843-1525",
+  "city": "Moscow",
+  "coord": [
+    46.731422,
+    -117.001804
+  ],
+  "alternativeNames": [
+    "NSA"
+  ],
+  "web": "nsa.edu/",
+  "references": [
+    "usunitid:440396",
+    "opeid:04150200"
+  ]
+}

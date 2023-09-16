@@ -1,0 +1,20 @@
+{
+  "id": "university-of-the-south",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of the South",
+  "address": "735 University Avenue\nSewanee\nTN\n37383-1000",
+  "city": "Sewanee",
+  "coord": [
+    35.204719,
+    -85.920179
+  ],
+  "alternativeNames": [
+    "Sewanee",
+    "University of the South"
+  ],
+  "web": "www.sewanee.edu/",
+  "references": [
+    "usunitid:221519",
+    "opeid:00353400"
+  ]
+}

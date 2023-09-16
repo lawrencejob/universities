@@ -1,0 +1,20 @@
+{
+  "id": "mercy-college-of-ohio",
+  "countryIsoAlpha3": "USA",
+  "name": "Mercy College of Ohio",
+  "address": "2221 Madison Avenue\nToledo\nOH\n43604-1132",
+  "city": "Toledo",
+  "coord": [
+    41.658319,
+    -83.552538
+  ],
+  "alternativeNames": [
+    "Mercy College"
+  ],
+  "web": "www.mercycollege.edu/",
+  "system": "mercy-200880",
+  "references": [
+    "usunitid:203960",
+    "opeid:03097000"
+  ]
+}

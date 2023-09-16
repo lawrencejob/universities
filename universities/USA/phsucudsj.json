@@ -1,0 +1,16 @@
+{
+  "id": "phsucudsj",
+  "countryIsoAlpha3": "USA",
+  "name": "Ponce Health Sciences University-Centro Universitario de San Juan",
+  "address": "Calle Rosales, Esq San Antonio Parada 26 1/2\nSanturce\nPR\n00914-8505",
+  "city": "Santurce",
+  "coord": [
+    18.441175,
+    -66.059619
+  ],
+  "web": "https://www.psm.edu/",
+  "references": [
+    "usunitid:492704",
+    "opeid:02482401"
+  ]
+}

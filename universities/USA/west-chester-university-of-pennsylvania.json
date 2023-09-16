@@ -1,0 +1,20 @@
+{
+  "id": "west-chester-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "West Chester University of Pennsylvania",
+  "address": "University Avenue and High Street\nWest Chester\nPA\n19383",
+  "city": "West Chester",
+  "coord": [
+    39.953398,
+    -75.59812
+  ],
+  "alternativeNames": [
+    "WCU"
+  ],
+  "web": "https://www.wcupa.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:216764",
+    "opeid:00332800"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "pennsylvania-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "The Pennsylvania State University",
+  "address": "201 Old Main\nUniversity Park\nPA\n16802-1503",
+  "city": "University Park",
+  "coord": [
+    40.7965,
+    -77.862848
+  ],
+  "alternativeNames": [
+    "Penn State"
+  ],
+  "web": "https://www.psu.edu/",
+  "system": "pennsylvania-state-university-142060",
+  "references": [
+    "usunitid:495767",
+    "opeid:00332900"
+  ]
+}

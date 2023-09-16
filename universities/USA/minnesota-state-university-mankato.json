@@ -1,0 +1,17 @@
+{
+  "id": "minnesota-state-university-mankato",
+  "countryIsoAlpha3": "USA",
+  "name": "Minnesota State University-Mankato",
+  "address": "South Rd and Ellis Ave\nMankato\nMN\n56001",
+  "city": "Mankato",
+  "coord": [
+    44.146712,
+    -93.99945
+  ],
+  "web": "https://mankato.mnsu.edu/",
+  "system": "mscau-127010",
+  "references": [
+    "usunitid:173920",
+    "opeid:00236000"
+  ]
+}

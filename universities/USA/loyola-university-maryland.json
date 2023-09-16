@@ -1,0 +1,16 @@
+{
+  "id": "loyola-university-maryland",
+  "countryIsoAlpha3": "USA",
+  "name": "Loyola University Maryland",
+  "address": "4501 N Charles St\nBaltimore\nMD\n21210-2699",
+  "city": "Baltimore",
+  "coord": [
+    39.346358,
+    -76.621872
+  ],
+  "web": "www.loyola.edu/",
+  "references": [
+    "usunitid:163046",
+    "opeid:00207800"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "tcsoppala",
+  "countryIsoAlpha3": "USA",
+  "name": "The Chicago School of Professional Psychology at Los Angeles",
+  "address": "707 Wilshire Boulevard\nLos Angeles\nCA\n90017",
+  "city": "Los Angeles",
+  "coord": [
+    34.049478,
+    -118.257045
+  ],
+  "web": "https://www.thechicagoschool.edu/los-angeles/",
+  "system": "tcsopp-201460",
+  "references": [
+    "usunitid:455664",
+    "opeid:02155300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "state-college-of-florida-manatee-sarasota",
+  "countryIsoAlpha3": "USA",
+  "name": "State College of Florida-Manatee-Sarasota",
+  "address": "5840 26th St W\nBradenton\nFL\n34207",
+  "city": "Bradenton",
+  "coord": [
+    27.43804,
+    -82.590887
+  ],
+  "alternativeNames": [
+    "SCF"
+  ],
+  "web": "www.scf.edu/",
+  "references": [
+    "usunitid:135391",
+    "opeid:00150400"
+  ]
+}

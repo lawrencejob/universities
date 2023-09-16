@@ -1,0 +1,20 @@
+{
+  "id": "coppin-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Coppin State University",
+  "address": "2500 West North Avenue\nBaltimore\nMD\n21216-3698",
+  "city": "Baltimore",
+  "coord": [
+    39.311258,
+    -76.658687
+  ],
+  "alternativeNames": [
+    "Coppin"
+  ],
+  "web": "www.coppin.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:162283",
+    "opeid:00206800"
+  ]
+}

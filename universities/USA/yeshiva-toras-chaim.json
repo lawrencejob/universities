@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-toras-chaim",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Toras Chaim",
+  "address": "999 Ridge Ave\nLakewood\nNJ\n08701",
+  "city": "Lakewood",
+  "coord": [
+    40.098692,
+    -74.182143
+  ],
+  "web": "https://ytclakewood.com/",
+  "references": [
+    "usunitid:451398",
+    "opeid:04131100"
+  ]
+}

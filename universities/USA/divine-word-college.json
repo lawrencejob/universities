@@ -1,0 +1,16 @@
+{
+  "id": "divine-word-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Divine Word College",
+  "address": "102 Jacoby Dr SW\nEpworth\nIA\n52045",
+  "city": "Epworth",
+  "coord": [
+    42.441721,
+    -90.934578
+  ],
+  "web": "www.dwci.edu/",
+  "references": [
+    "usunitid:153241",
+    "opeid:00185800"
+  ]
+}

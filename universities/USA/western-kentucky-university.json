@@ -1,0 +1,19 @@
+{
+  "id": "western-kentucky-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Kentucky University",
+  "address": "1906 College Heights Blvd\nBowling Green\nKY\n42101-1000",
+  "city": "Bowling Green",
+  "coord": [
+    36.985035,
+    -86.456828
+  ],
+  "alternativeNames": [
+    "WKU, HILLTOPPERS"
+  ],
+  "web": "www.wku.edu/",
+  "references": [
+    "usunitid:157951",
+    "opeid:00200200"
+  ]
+}

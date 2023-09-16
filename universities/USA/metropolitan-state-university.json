@@ -1,0 +1,17 @@
+{
+  "id": "metropolitan-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Metropolitan State University",
+  "address": "700 East Seventh Street\nSaint Paul\nMN\n55106-5000",
+  "city": "Saint Paul",
+  "coord": [
+    44.957256,
+    -93.074361
+  ],
+  "web": "www.metrostate.edu/",
+  "system": "mscau-127010",
+  "references": [
+    "usunitid:174020",
+    "opeid:01037400"
+  ]
+}

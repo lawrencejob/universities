@@ -1,0 +1,19 @@
+{
+  "id": "dragon-rises-college-of-oriental-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Dragon Rises College of Oriental Medicine",
+  "address": "1000 NE 16th Ave., Building F\nGainesville\nFL\n32601",
+  "city": "Gainesville",
+  "coord": [
+    29.667368,
+    -82.312769
+  ],
+  "alternativeNames": [
+    "Dragon Rises College"
+  ],
+  "web": "www.dragonrises.edu/",
+  "references": [
+    "usunitid:449481",
+    "opeid:03888300"
+  ]
+}

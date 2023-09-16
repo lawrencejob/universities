@@ -1,0 +1,19 @@
+{
+  "id": "lionel-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lionel University",
+  "address": "1015 Mark Avenue\nCarpinteria\nCA\n93013-2912",
+  "city": "Carpinteria",
+  "coord": [
+    34.38768,
+    -119.486417
+  ],
+  "alternativeNames": [
+    "Lionel"
+  ],
+  "web": "lionel.edu/",
+  "references": [
+    "usunitid:485519",
+    "opeid:04243400"
+  ]
+}

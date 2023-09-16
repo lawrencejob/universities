@@ -1,0 +1,19 @@
+{
+  "id": "depauw-university",
+  "countryIsoAlpha3": "USA",
+  "name": "DePauw University",
+  "address": "313 S Locust St\nGreencastle\nIN\n46135-1772",
+  "city": "Greencastle",
+  "coord": [
+    39.640904,
+    -86.860363
+  ],
+  "alternativeNames": [
+    "DePauw"
+  ],
+  "web": "www.depauw.edu/",
+  "references": [
+    "usunitid:150400",
+    "opeid:00179200"
+  ]
+}

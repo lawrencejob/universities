@@ -1,0 +1,17 @@
+{
+  "id": "university-of-tennessee-knoxville",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Tennessee-Knoxville",
+  "address": "527 Andy Holt Tower\nKnoxville\nTN\n37996",
+  "city": "Knoxville",
+  "coord": [
+    35.952082,
+    -83.925852
+  ],
+  "web": "www.utk.edu/",
+  "system": "university-of-tennessee-system-147020",
+  "references": [
+    "usunitid:221759",
+    "opeid:00353000"
+  ]
+}

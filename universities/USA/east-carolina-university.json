@@ -1,0 +1,20 @@
+{
+  "id": "east-carolina-university",
+  "countryIsoAlpha3": "USA",
+  "name": "East Carolina University",
+  "address": "East 5th Street\nGreenville\nNC\n27858-4353",
+  "city": "Greenville",
+  "coord": [
+    35.607186,
+    -77.368291
+  ],
+  "alternativeNames": [
+    "ECU"
+  ],
+  "web": "www.ecu.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:198464",
+    "opeid:00292300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "university-of-the-west",
+  "countryIsoAlpha3": "USA",
+  "name": "University of the West",
+  "address": "1409 Walnut Grove Ave\nRosemead\nCA\n91770",
+  "city": "Rosemead",
+  "coord": [
+    34.045985,
+    -118.082964
+  ],
+  "alternativeNames": [
+    "UWest"
+  ],
+  "web": "www.uwest.edu/",
+  "references": [
+    "usunitid:449870",
+    "opeid:03696300"
+  ]
+}

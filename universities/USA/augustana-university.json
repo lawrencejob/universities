@@ -1,0 +1,19 @@
+{
+  "id": "augustana-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Augustana University",
+  "address": "2001 S Summit Ave\nSioux Falls\nSD\n57197-0001",
+  "city": "Sioux Falls",
+  "coord": [
+    43.525148,
+    -96.736975
+  ],
+  "alternativeNames": [
+    "Augie  Augustana College(SD)  Augustana University"
+  ],
+  "web": "www.augie.edu/",
+  "references": [
+    "usunitid:219000",
+    "opeid:00345800"
+  ]
+}

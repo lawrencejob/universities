@@ -1,0 +1,16 @@
+{
+  "id": "pfeiffer-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Pfeiffer University",
+  "address": "48380 US Hwy 52N\nMisenheimer\nNC\n28109-0960",
+  "city": "Misenheimer",
+  "coord": [
+    35.484696,
+    -80.283168
+  ],
+  "web": "www.pfeiffer.edu/",
+  "references": [
+    "usunitid:199306",
+    "opeid:00295500"
+  ]
+}

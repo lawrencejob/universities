@@ -1,0 +1,16 @@
+{
+  "id": "howard-payne-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Howard Payne University",
+  "address": "1000 Fisk St.\nBrownwood\nTX\n76801-2794",
+  "city": "Brownwood",
+  "coord": [
+    31.716467,
+    -98.985204
+  ],
+  "web": "www.hputx.edu/",
+  "references": [
+    "usunitid:225548",
+    "opeid:00357500"
+  ]
+}

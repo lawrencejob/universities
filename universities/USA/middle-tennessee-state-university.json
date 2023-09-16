@@ -1,0 +1,16 @@
+{
+  "id": "middle-tennessee-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Middle Tennessee State University",
+  "address": "1301 East Main Street\nMurfreesboro\nTN\n37132",
+  "city": "Murfreesboro",
+  "coord": [
+    35.848005,
+    -86.360618
+  ],
+  "web": "www.mtsu.edu/",
+  "references": [
+    "usunitid:220978",
+    "opeid:00351000"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "midwest-college-of-oriental-medicine-racine",
+  "countryIsoAlpha3": "USA",
+  "name": "Midwest College of Oriental Medicine-Racine",
+  "address": "6232 Bankers Road\nRacine\nWI\n53403-9747",
+  "city": "Racine",
+  "coord": [
+    42.678051,
+    -87.856679
+  ],
+  "web": "www.acupuncture.edu/",
+  "system": "acupuncture-center-inc-300120",
+  "references": [
+    "usunitid:383020",
+    "opeid:03061200"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kent-state-university-at-trumbull",
+  "countryIsoAlpha3": "USA",
+  "name": "Kent State University at Trumbull",
+  "address": "4314 Mahoning Ave N.W.\nWarren\nOH\n44483",
+  "city": "Warren",
+  "coord": [
+    41.278748,
+    -80.836233
+  ],
+  "web": "www.kent.edu/trumbull",
+  "system": "university-system-of-ohio-139090",
+  "references": [
+    "usunitid:203474",
+    "opeid:00305104"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-texas",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Texas",
+  "address": "4800 Regent Blvd., Ste. 200\nIrving\nTX\n75063",
+  "city": "Irving",
+  "coord": [
+    32.934524,
+    -97.012494
+  ],
+  "alternativeNames": [
+    "DeVry University-Austin  DeVry University-Irving  DeVry University-San Antonio"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482635",
+    "opeid:01072724"
+  ]
+}

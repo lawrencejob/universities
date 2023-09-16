@@ -1,0 +1,17 @@
+{
+  "id": "university-of-minnesota-rochester",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Minnesota-Rochester",
+  "address": "111 South Broadway, Suite 300\nRochester\nMN\n55904",
+  "city": "Rochester",
+  "coord": [
+    44.022339,
+    -92.463471
+  ],
+  "web": "https://r.umn.edu/",
+  "system": "university-of-minnesota-127020",
+  "references": [
+    "usunitid:456959",
+    "opeid:00396903"
+  ]
+}

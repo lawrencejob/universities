@@ -1,0 +1,16 @@
+{
+  "id": "huntington-university-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Huntington University of Health Sciences",
+  "address": "118 Legacy View Way\nKnoxville\nTN\n37918-8230",
+  "city": "Knoxville",
+  "coord": [
+    36.027559,
+    -83.99327
+  ],
+  "web": "https://www.huhs.edu/",
+  "references": [
+    "usunitid:488068",
+    "opeid:04244800"
+  ]
+}

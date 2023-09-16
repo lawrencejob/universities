@@ -1,0 +1,16 @@
+{
+  "id": "assumption-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Assumption University",
+  "address": "500 Salisbury St\nWorcester\nMA\n01609-1296",
+  "city": "Worcester",
+  "coord": [
+    42.294226,
+    -71.828991
+  ],
+  "web": "https://www.assumption.edu/",
+  "references": [
+    "usunitid:164562",
+    "opeid:00211800"
+  ]
+}

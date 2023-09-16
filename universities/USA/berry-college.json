@@ -1,0 +1,16 @@
+{
+  "id": "berry-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Berry College",
+  "address": "2277 Martha Berry Hwy NW\nMount Berry\nGA\n30149",
+  "city": "Mount Berry",
+  "coord": [
+    34.290414,
+    -85.189202
+  ],
+  "web": "https://www.berry.edu/",
+  "references": [
+    "usunitid:139144",
+    "opeid:00155400"
+  ]
+}

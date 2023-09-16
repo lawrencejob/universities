@@ -1,0 +1,20 @@
+{
+  "id": "hussian-college-daymar-college-clarksville",
+  "countryIsoAlpha3": "USA",
+  "name": "Hussian College-Daymar College Clarksville",
+  "address": "2691 Trenton Road\nClarksville\nTN\n37040",
+  "city": "Clarksville",
+  "coord": [
+    36.582865,
+    -87.312856
+  ],
+  "alternativeNames": [
+    "Hussian College - Daymar College Clarksville"
+  ],
+  "web": "www.daymarcollege.edu/",
+  "system": "hussian-college-inc-302380",
+  "references": [
+    "usunitid:368443",
+    "opeid:00746904"
+  ]
+}

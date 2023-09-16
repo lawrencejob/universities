@@ -1,0 +1,17 @@
+{
+  "id": "whitworth-university-adult-degree-programs",
+  "countryIsoAlpha3": "USA",
+  "name": "Whitworth University-Adult Degree Programs",
+  "address": "300 W Hawthorne Rd\nSpokane\nWA\n99251",
+  "city": "Spokane",
+  "coord": [
+    47.751642,
+    -117.411568
+  ],
+  "web": "https://www.whitworth.edu/cms/",
+  "system": "whitworth-university-201570",
+  "references": [
+    "usunitid:475200",
+    "opeid:00380400"
+  ]
+}

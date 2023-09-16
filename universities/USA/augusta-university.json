@@ -1,0 +1,17 @@
+{
+  "id": "augusta-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Augusta University",
+  "address": "1120 15th St\nAugusta\nGA\n30912",
+  "city": "Augusta",
+  "coord": [
+    33.47037,
+    -81.989071
+  ],
+  "web": "www.augusta.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:482149",
+    "opeid:00157900"
+  ]
+}

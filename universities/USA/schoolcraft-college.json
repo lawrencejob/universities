@@ -1,0 +1,16 @@
+{
+  "id": "schoolcraft-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Schoolcraft College",
+  "address": "18600 Haggerty Road\nLivonia\nMI\n48152-2696",
+  "city": "Livonia",
+  "coord": [
+    42.419279,
+    -83.430958
+  ],
+  "web": "www.schoolcraft.edu/",
+  "references": [
+    "usunitid:172200",
+    "opeid:00231500"
+  ]
+}

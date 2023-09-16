@@ -1,0 +1,20 @@
+{
+  "id": "florida-atlantic-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida Atlantic University",
+  "address": "777 Glades Rd, Administration Bldg., Room 339\nBoca Raton\nFL\n33431-0991",
+  "city": "Boca Raton",
+  "coord": [
+    26.372421,
+    -80.102978
+  ],
+  "alternativeNames": [
+    "FAU"
+  ],
+  "web": "www.fau.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:133669",
+    "opeid:00148100"
+  ]
+}

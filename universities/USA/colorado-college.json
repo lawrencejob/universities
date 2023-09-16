@@ -1,0 +1,16 @@
+{
+  "id": "colorado-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Colorado College",
+  "address": "14. E Cache La Poudre St.\nColorado Springs\nCO\n80903",
+  "city": "Colorado Springs",
+  "coord": [
+    38.84886,
+    -104.822697
+  ],
+  "web": "www.coloradocollege.edu/",
+  "references": [
+    "usunitid:126678",
+    "opeid:00134700"
+  ]
+}

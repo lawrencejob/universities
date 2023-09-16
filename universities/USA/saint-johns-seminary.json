@@ -1,0 +1,16 @@
+{
+  "id": "saint-johns-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint John's Seminary",
+  "address": "127 Lake Street\nBrighton\nMA\n02135-3846",
+  "city": "Brighton",
+  "coord": [
+    42.344146,
+    -71.161998
+  ],
+  "web": "www.sjs.edu/",
+  "references": [
+    "usunitid:167677",
+    "opeid:00221400"
+  ]
+}

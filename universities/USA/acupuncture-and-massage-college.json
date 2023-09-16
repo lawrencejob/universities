@@ -1,0 +1,16 @@
+{
+  "id": "acupuncture-and-massage-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Acupuncture and Massage College",
+  "address": "10506 N Kendall Drive\nMiami\nFL\n33176",
+  "city": "Miami",
+  "coord": [
+    25.686382,
+    -80.364141
+  ],
+  "web": "www.amcollege.edu/",
+  "references": [
+    "usunitid:439969",
+    "opeid:03414500"
+  ]
+}

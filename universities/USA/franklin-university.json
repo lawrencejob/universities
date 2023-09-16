@@ -1,0 +1,16 @@
+{
+  "id": "franklin-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Franklin University",
+  "address": "201 S Grant Ave\nColumbus\nOH\n43215-5399",
+  "city": "Columbus",
+  "coord": [
+    39.95831,
+    -82.990375
+  ],
+  "web": "www.franklin.edu/",
+  "references": [
+    "usunitid:202806",
+    "opeid:00304600"
+  ]
+}

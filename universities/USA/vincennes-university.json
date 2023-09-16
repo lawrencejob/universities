@@ -1,0 +1,16 @@
+{
+  "id": "vincennes-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Vincennes University",
+  "address": "1002 N First St\nVincennes\nIN\n47591",
+  "city": "Vincennes",
+  "coord": [
+    38.686318,
+    -87.523407
+  ],
+  "web": "https://www.vinu.edu/",
+  "references": [
+    "usunitid:152637",
+    "opeid:00184300"
+  ]
+}

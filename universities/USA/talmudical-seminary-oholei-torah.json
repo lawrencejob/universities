@@ -1,0 +1,16 @@
+{
+  "id": "talmudical-seminary-oholei-torah",
+  "countryIsoAlpha3": "USA",
+  "name": "Talmudical Seminary Oholei Torah",
+  "address": "667 Eastern Pky\nBrooklyn\nNY\n11213",
+  "city": "Brooklyn",
+  "coord": [
+    40.670089,
+    -73.945759
+  ],
+  "web": "www.tsot.edu/",
+  "references": [
+    "usunitid:196431",
+    "opeid:01201100"
+  ]
+}

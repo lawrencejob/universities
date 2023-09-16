@@ -1,0 +1,25 @@
+{
+  "id": "university-of-north-texas-health-science-center",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Texas Health Science Center",
+  "address": "3500 Camp Bowie Blvd\nFort Worth\nTX\n76107-2699",
+  "city": "Fort Worth",
+  "coord": [
+    32.749907,
+    -97.369138
+  ],
+  "alternativeNames": [
+    "UNT Health Science Center",
+    "UNTHSC",
+    "University of North Texas Health Sciences Center at Fort Worth",
+    "UNT Health Sciences Center",
+    "Texas College of Osteopathic Medicine",
+    "TCOM"
+  ],
+  "web": "www.unthsc.edu/",
+  "system": "uonts-148080",
+  "references": [
+    "usunitid:228909",
+    "opeid:00976800"
+  ]
+}

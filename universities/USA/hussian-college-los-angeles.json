@@ -1,0 +1,17 @@
+{
+  "id": "hussian-college-los-angeles",
+  "countryIsoAlpha3": "USA",
+  "name": "Hussian College-Los Angeles",
+  "address": "1201 W. 5th Street\nLos Angeles\nCA\n90017-2019",
+  "city": "Los Angeles",
+  "coord": [
+    34.054877,
+    -118.26069
+  ],
+  "web": "relativityschool.org/",
+  "system": "hussian-college-inc-302380",
+  "references": [
+    "usunitid:486965",
+    "opeid:00746901"
+  ]
+}

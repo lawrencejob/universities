@@ -1,0 +1,19 @@
+{
+  "id": "idaho-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Idaho State University",
+  "address": "921 S 8th Ave\nPocatello\nID\n83209",
+  "city": "Pocatello",
+  "coord": [
+    42.863832,
+    -112.432312
+  ],
+  "alternativeNames": [
+    "ISU"
+  ],
+  "web": "www.isu.edu/",
+  "references": [
+    "usunitid:142276",
+    "opeid:00162000"
+  ]
+}

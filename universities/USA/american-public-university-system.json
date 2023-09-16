@@ -1,0 +1,20 @@
+{
+  "id": "american-public-university-system",
+  "countryIsoAlpha3": "USA",
+  "name": "American Public University System",
+  "address": "111 W Congress St\nCharles Town\nWV\n25414",
+  "city": "Charles Town",
+  "coord": [
+    39.287826,
+    -77.860121
+  ],
+  "alternativeNames": [
+    "American Military University  American Public University"
+  ],
+  "web": "https://www.apus.edu/",
+  "system": "american-public-education-inc-300320",
+  "references": [
+    "usunitid:449339",
+    "opeid:03819300"
+  ]
+}

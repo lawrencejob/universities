@@ -1,0 +1,19 @@
+{
+  "id": "union-institute-and-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Union Institute & University",
+  "address": "2090 Florence Avenue\nCincinnati\nOH\n45206",
+  "city": "Cincinnati",
+  "coord": [
+    39.119091,
+    -84.497652
+  ],
+  "alternativeNames": [
+    "Union, UI&U"
+  ],
+  "web": "https://www.myunion.edu/",
+  "references": [
+    "usunitid:206279",
+    "opeid:01092300"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-central-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Central Florida",
+  "address": "4000 Central Florida Blvd\nOrlando\nFL\n32816",
+  "city": "Orlando",
+  "coord": [
+    28.602159,
+    -81.200889
+  ],
+  "alternativeNames": [
+    "UCF"
+  ],
+  "web": "www.ucf.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:132903",
+    "opeid:00395400"
+  ]
+}

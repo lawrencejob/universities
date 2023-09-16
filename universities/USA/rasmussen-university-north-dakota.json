@@ -1,0 +1,17 @@
+{
+  "id": "rasmussen-university-north-dakota",
+  "countryIsoAlpha3": "USA",
+  "name": "Rasmussen University-North Dakota",
+  "address": "4012 19th Avenue SW\nFargo\nND\n58103-7196",
+  "city": "Fargo",
+  "coord": [
+    46.848362,
+    -96.848937
+  ],
+  "web": "https://rasmussen.edu/",
+  "system": "rasmussen-college-llc-303910",
+  "references": [
+    "usunitid:200013",
+    "opeid:00869408"
+  ]
+}

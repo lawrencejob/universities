@@ -1,0 +1,17 @@
+{
+  "id": "methodist-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Methodist College",
+  "address": "7600 N. Academic Drive\nPeoria\nIL\n61615",
+  "city": "Peoria",
+  "coord": [
+    40.7804,
+    -89.682864
+  ],
+  "web": "www.methodistcol.edu/",
+  "system": "mmcoi-200900",
+  "references": [
+    "usunitid:147129",
+    "opeid:00622800"
+  ]
+}

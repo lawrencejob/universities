@@ -1,0 +1,19 @@
+{
+  "id": "st-bernards-school-of-theology-and-ministry",
+  "countryIsoAlpha3": "USA",
+  "name": "St Bernard's School of Theology and Ministry",
+  "address": "120 French Road\nRochester\nNY\n14618",
+  "city": "Rochester",
+  "coord": [
+    43.102185,
+    -77.526326
+  ],
+  "alternativeNames": [
+    "SBSTM"
+  ],
+  "web": "www.stbernards.edu/",
+  "references": [
+    "usunitid:195155",
+    "opeid:00281500"
+  ]
+}

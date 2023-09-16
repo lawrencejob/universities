@@ -1,0 +1,22 @@
+{
+  "id": "indiana-university-southeast",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana University-Southeast",
+  "address": "4201 Grant Line Rd\nNew Albany\nIN\n47150",
+  "city": "New Albany",
+  "coord": [
+    38.345191,
+    -85.819985
+  ],
+  "alternativeNames": [
+    "IUSE",
+    "IU SE",
+    "IU Southeast"
+  ],
+  "web": "https://ius.edu/",
+  "system": "indiana-university-118020",
+  "references": [
+    "usunitid:151379",
+    "opeid:00181700"
+  ]
+}

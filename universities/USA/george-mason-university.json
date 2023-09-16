@@ -1,0 +1,19 @@
+{
+  "id": "george-mason-university",
+  "countryIsoAlpha3": "USA",
+  "name": "George Mason University",
+  "address": "4400 University Dr\nFairfax\nVA\n22030-4444",
+  "city": "Fairfax",
+  "coord": [
+    38.829976,
+    -77.307428
+  ],
+  "alternativeNames": [
+    "Mason"
+  ],
+  "web": "https://www2.gmu.edu/",
+  "references": [
+    "usunitid:232186",
+    "opeid:00374900"
+  ]
+}

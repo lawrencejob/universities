@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-indiana",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Indiana",
+  "address": "8488 Georgia Street\nMerrillville\nIN\n46410",
+  "city": "Merrillville",
+  "coord": [
+    41.464405,
+    -87.326866
+  ],
+  "alternativeNames": [
+    "DeVry University-Merrillville"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482486",
+    "opeid:01072733"
+  ]
+}

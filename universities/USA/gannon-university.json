@@ -1,0 +1,16 @@
+{
+  "id": "gannon-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Gannon University",
+  "address": "109 W Sixth St\nErie\nPA\n16541-0001",
+  "city": "Erie",
+  "coord": [
+    42.128403,
+    -80.087166
+  ],
+  "web": "www.gannon.edu/",
+  "references": [
+    "usunitid:212601",
+    "opeid:00326600"
+  ]
+}

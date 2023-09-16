@@ -1,0 +1,16 @@
+{
+  "id": "limestone-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Limestone University",
+  "address": "1115 College Drive\nGaffney\nSC\n29340-3799",
+  "city": "Gaffney",
+  "coord": [
+    35.057076,
+    -81.649161
+  ],
+  "web": "www.limestone.edu/",
+  "references": [
+    "usunitid:218238",
+    "opeid:00343600"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "navajo-technical-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Navajo Technical University",
+  "address": "Lower Point Road, State Road 371\nCrownpoint\nNM\n87313-0849",
+  "city": "Crownpoint",
+  "coord": [
+    35.687431,
+    -108.149392
+  ],
+  "alternativeNames": [
+    "Navajo Tech"
+  ],
+  "web": "www.navajotech.edu/",
+  "references": [
+    "usunitid:187596",
+    "opeid:02357600"
+  ]
+}

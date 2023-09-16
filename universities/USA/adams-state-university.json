@@ -1,0 +1,16 @@
+{
+  "id": "adams-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Adams State University",
+  "address": "208 Edgemont Blvd\nAlamosa\nCO\n81101",
+  "city": "Alamosa",
+  "coord": [
+    37.473636,
+    -105.879642
+  ],
+  "web": "www.adams.edu/",
+  "references": [
+    "usunitid:126182",
+    "opeid:00134500"
+  ]
+}

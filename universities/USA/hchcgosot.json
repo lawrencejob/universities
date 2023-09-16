@@ -1,0 +1,16 @@
+{
+  "id": "hchcgosot",
+  "countryIsoAlpha3": "USA",
+  "name": "Hellenic College-Holy Cross Greek Orthodox School of Theology",
+  "address": "50 Goddard Ave\nBrookline\nMA\n02445-7415",
+  "city": "Brookline",
+  "coord": [
+    42.317018,
+    -71.129418
+  ],
+  "web": "www.hchc.edu/",
+  "references": [
+    "usunitid:166054",
+    "opeid:00215400"
+  ]
+}

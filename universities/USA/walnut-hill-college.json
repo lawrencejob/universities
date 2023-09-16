@@ -1,0 +1,17 @@
+{
+  "id": "walnut-hill-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Walnut Hill College",
+  "address": "4207 Walnut St\nPhiladelphia\nPA\n19104",
+  "city": "Philadelphia",
+  "coord": [
+    39.955098,
+    -75.20749
+  ],
+  "web": "www.walnuthillcollege.edu/",
+  "system": "liberatoscioli-inc-302850",
+  "references": [
+    "usunitid:215637",
+    "opeid:02192800"
+  ]
+}

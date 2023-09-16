@@ -1,0 +1,19 @@
+{
+  "id": "colorado-school-of-mines",
+  "countryIsoAlpha3": "USA",
+  "name": "Colorado School of Mines",
+  "address": "1500 Illinois St\nGolden\nCO\n80401",
+  "city": "Golden",
+  "coord": [
+    39.751443,
+    -105.223364
+  ],
+  "alternativeNames": [
+    "Mines"
+  ],
+  "web": "www.mines.edu/",
+  "references": [
+    "usunitid:126775",
+    "opeid:00134800"
+  ]
+}

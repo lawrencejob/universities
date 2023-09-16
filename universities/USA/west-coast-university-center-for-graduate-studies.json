@@ -1,0 +1,17 @@
+{
+  "id": "west-coast-university-center-for-graduate-studies",
+  "countryIsoAlpha3": "USA",
+  "name": "West Coast University-Center for Graduate Studies",
+  "address": "590 North Vermont Avenue\nLos Angeles\nCA\n90004",
+  "city": "Los Angeles",
+  "coord": [
+    34.081505,
+    -118.29131
+  ],
+  "web": "westcoastuniversity.edu/",
+  "system": "west-coast-university-inc-304950",
+  "references": [
+    "usunitid:489858",
+    "opeid:03698307"
+  ]
+}

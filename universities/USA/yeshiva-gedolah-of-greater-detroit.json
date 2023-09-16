@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-gedolah-of-greater-detroit",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedolah of Greater Detroit",
+  "address": "24600 Greenfield Rd\nOak Park\nMI\n48237",
+  "city": "Oak Park",
+  "coord": [
+    42.471924,
+    -83.200754
+  ],
+  "web": "https://www.yeshivagedolahgreaterdetroit.com/",
+  "references": [
+    "usunitid:247773",
+    "opeid:02363800"
+  ]
+}

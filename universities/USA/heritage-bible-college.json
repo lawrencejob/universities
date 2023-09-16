@@ -1,0 +1,16 @@
+{
+  "id": "heritage-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Heritage Bible College",
+  "address": "494 Antioch Church Road\nDunn\nNC\n28334",
+  "city": "Dunn",
+  "coord": [
+    35.307368,
+    -78.664393
+  ],
+  "web": "www.heritagebiblecollege.edu/",
+  "references": [
+    "usunitid:198677",
+    "opeid:03089300"
+  ]
+}

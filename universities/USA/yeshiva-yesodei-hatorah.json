@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-yesodei-hatorah",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Yesodei Hatorah",
+  "address": "2 Yesodei Court\nLakewood\nNJ\n08701-4946",
+  "city": "Lakewood",
+  "coord": [
+    40.065908,
+    -74.202016
+  ],
+  "web": "yeshivayesodeihatorahlakewood.com/",
+  "references": [
+    "usunitid:481438",
+    "opeid:04216100"
+  ]
+}

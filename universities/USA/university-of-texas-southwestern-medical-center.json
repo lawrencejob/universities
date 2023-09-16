@@ -1,0 +1,20 @@
+{
+  "id": "university-of-texas-southwestern-medical-center",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Texas Southwestern Medical Center",
+  "address": "5323 Harry Hines Blvd\nDallas\nTX\n75390-9096",
+  "city": "Dallas",
+  "coord": [
+    32.812307,
+    -96.841156
+  ],
+  "alternativeNames": [
+    "UT Southwestern  UT Southwestern Medical School  UT Southwestern Graduate School of Biomedical Sciences  UT Southwestern Allied Health Sciences School  UTSW Medical School  UTSW Graduate School  UTSW Allied Health School  UTSWMC  UTSWMC Medical School  UTSWMC Graduate School  UTSWMC Allied Health School  University of Texas Southwestern Medical School  University of Texas Southwestern Graduate School of Biomedical Sciences  University of Texas Southwestern Allied Health Sciences School  University of Texas Southwestern School of Health Professions"
+  ],
+  "web": "www.utsouthwestern.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:228635",
+    "opeid:01001900"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "nightingale-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Nightingale College",
+  "address": "175 S Main St Suite 400\nSalt Lake City\nUT\n84111",
+  "city": "Salt Lake City",
+  "coord": [
+    40.76528,
+    -111.890777
+  ],
+  "web": "www.nightingale.edu/",
+  "references": [
+    "usunitid:444787",
+    "opeid:03838300"
+  ]
+}

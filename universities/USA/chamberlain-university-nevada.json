@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-nevada",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Nevada",
+  "address": "9901 Covington Cross Drive\nLas Vegas\nNV\n89144",
+  "city": "Las Vegas",
+  "coord": [
+    36.185176,
+    -115.313525
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Las Vegas"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:486938",
+    "opeid:00638515"
+  ]
+}

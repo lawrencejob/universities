@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-madison",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-Madison",
+  "address": "5218 E. Terrace Dr.\nMadison\nWI\n53718",
+  "city": "Madison",
+  "coord": [
+    43.14415,
+    -89.291561
+  ],
+  "web": "https://www.herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:240392",
+    "opeid:00962100"
+  ]
+}

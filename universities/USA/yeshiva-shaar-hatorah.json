@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-shaar-hatorah",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Shaar Hatorah",
+  "address": "117-06 84 Ave\nKew Gardens\nNY\n11418",
+  "city": "Kew Gardens",
+  "coord": [
+    40.703795,
+    -73.834252
+  ],
+  "web": "shaarhatorah.edu/",
+  "references": [
+    "usunitid:197692",
+    "opeid:02152000"
+  ]
+}

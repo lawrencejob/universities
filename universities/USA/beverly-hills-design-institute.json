@@ -1,0 +1,16 @@
+{
+  "id": "beverly-hills-design-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Beverly Hills Design Institute",
+  "address": "8484 Wilshire Blvd Suite #730\nBeverly Hills\nCA\n90211",
+  "city": "Beverly Hills",
+  "coord": [
+    34.06463,
+    -118.375621
+  ],
+  "web": "https://www.bhdi.edu/",
+  "references": [
+    "usunitid:475635",
+    "opeid:04185500"
+  ]
+}

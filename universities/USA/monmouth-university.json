@@ -1,0 +1,16 @@
+{
+  "id": "monmouth-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Monmouth University",
+  "address": "400 Cedar Ave\nWest Long Branch\nNJ\n07764-1898",
+  "city": "West Long Branch",
+  "coord": [
+    40.280066,
+    -74.006447
+  ],
+  "web": "https://www.monmouth.edu/",
+  "references": [
+    "usunitid:185572",
+    "opeid:00261600"
+  ]
+}

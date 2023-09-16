@@ -1,0 +1,20 @@
+{
+  "id": "georgia-highlands-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Georgia Highlands College",
+  "address": "3175 Cedartown Highway, S.E.\nRome\nGA\n30161-3897",
+  "city": "Rome",
+  "coord": [
+    34.169791,
+    -85.207356
+  ],
+  "alternativeNames": [
+    "GHC"
+  ],
+  "web": "www.highlands.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139700",
+    "opeid:00950700"
+  ]
+}

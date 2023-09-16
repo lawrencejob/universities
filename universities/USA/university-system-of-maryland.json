@@ -1,0 +1,20 @@
+{
+  "id": "university-system-of-maryland",
+  "countryIsoAlpha3": "USA",
+  "name": "University System of Maryland",
+  "address": "701 E. Pratt St.\nBaltimore\nMD\n21201",
+  "city": "Baltimore",
+  "coord": [
+    39.286077,
+    -76.605479
+  ],
+  "alternativeNames": [
+    "USM"
+  ],
+  "web": "www.usmd.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:164146",
+    "opeid:00795900"
+  ]
+}

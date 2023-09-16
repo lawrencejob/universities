@@ -1,0 +1,15 @@
+{
+  "id": "california-college-san-diego",
+  "countryIsoAlpha3": "USA",
+  "name": "California College San Diego",
+  "address": "6602 Convoy Court Ste 100\nSan Diego\nCA\n92111",
+  "city": "San Diego",
+  "coord": [
+    32.835221,
+    -117.166966
+  ],
+  "references": [
+    "usunitid:485263",
+    "opeid:02110800"
+  ]
+}

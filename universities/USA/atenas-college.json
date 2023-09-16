@@ -1,0 +1,16 @@
+{
+  "id": "atenas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Atenas College",
+  "address": "Paseo del Atenas  #101\nManati\nPR\n00674-0000",
+  "city": "Manati",
+  "coord": [
+    18.429776,
+    -66.488422
+  ],
+  "web": "www.atenascollege.edu/",
+  "references": [
+    "usunitid:440651",
+    "opeid:03544300"
+  ]
+}

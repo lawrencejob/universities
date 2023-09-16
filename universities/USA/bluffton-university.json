@@ -1,0 +1,16 @@
+{
+  "id": "bluffton-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bluffton University",
+  "address": "1 University Drive\nBluffton\nOH\n45817-2104",
+  "city": "Bluffton",
+  "coord": [
+    40.895606,
+    -83.899439
+  ],
+  "web": "www.bluffton.edu/",
+  "references": [
+    "usunitid:201371",
+    "opeid:00301600"
+  ]
+}

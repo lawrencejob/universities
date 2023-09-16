@@ -1,0 +1,16 @@
+{
+  "id": "richmont-graduate-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Richmont Graduate University",
+  "address": "1815 McCallie Ave\nChattanooga\nTN\n37404",
+  "city": "Chattanooga",
+  "coord": [
+    35.036337,
+    -85.274642
+  ],
+  "web": "www.richmont.edu/",
+  "references": [
+    "usunitid:441104",
+    "opeid:03355400"
+  ]
+}

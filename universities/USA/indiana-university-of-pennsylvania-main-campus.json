@@ -1,0 +1,17 @@
+{
+  "id": "indiana-university-of-pennsylvania-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana University of Pennsylvania-Main Campus",
+  "address": "1011 South Dr 201 Sutton Hall\nIndiana\nPA\n15705-1098",
+  "city": "Indiana",
+  "coord": [
+    40.617531,
+    -79.159332
+  ],
+  "web": "www.iup.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:213020",
+    "opeid:00327700"
+  ]
+}

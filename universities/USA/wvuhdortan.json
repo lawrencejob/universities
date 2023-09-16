@@ -1,0 +1,19 @@
+{
+  "id": "wvuhdortan",
+  "countryIsoAlpha3": "USA",
+  "name": "West Virginia University Hospital Departments of Rad Tech and Nutrition",
+  "address": "Medical Ctr Dr\nMorgantown\nWV\n26506-8062",
+  "city": "Morgantown",
+  "coord": [
+    39.654269,
+    -79.957959
+  ],
+  "alternativeNames": [
+    "WVU Medicine Imaging Science Education Programs"
+  ],
+  "web": "https://wvumedicine.org/radtech",
+  "references": [
+    "usunitid:237905",
+    "opeid:01257300"
+  ]
+}

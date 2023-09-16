@@ -1,0 +1,19 @@
+{
+  "id": "western-governors-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Governors University",
+  "address": "4001 South 700 East Suite 700\nSalt Lake City\nUT\n84107",
+  "city": "Salt Lake City",
+  "coord": [
+    40.68481,
+    -111.869752
+  ],
+  "alternativeNames": [
+    "WGU Western Governors"
+  ],
+  "web": "www.wgu.edu/",
+  "references": [
+    "usunitid:433387",
+    "opeid:03339400"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "saint-anthony-college-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Anthony College of Nursing",
+  "address": "3301 N. Mulford Road\nRockford\nIL\n61114",
+  "city": "Rockford",
+  "coord": [
+    42.310147,
+    -88.991968
+  ],
+  "alternativeNames": [
+    "SACN, St. Anthony College of Nursing"
+  ],
+  "web": "https://www.sacn.edu/",
+  "system": "osf-healthcare-201010",
+  "references": [
+    "usunitid:149028",
+    "opeid:00998700"
+  ]
+}

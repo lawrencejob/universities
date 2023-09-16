@@ -1,0 +1,20 @@
+{
+  "id": "keene-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Keene State College",
+  "address": "229 Main Street\nKeene\nNH\n03435-1506",
+  "city": "Keene",
+  "coord": [
+    42.926452,
+    -72.279276
+  ],
+  "alternativeNames": [
+    "KSC"
+  ],
+  "web": "www.keene.edu/",
+  "system": "usonh-133020",
+  "references": [
+    "usunitid:183062",
+    "opeid:00259000"
+  ]
+}

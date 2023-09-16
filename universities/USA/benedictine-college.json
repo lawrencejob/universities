@@ -1,0 +1,16 @@
+{
+  "id": "benedictine-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Benedictine College",
+  "address": "1020 N 2nd St\nAtchison\nKS\n66002-1499",
+  "city": "Atchison",
+  "coord": [
+    39.572646,
+    -95.111473
+  ],
+  "web": "www.benedictine.edu/",
+  "references": [
+    "usunitid:154712",
+    "opeid:01025600"
+  ]
+}

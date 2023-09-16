@@ -1,0 +1,19 @@
+{
+  "id": "tri-state-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Tri-State Bible College",
+  "address": "506 Margaret St\nSouth Point\nOH\n45680",
+  "city": "South Point",
+  "coord": [
+    38.426238,
+    -82.579887
+  ],
+  "alternativeNames": [
+    "TSBC Tri State Bible College TriState Bible College"
+  ],
+  "web": "www.tsbc.edu/",
+  "references": [
+    "usunitid:206154",
+    "opeid:03475400"
+  ]
+}

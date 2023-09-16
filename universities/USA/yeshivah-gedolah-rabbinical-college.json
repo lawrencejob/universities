@@ -1,0 +1,16 @@
+{
+  "id": "yeshivah-gedolah-rabbinical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshivah Gedolah Rabbinical College",
+  "address": "1140 Alton Rd\nMiami Beach\nFL\n33139",
+  "city": "Miami Beach",
+  "coord": [
+    25.782445,
+    -80.141334
+  ],
+  "web": "www.lecfl.com/",
+  "references": [
+    "usunitid:363712",
+    "opeid:03256300"
+  ]
+}

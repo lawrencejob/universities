@@ -1,0 +1,19 @@
+{
+  "id": "medical-university-of-south-carolina",
+  "countryIsoAlpha3": "USA",
+  "name": "Medical University of South Carolina",
+  "address": "179 Ashley Ave\nCharleston\nSC\n29425",
+  "city": "Charleston",
+  "coord": [
+    32.784363,
+    -79.947158
+  ],
+  "alternativeNames": [
+    "MUSC"
+  ],
+  "web": "https://web.musc.edu/",
+  "references": [
+    "usunitid:218335",
+    "opeid:00343800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pepperdine-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Pepperdine University",
+  "address": "24255 Pacific Coast Hwy\nMalibu\nCA\n90263",
+  "city": "Malibu",
+  "coord": [
+    34.037786,
+    -118.707077
+  ],
+  "web": "www.pepperdine.edu/",
+  "references": [
+    "usunitid:121150",
+    "opeid:01014900"
+  ]
+}

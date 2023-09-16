@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-bais-aharon",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Bais Aharon",
+  "address": "905 Park Avenue\nLakewood\nNJ\n08701-2053",
+  "city": "Lakewood",
+  "coord": [
+    40.101002,
+    -74.203094
+  ],
+  "web": "https://www.yeshivabaisaharon.com/",
+  "references": [
+    "usunitid:490319",
+    "opeid:04261200"
+  ]
+}

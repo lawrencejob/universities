@@ -1,0 +1,16 @@
+{
+  "id": "lehigh-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lehigh University",
+  "address": "27 Memorial Drive West\nBethlehem\nPA\n18015",
+  "city": "Bethlehem",
+  "coord": [
+    40.606822,
+    -75.380236
+  ],
+  "web": "www.lehigh.edu/",
+  "references": [
+    "usunitid:213543",
+    "opeid:00328900"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stephen-f-austin-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Stephen F Austin State University",
+  "address": "2008 Alumni Drive, Rusk 206\nNacogdoches\nTX\n75961",
+  "city": "Nacogdoches",
+  "coord": [
+    31.621056,
+    -94.64908
+  ],
+  "alternativeNames": [
+    "SFASU, SFA, Stephen F, Stephen F. Austin"
+  ],
+  "web": "www.sfasu.edu/",
+  "references": [
+    "usunitid:228431",
+    "opeid:00362400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "harvard-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Harvard University",
+  "address": "Massachusetts Hall\nCambridge\nMA\n02138",
+  "city": "Cambridge",
+  "coord": [
+    42.374471,
+    -71.118313
+  ],
+  "web": "www.harvard.edu/",
+  "references": [
+    "usunitid:166027",
+    "opeid:00215500"
+  ]
+}

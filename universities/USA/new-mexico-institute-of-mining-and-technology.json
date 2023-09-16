@@ -1,0 +1,19 @@
+{
+  "id": "new-mexico-institute-of-mining-and-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "New Mexico Institute of Mining and Technology",
+  "address": "801 Leroy Place\nSocorro\nNM\n87801",
+  "city": "Socorro",
+  "coord": [
+    34.067041,
+    -106.905211
+  ],
+  "alternativeNames": [
+    "New Mexico Tech"
+  ],
+  "web": "www.nmt.edu/",
+  "references": [
+    "usunitid:187967",
+    "opeid:00265400"
+  ]
+}

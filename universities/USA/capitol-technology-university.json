@@ -1,0 +1,16 @@
+{
+  "id": "capitol-technology-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Capitol Technology University",
+  "address": "11301 Springfield Rd\nLaurel\nMD\n20708",
+  "city": "Laurel",
+  "coord": [
+    39.046673,
+    -76.850231
+  ],
+  "web": "www.captechu.edu/",
+  "references": [
+    "usunitid:162061",
+    "opeid:00143600"
+  ]
+}

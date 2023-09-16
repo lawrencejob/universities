@@ -1,0 +1,17 @@
+{
+  "id": "rasmussen-university-kansas",
+  "countryIsoAlpha3": "USA",
+  "name": "Rasmussen University-Kansas",
+  "address": "620 SW Governor View\nTopeka\nKS\n66606",
+  "city": "Topeka",
+  "coord": [
+    39.056302,
+    -95.751719
+  ],
+  "web": "https://rasmussen.edu/",
+  "system": "rasmussen-college-llc-303910",
+  "references": [
+    "usunitid:480657",
+    "opeid:00869424"
+  ]
+}

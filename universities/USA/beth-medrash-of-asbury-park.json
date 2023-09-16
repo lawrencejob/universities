@@ -1,0 +1,16 @@
+{
+  "id": "beth-medrash-of-asbury-park",
+  "countryIsoAlpha3": "USA",
+  "name": "Beth Medrash of Asbury Park",
+  "address": "1500 Vermont Avenue\nLakewood\nNJ\n08701-5842",
+  "city": "Lakewood",
+  "coord": [
+    40.043705,
+    -74.210816
+  ],
+  "web": "https://baismedrashzichronmeir.com/",
+  "references": [
+    "usunitid:488314",
+    "opeid:04251500"
+  ]
+}

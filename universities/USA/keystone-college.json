@@ -1,0 +1,16 @@
+{
+  "id": "keystone-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Keystone College",
+  "address": "One College Green\nLa Plume\nPA\n18440-0200",
+  "city": "La Plume",
+  "coord": [
+    41.558969,
+    -75.777456
+  ],
+  "web": "https://www.keystone.edu/",
+  "references": [
+    "usunitid:213303",
+    "opeid:00328000"
+  ]
+}

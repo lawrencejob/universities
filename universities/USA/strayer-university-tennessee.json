@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-tennessee",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Tennessee",
+  "address": "2620 Thousand Oaks Blvd Ste 1100\nMemphis\nTN\n38118",
+  "city": "Memphis",
+  "coord": [
+    35.077513,
+    -89.899255
+  ],
+  "web": "www.strayer.edu/campus-locations/tennessee/thousand-oaks",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:443766",
+    "opeid:00145932"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "university-of-puerto-rico-medical-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Puerto Rico-Medical Sciences",
+  "address": "Rio Piedras Medical Center, Americo Miranda Avenue\nSan Juan\nPR\n00936-5067",
+  "city": "San Juan",
+  "coord": [
+    18.396548,
+    -66.074894
+  ],
+  "web": "www.rcm.upr.edu/",
+  "system": "university-of-puerto-rico-172020",
+  "references": [
+    "usunitid:243203",
+    "opeid:02460000"
+  ]
+}

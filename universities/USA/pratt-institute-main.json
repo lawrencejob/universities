@@ -1,0 +1,19 @@
+{
+  "id": "pratt-institute-main",
+  "countryIsoAlpha3": "USA",
+  "name": "Pratt Institute-Main",
+  "address": "200 Willoughby Ave\nBrooklyn\nNY\n11205",
+  "city": "Brooklyn",
+  "coord": [
+    40.691297,
+    -73.96431
+  ],
+  "alternativeNames": [
+    "Pratt Institute"
+  ],
+  "web": "www.pratt.edu/",
+  "references": [
+    "usunitid:194578",
+    "opeid:00279800"
+  ]
+}

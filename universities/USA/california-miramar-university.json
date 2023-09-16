@@ -1,0 +1,16 @@
+{
+  "id": "california-miramar-university",
+  "countryIsoAlpha3": "USA",
+  "name": "California Miramar University",
+  "address": "3550 Camino Del Rio North, Suite 208\nSan Diego\nCA\n92108",
+  "city": "San Diego",
+  "coord": [
+    32.77942,
+    -117.11851
+  ],
+  "web": "www.calmu.edu/",
+  "references": [
+    "usunitid:480781",
+    "opeid:04189700"
+  ]
+}

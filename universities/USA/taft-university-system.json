@@ -1,0 +1,20 @@
+{
+  "id": "taft-university-system",
+  "countryIsoAlpha3": "USA",
+  "name": "Taft University System",
+  "address": "3333 South Wadsworth Boulevard, Suite D-228\nLakewood\nCO\n80227",
+  "city": "Lakewood",
+  "coord": [
+    39.656632,
+    -105.083815
+  ],
+  "alternativeNames": [
+    "Taft Law School  William Howard Taft University"
+  ],
+  "web": "www.taftu.edu/",
+  "system": "taft-university-system-inc-304580",
+  "references": [
+    "usunitid:454689",
+    "opeid:04100400"
+  ]
+}

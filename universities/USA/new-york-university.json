@@ -1,0 +1,16 @@
+{
+  "id": "new-york-university",
+  "countryIsoAlpha3": "USA",
+  "name": "New York University",
+  "address": "70 Washington Sq South\nNew York\nNY\n10012-1091",
+  "city": "New York",
+  "coord": [
+    40.729452,
+    -73.997264
+  ],
+  "web": "www.nyu.edu/",
+  "references": [
+    "usunitid:193900",
+    "opeid:00278500"
+  ]
+}

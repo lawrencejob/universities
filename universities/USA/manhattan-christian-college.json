@@ -1,0 +1,19 @@
+{
+  "id": "manhattan-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Manhattan Christian College",
+  "address": "1415 Anderson Ave\nManhattan\nKS\n66502-4801",
+  "city": "Manhattan",
+  "coord": [
+    39.184806,
+    -96.579383
+  ],
+  "alternativeNames": [
+    "MCC"
+  ],
+  "web": "www.mccks.edu/",
+  "references": [
+    "usunitid:155496",
+    "opeid:00193100"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "university-of-the-pacific",
+  "countryIsoAlpha3": "USA",
+  "name": "University of the Pacific",
+  "address": "3601 Pacific Ave\nStockton\nCA\n95211-0197",
+  "city": "Stockton",
+  "coord": [
+    37.981424,
+    -121.312301
+  ],
+  "alternativeNames": [
+    "Pacific",
+    "UOP",
+    "University of Pacific",
+    "Pacific University",
+    "U. Pacific",
+    "Univ. of Pacific",
+    "U. of Pacific"
+  ],
+  "web": "www.pacific.edu/",
+  "references": [
+    "usunitid:120883",
+    "opeid:00132900"
+  ]
+}

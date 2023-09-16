@@ -1,0 +1,21 @@
+{
+  "id": "keck-graduate-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Keck Graduate Institute",
+  "address": "535 Watson Dr\nClaremont\nCA\n91711",
+  "city": "Claremont",
+  "coord": [
+    34.093329,
+    -117.72351
+  ],
+  "alternativeNames": [
+    "KGI",
+    "Keck Graduate Institute of Applied Life Sciences"
+  ],
+  "web": "www.kgi.edu/",
+  "system": "claremont-colleges-201470",
+  "references": [
+    "usunitid:440031",
+    "opeid:03853300"
+  ]
+}

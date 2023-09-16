@@ -1,0 +1,16 @@
+{
+  "id": "bais-medrash-mayan-hatorah",
+  "countryIsoAlpha3": "USA",
+  "name": "Bais Medrash Mayan Hatorah",
+  "address": "101 Milton Street\nLakewood\nNJ\n08701",
+  "city": "Lakewood",
+  "coord": [
+    40.107414,
+    -74.204332
+  ],
+  "web": "https://baismedrashmayanhatorah.com/",
+  "references": [
+    "usunitid:490513",
+    "opeid:04266000"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-houston",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Houston",
+  "address": "212 E. Cullen Building\nHouston\nTX\n77204-2018",
+  "city": "Houston",
+  "coord": [
+    29.720393,
+    -95.343537
+  ],
+  "alternativeNames": [
+    "UH"
+  ],
+  "web": "www.uh.edu/",
+  "system": "university-of-houston-system-148070",
+  "references": [
+    "usunitid:225511",
+    "opeid:00365200"
+  ]
+}

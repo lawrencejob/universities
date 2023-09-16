@@ -1,0 +1,16 @@
+{
+  "id": "cazenovia-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Cazenovia College",
+  "address": "22 Sullivan St\nCazenovia\nNY\n13035",
+  "city": "Cazenovia",
+  "coord": [
+    42.932489,
+    -75.854882
+  ],
+  "web": "www.cazenovia.edu/",
+  "references": [
+    "usunitid:189848",
+    "opeid:00268500"
+  ]
+}

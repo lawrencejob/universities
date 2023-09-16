@@ -1,0 +1,17 @@
+{
+  "id": "kent-state-university-at-ashtabula",
+  "countryIsoAlpha3": "USA",
+  "name": "Kent State University at Ashtabula",
+  "address": "3300 Lake Road West\nAshtabula\nOH\n44004",
+  "city": "Ashtabula",
+  "coord": [
+    41.888296,
+    -80.830377
+  ],
+  "web": "www.kent.edu/ashtabula",
+  "system": "university-system-of-ohio-139090",
+  "references": [
+    "usunitid:203447",
+    "opeid:00305105"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "texas-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas Christian University",
+  "address": "2800 S University Dr\nFort Worth\nTX\n76129",
+  "city": "Fort Worth",
+  "coord": [
+    32.70961,
+    -97.364758
+  ],
+  "alternativeNames": [
+    "TCU"
+  ],
+  "web": "www.tcu.edu/",
+  "references": [
+    "usunitid:228875",
+    "opeid:00363600"
+  ]
+}

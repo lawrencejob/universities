@@ -1,0 +1,16 @@
+{
+  "id": "pillar-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pillar College",
+  "address": "60 Park Place, Suite 701\nNewark\nNJ\n07102",
+  "city": "Newark",
+  "coord": [
+    40.738539,
+    -74.169153
+  ],
+  "web": "www.pillar.edu/",
+  "references": [
+    "usunitid:440794",
+    "opeid:03666300"
+  ]
+}

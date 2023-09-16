@@ -1,0 +1,19 @@
+{
+  "id": "family-of-faith-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Family of Faith Christian University",
+  "address": "30 Kinville\nShawnee\nOK\n74802",
+  "city": "Shawnee",
+  "coord": [
+    35.462234,
+    -96.901413
+  ],
+  "alternativeNames": [
+    "Family of Faith College"
+  ],
+  "web": "www.familyoffaith.edu/",
+  "references": [
+    "usunitid:443058",
+    "opeid:03676300"
+  ]
+}

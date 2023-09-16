@@ -1,0 +1,20 @@
+{
+  "id": "university-of-puerto-rico-carolina",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Puerto Rico-Carolina",
+  "address": "Carretera 887 Bo San Anton\nCarolina\nPR\n00984-4800",
+  "city": "Carolina",
+  "coord": [
+    18.392069,
+    -65.990165
+  ],
+  "alternativeNames": [
+    "UPRCA"
+  ],
+  "web": "www.uprc.edu/",
+  "system": "university-of-puerto-rico-172020",
+  "references": [
+    "usunitid:243142",
+    "opeid:03016000"
+  ]
+}

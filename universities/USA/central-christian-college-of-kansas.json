@@ -1,0 +1,19 @@
+{
+  "id": "central-christian-college-of-kansas",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Christian College of Kansas",
+  "address": "1200 S Main\nMcPherson\nKS\n67460-5740",
+  "city": "McPherson",
+  "coord": [
+    38.357978,
+    -97.668597
+  ],
+  "alternativeNames": [
+    "Central Christian College"
+  ],
+  "web": "https://www.centralchristian.edu/",
+  "references": [
+    "usunitid:154855",
+    "opeid:00190800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "yeshivas-novominsk",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshivas Novominsk",
+  "address": "1690 60th Street\nBrooklyn\nNY\n11204-2138",
+  "city": "Brooklyn",
+  "coord": [
+    40.623293,
+    -73.990095
+  ],
+  "web": "https://yeshivasnovominsk.com/",
+  "references": [
+    "usunitid:405058",
+    "opeid:03127100"
+  ]
+}

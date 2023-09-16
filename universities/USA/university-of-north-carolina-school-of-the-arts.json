@@ -1,0 +1,20 @@
+{
+  "id": "university-of-north-carolina-school-of-the-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Carolina School of the Arts",
+  "address": "1533 South Main St.\nWinston Salem\nNC\n27127-2738",
+  "city": "Winston Salem",
+  "coord": [
+    36.076183,
+    -80.235672
+  ],
+  "alternativeNames": [
+    "UNCSA"
+  ],
+  "web": "www.uncsa.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199184",
+    "opeid:00398100"
+  ]
+}

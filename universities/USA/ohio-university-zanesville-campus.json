@@ -1,0 +1,17 @@
+{
+  "id": "ohio-university-zanesville-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio University-Zanesville Campus",
+  "address": "1425 Newark Rd\nZanesville\nOH\n43701",
+  "city": "Zanesville",
+  "coord": [
+    39.96098,
+    -82.031063
+  ],
+  "web": "https://www.ohio.edu/zanesville/",
+  "system": "ohio-university-139060",
+  "references": [
+    "usunitid:204866",
+    "opeid:00310002"
+  ]
+}

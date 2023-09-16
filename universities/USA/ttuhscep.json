@@ -1,0 +1,17 @@
+{
+  "id": "ttuhscep",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas Tech University Health Sciences Center-El Paso",
+  "address": "5001 El Paso Drive\nEl Paso\nTX\n79905-2827",
+  "city": "El Paso",
+  "coord": [
+    31.771891,
+    -106.43122
+  ],
+  "web": "elpaso.ttuhsc.edu/",
+  "system": "texas-tech-university-system-148050",
+  "references": [
+    "usunitid:492689",
+    "opeid:04280800"
+  ]
+}

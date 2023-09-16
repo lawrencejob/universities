@@ -1,0 +1,16 @@
+{
+  "id": "baptist-university-of-the-americas",
+  "countryIsoAlpha3": "USA",
+  "name": "Baptist University of the Americas",
+  "address": "7838 Barlite Blvd.\nSan Antonio\nTX\n78224-1364",
+  "city": "San Antonio",
+  "coord": [
+    29.34998,
+    -98.546081
+  ],
+  "web": "www.bua.edu/",
+  "references": [
+    "usunitid:444398",
+    "opeid:03733300"
+  ]
+}

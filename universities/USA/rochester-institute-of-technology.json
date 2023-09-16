@@ -1,0 +1,19 @@
+{
+  "id": "rochester-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Rochester Institute of Technology",
+  "address": "1 Lomb Memorial Dr\nRochester\nNY\n14623-5603",
+  "city": "Rochester",
+  "coord": [
+    43.084188,
+    -77.67386
+  ],
+  "alternativeNames": [
+    "RIT"
+  ],
+  "web": "www.rit.edu/",
+  "references": [
+    "usunitid:195003",
+    "opeid:00280600"
+  ]
+}

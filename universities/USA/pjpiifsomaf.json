@@ -1,0 +1,17 @@
+{
+  "id": "pjpiifsomaf",
+  "countryIsoAlpha3": "USA",
+  "name": "Pontifical John Paul II Institute for Studies on Marriage and Family",
+  "address": "620 Michigan Ave NE - McGivney Hall\nWashington\nDC\n20064-9997",
+  "city": "Washington",
+  "coord": [
+    38.933246,
+    -76.998606
+  ],
+  "web": "www.johnpaulii.edu/",
+  "system": "kocflbi-200800",
+  "references": [
+    "usunitid:455813",
+    "opeid:04142700"
+  ]
+}

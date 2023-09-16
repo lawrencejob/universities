@@ -1,0 +1,16 @@
+{
+  "id": "lexington-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Lexington Theological Seminary",
+  "address": "230 Lexington Green Circle, Suite 300\nLexington\nKY\n40503",
+  "city": "Lexington",
+  "coord": [
+    37.996332,
+    -84.526079
+  ],
+  "web": "www.lextheo.edu/",
+  "references": [
+    "usunitid:157207",
+    "opeid:00197100"
+  ]
+}

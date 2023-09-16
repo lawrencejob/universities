@@ -1,0 +1,19 @@
+{
+  "id": "manna-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Manna University",
+  "address": "5117 Cliffdale Road\nFayetteville\nNC\n28314-2343",
+  "city": "Fayetteville",
+  "coord": [
+    35.058616,
+    -78.961305
+  ],
+  "alternativeNames": [
+    "Manna U"
+  ],
+  "web": "https://www.manna.edu/",
+  "references": [
+    "usunitid:461528",
+    "opeid:04173700"
+  ]
+}

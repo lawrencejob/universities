@@ -1,0 +1,16 @@
+{
+  "id": "magdalen-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Magdalen College",
+  "address": "511 Kearsarge Mountain Road\nWarner\nNH\n03278-4012",
+  "city": "Warner",
+  "coord": [
+    43.314908,
+    -71.834444
+  ],
+  "web": "www.magdalen.edu/",
+  "references": [
+    "usunitid:182917",
+    "opeid:02223300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "marymount-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Marymount University",
+  "address": "2807 N Glebe Rd\nArlington\nVA\n22207-4299",
+  "city": "Arlington",
+  "coord": [
+    38.905562,
+    -77.128785
+  ],
+  "web": "https://www.marymount.edu/",
+  "references": [
+    "usunitid:232706",
+    "opeid:00372400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bethany-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bethany College",
+  "address": "31 E Campus Dr\nBethany\nWV\n26032",
+  "city": "Bethany",
+  "coord": [
+    40.205819,
+    -80.560056
+  ],
+  "web": "www.bethanywv.edu/",
+  "references": [
+    "usunitid:237181",
+    "opeid:00380800"
+  ]
+}

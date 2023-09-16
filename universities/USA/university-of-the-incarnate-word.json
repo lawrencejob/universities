@@ -1,0 +1,24 @@
+{
+  "id": "university-of-the-incarnate-word",
+  "countryIsoAlpha3": "USA",
+  "name": "University of the Incarnate Word",
+  "address": "4301 Broadway\nSan Antonio\nTX\n78209",
+  "city": "San Antonio",
+  "coord": [
+    29.46708,
+    -98.46583
+  ],
+  "alternativeNames": [
+    "UIW",
+    "Incarnate Word",
+    "Incarnate",
+    "Incarnate Word, University of",
+    "Incarnate Word, Univ of",
+    "Univ. of the Incarnate Word"
+  ],
+  "web": "www.uiw.edu/",
+  "references": [
+    "usunitid:225627",
+    "opeid:00357800"
+  ]
+}

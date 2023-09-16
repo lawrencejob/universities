@@ -1,0 +1,16 @@
+{
+  "id": "framingham-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Framingham State University",
+  "address": "100 State Street\nFramingham\nMA\n01701-9101",
+  "city": "Framingham",
+  "coord": [
+    42.297116,
+    -71.437565
+  ],
+  "web": "www.framingham.edu/",
+  "references": [
+    "usunitid:165866",
+    "opeid:00218500"
+  ]
+}

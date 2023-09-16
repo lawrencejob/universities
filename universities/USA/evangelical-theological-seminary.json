@@ -1,0 +1,19 @@
+{
+  "id": "evangelical-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Evangelical Theological Seminary",
+  "address": "121 S College St\nMyerstown\nPA\n17067-1222",
+  "city": "Myerstown",
+  "coord": [
+    40.372981,
+    -76.306252
+  ],
+  "alternativeNames": [
+    "ETS, Evangelical, Evangelical Seminary"
+  ],
+  "web": "www.evangelical.edu/",
+  "references": [
+    "usunitid:212443",
+    "opeid:00326300"
+  ]
+}

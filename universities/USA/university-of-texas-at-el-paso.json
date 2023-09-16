@@ -1,0 +1,20 @@
+{
+  "id": "university-of-texas-at-el-paso",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas at El Paso",
+  "address": "500 W. University Ave\nEl Paso\nTX\n79968-0691",
+  "city": "El Paso",
+  "coord": [
+    31.77015,
+    -106.504098
+  ],
+  "alternativeNames": [
+    "UTEP"
+  ],
+  "web": "www.utep.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:228796",
+    "opeid:00366100"
+  ]
+}

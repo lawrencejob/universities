@@ -1,0 +1,16 @@
+{
+  "id": "empire-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Empire College",
+  "address": "3035 Cleveland Ave\nSanta Rosa\nCA\n95403-2126",
+  "city": "Santa Rosa",
+  "coord": [
+    38.468052,
+    -122.729337
+  ],
+  "web": "https://www.empcol.edu/",
+  "references": [
+    "usunitid:114123",
+    "opeid:00903200"
+  ]
+}

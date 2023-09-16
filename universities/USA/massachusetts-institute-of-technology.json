@@ -1,0 +1,19 @@
+{
+  "id": "massachusetts-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Massachusetts Institute of Technology",
+  "address": "77 Massachusetts Avenue\nCambridge\nMA\n02139-4307",
+  "city": "Cambridge",
+  "coord": [
+    42.359243,
+    -71.093226
+  ],
+  "alternativeNames": [
+    "MIT, M.I.T."
+  ],
+  "web": "web.mit.edu/",
+  "references": [
+    "usunitid:166683",
+    "opeid:00217800"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "shippensburg-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "Shippensburg University of Pennsylvania",
+  "address": "1871 Old Main Drive\nShippensburg\nPA\n17257-2299",
+  "city": "Shippensburg",
+  "coord": [
+    40.057933,
+    -77.522335
+  ],
+  "alternativeNames": [
+    "Ship",
+    "SU",
+    "Shipensburg",
+    "Shippenburg",
+    "Shipenburg"
+  ],
+  "web": "www.ship.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:216010",
+    "opeid:00332600"
+  ]
+}

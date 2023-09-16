@@ -1,0 +1,16 @@
+{
+  "id": "clarke-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Clarke University",
+  "address": "1550 Clarke Dr\nDubuque\nIA\n52001-3198",
+  "city": "Dubuque",
+  "coord": [
+    42.509475,
+    -90.690487
+  ],
+  "web": "www.clarke.edu/",
+  "references": [
+    "usunitid:153126",
+    "opeid:00185200"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "university-of-idaho",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Idaho",
+  "address": "875 Perimeter Drive MS 2282\nMoscow\nID\n83844-2282",
+  "city": "Moscow",
+  "coord": [
+    46.727406,
+    -117.014167
+  ],
+  "alternativeNames": [
+    "UIdaho"
+  ],
+  "web": "www.uidaho.edu/",
+  "references": [
+    "usunitid:142285",
+    "opeid:00162600"
+  ]
+}

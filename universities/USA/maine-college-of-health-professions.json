@@ -1,0 +1,19 @@
+{
+  "id": "maine-college-of-health-professions",
+  "countryIsoAlpha3": "USA",
+  "name": "Maine College of Health Professions",
+  "address": "70 Middle Street\nLewiston\nME\n04240",
+  "city": "Lewiston",
+  "coord": [
+    44.100458,
+    -70.21732
+  ],
+  "alternativeNames": [
+    "MCHP"
+  ],
+  "web": "www.mchp.edu/",
+  "references": [
+    "usunitid:161022",
+    "opeid:00630500"
+  ]
+}

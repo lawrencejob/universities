@@ -1,0 +1,19 @@
+{
+  "id": "university-of-central-oklahoma",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Central Oklahoma",
+  "address": "100 N University Dr\nEdmond\nOK\n73034",
+  "city": "Edmond",
+  "coord": [
+    35.6552,
+    -97.471508
+  ],
+  "alternativeNames": [
+    "UCO, Central"
+  ],
+  "web": "https://www.uco.edu/",
+  "references": [
+    "usunitid:206941",
+    "opeid:00315200"
+  ]
+}

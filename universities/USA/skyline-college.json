@@ -1,0 +1,17 @@
+{
+  "id": "skyline-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Skyline College",
+  "address": "3300 College Dr\nSan Bruno\nCA\n94066-1698",
+  "city": "San Bruno",
+  "coord": [
+    37.63042,
+    -122.467335
+  ],
+  "web": "skylinecollege.edu/",
+  "system": "smcccd-106070",
+  "references": [
+    "usunitid:123509",
+    "opeid:00771300"
+  ]
+}

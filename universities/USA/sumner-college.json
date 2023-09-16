@@ -1,0 +1,16 @@
+{
+  "id": "sumner-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Sumner College",
+  "address": "8338 NE Alderwood Road Ste 100\nPortland\nOR\n97220",
+  "city": "Portland",
+  "coord": [
+    45.574935,
+    -122.576024
+  ],
+  "web": "sumnercollege.edu/",
+  "references": [
+    "usunitid:208512",
+    "opeid:02104900"
+  ]
+}

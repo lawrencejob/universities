@@ -1,0 +1,16 @@
+{
+  "id": "mills-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Mills College",
+  "address": "5000 MacArthur Blvd\nOakland\nCA\n94613",
+  "city": "Oakland",
+  "coord": [
+    37.781425,
+    -122.182294
+  ],
+  "web": "https://www.mills.edu/",
+  "references": [
+    "usunitid:118888",
+    "opeid:00123800"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "arapahoe-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Arapahoe Community College",
+  "address": "5900 S. Santa Fe Dr.\nLittleton\nCO\n80160-9002",
+  "city": "Littleton",
+  "coord": [
+    39.607505,
+    -105.018631
+  ],
+  "web": "www.arapahoe.edu/",
+  "system": "cccs-108010",
+  "references": [
+    "usunitid:126289",
+    "opeid:00134600"
+  ]
+}

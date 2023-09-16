@@ -1,0 +1,16 @@
+{
+  "id": "lees-mcrae-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lees-McRae College",
+  "address": "191 Main Street\nBanner Elk\nNC\n28604",
+  "city": "Banner Elk",
+  "coord": [
+    36.162477,
+    -81.873371
+  ],
+  "web": "www.lmc.edu/",
+  "references": [
+    "usunitid:198808",
+    "opeid:00293900"
+  ]
+}

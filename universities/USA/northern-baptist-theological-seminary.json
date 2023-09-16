@@ -1,0 +1,19 @@
+{
+  "id": "northern-baptist-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Northern Baptist Theological Seminary",
+  "address": "410 Warrenville Road, Suite 300\nLisle\nIL\n60532-1348",
+  "city": "Lisle",
+  "coord": [
+    41.809104,
+    -88.056162
+  ],
+  "alternativeNames": [
+    "Northern Seminary"
+  ],
+  "web": "www.seminary.edu/",
+  "references": [
+    "usunitid:147697",
+    "opeid:00173600"
+  ]
+}

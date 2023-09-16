@@ -1,0 +1,16 @@
+{
+  "id": "emory-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Emory University",
+  "address": "201 Dowman Drive\nAtlanta\nGA\n30322",
+  "city": "Atlanta",
+  "coord": [
+    33.790183,
+    -84.325512
+  ],
+  "web": "www.emory.edu/",
+  "references": [
+    "usunitid:139658",
+    "opeid:00156400"
+  ]
+}

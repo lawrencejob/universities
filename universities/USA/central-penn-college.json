@@ -1,0 +1,19 @@
+{
+  "id": "central-penn-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Penn College",
+  "address": "600 Valley Road\nSummerdale\nPA\n17093-0309",
+  "city": "Summerdale",
+  "coord": [
+    40.3049,
+    -76.934461
+  ],
+  "alternativeNames": [
+    "Central Penn"
+  ],
+  "web": "www.centralpenn.edu/",
+  "references": [
+    "usunitid:211477",
+    "opeid:00489000"
+  ]
+}

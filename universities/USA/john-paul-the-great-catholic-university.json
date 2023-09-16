@@ -1,0 +1,19 @@
+{
+  "id": "john-paul-the-great-catholic-university",
+  "countryIsoAlpha3": "USA",
+  "name": "John Paul the Great Catholic University",
+  "address": "155 W. Grand Ave\nEscondido\nCA\n92025",
+  "city": "Escondido",
+  "coord": [
+    33.12085,
+    -117.082401
+  ],
+  "alternativeNames": [
+    "JPCatholic"
+  ],
+  "web": "https://jpcatholic.edu/",
+  "references": [
+    "usunitid:462354",
+    "opeid:04193700"
+  ]
+}

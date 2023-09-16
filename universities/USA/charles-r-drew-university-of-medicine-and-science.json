@@ -1,0 +1,19 @@
+{
+  "id": "charles-r-drew-university-of-medicine-and-science",
+  "countryIsoAlpha3": "USA",
+  "name": "Charles R Drew University of Medicine and Science",
+  "address": "1731 E 120th St\nLos Angeles\nCA\n90059",
+  "city": "Los Angeles",
+  "coord": [
+    33.925658,
+    -118.242791
+  ],
+  "alternativeNames": [
+    "CDU"
+  ],
+  "web": "www.cdrewu.edu/",
+  "references": [
+    "usunitid:111966",
+    "opeid:01036500"
+  ]
+}

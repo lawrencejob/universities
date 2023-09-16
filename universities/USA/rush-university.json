@@ -1,0 +1,19 @@
+{
+  "id": "rush-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Rush University",
+  "address": "600 S. Paulina St. STE 440\nChicago\nIL\n60612",
+  "city": "Chicago",
+  "coord": [
+    41.874742,
+    -87.668581
+  ],
+  "alternativeNames": [
+    "Rush University Medical Center"
+  ],
+  "web": "www.rushu.rush.edu/",
+  "references": [
+    "usunitid:148511",
+    "opeid:00980000"
+  ]
+}

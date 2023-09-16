@@ -1,0 +1,16 @@
+{
+  "id": "south-college",
+  "countryIsoAlpha3": "USA",
+  "name": "South College",
+  "address": "3904 Lonas Road\nKnoxville\nTN\n37909-0000",
+  "city": "Knoxville",
+  "coord": [
+    35.958283,
+    -83.97362
+  ],
+  "web": "www.south.edu/",
+  "references": [
+    "usunitid:220552",
+    "opeid:00493800"
+  ]
+}

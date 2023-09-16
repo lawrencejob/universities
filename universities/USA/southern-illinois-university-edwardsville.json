@@ -1,0 +1,20 @@
+{
+  "id": "southern-illinois-university-edwardsville",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Illinois University-Edwardsville",
+  "address": "Il State Rte 157\nEdwardsville\nIL\n62026-1259",
+  "city": "Edwardsville",
+  "coord": [
+    38.793949,
+    -89.997779
+  ],
+  "alternativeNames": [
+    "SIUE"
+  ],
+  "web": "www.siue.edu/",
+  "system": "southern-illinois-university-117030",
+  "references": [
+    "usunitid:149231",
+    "opeid:00175900"
+  ]
+}

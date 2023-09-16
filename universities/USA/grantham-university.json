@@ -1,0 +1,16 @@
+{
+  "id": "grantham-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Grantham University",
+  "address": "16025 West 113th Street\nLenexa\nKS\n66219",
+  "city": "Lenexa",
+  "coord": [
+    38.92258,
+    -94.771491
+  ],
+  "web": "https://www.grantham.edu/",
+  "references": [
+    "usunitid:442569",
+    "opeid:04122300"
+  ]
+}

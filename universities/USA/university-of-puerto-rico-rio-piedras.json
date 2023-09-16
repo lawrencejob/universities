@@ -1,0 +1,17 @@
+{
+  "id": "university-of-puerto-rico-rio-piedras",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Puerto Rico-Rio Piedras",
+  "address": "39 Avenida Ponce de Leon\nSan Juan\nPR\n00931-0000",
+  "city": "San Juan",
+  "coord": [
+    18.402826,
+    -66.050009
+  ],
+  "web": "www.uprrp.edu/",
+  "system": "university-of-puerto-rico-172020",
+  "references": [
+    "usunitid:243221",
+    "opeid:00710800"
+  ]
+}

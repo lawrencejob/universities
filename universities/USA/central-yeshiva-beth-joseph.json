@@ -1,0 +1,16 @@
+{
+  "id": "central-yeshiva-beth-joseph",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Yeshiva Beth Joseph",
+  "address": "1502 Avenue N\nBrooklyn\nNY\n11230-6043",
+  "city": "Brooklyn",
+  "coord": [
+    40.615411,
+    -73.959386
+  ],
+  "web": "https://centralyeshivabethjoseph.com/",
+  "references": [
+    "usunitid:488004",
+    "opeid:04243200"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "trinity-washington-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity Washington University",
+  "address": "125 Michigan Ave NE\nWashington\nDC\n20017-1094",
+  "city": "Washington",
+  "coord": [
+    38.927398,
+    -77.004261
+  ],
+  "alternativeNames": [
+    "Trinity College, Washington, D.C."
+  ],
+  "web": "www.trinitydc.edu/",
+  "references": [
+    "usunitid:131876",
+    "opeid:00146000"
+  ]
+}

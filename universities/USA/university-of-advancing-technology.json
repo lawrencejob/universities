@@ -1,0 +1,16 @@
+{
+  "id": "university-of-advancing-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Advancing Technology",
+  "address": "2625 W Baseline Rd\nTempe\nAZ\n85283",
+  "city": "Tempe",
+  "coord": [
+    33.377712,
+    -111.976087
+  ],
+  "web": "www.uat.edu/",
+  "references": [
+    "usunitid:363934",
+    "opeid:02559000"
+  ]
+}

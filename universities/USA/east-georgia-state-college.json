@@ -1,0 +1,20 @@
+{
+  "id": "east-georgia-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "East Georgia State College",
+  "address": "131 College Circle\nSwainsboro\nGA\n30401",
+  "city": "Swainsboro",
+  "coord": [
+    32.594944,
+    -82.309021
+  ],
+  "alternativeNames": [
+    "EGSC"
+  ],
+  "web": "www.ega.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139621",
+    "opeid:01099700"
+  ]
+}

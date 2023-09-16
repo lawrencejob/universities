@@ -1,0 +1,16 @@
+{
+  "id": "bais-medrash-of-dexter-park",
+  "countryIsoAlpha3": "USA",
+  "name": "Bais Medrash of Dexter Park",
+  "address": "445 South Pascack Road\nChestnut Ridge\nNY\n10977",
+  "city": "Chestnut Ridge",
+  "coord": [
+    41.081404,
+    -74.045927
+  ],
+  "web": "https://bmdpark.com/",
+  "references": [
+    "usunitid:495031",
+    "opeid:04284600"
+  ]
+}

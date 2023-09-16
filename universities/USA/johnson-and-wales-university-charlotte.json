@@ -1,0 +1,17 @@
+{
+  "id": "johnson-and-wales-university-charlotte",
+  "countryIsoAlpha3": "USA",
+  "name": "Johnson & Wales University-Charlotte",
+  "address": "Academic Center, 801 West Trade Street\nCharlotte\nNC\n28202",
+  "city": "Charlotte",
+  "coord": [
+    35.233502,
+    -80.851208
+  ],
+  "web": "https://www.jwu.edu/campuses/charlotte/",
+  "system": "johnson-and-wales-university-200780",
+  "references": [
+    "usunitid:445708",
+    "opeid:00340410"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rhode-island-school-of-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Rhode Island School of Design",
+  "address": "2 College St\nProvidence\nRI\n02903-2784",
+  "city": "Providence",
+  "coord": [
+    41.825935,
+    -71.407692
+  ],
+  "alternativeNames": [
+    "RISD"
+  ],
+  "web": "www.risd.edu/",
+  "references": [
+    "usunitid:217493",
+    "opeid:00340900"
+  ]
+}

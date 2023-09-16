@@ -1,0 +1,16 @@
+{
+  "id": "south-florida-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "South Florida State College",
+  "address": "600 W College Dr\nAvon Park\nFL\n33825-9356",
+  "city": "Avon Park",
+  "coord": [
+    27.56974,
+    -81.508667
+  ],
+  "web": "www.southflorida.edu/",
+  "references": [
+    "usunitid:137315",
+    "opeid:00152200"
+  ]
+}

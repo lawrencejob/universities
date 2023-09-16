@@ -1,0 +1,16 @@
+{
+  "id": "gurnick-academy-of-medical-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "Gurnick Academy of Medical Arts",
+  "address": "2121 S El Camino Real Bldg C 200\nSan Mateo\nCA\n94403",
+  "city": "San Mateo",
+  "coord": [
+    37.547377,
+    -122.307618
+  ],
+  "web": "www.gurnick.edu/",
+  "references": [
+    "usunitid:459213",
+    "opeid:04169800"
+  ]
+}

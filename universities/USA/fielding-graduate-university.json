@@ -1,0 +1,21 @@
+{
+  "id": "fielding-graduate-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Fielding Graduate University",
+  "address": "2020 De La Vina St\nSanta Barbara\nCA\n93105-3538",
+  "city": "Santa Barbara",
+  "coord": [
+    34.42941,
+    -119.717161
+  ],
+  "alternativeNames": [
+    "Fielding",
+    "Fielding Institute",
+    "Fielding Graduate Institute"
+  ],
+  "web": "www.fielding.edu/",
+  "references": [
+    "usunitid:114549",
+    "opeid:02096100"
+  ]
+}

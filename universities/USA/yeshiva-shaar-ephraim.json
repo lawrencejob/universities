@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-shaar-ephraim",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Shaar Ephraim",
+  "address": "178 Maple Avenue\nMonsey\nNY\n10952-2732",
+  "city": "Monsey",
+  "coord": [
+    41.116935,
+    -74.060858
+  ],
+  "web": "shaarephraim.org/",
+  "references": [
+    "usunitid:490276",
+    "opeid:04259000"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-illinois-system-offices",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Illinois System Offices",
+  "address": "108 Henry Administration Building, 506 S Wright Street\nUrbana\nIL\n61801",
+  "city": "Urbana",
+  "coord": [
+    40.108253,
+    -88.228234
+  ],
+  "alternativeNames": [
+    "UA, System Offices"
+  ],
+  "web": "www.uillinois.edu/",
+  "system": "uoibot-117040",
+  "references": [
+    "usunitid:149587",
+    "opeid:00800100"
+  ]
+}

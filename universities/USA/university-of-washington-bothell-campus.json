@@ -1,0 +1,20 @@
+{
+  "id": "university-of-washington-bothell-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Washington-Bothell Campus",
+  "address": "18115 Campus Way NE\nBothell\nWA\n98011-8246",
+  "city": "Bothell",
+  "coord": [
+    47.759773,
+    -122.191293
+  ],
+  "alternativeNames": [
+    "UWB, UW-B, UW-Bothell"
+  ],
+  "web": "www.uwb.edu/",
+  "system": "university-of-washington-153010",
+  "references": [
+    "usunitid:377555",
+    "opeid:00379802"
+  ]
+}

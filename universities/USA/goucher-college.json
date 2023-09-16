@@ -1,0 +1,16 @@
+{
+  "id": "goucher-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Goucher College",
+  "address": "1021 Dulaney Valley Rd\nBaltimore\nMD\n21204-2794",
+  "city": "Baltimore",
+  "coord": [
+    39.410175,
+    -76.594843
+  ],
+  "web": "www.goucher.edu/",
+  "references": [
+    "usunitid:162654",
+    "opeid:00207300"
+  ]
+}

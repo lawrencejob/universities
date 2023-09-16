@@ -1,0 +1,16 @@
+{
+  "id": "nova-southeastern-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Nova Southeastern University",
+  "address": "3301 College Ave\nFort Lauderdale\nFL\n33314-7796",
+  "city": "Fort Lauderdale",
+  "coord": [
+    26.079337,
+    -80.24248
+  ],
+  "web": "www.nova.edu/",
+  "references": [
+    "usunitid:136215",
+    "opeid:00150900"
+  ]
+}

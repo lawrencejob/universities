@@ -1,0 +1,16 @@
+{
+  "id": "northeastern-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northeastern University",
+  "address": "360 Huntington Ave\nBoston\nMA\n02115-5005",
+  "city": "Boston",
+  "coord": [
+    42.339992,
+    -71.088782
+  ],
+  "web": "www.northeastern.edu/",
+  "references": [
+    "usunitid:167358",
+    "opeid:00219900"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chicago-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Chicago Theological Seminary",
+  "address": "1407 E. 60th Street\nChicago\nIL\n60637",
+  "city": "Chicago",
+  "coord": [
+    41.785701,
+    -87.591178
+  ],
+  "web": "https://www.ctschicago.edu/",
+  "references": [
+    "usunitid:144014",
+    "opeid:00166100"
+  ]
+}

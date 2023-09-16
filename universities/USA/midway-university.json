@@ -1,0 +1,16 @@
+{
+  "id": "midway-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Midway University",
+  "address": "512 E. Stephens St\nMidway\nKY\n40347-1120",
+  "city": "Midway",
+  "coord": [
+    38.146126,
+    -84.678142
+  ],
+  "web": "www.midway.edu/",
+  "references": [
+    "usunitid:157377",
+    "opeid:00197500"
+  ]
+}

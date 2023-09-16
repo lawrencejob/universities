@@ -1,0 +1,19 @@
+{
+  "id": "san-joaquin-college-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "San Joaquin College of Law",
+  "address": "901 Fifth St\nClovis\nCA\n93612-1312",
+  "city": "Clovis",
+  "coord": [
+    36.82448,
+    -119.697657
+  ],
+  "alternativeNames": [
+    "SJCL"
+  ],
+  "web": "www.sjcl.edu/",
+  "references": [
+    "usunitid:122649",
+    "opeid:02500000"
+  ]
+}

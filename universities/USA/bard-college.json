@@ -1,0 +1,16 @@
+{
+  "id": "bard-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bard College",
+  "address": "Annandale Road\nAnnandale-On-Hudson\nNY\n12504-5000",
+  "city": "Annandale-On-Hudson",
+  "coord": [
+    42.020386,
+    -73.909927
+  ],
+  "web": "www.bard.edu/",
+  "references": [
+    "usunitid:189088",
+    "opeid:00267100"
+  ]
+}

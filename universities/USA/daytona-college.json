@@ -1,0 +1,16 @@
+{
+  "id": "daytona-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Daytona College",
+  "address": "425 South Nova Road\nOrmond Beach\nFL\n32174-8445",
+  "city": "Ormond Beach",
+  "coord": [
+    29.270088,
+    -81.080155
+  ],
+  "web": "daytonacollege.edu/",
+  "references": [
+    "usunitid:447014",
+    "opeid:03939600"
+  ]
+}

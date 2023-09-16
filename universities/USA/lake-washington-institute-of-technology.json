@@ -1,0 +1,20 @@
+{
+  "id": "lake-washington-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Lake Washington Institute of Technology",
+  "address": "11605 132nd Ave NE\nKirkland\nWA\n98034-8506",
+  "city": "Kirkland",
+  "coord": [
+    47.705077,
+    -122.167131
+  ],
+  "alternativeNames": [
+    "LWTech"
+  ],
+  "web": "https://www.lwtech.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:235699",
+    "opeid:00537300"
+  ]
+}

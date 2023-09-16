@@ -1,0 +1,19 @@
+{
+  "id": "old-dominion-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Old Dominion University",
+  "address": "5115 Hampton Blvd\nNorfolk\nVA\n23529",
+  "city": "Norfolk",
+  "coord": [
+    36.886418,
+    -76.30666
+  ],
+  "alternativeNames": [
+    "ODU, Old Dominion"
+  ],
+  "web": "www.odu.edu/",
+  "references": [
+    "usunitid:232982",
+    "opeid:00372800"
+  ]
+}

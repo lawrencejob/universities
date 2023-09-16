@@ -1,0 +1,20 @@
+{
+  "id": "suny-buffalo-state",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY Buffalo State",
+  "address": "1300 Elmwood Ave\nBuffalo\nNY\n14222",
+  "city": "Buffalo",
+  "coord": [
+    42.933832,
+    -78.882125
+  ],
+  "alternativeNames": [
+    "Buffalo State"
+  ],
+  "web": "suny.buffalostate.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196130",
+    "opeid:00284200"
+  ]
+}

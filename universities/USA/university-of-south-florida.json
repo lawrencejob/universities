@@ -1,0 +1,20 @@
+{
+  "id": "university-of-south-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "University of South Florida",
+  "address": "4202 East Fowler Ave\nTampa\nFL\n33620-9951",
+  "city": "Tampa",
+  "coord": [
+    28.061458,
+    -82.413232
+  ],
+  "alternativeNames": [
+    "University of South Florida USF"
+  ],
+  "web": "www.usf.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:137351",
+    "opeid:00153700"
+  ]
+}

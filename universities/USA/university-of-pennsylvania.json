@@ -1,0 +1,19 @@
+{
+  "id": "university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Pennsylvania",
+  "address": "34th & Spruce Street\nPhiladelphia\nPA\n19104-6303",
+  "city": "Philadelphia",
+  "coord": [
+    39.950929,
+    -75.19391
+  ],
+  "alternativeNames": [
+    "Penn, U of PA, U-Penn, U of P, Pennsylvania, UPenn, Pennsylvania University, University of Pennsylvania, Wharton, Wharton School of Business"
+  ],
+  "web": "www.upenn.edu/",
+  "references": [
+    "usunitid:215062",
+    "opeid:00337800"
+  ]
+}

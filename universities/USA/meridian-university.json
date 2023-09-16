@@ -1,0 +1,16 @@
+{
+  "id": "meridian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Meridian University",
+  "address": "47 Sixth Street\nPetaluma\nCA\n94952-3092",
+  "city": "Petaluma",
+  "coord": [
+    38.230878,
+    -122.640029
+  ],
+  "web": "meridianuniversity.edu/",
+  "references": [
+    "usunitid:491808",
+    "opeid:04271100"
+  ]
+}

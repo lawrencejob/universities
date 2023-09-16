@@ -1,0 +1,20 @@
+{
+  "id": "bridgewater-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bridgewater College",
+  "address": "402 E College St\nBridgewater\nVA\n22812-1599",
+  "city": "Bridgewater",
+  "coord": [
+    38.378484,
+    -78.969007
+  ],
+  "alternativeNames": [
+    "BC",
+    "Bridgewater"
+  ],
+  "web": "https://www.bridgewater.edu/",
+  "references": [
+    "usunitid:231581",
+    "opeid:00370400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "glenville-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Glenville State University",
+  "address": "200 High Street\nGlenville\nWV\n26351-1292",
+  "city": "Glenville",
+  "coord": [
+    38.93547,
+    -80.834295
+  ],
+  "web": "www.glenville.edu/",
+  "references": [
+    "usunitid:237385",
+    "opeid:00381300"
+  ]
+}

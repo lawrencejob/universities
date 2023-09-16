@@ -1,0 +1,16 @@
+{
+  "id": "university-of-management-and-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Management and Technology",
+  "address": "1901 Fort Myer Drive, Suite 700\nArlington\nVA\n22209-1609",
+  "city": "Arlington",
+  "coord": [
+    38.89743,
+    -77.072001
+  ],
+  "web": "www.umtweb.edu/",
+  "references": [
+    "usunitid:437097",
+    "opeid:04110300"
+  ]
+}

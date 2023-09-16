@@ -1,0 +1,19 @@
+{
+  "id": "marywood-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Marywood University",
+  "address": "2300 Adams Ave\nScranton\nPA\n18509-1598",
+  "city": "Scranton",
+  "coord": [
+    41.434587,
+    -75.634142
+  ],
+  "alternativeNames": [
+    "Marywood"
+  ],
+  "web": "www.marywood.edu/",
+  "references": [
+    "usunitid:213826",
+    "opeid:00329600"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-hawaii-system-office",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Hawaii System Office",
+  "address": "2444 Dole St\nHonolulu\nHI\n96822-2399",
+  "city": "Honolulu",
+  "coord": [
+    21.297263,
+    -157.819849
+  ],
+  "alternativeNames": [
+    "UH System / UH"
+  ],
+  "web": "https://www.hawaii.edu/",
+  "system": "uohbor-115010",
+  "references": [
+    "usunitid:141963",
+    "opeid:00788500"
+  ]
+}

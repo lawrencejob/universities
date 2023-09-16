@@ -1,0 +1,17 @@
+{
+  "id": "uommsw",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Massachusetts Medical School Worcester",
+  "address": "55 Lake Ave North\nWorcester\nMA\n01655",
+  "city": "Worcester",
+  "coord": [
+    42.278002,
+    -71.762144
+  ],
+  "web": "www.umassmed.edu/",
+  "system": "university-of-massachusetts-125030",
+  "references": [
+    "usunitid:166708",
+    "opeid:00975600"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "academy-for-five-element-acupuncture",
+  "countryIsoAlpha3": "USA",
+  "name": "Academy for Five Element Acupuncture",
+  "address": "305 SE 2nd Ave\nGainesville\nFL\n32601",
+  "city": "Gainesville",
+  "coord": [
+    29.650075,
+    -82.321994
+  ],
+  "web": "www.acupuncturist.edu/",
+  "references": [
+    "usunitid:451079",
+    "opeid:04133500"
+  ]
+}

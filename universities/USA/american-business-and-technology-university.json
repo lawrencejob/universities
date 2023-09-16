@@ -1,0 +1,16 @@
+{
+  "id": "american-business-and-technology-university",
+  "countryIsoAlpha3": "USA",
+  "name": "American Business and Technology University",
+  "address": "1018 W St Maartens Dr\nSt Joseph\nMO\n64506",
+  "city": "St Joseph",
+  "coord": [
+    39.779095,
+    -94.819797
+  ],
+  "web": "https://abtu.edu/",
+  "references": [
+    "usunitid:457688",
+    "opeid:04118700"
+  ]
+}

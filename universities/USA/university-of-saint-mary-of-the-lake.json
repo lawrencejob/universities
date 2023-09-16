@@ -1,0 +1,19 @@
+{
+  "id": "university-of-saint-mary-of-the-lake",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Saint Mary of the Lake",
+  "address": "1000 E Maple Ave\nMundelein\nIL\n60060-1174",
+  "city": "Mundelein",
+  "coord": [
+    42.280702,
+    -88.000262
+  ],
+  "alternativeNames": [
+    "University of St. Mary of the Lake University"
+  ],
+  "web": "www.usml.edu/",
+  "references": [
+    "usunitid:148885",
+    "opeid:00176500"
+  ]
+}

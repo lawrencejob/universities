@@ -1,0 +1,19 @@
+{
+  "id": "university-of-richmond",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Richmond",
+  "address": "410 Westhampton Way\nUniversity of Richmond\nVA\n23173",
+  "city": "University of Richmond",
+  "coord": [
+    37.577393,
+    -77.538806
+  ],
+  "alternativeNames": [
+    "UR/U of Richmond/Richmond"
+  ],
+  "web": "https://www.richmond.edu/",
+  "references": [
+    "usunitid:233374",
+    "opeid:00374400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "judson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Judson University",
+  "address": "1151 N State St\nElgin\nIL\n60123-1498",
+  "city": "Elgin",
+  "coord": [
+    42.061754,
+    -88.291336
+  ],
+  "web": "www.judsonu.edu/",
+  "references": [
+    "usunitid:146339",
+    "opeid:00170000"
+  ]
+}

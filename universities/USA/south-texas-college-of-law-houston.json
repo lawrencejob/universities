@@ -1,0 +1,16 @@
+{
+  "id": "south-texas-college-of-law-houston",
+  "countryIsoAlpha3": "USA",
+  "name": "South Texas College of Law Houston",
+  "address": "1303 San Jacinto Street\nHouston\nTX\n77002-7006",
+  "city": "Houston",
+  "coord": [
+    29.753171,
+    -95.36455
+  ],
+  "web": "www.stcl.edu/",
+  "references": [
+    "usunitid:228194",
+    "opeid:00497700"
+  ]
+}

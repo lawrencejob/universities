@@ -1,0 +1,16 @@
+{
+  "id": "lakewood-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lakewood University",
+  "address": "2231 North Taylor Road\nCleveland Heights\nOH\n44112-3044",
+  "city": "Cleveland Heights",
+  "coord": [
+    41.53011,
+    -81.561292
+  ],
+  "web": "https://lakewood.edu/",
+  "references": [
+    "usunitid:496706",
+    "opeid:04293900"
+  ]
+}

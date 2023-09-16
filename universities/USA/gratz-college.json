@@ -1,0 +1,16 @@
+{
+  "id": "gratz-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Gratz College",
+  "address": "7605 Old York Rd\nMelrose Park\nPA\n19027-3010",
+  "city": "Melrose Park",
+  "coord": [
+    40.067206,
+    -75.133915
+  ],
+  "web": "https://www.gratz.edu/",
+  "references": [
+    "usunitid:212771",
+    "opeid:00405800"
+  ]
+}

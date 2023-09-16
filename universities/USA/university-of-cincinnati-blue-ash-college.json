@@ -1,0 +1,17 @@
+{
+  "id": "university-of-cincinnati-blue-ash-college",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Cincinnati-Blue Ash College",
+  "address": "9555 Plainfield Rd\nBlue Ash\nOH\n45236-1096",
+  "city": "Blue Ash",
+  "coord": [
+    39.234333,
+    -84.399956
+  ],
+  "web": "www.ucblueash.edu/",
+  "system": "university-system-of-ohio-139090",
+  "references": [
+    "usunitid:201955",
+    "opeid:00312502"
+  ]
+}

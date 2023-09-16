@@ -1,0 +1,17 @@
+{
+  "id": "university-of-maryland-college-park",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Maryland-College Park",
+  "address": " \nCollege Park\nMD\n20742",
+  "city": "College Park",
+  "coord": [
+    38.988178,
+    -76.944721
+  ],
+  "web": "www.umd.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:163286",
+    "opeid:00210300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "brigham-young-university-idaho",
+  "countryIsoAlpha3": "USA",
+  "name": "Brigham Young University-Idaho",
+  "address": "525 S Center\nRexburg\nID\n83460-1690",
+  "city": "Rexburg",
+  "coord": [
+    43.818408,
+    -111.782431
+  ],
+  "alternativeNames": [
+    "BYU-I"
+  ],
+  "web": "www.byui.edu/",
+  "references": [
+    "usunitid:142522",
+    "opeid:00162500"
+  ]
+}

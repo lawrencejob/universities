@@ -1,0 +1,24 @@
+{
+  "id": "berkeley-college-woodland-park",
+  "countryIsoAlpha3": "USA",
+  "name": "Berkeley College-Woodland Park",
+  "address": "44 Rifle Camp Rd\nWoodland Park\nNJ\n07424",
+  "city": "Woodland Park",
+  "coord": [
+    40.898587,
+    -74.189483
+  ],
+  "alternativeNames": [
+    "Berkeley College Woodland Park Campus",
+    "Berkeley College Paramus Campus",
+    "Berkeley College Woodbridge Campus",
+    "Berkeley College Newark Campus",
+    "Berkeley College Online"
+  ],
+  "web": "https://berkeleycollege.edu/",
+  "system": "bces-300530",
+  "references": [
+    "usunitid:183789",
+    "opeid:00750200"
+  ]
+}

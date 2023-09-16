@@ -1,0 +1,16 @@
+{
+  "id": "salus-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Salus University",
+  "address": "8360 Old York Rd\nElkins Park\nPA\n19027-6262",
+  "city": "Elkins Park",
+  "coord": [
+    40.085774,
+    -75.129511
+  ],
+  "web": "https://www.salus.edu/",
+  "references": [
+    "usunitid:214564",
+    "opeid:00331100"
+  ]
+}

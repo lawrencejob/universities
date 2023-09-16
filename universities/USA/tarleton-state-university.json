@@ -1,0 +1,24 @@
+{
+  "id": "tarleton-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Tarleton State University",
+  "address": "1333 W. Washington\nStephenville\nTX\n76401-0000",
+  "city": "Stephenville",
+  "coord": [
+    32.214988,
+    -98.214866
+  ],
+  "alternativeNames": [
+    "Tarleton",
+    "Texans",
+    "TSU",
+    "Tarleton State",
+    ""
+  ],
+  "web": "www.tarleton.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:228529",
+    "opeid:00363100"
+  ]
+}

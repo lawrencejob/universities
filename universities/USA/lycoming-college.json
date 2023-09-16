@@ -1,0 +1,16 @@
+{
+  "id": "lycoming-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lycoming College",
+  "address": "One College Place\nWilliamsport\nPA\n17701-5192",
+  "city": "Williamsport",
+  "coord": [
+    41.24666,
+    -77
+  ],
+  "web": "https://www.lycoming.edu/",
+  "references": [
+    "usunitid:213668",
+    "opeid:00329300"
+  ]
+}

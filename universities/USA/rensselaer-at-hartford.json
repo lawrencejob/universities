@@ -1,0 +1,16 @@
+{
+  "id": "rensselaer-at-hartford",
+  "countryIsoAlpha3": "USA",
+  "name": "Rensselaer at Hartford",
+  "address": "275 Windsor St\nHartford\nCT\n06120",
+  "city": "Hartford",
+  "coord": [
+    41.773462,
+    -72.673916
+  ],
+  "web": "ewp.rpi.edu/index.html",
+  "references": [
+    "usunitid:129428",
+    "opeid:00280301"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "embry-riddle-aeronautical-university-worldwide",
+  "countryIsoAlpha3": "USA",
+  "name": "Embry-Riddle Aeronautical University-Worldwide",
+  "address": "1 Aerospace Blvd.\nDaytona Beach\nFL\n32114-3900",
+  "city": "Daytona Beach",
+  "coord": [
+    29.189903,
+    -81.048367
+  ],
+  "alternativeNames": [
+    "Embry Riddle Aeronautical University-Worldwide"
+  ],
+  "web": "worldwide.erau.edu/",
+  "system": "eraui-200554",
+  "references": [
+    "usunitid:426314",
+    "opeid:00147900"
+  ]
+}

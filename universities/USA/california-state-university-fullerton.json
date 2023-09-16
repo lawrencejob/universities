@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-fullerton",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Fullerton",
+  "address": "800 N State College Blvd\nFullerton\nCA\n92831-3599",
+  "city": "Fullerton",
+  "coord": [
+    33.881506,
+    -117.885446
+  ],
+  "alternativeNames": [
+    "Cal State Fullerton"
+  ],
+  "web": "www.fullerton.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110565",
+    "opeid:00113700"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "south-dakota-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "South Dakota State University",
+  "address": "1004 Campanile Ave\nBrookings\nSD\n57007-1898",
+  "city": "Brookings",
+  "coord": [
+    44.317485,
+    -96.782139
+  ],
+  "web": "https://www.sdstate.edu/",
+  "system": "south-dakota-board-of-regents-146020",
+  "references": [
+    "usunitid:219356",
+    "opeid:00347100"
+  ]
+}

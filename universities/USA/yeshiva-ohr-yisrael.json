@@ -1,0 +1,19 @@
+{
+  "id": "yeshiva-ohr-yisrael",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Ohr Yisrael",
+  "address": "2899 Nostrand Avenue\nBrooklyn\nNY\n11229",
+  "city": "Brooklyn",
+  "coord": [
+    40.61359,
+    -73.944041
+  ],
+  "alternativeNames": [
+    "Yeshiva Gedola Ohr Yisrael"
+  ],
+  "web": "www.yoy.edu/",
+  "references": [
+    "usunitid:486017",
+    "opeid:04207400"
+  ]
+}

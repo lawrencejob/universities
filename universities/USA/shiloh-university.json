@@ -1,0 +1,16 @@
+{
+  "id": "shiloh-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Shiloh University",
+  "address": "6718 Etiwanda Ave.\nRancho Cucamonga\nCA\n91739",
+  "city": "Rancho Cucamonga",
+  "coord": [
+    41.459135,
+    -91.705724
+  ],
+  "web": "www.shiloh.edu/",
+  "references": [
+    "usunitid:480499",
+    "opeid:04259600"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "holy-names-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Holy Names University",
+  "address": "3500 Mountain Blvd\nOakland\nCA\n94619-1699",
+  "city": "Oakland",
+  "coord": [
+    37.802276,
+    -122.187804
+  ],
+  "alternativeNames": [
+    "Holy Names College"
+  ],
+  "web": "www.hnu.edu/",
+  "references": [
+    "usunitid:115728",
+    "opeid:00118300"
+  ]
+}

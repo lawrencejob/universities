@@ -1,0 +1,16 @@
+{
+  "id": "covenant-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Covenant College",
+  "address": "14049 Scenic Highway\nLookout Mountain\nGA\n30750-4164",
+  "city": "Lookout Mountain",
+  "coord": [
+    34.965161,
+    -85.375066
+  ],
+  "web": "www.covenant.edu/",
+  "references": [
+    "usunitid:139393",
+    "opeid:00348400"
+  ]
+}

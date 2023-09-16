@@ -1,0 +1,19 @@
+{
+  "id": "new-york-school-of-interior-design",
+  "countryIsoAlpha3": "USA",
+  "name": "New York School of Interior Design",
+  "address": "170 East 70th Street\nNew York\nNY\n10021",
+  "city": "New York",
+  "coord": [
+    40.768615,
+    -73.962404
+  ],
+  "alternativeNames": [
+    "NYSID, NY School of Interior Design"
+  ],
+  "web": "www.nysid.edu/",
+  "references": [
+    "usunitid:194116",
+    "opeid:02069000"
+  ]
+}

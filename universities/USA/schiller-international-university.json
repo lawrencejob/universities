@@ -1,0 +1,17 @@
+{
+  "id": "schiller-international-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Schiller International University",
+  "address": "400 N Tampa St. Suite 1700\nTampa\nFL\n33602",
+  "city": "Tampa",
+  "coord": [
+    27.947866,
+    -82.459292
+  ],
+  "web": "www.schiller.edu/",
+  "system": "kip-siu-llc-302700",
+  "references": [
+    "usunitid:404338",
+    "opeid:02314100"
+  ]
+}

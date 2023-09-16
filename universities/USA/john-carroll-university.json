@@ -1,0 +1,19 @@
+{
+  "id": "john-carroll-university",
+  "countryIsoAlpha3": "USA",
+  "name": "John Carroll University",
+  "address": "1 John Carroll Boulevard\nUniversity Heights\nOH\n44118-4538",
+  "city": "University Heights",
+  "coord": [
+    41.491321,
+    -81.531338
+  ],
+  "alternativeNames": [
+    "JCU"
+  ],
+  "web": "jcu.edu/",
+  "references": [
+    "usunitid:203368",
+    "opeid:00305000"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-gedola-tiferes-yaakov-yitzchok",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedola Tiferes Yaakov Yitzchok",
+  "address": "65 Cross Street\nLakewood\nNJ\n08701-5502",
+  "city": "Lakewood",
+  "coord": [
+    40.056542,
+    -74.223022
+  ],
+  "web": "yeshivatyy.com/",
+  "references": [
+    "usunitid:493716",
+    "opeid:04280100"
+  ]
+}

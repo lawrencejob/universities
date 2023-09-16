@@ -1,0 +1,20 @@
+{
+  "id": "university-of-california-san-diego",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-San Diego",
+  "address": "9500 Gilman Dr\nLa Jolla\nCA\n92093",
+  "city": "La Jolla",
+  "coord": [
+    32.877749,
+    -117.235866
+  ],
+  "alternativeNames": [
+    "UCSD  UC San Diego"
+  ],
+  "web": "www.ucsd.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110680",
+    "opeid:00131700"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mcneese-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "McNeese State University",
+  "address": "4205 Ryan St\nLake Charles\nLA\n70605",
+  "city": "Lake Charles",
+  "coord": [
+    30.178187,
+    -93.217222
+  ],
+  "alternativeNames": [
+    "McNeese"
+  ],
+  "web": "www.mcneese.edu/",
+  "system": "university-of-louisiana-system-122040",
+  "references": [
+    "usunitid:159717",
+    "opeid:00201700"
+  ]
+}

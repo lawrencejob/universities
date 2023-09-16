@@ -1,0 +1,16 @@
+{
+  "id": "lancaster-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Lancaster Theological Seminary",
+  "address": "555 W James St\nLancaster\nPA\n17603-2897",
+  "city": "Lancaster",
+  "coord": [
+    40.045235,
+    -76.317631
+  ],
+  "web": "www.lancasterseminary.edu/",
+  "references": [
+    "usunitid:213446",
+    "opeid:00328600"
+  ]
+}

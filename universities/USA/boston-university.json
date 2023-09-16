@@ -1,0 +1,20 @@
+{
+  "id": "boston-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Boston University",
+  "address": "One Silber Way\nBoston\nMA\n02215",
+  "city": "Boston",
+  "coord": [
+    42.351118,
+    -71.107942
+  ],
+  "alternativeNames": [
+    "BU",
+    "Boston U"
+  ],
+  "web": "www.bu.edu/",
+  "references": [
+    "usunitid:164988",
+    "opeid:00213000"
+  ]
+}

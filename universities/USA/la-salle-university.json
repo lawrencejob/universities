@@ -1,0 +1,16 @@
+{
+  "id": "la-salle-university",
+  "countryIsoAlpha3": "USA",
+  "name": "La Salle University",
+  "address": "1900 W Olney Ave\nPhiladelphia\nPA\n19141-1199",
+  "city": "Philadelphia",
+  "coord": [
+    40.037979,
+    -75.153061
+  ],
+  "web": "www.lasalle.edu/",
+  "references": [
+    "usunitid:213367",
+    "opeid:00328700"
+  ]
+}

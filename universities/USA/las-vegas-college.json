@@ -1,0 +1,17 @@
+{
+  "id": "las-vegas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Las Vegas College",
+  "address": "8410 N. Rafael Rivera Way\nLas Vegas\nNV\n89113",
+  "city": "Las Vegas",
+  "coord": [
+    36.067688,
+    -115.275386
+  ],
+  "web": "https://lvcollege.edu/",
+  "system": "mikhail-education-corporation-303190",
+  "references": [
+    "usunitid:182148",
+    "opeid:02237500"
+  ]
+}

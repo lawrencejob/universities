@@ -1,0 +1,16 @@
+{
+  "id": "platt-college-aurora",
+  "countryIsoAlpha3": "USA",
+  "name": "Platt College-Aurora",
+  "address": "3100 S Parker Rd\nAurora\nCO\n80014-3141",
+  "city": "Aurora",
+  "coord": [
+    39.661195,
+    -104.854614
+  ],
+  "web": "www.plattcolorado.edu/",
+  "references": [
+    "usunitid:260813",
+    "opeid:03014900"
+  ]
+}

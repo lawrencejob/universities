@@ -1,0 +1,19 @@
+{
+  "id": "roseman-university-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Roseman University of Health Sciences",
+  "address": "11 Sunset Way\nHenderson\nNV\n89014",
+  "city": "Henderson",
+  "coord": [
+    36.073182,
+    -115.064633
+  ],
+  "alternativeNames": [
+    "Southern Nevada Educational Services Roseman University of Health Sciences    Nevada College of Pharmacy    University of Southern Nevada"
+  ],
+  "web": "www.roseman.edu/",
+  "references": [
+    "usunitid:445735",
+    "opeid:04065300"
+  ]
+}

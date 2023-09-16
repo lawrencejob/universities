@@ -1,0 +1,19 @@
+{
+  "id": "wpupags",
+  "countryIsoAlpha3": "USA",
+  "name": "Warner Pacific University Professional and Graduate Studies",
+  "address": "2219 SE 68th Ave\nPortland\nOR\n97215",
+  "city": "Portland",
+  "coord": [
+    45.506265,
+    -122.592498
+  ],
+  "alternativeNames": [
+    "Warner Pacific University PGS"
+  ],
+  "web": "https://www.warnerpacific.edu/",
+  "references": [
+    "usunitid:480198",
+    "opeid:00322500"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "caldwell-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Caldwell University",
+  "address": "120 Bloomfield Avenue\nCaldwell\nNJ\n07006-6195",
+  "city": "Caldwell",
+  "coord": [
+    40.832753,
+    -74.272571
+  ],
+  "alternativeNames": [
+    "formerly Caldwell College"
+  ],
+  "web": "www.caldwell.edu/",
+  "references": [
+    "usunitid:183910",
+    "opeid:00259800"
+  ]
+}

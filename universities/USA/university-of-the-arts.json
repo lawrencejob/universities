@@ -1,0 +1,19 @@
+{
+  "id": "university-of-the-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of the Arts",
+  "address": "320 South Broad St\nPhiladelphia\nPA\n19102-4901",
+  "city": "Philadelphia",
+  "coord": [
+    39.946017,
+    -75.165888
+  ],
+  "alternativeNames": [
+    "UArts"
+  ],
+  "web": "https://www.uarts.edu/",
+  "references": [
+    "usunitid:215105",
+    "opeid:00335000"
+  ]
+}

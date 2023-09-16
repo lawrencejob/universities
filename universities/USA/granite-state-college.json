@@ -1,0 +1,20 @@
+{
+  "id": "granite-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Granite State College",
+  "address": "25 Hall Street\nConcord\nNH\n03301-3471",
+  "city": "Concord",
+  "coord": [
+    43.19291,
+    -71.527241
+  ],
+  "alternativeNames": [
+    "GSC"
+  ],
+  "web": "https://www.granite.edu/",
+  "system": "usonh-133020",
+  "references": [
+    "usunitid:183257",
+    "opeid:03101300"
+  ]
+}

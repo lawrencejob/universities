@@ -1,0 +1,19 @@
+{
+  "id": "sacred-heart-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Sacred Heart University",
+  "address": "5151 Park Ave\nFairfield\nCT\n06825-1000",
+  "city": "Fairfield",
+  "coord": [
+    41.220893,
+    -73.243332
+  ],
+  "alternativeNames": [
+    "SHU"
+  ],
+  "web": "https://www.sacredheart.edu/",
+  "references": [
+    "usunitid:130253",
+    "opeid:00140300"
+  ]
+}

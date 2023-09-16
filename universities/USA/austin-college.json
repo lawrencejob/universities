@@ -1,0 +1,16 @@
+{
+  "id": "austin-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Austin College",
+  "address": "900 N Grand Ave\nSherman\nTX\n75090-4400",
+  "city": "Sherman",
+  "coord": [
+    33.646345,
+    -96.596331
+  ],
+  "web": "www.austincollege.edu/",
+  "references": [
+    "usunitid:222983",
+    "opeid:00354300"
+  ]
+}

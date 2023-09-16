@@ -1,0 +1,16 @@
+{
+  "id": "rockefeller-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Rockefeller University",
+  "address": "1230 York Avenue\nNew York\nNY\n10065-6399",
+  "city": "New York",
+  "coord": [
+    40.762489,
+    -73.955198
+  ],
+  "web": "www.rockefeller.edu/",
+  "references": [
+    "usunitid:195049",
+    "opeid:00280700"
+  ]
+}

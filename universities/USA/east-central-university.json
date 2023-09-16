@@ -1,0 +1,20 @@
+{
+  "id": "east-central-university",
+  "countryIsoAlpha3": "USA",
+  "name": "East Central University",
+  "address": "1100 E. 14th Street\nAda\nOK\n74820-6999",
+  "city": "Ada",
+  "coord": [
+    34.771934,
+    -96.663849
+  ],
+  "alternativeNames": [
+    "ECU"
+  ],
+  "web": "https://www.ecok.edu/",
+  "system": "ossohe-140030",
+  "references": [
+    "usunitid:207041",
+    "opeid:00315400"
+  ]
+}

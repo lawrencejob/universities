@@ -1,0 +1,17 @@
+{
+  "id": "mayo-clinic-college-of-medicine-and-science",
+  "countryIsoAlpha3": "USA",
+  "name": "Mayo Clinic College of Medicine and Science",
+  "address": "200 1st St SW\nRochester\nMN\n55905",
+  "city": "Rochester",
+  "coord": [
+    44.02215,
+    -92.466428
+  ],
+  "web": "https://college.mayo.edu/",
+  "system": "mayo-clinic-200860",
+  "references": [
+    "usunitid:173957",
+    "opeid:01173200"
+  ]
+}

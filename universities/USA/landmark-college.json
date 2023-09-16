@@ -1,0 +1,16 @@
+{
+  "id": "landmark-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Landmark College",
+  "address": "19 River Rd South\nPutney\nVT\n05346",
+  "city": "Putney",
+  "coord": [
+    42.977172,
+    -72.512549
+  ],
+  "web": "www.landmark.edu/",
+  "references": [
+    "usunitid:247649",
+    "opeid:02532600"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "imgsobsacoh",
+  "countryIsoAlpha3": "USA",
+  "name": "Irell & Manella Graduate School of Biological Sciences at City of Hope",
+  "address": "1500 East Duarte Road\nDuarte\nCA\n91010-3000",
+  "city": "Duarte",
+  "coord": [
+    34.129048,
+    -117.972791
+  ],
+  "web": "https://www.cityofhope.org/grad-school",
+  "references": [
+    "usunitid:441238",
+    "opeid:03592400"
+  ]
+}

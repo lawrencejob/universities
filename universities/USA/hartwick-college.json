@@ -1,0 +1,16 @@
+{
+  "id": "hartwick-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hartwick College",
+  "address": "One Hartwick Drive\nOneonta\nNY\n13820-4020",
+  "city": "Oneonta",
+  "coord": [
+    42.457599,
+    -75.071994
+  ],
+  "web": "www.hartwick.edu/",
+  "references": [
+    "usunitid:191533",
+    "opeid:00272900"
+  ]
+}

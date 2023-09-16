@@ -1,0 +1,21 @@
+{
+  "id": "oakland-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oakland University",
+  "address": "2200 North Squirrel Road\nRochester Hills\nMI\n48309-4401",
+  "city": "Rochester Hills",
+  "coord": [
+    42.674573,
+    -83.216418
+  ],
+  "alternativeNames": [
+    "Oakland",
+    "OU",
+    "O.U."
+  ],
+  "web": "www.oakland.edu/",
+  "references": [
+    "usunitid:171571",
+    "opeid:00230700"
+  ]
+}

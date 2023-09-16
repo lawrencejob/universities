@@ -1,0 +1,19 @@
+{
+  "id": "aquinas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Aquinas College",
+  "address": "1700 Fulton St. E\nGrand Rapids\nMI\n49506-1801",
+  "city": "Grand Rapids",
+  "coord": [
+    42.96019,
+    -85.628785
+  ],
+  "alternativeNames": [
+    "AQ"
+  ],
+  "web": "www.aquinas.edu/",
+  "references": [
+    "usunitid:168786",
+    "opeid:00223900"
+  ]
+}

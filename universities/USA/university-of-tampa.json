@@ -1,0 +1,16 @@
+{
+  "id": "university-of-tampa",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Tampa",
+  "address": "401 W Kennedy Blvd\nTampa\nFL\n33606-1490",
+  "city": "Tampa",
+  "coord": [
+    27.948455,
+    -82.46483
+  ],
+  "web": "https://www.ut.edu/",
+  "references": [
+    "usunitid:137847",
+    "opeid:00153800"
+  ]
+}

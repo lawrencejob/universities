@@ -1,0 +1,17 @@
+{
+  "id": "iauoprsoo",
+  "countryIsoAlpha3": "USA",
+  "name": "Inter American University of Puerto Rico-School of Optometry",
+  "address": "500 John Will Harris Avenue\nBayamon\nPR\n00957",
+  "city": "Bayamon",
+  "coord": [
+    18.351631,
+    -66.182473
+  ],
+  "web": "www.optonet.inter.edu/",
+  "system": "uidpr-201530",
+  "references": [
+    "usunitid:404222",
+    "opeid:04251000"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "pueblo-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pueblo Community College",
+  "address": "900 W Orman Ave\nPueblo\nCO\n81004-1499",
+  "city": "Pueblo",
+  "coord": [
+    38.262124,
+    -104.636258
+  ],
+  "web": "www.pueblocc.edu/",
+  "system": "cccs-108010",
+  "references": [
+    "usunitid:127884",
+    "opeid:02116300"
+  ]
+}

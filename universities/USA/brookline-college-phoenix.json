@@ -1,0 +1,17 @@
+{
+  "id": "brookline-college-phoenix",
+  "countryIsoAlpha3": "USA",
+  "name": "Brookline College-Phoenix",
+  "address": "2445 W. Dunlap Ave., Ste. 100\nPhoenix\nAZ\n85021",
+  "city": "Phoenix",
+  "coord": [
+    33.566102,
+    -112.112473
+  ],
+  "web": "www.brooklinecollege.edu/",
+  "system": "brookline-college-llc-300620",
+  "references": [
+    "usunitid:104090",
+    "opeid:02218800"
+  ]
+}

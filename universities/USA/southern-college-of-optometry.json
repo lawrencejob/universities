@@ -1,0 +1,19 @@
+{
+  "id": "southern-college-of-optometry",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern College of Optometry",
+  "address": "1245 Madison Ave\nMemphis\nTN\n38104-2211",
+  "city": "Memphis",
+  "coord": [
+    35.138252,
+    -90.019856
+  ],
+  "alternativeNames": [
+    "SCO"
+  ],
+  "web": "https://www.sco.edu/",
+  "references": [
+    "usunitid:221670",
+    "opeid:00351700"
+  ]
+}

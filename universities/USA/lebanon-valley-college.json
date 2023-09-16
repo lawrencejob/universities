@@ -1,0 +1,19 @@
+{
+  "id": "lebanon-valley-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lebanon Valley College",
+  "address": "101 N College Ave\nAnnville\nPA\n17003-1400",
+  "city": "Annville",
+  "coord": [
+    40.330604,
+    -76.514431
+  ],
+  "alternativeNames": [
+    "LVC"
+  ],
+  "web": "www.lvc.edu/",
+  "references": [
+    "usunitid:213507",
+    "opeid:00328800"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "central-baptist-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Baptist College",
+  "address": "1501 College Avenue\nConway\nAR\n72034",
+  "city": "Conway",
+  "coord": [
+    35.083838,
+    -92.445021
+  ],
+  "alternativeNames": [
+    "CBC"
+  ],
+  "web": "www.cbc.edu/",
+  "references": [
+    "usunitid:106713",
+    "opeid:00109300"
+  ]
+}

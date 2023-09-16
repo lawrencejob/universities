@@ -1,0 +1,19 @@
+{
+  "id": "southern-virginia-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Virginia University",
+  "address": "1 University Hill Drive\nBuena Vista\nVA\n24416",
+  "city": "Buena Vista",
+  "coord": [
+    37.740368,
+    -79.35037
+  ],
+  "alternativeNames": [
+    "SVU"
+  ],
+  "web": "www.svu.edu/",
+  "references": [
+    "usunitid:233611",
+    "opeid:00373800"
+  ]
+}

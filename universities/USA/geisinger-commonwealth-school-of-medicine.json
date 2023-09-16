@@ -1,0 +1,19 @@
+{
+  "id": "geisinger-commonwealth-school-of-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Geisinger Commonwealth School of Medicine",
+  "address": "525 Pine St\nScranton\nPA\n18509",
+  "city": "Scranton",
+  "coord": [
+    41.413415,
+    -75.655478
+  ],
+  "alternativeNames": [
+    "GCSOM"
+  ],
+  "web": "https://www.geisinger.edu/education",
+  "references": [
+    "usunitid:456542",
+    "opeid:04167200"
+  ]
+}

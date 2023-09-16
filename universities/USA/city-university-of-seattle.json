@@ -1,0 +1,20 @@
+{
+  "id": "city-university-of-seattle",
+  "countryIsoAlpha3": "USA",
+  "name": "City University of Seattle",
+  "address": "521 Wall Street, Suite 100\nSeattle\nWA\n98121",
+  "city": "Seattle",
+  "coord": [
+    47.617381,
+    -122.344594
+  ],
+  "alternativeNames": [
+    "CityU"
+  ],
+  "web": "www.cityu.edu/",
+  "system": "national-university-system-200930",
+  "references": [
+    "usunitid:234915",
+    "opeid:01302200"
+  ]
+}

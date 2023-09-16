@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-kollel-tifereth-elizer",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Kollel Tifereth Elizer",
+  "address": "1227 47th Street\nBrooklyn\nNY\n11219",
+  "city": "Brooklyn",
+  "coord": [
+    40.637096,
+    -73.992171
+  ],
+  "web": "https://www.yeshivakolleltiferethelizer.com/",
+  "references": [
+    "usunitid:491057",
+    "opeid:04265900"
+  ]
+}

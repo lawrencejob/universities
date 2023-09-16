@@ -1,0 +1,17 @@
+{
+  "id": "ohio-university-lancaster-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio University-Lancaster Campus",
+  "address": "1570 Granville Pike\nLancaster\nOH\n43130-1037",
+  "city": "Lancaster",
+  "coord": [
+    39.738752,
+    -82.586069
+  ],
+  "web": "https://www.ohio.edu/lancaster/",
+  "system": "ohio-university-139060",
+  "references": [
+    "usunitid:204848",
+    "opeid:00310003"
+  ]
+}

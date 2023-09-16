@@ -1,0 +1,16 @@
+{
+  "id": "sans-technology-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "SANS Technology Institute",
+  "address": "11200 Rockville Pike, Suite 200\nNorth Bethesda\nMD\n20852",
+  "city": "North Bethesda",
+  "coord": [
+    39.040814,
+    -77.110758
+  ],
+  "web": "www.sans.edu/",
+  "references": [
+    "usunitid:493895",
+    "opeid:04266900"
+  ]
+}

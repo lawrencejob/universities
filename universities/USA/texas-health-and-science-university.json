@@ -1,0 +1,19 @@
+{
+  "id": "texas-health-and-science-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas Health and Science University",
+  "address": "4005 Menchaca Rd\nAustin\nTX\n78704",
+  "city": "Austin",
+  "coord": [
+    30.233143,
+    -97.785289
+  ],
+  "alternativeNames": [
+    "THSU"
+  ],
+  "web": "https://www.thsu.edu/",
+  "references": [
+    "usunitid:430704",
+    "opeid:03179500"
+  ]
+}

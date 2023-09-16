@@ -1,0 +1,16 @@
+{
+  "id": "emmanuel-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Emmanuel College",
+  "address": "400 The Fenway\nBoston\nMA\n02115",
+  "city": "Boston",
+  "coord": [
+    42.340602,
+    -71.103634
+  ],
+  "web": "www.emmanuel.edu/",
+  "references": [
+    "usunitid:165671",
+    "opeid:00214700"
+  ]
+}

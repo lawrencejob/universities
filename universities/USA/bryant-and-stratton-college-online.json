@@ -1,0 +1,17 @@
+{
+  "id": "bryant-and-stratton-college-online",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryant & Stratton College-Online",
+  "address": "200 Redtail Rd\nOrchard Park\nNY\n14127",
+  "city": "Orchard Park",
+  "coord": [
+    42.790174,
+    -78.770363
+  ],
+  "web": "https://www.bryantstratton.edu/",
+  "system": "bryant-and-stratton-college-300650",
+  "references": [
+    "usunitid:480091",
+    "opeid:00267802"
+  ]
+}

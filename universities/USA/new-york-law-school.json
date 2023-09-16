@@ -1,0 +1,16 @@
+{
+  "id": "new-york-law-school",
+  "countryIsoAlpha3": "USA",
+  "name": "New York Law School",
+  "address": "185 West Broadway\nNew York\nNY\n10013-2921",
+  "city": "New York",
+  "coord": [
+    40.717998,
+    -74.006969
+  ],
+  "web": "www.nyls.edu/",
+  "references": [
+    "usunitid:193821",
+    "opeid:00278300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cardinal-stritch-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Cardinal Stritch University",
+  "address": "6801 N Yates Rd\nMilwaukee\nWI\n53217-3985",
+  "city": "Milwaukee",
+  "coord": [
+    43.139752,
+    -87.909045
+  ],
+  "alternativeNames": [
+    "Stritch"
+  ],
+  "web": "https://www.stritch.edu/",
+  "references": [
+    "usunitid:238430",
+    "opeid:00383700"
+  ]
+}

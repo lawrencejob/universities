@@ -1,0 +1,16 @@
+{
+  "id": "mesivta-of-eastern-parkway-yeshiva-zichron-meilech",
+  "countryIsoAlpha3": "USA",
+  "name": "Mesivta of Eastern Parkway-Yeshiva Zichron Meilech",
+  "address": "510 Dahill Rd\nBrooklyn\nNY\n11218-5559",
+  "city": "Brooklyn",
+  "coord": [
+    40.635236,
+    -73.979327
+  ],
+  "web": "https://mesivtaofeasternparkway.com/",
+  "references": [
+    "usunitid:193061",
+    "opeid:00933500"
+  ]
+}

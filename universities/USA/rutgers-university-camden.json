@@ -1,0 +1,26 @@
+{
+  "id": "rutgers-university-camden",
+  "countryIsoAlpha3": "USA",
+  "name": "Rutgers University-Camden",
+  "address": "406 Penn\nCamden\nNJ\n08102",
+  "city": "Camden",
+  "coord": [
+    39.948064,
+    -75.12224
+  ],
+  "alternativeNames": [
+    "Rutgers, The State University of New Jersey",
+    "Rutgers, The State University",
+    "Rutgers University",
+    "Rutgers U",
+    "Rutgers",
+    "Rutgers�Camden",
+    "Rutgers, Camden",
+    "Rutgers Camden"
+  ],
+  "web": "https://www.camden.rutgers.edu/",
+  "references": [
+    "usunitid:186371",
+    "opeid:00262901"
+  ]
+}

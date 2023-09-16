@@ -1,0 +1,20 @@
+{
+  "id": "suny-at-purchase-college",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY at Purchase College",
+  "address": "735 Anderson Hill Rd\nPurchase\nNY\n10577-1400",
+  "city": "Purchase",
+  "coord": [
+    41.047223,
+    -73.701955
+  ],
+  "alternativeNames": [
+    "Purchase College"
+  ],
+  "web": "www.purchase.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196219",
+    "opeid:00679100"
+  ]
+}

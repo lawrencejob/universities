@@ -1,0 +1,16 @@
+{
+  "id": "south-baylo-university",
+  "countryIsoAlpha3": "USA",
+  "name": "South Baylo University",
+  "address": "1126 N Brookhurst St\nAnaheim\nCA\n92801-1701",
+  "city": "Anaheim",
+  "coord": [
+    33.848291,
+    -117.958416
+  ],
+  "web": "www.southbaylo.edu/",
+  "references": [
+    "usunitid:123633",
+    "opeid:02597300"
+  ]
+}

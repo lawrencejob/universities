@@ -1,0 +1,20 @@
+{
+  "id": "louisiana-state-university-shreveport",
+  "countryIsoAlpha3": "USA",
+  "name": "Louisiana State University-Shreveport",
+  "address": "One University Place\nShreveport\nLA\n71115-2399",
+  "city": "Shreveport",
+  "coord": [
+    32.428465,
+    -93.70561
+  ],
+  "alternativeNames": [
+    "LSUS"
+  ],
+  "web": "www.lsus.edu/",
+  "system": "lsus-122020",
+  "references": [
+    "usunitid:159416",
+    "opeid:00201300"
+  ]
+}

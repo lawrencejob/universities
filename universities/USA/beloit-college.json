@@ -1,0 +1,16 @@
+{
+  "id": "beloit-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Beloit College",
+  "address": "700 College St\nBeloit\nWI\n53511-5595",
+  "city": "Beloit",
+  "coord": [
+    42.504022,
+    -89.029285
+  ],
+  "web": "www.beloit.edu/",
+  "references": [
+    "usunitid:238333",
+    "opeid:00383500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "kehilath-yakov-rabbinical-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Kehilath Yakov Rabbinical Seminary",
+  "address": "340  Illington Road\nOssining\nNY\n10562",
+  "city": "Ossining",
+  "coord": [
+    41.220521,
+    -73.814887
+  ],
+  "web": "kehilathyakov.com/",
+  "references": [
+    "usunitid:192165",
+    "opeid:01054900"
+  ]
+}

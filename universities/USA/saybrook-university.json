@@ -1,0 +1,16 @@
+{
+  "id": "saybrook-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saybrook University",
+  "address": "55 W Eureka Street\nPasadena\nCA\n91103",
+  "city": "Pasadena",
+  "coord": [
+    34.153103,
+    -118.152155
+  ],
+  "web": "https://www.saybrook.edu/",
+  "references": [
+    "usunitid:123095",
+    "opeid:02120600"
+  ]
+}

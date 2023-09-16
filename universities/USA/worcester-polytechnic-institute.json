@@ -1,0 +1,19 @@
+{
+  "id": "worcester-polytechnic-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Worcester Polytechnic Institute",
+  "address": "100 Institute Road\nWorcester\nMA\n01609-2280",
+  "city": "Worcester",
+  "coord": [
+    42.274853,
+    -71.808339
+  ],
+  "alternativeNames": [
+    "WPI"
+  ],
+  "web": "https://www.wpi.edu/",
+  "references": [
+    "usunitid:168421",
+    "opeid:00223300"
+  ]
+}

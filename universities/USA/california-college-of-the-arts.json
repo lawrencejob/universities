@@ -1,0 +1,16 @@
+{
+  "id": "california-college-of-the-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "California College of the Arts",
+  "address": "1111 Eighth Street\nSan Francisco\nCA\n94107-2247",
+  "city": "San Francisco",
+  "coord": [
+    37.767485,
+    -122.399451
+  ],
+  "web": "www.cca.edu/",
+  "references": [
+    "usunitid:110370",
+    "opeid:00112700"
+  ]
+}

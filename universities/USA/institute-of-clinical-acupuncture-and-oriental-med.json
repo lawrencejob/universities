@@ -1,0 +1,16 @@
+{
+  "id": "institute-of-clinical-acupuncture-and-oriental-med",
+  "countryIsoAlpha3": "USA",
+  "name": "Institute of Clinical Acupuncture & Oriental Med",
+  "address": "100 N. Beretania Street, Suite 203B\nHonolulu\nHI\n96817",
+  "city": "Honolulu",
+  "coord": [
+    21.313602,
+    -157.86111
+  ],
+  "web": "www.orientalmedicine.edu/",
+  "references": [
+    "usunitid:444699",
+    "opeid:03735300"
+  ]
+}

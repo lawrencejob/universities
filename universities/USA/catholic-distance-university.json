@@ -1,0 +1,19 @@
+{
+  "id": "catholic-distance-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Catholic Distance University",
+  "address": "300 S. George Street\nCharles Town\nWV\n25414",
+  "city": "Charles Town",
+  "coord": [
+    39.287311,
+    -77.859242
+  ],
+  "alternativeNames": [
+    "CDU"
+  ],
+  "web": "https://cdu.edu/",
+  "references": [
+    "usunitid:475398",
+    "opeid:04124200"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "washington-adventist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Washington Adventist University",
+  "address": "7600 Flower Ave\nTakoma Park\nMD\n20912",
+  "city": "Takoma Park",
+  "coord": [
+    38.986349,
+    -77.000608
+  ],
+  "alternativeNames": [
+    "WAU"
+  ],
+  "web": "https://www.wau.edu/",
+  "references": [
+    "usunitid:162210",
+    "opeid:00206700"
+  ]
+}

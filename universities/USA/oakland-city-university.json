@@ -1,0 +1,16 @@
+{
+  "id": "oakland-city-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oakland City University",
+  "address": "138 N Lucretia St\nOakland City\nIN\n47660-1099",
+  "city": "Oakland City",
+  "coord": [
+    38.340891,
+    -87.35144
+  ],
+  "web": "www.oak.edu/",
+  "references": [
+    "usunitid:152099",
+    "opeid:00182400"
+  ]
+}

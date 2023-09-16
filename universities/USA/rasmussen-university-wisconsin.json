@@ -1,0 +1,17 @@
+{
+  "id": "rasmussen-university-wisconsin",
+  "countryIsoAlpha3": "USA",
+  "name": "Rasmussen University-Wisconsin",
+  "address": "904 South Taylor Street, Suite 100\nGreen Bay\nWI\n54303-2349",
+  "city": "Green Bay",
+  "coord": [
+    44.526244,
+    -88.080783
+  ],
+  "web": "https://rasmussen.edu/",
+  "system": "rasmussen-college-llc-303910",
+  "references": [
+    "usunitid:450571",
+    "opeid:00869414"
+  ]
+}

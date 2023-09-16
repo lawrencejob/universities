@@ -1,0 +1,19 @@
+{
+  "id": "olivet-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Olivet College",
+  "address": "320 South Main Street\nOlivet\nMI\n49076",
+  "city": "Olivet",
+  "coord": [
+    42.442891,
+    -84.923891
+  ],
+  "alternativeNames": [
+    "OC Comets"
+  ],
+  "web": "https://www.olivetcollege.edu/",
+  "references": [
+    "usunitid:171599",
+    "opeid:00230800"
+  ]
+}

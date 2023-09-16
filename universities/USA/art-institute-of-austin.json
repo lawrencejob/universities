@@ -1,0 +1,17 @@
+{
+  "id": "art-institute-of-austin",
+  "countryIsoAlpha3": "USA",
+  "name": "The Art Institute of Austin",
+  "address": "1204 Chestnut St.\nBastrop\nTX\n78602",
+  "city": "Bastrop",
+  "coord": [
+    30.110905,
+    -97.313486
+  ],
+  "web": "www.artinstitutes.edu/austin/",
+  "system": "education-principle-foundation-301825",
+  "references": [
+    "usunitid:451820",
+    "opeid:02117102"
+  ]
+}

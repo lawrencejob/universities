@@ -1,0 +1,20 @@
+{
+  "id": "eastern-new-mexico-university-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern New Mexico University-Main Campus",
+  "address": "ENMU Station 2, 1500 S Ave K\nPortales\nNM\n88130",
+  "city": "Portales",
+  "coord": [
+    34.175592,
+    -103.34819
+  ],
+  "alternativeNames": [
+    "ENMU-Portales"
+  ],
+  "web": "www.enmu.edu/",
+  "system": "eastern-new-mexico-university-135010",
+  "references": [
+    "usunitid:187648",
+    "opeid:00265100"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "south-university-west-palm-beach",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-West Palm Beach",
+  "address": "9801 Belvedere Road\nRoyal Palm Beach\nFL\n33411",
+  "city": "Royal Palm Beach",
+  "coord": [
+    26.69215,
+    -80.200219
+  ],
+  "web": "www.southuniversity.edu/west-palm-beach#location=West Palm Beach, FL",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:133465",
+    "opeid:01303904"
+  ]
+}

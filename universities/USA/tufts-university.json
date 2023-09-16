@@ -1,0 +1,16 @@
+{
+  "id": "tufts-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Tufts University",
+  "address": " \nMedford\nMA\n02155-5555",
+  "city": "Medford",
+  "coord": [
+    42.40855,
+    -71.118293
+  ],
+  "web": "https://www.tufts.edu/",
+  "references": [
+    "usunitid:168148",
+    "opeid:00221900"
+  ]
+}

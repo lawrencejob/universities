@@ -1,0 +1,19 @@
+{
+  "id": "utica-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Utica University",
+  "address": "1600 Burrstone Rd\nUtica\nNY\n13502-4892",
+  "city": "Utica",
+  "coord": [
+    43.096213,
+    -75.272916
+  ],
+  "alternativeNames": [
+    "Utica"
+  ],
+  "web": "https://www.utica.edu/",
+  "references": [
+    "usunitid:197045",
+    "opeid:00288300"
+  ]
+}

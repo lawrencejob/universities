@@ -1,0 +1,16 @@
+{
+  "id": "arizona-college-of-nursing-tempe",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona College of Nursing-Tempe",
+  "address": "1620 West Fountainhead Parkway, Suite 110\nTempe\nAZ\n85282-1840",
+  "city": "Tempe",
+  "coord": [
+    33.403079,
+    -111.965808
+  ],
+  "web": "https://www.arizonacollege.edu/",
+  "references": [
+    "usunitid:494171",
+    "opeid:03115004"
+  ]
+}

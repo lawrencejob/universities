@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-of-the-telshe-alumni",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva of the Telshe Alumni",
+  "address": "4904 Independence Ave\nRiverdale\nNY\n10471-2897",
+  "city": "Riverdale",
+  "coord": [
+    40.896668,
+    -73.911096
+  ],
+  "web": "https://yeshivatelshealumni.com/",
+  "references": [
+    "usunitid:431983",
+    "opeid:02546300"
+  ]
+}

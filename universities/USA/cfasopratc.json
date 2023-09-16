@@ -1,0 +1,19 @@
+{
+  "id": "cfasopratc",
+  "countryIsoAlpha3": "USA",
+  "name": "Center for Advanced Studies On Puerto Rico and the Caribbean",
+  "address": "Calle Del Cristo #52\nSan Juan\nPR\n00901",
+  "city": "San Juan",
+  "coord": [
+    18.466567,
+    -66.11841
+  ],
+  "alternativeNames": [
+    "Centro de Estudios Avanzados"
+  ],
+  "web": "ceaprc.edu/",
+  "references": [
+    "usunitid:241793",
+    "opeid:02166000"
+  ]
+}

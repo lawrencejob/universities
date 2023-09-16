@@ -1,0 +1,16 @@
+{
+  "id": "virginia-beach-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Virginia Beach Theological Seminary",
+  "address": "2221 Centerville Turnpike\nVirginia Beach\nVA\n23464-6847",
+  "city": "Virginia Beach",
+  "coord": [
+    36.765993,
+    -76.189475
+  ],
+  "web": "www.vbts.edu/",
+  "references": [
+    "usunitid:449834",
+    "opeid:03966300"
+  ]
+}

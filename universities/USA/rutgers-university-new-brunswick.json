@@ -1,0 +1,26 @@
+{
+  "id": "rutgers-university-new-brunswick",
+  "countryIsoAlpha3": "USA",
+  "name": "Rutgers University-New Brunswick",
+  "address": "83 Somerset St\nNew Brunswick\nNJ\n08901-1281",
+  "city": "New Brunswick",
+  "coord": [
+    40.498769,
+    -74.446251
+  ],
+  "alternativeNames": [
+    "Rutgers, The State University of New Jersey",
+    "Rutgers, The State University",
+    "Rutgers University",
+    "Rutgers U",
+    "Rutgers",
+    "Rutgers�New Brunswick",
+    "Rutgers, New Brunswick",
+    "Rutgers New Brunswick"
+  ],
+  "web": "https://newbrunswick.rutgers.edu/",
+  "references": [
+    "usunitid:186380",
+    "opeid:00262900"
+  ]
+}

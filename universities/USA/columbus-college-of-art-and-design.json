@@ -1,0 +1,20 @@
+{
+  "id": "columbus-college-of-art-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbus College of Art and Design",
+  "address": "60 Cleveland Ave.\nColumbus\nOH\n43215",
+  "city": "Columbus",
+  "coord": [
+    39.966074,
+    -82.989479
+  ],
+  "alternativeNames": [
+    "CCAD"
+  ],
+  "web": "www.ccad.edu/",
+  "system": "ccoaadbot-200440",
+  "references": [
+    "usunitid:202170",
+    "opeid:00303900"
+  ]
+}

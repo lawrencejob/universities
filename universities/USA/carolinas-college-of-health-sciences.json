@@ -1,0 +1,17 @@
+{
+  "id": "carolinas-college-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Carolinas College of Health Sciences",
+  "address": "2110 Water Ridge Parkway\nCharlotte\nNC\n28217",
+  "city": "Charlotte",
+  "coord": [
+    35.181863,
+    -80.927508
+  ],
+  "web": "www.carolinascollege.edu/",
+  "system": "atrium-health-137010",
+  "references": [
+    "usunitid:433174",
+    "opeid:03104200"
+  ]
+}

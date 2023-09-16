@@ -1,0 +1,16 @@
+{
+  "id": "kalamazoo-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Kalamazoo College",
+  "address": "1200 Academy St\nKalamazoo\nMI\n49006-3295",
+  "city": "Kalamazoo",
+  "coord": [
+    42.290789,
+    -85.601857
+  ],
+  "web": "https://www.kzoo.edu/",
+  "references": [
+    "usunitid:170532",
+    "opeid:00227500"
+  ]
+}

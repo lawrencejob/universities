@@ -1,0 +1,17 @@
+{
+  "id": "university-of-wisconsin-milwaukee-flex",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-Milwaukee Flex",
+  "address": "2200 E Kenwood Blvd\nMilwaukee\nWI\n53201",
+  "city": "Milwaukee",
+  "coord": [
+    43.076848,
+    -87.880488
+  ],
+  "web": "https://flex.wisconsin.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:491288",
+    "opeid:00389600"
+  ]
+}

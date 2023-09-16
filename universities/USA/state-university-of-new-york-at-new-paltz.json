@@ -1,0 +1,20 @@
+{
+  "id": "state-university-of-new-york-at-new-paltz",
+  "countryIsoAlpha3": "USA",
+  "name": "State University of New York at New Paltz",
+  "address": "1 Hawk Drive\nNew Paltz\nNY\n12561-2443",
+  "city": "New Paltz",
+  "coord": [
+    41.740936,
+    -74.082188
+  ],
+  "alternativeNames": [
+    "State University of New York at New Paltz"
+  ],
+  "web": "www.newpaltz.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196176",
+    "opeid:00284600"
+  ]
+}

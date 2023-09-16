@@ -1,0 +1,16 @@
+{
+  "id": "sanford-burnham-prebys-medical-discovery-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Sanford Burnham Prebys Medical Discovery Institute",
+  "address": "10901 North Torrey Pines Road\nLa Jolla\nCA\n92037-1005",
+  "city": "La Jolla",
+  "coord": [
+    32.900056,
+    -117.241748
+  ],
+  "web": "https://www.sbpdiscovery.org/education/graduate-school",
+  "references": [
+    "usunitid:481535",
+    "opeid:04220600"
+  ]
+}

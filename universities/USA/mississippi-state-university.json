@@ -1,0 +1,17 @@
+{
+  "id": "mississippi-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mississippi State University",
+  "address": "Lee Boulevard\nMississippi State\nMS\n39762",
+  "city": "Mississippi State",
+  "coord": [
+    33.454852,
+    -88.790139
+  ],
+  "web": "https://www.msstate.edu/",
+  "system": "miohl-128010",
+  "references": [
+    "usunitid:176080",
+    "opeid:00242300"
+  ]
+}

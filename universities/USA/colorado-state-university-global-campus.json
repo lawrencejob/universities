@@ -1,0 +1,17 @@
+{
+  "id": "colorado-state-university-global-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Colorado State University-Global Campus",
+  "address": "585 Salida Way\nAurora\nCO\n80011-0000",
+  "city": "Aurora",
+  "coord": [
+    39.724786,
+    -104.786666
+  ],
+  "web": "https://csuglobal.edu/",
+  "system": "csus-108020",
+  "references": [
+    "usunitid:476975",
+    "opeid:04208700"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "vista-college-online",
+  "countryIsoAlpha3": "USA",
+  "name": "Vista College-Online",
+  "address": "300 N. Coit Rd, Suite 300\nRichardson\nTX\n75080",
+  "city": "Richardson",
+  "coord": [
+    32.95518,
+    -96.768201
+  ],
+  "alternativeNames": [
+    "CCI"
+  ],
+  "web": "vistacollege.edu/",
+  "system": "education-futures-group-llc-301780",
+  "references": [
+    "usunitid:377342",
+    "opeid:02572800"
+  ]
+}

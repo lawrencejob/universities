@@ -1,0 +1,16 @@
+{
+  "id": "william-paterson-university-of-new-jersey",
+  "countryIsoAlpha3": "USA",
+  "name": "William Paterson University of New Jersey",
+  "address": "300 Pompton Rd\nWayne\nNJ\n07470",
+  "city": "Wayne",
+  "coord": [
+    40.945255,
+    -74.200248
+  ],
+  "web": "www.wpunj.edu/",
+  "references": [
+    "usunitid:187444",
+    "opeid:00262500"
+  ]
+}

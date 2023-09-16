@@ -1,0 +1,27 @@
+{
+  "id": "university-of-arizona",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Arizona",
+  "address": "1401 E University\nTucson\nAZ\n85721-0066",
+  "city": "Tucson",
+  "coord": [
+    32.232672,
+    -110.950815
+  ],
+  "alternativeNames": [
+    "The University of Arizona",
+    "UArizona",
+    "U of A",
+    "UofA",
+    "UA",
+    "University of AZ",
+    "Univ. of AZ",
+    "The Univ. of AZ"
+  ],
+  "web": "https://www.arizona.edu/",
+  "system": "arizona-board-of-regents-104010",
+  "references": [
+    "usunitid:104179",
+    "opeid:00108300"
+  ]
+}

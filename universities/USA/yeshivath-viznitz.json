@@ -1,0 +1,16 @@
+{
+  "id": "yeshivath-viznitz",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshivath Viznitz",
+  "address": "15 Elyon Road\nMonsey\nNY\n10952",
+  "city": "Monsey",
+  "coord": [
+    41.114682,
+    -74.070243
+  ],
+  "web": "https://yeshivathviznitz.com/",
+  "references": [
+    "usunitid:197735",
+    "opeid:01302700"
+  ]
+}

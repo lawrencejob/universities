@@ -1,0 +1,20 @@
+{
+  "id": "cmucolaas",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Methodist University-College of Liberal Arts and Sciences",
+  "address": "411 Central Methodist Square\nFayette\nMO\n65248-1198",
+  "city": "Fayette",
+  "coord": [
+    39.150497,
+    -92.685253
+  ],
+  "alternativeNames": [
+    "CMU - CLAS"
+  ],
+  "web": "www.centralmethodist.edu/",
+  "system": "central-methodist-university-200350",
+  "references": [
+    "usunitid:176947",
+    "opeid:00245300"
+  ]
+}

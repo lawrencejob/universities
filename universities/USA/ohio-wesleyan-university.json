@@ -1,0 +1,19 @@
+{
+  "id": "ohio-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio Wesleyan University",
+  "address": "61 S Sandusky Street\nDelaware\nOH\n43015-2370",
+  "city": "Delaware",
+  "coord": [
+    40.295963,
+    -83.069757
+  ],
+  "alternativeNames": [
+    "OWU"
+  ],
+  "web": "https://www.owu.edu/",
+  "references": [
+    "usunitid:204909",
+    "opeid:00310900"
+  ]
+}

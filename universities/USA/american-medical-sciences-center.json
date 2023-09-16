@@ -1,0 +1,16 @@
+{
+  "id": "american-medical-sciences-center",
+  "countryIsoAlpha3": "USA",
+  "name": "American Medical Sciences Center",
+  "address": "225 West Broadway, Suite 410\nGlendale\nCA\n91204-5108",
+  "city": "Glendale",
+  "coord": [
+    34.147117,
+    -118.256991
+  ],
+  "web": "www.amsc.edu/",
+  "references": [
+    "usunitid:461263",
+    "opeid:04159700"
+  ]
+}

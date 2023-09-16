@@ -1,0 +1,16 @@
+{
+  "id": "liberty-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Liberty University",
+  "address": "1971 University Blvd\nLynchburg\nVA\n24515",
+  "city": "Lynchburg",
+  "coord": [
+    37.350232,
+    -79.18222
+  ],
+  "web": "www.liberty.edu/",
+  "references": [
+    "usunitid:232557",
+    "opeid:02053000"
+  ]
+}

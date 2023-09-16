@@ -1,0 +1,21 @@
+{
+  "id": "evergreen-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "The Evergreen State College",
+  "address": "2700 Evergreen Pkwy NW\nOlympia\nWA\n98505-0001",
+  "city": "Olympia",
+  "coord": [
+    47.07382,
+    -122.977492
+  ],
+  "alternativeNames": [
+    "Evergreen",
+    "TESC",
+    ""
+  ],
+  "web": "www.evergreen.edu/",
+  "references": [
+    "usunitid:235167",
+    "opeid:00815500"
+  ]
+}

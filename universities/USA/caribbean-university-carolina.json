@@ -1,0 +1,16 @@
+{
+  "id": "caribbean-university-carolina",
+  "countryIsoAlpha3": "USA",
+  "name": "Caribbean University-Carolina",
+  "address": "Calle Ignacio Arzuaga #208\nCarolina\nPR\n00985",
+  "city": "Carolina",
+  "coord": [
+    18.380193,
+    -65.960036
+  ],
+  "web": "www.caribbean.edu/",
+  "references": [
+    "usunitid:241386",
+    "opeid:01252503"
+  ]
+}

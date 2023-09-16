@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-tampa",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-Tampa",
+  "address": "3632 Queen Palm Drive\nTampa\nFL\n33619-1311",
+  "city": "Tampa",
+  "coord": [
+    27.976414,
+    -82.335773
+  ],
+  "web": "https://herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:496973",
+    "opeid:00962113"
+  ]
+}

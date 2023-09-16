@@ -1,0 +1,17 @@
+{
+  "id": "montana-state-university-northern",
+  "countryIsoAlpha3": "USA",
+  "name": "Montana State University-Northern",
+  "address": "300 W 11th St\nHavre\nMT\n59501",
+  "city": "Havre",
+  "coord": [
+    48.54149,
+    -109.687806
+  ],
+  "web": "www.msun.edu/",
+  "system": "montana-university-system-130020",
+  "references": [
+    "usunitid:180522",
+    "opeid:00253300"
+  ]
+}

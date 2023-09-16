@@ -1,0 +1,15 @@
+{
+  "id": "judson-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Judson College",
+  "address": "302 Bibb St\nMarion\nAL\n36756",
+  "city": "Marion",
+  "coord": [
+    32.629253,
+    -87.315206
+  ],
+  "references": [
+    "usunitid:101541",
+    "opeid:00102300"
+  ]
+}

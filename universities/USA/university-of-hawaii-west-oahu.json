@@ -1,0 +1,20 @@
+{
+  "id": "university-of-hawaii-west-oahu",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Hawaii-West Oahu",
+  "address": "91-1001 Farrington Highway\nKapolei\nHI\n96707-4507",
+  "city": "Kapolei",
+  "coord": [
+    21.35531,
+    -158.056403
+  ],
+  "alternativeNames": [
+    "UH West Oahu / UHWO"
+  ],
+  "web": "https://westoahu.hawaii.edu/",
+  "system": "uohbor-115010",
+  "references": [
+    "usunitid:141981",
+    "opeid:02107800"
+  ]
+}

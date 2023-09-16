@@ -1,0 +1,19 @@
+{
+  "id": "missouri-baptist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Missouri Baptist University",
+  "address": "One College Park Dr\nSaint Louis\nMO\n63141-8698",
+  "city": "Saint Louis",
+  "coord": [
+    38.641526,
+    -90.462586
+  ],
+  "alternativeNames": [
+    "MBU"
+  ],
+  "web": "www.mobap.edu/",
+  "references": [
+    "usunitid:178244",
+    "opeid:00754000"
+  ]
+}

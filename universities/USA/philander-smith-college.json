@@ -1,0 +1,19 @@
+{
+  "id": "philander-smith-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Philander Smith College",
+  "address": "900 W. Daisy Bates Drive\nLittle Rock\nAR\n72202-3799",
+  "city": "Little Rock",
+  "coord": [
+    34.737131,
+    -92.283015
+  ],
+  "alternativeNames": [
+    "PSC"
+  ],
+  "web": "https://www.philander.edu/",
+  "references": [
+    "usunitid:107600",
+    "opeid:00110300"
+  ]
+}

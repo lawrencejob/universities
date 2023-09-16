@@ -1,0 +1,16 @@
+{
+  "id": "wesley-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wesley College",
+  "address": "120 N State St\nDover\nDE\n19901-3875",
+  "city": "Dover",
+  "coord": [
+    39.163182,
+    -75.527716
+  ],
+  "web": "www.wesley.edu/",
+  "references": [
+    "usunitid:131098",
+    "opeid:00143300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stevens-the-institute-of-business-and-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "Stevens-The Institute of Business & Arts",
+  "address": "1521 Washington Avenue\nSaint Louis\nMO\n63103",
+  "city": "Saint Louis",
+  "coord": [
+    38.632917,
+    -90.201157
+  ],
+  "alternativeNames": [
+    "Patricia Stevens College"
+  ],
+  "web": "www.siba.edu/",
+  "references": [
+    "usunitid:178767",
+    "opeid:00855200"
+  ]
+}

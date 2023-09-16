@@ -1,0 +1,19 @@
+{
+  "id": "beulah-heights-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Beulah Heights University",
+  "address": "892 Berne St SE\nAtlanta\nGA\n30316",
+  "city": "Atlanta",
+  "coord": [
+    33.736993,
+    -84.35768
+  ],
+  "alternativeNames": [
+    "BHU"
+  ],
+  "web": "www.beulah.edu/",
+  "references": [
+    "usunitid:139153",
+    "opeid:03076300"
+  ]
+}

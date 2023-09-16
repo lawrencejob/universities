@@ -1,0 +1,16 @@
+{
+  "id": "boricua-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Boricua College",
+  "address": "3755 Broadway\nNew York\nNY\n10032-1560",
+  "city": "New York",
+  "coord": [
+    40.833434,
+    -73.9458
+  ],
+  "web": "boricuacollege.edu/",
+  "references": [
+    "usunitid:189413",
+    "opeid:01302900"
+  ]
+}

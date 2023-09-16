@@ -1,0 +1,16 @@
+{
+  "id": "saint-charles-borromeo-seminary-overbrook",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Charles Borromeo Seminary-Overbrook",
+  "address": "100 East Wynnewood Road\nWynnewood\nPA\n19096",
+  "city": "Wynnewood",
+  "coord": [
+    39.99133,
+    -75.255675
+  ],
+  "web": "www.scs.edu/",
+  "references": [
+    "usunitid:216047",
+    "opeid:00336400"
+  ]
+}

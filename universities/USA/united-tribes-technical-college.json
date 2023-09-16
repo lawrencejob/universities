@@ -1,0 +1,16 @@
+{
+  "id": "united-tribes-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "United Tribes Technical College",
+  "address": "3315 University Drive\nBismarck\nND\n58504",
+  "city": "Bismarck",
+  "coord": [
+    46.767157,
+    -100.755131
+  ],
+  "web": "https://www.uttc.edu/",
+  "references": [
+    "usunitid:200554",
+    "opeid:02242900"
+  ]
+}

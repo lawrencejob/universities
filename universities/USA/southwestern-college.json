@@ -1,0 +1,16 @@
+{
+  "id": "southwestern-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwestern College",
+  "address": "3960  San Felipe Road\nSanta Fe\nNM\n87507",
+  "city": "Santa Fe",
+  "coord": [
+    35.636241,
+    -106.052585
+  ],
+  "web": "www.swc.edu/",
+  "references": [
+    "usunitid:188207",
+    "opeid:03076100"
+  ]
+}

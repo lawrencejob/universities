@@ -1,0 +1,17 @@
+{
+  "id": "ohio-state-university-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio State University-Main Campus",
+  "address": "190 N. Oval Mall\nColumbus\nOH\n43210",
+  "city": "Columbus",
+  "coord": [
+    39.999324,
+    -83.014853
+  ],
+  "web": "www.osu.edu/",
+  "system": "tosumc-139065",
+  "references": [
+    "usunitid:204796",
+    "opeid:00309000"
+  ]
+}

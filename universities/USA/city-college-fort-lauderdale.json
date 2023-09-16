@@ -1,0 +1,17 @@
+{
+  "id": "city-college-fort-lauderdale",
+  "countryIsoAlpha3": "USA",
+  "name": "City College-Fort Lauderdale",
+  "address": "2000 W. Commercial Boulevard\nFort Lauderdale\nFL\n33309",
+  "city": "Fort Lauderdale",
+  "coord": [
+    26.187467,
+    -80.1705
+  ],
+  "web": "https://www.citycollege.edu/",
+  "system": "city-college-inc-200410",
+  "references": [
+    "usunitid:244233",
+    "opeid:02515400"
+  ]
+}

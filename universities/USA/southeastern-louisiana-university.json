@@ -1,0 +1,20 @@
+{
+  "id": "southeastern-louisiana-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southeastern Louisiana University",
+  "address": "548 Ned McGehee Ave.\nHammond\nLA\n70402",
+  "city": "Hammond",
+  "coord": [
+    30.514652,
+    -90.468676
+  ],
+  "alternativeNames": [
+    "Southeastern"
+  ],
+  "web": "www.southeastern.edu/",
+  "system": "university-of-louisiana-system-122040",
+  "references": [
+    "usunitid:160612",
+    "opeid:00202400"
+  ]
+}

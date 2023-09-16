@@ -1,0 +1,28 @@
+{
+  "id": "university-of-kansas",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Kansas",
+  "address": "Strong Hall, 1450 Jayhawk Blvd, Room 230\nLawrence\nKS\n66045",
+  "city": "Lawrence",
+  "coord": [
+    38.958549,
+    -95.247567
+  ],
+  "alternativeNames": [
+    "University of Kansas",
+    "Univ of Kansas",
+    "Kansas University",
+    "KU",
+    "Kansas Jayhawks",
+    "Univ of KS",
+    "University of KS",
+    "Kansas Univ",
+    "Kansas U, KUMC, University of Kansas Medical Center, KU Medical Center, Kansas University Medical Center"
+  ],
+  "web": "https://ku.edu/",
+  "system": "kansas-state-university-system-120010",
+  "references": [
+    "usunitid:155317",
+    "opeid:00194800"
+  ]
+}

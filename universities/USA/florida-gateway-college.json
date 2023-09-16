@@ -1,0 +1,19 @@
+{
+  "id": "florida-gateway-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida Gateway College",
+  "address": "Highway 90 East\nLake City\nFL\n32025-2007",
+  "city": "Lake City",
+  "coord": [
+    30.175298,
+    -82.5679
+  ],
+  "alternativeNames": [
+    "FGC"
+  ],
+  "web": "https://www.fgc.edu/",
+  "references": [
+    "usunitid:135160",
+    "opeid:00150100"
+  ]
+}

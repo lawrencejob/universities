@@ -1,0 +1,19 @@
+{
+  "id": "ioaiaancaad",
+  "countryIsoAlpha3": "USA",
+  "name": "Institute of American Indian and Alaska Native Culture and Arts Development",
+  "address": "83 Avan Nu Po Road\nSanta Fe\nNM\n87508-1300",
+  "city": "Santa Fe",
+  "coord": [
+    35.586563,
+    -106.010015
+  ],
+  "alternativeNames": [
+    "Institute of American Indian Arts"
+  ],
+  "web": "https://iaia.edu/",
+  "references": [
+    "usunitid:187745",
+    "opeid:02146400"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "oklahoma-state-university-oklahoma-city",
+  "countryIsoAlpha3": "USA",
+  "name": "Oklahoma State University-Oklahoma City",
+  "address": "900 N Portland\nOklahoma City\nOK\n73107-6195",
+  "city": "Oklahoma City",
+  "coord": [
+    35.474969,
+    -97.581959
+  ],
+  "alternativeNames": [
+    "OSU-Oklahoma City",
+    "OSU-OKC"
+  ],
+  "web": "www.osuokc.edu/",
+  "system": "ossohe-140030",
+  "references": [
+    "usunitid:207397",
+    "opeid:00964700"
+  ]
+}

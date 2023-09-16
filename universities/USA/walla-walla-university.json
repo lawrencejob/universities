@@ -1,0 +1,19 @@
+{
+  "id": "walla-walla-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Walla Walla University",
+  "address": "204 S College Ave\nCollege Place\nWA\n99324-1198",
+  "city": "College Place",
+  "coord": [
+    46.048088,
+    -118.389555
+  ],
+  "alternativeNames": [
+    "Walla Walla College"
+  ],
+  "web": "www.wallawalla.edu/",
+  "references": [
+    "usunitid:236896",
+    "opeid:00379900"
+  ]
+}

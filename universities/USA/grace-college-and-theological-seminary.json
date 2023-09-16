@@ -1,0 +1,16 @@
+{
+  "id": "grace-college-and-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Grace College and Theological Seminary",
+  "address": "1 Lancer Way\nWinona Lake\nIN\n46590-1274",
+  "city": "Winona Lake",
+  "coord": [
+    41.22595,
+    -85.814228
+  ],
+  "web": "www.grace.edu/",
+  "references": [
+    "usunitid:150677",
+    "opeid:00180000"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-gedolah-keren-hatorah",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedolah Keren Hatorah",
+  "address": "1083 Brook Road\nLakewood\nNJ\n08701-1239",
+  "city": "Lakewood",
+  "coord": [
+    40.109281,
+    -74.184418
+  ],
+  "web": "https://yeshivagedolahkerenhatorah.com/",
+  "references": [
+    "usunitid:491640",
+    "opeid:04265300"
+  ]
+}

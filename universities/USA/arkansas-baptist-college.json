@@ -1,0 +1,16 @@
+{
+  "id": "arkansas-baptist-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Arkansas Baptist College",
+  "address": "1600 Dr. Martin Luther King Jr. Drive\nLittle Rock\nAR\n72202-6068",
+  "city": "Little Rock",
+  "coord": [
+    34.734751,
+    -92.290555
+  ],
+  "web": "www.arkansasbaptist.edu/",
+  "references": [
+    "usunitid:106306",
+    "opeid:00108700"
+  ]
+}

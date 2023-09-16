@@ -1,0 +1,20 @@
+{
+  "id": "meredith-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Meredith College",
+  "address": "3800 Hillsborough St\nRaleigh\nNC\n27607-5298",
+  "city": "Raleigh",
+  "coord": [
+    35.799351,
+    -78.689995
+  ],
+  "alternativeNames": [
+    "Meredith",
+    "Meridith"
+  ],
+  "web": "www.meredith.edu/",
+  "references": [
+    "usunitid:198950",
+    "opeid:00294500"
+  ]
+}

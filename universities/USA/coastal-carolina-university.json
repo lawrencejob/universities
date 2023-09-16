@@ -1,0 +1,16 @@
+{
+  "id": "coastal-carolina-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Coastal Carolina University",
+  "address": "103 Tom Trout Drive\nConway\nSC\n29526",
+  "city": "Conway",
+  "coord": [
+    33.794995,
+    -79.011767
+  ],
+  "web": "www.coastal.edu/",
+  "references": [
+    "usunitid:218724",
+    "opeid:00345100"
+  ]
+}

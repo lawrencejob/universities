@@ -1,0 +1,20 @@
+{
+  "id": "north-carolina-a-and-t-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "North Carolina A & T State University",
+  "address": "1601 E Market  St\nGreensboro\nNC\n27411",
+  "city": "Greensboro",
+  "coord": [
+    36.07282,
+    -79.773375
+  ],
+  "alternativeNames": [
+    "NCAT"
+  ],
+  "web": "www.ncat.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199102",
+    "opeid:00290500"
+  ]
+}

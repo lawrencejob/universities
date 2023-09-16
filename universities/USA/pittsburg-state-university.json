@@ -1,0 +1,20 @@
+{
+  "id": "pittsburg-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Pittsburg State University",
+  "address": "1701 S Broadway\nPittsburg\nKS\n66762",
+  "city": "Pittsburg",
+  "coord": [
+    37.392071,
+    -94.702473
+  ],
+  "alternativeNames": [
+    "Pitt State"
+  ],
+  "web": "www.pittstate.edu/",
+  "system": "kansas-state-university-system-120010",
+  "references": [
+    "usunitid:155681",
+    "opeid:00192600"
+  ]
+}

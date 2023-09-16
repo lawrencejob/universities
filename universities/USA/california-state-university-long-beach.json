@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-long-beach",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Long Beach",
+  "address": "1250 Bellflower Blvd\nLong Beach\nCA\n90840-0115",
+  "city": "Long Beach",
+  "coord": [
+    33.782818,
+    -118.11204
+  ],
+  "alternativeNames": [
+    "Cal State Long Beach"
+  ],
+  "web": "www.csulb.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110583",
+    "opeid:00113900"
+  ]
+}

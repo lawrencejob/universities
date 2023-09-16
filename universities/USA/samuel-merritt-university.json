@@ -1,0 +1,17 @@
+{
+  "id": "samuel-merritt-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Samuel Merritt University",
+  "address": "3100 Telegraph Avenue\nOakland\nCA\n94609",
+  "city": "Oakland",
+  "coord": [
+    37.82029,
+    -122.266331
+  ],
+  "web": "www.samuelmerritt.edu/",
+  "system": "sutter-health-201430",
+  "references": [
+    "usunitid:122296",
+    "opeid:00701200"
+  ]
+}

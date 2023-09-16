@@ -1,0 +1,16 @@
+{
+  "id": "elizabethtown-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Elizabethtown College",
+  "address": "One Alpha Drive\nElizabethtown\nPA\n17022-2298",
+  "city": "Elizabethtown",
+  "coord": [
+    40.149236,
+    -76.593224
+  ],
+  "web": "www.etown.edu/",
+  "references": [
+    "usunitid:212197",
+    "opeid:00326200"
+  ]
+}

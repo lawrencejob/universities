@@ -1,0 +1,16 @@
+{
+  "id": "converse-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Converse University",
+  "address": "580 E Main St\nSpartanburg\nSC\n29302-0006",
+  "city": "Spartanburg",
+  "coord": [
+    34.955534,
+    -81.917881
+  ],
+  "web": "www.converse.edu/",
+  "references": [
+    "usunitid:217961",
+    "opeid:00343100"
+  ]
+}

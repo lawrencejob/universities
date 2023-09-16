@@ -1,0 +1,19 @@
+{
+  "id": "college-of-wooster",
+  "countryIsoAlpha3": "USA",
+  "name": "The College of Wooster",
+  "address": "1189 Beall Avenue\nWooster\nOH\n44691",
+  "city": "Wooster",
+  "coord": [
+    40.81046,
+    -81.934674
+  ],
+  "alternativeNames": [
+    "Wooster"
+  ],
+  "web": "https://www.wooster.edu/",
+  "references": [
+    "usunitid:206589",
+    "opeid:00303700"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "midamerica-nazarene-university",
+  "countryIsoAlpha3": "USA",
+  "name": "MidAmerica Nazarene University",
+  "address": "2030 E College Way\nOlathe\nKS\n66062-1899",
+  "city": "Olathe",
+  "coord": [
+    38.875615,
+    -94.781635
+  ],
+  "alternativeNames": [
+    "MidAmerica Nazarene College"
+  ],
+  "web": "www.mnu.edu/",
+  "references": [
+    "usunitid:155520",
+    "opeid:00703200"
+  ]
+}

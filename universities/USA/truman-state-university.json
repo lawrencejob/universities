@@ -1,0 +1,19 @@
+{
+  "id": "truman-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Truman State University",
+  "address": "100 E Normal Avenue\nKirksville\nMO\n63501-4221",
+  "city": "Kirksville",
+  "coord": [
+    40.188267,
+    -92.581658
+  ],
+  "alternativeNames": [
+    "Truman"
+  ],
+  "web": "https://www.truman.edu/",
+  "references": [
+    "usunitid:178615",
+    "opeid:00249500"
+  ]
+}

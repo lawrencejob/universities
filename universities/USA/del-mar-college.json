@@ -1,0 +1,19 @@
+{
+  "id": "del-mar-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Del Mar College",
+  "address": "101 Baldwin Blvd.\nCorpus Christi\nTX\n78404-3897",
+  "city": "Corpus Christi",
+  "coord": [
+    27.763619,
+    -97.40762
+  ],
+  "alternativeNames": [
+    "DMC"
+  ],
+  "web": "www.delmar.edu/",
+  "references": [
+    "usunitid:224350",
+    "opeid:00356300"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-brookfield",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-Brookfield",
+  "address": "15895 W Bluemound Rd\nBrookfield\nWI\n53005",
+  "city": "Brookfield",
+  "coord": [
+    43.035738,
+    -88.110994
+  ],
+  "web": "https://www.herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:459851",
+    "opeid:00962104"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "saint-johns-river-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Johns River State College",
+  "address": "5001 Saint Johns Ave\nPalatka\nFL\n32177",
+  "city": "Palatka",
+  "coord": [
+    29.647516,
+    -81.681387
+  ],
+  "alternativeNames": [
+    "St. Johns River Community College  SJRCC  St Johns River Community College  St Johns River State College  St. Johns River State College  SJRSC"
+  ],
+  "web": "www.sjrstate.edu/",
+  "references": [
+    "usunitid:137281",
+    "opeid:00152300"
+  ]
+}

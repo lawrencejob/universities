@@ -1,0 +1,23 @@
+{
+  "id": "valley-college-martinsburg",
+  "countryIsoAlpha3": "USA",
+  "name": "Valley College-Martinsburg",
+  "address": "287 Aikens Ctr Edwin Miller Blvd\nMartinsburg\nWV\n25404-6203",
+  "city": "Martinsburg",
+  "coord": [
+    39.486897,
+    -77.959272
+  ],
+  "alternativeNames": [
+    "Valley College of Technology",
+    "Valley Training Centers",
+    "VCT",
+    "VTC"
+  ],
+  "web": "www.valley.edu/",
+  "system": "valley-training-centers-inc-304850",
+  "references": [
+    "usunitid:377661",
+    "opeid:02609400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "harrisburg-university-of-science-and-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Harrisburg University of Science and Technology",
+  "address": "326 Market Street\nHarrisburg\nPA\n17101-2208",
+  "city": "Harrisburg",
+  "coord": [
+    40.26193,
+    -76.880261
+  ],
+  "web": "www.harrisburgu.edu/",
+  "references": [
+    "usunitid:446640",
+    "opeid:03948300"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "southern-utah-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Utah University",
+  "address": "351 West University Blvd\nCedar City\nUT\n84720",
+  "city": "Cedar City",
+  "coord": [
+    37.674617,
+    -113.070146
+  ],
+  "web": "https://www.suu.edu/",
+  "system": "usohe-149020",
+  "references": [
+    "usunitid:230603",
+    "opeid:00367800"
+  ]
+}

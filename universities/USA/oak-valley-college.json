@@ -1,0 +1,16 @@
+{
+  "id": "oak-valley-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Oak Valley College",
+  "address": "2759 Ayala Drive\nRialto\nCA\n92377",
+  "city": "Rialto",
+  "coord": [
+    34.150067,
+    -117.39089
+  ],
+  "web": "https://oakvalleycollege.org/",
+  "references": [
+    "usunitid:495059",
+    "opeid:04293400"
+  ]
+}

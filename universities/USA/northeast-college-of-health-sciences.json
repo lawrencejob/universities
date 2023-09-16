@@ -1,0 +1,16 @@
+{
+  "id": "northeast-college-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Northeast College of Health Sciences",
+  "address": "2360 State Route 89\nSeneca Falls\nNY\n13148-0800",
+  "city": "Seneca Falls",
+  "coord": [
+    42.91173,
+    -76.756232
+  ],
+  "web": "www.nycc.edu/",
+  "references": [
+    "usunitid:193751",
+    "opeid:01227700"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "madison-area-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Madison Area Technical College",
+  "address": "1701 Wright Street\nMadison\nWI\n53704-2599",
+  "city": "Madison",
+  "coord": [
+    43.12183,
+    -89.327921
+  ],
+  "alternativeNames": [
+    "Madison College"
+  ],
+  "web": "madisoncollege.edu/",
+  "system": "wtcs-155020",
+  "references": [
+    "usunitid:238263",
+    "opeid:00400700"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "albright-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Albright College",
+  "address": "1621 N. 13th St.\nReading\nPA\n19612-5234",
+  "city": "Reading",
+  "coord": [
+    40.361351,
+    -75.909742
+  ],
+  "web": "www.albright.edu/home/",
+  "references": [
+    "usunitid:210571",
+    "opeid:00322900"
+  ]
+}

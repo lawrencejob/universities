@@ -1,0 +1,19 @@
+{
+  "id": "careers-unlimited",
+  "countryIsoAlpha3": "USA",
+  "name": "Careers Unlimited",
+  "address": "1176 South 1480 West\nOrem\nUT\n84058",
+  "city": "Orem",
+  "coord": [
+    40.275775,
+    -111.731006
+  ],
+  "alternativeNames": [
+    "Utah College of Dental Hygiene"
+  ],
+  "web": "www.ucdh.edu/",
+  "references": [
+    "usunitid:448239",
+    "opeid:03463300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "blue-mountain-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Blue Mountain College",
+  "address": "201 W Main St\nBlue Mountain\nMS\n38610",
+  "city": "Blue Mountain",
+  "coord": [
+    34.67209,
+    -89.02924
+  ],
+  "web": "www.bmc.edu/",
+  "references": [
+    "usunitid:175430",
+    "opeid:00239800"
+  ]
+}

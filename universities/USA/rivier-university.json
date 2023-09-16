@@ -1,0 +1,16 @@
+{
+  "id": "rivier-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Rivier University",
+  "address": "420 South Main St\nNashua\nNH\n03060",
+  "city": "Nashua",
+  "coord": [
+    42.738676,
+    -71.45626
+  ],
+  "web": "www.rivier.edu/",
+  "references": [
+    "usunitid:183211",
+    "opeid:00258600"
+  ]
+}

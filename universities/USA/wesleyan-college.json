@@ -1,0 +1,16 @@
+{
+  "id": "wesleyan-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wesleyan College",
+  "address": "4760 Forsyth Road\nMacon\nGA\n31210-4462",
+  "city": "Macon",
+  "coord": [
+    32.876037,
+    -83.715417
+  ],
+  "web": "https://www.wesleyancollege.edu/",
+  "references": [
+    "usunitid:141325",
+    "opeid:00160000"
+  ]
+}

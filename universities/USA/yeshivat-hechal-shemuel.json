@@ -1,0 +1,16 @@
+{
+  "id": "yeshivat-hechal-shemuel",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshivat Hechal Shemuel",
+  "address": "1532 East 10th Street\nBrooklyn\nNY\n11230-0000",
+  "city": "Brooklyn",
+  "coord": [
+    40.611565,
+    -73.963924
+  ],
+  "web": "hechalshemuel.com/",
+  "references": [
+    "usunitid:493664",
+    "opeid:04278500"
+  ]
+}

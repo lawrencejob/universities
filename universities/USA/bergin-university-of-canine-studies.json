@@ -1,0 +1,16 @@
+{
+  "id": "bergin-university-of-canine-studies",
+  "countryIsoAlpha3": "USA",
+  "name": "Bergin University of Canine Studies",
+  "address": "10201 Old Redwood Hwy\nPenngrove\nCA\n94951",
+  "city": "Penngrove",
+  "coord": [
+    38.302849,
+    -122.68099
+  ],
+  "web": "www.berginu.edu/",
+  "references": [
+    "usunitid:461643",
+    "opeid:04176300"
+  ]
+}

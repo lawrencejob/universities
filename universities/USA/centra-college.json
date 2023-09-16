@@ -1,0 +1,17 @@
+{
+  "id": "centra-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Centra College",
+  "address": "905 Lakeside Dr., Suite A\nLynchburg\nVA\n24501",
+  "city": "Lynchburg",
+  "coord": [
+    37.4051,
+    -79.174101
+  ],
+  "web": "www.centrahealth.com/CCON",
+  "system": "centra-health-200340",
+  "references": [
+    "usunitid:232618",
+    "opeid:02175800"
+  ]
+}

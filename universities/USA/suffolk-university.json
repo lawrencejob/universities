@@ -1,0 +1,16 @@
+{
+  "id": "suffolk-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Suffolk University",
+  "address": "73 Tremont St.\nBoston\nMA\n02108-3901",
+  "city": "Boston",
+  "coord": [
+    42.357945,
+    -71.060917
+  ],
+  "web": "https://www.suffolk.edu/",
+  "references": [
+    "usunitid:168005",
+    "opeid:00221800"
+  ]
+}

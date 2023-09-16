@@ -1,0 +1,22 @@
+{
+  "id": "university-of-north-texas",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Texas",
+  "address": "1501 W.Chestnut Ave.\nDenton\nTX\n76203-1277",
+  "city": "Denton",
+  "coord": [
+    33.211178,
+    -97.148422
+  ],
+  "alternativeNames": [
+    "UNT",
+    "North Texas",
+    "Mean Grean"
+  ],
+  "web": "www.unt.edu/",
+  "system": "uonts-148080",
+  "references": [
+    "usunitid:227216",
+    "opeid:00359400"
+  ]
+}

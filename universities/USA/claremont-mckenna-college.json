@@ -1,0 +1,16 @@
+{
+  "id": "claremont-mckenna-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Claremont McKenna College",
+  "address": "500 E 9th St\nClaremont\nCA\n91711-6400",
+  "city": "Claremont",
+  "coord": [
+    34.102154,
+    -117.711188
+  ],
+  "web": "www.cmc.edu/",
+  "references": [
+    "usunitid:112260",
+    "opeid:00117000"
+  ]
+}

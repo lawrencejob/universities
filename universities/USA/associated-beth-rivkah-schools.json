@@ -1,0 +1,16 @@
+{
+  "id": "associated-beth-rivkah-schools",
+  "countryIsoAlpha3": "USA",
+  "name": "Associated Beth Rivkah Schools",
+  "address": "310 Crown Street\nBrooklyn\nNY\n11225-0000",
+  "city": "Brooklyn",
+  "coord": [
+    40.665544,
+    -73.950704
+  ],
+  "web": "https://www.bethrivkah.edu/dhl",
+  "references": [
+    "usunitid:188942",
+    "opeid:02506000"
+  ]
+}

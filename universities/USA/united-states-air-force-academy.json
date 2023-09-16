@@ -1,0 +1,16 @@
+{
+  "id": "united-states-air-force-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "United States Air Force Academy",
+  "address": "2304 Cadet Drive, Suite 3800\nUSAF Academy\nCO\n80840-5002",
+  "city": "USAF Academy",
+  "coord": [
+    39.010957,
+    -104.891358
+  ],
+  "web": "www.usafa.edu/",
+  "references": [
+    "usunitid:128328",
+    "opeid:00136900"
+  ]
+}

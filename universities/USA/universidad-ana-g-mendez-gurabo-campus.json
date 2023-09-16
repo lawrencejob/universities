@@ -1,0 +1,20 @@
+{
+  "id": "universidad-ana-g-mendez-gurabo-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Universidad Ana G. Mendez-Gurabo Campus",
+  "address": "Carr. # 189 Km 3.3\nGurabo\nPR\n00778-3030",
+  "city": "Gurabo",
+  "coord": [
+    18.239647,
+    -66.006259
+  ],
+  "alternativeNames": [
+    "UAGM Gurabo"
+  ],
+  "web": "uagm.edu/",
+  "system": "suagm-201320",
+  "references": [
+    "usunitid:243601",
+    "opeid:01171900"
+  ]
+}

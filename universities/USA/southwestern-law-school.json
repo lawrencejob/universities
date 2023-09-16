@@ -1,0 +1,16 @@
+{
+  "id": "southwestern-law-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwestern Law School",
+  "address": "3050 Wilshire Boulevard\nLos Angeles\nCA\n90010-1106",
+  "city": "Los Angeles",
+  "coord": [
+    34.061558,
+    -118.288375
+  ],
+  "web": "www.swlaw.edu/",
+  "references": [
+    "usunitid:123970",
+    "opeid:00129500"
+  ]
+}

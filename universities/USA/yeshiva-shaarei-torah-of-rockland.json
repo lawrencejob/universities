@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-shaarei-torah-of-rockland",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Shaarei Torah of Rockland",
+  "address": "91 W Carlton Rd\nSuffern\nNY\n10901-4003",
+  "city": "Suffern",
+  "coord": [
+    41.12362,
+    -74.090159
+  ],
+  "web": "www.yst.edu/",
+  "references": [
+    "usunitid:441609",
+    "opeid:03496300"
+  ]
+}

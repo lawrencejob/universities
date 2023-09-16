@@ -1,0 +1,16 @@
+{
+  "id": "shor-yoshuv-rabbinical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Sh'or Yoshuv Rabbinical College",
+  "address": "1 Cedarlawn Avenue\nLawrence\nNY\n11559-1714",
+  "city": "Lawrence",
+  "coord": [
+    40.605227,
+    -73.740085
+  ],
+  "web": "https://www.shoryoshuv.org/",
+  "references": [
+    "usunitid:195438",
+    "opeid:02505900"
+  ]
+}

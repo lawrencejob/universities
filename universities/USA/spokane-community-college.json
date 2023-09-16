@@ -1,0 +1,17 @@
+{
+  "id": "spokane-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Spokane Community College",
+  "address": "1810 North Greene Street\nSpokane\nWA\n99217-5399",
+  "city": "Spokane",
+  "coord": [
+    47.674034,
+    -117.360065
+  ],
+  "web": "https://scc.spokane.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:236692",
+    "opeid:00379300"
+  ]
+}

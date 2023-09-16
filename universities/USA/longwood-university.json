@@ -1,0 +1,16 @@
+{
+  "id": "longwood-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Longwood University",
+  "address": "201 High St\nFarmville\nVA\n23909",
+  "city": "Farmville",
+  "coord": [
+    37.301137,
+    -78.39575
+  ],
+  "web": "www.longwood.edu/",
+  "references": [
+    "usunitid:232566",
+    "opeid:00371900"
+  ]
+}

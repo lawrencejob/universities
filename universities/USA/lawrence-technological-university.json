@@ -1,0 +1,16 @@
+{
+  "id": "lawrence-technological-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lawrence Technological University",
+  "address": "21000 West Ten Mile Road\nSouthfield\nMI\n48075-1058",
+  "city": "Southfield",
+  "coord": [
+    42.474072,
+    -83.25003
+  ],
+  "web": "www.ltu.edu/",
+  "references": [
+    "usunitid:170675",
+    "opeid:00227900"
+  ]
+}

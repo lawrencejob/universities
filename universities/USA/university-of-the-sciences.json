@@ -1,0 +1,19 @@
+{
+  "id": "university-of-the-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "University of the Sciences",
+  "address": "600 South 43rd Street\nPhiladelphia\nPA\n19104-4495",
+  "city": "Philadelphia",
+  "coord": [
+    39.946412,
+    -75.207001
+  ],
+  "alternativeNames": [
+    "USciences"
+  ],
+  "web": "www.usciences.edu/",
+  "references": [
+    "usunitid:215132",
+    "opeid:00335300"
+  ]
+}

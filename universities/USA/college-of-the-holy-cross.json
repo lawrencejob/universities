@@ -1,0 +1,19 @@
+{
+  "id": "college-of-the-holy-cross",
+  "countryIsoAlpha3": "USA",
+  "name": "College of the Holy Cross",
+  "address": "One College Street\nWorcester\nMA\n01610-2395",
+  "city": "Worcester",
+  "coord": [
+    42.23752,
+    -71.808214
+  ],
+  "alternativeNames": [
+    "Holy Cross"
+  ],
+  "web": "www.holycross.edu/",
+  "references": [
+    "usunitid:166124",
+    "opeid:00214100"
+  ]
+}

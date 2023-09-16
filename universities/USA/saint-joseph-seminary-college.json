@@ -1,0 +1,16 @@
+{
+  "id": "saint-joseph-seminary-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Joseph Seminary College",
+  "address": "75376 River Road\nSt. Benedict\nLA\n70457",
+  "city": "St. Benedict",
+  "coord": [
+    30.526778,
+    -90.113621
+  ],
+  "web": "https://www.sjasc.edu/",
+  "references": [
+    "usunitid:160409",
+    "opeid:00202700"
+  ]
+}

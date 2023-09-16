@@ -1,0 +1,16 @@
+{
+  "id": "voorhees-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Voorhees College",
+  "address": "481 Porter Drive\nDenmark\nSC\n29042",
+  "city": "Denmark",
+  "coord": [
+    33.307199,
+    -81.127863
+  ],
+  "web": "www.voorhees.edu/",
+  "references": [
+    "usunitid:218919",
+    "opeid:00345500"
+  ]
+}

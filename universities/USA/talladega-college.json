@@ -1,0 +1,16 @@
+{
+  "id": "talladega-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Talladega College",
+  "address": "627 West Battle Street\nTalladega\nAL\n35160",
+  "city": "Talladega",
+  "coord": [
+    33.433472,
+    -86.112704
+  ],
+  "web": "www.talladega.edu/",
+  "references": [
+    "usunitid:102298",
+    "opeid:00104600"
+  ]
+}

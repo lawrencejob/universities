@@ -1,0 +1,15 @@
+{
+  "id": "becker-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Becker College",
+  "address": "61 Sever St\nWorcester\nMA\n01609-2165",
+  "city": "Worcester",
+  "coord": [
+    42.269171,
+    -71.811894
+  ],
+  "references": [
+    "usunitid:164720",
+    "opeid:00212300"
+  ]
+}

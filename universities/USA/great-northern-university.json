@@ -1,0 +1,16 @@
+{
+  "id": "great-northern-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Great Northern University",
+  "address": "611 East Indiana Avenue\nSpokane\nWA\n99207-2550",
+  "city": "Spokane",
+  "coord": [
+    47.675837,
+    -117.400562
+  ],
+  "web": "https://www.greatnorthernu.org/",
+  "references": [
+    "usunitid:497213",
+    "opeid:04297500"
+  ]
+}

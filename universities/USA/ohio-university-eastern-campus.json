@@ -1,0 +1,17 @@
+{
+  "id": "ohio-university-eastern-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio University-Eastern Campus",
+  "address": "45425 National Rd W\nSaint Clairsville\nOH\n43950",
+  "city": "Saint Clairsville",
+  "coord": [
+    40.073392,
+    -80.976073
+  ],
+  "web": "https://www.ohio.edu/eastern/",
+  "system": "ohio-university-139060",
+  "references": [
+    "usunitid:204802",
+    "opeid:00310006"
+  ]
+}

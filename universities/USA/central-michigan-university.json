@@ -1,0 +1,16 @@
+{
+  "id": "central-michigan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Michigan University",
+  "address": "106 Warriner Hall\nMount Pleasant\nMI\n48859",
+  "city": "Mount Pleasant",
+  "coord": [
+    43.591203,
+    -84.77525
+  ],
+  "web": "https://www.cmich.edu/",
+  "references": [
+    "usunitid:169248",
+    "opeid:00224300"
+  ]
+}

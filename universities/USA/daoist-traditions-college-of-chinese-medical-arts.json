@@ -1,0 +1,16 @@
+{
+  "id": "daoist-traditions-college-of-chinese-medical-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "Daoist Traditions College of Chinese Medical Arts",
+  "address": "382 Montford Ave\nAsheville\nNC\n28801",
+  "city": "Asheville",
+  "coord": [
+    35.606831,
+    -82.568537
+  ],
+  "web": "daoisttraditions.edu/",
+  "references": [
+    "usunitid:455178",
+    "opeid:04146400"
+  ]
+}

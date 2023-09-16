@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-zichron-aryeh",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Zichron Aryeh",
+  "address": "1213 Bay 25th Street\nFar Rockaway\nNY\n11691-0000",
+  "city": "Far Rockaway",
+  "coord": [
+    40.606105,
+    -73.764423
+  ],
+  "web": "https://yeshivazichronaryeh.com/",
+  "references": [
+    "usunitid:487746",
+    "opeid:03934300"
+  ]
+}

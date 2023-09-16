@@ -1,0 +1,19 @@
+{
+  "id": "warren-wilson-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Warren Wilson College",
+  "address": "701 Warren Wilson Rd\nSwannanoa\nNC\n28778-2099",
+  "city": "Swannanoa",
+  "coord": [
+    35.610328,
+    -82.442619
+  ],
+  "alternativeNames": [
+    "Warren Wilson, WWC"
+  ],
+  "web": "https://www.warren-wilson.edu/",
+  "references": [
+    "usunitid:199865",
+    "opeid:00297900"
+  ]
+}

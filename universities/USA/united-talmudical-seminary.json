@@ -1,0 +1,16 @@
+{
+  "id": "united-talmudical-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "United Talmudical Seminary",
+  "address": "191 Rodney St.\nBrooklyn\nNY\n11211",
+  "city": "Brooklyn",
+  "coord": [
+    40.705687,
+    -73.959113
+  ],
+  "web": "utsny.edu/",
+  "references": [
+    "usunitid:197018",
+    "opeid:01118900"
+  ]
+}

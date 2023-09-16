@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-of-ocean",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva of Ocean",
+  "address": "7120 Highway 52\nGreenfield Park\nNY\n12435-5308",
+  "city": "Greenfield Park",
+  "coord": [
+    41.732961,
+    -74.501698
+  ],
+  "web": "yeshivaofocean.com/",
+  "references": [
+    "usunitid:493594",
+    "opeid:04276600"
+  ]
+}

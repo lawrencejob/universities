@@ -1,0 +1,16 @@
+{
+  "id": "pennsylvania-college-of-art-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Pennsylvania College of Art and Design",
+  "address": "204 N Prince St\nLancaster\nPA\n17608-0059",
+  "city": "Lancaster",
+  "coord": [
+    40.041152,
+    -76.308769
+  ],
+  "web": "pcad.edu/",
+  "references": [
+    "usunitid:215053",
+    "opeid:02269900"
+  ]
+}

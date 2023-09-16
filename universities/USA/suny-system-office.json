@@ -1,0 +1,20 @@
+{
+  "id": "suny-system-office",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY-System Office",
+  "address": "H. Carl McCall Building, 353 Broadway\nAlbany\nNY\n12246",
+  "city": "Albany",
+  "coord": [
+    42.648047,
+    -73.749494
+  ],
+  "alternativeNames": [
+    "State University of New York System Administration"
+  ],
+  "web": "www.suny.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:195827",
+    "opeid:00878800"
+  ]
+}

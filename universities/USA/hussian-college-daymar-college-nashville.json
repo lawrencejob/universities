@@ -1,0 +1,20 @@
+{
+  "id": "hussian-college-daymar-college-nashville",
+  "countryIsoAlpha3": "USA",
+  "name": "Hussian College-Daymar College Nashville",
+  "address": "560 Royal Parkway\nNashville\nTN\n37214",
+  "city": "Nashville",
+  "coord": [
+    36.14608,
+    -86.671921
+  ],
+  "alternativeNames": [
+    "Hussian College - Daymar College Nashville"
+  ],
+  "web": "www.daymarcollege.edu/",
+  "system": "hussian-college-inc-302380",
+  "references": [
+    "usunitid:220002",
+    "opeid:00746902"
+  ]
+}

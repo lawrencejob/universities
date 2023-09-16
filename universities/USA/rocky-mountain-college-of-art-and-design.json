@@ -1,0 +1,19 @@
+{
+  "id": "rocky-mountain-college-of-art-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Rocky Mountain College of Art and Design",
+  "address": "1600 Pierce St\nLakewood\nCO\n80214",
+  "city": "Lakewood",
+  "coord": [
+    39.74332,
+    -105.069911
+  ],
+  "alternativeNames": [
+    "RMCAD"
+  ],
+  "web": "www.rmcad.edu/",
+  "references": [
+    "usunitid:127945",
+    "opeid:00764900"
+  ]
+}

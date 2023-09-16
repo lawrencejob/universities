@@ -1,0 +1,16 @@
+{
+  "id": "eastern-international-college-belleville",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern International College-Belleville",
+  "address": "251 Washington Ave\nBelleville\nNJ\n07109",
+  "city": "Belleville",
+  "coord": [
+    40.789635,
+    -74.152439
+  ],
+  "web": "www.eicollege.edu/",
+  "references": [
+    "usunitid:448354",
+    "opeid:03122601"
+  ]
+}

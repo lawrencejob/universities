@@ -1,0 +1,19 @@
+{
+  "id": "florida-academy-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida Academy of Nursing",
+  "address": "12002 Miramar Parkway\nMiramar\nFL\n33025-7000",
+  "city": "Miramar",
+  "coord": [
+    25.978064,
+    -80.306128
+  ],
+  "alternativeNames": [
+    "FLORIDA ACADEMY OF NURSING"
+  ],
+  "web": "www.fanstudent.com/",
+  "references": [
+    "usunitid:496681",
+    "opeid:04292300"
+  ]
+}

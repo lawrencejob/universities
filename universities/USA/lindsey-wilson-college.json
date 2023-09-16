@@ -1,0 +1,16 @@
+{
+  "id": "lindsey-wilson-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lindsey Wilson College",
+  "address": "210 Lindsey Wilson St\nColumbia\nKY\n42728-1223",
+  "city": "Columbia",
+  "coord": [
+    37.101502,
+    -85.299997
+  ],
+  "web": "https://www.lindsey.edu/",
+  "references": [
+    "usunitid:157216",
+    "opeid:00197200"
+  ]
+}

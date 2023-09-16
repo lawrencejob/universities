@@ -1,0 +1,19 @@
+{
+  "id": "ensign-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ensign College",
+  "address": "95 North 300 West\nSalt Lake City\nUT\n84101-3500",
+  "city": "Salt Lake City",
+  "coord": [
+    40.77113,
+    -111.9002
+  ],
+  "alternativeNames": [
+    "Ensign College"
+  ],
+  "web": "www.ensign.edu/",
+  "references": [
+    "usunitid:230418",
+    "opeid:00367200"
+  ]
+}

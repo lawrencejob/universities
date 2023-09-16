@@ -1,0 +1,16 @@
+{
+  "id": "bet-medrash-gadol-ateret-torah",
+  "countryIsoAlpha3": "USA",
+  "name": "Bet Medrash Gadol Ateret Torah",
+  "address": "1750 East Fourth Street\nBrooklyn\nNY\n11223-1933",
+  "city": "Brooklyn",
+  "coord": [
+    40.607809,
+    -73.969945
+  ],
+  "web": "betmedrashgadolaterettorah.com/",
+  "references": [
+    "usunitid:485999",
+    "opeid:04227200"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "south-university-richmond",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-Richmond",
+  "address": "2151 Old Brick Rd\nGlen Allen\nVA\n23060",
+  "city": "Glen Allen",
+  "coord": [
+    37.64706,
+    -77.599967
+  ],
+  "web": "www.southuniversity.edu/richmond#location=Richmond, VA",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:459259",
+    "opeid:01303910"
+  ]
+}

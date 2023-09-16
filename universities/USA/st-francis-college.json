@@ -1,0 +1,19 @@
+{
+  "id": "st-francis-college",
+  "countryIsoAlpha3": "USA",
+  "name": "St. Francis College",
+  "address": "180 Remsen Street\nBrooklyn Heights\nNY\n11201-4305",
+  "city": "Brooklyn Heights",
+  "coord": [
+    40.693228,
+    -73.992164
+  ],
+  "alternativeNames": [
+    "SFC"
+  ],
+  "web": "https://www.sfc.edu/",
+  "references": [
+    "usunitid:195173",
+    "opeid:00282000"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "barclay-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Barclay College",
+  "address": "607 N Kingman\nHaviland\nKS\n67059-0288",
+  "city": "Haviland",
+  "coord": [
+    37.62012,
+    -99.105351
+  ],
+  "web": "www.barclaycollege.edu/",
+  "references": [
+    "usunitid:155070",
+    "opeid:00191700"
+  ]
+}

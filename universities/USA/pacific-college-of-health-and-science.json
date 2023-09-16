@@ -1,0 +1,20 @@
+{
+  "id": "pacific-college-of-health-and-science",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific College of Health and Science",
+  "address": "110 William St. 19th Fl\nNew York\nNY\n10038",
+  "city": "New York",
+  "coord": [
+    40.7088,
+    -74.006721
+  ],
+  "alternativeNames": [
+    "Pacific College of Health and Science"
+  ],
+  "web": "www.pacificcollege.edu/",
+  "system": "pcoom-303590",
+  "references": [
+    "usunitid:414595",
+    "opeid:03027701"
+  ]
+}

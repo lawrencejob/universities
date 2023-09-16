@@ -1,0 +1,16 @@
+{
+  "id": "bais-medrash-toras-chesed",
+  "countryIsoAlpha3": "USA",
+  "name": "Bais Medrash Toras Chesed",
+  "address": "901 Monmouth Ave\nLakewood\nNJ\n08701",
+  "city": "Lakewood",
+  "coord": [
+    40.099704,
+    -74.21127
+  ],
+  "web": "www.bmtc.edu/",
+  "references": [
+    "usunitid:449658",
+    "opeid:04081300"
+  ]
+}

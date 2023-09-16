@@ -1,0 +1,16 @@
+{
+  "id": "duke-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Duke University",
+  "address": "103 Allen Bldg\nDurham\nNC\n27708",
+  "city": "Durham",
+  "coord": [
+    36.001135,
+    -78.937624
+  ],
+  "web": "www.duke.edu/",
+  "references": [
+    "usunitid:198419",
+    "opeid:00292000"
+  ]
+}

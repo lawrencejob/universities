@@ -1,0 +1,19 @@
+{
+  "id": "santa-monica-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Santa Monica College",
+  "address": "1900 Pico Blvd\nSanta Monica\nCA\n90405-1628",
+  "city": "Santa Monica",
+  "coord": [
+    34.017022,
+    -118.469765
+  ],
+  "alternativeNames": [
+    "SMC"
+  ],
+  "web": "www.smc.edu/",
+  "references": [
+    "usunitid:122977",
+    "opeid:00128600"
+  ]
+}

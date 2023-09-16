@@ -1,0 +1,24 @@
+{
+  "id": "upstate-medical-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Upstate Medical University",
+  "address": "750 E Adams St\nSyracuse\nNY\n13210",
+  "city": "Syracuse",
+  "coord": [
+    43.041819,
+    -76.140009
+  ],
+  "alternativeNames": [
+    "SUNY Upstate Medical University",
+    "Upstate Medical",
+    "Upstate",
+    "Upstate Medical Center",
+    "SUNY Upstate"
+  ],
+  "web": "www.upstate.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196307",
+    "opeid:00284000"
+  ]
+}

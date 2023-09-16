@@ -1,0 +1,16 @@
+{
+  "id": "southwest-baptist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwest Baptist University",
+  "address": "1600 University Ave\nBolivar\nMO\n65613-2596",
+  "city": "Bolivar",
+  "coord": [
+    37.602425,
+    -93.407056
+  ],
+  "web": "www.sbuniv.edu/",
+  "references": [
+    "usunitid:179326",
+    "opeid:00250200"
+  ]
+}

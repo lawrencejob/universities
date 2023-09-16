@@ -1,0 +1,17 @@
+{
+  "id": "inter-american-university-of-puerto-rico-guayama",
+  "countryIsoAlpha3": "USA",
+  "name": "Inter American University of Puerto Rico-Guayama",
+  "address": "Bo Machete Highway 744 Km 1.2\nGuayama\nPR\n00784",
+  "city": "Guayama",
+  "coord": [
+    17.96635,
+    -66.108164
+  ],
+  "web": "www.guayama.inter.edu/",
+  "system": "uidpr-201530",
+  "references": [
+    "usunitid:242699",
+    "opeid:02282700"
+  ]
+}

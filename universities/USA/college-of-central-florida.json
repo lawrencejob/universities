@@ -1,0 +1,19 @@
+{
+  "id": "college-of-central-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Central Florida",
+  "address": "3001 SW College Rd\nOcala\nFL\n34474",
+  "city": "Ocala",
+  "coord": [
+    29.166079,
+    -82.175692
+  ],
+  "alternativeNames": [
+    "CF, CCF, Central Florida, Central FL College, Central Fla Coll, Central Fla College"
+  ],
+  "web": "www.cf.edu/",
+  "references": [
+    "usunitid:132851",
+    "opeid:00147100"
+  ]
+}

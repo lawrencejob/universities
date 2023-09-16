@@ -1,0 +1,16 @@
+{
+  "id": "grove-city-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Grove City College",
+  "address": "100 Campus Dr\nGrove City\nPA\n16127-2104",
+  "city": "Grove City",
+  "coord": [
+    41.1558,
+    -80.081481
+  ],
+  "web": "www.gcc.edu/",
+  "references": [
+    "usunitid:212805",
+    "opeid:00326900"
+  ]
+}

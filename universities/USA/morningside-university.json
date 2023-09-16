@@ -1,0 +1,16 @@
+{
+  "id": "morningside-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Morningside University",
+  "address": "1501 Morningside Ave\nSioux City\nIA\n51106-1751",
+  "city": "Sioux City",
+  "coord": [
+    42.473891,
+    -96.359464
+  ],
+  "web": "https://www.morningside.edu/",
+  "references": [
+    "usunitid:154004",
+    "opeid:00187900"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "college-of-westchester",
+  "countryIsoAlpha3": "USA",
+  "name": "The College of Westchester",
+  "address": "325 Central Ave\nWhite Plains\nNY\n10606-1200",
+  "city": "White Plains",
+  "coord": [
+    41.033687,
+    -73.784404
+  ],
+  "alternativeNames": [
+    "CW"
+  ],
+  "web": "www.cw.edu/",
+  "references": [
+    "usunitid:197285",
+    "opeid:00520800"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-texas-at-arlington",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas at Arlington",
+  "address": "701 S. Nedderman Dr.\nArlington\nTX\n76013",
+  "city": "Arlington",
+  "coord": [
+    32.729718,
+    -97.11296
+  ],
+  "alternativeNames": [
+    "UT Arlington"
+  ],
+  "web": "https://www.uta.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:228769",
+    "opeid:00365600"
+  ]
+}

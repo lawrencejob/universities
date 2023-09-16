@@ -1,0 +1,19 @@
+{
+  "id": "california-institute-of-advanced-management",
+  "countryIsoAlpha3": "USA",
+  "name": "California Institute of Advanced Management",
+  "address": "1000 S. Fremont Ave. Mailbox #45, Bldg A10, 4th Floor, Suite 10402\nAlhambra\nCA\n91803",
+  "city": "Alhambra",
+  "coord": [
+    34.082467,
+    -118.15055
+  ],
+  "alternativeNames": [
+    "CIAM"
+  ],
+  "web": "ciam.edu/",
+  "references": [
+    "usunitid:487649",
+    "opeid:04250600"
+  ]
+}

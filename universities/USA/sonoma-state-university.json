@@ -1,0 +1,17 @@
+{
+  "id": "sonoma-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Sonoma State University",
+  "address": "1801 E Cotati Ave\nRohnert Park\nCA\n94928-3609",
+  "city": "Rohnert Park",
+  "coord": [
+    38.340274,
+    -122.677066
+  ],
+  "web": "https://sonoma.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:123572",
+    "opeid:00115600"
+  ]
+}

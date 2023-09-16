@@ -1,0 +1,17 @@
+{
+  "id": "southern-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Technical College",
+  "address": "1685 Medical Lane\nFort Myers\nFL\n33907-1108",
+  "city": "Fort Myers",
+  "coord": [
+    26.596097,
+    -81.877644
+  ],
+  "web": "www.southerntech.edu/",
+  "system": "sthl-304130",
+  "references": [
+    "usunitid:366553",
+    "opeid:02278800"
+  ]
+}

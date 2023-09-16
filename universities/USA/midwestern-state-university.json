@@ -1,0 +1,20 @@
+{
+  "id": "midwestern-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Midwestern State University",
+  "address": "3410 Taft Blvd\nWichita Falls\nTX\n76308-2099",
+  "city": "Wichita Falls",
+  "coord": [
+    33.874809,
+    -98.519386
+  ],
+  "alternativeNames": [
+    "MSU-Texas"
+  ],
+  "web": "www.msutexas.edu/",
+  "system": "texas-tech-university-system-148050",
+  "references": [
+    "usunitid:226833",
+    "opeid:00359200"
+  ]
+}

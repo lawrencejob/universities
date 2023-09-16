@@ -1,0 +1,20 @@
+{
+  "id": "university-of-north-georgia",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Georgia",
+  "address": "82 College Circle\nDahlonega\nGA\n30597",
+  "city": "Dahlonega",
+  "coord": [
+    34.530219,
+    -83.985694
+  ],
+  "alternativeNames": [
+    "UNG"
+  ],
+  "web": "www.ung.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:482680",
+    "opeid:00158500"
+  ]
+}

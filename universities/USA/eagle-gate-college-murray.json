@@ -1,0 +1,17 @@
+{
+  "id": "eagle-gate-college-murray",
+  "countryIsoAlpha3": "USA",
+  "name": "Eagle Gate College-Murray",
+  "address": "5588 South Green Street\nMurray\nUT\n84123-6965",
+  "city": "Murray",
+  "coord": [
+    40.649984,
+    -111.903609
+  ],
+  "web": "eaglegatecollege.edu/",
+  "system": "bullen-and-wilson-llc-300670",
+  "references": [
+    "usunitid:230366",
+    "opeid:02178500"
+  ]
+}

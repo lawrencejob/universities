@@ -1,0 +1,19 @@
+{
+  "id": "franklin-pierce-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Franklin Pierce University",
+  "address": "40 University Drive\nRindge\nNH\n03461-0060",
+  "city": "Rindge",
+  "coord": [
+    42.78014,
+    -72.058011
+  ],
+  "alternativeNames": [
+    "Franklin Pierce College, Franklin Pierce, FPU, Pierce"
+  ],
+  "web": "www.franklinpierce.edu/",
+  "references": [
+    "usunitid:182795",
+    "opeid:00257500"
+  ]
+}

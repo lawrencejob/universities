@@ -1,0 +1,20 @@
+{
+  "id": "utah-valley-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Utah Valley University",
+  "address": "800 W University Parkway\nOrem\nUT\n84058-5999",
+  "city": "Orem",
+  "coord": [
+    40.281078,
+    -111.716456
+  ],
+  "alternativeNames": [
+    "UVU"
+  ],
+  "web": "www.uvu.edu/",
+  "system": "usohe-149020",
+  "references": [
+    "usunitid:230737",
+    "opeid:00402700"
+  ]
+}

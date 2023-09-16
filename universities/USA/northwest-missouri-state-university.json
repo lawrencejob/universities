@@ -1,0 +1,19 @@
+{
+  "id": "northwest-missouri-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwest Missouri State University",
+  "address": "800 University Drive\nMaryville\nMO\n64468-6001",
+  "city": "Maryville",
+  "coord": [
+    40.351692,
+    -94.883339
+  ],
+  "alternativeNames": [
+    "Northwest"
+  ],
+  "web": "https://www.nwmissouri.edu/",
+  "references": [
+    "usunitid:178624",
+    "opeid:00249600"
+  ]
+}

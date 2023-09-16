@@ -1,0 +1,16 @@
+{
+  "id": "jamestown-business-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Jamestown Business College",
+  "address": "7 Fairmount Ave\nJamestown\nNY\n14701-4756",
+  "city": "Jamestown",
+  "coord": [
+    42.095452,
+    -79.249601
+  ],
+  "web": "www.jbc.edu/",
+  "references": [
+    "usunitid:192004",
+    "opeid:00849500"
+  ]
+}

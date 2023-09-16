@@ -1,0 +1,21 @@
+{
+  "id": "indiana-university-east",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana University-East",
+  "address": "2325 Chester Blvd\nRichmond\nIN\n47374-1289",
+  "city": "Richmond",
+  "coord": [
+    39.868707,
+    -84.881923
+  ],
+  "alternativeNames": [
+    "IUE",
+    "IU East"
+  ],
+  "web": "www.iue.edu/",
+  "system": "indiana-university-118020",
+  "references": [
+    "usunitid:151388",
+    "opeid:00181100"
+  ]
+}

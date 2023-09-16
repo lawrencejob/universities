@@ -1,0 +1,19 @@
+{
+  "id": "new-england-college",
+  "countryIsoAlpha3": "USA",
+  "name": "New England College",
+  "address": "98 Bridge St\nHenniker\nNH\n03242",
+  "city": "Henniker",
+  "coord": [
+    43.176403,
+    -71.822282
+  ],
+  "alternativeNames": [
+    "NEC"
+  ],
+  "web": "www.nec.edu/",
+  "references": [
+    "usunitid:182980",
+    "opeid:00257900"
+  ]
+}

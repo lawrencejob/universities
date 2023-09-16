@@ -1,0 +1,19 @@
+{
+  "id": "coker-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Coker University",
+  "address": "300 E College Ave\nHartsville\nSC\n29550",
+  "city": "Hartsville",
+  "coord": [
+    34.37696,
+    -80.070416
+  ],
+  "alternativeNames": [
+    "Coker"
+  ],
+  "web": "https://coker.edu/",
+  "references": [
+    "usunitid:217907",
+    "opeid:00342700"
+  ]
+}

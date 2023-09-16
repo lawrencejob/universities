@@ -1,0 +1,17 @@
+{
+  "id": "university-of-maine-system-central-office",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Maine-System Central Office",
+  "address": "15 Estabrooke Drive\nOrono\nME\n04469",
+  "city": "Orono",
+  "coord": [
+    44.896388,
+    -68.66988
+  ],
+  "web": "www.maine.edu/",
+  "system": "university-of-maine-system-123020",
+  "references": [
+    "usunitid:161280",
+    "opeid:00801200"
+  ]
+}

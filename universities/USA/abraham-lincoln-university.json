@@ -1,0 +1,16 @@
+{
+  "id": "abraham-lincoln-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Abraham Lincoln University",
+  "address": "100 West Broadway, Suite 600\nGlendale\nCA\n91210",
+  "city": "Glendale",
+  "coord": [
+    34.146294,
+    -118.256726
+  ],
+  "web": "https://www.alu.edu/",
+  "references": [
+    "usunitid:488031",
+    "opeid:04243800"
+  ]
+}

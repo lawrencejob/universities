@@ -1,0 +1,16 @@
+{
+  "id": "morgan-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Morgan State University",
+  "address": "1700 East Cold Spring Lane\nBaltimore\nMD\n21251-0001",
+  "city": "Baltimore",
+  "coord": [
+    39.344161,
+    -76.585565
+  ],
+  "web": "https://www.morgan.edu/",
+  "references": [
+    "usunitid:163453",
+    "opeid:00208300"
+  ]
+}

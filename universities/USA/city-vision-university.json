@@ -1,0 +1,20 @@
+{
+  "id": "city-vision-university",
+  "countryIsoAlpha3": "USA",
+  "name": "City Vision University",
+  "address": "1100 E 11th Street\nKansas City\nMO\n64106-3028",
+  "city": "Kansas City",
+  "coord": [
+    39.101164,
+    -94.569475
+  ],
+  "alternativeNames": [
+    "TechMission, Inc"
+  ],
+  "web": "https://www.cityvision.edu/",
+  "system": "techmission-201440",
+  "references": [
+    "usunitid:457697",
+    "opeid:04119100"
+  ]
+}

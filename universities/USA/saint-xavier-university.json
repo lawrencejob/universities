@@ -1,0 +1,19 @@
+{
+  "id": "saint-xavier-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Xavier University",
+  "address": "3700 W 103rd St\nChicago\nIL\n60655",
+  "city": "Chicago",
+  "coord": [
+    41.707199,
+    -87.714749
+  ],
+  "alternativeNames": [
+    "St. Xavier University   St Xavier University"
+  ],
+  "web": "https://www.sxu.edu/",
+  "references": [
+    "usunitid:148627",
+    "opeid:00176800"
+  ]
+}

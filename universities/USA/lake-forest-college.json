@@ -1,0 +1,16 @@
+{
+  "id": "lake-forest-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lake Forest College",
+  "address": "555 N Sheridan Road\nLake Forest\nIL\n60045-2338",
+  "city": "Lake Forest",
+  "coord": [
+    42.249574,
+    -87.827454
+  ],
+  "web": "www.lakeforest.edu/",
+  "references": [
+    "usunitid:146481",
+    "opeid:00170600"
+  ]
+}

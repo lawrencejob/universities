@@ -1,0 +1,19 @@
+{
+  "id": "viterbo-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Viterbo University",
+  "address": "900 Viterbo Drive\nLa Crosse\nWI\n54601-8804",
+  "city": "La Crosse",
+  "coord": [
+    43.803133,
+    -91.244297
+  ],
+  "alternativeNames": [
+    "Viterbo"
+  ],
+  "web": "www.viterbo.edu/",
+  "references": [
+    "usunitid:240107",
+    "opeid:00391100"
+  ]
+}

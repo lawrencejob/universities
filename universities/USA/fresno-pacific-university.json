@@ -1,0 +1,16 @@
+{
+  "id": "fresno-pacific-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Fresno Pacific University",
+  "address": "1717 S Chestnut Ave\nFresno\nCA\n93702-4709",
+  "city": "Fresno",
+  "coord": [
+    36.726831,
+    -119.735199
+  ],
+  "web": "www.fresno.edu/",
+  "references": [
+    "usunitid:114813",
+    "opeid:00125300"
+  ]
+}

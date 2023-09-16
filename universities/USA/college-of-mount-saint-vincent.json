@@ -1,0 +1,16 @@
+{
+  "id": "college-of-mount-saint-vincent",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Mount Saint Vincent",
+  "address": "6301 Riverdale Ave\nBronx\nNY\n10471-1093",
+  "city": "Bronx",
+  "coord": [
+    40.913657,
+    -73.908887
+  ],
+  "web": "www.mountsaintvincent.edu/",
+  "references": [
+    "usunitid:193399",
+    "opeid:00270300"
+  ]
+}

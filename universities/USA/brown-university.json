@@ -1,0 +1,16 @@
+{
+  "id": "brown-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Brown University",
+  "address": "One Prospect Street\nProvidence\nRI\n02912",
+  "city": "Providence",
+  "coord": [
+    41.82617,
+    -71.40385
+  ],
+  "web": "www.brown.edu/",
+  "references": [
+    "usunitid:217156",
+    "opeid:00340100"
+  ]
+}

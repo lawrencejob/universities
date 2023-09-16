@@ -1,0 +1,16 @@
+{
+  "id": "ati-college-whittier",
+  "countryIsoAlpha3": "USA",
+  "name": "ATI College-Whittier",
+  "address": "15141 Whittier Blvd Suite 420\nWhitter\nCA\n90603-0000",
+  "city": "Whitter",
+  "coord": [
+    33.948364,
+    -118.003687
+  ],
+  "web": "www.ati.edu/",
+  "references": [
+    "usunitid:444325",
+    "opeid:03740400"
+  ]
+}

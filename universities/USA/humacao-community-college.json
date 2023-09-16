@@ -1,0 +1,16 @@
+{
+  "id": "humacao-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Humacao Community College",
+  "address": "Georgetti St. #69\nHumacao\nPR\n00791",
+  "city": "Humacao",
+  "coord": [
+    18.148274,
+    -65.826857
+  ],
+  "web": "www.hccpr.edu/",
+  "references": [
+    "usunitid:242121",
+    "opeid:02340600"
+  ]
+}

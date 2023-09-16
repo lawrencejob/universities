@@ -1,0 +1,16 @@
+{
+  "id": "sterling-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Sterling College",
+  "address": "16 Sterling Drive\nCraftsbury Common\nVT\n05827-0072",
+  "city": "Craftsbury Common",
+  "coord": [
+    44.65225,
+    -72.382372
+  ],
+  "web": "www.sterlingcollege.edu/",
+  "references": [
+    "usunitid:231095",
+    "opeid:02143500"
+  ]
+}

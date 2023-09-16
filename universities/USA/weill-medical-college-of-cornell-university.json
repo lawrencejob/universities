@@ -1,0 +1,20 @@
+{
+  "id": "weill-medical-college-of-cornell-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Weill Medical College of Cornell University",
+  "address": "1300 York Avenue\nNew York\nNY\n10065",
+  "city": "New York",
+  "coord": [
+    40.764738,
+    -73.954839
+  ],
+  "alternativeNames": [
+    "Weill Cornell Medical College, Joan and Sanford I. Weill Medical College of Cornell University, Weill Medical College, Cornell Medical College, Cornell Medical Campus"
+  ],
+  "web": "https://weill.cornell.edu/",
+  "system": "cornell-university-200475",
+  "references": [
+    "usunitid:190424",
+    "opeid:00271101"
+  ]
+}

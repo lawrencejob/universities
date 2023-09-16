@@ -1,0 +1,19 @@
+{
+  "id": "trinity-valley-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity Valley Community College",
+  "address": "100 Cardinal Drive\nAthens\nTX\n75751",
+  "city": "Athens",
+  "coord": [
+    32.196596,
+    -95.858513
+  ],
+  "alternativeNames": [
+    "TVCC"
+  ],
+  "web": "www.tvcc.edu/",
+  "references": [
+    "usunitid:225308",
+    "opeid:00357200"
+  ]
+}

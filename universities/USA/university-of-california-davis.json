@@ -1,0 +1,20 @@
+{
+  "id": "university-of-california-davis",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-Davis",
+  "address": "One Shields Avenue\nDavis\nCA\n95616-8678",
+  "city": "Davis",
+  "coord": [
+    38.539667,
+    -121.749567
+  ],
+  "alternativeNames": [
+    "UC Davis"
+  ],
+  "web": "ucdavis.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110644",
+    "opeid:00131300"
+  ]
+}

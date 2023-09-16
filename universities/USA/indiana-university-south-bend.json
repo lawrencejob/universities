@@ -1,0 +1,22 @@
+{
+  "id": "indiana-university-south-bend",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana University-South Bend",
+  "address": "1700 Mishawaka Ave\nSouth Bend\nIN\n46615-7111",
+  "city": "South Bend",
+  "coord": [
+    41.665324,
+    -86.221991
+  ],
+  "alternativeNames": [
+    "IUSB",
+    "IU SB",
+    "IU South Bend"
+  ],
+  "web": "https://iusb.edu/",
+  "system": "indiana-university-118020",
+  "references": [
+    "usunitid:151342",
+    "opeid:00181600"
+  ]
+}

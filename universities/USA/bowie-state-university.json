@@ -1,0 +1,17 @@
+{
+  "id": "bowie-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bowie State University",
+  "address": "14000 Jericho Park Rd\nBowie\nMD\n20715-9465",
+  "city": "Bowie",
+  "coord": [
+    39.018185,
+    -76.759721
+  ],
+  "web": "www.bowiestate.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:162007",
+    "opeid:00206200"
+  ]
+}

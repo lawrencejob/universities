@@ -1,0 +1,16 @@
+{
+  "id": "miracosta-college",
+  "countryIsoAlpha3": "USA",
+  "name": "MiraCosta College",
+  "address": "One Barnard Drive\nOceanside\nCA\n92056-3899",
+  "city": "Oceanside",
+  "coord": [
+    33.190483,
+    -117.302606
+  ],
+  "web": "www.miracosta.edu/",
+  "references": [
+    "usunitid:118912",
+    "opeid:00123900"
+  ]
+}

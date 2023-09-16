@@ -1,0 +1,19 @@
+{
+  "id": "broward-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Broward College",
+  "address": "111 East Las Olas Blvd\nFort Lauderdale\nFL\n33301",
+  "city": "Fort Lauderdale",
+  "coord": [
+    26.119422,
+    -80.14183
+  ],
+  "alternativeNames": [
+    "BC"
+  ],
+  "web": "www.broward.edu/",
+  "references": [
+    "usunitid:132709",
+    "opeid:00150000"
+  ]
+}

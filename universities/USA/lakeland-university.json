@@ -1,0 +1,16 @@
+{
+  "id": "lakeland-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lakeland University",
+  "address": "W3718 South Drive\nPlymouth\nWI\n53073",
+  "city": "Plymouth",
+  "coord": [
+    43.841573,
+    -87.883414
+  ],
+  "web": "www.lakeland.edu/",
+  "references": [
+    "usunitid:238980",
+    "opeid:00385400"
+  ]
+}

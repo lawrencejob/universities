@@ -1,0 +1,16 @@
+{
+  "id": "immaculata-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Immaculata University",
+  "address": "1145 King Road\nImmaculata\nPA\n19345",
+  "city": "Immaculata",
+  "coord": [
+    40.027981,
+    -75.570711
+  ],
+  "web": "www.immaculata.edu/",
+  "references": [
+    "usunitid:213011",
+    "opeid:00327600"
+  ]
+}

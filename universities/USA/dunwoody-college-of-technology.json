@@ -1,0 +1,16 @@
+{
+  "id": "dunwoody-college-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Dunwoody College of Technology",
+  "address": "818 Dunwoody Blvd\nMinneapolis\nMN\n55403-1192",
+  "city": "Minneapolis",
+  "coord": [
+    44.97281,
+    -93.290608
+  ],
+  "web": "www.dunwoody.edu/",
+  "references": [
+    "usunitid:175227",
+    "opeid:00464100"
+  ]
+}

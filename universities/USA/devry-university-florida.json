@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Florida",
+  "address": "3350 SW 148th Ave, Ste. 110\nMiramar\nFL\n33027",
+  "city": "Miramar",
+  "coord": [
+    25.97687,
+    -80.345097
+  ],
+  "alternativeNames": [
+    "DeVry University-Jacksonville  DeVry University-Miramar  DeVry University-Orlando"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482459",
+    "opeid:01072712"
+  ]
+}

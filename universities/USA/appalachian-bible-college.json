@@ -1,0 +1,16 @@
+{
+  "id": "appalachian-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Appalachian Bible College",
+  "address": "161 College Drive\nMount Hope\nWV\n25880-9557",
+  "city": "Mount Hope",
+  "coord": [
+    37.853335,
+    -81.198867
+  ],
+  "web": "https://abc.edu/",
+  "references": [
+    "usunitid:237136",
+    "opeid:00754400"
+  ]
+}

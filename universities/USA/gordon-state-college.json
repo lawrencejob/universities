@@ -1,0 +1,20 @@
+{
+  "id": "gordon-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Gordon State College",
+  "address": "419 College Dr\nBarnesville\nGA\n30204",
+  "city": "Barnesville",
+  "coord": [
+    33.04571,
+    -84.154508
+  ],
+  "alternativeNames": [
+    "Gordon"
+  ],
+  "web": "https://www.gordonstate.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139968",
+    "opeid:00157500"
+  ]
+}

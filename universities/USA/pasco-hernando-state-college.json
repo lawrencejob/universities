@@ -1,0 +1,16 @@
+{
+  "id": "pasco-hernando-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pasco-Hernando State College",
+  "address": "10230 Ridge Road\nNew Port Richey\nFL\n34654-5199",
+  "city": "New Port Richey",
+  "coord": [
+    28.2751,
+    -82.646727
+  ],
+  "web": "https://www.phsc.edu/",
+  "references": [
+    "usunitid:136400",
+    "opeid:01065200"
+  ]
+}

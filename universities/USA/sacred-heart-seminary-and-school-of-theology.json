@@ -1,0 +1,19 @@
+{
+  "id": "sacred-heart-seminary-and-school-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Sacred Heart Seminary and School of Theology",
+  "address": "7335 S Hwy 100\nFranklin\nWI\n53132",
+  "city": "Franklin",
+  "coord": [
+    42.910829,
+    -88.04438
+  ],
+  "alternativeNames": [
+    "SHSST"
+  ],
+  "web": "www.shsst.edu/",
+  "references": [
+    "usunitid:239637",
+    "opeid:02078000"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "dean-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Dean College",
+  "address": "99 Main Street\nFranklin\nMA\n02038-1941",
+  "city": "Franklin",
+  "coord": [
+    42.085634,
+    -71.397813
+  ],
+  "web": "www.dean.edu/",
+  "references": [
+    "usunitid:165574",
+    "opeid:00214400"
+  ]
+}

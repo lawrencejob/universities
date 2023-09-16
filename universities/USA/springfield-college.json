@@ -1,0 +1,16 @@
+{
+  "id": "springfield-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Springfield College",
+  "address": "263 Alden St\nSpringfield\nMA\n01109-3797",
+  "city": "Springfield",
+  "coord": [
+    42.1022,
+    -72.556647
+  ],
+  "web": "www.springfield.edu/",
+  "references": [
+    "usunitid:167899",
+    "opeid:00221100"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "goddard-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Goddard College",
+  "address": "123 Pitkin Road\nPlainfield\nVT\n05667-9432",
+  "city": "Plainfield",
+  "coord": [
+    44.279087,
+    -72.438388
+  ],
+  "web": "www.goddard.edu/",
+  "system": "goddard-college-corporation-200590",
+  "references": [
+    "usunitid:230889",
+    "opeid:00368600"
+  ]
+}

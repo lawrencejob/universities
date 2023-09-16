@@ -1,0 +1,19 @@
+{
+  "id": "oak-point-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oak Point University",
+  "address": "2122 York Road\nOak Brook\nIL\n60523",
+  "city": "Oak Brook",
+  "coord": [
+    41.848066,
+    -87.930551
+  ],
+  "alternativeNames": [
+    "Oak Point"
+  ],
+  "web": "https://oakpoint.edu/",
+  "references": [
+    "usunitid:149763",
+    "opeid:02214100"
+  ]
+}

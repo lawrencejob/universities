@@ -1,0 +1,16 @@
+{
+  "id": "central-christian-college-of-the-bible",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Christian College of the Bible",
+  "address": "911 E Urbandale Dr\nMoberly\nMO\n65270-1997",
+  "city": "Moberly",
+  "coord": [
+    39.395963,
+    -92.427259
+  ],
+  "web": "www.cccb.edu/",
+  "references": [
+    "usunitid:176910",
+    "opeid:02266400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pacific-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific College",
+  "address": "3160 Red Hill Ave\nCosta Mesa\nCA\n92626",
+  "city": "Costa Mesa",
+  "coord": [
+    33.680043,
+    -117.873382
+  ],
+  "web": "https://www.pacific-college.edu/",
+  "references": [
+    "usunitid:422695",
+    "opeid:03299300"
+  ]
+}

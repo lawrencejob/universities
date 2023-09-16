@@ -1,0 +1,16 @@
+{
+  "id": "albany-college-of-pharmacy-and-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Albany College of Pharmacy and Health Sciences",
+  "address": "106 New Scotland Avenue\nAlbany\nNY\n12208-3492",
+  "city": "Albany",
+  "coord": [
+    42.650371,
+    -73.779063
+  ],
+  "web": "www.acphs.edu/",
+  "references": [
+    "usunitid:188526",
+    "opeid:00288500"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "spartan-college-of-aeronautics-and-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Spartan College of Aeronautics and Technology",
+  "address": "8820 East Pine Street\nTulsa\nOK\n74115",
+  "city": "Tulsa",
+  "coord": [
+    36.176642,
+    -95.878902
+  ],
+  "alternativeNames": [
+    "Spartan College-Tulsa"
+  ],
+  "web": "www.spartan.edu/",
+  "system": "spartan-education-group-llc-304255",
+  "references": [
+    "usunitid:207254",
+    "opeid:00767800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "radford-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Radford University",
+  "address": "801 East Main St.\nRadford\nVA\n24142",
+  "city": "Radford",
+  "coord": [
+    37.136907,
+    -80.549728
+  ],
+  "web": "https://www.radford.edu/",
+  "references": [
+    "usunitid:233277",
+    "opeid:00373200"
+  ]
+}

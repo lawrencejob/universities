@@ -1,0 +1,21 @@
+{
+  "id": "cuny-queens-college",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY Queens College",
+  "address": "65-30 Kissena Blvd\nQueens\nNY\n11367",
+  "city": "Queens",
+  "coord": [
+    40.735182,
+    -73.816098
+  ],
+  "alternativeNames": [
+    "Queens",
+    "Queens College"
+  ],
+  "web": "https://www.qc.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190664",
+    "opeid:00269000"
+  ]
+}

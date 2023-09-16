@@ -1,0 +1,16 @@
+{
+  "id": "cornerstone-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Cornerstone University",
+  "address": "1001 E Beltline Ave NE\nGrand Rapids\nMI\n49525-5897",
+  "city": "Grand Rapids",
+  "coord": [
+    42.979966,
+    -85.595328
+  ],
+  "web": "www.cornerstone.edu/",
+  "references": [
+    "usunitid:170037",
+    "opeid:00226600"
+  ]
+}

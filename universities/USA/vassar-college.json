@@ -1,0 +1,16 @@
+{
+  "id": "vassar-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Vassar College",
+  "address": "124 Raymond Ave\nPoughkeepsie\nNY\n12604",
+  "city": "Poughkeepsie",
+  "coord": [
+    41.686895,
+    -73.895088
+  ],
+  "web": "www.vassar.edu/",
+  "references": [
+    "usunitid:197133",
+    "opeid:00289500"
+  ]
+}

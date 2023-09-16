@@ -1,0 +1,19 @@
+{
+  "id": "mary-baldwin-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mary Baldwin University",
+  "address": "318 Prospect Street\nStaunton\nVA\n24401",
+  "city": "Staunton",
+  "coord": [
+    38.153884,
+    -79.069273
+  ],
+  "alternativeNames": [
+    "MBU"
+  ],
+  "web": "https://www.marybaldwin.edu/",
+  "references": [
+    "usunitid:232672",
+    "opeid:00372300"
+  ]
+}

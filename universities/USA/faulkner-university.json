@@ -1,0 +1,19 @@
+{
+  "id": "faulkner-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Faulkner University",
+  "address": "5345 Atlanta Hwy\nMontgomery\nAL\n36109-3390",
+  "city": "Montgomery",
+  "coord": [
+    32.384181,
+    -86.21641
+  ],
+  "alternativeNames": [
+    "Faulkner"
+  ],
+  "web": "www.faulkner.edu/",
+  "references": [
+    "usunitid:101189",
+    "opeid:00100300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "wisconsin-school-of-professional-psychology",
+  "countryIsoAlpha3": "USA",
+  "name": "Wisconsin School of Professional Psychology",
+  "address": "9120 W Hampton Ave\nMilwaukee\nWI\n53225-4960",
+  "city": "Milwaukee",
+  "coord": [
+    43.10534,
+    -88.026735
+  ],
+  "alternativeNames": [
+    "WSPP"
+  ],
+  "web": "www.wspp.edu/",
+  "references": [
+    "usunitid:240213",
+    "opeid:02271300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pacific-school-of-religion",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific School of Religion",
+  "address": "1798 Scenic Ave\nBerkeley\nCA\n94709",
+  "city": "Berkeley",
+  "coord": [
+    37.87669,
+    -122.263155
+  ],
+  "web": "www.psr.edu/",
+  "references": [
+    "usunitid:120795",
+    "opeid:00125600"
+  ]
+}

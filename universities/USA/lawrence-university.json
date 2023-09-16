@@ -1,0 +1,19 @@
+{
+  "id": "lawrence-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lawrence University",
+  "address": "College Ave\nAppleton\nWI\n54911",
+  "city": "Appleton",
+  "coord": [
+    44.261323,
+    -88.397822
+  ],
+  "alternativeNames": [
+    "Lawrence"
+  ],
+  "web": "www.lawrence.edu/",
+  "references": [
+    "usunitid:239017",
+    "opeid:00385600"
+  ]
+}

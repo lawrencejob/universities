@@ -1,0 +1,19 @@
+{
+  "id": "cairn-university-langhorne",
+  "countryIsoAlpha3": "USA",
+  "name": "Cairn University-Langhorne",
+  "address": "200 Manor Ave\nLanghorne\nPA\n19047-2990",
+  "city": "Langhorne",
+  "coord": [
+    40.165809,
+    -74.909509
+  ],
+  "alternativeNames": [
+    "Cairn"
+  ],
+  "web": "www.cairn.edu/",
+  "references": [
+    "usunitid:215114",
+    "opeid:00335100"
+  ]
+}

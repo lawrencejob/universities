@@ -1,0 +1,17 @@
+{
+  "id": "west-coast-university-miami",
+  "countryIsoAlpha3": "USA",
+  "name": "West Coast University-Miami",
+  "address": "9250 NW 36th Street\nDoral\nFL\n33178-2431",
+  "city": "Doral",
+  "coord": [
+    25.81071,
+    -80.347651
+  ],
+  "web": "westcoastuniversity.edu/",
+  "system": "west-coast-university-inc-304950",
+  "references": [
+    "usunitid:485272",
+    "opeid:03698308"
+  ]
+}

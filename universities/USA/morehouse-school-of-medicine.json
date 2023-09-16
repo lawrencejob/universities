@@ -1,0 +1,19 @@
+{
+  "id": "morehouse-school-of-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Morehouse School of Medicine",
+  "address": "720 Westview Drive, S.W.\nAtlanta\nGA\n30310",
+  "city": "Atlanta",
+  "coord": [
+    33.742888,
+    -84.41186
+  ],
+  "alternativeNames": [
+    "MSM"
+  ],
+  "web": "www.msm.edu/",
+  "references": [
+    "usunitid:140562",
+    "opeid:02482100"
+  ]
+}

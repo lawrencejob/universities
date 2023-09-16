@@ -1,0 +1,16 @@
+{
+  "id": "american-islamic-college",
+  "countryIsoAlpha3": "USA",
+  "name": "American Islamic College",
+  "address": "640 W Irving Park RD\nChicago\nIL\n60613",
+  "city": "Chicago",
+  "coord": [
+    41.954969,
+    -87.646898
+  ],
+  "web": "www.aicusa.edu/",
+  "references": [
+    "usunitid:142957",
+    "opeid:02311300"
+  ]
+}

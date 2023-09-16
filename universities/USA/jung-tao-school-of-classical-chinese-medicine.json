@@ -1,0 +1,16 @@
+{
+  "id": "jung-tao-school-of-classical-chinese-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Jung Tao School of Classical Chinese Medicine",
+  "address": "207 Dale Adams Road\nSugar Grove\nNC\n28679-9657",
+  "city": "Sugar Grove",
+  "coord": [
+    36.263233,
+    -81.785303
+  ],
+  "web": "www.jungtao.edu/",
+  "references": [
+    "usunitid:461139",
+    "opeid:04073300"
+  ]
+}

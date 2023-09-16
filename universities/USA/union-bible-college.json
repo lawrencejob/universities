@@ -1,0 +1,16 @@
+{
+  "id": "union-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Union Bible College",
+  "address": "434 S. Union Street\nWestfield\nIN\n46074-0900",
+  "city": "Westfield",
+  "coord": [
+    40.038757,
+    -86.126025
+  ],
+  "web": "https://ubca.org/",
+  "references": [
+    "usunitid:491525",
+    "opeid:04250000"
+  ]
+}

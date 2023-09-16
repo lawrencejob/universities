@@ -1,0 +1,16 @@
+{
+  "id": "william-carey-university",
+  "countryIsoAlpha3": "USA",
+  "name": "William Carey University",
+  "address": "710 William Carey Parkway\nHattiesburg\nMS\n39401",
+  "city": "Hattiesburg",
+  "coord": [
+    31.305264,
+    -89.291815
+  ],
+  "web": "www.wmcarey.edu/",
+  "references": [
+    "usunitid:176479",
+    "opeid:00244700"
+  ]
+}

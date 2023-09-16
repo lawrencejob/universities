@@ -1,0 +1,20 @@
+{
+  "id": "tuothscasa",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas Health Science Center at San Antonio",
+  "address": "7703 Floyd Curl Dr\nSan Antonio\nTX\n78229-3900",
+  "city": "San Antonio",
+  "coord": [
+    29.508107,
+    -98.575655
+  ],
+  "alternativeNames": [
+    "UT Health San Antonio"
+  ],
+  "web": "www.uthscsa.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:228644",
+    "opeid:00365900"
+  ]
+}

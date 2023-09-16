@@ -1,0 +1,19 @@
+{
+  "id": "art-academy-of-cincinnati",
+  "countryIsoAlpha3": "USA",
+  "name": "Art Academy of Cincinnati",
+  "address": "1212 Jackson Street\nCincinnati\nOH\n45202-1706",
+  "city": "Cincinnati",
+  "coord": [
+    39.108805,
+    -84.513913
+  ],
+  "alternativeNames": [
+    "AAC"
+  ],
+  "web": "www.artacademy.edu/",
+  "references": [
+    "usunitid:201061",
+    "opeid:00301100"
+  ]
+}

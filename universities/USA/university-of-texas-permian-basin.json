@@ -1,0 +1,20 @@
+{
+  "id": "university-of-texas-permian-basin",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas Permian Basin",
+  "address": "4901 E University\nOdessa\nTX\n79762-0001",
+  "city": "Odessa",
+  "coord": [
+    31.889509,
+    -102.329634
+  ],
+  "alternativeNames": [
+    "UT Permian Basin"
+  ],
+  "web": "www.utpb.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:229018",
+    "opeid:00993000"
+  ]
+}

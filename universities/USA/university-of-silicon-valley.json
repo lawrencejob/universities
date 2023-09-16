@@ -1,0 +1,16 @@
+{
+  "id": "university-of-silicon-valley",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Silicon Valley",
+  "address": "191 Baypointe Parkway\nSan Jose\nCA\n95134",
+  "city": "San Jose",
+  "coord": [
+    37.414049,
+    -121.94087
+  ],
+  "web": "https://usv.edu/",
+  "references": [
+    "usunitid:112394",
+    "opeid:00117700"
+  ]
+}

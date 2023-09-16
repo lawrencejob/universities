@@ -1,0 +1,15 @@
+{
+  "id": "independence-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Independence University",
+  "address": "4021 S 700 E Ste 400\nSalt Lake City\nUT\n84107",
+  "city": "Salt Lake City",
+  "coord": [
+    40.684326,
+    -111.870034
+  ],
+  "references": [
+    "usunitid:465812",
+    "opeid:00367409"
+  ]
+}

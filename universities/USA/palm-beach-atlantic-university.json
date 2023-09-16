@@ -1,0 +1,19 @@
+{
+  "id": "palm-beach-atlantic-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Palm Beach Atlantic University",
+  "address": "901 S. Flagler Drive\nWest Palm Beach\nFL\n33401",
+  "city": "West Palm Beach",
+  "coord": [
+    26.7044,
+    -80.05247
+  ],
+  "alternativeNames": [
+    "Palm Beach Atlantic  PBA"
+  ],
+  "web": "www.pba.edu/",
+  "references": [
+    "usunitid:136330",
+    "opeid:00884900"
+  ]
+}

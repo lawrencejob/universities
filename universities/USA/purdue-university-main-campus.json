@@ -1,0 +1,23 @@
+{
+  "id": "purdue-university-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Purdue University-Main Campus",
+  "address": "Hovde Hall of Administration\nWest Lafayette\nIN\n47907-2040",
+  "city": "West Lafayette",
+  "coord": [
+    40.428206,
+    -86.914435
+  ],
+  "alternativeNames": [
+    "Purdue-West Lafayette",
+    "Purdue",
+    "PU",
+    "Purdue-WL"
+  ],
+  "web": "https://www.purdue.edu/",
+  "system": "purdue-university-118070",
+  "references": [
+    "usunitid:243780",
+    "opeid:00182500"
+  ]
+}

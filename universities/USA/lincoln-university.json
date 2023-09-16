@@ -1,0 +1,16 @@
+{
+  "id": "lincoln-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lincoln University",
+  "address": "1570 Baltimore Pike\nLincoln University\nPA\n19352-0999",
+  "city": "Lincoln University",
+  "coord": [
+    39.807723,
+    -75.926458
+  ],
+  "web": "www.lincoln.edu/",
+  "references": [
+    "usunitid:213598",
+    "opeid:00329000"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dominican-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Dominican University",
+  "address": "7900 W Division Street\nRiver Forest\nIL\n60305",
+  "city": "River Forest",
+  "coord": [
+    41.902678,
+    -87.823003
+  ],
+  "alternativeNames": [
+    "Dominican"
+  ],
+  "web": "www.dom.edu/",
+  "system": "dominican-university-200510",
+  "references": [
+    "usunitid:148496",
+    "opeid:00175000"
+  ]
+}

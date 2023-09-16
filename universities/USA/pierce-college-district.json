@@ -1,0 +1,20 @@
+{
+  "id": "pierce-college-district",
+  "countryIsoAlpha3": "USA",
+  "name": "Pierce College District",
+  "address": "9401 Farwest Dr SW\nLakewood\nWA\n98498-1999",
+  "city": "Lakewood",
+  "coord": [
+    47.172082,
+    -122.570935
+  ],
+  "alternativeNames": [
+    "Pierce College"
+  ],
+  "web": "www.pierce.ctc.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:235237",
+    "opeid:00500000"
+  ]
+}

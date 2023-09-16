@@ -1,0 +1,17 @@
+{
+  "id": "rasmussen-university-minnesota",
+  "countryIsoAlpha3": "USA",
+  "name": "Rasmussen University-Minnesota",
+  "address": "226 Park Avenue South\nSt. Cloud\nMN\n56301-3713",
+  "city": "St. Cloud",
+  "coord": [
+    45.548117,
+    -94.206254
+  ],
+  "web": "https://rasmussen.edu/",
+  "system": "rasmussen-college-llc-303910",
+  "references": [
+    "usunitid:175014",
+    "opeid:00869400"
+  ]
+}

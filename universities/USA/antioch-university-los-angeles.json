@@ -1,0 +1,24 @@
+{
+  "id": "antioch-university-los-angeles",
+  "countryIsoAlpha3": "USA",
+  "name": "Antioch University-Los Angeles",
+  "address": "400 Corporate Pointe\nCulver City\nCA\n90230-7615",
+  "city": "Culver City",
+  "coord": [
+    33.988533,
+    -118.384458
+  ],
+  "alternativeNames": [
+    "AULA",
+    "Antioch",
+    "Antiok",
+    "Antioc",
+    "Antoich"
+  ],
+  "web": "www.antiochla.edu/",
+  "system": "antioch-university-200080",
+  "references": [
+    "usunitid:245838",
+    "opeid:00301002"
+  ]
+}

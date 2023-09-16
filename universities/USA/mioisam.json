@@ -1,0 +1,20 @@
+{
+  "id": "mioisam",
+  "countryIsoAlpha3": "USA",
+  "name": "Middlebury Institute of International Studies at Monterey",
+  "address": "460 Pierce Street\nMonterey\nCA\n93940",
+  "city": "Monterey",
+  "coord": [
+    36.599736,
+    -121.897325
+  ],
+  "alternativeNames": [
+    "MIIS"
+  ],
+  "web": "https://www.middlebury.edu/institute/",
+  "system": "middlebury-college-200913",
+  "references": [
+    "usunitid:119058",
+    "opeid:00369110"
+  ]
+}

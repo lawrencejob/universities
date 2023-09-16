@@ -1,0 +1,17 @@
+{
+  "id": "suny-oneonta",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY Oneonta",
+  "address": "108 Ravine Parkway\nOneonta\nNY\n13820-4015",
+  "city": "Oneonta",
+  "coord": [
+    42.468861,
+    -75.063632
+  ],
+  "web": "https://suny.oneonta.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196185",
+    "opeid:00284700"
+  ]
+}

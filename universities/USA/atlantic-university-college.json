@@ -1,0 +1,16 @@
+{
+  "id": "atlantic-university-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Atlantic University College",
+  "address": "Colton St. # 9\nGuaynabo\nPR\n00970",
+  "city": "Guaynabo",
+  "coord": [
+    18.357395,
+    -66.111714
+  ],
+  "web": "www.atlanticu.edu/",
+  "references": [
+    "usunitid:241216",
+    "opeid:02505400"
+  ]
+}

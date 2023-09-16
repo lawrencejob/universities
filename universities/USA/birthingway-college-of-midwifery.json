@@ -1,0 +1,21 @@
+{
+  "id": "birthingway-college-of-midwifery",
+  "countryIsoAlpha3": "USA",
+  "name": "Birthingway College of Midwifery",
+  "address": "4997 SW Normandy Place\nBeaverton\nOR\n97005",
+  "city": "Beaverton",
+  "coord": [
+    45.483729,
+    -122.824926
+  ],
+  "alternativeNames": [
+    "Birthingway Midwifery Center",
+    "Birthingway Midwifery School",
+    "Birthingway"
+  ],
+  "web": "birthingway.edu/",
+  "references": [
+    "usunitid:442949",
+    "opeid:03668300"
+  ]
+}

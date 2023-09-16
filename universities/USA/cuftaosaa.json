@@ -1,0 +1,19 @@
+{
+  "id": "cuftaosaa",
+  "countryIsoAlpha3": "USA",
+  "name": "Cooper Union for the Advancement of Science and Art",
+  "address": "7 East 7th Street\nNew York\nNY\n10003-7120",
+  "city": "New York",
+  "coord": [
+    40.728148,
+    -73.991609
+  ],
+  "alternativeNames": [
+    "The Cooper Union"
+  ],
+  "web": "www.cooper.edu/",
+  "references": [
+    "usunitid:190372",
+    "opeid:00271000"
+  ]
+}

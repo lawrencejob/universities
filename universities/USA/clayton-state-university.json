@@ -1,0 +1,17 @@
+{
+  "id": "clayton-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Clayton  State University",
+  "address": "2000 Clayton State Boulevard\nMorrow\nGA\n30260-0285",
+  "city": "Morrow",
+  "coord": [
+    33.594079,
+    -84.328174
+  ],
+  "web": "www.clayton.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139311",
+    "opeid:00897600"
+  ]
+}

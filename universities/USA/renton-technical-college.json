@@ -1,0 +1,17 @@
+{
+  "id": "renton-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Renton Technical College",
+  "address": "3000 NE Fourth St\nRenton\nWA\n98056-4123",
+  "city": "Renton",
+  "coord": [
+    47.489206,
+    -122.176303
+  ],
+  "web": "www.rtc.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:236382",
+    "opeid:01043400"
+  ]
+}

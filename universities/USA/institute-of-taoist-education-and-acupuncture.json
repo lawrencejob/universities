@@ -1,0 +1,19 @@
+{
+  "id": "institute-of-taoist-education-and-acupuncture",
+  "countryIsoAlpha3": "USA",
+  "name": "Institute of Taoist Education and Acupuncture",
+  "address": "317 W South Boulder Rd, Suite 5\nLouisville\nCO\n80027",
+  "city": "Louisville",
+  "coord": [
+    39.987288,
+    -105.139444
+  ],
+  "alternativeNames": [
+    "ITEA"
+  ],
+  "web": "www.itea.edu/",
+  "references": [
+    "usunitid:454838",
+    "opeid:04121200"
+  ]
+}

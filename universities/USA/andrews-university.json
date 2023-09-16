@@ -1,0 +1,19 @@
+{
+  "id": "andrews-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Andrews University",
+  "address": "4150 Administration Drive, Room 136\nBerrien Springs\nMI\n49104",
+  "city": "Berrien Springs",
+  "coord": [
+    41.963859,
+    -86.355815
+  ],
+  "alternativeNames": [
+    "Andrews"
+  ],
+  "web": "www.andrews.edu/",
+  "references": [
+    "usunitid:168740",
+    "opeid:00223800"
+  ]
+}

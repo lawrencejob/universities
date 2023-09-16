@@ -1,0 +1,17 @@
+{
+  "id": "platt-college-los-angeles",
+  "countryIsoAlpha3": "USA",
+  "name": "Platt College-Los Angeles",
+  "address": "1000 South Fremont Avenue, A9W\nAlhambra\nCA\n91803",
+  "city": "Alhambra",
+  "coord": [
+    34.081723,
+    -118.150013
+  ],
+  "web": "www.plattcollege.edu/",
+  "system": "platt-college-llc-303710",
+  "references": [
+    "usunitid:260789",
+    "opeid:03062700"
+  ]
+}

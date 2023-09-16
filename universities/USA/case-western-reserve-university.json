@@ -1,0 +1,21 @@
+{
+  "id": "case-western-reserve-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Case Western Reserve University",
+  "address": "10900 Euclid Ave\nCleveland\nOH\n44106",
+  "city": "Cleveland",
+  "coord": [
+    41.507419,
+    -81.609596
+  ],
+  "alternativeNames": [
+    "CWRU",
+    "Case",
+    "Case Western Reserve"
+  ],
+  "web": "www.case.edu/",
+  "references": [
+    "usunitid:201645",
+    "opeid:00302400"
+  ]
+}

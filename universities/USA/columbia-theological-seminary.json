@@ -1,0 +1,16 @@
+{
+  "id": "columbia-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbia Theological Seminary",
+  "address": "701 S. Columbia Dr\nDecatur\nGA\n30030-4118",
+  "city": "Decatur",
+  "coord": [
+    33.764292,
+    -84.281695
+  ],
+  "web": "www.ctsnet.edu/",
+  "references": [
+    "usunitid:139348",
+    "opeid:00156000"
+  ]
+}

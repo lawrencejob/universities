@@ -1,0 +1,20 @@
+{
+  "id": "vermont-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Vermont Technical College",
+  "address": "124 Admin Drive\nRandolph\nVT\n05061",
+  "city": "Randolph",
+  "coord": [
+    43.939623,
+    -72.604498
+  ],
+  "alternativeNames": [
+    "VT Tech  VTC"
+  ],
+  "web": "www.vtc.edu/",
+  "system": "vermont-state-colleges-150010",
+  "references": [
+    "usunitid:231165",
+    "opeid:00369800"
+  ]
+}

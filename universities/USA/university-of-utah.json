@@ -1,0 +1,20 @@
+{
+  "id": "university-of-utah",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Utah",
+  "address": "201 Presidents Circle, ROOM 201\nSalt Lake City\nUT\n84112-9008",
+  "city": "Salt Lake City",
+  "coord": [
+    40.762484,
+    -111.846044
+  ],
+  "alternativeNames": [
+    "The U"
+  ],
+  "web": "www.utah.edu/",
+  "system": "usohe-149020",
+  "references": [
+    "usunitid:230764",
+    "opeid:00367500"
+  ]
+}

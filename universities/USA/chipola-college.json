@@ -1,0 +1,22 @@
+{
+  "id": "chipola-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Chipola College",
+  "address": "3094 Indian Circle\nMarianna\nFL\n32446-2053",
+  "city": "Marianna",
+  "coord": [
+    30.789228,
+    -85.23139
+  ],
+  "alternativeNames": [
+    "Chipola",
+    "CJC",
+    "Chipola Junior College",
+    "Chipola Jr. College"
+  ],
+  "web": "https://www.chipola.edu/",
+  "references": [
+    "usunitid:133021",
+    "opeid:00147200"
+  ]
+}

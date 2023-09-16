@@ -1,0 +1,19 @@
+{
+  "id": "york-college-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "York College of Pennsylvania",
+  "address": "441 Country Club Rd\nYork\nPA\n17403-3651",
+  "city": "York",
+  "coord": [
+    39.94614,
+    -76.727984
+  ],
+  "alternativeNames": [
+    "YCP"
+  ],
+  "web": "www.ycp.edu/",
+  "references": [
+    "usunitid:217059",
+    "opeid:00339900"
+  ]
+}

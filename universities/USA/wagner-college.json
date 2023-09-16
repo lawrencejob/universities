@@ -1,0 +1,16 @@
+{
+  "id": "wagner-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wagner College",
+  "address": "One Campus Rd\nStaten Island\nNY\n10301-4495",
+  "city": "Staten Island",
+  "coord": [
+    40.615588,
+    -74.092913
+  ],
+  "web": "www.wagner.edu/",
+  "references": [
+    "usunitid:197197",
+    "opeid:00289900"
+  ]
+}

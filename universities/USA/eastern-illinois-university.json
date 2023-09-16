@@ -1,0 +1,21 @@
+{
+  "id": "eastern-illinois-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Illinois University",
+  "address": "600 Lincoln Avenue\nCharleston\nIL\n61920",
+  "city": "Charleston",
+  "coord": [
+    39.479843,
+    -88.175658
+  ],
+  "alternativeNames": [
+    "EIU",
+    "E.I.U.",
+    "Eastern"
+  ],
+  "web": "https://www.eiu.edu/",
+  "references": [
+    "usunitid:144892",
+    "opeid:00167400"
+  ]
+}

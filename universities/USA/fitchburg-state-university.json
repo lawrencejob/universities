@@ -1,0 +1,19 @@
+{
+  "id": "fitchburg-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Fitchburg State University",
+  "address": "160 Pearl St\nFitchburg\nMA\n01420-2697",
+  "city": "Fitchburg",
+  "coord": [
+    42.588298,
+    -71.789666
+  ],
+  "alternativeNames": [
+    "Fitchburg State"
+  ],
+  "web": "www.fitchburgstate.edu/",
+  "references": [
+    "usunitid:165820",
+    "opeid:00218400"
+  ]
+}

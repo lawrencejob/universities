@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-west-virginia",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-West Virginia",
+  "address": "135 Corporate Center Drive Suite 531\nScott Depot\nWV\n25560",
+  "city": "Scott Depot",
+  "coord": [
+    38.454588,
+    -81.92619
+  ],
+  "web": "www.strayer.edu/campus-locations/west-virginia/teays-valley",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:456621",
+    "opeid:00145974"
+  ]
+}

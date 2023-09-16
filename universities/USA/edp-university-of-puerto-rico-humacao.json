@@ -1,0 +1,17 @@
+{
+  "id": "edp-university-of-puerto-rico-humacao",
+  "countryIsoAlpha3": "USA",
+  "name": "EDP University of Puerto Rico-Humacao",
+  "address": "Antonio Lopez Street #4 and 6\nHumacao\nPR\n00791-0000",
+  "city": "Humacao",
+  "coord": [
+    18.150762,
+    -65.82455
+  ],
+  "web": "www.edpuniversity.edu/",
+  "system": "euopri-200530",
+  "references": [
+    "usunitid:494278",
+    "opeid:02165103"
+  ]
+}

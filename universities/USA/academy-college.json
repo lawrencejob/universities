@@ -1,0 +1,16 @@
+{
+  "id": "academy-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Academy College",
+  "address": "1600 W. 82nd Street, Suite 100\nBloomington\nMN\n55431-1411",
+  "city": "Bloomington",
+  "coord": [
+    44.855722,
+    -93.299809
+  ],
+  "web": "www.academycollege.edu/",
+  "references": [
+    "usunitid:172866",
+    "opeid:02050300"
+  ]
+}

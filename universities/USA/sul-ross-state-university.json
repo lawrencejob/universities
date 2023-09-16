@@ -1,0 +1,20 @@
+{
+  "id": "sul-ross-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Sul Ross State University",
+  "address": "HWY 90 East\nAlpine\nTX\n79832",
+  "city": "Alpine",
+  "coord": [
+    30.363139,
+    -103.651469
+  ],
+  "alternativeNames": [
+    "Sul Ross"
+  ],
+  "web": "www.sulross.edu/",
+  "system": "texas-state-university-system-148040",
+  "references": [
+    "usunitid:228501",
+    "opeid:00362500"
+  ]
+}

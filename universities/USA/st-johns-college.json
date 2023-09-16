@@ -1,0 +1,16 @@
+{
+  "id": "st-johns-college",
+  "countryIsoAlpha3": "USA",
+  "name": "St. John's College",
+  "address": "1160 Camino Cruz Blanca\nSanta Fe\nNM\n87505-4599",
+  "city": "Santa Fe",
+  "coord": [
+    35.666974,
+    -105.912478
+  ],
+  "web": "www.sjc.edu/",
+  "references": [
+    "usunitid:245652",
+    "opeid:00209300"
+  ]
+}

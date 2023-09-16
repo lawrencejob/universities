@@ -1,0 +1,17 @@
+{
+  "id": "remington-college-north-houston-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Remington College-North Houston Campus",
+  "address": "11310 Greens Crossing Blvd, Ste 300\nHouston\nTX\n77067",
+  "city": "Houston",
+  "coord": [
+    29.946769,
+    -95.424881
+  ],
+  "web": "https://www.remingtoncollege.edu/locations/houston/greenspoint/",
+  "system": "remington-college-inc-201170",
+  "references": [
+    "usunitid:445203",
+    "opeid:03026501"
+  ]
+}

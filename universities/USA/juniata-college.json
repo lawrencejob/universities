@@ -1,0 +1,16 @@
+{
+  "id": "juniata-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Juniata College",
+  "address": "1700 Moore St\nHuntingdon\nPA\n16652-2196",
+  "city": "Huntingdon",
+  "coord": [
+    40.500523,
+    -78.017292
+  ],
+  "web": "www.juniata.edu/",
+  "references": [
+    "usunitid:213251",
+    "opeid:00327900"
+  ]
+}

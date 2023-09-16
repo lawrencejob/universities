@@ -1,0 +1,16 @@
+{
+  "id": "schreiner-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Schreiner University",
+  "address": "2100 Memorial Blvd\nKerrville\nTX\n78028-5697",
+  "city": "Kerrville",
+  "coord": [
+    30.031458,
+    -99.130586
+  ],
+  "web": "www.schreiner.edu/",
+  "references": [
+    "usunitid:228042",
+    "opeid:00361000"
+  ]
+}

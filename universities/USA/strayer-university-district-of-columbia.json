@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-district-of-columbia",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-District of Columbia",
+  "address": "1133 15th St NW\nWashington\nDC\n20005",
+  "city": "Washington",
+  "coord": [
+    38.904881,
+    -77.034133
+  ],
+  "web": "www.strayer.edu/campus-locations/district-columbia/washington",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:131803",
+    "opeid:00145900"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "notre-dame-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Notre Dame College",
+  "address": "4545 College Rd\nCleveland\nOH\n44121-4293",
+  "city": "Cleveland",
+  "coord": [
+    41.506894,
+    -81.516617
+  ],
+  "web": "www.notredamecollege.edu/",
+  "references": [
+    "usunitid:204468",
+    "opeid:00308500"
+  ]
+}

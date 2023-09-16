@@ -1,0 +1,19 @@
+{
+  "id": "baptist-college-of-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "The Baptist College of Florida",
+  "address": "5400 College Dr\nGraceville\nFL\n32440",
+  "city": "Graceville",
+  "coord": [
+    30.962708,
+    -85.503931
+  ],
+  "alternativeNames": [
+    "BCF"
+  ],
+  "web": "www.baptistcollege.edu/",
+  "references": [
+    "usunitid:132408",
+    "opeid:02159600"
+  ]
+}

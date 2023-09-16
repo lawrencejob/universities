@@ -1,0 +1,17 @@
+{
+  "id": "north-orange-county-community-college-district",
+  "countryIsoAlpha3": "USA",
+  "name": "North Orange County Community College District",
+  "address": "1830 W. Romneya Drive\nAnaheim\nCA\n92801-1819",
+  "city": "Anaheim",
+  "coord": [
+    33.849957,
+    -117.945559
+  ],
+  "web": "www.nocccd.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:120023",
+    "opeid:00974200"
+  ]
+}

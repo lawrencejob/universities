@@ -1,0 +1,19 @@
+{
+  "id": "saint-peters-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Peter's University",
+  "address": "2641 Kennedy Blvd\nJersey City\nNJ\n07306-5997",
+  "city": "Jersey City",
+  "coord": [
+    40.727105,
+    -74.071541
+  ],
+  "alternativeNames": [
+    "Saint Peter's, SPU"
+  ],
+  "web": "www.saintpeters.edu/",
+  "references": [
+    "usunitid:186432",
+    "opeid:00263800"
+  ]
+}

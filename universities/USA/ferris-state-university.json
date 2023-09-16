@@ -1,0 +1,16 @@
+{
+  "id": "ferris-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ferris State University",
+  "address": "1201 S State St\nBig Rapids\nMI\n49307-2251",
+  "city": "Big Rapids",
+  "coord": [
+    43.687724,
+    -85.481925
+  ],
+  "web": "www.ferris.edu/",
+  "references": [
+    "usunitid:169910",
+    "opeid:00226000"
+  ]
+}

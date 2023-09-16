@@ -1,0 +1,16 @@
+{
+  "id": "manhattan-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Manhattan College",
+  "address": "4513 Manhattan College Parkway\nRiverdale\nNY\n10471-4098",
+  "city": "Riverdale",
+  "coord": [
+    40.889756,
+    -73.901893
+  ],
+  "web": "www.manhattan.edu/",
+  "references": [
+    "usunitid:192703",
+    "opeid:00275800"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "paul-smiths-college-of-arts-and-science",
+  "countryIsoAlpha3": "USA",
+  "name": "Paul Smiths College of Arts and Science",
+  "address": "7777 State Route 30\nPaul Smiths\nNY\n12970-0265",
+  "city": "Paul Smiths",
+  "coord": [
+    44.433965,
+    -74.252675
+  ],
+  "alternativeNames": [
+    "Paul Smith's College"
+  ],
+  "web": "www.paulsmiths.edu/",
+  "references": [
+    "usunitid:194392",
+    "opeid:00279500"
+  ]
+}

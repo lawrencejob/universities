@@ -1,0 +1,16 @@
+{
+  "id": "university-of-san-francisco",
+  "countryIsoAlpha3": "USA",
+  "name": "University of San Francisco",
+  "address": "2130 Fulton St\nSan Francisco\nCA\n94117-1080",
+  "city": "San Francisco",
+  "coord": [
+    37.776618,
+    -122.450477
+  ],
+  "web": "https://www.usfca.edu/",
+  "references": [
+    "usunitid:122612",
+    "opeid:00132500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hope-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hope College",
+  "address": "President's Office, 141 East 12th Street\nHolland\nMI\n49423-9000",
+  "city": "Holland",
+  "coord": [
+    42.787247,
+    -86.100971
+  ],
+  "web": "https://www.hope.edu/",
+  "references": [
+    "usunitid:170301",
+    "opeid:00227300"
+  ]
+}

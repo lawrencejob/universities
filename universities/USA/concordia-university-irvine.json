@@ -1,0 +1,20 @@
+{
+  "id": "concordia-university-irvine",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia University-Irvine",
+  "address": "1530 Concordia West\nIrvine\nCA\n92612-3203",
+  "city": "Irvine",
+  "coord": [
+    33.653665,
+    -117.812305
+  ],
+  "alternativeNames": [
+    "Concordia University Irvine"
+  ],
+  "web": "www.cui.edu/",
+  "system": "concordia-university-system-200450",
+  "references": [
+    "usunitid:112075",
+    "opeid:02070500"
+  ]
+}

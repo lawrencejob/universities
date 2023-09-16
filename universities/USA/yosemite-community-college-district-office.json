@@ -1,0 +1,20 @@
+{
+  "id": "yosemite-community-college-district-office",
+  "countryIsoAlpha3": "USA",
+  "name": "Yosemite Community College District Office",
+  "address": "2201 Blue Gum Ave\nModesto\nCA\n95358",
+  "city": "Modesto",
+  "coord": [
+    37.66107,
+    -121.040246
+  ],
+  "alternativeNames": [
+    "YCCD"
+  ],
+  "web": "https://www.yosemite.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:126100",
+    "opeid:00914600"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "drury-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Drury University",
+  "address": "900 N. Benton Ave\nSpringfield\nMO\n65802-3791",
+  "city": "Springfield",
+  "coord": [
+    37.219681,
+    -93.286192
+  ],
+  "web": "www.drury.edu/",
+  "references": [
+    "usunitid:177214",
+    "opeid:00246100"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Florida",
+  "address": "5200 Belfort Road, Suite 100\nJacksonville\nFL\n32256",
+  "city": "Jacksonville",
+  "coord": [
+    30.243517,
+    -81.586421
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Jacksonville Chamberlain College of Nursing-Miramar"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:457129",
+    "opeid:00638504"
+  ]
+}

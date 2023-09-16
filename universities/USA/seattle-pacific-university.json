@@ -1,0 +1,19 @@
+{
+  "id": "seattle-pacific-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Seattle Pacific University",
+  "address": "3307 3rd Ave W\nSeattle\nWA\n98119-1997",
+  "city": "Seattle",
+  "coord": [
+    47.650214,
+    -122.361667
+  ],
+  "alternativeNames": [
+    "SPU"
+  ],
+  "web": "https://spu.edu/",
+  "references": [
+    "usunitid:236577",
+    "opeid:00378800"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "university-of-north-alabama",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Alabama",
+  "address": "One Harrison Plaza\nFlorence\nAL\n35632-0001",
+  "city": "Florence",
+  "coord": [
+    34.806738,
+    -87.681361
+  ],
+  "alternativeNames": [
+    "UNA"
+  ],
+  "web": "www.una.edu/",
+  "references": [
+    "usunitid:101879",
+    "opeid:00101600"
+  ]
+}

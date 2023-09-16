@@ -1,0 +1,17 @@
+{
+  "id": "san-diego-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "San Diego State University",
+  "address": "5500 Campanile Dr\nSan Diego\nCA\n92182-0001",
+  "city": "San Diego",
+  "coord": [
+    32.77525,
+    -117.071228
+  ],
+  "web": "www.sdsu.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:122409",
+    "opeid:00115100"
+  ]
+}

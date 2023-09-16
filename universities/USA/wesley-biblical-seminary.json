@@ -1,0 +1,16 @@
+{
+  "id": "wesley-biblical-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Wesley Biblical Seminary",
+  "address": "1880 E County Line Road\nRidgeland\nMS\n39157-1920",
+  "city": "Ridgeland",
+  "coord": [
+    32.400142,
+    -90.111379
+  ],
+  "web": "https://www.wbs.edu/",
+  "references": [
+    "usunitid:176451",
+    "opeid:02516200"
+  ]
+}

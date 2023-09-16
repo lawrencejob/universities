@@ -1,0 +1,16 @@
+{
+  "id": "evangel-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Evangel University",
+  "address": "1111 N Glenstone\nSpringfield\nMO\n65802-2125",
+  "city": "Springfield",
+  "coord": [
+    37.220956,
+    -93.262614
+  ],
+  "web": "www.evangel.edu/",
+  "references": [
+    "usunitid:177339",
+    "opeid:00246300"
+  ]
+}

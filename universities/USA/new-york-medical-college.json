@@ -1,0 +1,17 @@
+{
+  "id": "new-york-medical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "New York Medical College",
+  "address": "Administration Building\nValhalla\nNY\n10595",
+  "city": "Valhalla",
+  "coord": [
+    41.085031,
+    -73.810042
+  ],
+  "web": "https://www.nymc.edu/",
+  "system": "tcaus-201500",
+  "references": [
+    "usunitid:193830",
+    "opeid:00278400"
+  ]
+}

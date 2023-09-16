@@ -1,0 +1,19 @@
+{
+  "id": "gardner-webb-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Gardner-Webb University",
+  "address": "Main St\nBoiling Springs\nNC\n28017-0997",
+  "city": "Boiling Springs",
+  "coord": [
+    35.24732,
+    -81.668141
+  ],
+  "alternativeNames": [
+    "GWU"
+  ],
+  "web": "www.gardner-webb.edu/",
+  "references": [
+    "usunitid:198561",
+    "opeid:00292900"
+  ]
+}

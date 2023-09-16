@@ -1,0 +1,20 @@
+{
+  "id": "university-of-tennessee-health-science-center",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Tennessee Health Science Center",
+  "address": "875 Monroe Avenue\nMemphis\nTN\n38163",
+  "city": "Memphis",
+  "coord": [
+    35.138847,
+    -90.033196
+  ],
+  "alternativeNames": [
+    "UTHSC"
+  ],
+  "web": "www.uthsc.edu/",
+  "system": "university-of-tennessee-system-147020",
+  "references": [
+    "usunitid:487010",
+    "opeid:00672500"
+  ]
+}

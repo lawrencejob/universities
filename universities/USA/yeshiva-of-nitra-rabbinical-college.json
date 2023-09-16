@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-of-nitra-rabbinical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva of Nitra Rabbinical College",
+  "address": "1425 Route 17 M\nChester\nNY\n10918",
+  "city": "Chester",
+  "coord": [
+    41.353674,
+    -74.255911
+  ],
+  "web": "yeshivaofnitra.org/",
+  "references": [
+    "usunitid:197674",
+    "opeid:01167000"
+  ]
+}

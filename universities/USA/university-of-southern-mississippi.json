@@ -1,0 +1,17 @@
+{
+  "id": "university-of-southern-mississippi",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Southern Mississippi",
+  "address": "118 College Drive # 0001\nHattiesburg\nMS\n39406-0001",
+  "city": "Hattiesburg",
+  "coord": [
+    31.32661,
+    -89.331236
+  ],
+  "web": "https://www.usm.edu/",
+  "system": "miohl-128010",
+  "references": [
+    "usunitid:176372",
+    "opeid:00244100"
+  ]
+}

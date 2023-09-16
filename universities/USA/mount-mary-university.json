@@ -1,0 +1,19 @@
+{
+  "id": "mount-mary-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Mary University",
+  "address": "2900 N. Menomonee River Pky\nMilwaukee\nWI\n53222-4597",
+  "city": "Milwaukee",
+  "coord": [
+    43.072507,
+    -88.030732
+  ],
+  "alternativeNames": [
+    "Mount Mary College  MMU  MMC  Women  Wisconsin"
+  ],
+  "web": "www.mtmary.edu/",
+  "references": [
+    "usunitid:239390",
+    "opeid:00386900"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bates-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bates College",
+  "address": "2 Andrews Road\nLewiston\nME\n04240",
+  "city": "Lewiston",
+  "coord": [
+    44.105299,
+    -70.203333
+  ],
+  "alternativeNames": [
+    "Bates"
+  ],
+  "web": "www.bates.edu/",
+  "references": [
+    "usunitid:160977",
+    "opeid:00203600"
+  ]
+}

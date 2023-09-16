@@ -1,0 +1,16 @@
+{
+  "id": "new-brunswick-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "New Brunswick Theological Seminary",
+  "address": "35 Seminary Place\nNew Brunswick\nNJ\n08901-1107",
+  "city": "New Brunswick",
+  "coord": [
+    40.501314,
+    -74.449368
+  ],
+  "web": "www.nbts.edu/",
+  "references": [
+    "usunitid:185758",
+    "opeid:00261900"
+  ]
+}

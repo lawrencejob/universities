@@ -1,0 +1,19 @@
+{
+  "id": "college-of-the-mainland",
+  "countryIsoAlpha3": "USA",
+  "name": "College of the Mainland",
+  "address": "1200 Amburn Road\nTexas City\nTX\n77591-2499",
+  "city": "Texas City",
+  "coord": [
+    29.39581,
+    -94.999602
+  ],
+  "alternativeNames": [
+    "COM"
+  ],
+  "web": "www.com.edu/",
+  "references": [
+    "usunitid:226408",
+    "opeid:00709600"
+  ]
+}

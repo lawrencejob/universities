@@ -1,0 +1,19 @@
+{
+  "id": "cleveland-institute-of-art",
+  "countryIsoAlpha3": "USA",
+  "name": "Cleveland Institute of Art",
+  "address": "11610 Euclid Avenue\nCleveland\nOH\n44106-1710",
+  "city": "Cleveland",
+  "coord": [
+    41.510435,
+    -81.602416
+  ],
+  "alternativeNames": [
+    "CIA"
+  ],
+  "web": "www.cia.edu/",
+  "references": [
+    "usunitid:202046",
+    "opeid:00398200"
+  ]
+}

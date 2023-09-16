@@ -1,0 +1,16 @@
+{
+  "id": "webb-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Webb Institute",
+  "address": "298 Crescent Beach Rd\nGlen Cove\nNY\n11542-1398",
+  "city": "Glen Cove",
+  "coord": [
+    40.884444,
+    -73.644909
+  ],
+  "web": "www.webb.edu/",
+  "references": [
+    "usunitid:197221",
+    "opeid:00290000"
+  ]
+}

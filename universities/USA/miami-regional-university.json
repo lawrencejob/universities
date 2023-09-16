@@ -1,0 +1,16 @@
+{
+  "id": "miami-regional-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Miami Regional University",
+  "address": "700 S Royal Poinciana Blvd\nMiami Springs\nFL\n33166",
+  "city": "Miami Springs",
+  "coord": [
+    25.810667,
+    -80.267007
+  ],
+  "web": "https://www.mru.edu/",
+  "references": [
+    "usunitid:451103",
+    "opeid:04128400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "edward-waters-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Edward Waters University",
+  "address": "1658 Kings Rd\nJacksonville\nFL\n32209",
+  "city": "Jacksonville",
+  "coord": [
+    30.34479,
+    -81.684879
+  ],
+  "web": "www.ewc.edu/",
+  "references": [
+    "usunitid:133526",
+    "opeid:00147800"
+  ]
+}

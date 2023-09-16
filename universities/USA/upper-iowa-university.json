@@ -1,0 +1,19 @@
+{
+  "id": "upper-iowa-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Upper Iowa University",
+  "address": "605 Washington St\nFayette\nIA\n52142-1857",
+  "city": "Fayette",
+  "coord": [
+    42.838283,
+    -91.799543
+  ],
+  "alternativeNames": [
+    "UIU"
+  ],
+  "web": "https://www.uiu.edu/",
+  "references": [
+    "usunitid:154493",
+    "opeid:00189300"
+  ]
+}

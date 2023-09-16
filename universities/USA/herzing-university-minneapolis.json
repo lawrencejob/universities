@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-minneapolis",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-Minneapolis",
+  "address": "435 Ford Road\nSt. Louis Park\nMN\n55426",
+  "city": "St. Louis Park",
+  "coord": [
+    44.975225,
+    -93.404863
+  ],
+  "web": "https://www.herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:174154",
+    "opeid:00962108"
+  ]
+}

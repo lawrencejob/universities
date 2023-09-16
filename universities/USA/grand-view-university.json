@@ -1,0 +1,16 @@
+{
+  "id": "grand-view-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Grand View University",
+  "address": "1200 Grandview Ave\nDes Moines\nIA\n50316",
+  "city": "Des Moines",
+  "coord": [
+    41.620813,
+    -93.604352
+  ],
+  "web": "www.grandview.edu/",
+  "references": [
+    "usunitid:153375",
+    "opeid:00186700"
+  ]
+}

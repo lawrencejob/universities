@@ -1,0 +1,21 @@
+{
+  "id": "texas-a-and-m-university-college-station",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas A & M University-College Station",
+  "address": "JKW Administration Building, Suite 200\nCollege Station\nTX\n77843-1248",
+  "city": "College Station",
+  "coord": [
+    30.618726,
+    -96.336475
+  ],
+  "alternativeNames": [
+    "Texas A&M",
+    "TAMU"
+  ],
+  "web": "https://www.tamu.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:228723",
+    "opeid:00363200"
+  ]
+}

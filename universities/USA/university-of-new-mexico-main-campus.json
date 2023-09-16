@@ -1,0 +1,20 @@
+{
+  "id": "university-of-new-mexico-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "University of New Mexico-Main Campus",
+  "address": "1700 Lomas Blvd NE\nAlbuquerque\nNM\n87106",
+  "city": "Albuquerque",
+  "coord": [
+    35.083868,
+    -106.620155
+  ],
+  "alternativeNames": [
+    "UNM"
+  ],
+  "web": "www.unm.edu/",
+  "system": "university-of-new-mexico-135030",
+  "references": [
+    "usunitid:187985",
+    "opeid:00266300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "dewey-university-carolina",
+  "countryIsoAlpha3": "USA",
+  "name": "Dewey University-Carolina",
+  "address": "Road 3 Compound 11 Lot 7 Carolina Industrial Park\nCarolina\nPR\n00986",
+  "city": "Carolina",
+  "coord": [
+    18.376596,
+    -65.958397
+  ],
+  "web": "dewey.edu/",
+  "references": [
+    "usunitid:434900",
+    "opeid:03112101"
+  ]
+}

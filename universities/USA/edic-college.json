@@ -1,0 +1,15 @@
+{
+  "id": "edic-college",
+  "countryIsoAlpha3": "USA",
+  "name": "EDIC College",
+  "address": "ANGORA INDUSTRIAL PARK BUILDING G ANGORA AVENUE\nCaguas\nPR\n00725-0000",
+  "city": "Caguas",
+  "coord": [
+    18.242588,
+    -66.025311
+  ],
+  "references": [
+    "usunitid:376321",
+    "opeid:00890207"
+  ]
+}

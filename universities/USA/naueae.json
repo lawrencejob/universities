@@ -1,0 +1,17 @@
+{
+  "id": "naueae",
+  "countryIsoAlpha3": "USA",
+  "name": "National American University-Ellsworth AFB Extension",
+  "address": "1000 Ellsworth Street, Suite 2400-B\nEllsworth Air Force Base\nSD\n57706-4800",
+  "city": "Ellsworth Air Force Base",
+  "coord": [
+    44.140362,
+    -103.079296
+  ],
+  "web": "www.national.edu/locations/campuses/ellsworth-afb/",
+  "system": "dlorah-inc-301350",
+  "references": [
+    "usunitid:440749",
+    "opeid:00405713"
+  ]
+}

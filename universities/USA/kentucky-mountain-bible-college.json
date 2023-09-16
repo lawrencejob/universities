@@ -1,0 +1,19 @@
+{
+  "id": "kentucky-mountain-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Kentucky Mountain Bible College",
+  "address": "855 Hwy 541\nJackson\nKY\n41339",
+  "city": "Jackson",
+  "coord": [
+    37.603443,
+    -83.438765
+  ],
+  "alternativeNames": [
+    "KMBC"
+  ],
+  "web": "www.kmbc.edu/",
+  "references": [
+    "usunitid:157030",
+    "opeid:03002100"
+  ]
+}

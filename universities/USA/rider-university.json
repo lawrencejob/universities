@@ -1,0 +1,16 @@
+{
+  "id": "rider-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Rider University",
+  "address": "2083 Lawrence Road\nLawrenceville\nNJ\n08648-3099",
+  "city": "Lawrenceville",
+  "coord": [
+    40.278796,
+    -74.737833
+  ],
+  "web": "www.rider.edu/",
+  "references": [
+    "usunitid:186283",
+    "opeid:00262800"
+  ]
+}

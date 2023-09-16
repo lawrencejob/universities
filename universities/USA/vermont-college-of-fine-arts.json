@@ -1,0 +1,19 @@
+{
+  "id": "vermont-college-of-fine-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "Vermont College of Fine Arts",
+  "address": "36 College St\nMontpelier\nVT\n05602",
+  "city": "Montpelier",
+  "coord": [
+    44.25521,
+    -72.567616
+  ],
+  "alternativeNames": [
+    "VCFA"
+  ],
+  "web": "www.vcfa.edu/",
+  "references": [
+    "usunitid:455992",
+    "opeid:00369700"
+  ]
+}

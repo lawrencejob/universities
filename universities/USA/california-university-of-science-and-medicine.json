@@ -1,0 +1,16 @@
+{
+  "id": "california-university-of-science-and-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "California University of Science and Medicine",
+  "address": "1501 Violet Street\nColton\nCA\n92324-1603",
+  "city": "Colton",
+  "coord": [
+    34.077252,
+    -117.350487
+  ],
+  "web": "https://www.cusm.org/",
+  "references": [
+    "usunitid:496043",
+    "opeid:04290800"
+  ]
+}

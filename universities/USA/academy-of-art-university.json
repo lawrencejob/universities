@@ -1,0 +1,16 @@
+{
+  "id": "academy-of-art-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Academy of Art University",
+  "address": "79 New Montgomery\nSan Francisco\nCA\n94105",
+  "city": "San Francisco",
+  "coord": [
+    37.787943,
+    -122.400578
+  ],
+  "web": "www.academyart.edu/",
+  "references": [
+    "usunitid:108232",
+    "opeid:00753100"
+  ]
+}

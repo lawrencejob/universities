@@ -1,0 +1,17 @@
+{
+  "id": "charter-oak-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Charter Oak State College",
+  "address": "55 Paul Manafort Drive\nNew Britain\nCT\n06053",
+  "city": "New Britain",
+  "coord": [
+    41.688246,
+    -72.767972
+  ],
+  "web": "https://www.charteroak.edu/",
+  "system": "cscau-109010",
+  "references": [
+    "usunitid:128780",
+    "opeid:03234300"
+  ]
+}

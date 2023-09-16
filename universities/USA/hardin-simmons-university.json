@@ -1,0 +1,19 @@
+{
+  "id": "hardin-simmons-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Hardin-Simmons University",
+  "address": "2200 Hickory\nAbilene\nTX\n79698-0001",
+  "city": "Abilene",
+  "coord": [
+    32.476434,
+    -99.73564
+  ],
+  "alternativeNames": [
+    "HSU, Hardin-Simmons"
+  ],
+  "web": "https://www.hsutx.edu/",
+  "references": [
+    "usunitid:225247",
+    "opeid:00357100"
+  ]
+}

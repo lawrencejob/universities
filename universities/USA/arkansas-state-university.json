@@ -1,0 +1,20 @@
+{
+  "id": "arkansas-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Arkansas State University",
+  "address": "2105 E. Aggie Road\nJonesboro\nAR\n72401",
+  "city": "Jonesboro",
+  "coord": [
+    35.842388,
+    -90.679988
+  ],
+  "alternativeNames": [
+    "A-State"
+  ],
+  "web": "www.astate.edu/",
+  "system": "asus-105010",
+  "references": [
+    "usunitid:106458",
+    "opeid:00109000"
+  ]
+}

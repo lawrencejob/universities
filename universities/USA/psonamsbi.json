@@ -1,0 +1,17 @@
+{
+  "id": "psonamsbi",
+  "countryIsoAlpha3": "USA",
+  "name": "Phillips School of Nursing at Mount Sinai Beth Israel",
+  "address": "148 East 126th Street\nNew York\nNY\n10035-6354",
+  "city": "New York",
+  "coord": [
+    40.804778,
+    -73.936639
+  ],
+  "web": "www.pson.edu/",
+  "system": "beth-israel-medical-center-200200",
+  "references": [
+    "usunitid:189282",
+    "opeid:00643800"
+  ]
+}

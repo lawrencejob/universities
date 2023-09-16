@@ -1,0 +1,20 @@
+{
+  "id": "suny-college-of-optometry",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY College of Optometry",
+  "address": "33 West 42nd Street\nNew York\nNY\n10036-8003",
+  "city": "New York",
+  "coord": [
+    40.754465,
+    -73.982236
+  ],
+  "alternativeNames": [
+    "SUNY Optometry  State College of Optometry  SUNY State College of Optometry"
+  ],
+  "web": "www.sunyopt.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196228",
+    "opeid:00992900"
+  ]
+}

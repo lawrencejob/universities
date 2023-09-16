@@ -1,0 +1,16 @@
+{
+  "id": "bastyr-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bastyr University",
+  "address": "14500 Juanita Drive NE\nKenmore\nWA\n98028-4966",
+  "city": "Kenmore",
+  "coord": [
+    47.729935,
+    -122.251708
+  ],
+  "web": "www.bastyr.edu/",
+  "references": [
+    "usunitid:235547",
+    "opeid:02242500"
+  ]
+}

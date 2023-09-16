@@ -1,0 +1,16 @@
+{
+  "id": "rabbinical-college-bobover-yeshiva-bnei-zion",
+  "countryIsoAlpha3": "USA",
+  "name": "Rabbinical College Bobover Yeshiva Bnei Zion",
+  "address": "1577 48th St\nBrooklyn\nNY\n11219",
+  "city": "Brooklyn",
+  "coord": [
+    40.631954,
+    -73.985026
+  ],
+  "web": "rabbinicalcollegeboboveryeshiva.edu/",
+  "references": [
+    "usunitid:194666",
+    "opeid:00861400"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-illinois",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Illinois",
+  "address": "1200 E Diehl Road\nNaperville\nIL\n60563",
+  "city": "Naperville",
+  "coord": [
+    41.799874,
+    -88.126334
+  ],
+  "alternativeNames": [
+    "DeVry University-Addison  DeVry University-Chicago  DeVry University-Chicago Loop  DeVry University-Gurnee  DeVry University-Naperville  DeVry University-Tinley Park"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482477",
+    "opeid:01072700"
+  ]
+}

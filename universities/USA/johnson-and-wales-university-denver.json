@@ -1,0 +1,16 @@
+{
+  "id": "johnson-and-wales-university-denver",
+  "countryIsoAlpha3": "USA",
+  "name": "Johnson & Wales University-Denver",
+  "address": "7150 Montview Blvd\nDenver\nCO\n80220",
+  "city": "Denver",
+  "coord": [
+    39.746101,
+    -104.906281
+  ],
+  "web": "https://www.jwu.edu/campuses/denver/index.html",
+  "references": [
+    "usunitid:439288",
+    "opeid:00340409"
+  ]
+}

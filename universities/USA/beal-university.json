@@ -1,0 +1,16 @@
+{
+  "id": "beal-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Beal University",
+  "address": "99 Farm Road\nBangor\nME\n04401",
+  "city": "Bangor",
+  "coord": [
+    44.786465,
+    -68.785428
+  ],
+  "web": "www.beal.edu/",
+  "references": [
+    "usunitid:160995",
+    "opeid:00520400"
+  ]
+}

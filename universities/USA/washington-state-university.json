@@ -1,0 +1,16 @@
+{
+  "id": "washington-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Washington State University",
+  "address": "French Administration Building\nPullman\nWA\n99164-5910",
+  "city": "Pullman",
+  "coord": [
+    46.730448,
+    -117.158168
+  ],
+  "web": "https://wsu.edu/",
+  "references": [
+    "usunitid:236939",
+    "opeid:00380000"
+  ]
+}

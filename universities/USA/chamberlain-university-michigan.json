@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-michigan",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Michigan",
+  "address": "200 Kirts Boulevard, Suite C\nTroy\nMI\n48084",
+  "city": "Troy",
+  "coord": [
+    42.556474,
+    -83.150516
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Troy"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:486947",
+    "opeid:00638516"
+  ]
+}

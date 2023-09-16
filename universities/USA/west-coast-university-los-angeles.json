@@ -1,0 +1,17 @@
+{
+  "id": "west-coast-university-los-angeles",
+  "countryIsoAlpha3": "USA",
+  "name": "West Coast University-Los Angeles",
+  "address": "12215 Victory Boulevard\nNorth Hollywood\nCA\n91606",
+  "city": "North Hollywood",
+  "coord": [
+    34.187134,
+    -118.39941
+  ],
+  "web": "westcoastuniversity.edu/",
+  "system": "west-coast-university-inc-304950",
+  "references": [
+    "usunitid:443331",
+    "opeid:03698300"
+  ]
+}

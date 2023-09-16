@@ -1,0 +1,17 @@
+{
+  "id": "mayville-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mayville State University",
+  "address": "330 Third Street NE\nMayville\nND\n58257-1299",
+  "city": "Mayville",
+  "coord": [
+    47.505415,
+    -97.322554
+  ],
+  "web": "www.mayvillestate.edu/",
+  "system": "north-dakota-university-system-138010",
+  "references": [
+    "usunitid:200226",
+    "opeid:00299300"
+  ]
+}

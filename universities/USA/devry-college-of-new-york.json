@@ -1,0 +1,20 @@
+{
+  "id": "devry-college-of-new-york",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry College of New York",
+  "address": "180 Madison Ave., Ste. 1200\nNew York\nNY\n10016",
+  "city": "New York",
+  "coord": [
+    40.747747,
+    -73.983492
+  ],
+  "alternativeNames": [
+    "DeVry College of New York-Midtown Manhattan  DeVry College of New York-Rego Park"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482413",
+    "opeid:01072795"
+  ]
+}

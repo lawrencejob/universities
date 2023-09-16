@@ -1,0 +1,19 @@
+{
+  "id": "brazosport-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Brazosport College",
+  "address": "500 College Dr\nLake Jackson\nTX\n77566",
+  "city": "Lake Jackson",
+  "coord": [
+    29.048604,
+    -95.40934
+  ],
+  "alternativeNames": [
+    "BC"
+  ],
+  "web": "www.brazosport.edu/",
+  "references": [
+    "usunitid:223506",
+    "opeid:00728700"
+  ]
+}

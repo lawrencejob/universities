@@ -1,0 +1,23 @@
+{
+  "id": "university-of-texas-rio-grande-valley",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas Rio Grande Valley",
+  "address": "1201 W University Dr\nEdinburg\nTX\n78539-2999",
+  "city": "Edinburg",
+  "coord": [
+    26.306759,
+    -98.173567
+  ],
+  "alternativeNames": [
+    "UT Rio Grande Valley",
+    "UTRGV",
+    "University of Texas Rio Grande Valley",
+    ""
+  ],
+  "web": "www.utrgv.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:227368",
+    "opeid:00359900"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "university-of-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Florida",
+  "address": "Tigert Hall\nGainesville\nFL\n32611",
+  "city": "Gainesville",
+  "coord": [
+    29.64629,
+    -82.347911
+  ],
+  "web": "www.ufl.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:134130",
+    "opeid:00153500"
+  ]
+}

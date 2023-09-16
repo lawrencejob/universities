@@ -1,0 +1,16 @@
+{
+  "id": "american-university-of-puerto-rico",
+  "countryIsoAlpha3": "USA",
+  "name": "American University of Puerto Rico",
+  "address": "Carretera Estatal #2 Km.48.1\nManati\nPR\n00674-1082",
+  "city": "Manati",
+  "coord": [
+    18.434072,
+    -66.478655
+  ],
+  "web": "aupr.edu/",
+  "references": [
+    "usunitid:241128",
+    "opeid:01194101"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "university-of-wyoming",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wyoming",
+  "address": "Corner of Ninth and Ivinson\nLaramie\nWY\n82071",
+  "city": "Laramie",
+  "coord": [
+    41.311773,
+    -105.57931
+  ],
+  "alternativeNames": [
+    "UW"
+  ],
+  "web": "www.uwyo.edu/",
+  "references": [
+    "usunitid:240727",
+    "opeid:00393200"
+  ]
+}

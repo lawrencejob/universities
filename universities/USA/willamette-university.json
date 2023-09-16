@@ -1,0 +1,16 @@
+{
+  "id": "willamette-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Willamette University",
+  "address": "900 State St\nSalem\nOR\n97301",
+  "city": "Salem",
+  "coord": [
+    44.935457,
+    -123.030537
+  ],
+  "web": "www.willamette.edu/",
+  "references": [
+    "usunitid:210401",
+    "opeid:00322700"
+  ]
+}

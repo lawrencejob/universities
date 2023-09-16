@@ -1,0 +1,17 @@
+{
+  "id": "shasta-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Shasta College",
+  "address": "11555 Old Oregon Trail\nRedding\nCA\n96003",
+  "city": "Redding",
+  "coord": [
+    40.625731,
+    -122.317982
+  ],
+  "web": "https://www.shastacollege.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:123299",
+    "opeid:00128900"
+  ]
+}

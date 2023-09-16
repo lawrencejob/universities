@@ -1,0 +1,16 @@
+{
+  "id": "pomona-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pomona College",
+  "address": "550 N College Ave\nClaremont\nCA\n91711-6319",
+  "city": "Claremont",
+  "coord": [
+    34.099027,
+    -117.714556
+  ],
+  "web": "www.pomona.edu/",
+  "references": [
+    "usunitid:121345",
+    "opeid:00117300"
+  ]
+}

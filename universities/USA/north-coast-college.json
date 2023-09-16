@@ -1,0 +1,19 @@
+{
+  "id": "north-coast-college",
+  "countryIsoAlpha3": "USA",
+  "name": "The North Coast College",
+  "address": "11724 Detroit Avenue\nLakewood\nOH\n44107",
+  "city": "Lakewood",
+  "coord": [
+    41.484253,
+    -81.769767
+  ],
+  "alternativeNames": [
+    "The NCC"
+  ],
+  "web": "www.thencc.edu/",
+  "references": [
+    "usunitid:206394",
+    "opeid:01289600"
+  ]
+}

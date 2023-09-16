@@ -1,0 +1,19 @@
+{
+  "id": "eastern-nazarene-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Nazarene College",
+  "address": "23 E Elm Ave\nQuincy\nMA\n02170-2999",
+  "city": "Quincy",
+  "coord": [
+    42.271228,
+    -71.011079
+  ],
+  "alternativeNames": [
+    "ENC"
+  ],
+  "web": "www.enc.edu/",
+  "references": [
+    "usunitid:165644",
+    "opeid:00214500"
+  ]
+}

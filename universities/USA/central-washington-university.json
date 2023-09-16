@@ -1,0 +1,19 @@
+{
+  "id": "central-washington-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Washington University",
+  "address": "400 East University Way\nEllensburg\nWA\n98926",
+  "city": "Ellensburg",
+  "coord": [
+    47.002687,
+    -120.538368
+  ],
+  "alternativeNames": [
+    "CWU"
+  ],
+  "web": "www.cwu.edu/",
+  "references": [
+    "usunitid:234827",
+    "opeid:00377100"
+  ]
+}

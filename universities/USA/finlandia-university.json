@@ -1,0 +1,16 @@
+{
+  "id": "finlandia-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Finlandia University",
+  "address": "601 Quincy St\nHancock\nMI\n49930-1832",
+  "city": "Hancock",
+  "coord": [
+    47.127868,
+    -88.588756
+  ],
+  "web": "www.finlandia.edu/",
+  "references": [
+    "usunitid:172440",
+    "opeid:00232200"
+  ]
+}

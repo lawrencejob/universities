@@ -1,0 +1,16 @@
+{
+  "id": "siena-heights-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Siena Heights University",
+  "address": "1247 E. Siena Heights Dr.\nAdrian\nMI\n49221",
+  "city": "Adrian",
+  "coord": [
+    41.905624,
+    -84.018841
+  ],
+  "web": "www.sienaheights.edu/",
+  "references": [
+    "usunitid:172264",
+    "opeid:00231600"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "lamar-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lamar University",
+  "address": "4400 MLK Blvd\nBeaumont\nTX\n77705",
+  "city": "Beaumont",
+  "coord": [
+    30.042738,
+    -94.072244
+  ],
+  "web": "www.lamar.edu/",
+  "system": "texas-state-university-system-148040",
+  "references": [
+    "usunitid:226091",
+    "opeid:00358100"
+  ]
+}

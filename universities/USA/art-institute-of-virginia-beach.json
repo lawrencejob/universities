@@ -1,0 +1,20 @@
+{
+  "id": "art-institute-of-virginia-beach",
+  "countryIsoAlpha3": "USA",
+  "name": "The Art Institute of Virginia Beach",
+  "address": "Two Columbus Center, 4500 Main St Ste 100\nVirginia Beach\nVA\n23462",
+  "city": "Virginia Beach",
+  "coord": [
+    36.842383,
+    -76.131737
+  ],
+  "alternativeNames": [
+    "AiVA"
+  ],
+  "web": "www.artinstitutes.edu/virginia-beach/",
+  "system": "education-principle-foundation-301825",
+  "references": [
+    "usunitid:458496",
+    "opeid:00927007"
+  ]
+}

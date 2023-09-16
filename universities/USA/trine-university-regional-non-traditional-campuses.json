@@ -1,0 +1,16 @@
+{
+  "id": "trine-university-regional-non-traditional-campuses",
+  "countryIsoAlpha3": "USA",
+  "name": "Trine University-Regional/Non-Traditional Campuses",
+  "address": "9910 Dupont Circle Drive East\nFort Wayne\nIN\n46825",
+  "city": "Fort Wayne",
+  "coord": [
+    41.172352,
+    -85.106453
+  ],
+  "web": "trine.edu/online/index.aspx",
+  "references": [
+    "usunitid:414878",
+    "opeid:00183901"
+  ]
+}

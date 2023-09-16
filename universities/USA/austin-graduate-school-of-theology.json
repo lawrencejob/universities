@@ -1,0 +1,16 @@
+{
+  "id": "austin-graduate-school-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Austin Graduate School of Theology",
+  "address": "7640 Guadalupe St\nAustin\nTX\n78752",
+  "city": "Austin",
+  "coord": [
+    30.343842,
+    -97.711751
+  ],
+  "web": "www.austingrad.edu/",
+  "references": [
+    "usunitid:247825",
+    "opeid:02362800"
+  ]
+}

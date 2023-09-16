@@ -1,0 +1,24 @@
+{
+  "id": "university-at-buffalo",
+  "countryIsoAlpha3": "USA",
+  "name": "University at Buffalo",
+  "address": "12 Capen Hall\nBuffalo\nNY\n14260-1660",
+  "city": "Buffalo",
+  "coord": [
+    43.000942,
+    -78.789458
+  ],
+  "alternativeNames": [
+    "University at Buffalo",
+    "UB",
+    "State University of New York at Buffalo",
+    "SUNY Buffalo",
+    "University of Buffalo"
+  ],
+  "web": "www.buffalo.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196088",
+    "opeid:00283700"
+  ]
+}

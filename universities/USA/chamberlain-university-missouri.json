@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-missouri",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Missouri",
+  "address": "11830 Westline Industrial Drive, Suite 106\nSt. Louis\nMO\n63146",
+  "city": "St. Louis",
+  "coord": [
+    38.701907,
+    -90.436283
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-St. Louis"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:466921",
+    "opeid:00638507"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "american-intercontinental-university-houston",
+  "countryIsoAlpha3": "USA",
+  "name": "American InterContinental University-Houston",
+  "address": "9999 Richmond Avenue\nHouston\nTX\n77042",
+  "city": "Houston",
+  "coord": [
+    29.728216,
+    -95.548302
+  ],
+  "alternativeNames": [
+    "AIU Houston"
+  ],
+  "web": "www.aiuniv.edu/online-campus/campus-locations/houston",
+  "system": "perdoceo-education-corporation-300840",
+  "references": [
+    "usunitid:445133",
+    "opeid:02113610"
+  ]
+}

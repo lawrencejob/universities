@@ -1,0 +1,20 @@
+{
+  "id": "louisiana-state-university-alexandria",
+  "countryIsoAlpha3": "USA",
+  "name": "Louisiana State University-Alexandria",
+  "address": "8100 Hwy 71 South\nAlexandria\nLA\n71302-9121",
+  "city": "Alexandria",
+  "coord": [
+    31.178616,
+    -92.414409
+  ],
+  "alternativeNames": [
+    "LSUA"
+  ],
+  "web": "www.lsua.edu/",
+  "system": "lsus-122020",
+  "references": [
+    "usunitid:159382",
+    "opeid:00201100"
+  ]
+}

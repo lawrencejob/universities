@@ -1,0 +1,19 @@
+{
+  "id": "arlington-baptist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Arlington Baptist University",
+  "address": "3001 W Division\nArlington\nTX\n76012-3425",
+  "city": "Arlington",
+  "coord": [
+    32.739489,
+    -97.156024
+  ],
+  "alternativeNames": [
+    "ABU"
+  ],
+  "web": "https://abu.edu/",
+  "references": [
+    "usunitid:222877",
+    "opeid:02081400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "dordt-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Dordt University",
+  "address": "700 7th St SE\nSioux Center\nIA\n51250-1606",
+  "city": "Sioux Center",
+  "coord": [
+    43.082527,
+    -96.166562
+  ],
+  "web": "www.dordt.edu/",
+  "references": [
+    "usunitid:153250",
+    "opeid:00185900"
+  ]
+}

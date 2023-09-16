@@ -1,0 +1,16 @@
+{
+  "id": "nazareth-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Nazareth College",
+  "address": "4245 East Ave\nRochester\nNY\n14618-3790",
+  "city": "Rochester",
+  "coord": [
+    43.101576,
+    -77.518579
+  ],
+  "web": "https://www2.naz.edu/",
+  "references": [
+    "usunitid:193584",
+    "opeid:00277900"
+  ]
+}

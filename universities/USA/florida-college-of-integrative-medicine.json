@@ -1,0 +1,19 @@
+{
+  "id": "florida-college-of-integrative-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida College of Integrative Medicine",
+  "address": "7100 Lake Ellenor Dr\nOrlando\nFL\n32809-5721",
+  "city": "Orlando",
+  "coord": [
+    28.46359,
+    -81.401757
+  ],
+  "alternativeNames": [
+    "FCIM"
+  ],
+  "web": "https://www.fcim.edu/",
+  "references": [
+    "usunitid:434441",
+    "opeid:03238300"
+  ]
+}

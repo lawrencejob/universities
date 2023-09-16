@@ -1,0 +1,16 @@
+{
+  "id": "alverno-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Alverno College",
+  "address": "3400 S 43rd  St\nMilwaukee\nWI\n53234-3922",
+  "city": "Milwaukee",
+  "coord": [
+    42.982842,
+    -87.965174
+  ],
+  "web": "https://www.alverno.edu/",
+  "references": [
+    "usunitid:238193",
+    "opeid:00383200"
+  ]
+}

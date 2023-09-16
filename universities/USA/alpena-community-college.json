@@ -1,0 +1,16 @@
+{
+  "id": "alpena-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Alpena Community College",
+  "address": "665 Johnson St\nAlpena\nMI\n49707",
+  "city": "Alpena",
+  "coord": [
+    45.081647,
+    -83.445069
+  ],
+  "web": "www.alpenacc.edu/",
+  "references": [
+    "usunitid:168607",
+    "opeid:00223700"
+  ]
+}

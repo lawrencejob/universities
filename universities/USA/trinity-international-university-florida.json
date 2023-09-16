@@ -1,0 +1,16 @@
+{
+  "id": "trinity-international-university-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity International University-Florida",
+  "address": "9010 SW 137th Ave, Suite #101\nMiami\nFL\n33186",
+  "city": "Miami",
+  "coord": [
+    25.68307,
+    -80.417646
+  ],
+  "web": "tiu.edu/florida",
+  "references": [
+    "usunitid:135610",
+    "opeid:00177201"
+  ]
+}

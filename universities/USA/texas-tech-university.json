@@ -1,0 +1,17 @@
+{
+  "id": "texas-tech-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas Tech University",
+  "address": "Broadway and University Avenue\nLubbock\nTX\n79409-5005",
+  "city": "Lubbock",
+  "coord": [
+    33.583448,
+    -101.874783
+  ],
+  "web": "www.ttu.edu/",
+  "system": "texas-tech-university-system-148050",
+  "references": [
+    "usunitid:229115",
+    "opeid:00364400"
+  ]
+}

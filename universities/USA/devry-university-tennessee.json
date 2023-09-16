@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-tennessee",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Tennessee",
+  "address": "301 South Perimeter Part Dr., Ste. 100\nNashville\nTN\n37211",
+  "city": "Nashville",
+  "coord": [
+    36.083795,
+    -86.697403
+  ],
+  "alternativeNames": [
+    "DeVry University-Nashville"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482617",
+    "opeid:01072784"
+  ]
+}

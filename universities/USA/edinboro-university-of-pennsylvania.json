@@ -1,0 +1,20 @@
+{
+  "id": "edinboro-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "Edinboro University of Pennsylvania",
+  "address": "219 Meadville Street\nEdinboro\nPA\n16444-0001",
+  "city": "Edinboro",
+  "coord": [
+    41.870717,
+    -80.121318
+  ],
+  "alternativeNames": [
+    "Edinboro"
+  ],
+  "web": "www.edinboro.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:212160",
+    "opeid:00332100"
+  ]
+}

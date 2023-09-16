@@ -1,0 +1,19 @@
+{
+  "id": "houston-baptist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Houston Baptist University",
+  "address": "7502 Fondren Rd\nHouston\nTX\n77074-3298",
+  "city": "Houston",
+  "coord": [
+    29.693819,
+    -95.515954
+  ],
+  "alternativeNames": [
+    "HBU"
+  ],
+  "web": "https://www.hbu.edu/",
+  "references": [
+    "usunitid:225399",
+    "opeid:00357600"
+  ]
+}

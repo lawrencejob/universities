@@ -1,0 +1,22 @@
+{
+  "id": "grand-valley-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Grand Valley State University",
+  "address": "1 Campus Dr\nAllendale\nMI\n49401-9403",
+  "city": "Allendale",
+  "coord": [
+    42.963001,
+    -85.889826
+  ],
+  "alternativeNames": [
+    "Grand Valley",
+    "GVSU",
+    "Grand Valley State",
+    ""
+  ],
+  "web": "www.gvsu.edu/",
+  "references": [
+    "usunitid:170082",
+    "opeid:00226800"
+  ]
+}

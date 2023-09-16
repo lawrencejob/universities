@@ -1,0 +1,29 @@
+{
+  "id": "westminster-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Westminster College",
+  "address": "1840 South 1300 East\nSalt Lake City\nUT\n84105",
+  "city": "Salt Lake City",
+  "coord": [
+    40.730779,
+    -111.855757
+  ],
+  "alternativeNames": [
+    "Westminster",
+    "Westminster College Salt Lake",
+    "Westminster College Salt Lake City",
+    "Westminster College Salt Lake City Utah",
+    "Westminster College of Salt Lake",
+    "Westminster College of Salt Lake City",
+    "Westminster College of Salt Lake City Utah",
+    "Westminster Griffins",
+    "Griffins",
+    "Salt Lake Griffins",
+    "Utah Griffins"
+  ],
+  "web": "www.westminstercollege.edu/",
+  "references": [
+    "usunitid:230807",
+    "opeid:00368100"
+  ]
+}

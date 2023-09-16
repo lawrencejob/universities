@@ -1,0 +1,19 @@
+{
+  "id": "faith-international-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Faith International University",
+  "address": "3504 N Pearl St\nTacoma\nWA\n98407-0186",
+  "city": "Tacoma",
+  "coord": [
+    47.280168,
+    -122.51687
+  ],
+  "alternativeNames": [
+    "Faith Seminary"
+  ],
+  "web": "https://www.faithiu.edu/",
+  "references": [
+    "usunitid:443049",
+    "opeid:03689400"
+  ]
+}

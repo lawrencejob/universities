@@ -1,0 +1,17 @@
+{
+  "id": "tcsoppawd",
+  "countryIsoAlpha3": "USA",
+  "name": "The Chicago School of Professional Psychology at Washington DC",
+  "address": "901 15th St., NW\nWashington\nDC\n20005",
+  "city": "Washington",
+  "coord": [
+    38.90163,
+    -77.033071
+  ],
+  "web": "https://www.thechicagoschool.edu/washington-dc/",
+  "system": "tcsopp-201460",
+  "references": [
+    "usunitid:459745",
+    "opeid:02155306"
+  ]
+}

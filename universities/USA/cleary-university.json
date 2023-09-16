@@ -1,0 +1,19 @@
+{
+  "id": "cleary-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Cleary University",
+  "address": "3750 Cleary Drive\nHowell\nMI\n48843",
+  "city": "Howell",
+  "coord": [
+    42.586638,
+    -83.879987
+  ],
+  "alternativeNames": [
+    "Cleary College"
+  ],
+  "web": "www.cleary.edu/",
+  "references": [
+    "usunitid:169327",
+    "opeid:00224600"
+  ]
+}

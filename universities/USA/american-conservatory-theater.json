@@ -1,0 +1,16 @@
+{
+  "id": "american-conservatory-theater",
+  "countryIsoAlpha3": "USA",
+  "name": "American Conservatory Theater",
+  "address": "415 Geary Street\nSan Francisco\nCA\n94102",
+  "city": "San Francisco",
+  "coord": [
+    37.786923,
+    -122.410265
+  ],
+  "web": "www.act-sf.org/",
+  "references": [
+    "usunitid:109086",
+    "opeid:02099200"
+  ]
+}

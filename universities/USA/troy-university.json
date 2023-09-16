@@ -1,0 +1,19 @@
+{
+  "id": "troy-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Troy University",
+  "address": "University Avenue\nTroy\nAL\n36082-0001",
+  "city": "Troy",
+  "coord": [
+    31.800672,
+    -85.957094
+  ],
+  "alternativeNames": [
+    "TROY"
+  ],
+  "web": "www.troy.edu/",
+  "references": [
+    "usunitid:102368",
+    "opeid:00104700"
+  ]
+}

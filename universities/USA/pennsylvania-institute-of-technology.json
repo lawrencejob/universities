@@ -1,0 +1,16 @@
+{
+  "id": "pennsylvania-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Pennsylvania Institute of Technology",
+  "address": "800 Manchester Ave\nMedia\nPA\n19063-4098",
+  "city": "Media",
+  "coord": [
+    39.908335,
+    -75.38893
+  ],
+  "web": "www.pit.edu/",
+  "references": [
+    "usunitid:214582",
+    "opeid:01099800"
+  ]
+}

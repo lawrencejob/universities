@@ -1,0 +1,20 @@
+{
+  "id": "university-of-california-santa-barbara",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-Santa Barbara",
+  "address": "5221 Cheadle Hall\nSanta Barbara\nCA\n93106",
+  "city": "Santa Barbara",
+  "coord": [
+    34.416297,
+    -119.846426
+  ],
+  "alternativeNames": [
+    "UCSB  UC Santa Barbara"
+  ],
+  "web": "www.ucsb.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110705",
+    "opeid:00132000"
+  ]
+}

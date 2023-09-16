@@ -1,0 +1,17 @@
+{
+  "id": "suny-maritime-college",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY Maritime College",
+  "address": "6 Pennyfield Avenue\nThroggs Neck\nNY\n10465-4198",
+  "city": "Throggs Neck",
+  "coord": [
+    40.807217,
+    -73.795309
+  ],
+  "web": "www.sunymaritime.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196291",
+    "opeid:00285300"
+  ]
+}

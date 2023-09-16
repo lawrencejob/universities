@@ -1,0 +1,17 @@
+{
+  "id": "provo-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Provo College",
+  "address": "1450 W 820 N\nProvo\nUT\n84601",
+  "city": "Provo",
+  "coord": [
+    40.245294,
+    -111.68431
+  ],
+  "web": "www.provocollege.edu/",
+  "system": "cfpsi-300940",
+  "references": [
+    "usunitid:380438",
+    "opeid:02360800"
+  ]
+}

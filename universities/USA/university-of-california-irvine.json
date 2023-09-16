@@ -1,0 +1,20 @@
+{
+  "id": "university-of-california-irvine",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-Irvine",
+  "address": "501 Aldrich Hall\nIrvine\nCA\n92697",
+  "city": "Irvine",
+  "coord": [
+    33.648434,
+    -117.841248
+  ],
+  "alternativeNames": [
+    "UCI  UC Irvine"
+  ],
+  "web": "www.uci.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110653",
+    "opeid:00131400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "marquette-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Marquette University",
+  "address": "1250 W Wisconsin Avenue\nMilwaukee\nWI\n53233",
+  "city": "Milwaukee",
+  "coord": [
+    43.03903,
+    -87.927961
+  ],
+  "web": "www.marquette.edu/",
+  "references": [
+    "usunitid:239105",
+    "opeid:00386300"
+  ]
+}

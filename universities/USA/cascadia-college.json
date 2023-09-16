@@ -1,0 +1,17 @@
+{
+  "id": "cascadia-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Cascadia College",
+  "address": "18345 Campus Way NE\nBothell\nWA\n98011-8205",
+  "city": "Bothell",
+  "coord": [
+    47.760915,
+    -122.191572
+  ],
+  "web": "www.cascadia.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:439190",
+    "opeid:03483500"
+  ]
+}

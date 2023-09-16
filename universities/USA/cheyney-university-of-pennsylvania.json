@@ -1,0 +1,17 @@
+{
+  "id": "cheyney-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "Cheyney University of Pennsylvania",
+  "address": "1837 University Circle\nCheyney\nPA\n19319-0200",
+  "city": "Cheyney",
+  "coord": [
+    39.932274,
+    -75.529262
+  ],
+  "web": "www.cheyney.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:211608",
+    "opeid:00331700"
+  ]
+}

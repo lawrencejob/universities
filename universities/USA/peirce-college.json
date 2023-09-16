@@ -1,0 +1,16 @@
+{
+  "id": "peirce-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Peirce College",
+  "address": "1420 Pine Street\nPhiladelphia\nPA\n19102-4699",
+  "city": "Philadelphia",
+  "coord": [
+    39.945483,
+    -75.166332
+  ],
+  "web": "https://www.peirce.edu/",
+  "references": [
+    "usunitid:214883",
+    "opeid:00330900"
+  ]
+}

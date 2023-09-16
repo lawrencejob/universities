@@ -1,0 +1,17 @@
+{
+  "id": "university-of-massachusetts-lowell",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Massachusetts-Lowell",
+  "address": "1 University Ave\nLowell\nMA\n01854-5104",
+  "city": "Lowell",
+  "coord": [
+    42.652864,
+    -71.326809
+  ],
+  "web": "www.uml.edu/",
+  "system": "university-of-massachusetts-125030",
+  "references": [
+    "usunitid:166513",
+    "opeid:00216100"
+  ]
+}

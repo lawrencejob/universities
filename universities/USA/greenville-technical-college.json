@@ -1,0 +1,20 @@
+{
+  "id": "greenville-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Greenville Technical College",
+  "address": "506 S Pleasantburg Dr\nGreenville\nSC\n29606",
+  "city": "Greenville",
+  "coord": [
+    34.826212,
+    -82.371178
+  ],
+  "alternativeNames": [
+    "GTC"
+  ],
+  "web": "www.gvltec.edu/",
+  "system": "sctcs-145020",
+  "references": [
+    "usunitid:218113",
+    "opeid:00399100"
+  ]
+}

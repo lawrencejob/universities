@@ -1,0 +1,19 @@
+{
+  "id": "texas-lutheran-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas Lutheran University",
+  "address": "1000 W. Court St\nSeguin\nTX\n78155-5999",
+  "city": "Seguin",
+  "coord": [
+    29.573261,
+    -97.982669
+  ],
+  "alternativeNames": [
+    "TLU"
+  ],
+  "web": "www.tlu.edu/",
+  "references": [
+    "usunitid:228981",
+    "opeid:00364100"
+  ]
+}

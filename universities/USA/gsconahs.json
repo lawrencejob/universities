@@ -1,0 +1,19 @@
+{
+  "id": "gsconahs",
+  "countryIsoAlpha3": "USA",
+  "name": "Good Samaritan College of Nursing and Health Science",
+  "address": "375 Dixmyth Ave\nCincinnati\nOH\n45220-2489",
+  "city": "Cincinnati",
+  "coord": [
+    39.140348,
+    -84.521196
+  ],
+  "alternativeNames": [
+    "Good Samaritan College"
+  ],
+  "web": "www.gscollege.edu/",
+  "references": [
+    "usunitid:202912",
+    "opeid:00649400"
+  ]
+}

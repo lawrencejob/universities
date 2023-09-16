@@ -1,0 +1,17 @@
+{
+  "id": "albany-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Albany State University",
+  "address": "504 College Drive\nAlbany\nGA\n31705",
+  "city": "Albany",
+  "coord": [
+    31.56928,
+    -84.141825
+  ],
+  "web": "https://www.asurams.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:138716",
+    "opeid:00154400"
+  ]
+}

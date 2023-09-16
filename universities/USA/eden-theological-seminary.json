@@ -1,0 +1,16 @@
+{
+  "id": "eden-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Eden Theological Seminary",
+  "address": "475 E Lockwood Ave\nWebster Groves\nMO\n63119-3192",
+  "city": "Webster Groves",
+  "coord": [
+    38.592307,
+    -90.345605
+  ],
+  "web": "www.eden.edu/",
+  "references": [
+    "usunitid:177278",
+    "opeid:00246200"
+  ]
+}

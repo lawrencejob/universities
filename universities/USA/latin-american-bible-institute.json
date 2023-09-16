@@ -1,0 +1,19 @@
+{
+  "id": "latin-american-bible-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Latin American Bible Institute",
+  "address": "14209 East Lomitas Avenue\nLa Puente\nCA\n91746-3099",
+  "city": "La Puente",
+  "coord": [
+    34.030992,
+    -117.989601
+  ],
+  "alternativeNames": [
+    "LABI College"
+  ],
+  "web": "labi.edu/",
+  "references": [
+    "usunitid:117283",
+    "opeid:04284300"
+  ]
+}

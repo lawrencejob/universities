@@ -1,0 +1,19 @@
+{
+  "id": "otis-college-of-art-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Otis College of Art and Design",
+  "address": "9045 Lincoln Blvd\nLos Angeles\nCA\n90045-3505",
+  "city": "Los Angeles",
+  "coord": [
+    33.956607,
+    -118.416615
+  ],
+  "alternativeNames": [
+    "Otis Art Institute, Otis Parsons, Otis/Parsons"
+  ],
+  "web": "www.otis.edu/",
+  "references": [
+    "usunitid:120403",
+    "opeid:00125100"
+  ]
+}

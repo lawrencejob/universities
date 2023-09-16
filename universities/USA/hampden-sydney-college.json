@@ -1,0 +1,19 @@
+{
+  "id": "hampden-sydney-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hampden-Sydney College",
+  "address": "College Road\nHampden-Sydney\nVA\n23943-0128",
+  "city": "Hampden-Sydney",
+  "coord": [
+    37.240615,
+    -78.464216
+  ],
+  "alternativeNames": [
+    "HSC, Hampden-Sydney, H-SC"
+  ],
+  "web": "www.hsc.edu/",
+  "references": [
+    "usunitid:232256",
+    "opeid:00371300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "massachusetts-maritime-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "Massachusetts Maritime Academy",
+  "address": "101 Academy Dr\nBuzzards Bay\nMA\n02532-1803",
+  "city": "Buzzards Bay",
+  "coord": [
+    41.739072,
+    -70.624084
+  ],
+  "web": "https://www.maritime.edu/",
+  "references": [
+    "usunitid:166692",
+    "opeid:00218100"
+  ]
+}

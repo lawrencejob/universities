@@ -1,0 +1,16 @@
+{
+  "id": "laboure-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Laboure College",
+  "address": "303 Adams Street\nMilton\nMA\n02186",
+  "city": "Milton",
+  "coord": [
+    42.260866,
+    -71.058279
+  ],
+  "web": "www.laboure.edu/",
+  "references": [
+    "usunitid:165264",
+    "opeid:00632400"
+  ]
+}

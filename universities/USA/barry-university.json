@@ -1,0 +1,16 @@
+{
+  "id": "barry-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Barry University",
+  "address": "11300 NE 2nd Ave\nMiami\nFL\n33161-6695",
+  "city": "Miami",
+  "coord": [
+    25.878908,
+    -80.198925
+  ],
+  "web": "www.barry.edu/",
+  "references": [
+    "usunitid:132471",
+    "opeid:00146600"
+  ]
+}

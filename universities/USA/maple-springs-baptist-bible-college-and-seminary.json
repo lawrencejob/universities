@@ -1,0 +1,16 @@
+{
+  "id": "maple-springs-baptist-bible-college-and-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Maple Springs Baptist Bible College and Seminary",
+  "address": "4130 Belt Rd\nCapitol Heights\nMD\n20743",
+  "city": "Capitol Heights",
+  "coord": [
+    38.86348,
+    -76.942465
+  ],
+  "web": "www.msbbcs.edu/",
+  "references": [
+    "usunitid:446394",
+    "opeid:03822400"
+  ]
+}

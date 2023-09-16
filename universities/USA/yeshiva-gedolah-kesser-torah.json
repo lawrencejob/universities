@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-gedolah-kesser-torah",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedolah Kesser Torah",
+  "address": "50 Cedar Lane\nMonsey\nNY\n10952-2127",
+  "city": "Monsey",
+  "coord": [
+    41.124819,
+    -74.068553
+  ],
+  "web": "https://yeshivagedolahkessertorah.com/",
+  "references": [
+    "usunitid:481410",
+    "opeid:04215900"
+  ]
+}

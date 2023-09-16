@@ -1,0 +1,23 @@
+{
+  "id": "clover-park-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Clover Park Technical College",
+  "address": "4500 Steilacoom Blvd SW\nLakewood\nWA\n98499-4004",
+  "city": "Lakewood",
+  "coord": [
+    47.176084,
+    -122.497873
+  ],
+  "alternativeNames": [
+    "CPTC",
+    "Clover Pk",
+    "Clover Park",
+    "Clover Park Tech"
+  ],
+  "web": "www.cptc.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:234951",
+    "opeid:00575200"
+  ]
+}

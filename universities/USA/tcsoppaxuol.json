@@ -1,0 +1,17 @@
+{
+  "id": "tcsoppaxuol",
+  "countryIsoAlpha3": "USA",
+  "name": "The Chicago School of Professional Psychology at Xavier University of Louisiana",
+  "address": "1 Drexel Drive\nNew Orleans\nLA\n70125-1056",
+  "city": "New Orleans",
+  "coord": [
+    29.96527,
+    -90.107924
+  ],
+  "web": "https://www.thechicagoschool.edu/new-orleans/",
+  "system": "tcsopp-201460",
+  "references": [
+    "usunitid:487153",
+    "opeid:02155308"
+  ]
+}

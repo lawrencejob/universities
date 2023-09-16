@@ -1,0 +1,16 @@
+{
+  "id": "university-of-massachusetts-global",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Massachusetts Global",
+  "address": "16355 Laguna Canyon Road\nIrvine\nCA\n92618",
+  "city": "Irvine",
+  "coord": [
+    33.656401,
+    -117.769012
+  ],
+  "web": "www.umassglobal.edu/",
+  "references": [
+    "usunitid:262086",
+    "opeid:04161800"
+  ]
+}

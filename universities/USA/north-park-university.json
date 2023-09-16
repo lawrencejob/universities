@@ -1,0 +1,16 @@
+{
+  "id": "north-park-university",
+  "countryIsoAlpha3": "USA",
+  "name": "North Park University",
+  "address": "3225 W Foster Ave\nChicago\nIL\n60625-4895",
+  "city": "Chicago",
+  "coord": [
+    41.975268,
+    -87.709948
+  ],
+  "web": "www.northpark.edu/",
+  "references": [
+    "usunitid:147679",
+    "opeid:00173500"
+  ]
+}

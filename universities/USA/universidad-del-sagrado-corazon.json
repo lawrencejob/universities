@@ -1,0 +1,19 @@
+{
+  "id": "universidad-del-sagrado-corazon",
+  "countryIsoAlpha3": "USA",
+  "name": "Universidad del Sagrado Corazon",
+  "address": "Calle Rosales Esq San Antonio Pda 26 1/2\nSanturce\nPR\n00907",
+  "city": "Santurce",
+  "coord": [
+    18.441166,
+    -66.059617
+  ],
+  "alternativeNames": [
+    "Sagrado"
+  ],
+  "web": "www.sagrado.edu/",
+  "references": [
+    "usunitid:243443",
+    "opeid:00393700"
+  ]
+}

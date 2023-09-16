@@ -1,0 +1,17 @@
+{
+  "id": "bloomsburg-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "Bloomsburg University of Pennsylvania",
+  "address": "400 E Second St\nBloomsburg\nPA\n17815",
+  "city": "Bloomsburg",
+  "coord": [
+    41.00782,
+    -76.447844
+  ],
+  "web": "www.bloomu.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:211158",
+    "opeid:00331500"
+  ]
+}

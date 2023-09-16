@@ -1,0 +1,19 @@
+{
+  "id": "universidad-central-de-bayamon",
+  "countryIsoAlpha3": "USA",
+  "name": "Universidad Central de Bayamon",
+  "address": "Avenida Zaya Verde La Milagrosa Barrio Hato Tejas\nBayam�n\nPR\n00960-1725",
+  "city": "Bayam�n",
+  "coord": [
+    18.398864,
+    -66.180773
+  ],
+  "alternativeNames": [
+    "UCB"
+  ],
+  "web": "www.ucb.edu.pr/",
+  "references": [
+    "usunitid:241225",
+    "opeid:00502200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "amherst-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Amherst College",
+  "address": "Boltwood Avenue\nAmherst\nMA\n01002-5000",
+  "city": "Amherst",
+  "coord": [
+    42.372459,
+    -72.518493
+  ],
+  "web": "www.amherst.edu/",
+  "references": [
+    "usunitid:164465",
+    "opeid:00211500"
+  ]
+}

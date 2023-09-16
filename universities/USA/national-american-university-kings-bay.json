@@ -1,0 +1,17 @@
+{
+  "id": "national-american-university-kings-bay",
+  "countryIsoAlpha3": "USA",
+  "name": "National American University-Kings Bay",
+  "address": "918 USS James Madison Road Bldg 1030\nKings Bay\nGA\n31547-2532",
+  "city": "Kings Bay",
+  "coord": [
+    30.809739,
+    -81.567371
+  ],
+  "web": "www.national.edu/locations/campuses/kings-bay/",
+  "system": "dlorah-inc-301350",
+  "references": [
+    "usunitid:494269",
+    "opeid:00405747"
+  ]
+}

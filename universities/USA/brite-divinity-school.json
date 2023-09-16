@@ -1,0 +1,16 @@
+{
+  "id": "brite-divinity-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Brite Divinity School",
+  "address": "2800 S. University Dr.\nFort Worth\nTX\n76129",
+  "city": "Fort Worth",
+  "coord": [
+    32.710145,
+    -97.359137
+  ],
+  "web": "www.brite.edu/",
+  "references": [
+    "usunitid:450304",
+    "opeid:00363600"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "antioch-university-seattle",
+  "countryIsoAlpha3": "USA",
+  "name": "Antioch University-Seattle",
+  "address": "2326 6th Ave\nSeattle\nWA\n98121-1814",
+  "city": "Seattle",
+  "coord": [
+    47.615916,
+    -122.346318
+  ],
+  "web": "www.antiochseattle.edu/",
+  "system": "antioch-university-200080",
+  "references": [
+    "usunitid:245883",
+    "opeid:00301005"
+  ]
+}

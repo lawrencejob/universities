@@ -1,0 +1,16 @@
+{
+  "id": "la-sierra-university",
+  "countryIsoAlpha3": "USA",
+  "name": "La Sierra University",
+  "address": "4500 Riverwalk Parkway\nRiverside\nCA\n92505-8247",
+  "city": "Riverside",
+  "coord": [
+    33.910704,
+    -117.500054
+  ],
+  "web": "https://lasierra.edu/",
+  "references": [
+    "usunitid:117627",
+    "opeid:00121500"
+  ]
+}

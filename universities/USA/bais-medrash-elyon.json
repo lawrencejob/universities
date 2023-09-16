@@ -1,0 +1,16 @@
+{
+  "id": "bais-medrash-elyon",
+  "countryIsoAlpha3": "USA",
+  "name": "Bais Medrash Elyon",
+  "address": "73 Main Street\nMonsey\nNY\n10952",
+  "city": "Monsey",
+  "coord": [
+    41.114079,
+    -74.069798
+  ],
+  "web": "baismedroshelyon.com/",
+  "references": [
+    "usunitid:245777",
+    "opeid:02622900"
+  ]
+}

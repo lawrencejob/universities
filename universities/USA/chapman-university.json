@@ -1,0 +1,16 @@
+{
+  "id": "chapman-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Chapman University",
+  "address": "One University Dr.\nOrange\nCA\n92866",
+  "city": "Orange",
+  "coord": [
+    33.79302,
+    -117.852518
+  ],
+  "web": "https://www.chapman.edu/",
+  "references": [
+    "usunitid:111948",
+    "opeid:00116400"
+  ]
+}

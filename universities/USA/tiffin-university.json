@@ -1,0 +1,16 @@
+{
+  "id": "tiffin-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Tiffin University",
+  "address": "155 Miami Street\nTiffin\nOH\n44883",
+  "city": "Tiffin",
+  "coord": [
+    41.118316,
+    -83.184197
+  ],
+  "web": "www.tiffin.edu/",
+  "references": [
+    "usunitid:206048",
+    "opeid:00312100"
+  ]
+}

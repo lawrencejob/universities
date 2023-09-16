@@ -1,0 +1,17 @@
+{
+  "id": "fort-valley-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Fort Valley State University",
+  "address": "1005 State University Dr\nFort Valley\nGA\n31030-4313",
+  "city": "Fort Valley",
+  "coord": [
+    32.537595,
+    -83.89537
+  ],
+  "web": "www.fvsu.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139719",
+    "opeid:00156600"
+  ]
+}

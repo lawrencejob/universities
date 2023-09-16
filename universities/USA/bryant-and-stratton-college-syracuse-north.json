@@ -1,0 +1,17 @@
+{
+  "id": "bryant-and-stratton-college-syracuse-north",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryant & Stratton College-Syracuse North",
+  "address": "7805 Oswego Rd\nLiverpool\nNY\n13090",
+  "city": "Liverpool",
+  "coord": [
+    43.149337,
+    -76.230807
+  ],
+  "web": "https://www.bryantstratton.edu/",
+  "system": "bryant-and-stratton-college-300650",
+  "references": [
+    "usunitid:189565",
+    "opeid:00267806"
+  ]
+}

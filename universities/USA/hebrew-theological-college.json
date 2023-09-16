@@ -1,0 +1,20 @@
+{
+  "id": "hebrew-theological-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hebrew Theological College",
+  "address": "7135 N Carpenter Rd\nSkokie\nIL\n60077",
+  "city": "Skokie",
+  "coord": [
+    42.010103,
+    -87.760874
+  ],
+  "alternativeNames": [
+    "HTC, TI, Teacher's Institute, Skokie Yeshiva, Blitstein Institute, Machon Torani L'Banot, Beis HaMidrash L'Torah"
+  ],
+  "web": "www.htc.edu/",
+  "system": "tcaus-201500",
+  "references": [
+    "usunitid:145497",
+    "opeid:00168500"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sullivan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Sullivan University",
+  "address": "3101 Bardstown Rd\nLouisville\nKY\n40205-3013",
+  "city": "Louisville",
+  "coord": [
+    38.212824,
+    -85.670489
+  ],
+  "web": "www.sullivan.edu/",
+  "system": "sullivan-university-system-304420",
+  "references": [
+    "usunitid:157793",
+    "opeid:00461900"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ffiodmla",
+  "countryIsoAlpha3": "USA",
+  "name": "FIDM-Fashion Institute of Design & Merchandising-Los Angeles",
+  "address": "919 S Grand Ave\nLos Angeles\nCA\n90015-1421",
+  "city": "Los Angeles",
+  "coord": [
+    34.044209,
+    -118.25993
+  ],
+  "alternativeNames": [
+    "FIDM LA"
+  ],
+  "web": "www.fidm.edu/",
+  "system": "tfiodam-304520",
+  "references": [
+    "usunitid:114354",
+    "opeid:01111200"
+  ]
+}

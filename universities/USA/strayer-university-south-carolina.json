@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-south-carolina",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-South Carolina",
+  "address": "777 Lowndes Hill Road\nGreenville\nSC\n29607",
+  "city": "Greenville",
+  "coord": [
+    34.85654,
+    -82.357811
+  ],
+  "web": "www.strayer.edu/campus-locations/south-carolina/greenville",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:458964",
+    "opeid:00145937"
+  ]
+}

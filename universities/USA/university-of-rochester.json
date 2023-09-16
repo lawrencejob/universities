@@ -1,0 +1,16 @@
+{
+  "id": "university-of-rochester",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Rochester",
+  "address": "Wilson Blvd. - Wallis Hall\nRochester\nNY\n14627-0011",
+  "city": "Rochester",
+  "coord": [
+    43.126397,
+    -77.631202
+  ],
+  "web": "https://www.rochester.edu/",
+  "references": [
+    "usunitid:195030",
+    "opeid:00289400"
+  ]
+}

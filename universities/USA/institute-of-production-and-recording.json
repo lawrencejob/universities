@@ -1,0 +1,16 @@
+{
+  "id": "institute-of-production-and-recording",
+  "countryIsoAlpha3": "USA",
+  "name": "Institute of Production and Recording",
+  "address": "300 North 1st Ave, Suite 100\nMinneapolis\nMN\n55401",
+  "city": "Minneapolis",
+  "coord": [
+    44.982063,
+    -93.272011
+  ],
+  "web": "https://www.ipr.edu/",
+  "references": [
+    "usunitid:454616",
+    "opeid:04130200"
+  ]
+}

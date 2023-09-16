@@ -1,0 +1,16 @@
+{
+  "id": "austin-peay-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Austin Peay State University",
+  "address": "601 College St\nClarksville\nTN\n37044",
+  "city": "Clarksville",
+  "coord": [
+    36.533319,
+    -87.354081
+  ],
+  "web": "www.apsu.edu/",
+  "references": [
+    "usunitid:219602",
+    "opeid:00347800"
+  ]
+}

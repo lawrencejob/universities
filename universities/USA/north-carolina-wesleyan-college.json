@@ -1,0 +1,16 @@
+{
+  "id": "north-carolina-wesleyan-college",
+  "countryIsoAlpha3": "USA",
+  "name": "North Carolina Wesleyan College",
+  "address": "3400 N Wesleyan Blvd\nRocky Mount\nNC\n27804",
+  "city": "Rocky Mount",
+  "coord": [
+    36.019665,
+    -77.773982
+  ],
+  "web": "www.ncwc.edu/",
+  "references": [
+    "usunitid:199209",
+    "opeid:00295100"
+  ]
+}

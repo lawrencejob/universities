@@ -1,0 +1,16 @@
+{
+  "id": "saint-vincent-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Vincent College",
+  "address": "300 Fraser Purchase Rd\nLatrobe\nPA\n15650-2690",
+  "city": "Latrobe",
+  "coord": [
+    40.29265,
+    -79.403762
+  ],
+  "web": "https://www.stvincent.edu/",
+  "references": [
+    "usunitid:215798",
+    "opeid:00336800"
+  ]
+}

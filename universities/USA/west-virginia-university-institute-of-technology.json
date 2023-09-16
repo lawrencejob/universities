@@ -1,0 +1,20 @@
+{
+  "id": "west-virginia-university-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "West Virginia University Institute of Technology",
+  "address": "512 South Kanawha Street\nBeckley\nWV\n25801",
+  "city": "Beckley",
+  "coord": [
+    37.775924,
+    -81.184072
+  ],
+  "alternativeNames": [
+    "West Virginia University Tech"
+  ],
+  "web": "www.wvutech.edu/",
+  "system": "wvhepc-154080",
+  "references": [
+    "usunitid:237950",
+    "opeid:00382701"
+  ]
+}

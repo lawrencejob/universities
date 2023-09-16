@@ -1,0 +1,16 @@
+{
+  "id": "carroll-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Carroll University",
+  "address": "100 N East Ave\nWaukesha\nWI\n53186",
+  "city": "Waukesha",
+  "coord": [
+    43.004527,
+    -88.228114
+  ],
+  "web": "www.carrollu.edu/",
+  "references": [
+    "usunitid:238458",
+    "opeid:00383800"
+  ]
+}

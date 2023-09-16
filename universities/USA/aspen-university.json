@@ -1,0 +1,17 @@
+{
+  "id": "aspen-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Aspen University",
+  "address": "4615 E. Elwood St., Suite 100\nPhoenix\nAZ\n85040",
+  "city": "Phoenix",
+  "coord": [
+    39.68614,
+    -104.939111
+  ],
+  "web": "www.aspen.edu/",
+  "system": "aspen-group-300361",
+  "references": [
+    "usunitid:454829",
+    "opeid:04080300"
+  ]
+}

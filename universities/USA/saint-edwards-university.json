@@ -1,0 +1,19 @@
+{
+  "id": "saint-edwards-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Edward's University",
+  "address": "3001 S Congress Ave\nAustin\nTX\n78704-6489",
+  "city": "Austin",
+  "coord": [
+    30.229618,
+    -97.754998
+  ],
+  "alternativeNames": [
+    "St. Edward's University, St. Edward's"
+  ],
+  "web": "https://www.stedwards.edu/",
+  "references": [
+    "usunitid:227845",
+    "opeid:00362100"
+  ]
+}

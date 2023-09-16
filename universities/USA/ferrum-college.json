@@ -1,0 +1,16 @@
+{
+  "id": "ferrum-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ferrum College",
+  "address": "215 Ferrum Mountain Road\nFerrum\nVA\n24088-9000",
+  "city": "Ferrum",
+  "coord": [
+    36.926912,
+    -80.021639
+  ],
+  "web": "www.ferrum.edu/",
+  "references": [
+    "usunitid:232089",
+    "opeid:00371100"
+  ]
+}

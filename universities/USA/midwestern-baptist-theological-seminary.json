@@ -1,0 +1,26 @@
+{
+  "id": "midwestern-baptist-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Midwestern Baptist Theological Seminary",
+  "address": "5001 N. Oak Trafficway\nKansas City\nMO\n64118-4697",
+  "city": "Kansas City",
+  "coord": [
+    39.185691,
+    -94.573185
+  ],
+  "alternativeNames": [
+    "MBTS",
+    "MBC",
+    "MBC,SBC",
+    "Midwestern Baptist Seminary",
+    "Midwestern",
+    "Midwestern Baptist College, SBC",
+    "Midwestern Baptist College",
+    "MBCSBC, Spurgeon College"
+  ],
+  "web": "https://www.mbts.edu/",
+  "references": [
+    "usunitid:178208",
+    "opeid:00248500"
+  ]
+}

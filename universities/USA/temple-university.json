@@ -1,0 +1,19 @@
+{
+  "id": "temple-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Temple University",
+  "address": "1801 North Broad Street\nPhiladelphia\nPA\n19122-6096",
+  "city": "Philadelphia",
+  "coord": [
+    39.980546,
+    -75.156859
+  ],
+  "alternativeNames": [
+    "Temple"
+  ],
+  "web": "www.temple.edu/",
+  "references": [
+    "usunitid:216339",
+    "opeid:00337100"
+  ]
+}

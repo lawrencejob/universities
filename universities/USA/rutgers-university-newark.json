@@ -1,0 +1,26 @@
+{
+  "id": "rutgers-university-newark",
+  "countryIsoAlpha3": "USA",
+  "name": "Rutgers University-Newark",
+  "address": "249 University Avenue, Blumenthal Hall\nNewark\nNJ\n07102",
+  "city": "Newark",
+  "coord": [
+    40.739122,
+    -74.175809
+  ],
+  "alternativeNames": [
+    "Rutgers, The State University of New Jersey",
+    "Rutgers, The State University",
+    "Rutgers University",
+    "Rutgers U",
+    "Rutgers",
+    "Rutgers�Newark",
+    "Rutgers, Newark",
+    "Rutgers Newark"
+  ],
+  "web": "https://www.newark.rutgers.edu/",
+  "references": [
+    "usunitid:186399",
+    "opeid:00262902"
+  ]
+}

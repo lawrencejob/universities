@@ -1,0 +1,19 @@
+{
+  "id": "marian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Marian University",
+  "address": "45 S National Ave\nFond Du Lac\nWI\n54935-4699",
+  "city": "Fond Du Lac",
+  "coord": [
+    43.777411,
+    -88.420638
+  ],
+  "alternativeNames": [
+    "Marian University of Fond du Lac"
+  ],
+  "web": "https://www.marianuniversity.edu/",
+  "references": [
+    "usunitid:239080",
+    "opeid:00386100"
+  ]
+}

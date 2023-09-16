@@ -1,0 +1,16 @@
+{
+  "id": "ponce-health-sciences-university-east",
+  "countryIsoAlpha3": "USA",
+  "name": "Ponce Health Sciences University-East",
+  "address": "Urb Villa Flores Calle Acacia #1213\nPonce\nPR\n00731-0000",
+  "city": "Ponce",
+  "coord": [
+    18.0083,
+    -66.589688
+  ],
+  "web": "https://www.psm.edu/",
+  "references": [
+    "usunitid:494807",
+    "opeid:02482403"
+  ]
+}

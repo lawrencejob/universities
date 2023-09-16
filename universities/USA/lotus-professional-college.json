@@ -1,0 +1,16 @@
+{
+  "id": "lotus-professional-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lotus Professional College",
+  "address": "8935 Patterson Avenue\nRichmond\nVA\n23229",
+  "city": "Richmond",
+  "coord": [
+    37.594751,
+    -77.576237
+  ],
+  "web": "lotusva.com/",
+  "references": [
+    "usunitid:494621",
+    "opeid:04285000"
+  ]
+}

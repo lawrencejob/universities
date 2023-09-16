@@ -1,0 +1,16 @@
+{
+  "id": "lane-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lane College",
+  "address": "545 Lane Ave\nJackson\nTN\n38301-4598",
+  "city": "Jackson",
+  "coord": [
+    35.627378,
+    -88.806535
+  ],
+  "web": "www.lanecollege.edu/",
+  "references": [
+    "usunitid:220598",
+    "opeid:00349900"
+  ]
+}

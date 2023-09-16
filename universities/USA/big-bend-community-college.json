@@ -1,0 +1,17 @@
+{
+  "id": "big-bend-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Big Bend Community College",
+  "address": "7662 Chanute St NE\nMoses Lake\nWA\n98837-3299",
+  "city": "Moses Lake",
+  "coord": [
+    47.183651,
+    -119.325678
+  ],
+  "web": "https://www.bigbend.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:234711",
+    "opeid:00377000"
+  ]
+}

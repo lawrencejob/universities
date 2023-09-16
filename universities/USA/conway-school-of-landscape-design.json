@@ -1,0 +1,19 @@
+{
+  "id": "conway-school-of-landscape-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Conway School of Landscape Design",
+  "address": "88 Village Hill Road\nNorthampton\nMA\n01060",
+  "city": "Northampton",
+  "coord": [
+    42.313857,
+    -72.64875
+  ],
+  "alternativeNames": [
+    "Conway School"
+  ],
+  "web": "www.csld.edu/",
+  "references": [
+    "usunitid:165495",
+    "opeid:02274300"
+  ]
+}

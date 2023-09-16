@@ -1,0 +1,20 @@
+{
+  "id": "american-intercontinental-university",
+  "countryIsoAlpha3": "USA",
+  "name": "American InterContinental University",
+  "address": "2200 E Germann Rd\nChandler\nAZ\n85286",
+  "city": "Chandler",
+  "coord": [
+    33.278816,
+    -111.804036
+  ],
+  "alternativeNames": [
+    "AIU"
+  ],
+  "web": "www.aiuniv.edu/",
+  "system": "perdoceo-education-corporation-300840",
+  "references": [
+    "usunitid:445027",
+    "opeid:02113600"
+  ]
+}

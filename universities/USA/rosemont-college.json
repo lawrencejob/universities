@@ -1,0 +1,16 @@
+{
+  "id": "rosemont-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Rosemont College",
+  "address": "1400 Montgomery Ave\nRosemont\nPA\n19010-1699",
+  "city": "Rosemont",
+  "coord": [
+    40.033417,
+    -75.32925
+  ],
+  "web": "www.rosemont.edu/",
+  "references": [
+    "usunitid:215691",
+    "opeid:00336000"
+  ]
+}

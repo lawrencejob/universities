@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Pennsylvania",
+  "address": "1015 Virginia Dr., Ste. 110\nFt. Washington\nPA\n19034",
+  "city": "Ft. Washington",
+  "coord": [
+    40.135214,
+    -75.183609
+  ],
+  "alternativeNames": [
+    "DeVry University-Fort Washington  DeVry University-Philadelphia"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482608",
+    "opeid:01072722"
+  ]
+}

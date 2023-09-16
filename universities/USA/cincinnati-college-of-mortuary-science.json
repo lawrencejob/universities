@@ -1,0 +1,16 @@
+{
+  "id": "cincinnati-college-of-mortuary-science",
+  "countryIsoAlpha3": "USA",
+  "name": "Cincinnati College of Mortuary Science",
+  "address": "645 W North Bend Rd\nCincinnati\nOH\n45224-1462",
+  "city": "Cincinnati",
+  "coord": [
+    39.206578,
+    -84.505604
+  ],
+  "web": "www.ccms.edu/",
+  "references": [
+    "usunitid:201867",
+    "opeid:01090600"
+  ]
+}

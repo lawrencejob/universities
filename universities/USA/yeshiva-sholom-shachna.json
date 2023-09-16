@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-sholom-shachna",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Sholom Shachna",
+  "address": "401 Elmwood Avenue\nBrooklyn\nNY\n11230",
+  "city": "Brooklyn",
+  "coord": [
+    40.6275,
+    -73.973431
+  ],
+  "web": "https://yeshivasholomshachna.com/",
+  "references": [
+    "usunitid:486026",
+    "opeid:04231500"
+  ]
+}

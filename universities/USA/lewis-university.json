@@ -1,0 +1,19 @@
+{
+  "id": "lewis-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lewis University",
+  "address": "One University Parkway\nRomeoville\nIL\n60446-2200",
+  "city": "Romeoville",
+  "coord": [
+    41.605432,
+    -88.079032
+  ],
+  "alternativeNames": [
+    "Lewis College  Lewis College of Science and Technology  Lewis School of Aeronautics  Lewis Holy Name School of Aeronautics  Lewis Holy Name Technical School  Holy Name Technical School"
+  ],
+  "web": "www.lewisu.edu/",
+  "references": [
+    "usunitid:146612",
+    "opeid:00170700"
+  ]
+}

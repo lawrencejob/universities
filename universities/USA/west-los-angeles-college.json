@@ -1,0 +1,20 @@
+{
+  "id": "west-los-angeles-college",
+  "countryIsoAlpha3": "USA",
+  "name": "West Los Angeles College",
+  "address": "9000 Overland Avenue\nCulver City\nCA\n90230-3519",
+  "city": "Culver City",
+  "coord": [
+    34.004512,
+    -118.386664
+  ],
+  "alternativeNames": [
+    "West LA College, West L.A. College, West LA, West L.A., WLAC, WestLA"
+  ],
+  "web": "www.wlac.edu/",
+  "system": "laccd-106050",
+  "references": [
+    "usunitid:125471",
+    "opeid:00859600"
+  ]
+}

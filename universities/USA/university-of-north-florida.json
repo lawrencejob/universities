@@ -1,0 +1,20 @@
+{
+  "id": "university-of-north-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Florida",
+  "address": "1 UNF Drive\nJacksonville\nFL\n32224-7699",
+  "city": "Jacksonville",
+  "coord": [
+    30.27194,
+    -81.509144
+  ],
+  "alternativeNames": [
+    "UNF"
+  ],
+  "web": "https://www.unf.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:136172",
+    "opeid:00984100"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-california-riverside",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-Riverside",
+  "address": "900 University Ave\nRiverside\nCA\n92521",
+  "city": "Riverside",
+  "coord": [
+    33.97246,
+    -117.32741
+  ],
+  "alternativeNames": [
+    "UC Riverside"
+  ],
+  "web": "www.ucr.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110671",
+    "opeid:00131600"
+  ]
+}

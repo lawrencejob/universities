@@ -1,0 +1,20 @@
+{
+  "id": "grays-harbor-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Grays Harbor College",
+  "address": "1620 Edward P Smith Drive\nAberdeen\nWA\n98520-7599",
+  "city": "Aberdeen",
+  "coord": [
+    46.953881,
+    -123.803068
+  ],
+  "alternativeNames": [
+    "GHC"
+  ],
+  "web": "www.ghc.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:235334",
+    "opeid:00377900"
+  ]
+}

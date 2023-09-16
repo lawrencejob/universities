@@ -1,0 +1,16 @@
+{
+  "id": "wittenberg-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wittenberg University",
+  "address": "Ward St at N Wittenberg Ave\nSpringfield\nOH\n45504",
+  "city": "Springfield",
+  "coord": [
+    39.934029,
+    -83.815445
+  ],
+  "web": "www.wittenberg.edu/",
+  "references": [
+    "usunitid:206525",
+    "opeid:00314300"
+  ]
+}

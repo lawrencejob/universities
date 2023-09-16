@@ -1,0 +1,17 @@
+{
+  "id": "texas-a-and-m-university-corpus-christi",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas A & M University-Corpus Christi",
+  "address": "6300 Ocean Dr.\nCorpus Christi\nTX\n78412-5503",
+  "city": "Corpus Christi",
+  "coord": [
+    27.713723,
+    -97.32395
+  ],
+  "web": "https://www.tamucc.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:224147",
+    "opeid:01116100"
+  ]
+}

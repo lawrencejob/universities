@@ -1,0 +1,16 @@
+{
+  "id": "wilberforce-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wilberforce University",
+  "address": "1055 N Bickett Rd\nWilberforce\nOH\n45384-1001",
+  "city": "Wilberforce",
+  "coord": [
+    39.707291,
+    -83.880595
+  ],
+  "web": "www.wilberforce.edu/",
+  "references": [
+    "usunitid:206491",
+    "opeid:00314100"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "saint-norbert-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Norbert College",
+  "address": "100 Grant St\nDe Pere\nWI\n54115-2099",
+  "city": "De Pere",
+  "coord": [
+    44.44483,
+    -88.067812
+  ],
+  "alternativeNames": [
+    "SNC"
+  ],
+  "web": "www.snc.edu/",
+  "references": [
+    "usunitid:239716",
+    "opeid:00389200"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "miami-university-oxford",
+  "countryIsoAlpha3": "USA",
+  "name": "Miami University-Oxford",
+  "address": "501 East High St\nOxford\nOH\n45056",
+  "city": "Oxford",
+  "coord": [
+    39.507757,
+    -84.732954
+  ],
+  "alternativeNames": [
+    "Miami of Ohio"
+  ],
+  "web": "miamioh.edu/",
+  "references": [
+    "usunitid:204024",
+    "opeid:00307700"
+  ]
+}

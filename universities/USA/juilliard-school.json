@@ -1,0 +1,19 @@
+{
+  "id": "juilliard-school",
+  "countryIsoAlpha3": "USA",
+  "name": "The Juilliard School",
+  "address": "60 Lincoln Center Plaza\nNew York\nNY\n10023-6588",
+  "city": "New York",
+  "coord": [
+    40.773725,
+    -73.982913
+  ],
+  "alternativeNames": [
+    "Juilliard"
+  ],
+  "web": "www.juilliard.edu/",
+  "references": [
+    "usunitid:192110",
+    "opeid:00274200"
+  ]
+}

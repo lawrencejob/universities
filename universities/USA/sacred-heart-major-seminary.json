@@ -1,0 +1,22 @@
+{
+  "id": "sacred-heart-major-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Sacred Heart Major Seminary",
+  "address": "2701 Chicago Blvd\nDetroit\nMI\n48206-1799",
+  "city": "Detroit",
+  "coord": [
+    42.375248,
+    -83.111682
+  ],
+  "alternativeNames": [
+    "SHMS",
+    "Sacred Heart",
+    "Sacred Heart Seminary",
+    "Sacred Heart Major Seminary, Inc."
+  ],
+  "web": "www.shms.edu/",
+  "references": [
+    "usunitid:172033",
+    "opeid:00231300"
+  ]
+}

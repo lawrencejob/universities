@@ -1,0 +1,19 @@
+{
+  "id": "averett-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Averett University",
+  "address": "420 W Main St\nDanville\nVA\n24541",
+  "city": "Danville",
+  "coord": [
+    36.577287,
+    -79.413203
+  ],
+  "alternativeNames": [
+    "AU"
+  ],
+  "web": "https://www.averett.edu/",
+  "references": [
+    "usunitid:231420",
+    "opeid:00370200"
+  ]
+}

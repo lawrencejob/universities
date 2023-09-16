@@ -1,0 +1,16 @@
+{
+  "id": "westminster-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Westminster Theological Seminary",
+  "address": "2960 W Church Rd\nGlenside\nPA\n19038",
+  "city": "Glenside",
+  "coord": [
+    40.09815,
+    -75.176327
+  ],
+  "web": "https://www.wts.edu/",
+  "references": [
+    "usunitid:216816",
+    "opeid:00339300"
+  ]
+}

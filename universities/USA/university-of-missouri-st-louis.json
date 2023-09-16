@@ -1,0 +1,17 @@
+{
+  "id": "university-of-missouri-st-louis",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Missouri-St Louis",
+  "address": "One University Boulevard\nSaint Louis\nMO\n63121-4400",
+  "city": "Saint Louis",
+  "coord": [
+    38.710312,
+    -90.311091
+  ],
+  "web": "www.umsl.edu/",
+  "system": "university-of-missouri-system-129160",
+  "references": [
+    "usunitid:178420",
+    "opeid:00251900"
+  ]
+}

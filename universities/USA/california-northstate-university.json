@@ -1,0 +1,16 @@
+{
+  "id": "california-northstate-university",
+  "countryIsoAlpha3": "USA",
+  "name": "California Northstate University",
+  "address": "9700 West Taron Drive\nElk Grove\nCA\n95757-3001",
+  "city": "Elk Grove",
+  "coord": [
+    38.405942,
+    -121.481542
+  ],
+  "web": "www.cnsu.edu/",
+  "references": [
+    "usunitid:496627",
+    "opeid:04219800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "america-evangelical-university",
+  "countryIsoAlpha3": "USA",
+  "name": "America Evangelical University",
+  "address": "1204 W 163rd St\nGardena\nCA\n90247-4432",
+  "city": "Gardena",
+  "coord": [
+    33.883102,
+    -118.295931
+  ],
+  "web": "www.aeu.edu/",
+  "references": [
+    "usunitid:490081",
+    "opeid:04227100"
+  ]
+}

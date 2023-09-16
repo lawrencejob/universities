@@ -1,0 +1,19 @@
+{
+  "id": "drexel-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Drexel University",
+  "address": "3141 Chestnut St\nPhiladelphia\nPA\n19104",
+  "city": "Philadelphia",
+  "coord": [
+    39.955217,
+    -75.190051
+  ],
+  "alternativeNames": [
+    "Drexel"
+  ],
+  "web": "https://drexel.edu/",
+  "references": [
+    "usunitid:212054",
+    "opeid:00325600"
+  ]
+}

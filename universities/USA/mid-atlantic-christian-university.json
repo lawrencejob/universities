@@ -1,0 +1,16 @@
+{
+  "id": "mid-atlantic-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mid-Atlantic Christian University",
+  "address": "715 N Poindexter St\nElizabeth City\nNC\n27909-4054",
+  "city": "Elizabeth City",
+  "coord": [
+    36.304673,
+    -76.217139
+  ],
+  "web": "www.macuniversity.edu/",
+  "references": [
+    "usunitid:199458",
+    "opeid:02280900"
+  ]
+}

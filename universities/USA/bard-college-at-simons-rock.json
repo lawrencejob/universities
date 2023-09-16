@@ -1,0 +1,20 @@
+{
+  "id": "bard-college-at-simons-rock",
+  "countryIsoAlpha3": "USA",
+  "name": "Bard College at Simon's Rock",
+  "address": "84 Alford Road\nGreat Barrington\nMA\n01230-9702",
+  "city": "Great Barrington",
+  "coord": [
+    42.208803,
+    -73.379201
+  ],
+  "alternativeNames": [
+    "Simon's Rock"
+  ],
+  "web": "www.simons-rock.edu/",
+  "system": "bard-college-200170",
+  "references": [
+    "usunitid:167792",
+    "opeid:00267122"
+  ]
+}

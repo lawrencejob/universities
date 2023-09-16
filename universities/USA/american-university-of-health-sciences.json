@@ -1,0 +1,19 @@
+{
+  "id": "american-university-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "American University of Health Sciences",
+  "address": "1600 East Hill St\nSignal Hill\nCA\n90755-3612",
+  "city": "Signal Hill",
+  "coord": [
+    33.796849,
+    -118.171366
+  ],
+  "alternativeNames": [
+    "AUHS"
+  ],
+  "web": "https://www.auhs.edu/",
+  "references": [
+    "usunitid:433004",
+    "opeid:03225300"
+  ]
+}

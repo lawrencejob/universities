@@ -1,0 +1,19 @@
+{
+  "id": "san-francisco-art-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "San Francisco Art Institute",
+  "address": "800 Chestnut St\nSan Francisco\nCA\n94133-2299",
+  "city": "San Francisco",
+  "coord": [
+    37.803575,
+    -122.417
+  ],
+  "alternativeNames": [
+    "SFAI"
+  ],
+  "web": "www.sfai.edu/",
+  "references": [
+    "usunitid:122454",
+    "opeid:00394800"
+  ]
+}

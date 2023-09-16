@@ -1,0 +1,16 @@
+{
+  "id": "st-olaf-college",
+  "countryIsoAlpha3": "USA",
+  "name": "St Olaf College",
+  "address": "1520 St Olaf Ave\nNorthfield\nMN\n55057-1098",
+  "city": "Northfield",
+  "coord": [
+    44.461529,
+    -93.182039
+  ],
+  "web": "wp.stolaf.edu/",
+  "references": [
+    "usunitid:174844",
+    "opeid:00238200"
+  ]
+}

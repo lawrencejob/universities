@@ -1,0 +1,19 @@
+{
+  "id": "southwestern-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwestern Christian University",
+  "address": "7210 NW 39th Expressway\nBethany\nOK\n73008",
+  "city": "Bethany",
+  "coord": [
+    35.513314,
+    -97.63934
+  ],
+  "alternativeNames": [
+    "SCU"
+  ],
+  "web": "www.swcu.edu/",
+  "references": [
+    "usunitid:207856",
+    "opeid:00318000"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "cuny-medgar-evers-college",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY Medgar Evers College",
+  "address": "1650 Bedford Ave\nBrooklyn\nNY\n11225",
+  "city": "Brooklyn",
+  "coord": [
+    40.666256,
+    -73.957076
+  ],
+  "alternativeNames": [
+    "Medgar",
+    "MEC",
+    "Medgar Evers",
+    "Medgar Evers College"
+  ],
+  "web": "https://ares.mec.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190646",
+    "opeid:01009700"
+  ]
+}

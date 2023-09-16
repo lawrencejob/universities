@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-texas",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Texas",
+  "address": "2711 LBJ Freeway\nFarmers Branch\nTX\n75234",
+  "city": "Farmers Branch",
+  "coord": [
+    30.371175,
+    -97.73985
+  ],
+  "web": "www.strayer.edu/campus-locations/texas/north-austin",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:458973",
+    "opeid:10145901"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mccormick-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "McCormick Theological Seminary",
+  "address": "5460 S. University\nChicago\nIL\n60615",
+  "city": "Chicago",
+  "coord": [
+    41.79597,
+    -87.598511
+  ],
+  "web": "https://www.mccormick.edu/",
+  "references": [
+    "usunitid:146977",
+    "opeid:00172100"
+  ]
+}

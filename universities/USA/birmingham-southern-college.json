@@ -1,0 +1,19 @@
+{
+  "id": "birmingham-southern-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Birmingham-Southern College",
+  "address": "900 Arkadelphia Road\nBirmingham\nAL\n35254",
+  "city": "Birmingham",
+  "coord": [
+    33.513774,
+    -86.850552
+  ],
+  "alternativeNames": [
+    "BSC"
+  ],
+  "web": "www.bsc.edu/",
+  "references": [
+    "usunitid:100937",
+    "opeid:00101200"
+  ]
+}

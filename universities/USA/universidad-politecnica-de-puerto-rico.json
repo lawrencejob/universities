@@ -1,0 +1,17 @@
+{
+  "id": "universidad-politecnica-de-puerto-rico",
+  "countryIsoAlpha3": "USA",
+  "name": "Universidad Politecnica de Puerto Rico",
+  "address": "377 Ponce de Leon Ave\nHato Rey\nPR\n00919",
+  "city": "Hato Rey",
+  "coord": [
+    18.422195,
+    -66.056084
+  ],
+  "web": "www.pupr.edu/",
+  "system": "universidad-politecnica-201540",
+  "references": [
+    "usunitid:243577",
+    "opeid:02100000"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "oklahoma-state-university-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Oklahoma State University-Main Campus",
+  "address": "107 Whitehurst\nStillwater\nOK\n74078-1015",
+  "city": "Stillwater",
+  "coord": [
+    36.123085,
+    -97.069743
+  ],
+  "web": "www.okstate.edu/",
+  "system": "ossohe-140030",
+  "references": [
+    "usunitid:207388",
+    "opeid:00317000"
+  ]
+}

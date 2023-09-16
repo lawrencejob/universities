@@ -1,0 +1,20 @@
+{
+  "id": "georgia-college-and-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Georgia College & State University",
+  "address": "231 W Hancock Street\nMilledgeville\nGA\n31061",
+  "city": "Milledgeville",
+  "coord": [
+    33.082787,
+    -83.231962
+  ],
+  "alternativeNames": [
+    "Georgia College"
+  ],
+  "web": "www.gcsu.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139861",
+    "opeid:00160200"
+  ]
+}

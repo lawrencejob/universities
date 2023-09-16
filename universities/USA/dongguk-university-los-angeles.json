@@ -1,0 +1,16 @@
+{
+  "id": "dongguk-university-los-angeles",
+  "countryIsoAlpha3": "USA",
+  "name": "Dongguk University Los Angeles",
+  "address": "440 Shatto Pl\nLos Angeles\nCA\n90020-1704",
+  "city": "Los Angeles",
+  "coord": [
+    34.06597,
+    -118.289523
+  ],
+  "web": "www.dula.edu/",
+  "references": [
+    "usunitid:122117",
+    "opeid:03109500"
+  ]
+}

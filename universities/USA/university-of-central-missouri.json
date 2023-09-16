@@ -1,0 +1,19 @@
+{
+  "id": "university-of-central-missouri",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Central Missouri",
+  "address": "108 W South Street\nWarrensburg\nMO\n64093",
+  "city": "Warrensburg",
+  "coord": [
+    38.759111,
+    -93.737428
+  ],
+  "alternativeNames": [
+    "Central"
+  ],
+  "web": "https://www.ucmo.edu/",
+  "references": [
+    "usunitid:176965",
+    "opeid:00245400"
+  ]
+}

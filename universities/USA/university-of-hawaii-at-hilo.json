@@ -1,0 +1,20 @@
+{
+  "id": "university-of-hawaii-at-hilo",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Hawaii at Hilo",
+  "address": "200 W Kawili St\nHilo\nHI\n96720-4091",
+  "city": "Hilo",
+  "coord": [
+    19.701189,
+    -155.080847
+  ],
+  "alternativeNames": [
+    "UH Hilo / UHH"
+  ],
+  "web": "https://hilo.hawaii.edu/",
+  "system": "uohbor-115010",
+  "references": [
+    "usunitid:141565",
+    "opeid:00161100"
+  ]
+}

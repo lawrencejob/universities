@@ -1,0 +1,16 @@
+{
+  "id": "lourdes-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lourdes University",
+  "address": "6832 Convent Blvd\nSylvania\nOH\n43560-2898",
+  "city": "Sylvania",
+  "coord": [
+    41.710009,
+    -83.706108
+  ],
+  "web": "www.lourdes.edu/",
+  "references": [
+    "usunitid:203757",
+    "opeid:00306900"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-texas-at-dallas",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas at Dallas",
+  "address": "800 West Campbell  Road\nRichardson\nTX\n75080-3021",
+  "city": "Richardson",
+  "coord": [
+    32.984673,
+    -96.749702
+  ],
+  "alternativeNames": [
+    "UT Dallas"
+  ],
+  "web": "www.utdallas.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:228787",
+    "opeid:00974100"
+  ]
+}

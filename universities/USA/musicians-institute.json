@@ -1,0 +1,17 @@
+{
+  "id": "musicians-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Musicians Institute",
+  "address": "6752 Hollywood Blvd.\nHollywood\nCA\n90028",
+  "city": "Hollywood",
+  "coord": [
+    34.101265,
+    -118.337582
+  ],
+  "web": "www.mi.edu/",
+  "system": "campus-hollywood-300760",
+  "references": [
+    "usunitid:119270",
+    "opeid:02161800"
+  ]
+}

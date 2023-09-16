@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-los-angeles",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Los Angeles",
+  "address": "5151 State University Dr\nLos Angeles\nCA\n90032-8506",
+  "city": "Los Angeles",
+  "coord": [
+    34.066927,
+    -118.168965
+  ],
+  "alternativeNames": [
+    "Cal State LA"
+  ],
+  "web": "https://www.calstatela.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110592",
+    "opeid:00114000"
+  ]
+}

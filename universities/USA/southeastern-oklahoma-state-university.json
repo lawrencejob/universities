@@ -1,0 +1,17 @@
+{
+  "id": "southeastern-oklahoma-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southeastern Oklahoma State University",
+  "address": "425 W University Blvd\nDurant\nOK\n74701-3347",
+  "city": "Durant",
+  "coord": [
+    34.006808,
+    -96.376864
+  ],
+  "web": "www.se.edu/",
+  "system": "rusoo-140050",
+  "references": [
+    "usunitid:207847",
+    "opeid:00317900"
+  ]
+}

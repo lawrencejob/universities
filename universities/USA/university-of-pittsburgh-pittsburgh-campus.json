@@ -1,0 +1,17 @@
+{
+  "id": "university-of-pittsburgh-pittsburgh-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Pittsburgh-Pittsburgh Campus",
+  "address": "4200 Fifth Avenue\nPittsburgh\nPA\n15260",
+  "city": "Pittsburgh",
+  "coord": [
+    40.444388,
+    -79.953254
+  ],
+  "web": "www.pitt.edu/",
+  "system": "university-of-pittsburgh-142070",
+  "references": [
+    "usunitid:215293",
+    "opeid:00337900"
+  ]
+}

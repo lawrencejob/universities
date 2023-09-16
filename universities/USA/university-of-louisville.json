@@ -1,0 +1,16 @@
+{
+  "id": "university-of-louisville",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Louisville",
+  "address": "2301 S 3rd St\nLouisville\nKY\n40292-0001",
+  "city": "Louisville",
+  "coord": [
+    38.216862,
+    -85.760412
+  ],
+  "web": "www.louisville.edu/",
+  "references": [
+    "usunitid:157289",
+    "opeid:00199900"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "columbia-college-chicago",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbia College Chicago",
+  "address": "600 South Michigan Ave\nChicago\nIL\n60605-1996",
+  "city": "Chicago",
+  "coord": [
+    41.874261,
+    -87.624667
+  ],
+  "web": "www.colum.edu/",
+  "references": [
+    "usunitid:144281",
+    "opeid:00166500"
+  ]
+}

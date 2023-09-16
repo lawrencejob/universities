@@ -1,0 +1,17 @@
+{
+  "id": "remington-college-dallas-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Remington College-Dallas Campus",
+  "address": "1800 Eastgate Dr\nGarland\nTX\n75041",
+  "city": "Garland",
+  "coord": [
+    32.860595,
+    -96.654105
+  ],
+  "web": "https://www.remingtoncollege.edu/locations/dallas/",
+  "system": "remington-college-inc-201170",
+  "references": [
+    "usunitid:223463",
+    "opeid:03026500"
+  ]
+}

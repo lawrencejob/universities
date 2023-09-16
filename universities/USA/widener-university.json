@@ -1,0 +1,16 @@
+{
+  "id": "widener-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Widener University",
+  "address": "One University Place\nChester\nPA\n19013-5792",
+  "city": "Chester",
+  "coord": [
+    39.861689,
+    -75.355363
+  ],
+  "web": "https://www.widener.edu/",
+  "references": [
+    "usunitid:216852",
+    "opeid:00331300"
+  ]
+}

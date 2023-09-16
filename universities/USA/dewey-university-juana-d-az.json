@@ -1,0 +1,16 @@
+{
+  "id": "dewey-university-juana-d-az",
+  "countryIsoAlpha3": "USA",
+  "name": "Dewey University-Juana D�az",
+  "address": "Bo. Lomas, Road 149, Km. 67.02\nJuana Diaz\nPR\n00910",
+  "city": "Juana Diaz",
+  "coord": [
+    18.057023,
+    -66.509285
+  ],
+  "web": "dewey.edu/",
+  "references": [
+    "usunitid:449135",
+    "opeid:03112107"
+  ]
+}

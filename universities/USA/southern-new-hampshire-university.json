@@ -1,0 +1,19 @@
+{
+  "id": "southern-new-hampshire-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern New Hampshire University",
+  "address": "2500 North River Road\nManchester\nNH\n03106-1045",
+  "city": "Manchester",
+  "coord": [
+    43.038922,
+    -71.451842
+  ],
+  "alternativeNames": [
+    "SNHU"
+  ],
+  "web": "www.snhu.edu/",
+  "references": [
+    "usunitid:183026",
+    "opeid:00258000"
+  ]
+}

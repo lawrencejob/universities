@@ -1,0 +1,16 @@
+{
+  "id": "sweet-briar-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Sweet Briar College",
+  "address": "134 Chapel Drive\nSweet Briar\nVA\n24595-9998",
+  "city": "Sweet Briar",
+  "coord": [
+    37.556725,
+    -79.081014
+  ],
+  "web": "www.sbc.edu/",
+  "references": [
+    "usunitid:233718",
+    "opeid:00374200"
+  ]
+}

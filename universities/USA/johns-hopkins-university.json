@@ -1,0 +1,19 @@
+{
+  "id": "johns-hopkins-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Johns Hopkins University",
+  "address": "3400 N Charles St\nBaltimore\nMD\n21218-2688",
+  "city": "Baltimore",
+  "coord": [
+    39.328977,
+    -76.621595
+  ],
+  "alternativeNames": [
+    "Johns Hopkins"
+  ],
+  "web": "www.jhu.edu/",
+  "references": [
+    "usunitid:162928",
+    "opeid:00207700"
+  ]
+}

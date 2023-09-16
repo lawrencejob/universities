@@ -1,0 +1,19 @@
+{
+  "id": "washington-university-in-st-louis",
+  "countryIsoAlpha3": "USA",
+  "name": "Washington University in St Louis",
+  "address": "One Brookings Drive\nSaint Louis\nMO\n63130-4899",
+  "city": "Saint Louis",
+  "coord": [
+    38.647929,
+    -90.310604
+  ],
+  "alternativeNames": [
+    "WashU"
+  ],
+  "web": "www.wustl.edu/",
+  "references": [
+    "usunitid:179867",
+    "opeid:00252000"
+  ]
+}

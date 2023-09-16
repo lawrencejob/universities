@@ -1,0 +1,16 @@
+{
+  "id": "arizona-college-of-nursing-salt-lake-city",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona College of Nursing-Salt Lake City",
+  "address": "434 West Ascension Way, Suite 122\nMurray\nUT\n84123-2790",
+  "city": "Murray",
+  "coord": [
+    40.656372,
+    -111.903426
+  ],
+  "web": "https://www.arizonacollege.edu/",
+  "references": [
+    "usunitid:497268",
+    "opeid:03115009"
+  ]
+}

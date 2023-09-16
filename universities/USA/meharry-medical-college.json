@@ -1,0 +1,16 @@
+{
+  "id": "meharry-medical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Meharry Medical College",
+  "address": "1005 DB Todd Blvd.\nNashville\nTN\n37208",
+  "city": "Nashville",
+  "coord": [
+    36.165458,
+    -86.807371
+  ],
+  "web": "www.mmc.edu/",
+  "references": [
+    "usunitid:220792",
+    "opeid:00350600"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "auburn-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Auburn University",
+  "address": " \nAuburn\nAL\n36849",
+  "city": "Auburn",
+  "coord": [
+    32.599378,
+    -85.488258
+  ],
+  "web": "www.auburn.edu/",
+  "system": "auburn-university-101040",
+  "references": [
+    "usunitid:100858",
+    "opeid:00100900"
+  ]
+}

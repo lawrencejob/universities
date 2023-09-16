@@ -1,0 +1,16 @@
+{
+  "id": "portland-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Portland State University",
+  "address": "724 SW Harrison\nPortland\nOR\n97201",
+  "city": "Portland",
+  "coord": [
+    45.511601,
+    -122.686289
+  ],
+  "web": "www.pdx.edu/",
+  "references": [
+    "usunitid:209807",
+    "opeid:00321600"
+  ]
+}

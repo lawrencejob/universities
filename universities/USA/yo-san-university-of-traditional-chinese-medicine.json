@@ -1,0 +1,19 @@
+{
+  "id": "yo-san-university-of-traditional-chinese-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Yo San University of Traditional Chinese Medicine",
+  "address": "13315 W. Washington Boulevard\nLos Angeles\nCA\n90066",
+  "city": "Los Angeles",
+  "coord": [
+    33.993287,
+    -118.442756
+  ],
+  "alternativeNames": [
+    "Yo San University"
+  ],
+  "web": "yosan.edu/",
+  "references": [
+    "usunitid:401250",
+    "opeid:03098200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "tallahassee-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Tallahassee Community College",
+  "address": "444 Appleyard Dr\nTallahassee\nFL\n32304-2895",
+  "city": "Tallahassee",
+  "coord": [
+    30.443866,
+    -84.339
+  ],
+  "web": "www.tcc.fl.edu/",
+  "references": [
+    "usunitid:137759",
+    "opeid:00153300"
+  ]
+}

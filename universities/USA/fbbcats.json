@@ -1,0 +1,19 @@
+{
+  "id": "fbbcats",
+  "countryIsoAlpha3": "USA",
+  "name": "Faith Baptist Bible College and Theological Seminary",
+  "address": "1900 NW 4th St\nAnkeny\nIA\n50023-2152",
+  "city": "Ankeny",
+  "coord": [
+    41.737082,
+    -93.624422
+  ],
+  "alternativeNames": [
+    "FBBC&TS, FBBC"
+  ],
+  "web": "https://faith.edu/",
+  "references": [
+    "usunitid:153320",
+    "opeid:00712100"
+  ]
+}

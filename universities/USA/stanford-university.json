@@ -1,0 +1,16 @@
+{
+  "id": "stanford-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Stanford University",
+  "address": " \nStanford\nCA\n94305",
+  "city": "Stanford",
+  "coord": [
+    37.429434,
+    -122.167359
+  ],
+  "web": "www.stanford.edu/",
+  "references": [
+    "usunitid:243744",
+    "opeid:00130500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "new-jersey-city-university",
+  "countryIsoAlpha3": "USA",
+  "name": "New Jersey City University",
+  "address": "2039 Kennedy Blvd\nJersey City\nNJ\n07305",
+  "city": "Jersey City",
+  "coord": [
+    40.709937,
+    -74.08727
+  ],
+  "web": "www.njcu.edu/",
+  "references": [
+    "usunitid:185129",
+    "opeid:00261300"
+  ]
+}

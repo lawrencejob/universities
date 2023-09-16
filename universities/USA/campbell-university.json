@@ -1,0 +1,16 @@
+{
+  "id": "campbell-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Campbell University",
+  "address": "143 Main Street\nBuies Creek\nNC\n27506",
+  "city": "Buies Creek",
+  "coord": [
+    35.409149,
+    -78.738238
+  ],
+  "web": "https://www.campbell.edu/",
+  "references": [
+    "usunitid:198136",
+    "opeid:00291300"
+  ]
+}

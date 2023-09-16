@@ -1,0 +1,19 @@
+{
+  "id": "kentucky-wesleyan-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Kentucky Wesleyan College",
+  "address": "3000 Frederica Street\nOwensboro\nKY\n42301",
+  "city": "Owensboro",
+  "coord": [
+    37.744489,
+    -87.119658
+  ],
+  "alternativeNames": [
+    "Wesleyan"
+  ],
+  "web": "https://kwc.edu/",
+  "references": [
+    "usunitid:157076",
+    "opeid:00196900"
+  ]
+}

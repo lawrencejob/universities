@@ -1,0 +1,16 @@
+{
+  "id": "william-penn-university",
+  "countryIsoAlpha3": "USA",
+  "name": "William Penn University",
+  "address": "201 Trueblood Ave\nOskaloosa\nIA\n52577",
+  "city": "Oskaloosa",
+  "coord": [
+    41.310111,
+    -92.647095
+  ],
+  "web": "https://www.wmpenn.edu/",
+  "references": [
+    "usunitid:154590",
+    "opeid:00190000"
+  ]
+}

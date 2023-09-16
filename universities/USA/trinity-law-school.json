@@ -1,0 +1,19 @@
+{
+  "id": "trinity-law-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity Law School",
+  "address": "2200 N Grand Ave\nSanta Ana\nCA\n92705",
+  "city": "Santa Ana",
+  "coord": [
+    33.766071,
+    -117.852059
+  ],
+  "alternativeNames": [
+    "Trinity Law School"
+  ],
+  "web": "tls.edu/",
+  "references": [
+    "usunitid:123448",
+    "opeid:00177212"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "american-musical-and-dramatic-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "American Musical and Dramatic Academy",
+  "address": "211 West 61st Street\nNew York\nNY\n10023",
+  "city": "New York",
+  "coord": [
+    40.772275,
+    -73.987549
+  ],
+  "web": "www.amda.edu/",
+  "references": [
+    "usunitid:188854",
+    "opeid:00757200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "college-of-the-atlantic",
+  "countryIsoAlpha3": "USA",
+  "name": "College of the Atlantic",
+  "address": "105 Eden Street\nBar Harbor\nME\n04609",
+  "city": "Bar Harbor",
+  "coord": [
+    44.395258,
+    -68.221517
+  ],
+  "web": "www.coa.edu/",
+  "references": [
+    "usunitid:160959",
+    "opeid:01138500"
+  ]
+}

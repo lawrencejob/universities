@@ -1,0 +1,17 @@
+{
+  "id": "chamberlain-university-administrative-office",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Administrative Office",
+  "address": "500 W. Monroe Street, Suite 28\nChicago\nIL\n60661",
+  "city": "Chicago",
+  "coord": [
+    41.880848,
+    -87.640164
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:454218",
+    "opeid:00638500"
+  ]
+}

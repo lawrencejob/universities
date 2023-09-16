@@ -1,0 +1,17 @@
+{
+  "id": "middlebury-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Middlebury College",
+  "address": "Old Chapel\nMiddlebury\nVT\n05753",
+  "city": "Middlebury",
+  "coord": [
+    44.009117,
+    -73.176068
+  ],
+  "web": "https://www.middlebury.edu/",
+  "system": "middlebury-college-200913",
+  "references": [
+    "usunitid:230959",
+    "opeid:00369100"
+  ]
+}

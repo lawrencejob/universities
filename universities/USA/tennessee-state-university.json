@@ -1,0 +1,16 @@
+{
+  "id": "tennessee-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Tennessee State University",
+  "address": "3500 John A. Merritt Blvd\nNashville\nTN\n37209-1561",
+  "city": "Nashville",
+  "coord": [
+    36.166321,
+    -86.828275
+  ],
+  "web": "www.tnstate.edu/",
+  "references": [
+    "usunitid:221838",
+    "opeid:00352200"
+  ]
+}

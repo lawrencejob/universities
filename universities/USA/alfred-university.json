@@ -1,0 +1,16 @@
+{
+  "id": "alfred-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Alfred University",
+  "address": "One Saxon Drive\nAlfred\nNY\n14802-1205",
+  "city": "Alfred",
+  "coord": [
+    42.254476,
+    -77.788106
+  ],
+  "web": "www.alfred.edu/",
+  "references": [
+    "usunitid:188641",
+    "opeid:00266800"
+  ]
+}

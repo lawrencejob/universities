@@ -1,0 +1,16 @@
+{
+  "id": "dewey-university-manati",
+  "countryIsoAlpha3": "USA",
+  "name": "Dewey University-Manati",
+  "address": "Road 604, Km. 49.1, Barrio Tierras Nuevas Saliente\nManati\nPR\n00674-0000",
+  "city": "Manati",
+  "coord": [
+    18.433307,
+    -66.487333
+  ],
+  "web": "dewey.edu/",
+  "references": [
+    "usunitid:469416",
+    "opeid:03112109"
+  ]
+}

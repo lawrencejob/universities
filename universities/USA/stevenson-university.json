@@ -1,0 +1,16 @@
+{
+  "id": "stevenson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Stevenson University",
+  "address": "1525 Greenspring Valley Rd\nStevenson\nMD\n21153-0641",
+  "city": "Stevenson",
+  "coord": [
+    39.421988,
+    -76.702092
+  ],
+  "web": "www.stevenson.edu/",
+  "references": [
+    "usunitid:164173",
+    "opeid:00210700"
+  ]
+}

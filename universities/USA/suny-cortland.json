@@ -1,0 +1,20 @@
+{
+  "id": "suny-cortland",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY Cortland",
+  "address": "Miller Building\nCortland\nNY\n13045-0900",
+  "city": "Cortland",
+  "coord": [
+    42.598022,
+    -76.188655
+  ],
+  "alternativeNames": [
+    "SUNY Cortland"
+  ],
+  "web": "www2.cortland.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196149",
+    "opeid:00284300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "st-bonaventure-university",
+  "countryIsoAlpha3": "USA",
+  "name": "St Bonaventure University",
+  "address": "3261 W. State Road\nSaint Bonaventure\nNY\n14778-9800",
+  "city": "Saint Bonaventure",
+  "coord": [
+    42.080191,
+    -78.481107
+  ],
+  "alternativeNames": [
+    "St. Bona/Bonas"
+  ],
+  "web": "https://www.sbu.edu/",
+  "references": [
+    "usunitid:195164",
+    "opeid:00281700"
+  ]
+}

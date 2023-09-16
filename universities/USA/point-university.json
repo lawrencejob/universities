@@ -1,0 +1,19 @@
+{
+  "id": "point-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Point University",
+  "address": "507 West 10th Street\nWest Point\nGA\n31833",
+  "city": "West Point",
+  "coord": [
+    32.87912,
+    -85.184931
+  ],
+  "alternativeNames": [
+    "Point U"
+  ],
+  "web": "point.edu/",
+  "references": [
+    "usunitid:138868",
+    "opeid:00154700"
+  ]
+}

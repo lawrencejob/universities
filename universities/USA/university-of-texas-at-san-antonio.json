@@ -1,0 +1,20 @@
+{
+  "id": "university-of-texas-at-san-antonio",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas at San Antonio",
+  "address": "One UTSA Circle\nSan Antonio\nTX\n78249-1644",
+  "city": "San Antonio",
+  "coord": [
+    29.583709,
+    -98.620657
+  ],
+  "alternativeNames": [
+    "UTSA"
+  ],
+  "web": "www.utsa.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:229027",
+    "opeid:01011500"
+  ]
+}

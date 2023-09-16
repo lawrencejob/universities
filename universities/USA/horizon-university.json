@@ -1,0 +1,16 @@
+{
+  "id": "horizon-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Horizon University",
+  "address": "7700 Indian Lake Road\nIndianapolis\nIN\n46236-2622",
+  "city": "Indianapolis",
+  "coord": [
+    39.894654,
+    -85.986809
+  ],
+  "web": "www.horizonuniversity.edu/",
+  "references": [
+    "usunitid:457226",
+    "opeid:04140500"
+  ]
+}

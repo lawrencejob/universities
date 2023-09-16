@@ -1,0 +1,17 @@
+{
+  "id": "ecclesia-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ecclesia College",
+  "address": "9653 Nations Dr\nSpringdale\nAR\n72762",
+  "city": "Springdale",
+  "coord": [
+    36.2141,
+    -94.236643
+  ],
+  "web": "ecollege.edu/",
+  "system": "ecclesia-inc-200540",
+  "references": [
+    "usunitid:446233",
+    "opeid:03855300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "our-lady-of-the-lake-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Our Lady of the Lake University",
+  "address": "411 SW 24th St.\nSan Antonio\nTX\n78207-4689",
+  "city": "San Antonio",
+  "coord": [
+    29.426194,
+    -98.54365
+  ],
+  "alternativeNames": [
+    "OLLU"
+  ],
+  "web": "https://www.ollusa.edu/",
+  "references": [
+    "usunitid:227331",
+    "opeid:00359800"
+  ]
+}

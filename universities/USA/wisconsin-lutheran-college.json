@@ -1,0 +1,19 @@
+{
+  "id": "wisconsin-lutheran-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wisconsin Lutheran College",
+  "address": "8800 W Bluemound Rd\nMilwaukee\nWI\n53226-4699",
+  "city": "Milwaukee",
+  "coord": [
+    43.036943,
+    -88.022718
+  ],
+  "alternativeNames": [
+    "WLC, Wisconsin Lutheran"
+  ],
+  "web": "www.wlc.edu/",
+  "references": [
+    "usunitid:240338",
+    "opeid:02136600"
+  ]
+}

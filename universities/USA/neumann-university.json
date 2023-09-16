@@ -1,0 +1,19 @@
+{
+  "id": "neumann-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Neumann University",
+  "address": "One Neumann Drive\nAston\nPA\n19014-1298",
+  "city": "Aston",
+  "coord": [
+    39.874876,
+    -75.440022
+  ],
+  "alternativeNames": [
+    "Neumann"
+  ],
+  "web": "www.neumann.edu/",
+  "references": [
+    "usunitid:214272",
+    "opeid:00398800"
+  ]
+}

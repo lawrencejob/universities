@@ -1,0 +1,16 @@
+{
+  "id": "defiance-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Defiance College",
+  "address": "701 N Clinton St.\nDefiance\nOH\n43512",
+  "city": "Defiance",
+  "coord": [
+    41.296842,
+    -84.357075
+  ],
+  "web": "www.defiance.edu/",
+  "references": [
+    "usunitid:202514",
+    "opeid:00304100"
+  ]
+}

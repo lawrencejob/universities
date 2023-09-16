@@ -1,0 +1,17 @@
+{
+  "id": "san-jose-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "San Jose State University",
+  "address": "One Washington Square\nSan Jose\nCA\n95192-0001",
+  "city": "San Jose",
+  "coord": [
+    37.336569,
+    -121.880621
+  ],
+  "web": "www.sjsu.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:122755",
+    "opeid:00115500"
+  ]
+}

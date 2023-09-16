@@ -1,0 +1,20 @@
+{
+  "id": "arkansas-state-university-system",
+  "countryIsoAlpha3": "USA",
+  "name": "Arkansas State University System",
+  "address": "501 Woodlane Drive, Suite 600\nLittle Rock\nAR\n72201",
+  "city": "Little Rock",
+  "coord": [
+    34.74582,
+    -92.28758
+  ],
+  "alternativeNames": [
+    "ASU System"
+  ],
+  "web": "www.asusystem.edu/",
+  "system": "asus-105010",
+  "references": [
+    "usunitid:448336",
+    "opeid:00109000"
+  ]
+}

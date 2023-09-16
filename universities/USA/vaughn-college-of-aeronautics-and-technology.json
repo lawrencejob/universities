@@ -1,0 +1,16 @@
+{
+  "id": "vaughn-college-of-aeronautics-and-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Vaughn College of Aeronautics and Technology",
+  "address": "86-01 23rd Avenue\nFlushing\nNY\n11369",
+  "city": "Flushing",
+  "coord": [
+    40.768348,
+    -73.881721
+  ],
+  "web": "www.vaughn.edu/",
+  "references": [
+    "usunitid:188340",
+    "opeid:00266500"
+  ]
+}
