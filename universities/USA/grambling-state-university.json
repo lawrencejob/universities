@@ -3,7 +3,7 @@
   "countryIsoAlpha3": "USA",
   "name": "Grambling State University",
   "address": "403 Main Street\nGrambling\nLA\n71245",
-  "city": "Grambling",
+  "city": "geon:4326074",
   "coord": [
     32.523797,
     -92.713245
