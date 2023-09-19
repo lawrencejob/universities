@@ -1,0 +1,64 @@
+{
+  "id": "singidunum-university",
+  "name": "Singidunum University",
+  "nameLocal": "Универзитет Сингидунум",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "Belgrade",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.782186,
+    20.479084
+  ],
+  "founded": "2005",
+  "web": "http://eng.singidunum.ac.rs/",
+  "references": [
+    "eter:RS0012",
+    "ror:https://ror.org/017v7rz39",
+    "whed:IAU-020692"
+  ],
+  "approximatePopulation": 7923,
+  "campuses": [
+    {
+      "id": "belgrade",
+      "type": "primary",
+      "name": "Belgrade",
+      "city": "Belgrade",
+      "coord": [
+        44.782186,
+        20.479084
+      ],
+      "region": "eunuts3:RS110"
+    },
+    {
+      "id": "novi-sad",
+      "name": "Novi Sad",
+      "city": "Novi Sad",
+      "region": "eunuts3:RS123",
+      "coord": [
+        45.253101,
+        19.844521
+      ]
+    },
+    {
+      "id": "valjevo",
+      "name": "Valjevo",
+      "city": "Valjevo",
+      "region": "eunuts3:RS212",
+      "coord": [
+        44.273959,
+        19.885627
+      ]
+    },
+    {
+      "id": "nis",
+      "name": "Niš",
+      "city": "Niš",
+      "region": "eunuts3:RS225",
+      "coord": [
+        43.318756,
+        21.895758
+      ]
+    }
+  ]
+}

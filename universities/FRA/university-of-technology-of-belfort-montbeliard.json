@@ -1,0 +1,45 @@
+{
+  "id": "university-of-technology-of-belfort-montbeliard",
+  "name": "University of technology of Belfort-Montbéliard",
+  "nameLocal": "Université de technologie de Belfort-Montbéliard",
+  "countryIsoAlpha3": "FRA",
+  "address": "Sevenans\n90400",
+  "city": "Sevenans",
+  "region": "eunuts3:FRC24",
+  "coord": [
+    47.588056,
+    6.865797
+  ],
+  "founded": "1999",
+  "web": "http://www.utbm.fr/",
+  "references": [
+    "eter:FR0243",
+    "ror:https://ror.org/05bn3m307",
+    "whed:IAU-019651"
+  ],
+  "approximatePopulation": 4472,
+  "shortName": "UTBM",
+  "campuses": [
+    {
+      "id": "sevenans",
+      "type": "primary",
+      "name": "Sevenans",
+      "city": "Sevenans",
+      "coord": [
+        47.588056,
+        6.865797
+      ],
+      "region": "eunuts3:FRC24"
+    },
+    {
+      "id": "montbeliard",
+      "name": "Montbéliard",
+      "city": "Montbéliard",
+      "region": "eunuts3:FRC21",
+      "coord": [
+        47.496311,
+        6.804724
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-pardubice",
+  "name": "University of Pardubice",
+  "nameLocal": "Univerzita Pardubice",
+  "countryIsoAlpha3": "CZE",
+  "address": "Pardubice\n530 09",
+  "city": "Pardubice",
+  "region": "eunuts3:CZ053",
+  "coord": [
+    50.048183,
+    15.769381
+  ],
+  "founded": "1950",
+  "web": "http://www.upce.cz/",
+  "references": [
+    "eter:CZ0016",
+    "ror:https://ror.org/01chzd453",
+    "whed:IAU-020676"
+  ],
+  "approximatePopulation": 6652,
+  "shortName": "UPA"
+}

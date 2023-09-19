@@ -1,0 +1,22 @@
+{
+  "id": "open-university-of-portugal",
+  "name": "Open University of Portugal",
+  "nameLocal": "Universidade Aberta",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1269-001",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.718125,
+    -9.1523277777778
+  ],
+  "founded": "1988",
+  "web": "http://www.uab.pt",
+  "references": [
+    "eter:PT0015",
+    "ror:https://ror.org/007rkz355",
+    "whed:IAU-018507"
+  ],
+  "approximatePopulation": 7271,
+  "shortName": "UAB"
+}

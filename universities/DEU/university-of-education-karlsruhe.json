@@ -1,0 +1,21 @@
+{
+  "id": "university-of-education-karlsruhe",
+  "name": "University of Education Karlsruhe",
+  "nameLocal": "Pädagogische Hochschule Karlsruhe",
+  "countryIsoAlpha3": "DEU",
+  "address": "Karlsruhe\n76133",
+  "city": "Karlsruhe",
+  "region": "eunuts3:DE122",
+  "coord": [
+    49.013262,
+    8.393232
+  ],
+  "founded": "1962",
+  "web": "http://www.ph-karlsruhe.de",
+  "references": [
+    "eter:DE0114",
+    "ror:https://ror.org/01t1kq612",
+    "whed:IAU-013247"
+  ],
+  "approximatePopulation": 3649
+}

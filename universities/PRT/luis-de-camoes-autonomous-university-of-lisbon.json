@@ -1,0 +1,22 @@
+{
+  "id": "luis-de-camoes-autonomous-university-of-lisbon",
+  "name": "Luís de Camões Autonomous University of Lisbon",
+  "nameLocal": "Universidade Autónoma de Lisboa Luís de Camões",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1150-293",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    39.6236111111111,
+    -8.0133333333333
+  ],
+  "founded": "1985",
+  "web": "https://autonoma.pt",
+  "references": [
+    "eter:PT0073",
+    "ror:https://ror.org/01ryrwk91",
+    "whed:IAU-018513"
+  ],
+  "approximatePopulation": 3019,
+  "shortName": "UAL"
+}

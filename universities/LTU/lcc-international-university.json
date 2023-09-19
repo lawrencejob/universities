@@ -1,0 +1,22 @@
+{
+  "id": "lcc-international-university",
+  "name": "LCC International university",
+  "nameLocal": "Viešoji istaiga LCC Tarptautinis universitetas",
+  "countryIsoAlpha3": "LTU",
+  "address": "Klaipeda\n92307",
+  "city": "Klaipeda",
+  "region": "eunuts3:LT023",
+  "coord": [
+    55.731111,
+    21.132972
+  ],
+  "founded": "1991",
+  "web": "http://www.lcc.lt",
+  "references": [
+    "eter:LT0019",
+    "ror:https://ror.org/01rqcwn02",
+    "whed:IAU-010875"
+  ],
+  "approximatePopulation": null,
+  "shortName": "LCC"
+}

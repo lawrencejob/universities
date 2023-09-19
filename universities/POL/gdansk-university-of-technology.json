@@ -1,23 +1,22 @@
 {
   "id": "gdansk-university-of-technology",
-  "name": "Gdansk University of Technology",
-  "shortName": "GUT",
-  "web": "https://pg.edu.pl",
-  "founded": "1904",
-  "approximatePopulation": 14986,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    54.3725,
-    18.61624
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "Gdańsk University of Technology",
+  "nameLocal": "Politechnika Gdańska",
   "countryIsoAlpha3": "POL",
-  "nearestCity": "Poland",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Gdańsk\n80-233",
+  "city": "Gdańsk",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.371668,
+    18.616302
+  ],
+  "founded": "1904",
+  "web": "https://pg.edu.pl/",
+  "references": [
+    "eter:PL0135",
+    "ror:https://ror.org/006x4sc24",
+    "whed:IAU-013562"
+  ],
+  "approximatePopulation": 14696,
+  "shortName": "GUT"
 }

@@ -1,0 +1,54 @@
+{
+  "id": "angel-kanchev-university-of-ruse",
+  "name": "Angel Kanchev University of Ruse",
+  "nameLocal": "Русенски университет \"Ангел Кънчев\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Ruse\n7000",
+  "city": "Ruse",
+  "region": "eunuts3:BG323",
+  "coord": [
+    43.854554,
+    25.970175
+  ],
+  "founded": "1995",
+  "web": "http://www.uni-ruse.bg/en",
+  "references": [
+    "eter:BG0025",
+    "ror:https://ror.org/01g09ef73",
+    "whed:IAU-014139"
+  ],
+  "approximatePopulation": 6532,
+  "campuses": [
+    {
+      "id": "ruse",
+      "type": "primary",
+      "name": "Ruse",
+      "city": "Ruse",
+      "coord": [
+        43.854554,
+        25.970175
+      ],
+      "region": "eunuts3:BG323"
+    },
+    {
+      "id": "silistra",
+      "name": "Silistra",
+      "city": "Silistra",
+      "region": "eunuts3:BG325",
+      "coord": [
+        44.106444,
+        27.249323
+      ]
+    },
+    {
+      "id": "razgrad",
+      "name": "Razgrad",
+      "city": "Razgrad",
+      "region": "eunuts3:BG324",
+      "coord": [
+        43.522094,
+        26.536696
+      ]
+    }
+  ]
+}

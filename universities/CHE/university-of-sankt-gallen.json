@@ -1,0 +1,22 @@
+{
+  "id": "university-of-sankt-gallen",
+  "name": "University of Sankt Gallen",
+  "nameLocal": "Universität Sankt Gallen",
+  "countryIsoAlpha3": "CHE",
+  "address": "Sankt Gallen\n9000",
+  "city": "Sankt Gallen",
+  "region": "eunuts3:CH055",
+  "coord": [
+    47.431612,
+    9.374617
+  ],
+  "founded": "1898",
+  "web": "http://www.unisg.ch",
+  "references": [
+    "eter:CH0008",
+    "ror:https://ror.org/0561a3s31",
+    "whed:IAU-019368"
+  ],
+  "approximatePopulation": 8898,
+  "shortName": "HSG"
+}

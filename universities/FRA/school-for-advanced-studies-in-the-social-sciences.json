@@ -1,0 +1,65 @@
+{
+  "id": "school-for-advanced-studies-in-the-social-sciences",
+  "name": "School for advanced studies in the social sciences",
+  "nameLocal": "École des hautes études en sciences sociales",
+  "countryIsoAlpha3": "FRA",
+  "address": "Paris\n75006",
+  "city": "Paris",
+  "region": "eunuts3:FR101",
+  "coord": [
+    48.850185,
+    2.326931
+  ],
+  "founded": "1975",
+  "web": "http://www.ehess.fr/",
+  "references": [
+    "eter:FR0208",
+    "ror:https://ror.org/02d9dg697",
+    "whed:IAU-004038"
+  ],
+  "approximatePopulation": 1555,
+  "shortName": "EHESS",
+  "campuses": [
+    {
+      "id": "paris",
+      "type": "primary",
+      "name": "Paris",
+      "city": "Paris",
+      "coord": [
+        48.850185,
+        2.326931
+      ],
+      "region": "eunuts3:FR101"
+    },
+    {
+      "id": "lyon",
+      "name": "Lyon",
+      "city": "Lyon",
+      "region": "eunuts3:FRK26",
+      "coord": [
+        45.7507835216,
+        4.83627413457
+      ]
+    },
+    {
+      "id": "marseille",
+      "name": "Marseille",
+      "city": "Marseille",
+      "region": "eunuts3:FRL04",
+      "coord": [
+        43.275469,
+        5.39557
+      ]
+    },
+    {
+      "id": "toulouse",
+      "name": "Toulouse",
+      "city": "Toulouse",
+      "region": "eunuts3:FRJ23",
+      "coord": [
+        43.5781929807,
+        1.40072738306
+      ]
+    }
+  ]
+}

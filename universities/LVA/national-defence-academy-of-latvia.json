@@ -1,0 +1,21 @@
+{
+  "id": "national-defence-academy-of-latvia",
+  "name": "National Defence Academy of Latvia",
+  "nameLocal": "Latvijas Nacionālā aizsardzības akadēmija",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1014",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.99461,
+    24.17833
+  ],
+  "founded": "1992",
+  "web": "https://www.naa.mil.lv/lv",
+  "references": [
+    "eter:LV0064",
+    "ror:https://ror.org/01qxgsr72"
+  ],
+  "approximatePopulation": 262,
+  "shortName": "NAA"
+}

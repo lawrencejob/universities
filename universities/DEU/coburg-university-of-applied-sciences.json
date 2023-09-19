@@ -1,0 +1,20 @@
+{
+  "id": "coburg-university-of-applied-sciences",
+  "name": "Coburg University of Applied Sciences",
+  "nameLocal": "Hochschule für angewandte Wissenschaften Coburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Coburg\n96450",
+  "city": "Coburg",
+  "region": "eunuts3:DE243",
+  "coord": [
+    50.265013,
+    10.952359
+  ],
+  "founded": "1971",
+  "web": "http://www.hs-coburg.de",
+  "references": [
+    "eter:DE0225",
+    "ror:https://ror.org/02p5hsv84"
+  ],
+  "approximatePopulation": 5294
+}

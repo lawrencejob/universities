@@ -1,0 +1,45 @@
+{
+  "id": "university-of-the-basilicata",
+  "name": "University of the Basilicata",
+  "nameLocal": "Università degli Studi della BASILICATA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Potenza\n85100",
+  "city": "Potenza",
+  "region": "eunuts3:ITF51",
+  "coord": [
+    40.633633,
+    15.807199
+  ],
+  "founded": "1982",
+  "web": "http://www.unibas.it",
+  "references": [
+    "eter:IT0060",
+    "ror:https://ror.org/03tc05689",
+    "whed:IAU-018764"
+  ],
+  "approximatePopulation": 6128,
+  "shortName": "UNIBAS",
+  "campuses": [
+    {
+      "id": "potenza",
+      "type": "primary",
+      "name": "Potenza",
+      "city": "Potenza",
+      "coord": [
+        40.633633,
+        15.807199
+      ],
+      "region": "eunuts3:ITF51"
+    },
+    {
+      "id": "matera",
+      "name": "Matera",
+      "city": "Matera",
+      "region": "eunuts3:ITF52",
+      "coord": [
+        40.667934,
+        16.608941
+      ]
+    }
+  ]
+}

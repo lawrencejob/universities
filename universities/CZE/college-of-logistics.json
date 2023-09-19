@@ -1,0 +1,44 @@
+{
+  "id": "college-of-logistics",
+  "name": "College of Logistics",
+  "nameLocal": "Vysoká škola logistiky, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prerov\n750 02",
+  "city": "Prerov",
+  "region": "eunuts3:CZ071",
+  "coord": [
+    49.452506,
+    17.449342
+  ],
+  "founded": "2004",
+  "web": "http://www.vslg.cz/",
+  "references": [
+    "eter:CZ0059",
+    "whed:IAU-021085"
+  ],
+  "approximatePopulation": 600,
+  "shortName": "VSL",
+  "campuses": [
+    {
+      "id": "prerov",
+      "type": "primary",
+      "name": "Prerov",
+      "city": "Prerov",
+      "coord": [
+        49.452506,
+        17.449342
+      ],
+      "region": "eunuts3:CZ071"
+    },
+    {
+      "id": "prague",
+      "name": "Prague",
+      "city": "Prague",
+      "region": "eunuts3:CZ010",
+      "coord": [
+        50.118476,
+        14.450298
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "iohmip8l",
+  "name": "Institute of Hospitality Management in Prague 8, Ltd.",
+  "nameLocal": "Vysoká škola hotelová v Praze 8, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n181 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.135853,
+    14.422608
+  ],
+  "founded": "1999",
+  "web": "http://www.vsh.cz/",
+  "references": [
+    "eter:CZ0029",
+    "ror:https://ror.org/01q2qvt95",
+    "whed:IAU-021081"
+  ],
+  "approximatePopulation": 904,
+  "shortName": "VSH"
+}

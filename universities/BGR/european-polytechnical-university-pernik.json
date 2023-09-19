@@ -1,0 +1,22 @@
+{
+  "id": "european-polytechnical-university-pernik",
+  "name": "European Polytechnical University - Pernik",
+  "nameLocal": "Европейски политехнически университет - Перник",
+  "countryIsoAlpha3": "BGR",
+  "address": "Pernik\n2300",
+  "city": "Pernik",
+  "region": "eunuts3:BG414",
+  "coord": [
+    42.610903,
+    23.040543
+  ],
+  "founded": "2010",
+  "web": "http://epubg.eu/bulgaria/",
+  "references": [
+    "eter:BG0060",
+    "ror:https://ror.org/054y8ka78",
+    "whed:IAU-004862"
+  ],
+  "approximatePopulation": 47,
+  "shortName": "EPU"
+}

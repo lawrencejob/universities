@@ -1,0 +1,115 @@
+{
+  "id": "italian-university-line-iul",
+  "name": "Italian University Line - IUL",
+  "nameLocal": "Università Telematica \"ITALIAN UNIVERSITY LINE\" - IUL",
+  "countryIsoAlpha3": "ITA",
+  "address": "Firenze\n50122",
+  "city": "Firenze",
+  "region": "eunuts3:ITI14",
+  "coord": [
+    43.770633,
+    11.264264
+  ],
+  "founded": "2006",
+  "web": "http://www.iuline.it",
+  "references": [
+    "eter:IT0026",
+    "ror:https://ror.org/02wgnr390",
+    "whed:IAU-009668"
+  ],
+  "approximatePopulation": 1579,
+  "shortName": "IUL",
+  "campuses": [
+    {
+      "id": "firenze",
+      "type": "primary",
+      "name": "Firenze",
+      "city": "Firenze",
+      "coord": [
+        43.770633,
+        11.264264
+      ],
+      "region": "eunuts3:ITI14"
+    },
+    {
+      "id": "milano",
+      "name": "Milano",
+      "city": "Milano",
+      "region": "eunuts3:ITC4C",
+      "coord": [
+        45.457674,
+        9.18449
+      ]
+    },
+    {
+      "id": "venice",
+      "name": "Venice",
+      "city": "Venice",
+      "region": "eunuts3:ITH35",
+      "coord": [
+        45.510191,
+        12.209886
+      ]
+    },
+    {
+      "id": "santa-venerina",
+      "name": "Santa Venerina",
+      "city": "Santa Venerina",
+      "region": "eunuts3:ITG17",
+      "coord": [
+        37.685371,
+        15.135707
+      ]
+    },
+    {
+      "id": "palermo",
+      "name": "Palermo",
+      "city": "Palermo",
+      "region": "eunuts3:ITG12",
+      "coord": [
+        38.124958,
+        13.308565
+      ]
+    },
+    {
+      "id": "lecce",
+      "name": "Lecce",
+      "city": "Lecce",
+      "region": "eunuts3:ITF45",
+      "coord": [
+        40.359647,
+        18.171741
+      ]
+    },
+    {
+      "id": "genova",
+      "name": "Genova",
+      "city": "Genova",
+      "region": "eunuts3:ITC33",
+      "coord": [
+        44.410877,
+        8.962984
+      ]
+    },
+    {
+      "id": "avellino",
+      "name": "Avellino",
+      "city": "Avellino",
+      "region": "eunuts3:ITF34",
+      "coord": [
+        40.913731,
+        14.783103
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "city": "Dubai",
+      "region": "eunuts3:a",
+      "coord": [
+        25.200724,
+        55.269365
+      ]
+    }
+  ]
+}

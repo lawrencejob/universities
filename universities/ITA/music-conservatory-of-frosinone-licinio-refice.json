@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-frosinone-licinio-refice",
+  "name": "Music Conservatory of FROSINONE \"Licinio Refice\"",
+  "nameLocal": "Conservatorio di FROSINONE \"Licinio Refice\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Frosinone\n03100",
+  "city": "Frosinone",
+  "region": "eunuts3:ITI45",
+  "coord": [
+    41.633685,
+    13.325306
+  ],
+  "founded": "1974",
+  "web": "http://www.conservatorio-frosinone.it/",
+  "references": [
+    "eter:IT0161",
+    "ror:https://ror.org/02exn6h14"
+  ],
+  "approximatePopulation": 516
+}

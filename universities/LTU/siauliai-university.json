@@ -1,0 +1,22 @@
+{
+  "id": "siauliai-university",
+  "name": "Siauliai University",
+  "nameLocal": "Šiauliu universitetas",
+  "countryIsoAlpha3": "LTU",
+  "address": "Siauliai\n76285",
+  "city": "Siauliai",
+  "region": "eunuts3:LT026",
+  "coord": [
+    55.926316,
+    23.324466
+  ],
+  "founded": "1997",
+  "web": "http://www.su.lt",
+  "references": [
+    "eter:LT0015",
+    "ror:https://ror.org/033rfce62",
+    "whed:IAU-021869"
+  ],
+  "approximatePopulation": 1044,
+  "shortName": "ŠU"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "giresun-university",
+  "name": "Giresun University",
+  "nameLocal": "Giresun Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Giresun\n28200",
+  "city": "Giresun",
+  "region": "eunuts3:TR903",
+  "coord": [
+    40.916548,
+    38.322169
+  ],
+  "founded": "2006",
+  "web": "https://www.giresun.edu.tr/",
+  "references": [
+    "eter:TR0048",
+    "ror:https://ror.org/05szaq822",
+    "whed:IAU-006662"
+  ],
+  "approximatePopulation": 25939
+}

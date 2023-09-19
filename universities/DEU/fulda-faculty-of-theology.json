@@ -1,0 +1,21 @@
+{
+  "id": "fulda-faculty-of-theology",
+  "name": "Fulda Faculty of Theology",
+  "nameLocal": "Theologische Fakultät Fulda (rk)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Fulda\n36037",
+  "city": "Fulda",
+  "region": "eunuts3:DE732",
+  "coord": [
+    50.5546,
+    9.670919
+  ],
+  "founded": "1805",
+  "web": "http://www.thf-fulda.de",
+  "references": [
+    "eter:DE0122",
+    "ror:https://ror.org/04eejsy70"
+  ],
+  "approximatePopulation": 30,
+  "shortName": "THF Fulda"
+}

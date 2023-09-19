@@ -1,0 +1,45 @@
+{
+  "id": "polytechnic-institute-of-coimbra",
+  "name": "Polytechnic Institute of Coimbra",
+  "nameLocal": "Instituto Politécnico de Coimbra",
+  "countryIsoAlpha3": "PRT",
+  "address": "Coimbra\n3000-271",
+  "city": "Coimbra",
+  "region": "eunuts3:PT16E",
+  "coord": [
+    40.2049388888889,
+    -8.4156027777778
+  ],
+  "founded": "1979",
+  "web": "http://www.ipc.pt",
+  "references": [
+    "eter:PT0020",
+    "ror:https://ror.org/01n8x4993",
+    "whed:IAU-008810"
+  ],
+  "approximatePopulation": 10928,
+  "shortName": "IPC",
+  "campuses": [
+    {
+      "id": "coimbra",
+      "type": "primary",
+      "name": "Coimbra",
+      "city": "Coimbra",
+      "coord": [
+        40.2049388888889,
+        -8.4156027777778
+      ],
+      "region": "eunuts3:PT16E"
+    },
+    {
+      "id": "oliveira-do-hospital",
+      "name": "Oliveira do Hospital",
+      "city": "Oliveira do Hospital",
+      "region": "eunuts3:PT16E",
+      "coord": [
+        40.360479,
+        -7.856703
+      ]
+    }
+  ]
+}

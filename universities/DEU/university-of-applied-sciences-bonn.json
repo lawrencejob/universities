@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-sciences-bonn",
+  "name": "University of Applied Sciences - Bonn",
+  "nameLocal": "Hochschule der Sparkassen-Finanzgruppe Bonn (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bonn\n53113",
+  "city": "Bonn",
+  "region": "eunuts3:DEA22",
+  "coord": [
+    50.720903,
+    7.113109
+  ],
+  "founded": "2003",
+  "web": "http://www.s-hochschule.de",
+  "references": [
+    "eter:DE0324",
+    "ror:https://ror.org/04m2anh63",
+    "whed:IAU-007380"
+  ],
+  "approximatePopulation": 840
+}

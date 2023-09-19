@@ -1,0 +1,19 @@
+{
+  "id": "university-of-marne-la-vallee",
+  "name": "University of Marne la Vallée",
+  "nameLocal": "Université Paris-Est Marne-la-Vallée",
+  "countryIsoAlpha3": "FRA",
+  "address": "Champs-sur-Marne\n77454",
+  "city": "Champs-sur-Marne",
+  "region": "eunuts3:FR102",
+  "coord": [
+    48.8396265275,
+    2.58650936397
+  ],
+  "founded": "1991",
+  "web": "http://www.u-pem.fr/",
+  "references": [
+    "eter:FR0223"
+  ],
+  "shortName": "UPEM"
+}

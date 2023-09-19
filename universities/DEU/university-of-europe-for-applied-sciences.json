@@ -1,0 +1,55 @@
+{
+  "id": "university-of-europe-for-applied-sciences",
+  "name": "University of Europe for Applied Sciences",
+  "nameLocal": "University of Europe for Applied Sciences",
+  "countryIsoAlpha3": "DEU",
+  "address": "Iserlohn\n58636",
+  "city": "Iserlohn",
+  "region": "eunuts3:DEA58",
+  "coord": [
+    51.381761,
+    7.721855
+  ],
+  "founded": "2000",
+  "web": "https://www.ue-germany.com/en",
+  "references": [
+    "eter:DE0329",
+    "ror:https://ror.org/041w2kh96",
+    "whed:IAU-001850"
+  ],
+  "approximatePopulation": 2978,
+  "shortName": "UE",
+  "campuses": [
+    {
+      "id": "iserlohn",
+      "type": "primary",
+      "name": "Iserlohn",
+      "city": "Iserlohn",
+      "coord": [
+        51.381761,
+        7.721855
+      ],
+      "region": "eunuts3:DEA58"
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "city": "Berlin",
+      "region": "eunuts3:DE300",
+      "coord": [
+        52.506213,
+        13.378963
+      ]
+    },
+    {
+      "id": "hamburg",
+      "name": "Hamburg",
+      "city": "Hamburg",
+      "region": "eunuts3:DE600",
+      "coord": [
+        53.550855,
+        9.933096
+      ]
+    }
+  ]
+}

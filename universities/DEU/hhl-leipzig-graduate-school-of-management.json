@@ -1,0 +1,22 @@
+{
+  "id": "hhl-leipzig-graduate-school-of-management",
+  "name": "HHL Leipzig Graduate School of Management",
+  "nameLocal": "HHL Leipzig Graduate School of Management",
+  "countryIsoAlpha3": "DEU",
+  "address": "Leipzig\n04109",
+  "city": "Leipzig",
+  "region": "eunuts3:DED51",
+  "coord": [
+    51.339861,
+    12.350448
+  ],
+  "founded": "1898",
+  "web": "http://www.hhl.de",
+  "references": [
+    "eter:DE0101",
+    "ror:https://ror.org/00vjd4k74",
+    "whed:IAU-006976"
+  ],
+  "approximatePopulation": 555,
+  "shortName": "HHL"
+}

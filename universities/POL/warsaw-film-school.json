@@ -1,0 +1,21 @@
+{
+  "id": "warsaw-film-school",
+  "name": "Warsaw Film School",
+  "nameLocal": "Warszawska Szkoła Filmowa z siedzibą w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n01-518",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.261024,
+    20.992431
+  ],
+  "founded": "2004",
+  "web": "https://www.szkolafilmowa.pl/",
+  "references": [
+    "eter:PL0472",
+    "whed:IAU-027074"
+  ],
+  "approximatePopulation": 894,
+  "shortName": "WFS"
+}

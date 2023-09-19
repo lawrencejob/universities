@@ -1,0 +1,75 @@
+{
+  "id": "diaconia-university-of-applied-sciences",
+  "name": "Diaconia University of Applied Sciences",
+  "nameLocal": "Diakonia-ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Helsinki\n510",
+  "city": "Helsinki",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.199024,
+    24.969184
+  ],
+  "founded": "1996",
+  "web": "http://www.diak.fi/en/diak/",
+  "references": [
+    "eter:FI0623",
+    "ror:https://ror.org/04n5wkv72",
+    "whed:IAU-003724"
+  ],
+  "approximatePopulation": 3090,
+  "shortName": "Diak",
+  "campuses": [
+    {
+      "id": "helsinki",
+      "type": "primary",
+      "name": "Helsinki",
+      "city": "Helsinki",
+      "coord": [
+        60.199024,
+        24.969184
+      ],
+      "region": "eunuts3:FI1B1"
+    },
+    {
+      "id": "oulu",
+      "name": "Oulu",
+      "city": "Oulu",
+      "region": "eunuts3:FI1D9",
+      "coord": [
+        65.00897,
+        25.470855
+      ]
+    },
+    {
+      "id": "pieksaemaeki",
+      "name": "Pieksämäki",
+      "city": "Pieksämäki",
+      "region": "eunuts3:FI1D1",
+      "coord": [
+        62.303126,
+        27.127561
+      ]
+    },
+    {
+      "id": "pori",
+      "name": "Pori",
+      "city": "Pori",
+      "region": "eunuts3:FI196",
+      "coord": [
+        61.475392,
+        21.776821
+      ]
+    },
+    {
+      "id": "turku",
+      "name": "Turku",
+      "city": "Turku",
+      "region": "eunuts3:FI1C1",
+      "coord": [
+        60.452668,
+        22.300499
+      ]
+    }
+  ]
+}

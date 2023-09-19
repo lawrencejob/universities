@@ -1,0 +1,21 @@
+{
+  "id": "hochschule-fuer-finanzen-rheinland-pfalz",
+  "name": "Hochschule für Finanzen Rheinland-Pfalz",
+  "nameLocal": "Hochschule für Finanzen Rheinland-Pfalz",
+  "countryIsoAlpha3": "DEU",
+  "address": "Edenkoben\n67480",
+  "city": "Edenkoben",
+  "region": "eunuts3:DEB3H",
+  "coord": [
+    49.284157,
+    8.131164
+  ],
+  "founded": "1981",
+  "web": "https://landesfinanzschule-edenkoben.fin-rlp.de/startseite",
+  "references": [
+    "eter:DE0401",
+    "ror:https://ror.org/05d6z1532"
+  ],
+  "approximatePopulation": 719,
+  "shortName": "Hfin"
+}

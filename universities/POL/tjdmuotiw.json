@@ -1,0 +1,22 @@
+{
+  "id": "tjdmuotiw",
+  "name": "The Jarosław Dąbrowski Military University of Technology in Warsaw",
+  "nameLocal": "Wojskowa Akademia Techniczna im. Jarosława Dąbrowskiego w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n00-908",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.253183,
+    20.899642
+  ],
+  "founded": "1951",
+  "web": "http://www.wat.edu.pl/",
+  "references": [
+    "eter:PL0226",
+    "ror:https://ror.org/05fct5h31",
+    "whed:IAU-021321"
+  ],
+  "approximatePopulation": 5638,
+  "shortName": "WAT"
+}

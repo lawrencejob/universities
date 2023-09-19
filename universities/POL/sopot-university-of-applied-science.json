@@ -1,0 +1,45 @@
+{
+  "id": "sopot-university-of-applied-science",
+  "name": "Sopot University of Applied Science",
+  "nameLocal": "Sopocka Szkoła Wyższa",
+  "countryIsoAlpha3": "POL",
+  "address": "Sopot\n81-855",
+  "city": "Sopot",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.429067,
+    18.563837
+  ],
+  "founded": "2000",
+  "web": "https://www.ssw-sopot.pl/",
+  "references": [
+    "eter:PL0165",
+    "ror:https://ror.org/01n80c364",
+    "whed:IAU-015546"
+  ],
+  "approximatePopulation": 1377,
+  "shortName": "SSW",
+  "campuses": [
+    {
+      "id": "sopot",
+      "type": "primary",
+      "name": "Sopot",
+      "city": "Sopot",
+      "coord": [
+        54.429067,
+        18.563837
+      ],
+      "region": "eunuts3:PL633"
+    },
+    {
+      "id": "chojnice",
+      "name": "Chojnice",
+      "city": "Chojnice",
+      "region": "eunuts3:PL637",
+      "coord": [
+        53.699754,
+        17.569202
+      ]
+    }
+  ]
+}

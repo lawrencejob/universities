@@ -1,0 +1,45 @@
+{
+  "id": "university-of-macerata",
+  "name": "University of Macerata",
+  "nameLocal": "Università degli Studi di MACERATA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Macerata\n62100",
+  "city": "Macerata",
+  "region": "eunuts3:ITI33",
+  "coord": [
+    43.299102,
+    13.449853
+  ],
+  "founded": "1290",
+  "web": "http://www.unimc.it",
+  "references": [
+    "eter:IT0032",
+    "ror:https://ror.org/0001fmy77",
+    "whed:IAU-018780"
+  ],
+  "approximatePopulation": 10270,
+  "shortName": "UNIMC",
+  "campuses": [
+    {
+      "id": "macerata",
+      "type": "primary",
+      "name": "Macerata",
+      "city": "Macerata",
+      "coord": [
+        43.299102,
+        13.449853
+      ],
+      "region": "eunuts3:ITI33"
+    },
+    {
+      "id": "jesi",
+      "name": "Jesi",
+      "city": "Jesi",
+      "region": "eunuts3:ITI32",
+      "coord": [
+        43.521895,
+        13.242786
+      ]
+    }
+  ]
+}

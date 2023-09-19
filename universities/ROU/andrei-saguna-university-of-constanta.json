@@ -1,0 +1,21 @@
+{
+  "id": "andrei-saguna-university-of-constanta",
+  "name": "\"Andrei Saguna\" University of Constanta",
+  "nameLocal": "Universitatea \"Andrei Șaguna\" din Constanta",
+  "countryIsoAlpha3": "ROU",
+  "address": "Constanța\n900196",
+  "city": "Constanța",
+  "region": "eunuts3:RO223",
+  "coord": [
+    44.183504,
+    28.634866
+  ],
+  "founded": "2005",
+  "web": "http://www.andreisaguna.ro",
+  "references": [
+    "eter:RO0062",
+    "ror:https://ror.org/031p96b92",
+    "whed:IAU-019383"
+  ],
+  "shortName": "UAS"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "higher-institute-of-administration-and-languages",
+  "name": "Higher Institute of Administration and Languages",
+  "nameLocal": "Instituto Superior de Administração e Línguas",
+  "countryIsoAlpha3": "PRT",
+  "address": "Funchal\n9050-053",
+  "city": "Funchal",
+  "region": "eunuts3:PT300",
+  "coord": [
+    32.655669,
+    -16.910356
+  ],
+  "founded": "1980",
+  "web": "http://www.isal.pt",
+  "references": [
+    "eter:PT0122",
+    "ror:https://ror.org/003mte806"
+  ],
+  "approximatePopulation": 203,
+  "shortName": "ISAL"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-institute-of-health-sciences",
+  "name": "University Institute of Health Sciences",
+  "nameLocal": "Instituto Universitário de Ciências da Saúde",
+  "countryIsoAlpha3": "PRT",
+  "address": "Paredes\n4585-116",
+  "city": "Paredes",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.183509,
+    -8.445928
+  ],
+  "founded": "1989",
+  "web": "http://www.cespu.pt/ensino/ensino-universitario/",
+  "references": [
+    "eter:PT0052",
+    "ror:https://ror.org/00w7bj245",
+    "whed:IAU-026895"
+  ],
+  "approximatePopulation": 1495,
+  "shortName": "IUCS"
+}

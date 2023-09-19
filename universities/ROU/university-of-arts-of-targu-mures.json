@@ -1,0 +1,21 @@
+{
+  "id": "university-of-arts-of-targu-mures",
+  "name": "University of Arts of Targu Mures",
+  "nameLocal": "Universitatea de Arte din Târgu Mureș",
+  "countryIsoAlpha3": "ROU",
+  "address": "Târgu Mureș\n540057",
+  "city": "Târgu Mureș",
+  "region": "eunuts3:RO125",
+  "coord": [
+    46.5386222631283,
+    24.557743570916
+  ],
+  "founded": "1991",
+  "web": "http://www.uat.ro",
+  "references": [
+    "eter:RO0032",
+    "ror:https://ror.org/01bhwqa64",
+    "whed:IAU-019400"
+  ],
+  "shortName": "UAT"
+}

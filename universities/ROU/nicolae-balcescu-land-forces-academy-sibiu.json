@@ -1,0 +1,20 @@
+{
+  "id": "nicolae-balcescu-land-forces-academy-sibiu",
+  "name": "\"Nicolae Balcescu\" Land Forces Academy Sibiu",
+  "nameLocal": "Academia Forțelor Terestre \"Nicolae Bălcescu” din Sibiu",
+  "countryIsoAlpha3": "ROU",
+  "address": "Sibiu\n550170",
+  "city": "Sibiu",
+  "region": "eunuts3:RO126",
+  "coord": [
+    45.789053,
+    24.155357
+  ],
+  "founded": "1920",
+  "web": "http://www.armyacademy.ro/",
+  "references": [
+    "eter:RO0035",
+    "ror:https://ror.org/03kyen796"
+  ],
+  "shortName": "AFT"
+}

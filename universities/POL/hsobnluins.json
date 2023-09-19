@@ -1,0 +1,45 @@
+{
+  "id": "hsobnluins",
+  "name": "High School of Business - National Louis University in Nowy Sącz",
+  "nameLocal": "Wyższa Szkoła Biznesu - National Louis University z siedzibą w Nowym Sączu",
+  "countryIsoAlpha3": "POL",
+  "address": "Nowy Sącz\n33-300",
+  "city": "Nowy Sącz",
+  "region": "eunuts3:PL218",
+  "coord": [
+    49.600448,
+    20.689282
+  ],
+  "founded": "1991",
+  "web": "http://www.wsb-nlu.edu.pl/",
+  "references": [
+    "eter:PL0264",
+    "ror:https://ror.org/003rage82",
+    "whed:IAU-021391"
+  ],
+  "approximatePopulation": 2904,
+  "shortName": "WSB-NLU",
+  "campuses": [
+    {
+      "id": "nowy-sacz",
+      "type": "primary",
+      "name": "Nowy Sącz",
+      "city": "Nowy Sącz",
+      "coord": [
+        49.600448,
+        20.689282
+      ],
+      "region": "eunuts3:PL218"
+    },
+    {
+      "id": "tarnow",
+      "name": "Tarnów",
+      "city": "Tarnów",
+      "region": "eunuts3:PL217",
+      "coord": [
+        50.005325,
+        21.007149
+      ]
+    }
+  ]
+}

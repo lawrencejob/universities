@@ -1,0 +1,22 @@
+{
+  "id": "university-of-veterinary-medicine-in-kosice",
+  "name": "University of Veterinary Medicine in Košice",
+  "nameLocal": "Univerzita Veterinárskeho Lekárstva v Košiciach",
+  "countryIsoAlpha3": "SVK",
+  "address": "Košice\n041 81",
+  "city": "Košice",
+  "region": "eunuts3:SK042",
+  "coord": [
+    48.73844,
+    21.246007
+  ],
+  "founded": "1949",
+  "web": "http://www.uvlf.sk/en",
+  "references": [
+    "eter:SK0012",
+    "ror:https://ror.org/05btaka91",
+    "whed:IAU-020680"
+  ],
+  "approximatePopulation": 1750,
+  "shortName": "UVLF"
+}

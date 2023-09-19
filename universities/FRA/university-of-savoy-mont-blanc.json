@@ -1,0 +1,45 @@
+{
+  "id": "university-of-savoy-mont-blanc",
+  "name": "University of Savoy Mont Blanc",
+  "nameLocal": "Université de Savoie Mont Blanc",
+  "countryIsoAlpha3": "FRA",
+  "address": "Chambéry\n73011",
+  "city": "Chambéry",
+  "region": "eunuts3:FRK27",
+  "coord": [
+    45.5667752347,
+    5.91763958607
+  ],
+  "founded": "1979",
+  "web": "https://www.univ-smb.fr/",
+  "references": [
+    "eter:FR0170",
+    "ror:https://ror.org/04gqg1a07",
+    "whed:IAU-019644",
+    "eualliance:INT6044"
+  ],
+  "approximatePopulation": 14304,
+  "campuses": [
+    {
+      "id": "chambery",
+      "type": "primary",
+      "name": "Chambéry",
+      "city": "Chambéry",
+      "coord": [
+        45.5667752347,
+        5.91763958607
+      ],
+      "region": "eunuts3:FRK27"
+    },
+    {
+      "id": "annecy-le-vieux",
+      "name": "Annecy-le-Vieux",
+      "city": "Annecy-le-Vieux",
+      "region": "eunuts3:FRK28",
+      "coord": [
+        45.918796,
+        6.157341
+      ]
+    }
+  ]
+}

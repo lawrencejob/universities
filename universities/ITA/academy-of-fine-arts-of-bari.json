@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-bari",
+  "name": "Academy of fine arts of Bari",
+  "nameLocal": "Accademia delle Belle Arti di Bari",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bari\n70125",
+  "city": "Bari",
+  "region": "eunuts3:ITF47",
+  "coord": [
+    41.111022,
+    16.876423
+  ],
+  "founded": "1970",
+  "web": "http://www.accademiabelleartiba.it",
+  "references": [
+    "eter:IT0096",
+    "ror:https://ror.org/04vh8f825"
+  ],
+  "approximatePopulation": 638
+}

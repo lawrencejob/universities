@@ -1,0 +1,22 @@
+{
+  "id": "ted-university",
+  "name": "TED University",
+  "nameLocal": "TED Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06420",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.923249,
+    32.861672
+  ],
+  "founded": "2009",
+  "web": "https://www.tedu.edu.tr/en",
+  "references": [
+    "eter:TR0154",
+    "ror:https://ror.org/0285rh439",
+    "whed:IAU-024828"
+  ],
+  "approximatePopulation": 4402,
+  "shortName": "TEDU"
+}

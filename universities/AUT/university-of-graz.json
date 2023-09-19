@@ -1,0 +1,23 @@
+{
+  "id": "university-of-graz",
+  "name": "University of Graz",
+  "nameLocal": "Universität Graz",
+  "countryIsoAlpha3": "AUT",
+  "address": "Graz\n8010",
+  "city": "Graz",
+  "region": "eunuts3:AT221",
+  "coord": [
+    47.077783,
+    15.449916
+  ],
+  "founded": "1585",
+  "web": "http://www.uni-graz.at/",
+  "references": [
+    "eter:AT0002",
+    "ror:https://ror.org/01faaaf77",
+    "whed:IAU-010146",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 22146,
+  "shortName": "KFU Graz"
+}

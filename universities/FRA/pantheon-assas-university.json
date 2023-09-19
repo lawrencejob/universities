@@ -1,0 +1,44 @@
+{
+  "id": "pantheon-assas-university",
+  "name": "Pantheon-Assas University",
+  "nameLocal": "Université Panthéon-Assas",
+  "countryIsoAlpha3": "FRA",
+  "address": "Paris\n75231",
+  "city": "Paris",
+  "region": "eunuts3:FR101",
+  "coord": [
+    48.8468015806,
+    2.34487583162
+  ],
+  "founded": "1971",
+  "web": "http://www.u-paris2.fr/",
+  "references": [
+    "eter:FR0175",
+    "ror:https://ror.org/04qb2qm38",
+    "whed:IAU-019794"
+  ],
+  "approximatePopulation": 15416,
+  "campuses": [
+    {
+      "id": "paris",
+      "type": "primary",
+      "name": "Paris",
+      "city": "Paris",
+      "coord": [
+        48.8468015806,
+        2.34487583162
+      ],
+      "region": "eunuts3:FR101"
+    },
+    {
+      "id": "melun",
+      "name": "Melun",
+      "city": "Melun",
+      "region": "eunuts3:FR102",
+      "coord": [
+        48.5375650695,
+        2.65203389167
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "faofaogl",
+  "name": "Free Academy of fine arts of GENOVA \"Accademia Ligustica\"",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di GENOVA \"Accademia Ligustica\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Genova\n16121",
+  "city": "Genova",
+  "region": "eunuts3:ITC33",
+  "coord": [
+    44.407173,
+    8.934024
+  ],
+  "founded": "1751",
+  "web": "http://www.accademialigustica.it",
+  "references": [
+    "eter:IT0123"
+  ],
+  "approximatePopulation": 513
+}

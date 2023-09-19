@@ -1,0 +1,22 @@
+{
+  "id": "polytechnic-institute-of-setubal",
+  "name": "Polytechnic Institute of Setúbal",
+  "nameLocal": "Instituto Politécnico de Setúbal",
+  "countryIsoAlpha3": "PRT",
+  "address": "Setúbal\n2910-761",
+  "city": "Setúbal",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.5217333333333,
+    -8.8378666666667
+  ],
+  "founded": "1979",
+  "web": "http://www.ips.pt",
+  "references": [
+    "eter:PT0027",
+    "ror:https://ror.org/01bvjz807",
+    "whed:IAU-008816",
+    "eualliance:INT6025"
+  ],
+  "approximatePopulation": 7020
+}

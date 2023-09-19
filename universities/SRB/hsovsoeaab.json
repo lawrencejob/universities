@@ -1,0 +1,20 @@
+{
+  "id": "hsovsoeaab",
+  "name": "Higher School of Vocational Studies of Economics and Administration - Belgrade",
+  "nameLocal": "Visoka škola strukovnih studija za ekonomiju i upravu",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11050",
+  "city": "Belgrade",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.76308,
+    20.481452
+  ],
+  "founded": "2006",
+  "web": "http://rafin.edu.rs/en/home/",
+  "references": [
+    "eter:RS0045"
+  ],
+  "approximatePopulation": 161,
+  "shortName": "R&B College"
+}

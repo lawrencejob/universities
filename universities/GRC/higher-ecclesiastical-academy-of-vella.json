@@ -1,0 +1,21 @@
+{
+  "id": "higher-ecclesiastical-academy-of-vella",
+  "name": "Higher Ecclesiastical Academy Of Vella",
+  "nameLocal": "Ανωτατη Εκκλησιαστικη Ακαδημια Βελλας Ιωαννινων",
+  "countryIsoAlpha3": "GRC",
+  "address": "Kalpaki\n45001",
+  "city": "Kalpaki",
+  "region": "eunuts3:EL543",
+  "coord": [
+    39.884658,
+    20.631544
+  ],
+  "founded": "1911",
+  "web": "http://www.aeavellas.gr/main/el/index.php",
+  "references": [
+    "eter:GR0059",
+    "ror:https://ror.org/03rvrbb45"
+  ],
+  "approximatePopulation": 493,
+  "shortName": "AEAVELLAS"
+}

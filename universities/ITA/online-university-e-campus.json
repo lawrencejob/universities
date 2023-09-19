@@ -1,0 +1,144 @@
+{
+  "id": "online-university-e-campus",
+  "name": "Online University \"e-Campus\"",
+  "nameLocal": "Università Telematica \"E-CAMPUS\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Novedrate\n22060",
+  "city": "Novedrate",
+  "region": "eunuts3:ITC42",
+  "coord": [
+    45.698237,
+    9.120381
+  ],
+  "founded": "2006",
+  "web": "http://www.uniecampus.it",
+  "references": [
+    "eter:IT0049",
+    "whed:IAU-018825"
+  ],
+  "approximatePopulation": 43900,
+  "shortName": "UNIECAMPUS",
+  "campuses": [
+    {
+      "id": "novedrate",
+      "type": "primary",
+      "name": "Novedrate",
+      "city": "Novedrate",
+      "coord": [
+        45.698237,
+        9.120381
+      ],
+      "region": "eunuts3:ITC42"
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "city": "Rome",
+      "region": "eunuts3:ITI43",
+      "coord": [
+        41.882053,
+        12.518626
+      ]
+    },
+    {
+      "id": "firenze",
+      "name": "Firenze",
+      "city": "Firenze",
+      "region": "eunuts3:ITI14",
+      "coord": [
+        43.782471,
+        11.260706
+      ]
+    },
+    {
+      "id": "torino",
+      "name": "Torino",
+      "city": "Torino",
+      "region": "eunuts3:ITC11",
+      "coord": [
+        45.060213,
+        7.661179
+      ]
+    },
+    {
+      "id": "padua",
+      "name": "Padua",
+      "city": "Padua",
+      "region": "eunuts3:ITH36",
+      "coord": [
+        45.412237,
+        11.884659
+      ]
+    },
+    {
+      "id": "naples",
+      "name": "Naples",
+      "city": "Naples",
+      "region": "eunuts3:ITF33",
+      "coord": [
+        40.843094,
+        14.256104
+      ]
+    },
+    {
+      "id": "bari",
+      "name": "Bari",
+      "city": "Bari",
+      "region": "eunuts3:ITF47",
+      "coord": [
+        41.111339,
+        16.862952
+      ]
+    },
+    {
+      "id": "reggio-calabria",
+      "name": "Reggio Calabria",
+      "city": "Reggio Calabria",
+      "region": "eunuts3:ITF65",
+      "coord": [
+        38.106687,
+        15.640886
+      ]
+    },
+    {
+      "id": "palermo",
+      "name": "Palermo",
+      "city": "Palermo",
+      "region": "eunuts3:ITG12",
+      "coord": [
+        38.123958,
+        13.35686
+      ]
+    },
+    {
+      "id": "catania",
+      "name": "Catania",
+      "city": "Catania",
+      "region": "eunuts3:ITG17",
+      "coord": [
+        37.517631,
+        15.09744
+      ]
+    },
+    {
+      "id": "cagliari",
+      "name": "Cagliari",
+      "city": "Cagliari",
+      "region": "eunuts3:ITG2F",
+      "coord": [
+        39.213585,
+        9.115937
+      ]
+    },
+    {
+      "id": "milano",
+      "name": "Milano",
+      "city": "Milano",
+      "region": "eunuts3:ITC4C",
+      "coord": [
+        45.499943,
+        9.219888
+      ]
+    }
+  ]
+}

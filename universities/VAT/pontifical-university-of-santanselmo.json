@@ -1,0 +1,20 @@
+{
+  "id": "pontifical-university-of-santanselmo",
+  "name": "Pontifical University of Sant'Anselmo",
+  "nameLocal": "Pontificio Ateneo S. Anselmo",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00153",
+  "city": "Rome",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.883056,
+    12.478889
+  ],
+  "founded": "1887",
+  "web": "https://ateneo.anselmianum.com",
+  "references": [
+    "eter:VA0008",
+    "ror:https://ror.org/02pn9ep17"
+  ],
+  "shortName": "Anselmianum"
+}

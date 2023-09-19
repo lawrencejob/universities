@@ -1,0 +1,20 @@
+{
+  "id": "hsovsfitb",
+  "name": "Higher school of Vocational Studies for Information Technologies - Belgrade (Zemun)",
+  "nameLocal": "Visoka škola strukovnih studija za informacione tehnologije",
+  "countryIsoAlpha3": "SRB",
+  "address": "Zemun\n11080",
+  "city": "Zemun",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.84856,
+    20.404754
+  ],
+  "founded": "2006",
+  "web": "http://eng.its.edu.rs/",
+  "references": [
+    "eter:RS0038"
+  ],
+  "approximatePopulation": 1813,
+  "shortName": "ITS"
+}

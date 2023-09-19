@@ -1,23 +1,23 @@
 {
   "id": "university-college-cork",
   "name": "University College Cork",
-  "shortName": "UCC",
-  "web": "https://ucc.ie",
-  "founded": "1845",
-  "approximatePopulation": 17727,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    51.8921,
-    -8.49322
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "University College Cork",
   "countryIsoAlpha3": "IRL",
-  "nearestCity": "Cork",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Cork\nT12 YN60",
+  "city": "Cork",
+  "region": "eunuts3:IE053",
+  "coord": [
+    51.891878,
+    -8.493827
+  ],
+  "founded": "1845",
+  "web": "http://www.ucc.ie",
+  "references": [
+    "eter:IE0002",
+    "ror:https://ror.org/03265fv13",
+    "whed:IAU-013067-013068",
+    "eualliance:INT6043"
+  ],
+  "approximatePopulation": 21070,
+  "shortName": "UCC"
 }

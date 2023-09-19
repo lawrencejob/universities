@@ -1,0 +1,21 @@
+{
+  "id": "stefan-cel-mare-university-of-suceava",
+  "name": "\"Stefan cel Mare\" University of Suceava",
+  "nameLocal": "Universitatea „Ștefan cel Mare” din Suceava",
+  "countryIsoAlpha3": "ROU",
+  "address": "Suceava\n720229",
+  "city": "Suceava",
+  "region": "eunuts3:RO215",
+  "coord": [
+    47.641207,
+    26.244297
+  ],
+  "founded": "1990",
+  "web": "http://www.usv.ro",
+  "references": [
+    "eter:RO0036",
+    "ror:https://ror.org/035pkj773",
+    "whed:IAU-019476"
+  ],
+  "shortName": "USV"
+}

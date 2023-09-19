@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-bologna",
+  "name": "Academy of fine arts of Bologna",
+  "nameLocal": "Accademia delle Belle Arti di Bologna",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bologna\n40126",
+  "city": "Bologna",
+  "region": "eunuts3:ITH55",
+  "coord": [
+    44.497836,
+    11.353167
+  ],
+  "founded": "1710",
+  "web": "http://www.ababo.it",
+  "references": [
+    "eter:IT0097",
+    "ror:https://ror.org/04rqr4m92"
+  ],
+  "approximatePopulation": 1884
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hugo-kollataj-agricultural-university-of-cracow",
+  "name": "Hugo Kołłątaj Agricultural University of Cracow",
+  "nameLocal": "Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n31-120",
+  "city": "Kraków",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.064892,
+    19.924749
+  ],
+  "founded": "1953",
+  "web": "https://urk.edu.pl/",
+  "references": [
+    "eter:PL0206",
+    "whed:IAU-020735"
+  ],
+  "approximatePopulation": 8001
+}

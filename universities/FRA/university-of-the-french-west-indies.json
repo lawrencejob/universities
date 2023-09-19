@@ -1,0 +1,53 @@
+{
+  "id": "university-of-the-french-west-indies",
+  "name": "University of the French West Indies",
+  "nameLocal": "Université des Antilles",
+  "countryIsoAlpha3": "FRA",
+  "address": "Pointe-à-Pitre\n97157",
+  "city": "Pointe-à-Pitre",
+  "region": "eunuts3:FRY10",
+  "coord": [
+    16.2248509582,
+    -61.532260604
+  ],
+  "founded": "1970",
+  "web": "http://www.univ-antilles.fr/",
+  "references": [
+    "eter:FR0282",
+    "whed:IAU-019670"
+  ],
+  "approximatePopulation": 12992,
+  "campuses": [
+    {
+      "id": "pointe-a-pitre",
+      "type": "primary",
+      "name": "Pointe-à-Pitre",
+      "city": "Pointe-à-Pitre",
+      "coord": [
+        16.2248509582,
+        -61.532260604
+      ],
+      "region": "eunuts3:FRY10"
+    },
+    {
+      "id": "cayenne",
+      "name": "Cayenne",
+      "city": "Cayenne",
+      "region": "eunuts3:FRY30",
+      "coord": [
+        4.94050146707,
+        -52.322113683
+      ]
+    },
+    {
+      "id": "schoelcher",
+      "name": "Schoelcher",
+      "city": "Schoelcher",
+      "region": "eunuts3:FRY20",
+      "coord": [
+        14.6160689539,
+        -61.1023660801
+      ]
+    }
+  ]
+}

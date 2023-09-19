@@ -1,0 +1,21 @@
+{
+  "id": "srh-university-berlin",
+  "name": "SRH University Berlin",
+  "nameLocal": "SRH Hochschule Berlin (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10587",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.513951,
+    13.322063
+  ],
+  "founded": "2002",
+  "web": "https://www.srh-berlin.de/en/",
+  "references": [
+    "eter:DE0258",
+    "ror:https://ror.org/01prjcc04",
+    "whed:IAU-015698"
+  ],
+  "approximatePopulation": 2446
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-saarbruecken",
+  "name": "University of Applied Sciences Saarbrücken",
+  "nameLocal": "Hochschule für Technik und Wirtschaft des Saarlandes Saarbrücken",
+  "countryIsoAlpha3": "DEU",
+  "address": "Saarbrücken\n66117",
+  "city": "Saarbrücken",
+  "region": "eunuts3:DEC01",
+  "coord": [
+    49.235746,
+    6.976061
+  ],
+  "founded": "1946",
+  "web": "https://www.htwsaar.de/",
+  "references": [
+    "eter:DE0344",
+    "ror:https://ror.org/02ge27m07",
+    "whed:IAU-007431"
+  ],
+  "approximatePopulation": 6039,
+  "shortName": "Htw Saar"
+}

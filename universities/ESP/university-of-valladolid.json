@@ -1,0 +1,65 @@
+{
+  "id": "university-of-valladolid",
+  "name": "University of Valladolid",
+  "nameLocal": "Universidad de Valladolid",
+  "countryIsoAlpha3": "ESP",
+  "address": "Valladolid\n47000",
+  "city": "Valladolid",
+  "region": "eunuts3:ES418",
+  "coord": [
+    41.651574,
+    -4.720115
+  ],
+  "founded": "1346",
+  "web": "http://www.uva.es/",
+  "references": [
+    "eter:ES0032",
+    "ror:https://ror.org/01fvbaw18",
+    "whed:IAU-017622"
+  ],
+  "approximatePopulation": 19867,
+  "shortName": "UVA",
+  "campuses": [
+    {
+      "id": "valladolid",
+      "type": "primary",
+      "name": "Valladolid",
+      "city": "Valladolid",
+      "coord": [
+        41.651574,
+        -4.720115
+      ],
+      "region": "eunuts3:ES418"
+    },
+    {
+      "id": "palencia",
+      "name": "Palencia",
+      "city": "Palencia",
+      "region": "eunuts3:ES414",
+      "coord": [
+        41.986578,
+        -4.516947
+      ]
+    },
+    {
+      "id": "segovia",
+      "name": "Segovia",
+      "city": "Segovia",
+      "region": "eunuts3:ES416",
+      "coord": [
+        40.943082,
+        -4.113828
+      ]
+    },
+    {
+      "id": "soria",
+      "name": "Soria",
+      "city": "Soria",
+      "region": "eunuts3:ES417",
+      "coord": [
+        41.753375,
+        -2.470632
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bialystok-university-of-technology",
+  "name": "Białystok University of Technology",
+  "nameLocal": "Politechnika Białostocka",
+  "countryIsoAlpha3": "POL",
+  "address": "Białystok\n15-351",
+  "city": "Białystok",
+  "region": "eunuts3:PL841",
+  "coord": [
+    53.116904,
+    23.145995
+  ],
+  "founded": "1949",
+  "web": "http://www.pb.edu.pl/",
+  "references": [
+    "eter:PL0133",
+    "ror:https://ror.org/02bzfsy61",
+    "whed:IAU-013560"
+  ],
+  "approximatePopulation": 7092,
+  "campuses": [
+    {
+      "id": "bialystok",
+      "type": "primary",
+      "name": "Białystok",
+      "city": "Białystok",
+      "coord": [
+        53.116904,
+        23.145995
+      ],
+      "region": "eunuts3:PL841"
+    },
+    {
+      "id": "hajnowka",
+      "name": "Hajnówka",
+      "city": "Hajnówka",
+      "region": "eunuts3:PL842",
+      "coord": [
+        52.736143,
+        23.591493
+      ]
+    }
+  ]
+}

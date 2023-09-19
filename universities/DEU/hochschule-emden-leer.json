@@ -1,0 +1,44 @@
+{
+  "id": "hochschule-emden-leer",
+  "name": "Hochschule Emden/Leer",
+  "nameLocal": "Hochschule Emden/Leer",
+  "countryIsoAlpha3": "DEU",
+  "address": "Emden\n26723",
+  "city": "Emden",
+  "region": "eunuts3:DE942",
+  "coord": [
+    53.367806,
+    7.182373
+  ],
+  "founded": "2009",
+  "web": "http://www.hs-emden-leer.de/",
+  "references": [
+    "eter:DE0414",
+    "ror:https://ror.org/01bc76c69",
+    "whed:IAU-004936"
+  ],
+  "approximatePopulation": 4535,
+  "campuses": [
+    {
+      "id": "emden",
+      "type": "primary",
+      "name": "Emden",
+      "city": "Emden",
+      "coord": [
+        53.367806,
+        7.182373
+      ],
+      "region": "eunuts3:DE942"
+    },
+    {
+      "id": "leer",
+      "name": "Leer",
+      "city": "Leer",
+      "region": "eunuts3:DE94C",
+      "coord": [
+        53.232643,
+        7.456967
+      ]
+    }
+  ]
+}

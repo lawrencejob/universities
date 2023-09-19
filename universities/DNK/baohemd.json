@@ -1,0 +1,44 @@
+{
+  "id": "baohemd",
+  "name": "Business Academy of higher education MidWest (in Danish)",
+  "nameLocal": "Erhvervsakademi Midtvest",
+  "countryIsoAlpha3": "DNK",
+  "address": "Herning\n7400",
+  "city": "Herning",
+  "region": "eunuts3:DK041",
+  "coord": [
+    56.138557,
+    8.967322
+  ],
+  "founded": "2009",
+  "web": "http://www.eamv.dk/",
+  "references": [
+    "eter:DK0030",
+    "ror:https://ror.org/03xj8qc33"
+  ],
+  "approximatePopulation": 787,
+  "shortName": "EAMV",
+  "campuses": [
+    {
+      "id": "herning",
+      "type": "primary",
+      "name": "Herning",
+      "city": "Herning",
+      "coord": [
+        56.138557,
+        8.967322
+      ],
+      "region": "eunuts3:DK041"
+    },
+    {
+      "id": "holstebro",
+      "name": "Holstebro",
+      "city": "Holstebro",
+      "region": "eunuts3:DK041",
+      "coord": [
+        56.3758,
+        8.604816
+      ]
+    }
+  ]
+}

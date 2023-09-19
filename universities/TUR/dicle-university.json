@@ -1,0 +1,21 @@
+{
+  "id": "dicle-university",
+  "name": "Dicle University",
+  "nameLocal": "Dicle Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Diyarbakır\n21280",
+  "city": "Diyarbakır",
+  "region": "eunuts3:TRC22",
+  "coord": [
+    37.92034,
+    40.265833
+  ],
+  "founded": "1974",
+  "web": "http://www.dicle.edu.tr/default.aspx",
+  "references": [
+    "eter:TR0033",
+    "ror:https://ror.org/0257dtg16",
+    "whed:IAU-003729"
+  ],
+  "approximatePopulation": 30049
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ramon-llull-university",
+  "name": "Ramon Llull University",
+  "nameLocal": "Universitat Ramón Llull",
+  "countryIsoAlpha3": "ESP",
+  "address": "Barcelona\n08022",
+  "city": "Barcelona",
+  "region": "eunuts3:ES511",
+  "coord": [
+    41.411886,
+    2.131169
+  ],
+  "founded": "1990",
+  "web": "http://www.url.es",
+  "references": [
+    "eter:ES0077",
+    "ror:https://ror.org/04p9k2z50",
+    "whed:IAU-019362"
+  ],
+  "approximatePopulation": 16686,
+  "shortName": "URLL",
+  "campuses": [
+    {
+      "id": "barcelona",
+      "type": "primary",
+      "name": "Barcelona",
+      "city": "Barcelona",
+      "coord": [
+        41.411886,
+        2.131169
+      ],
+      "region": "eunuts3:ES511"
+    },
+    {
+      "id": "tarragona",
+      "name": "Tarragona",
+      "city": "Tarragona",
+      "region": "eunuts3:ES514",
+      "coord": [
+        41.134729,
+        1.246066
+      ]
+    }
+  ]
+}

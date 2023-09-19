@@ -1,0 +1,22 @@
+{
+  "id": "ibmsebesi",
+  "name": "ICHEC Brussels Management School - ECAM Business Engineering school - ISFSC",
+  "nameLocal": "Haute Ecole ICHEC - ECAM - ISFSC",
+  "countryIsoAlpha3": "BEL",
+  "address": "Brussels\n1150",
+  "city": "Brussels",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.8384717,
+    4.4085494
+  ],
+  "founded": "1995",
+  "web": "https://www.ichec.be/en",
+  "references": [
+    "eter:BE0011",
+    "ror:https://ror.org/01kdhhd16",
+    "whed:IAU-007076"
+  ],
+  "approximatePopulation": 5263,
+  "shortName": "HE ICHEC - ECAM - ISFSC"
+}

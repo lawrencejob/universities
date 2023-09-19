@@ -1,0 +1,21 @@
+{
+  "id": "istanbul-29-mayis-university",
+  "name": "İstanbul 29 Mayıs University",
+  "nameLocal": "İstanbul 29 Mayıs Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34764",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.032144,
+    29.099103
+  ],
+  "founded": "2010",
+  "web": "https://english.29mayis.edu.tr/",
+  "references": [
+    "eter:TR0126",
+    "ror:https://ror.org/014bh1q35",
+    "whed:IAU-009650"
+  ],
+  "approximatePopulation": 2081
+}

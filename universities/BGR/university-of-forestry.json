@@ -1,0 +1,22 @@
+{
+  "id": "university-of-forestry",
+  "name": "University of Forestry",
+  "nameLocal": "Лесотехнически университет",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.653718,
+    23.358636
+  ],
+  "founded": "1953",
+  "web": "https://ltu.bg/en/",
+  "references": [
+    "eter:BG0032",
+    "ror:https://ror.org/033t8gt11",
+    "whed:IAU-010913"
+  ],
+  "approximatePopulation": 2451,
+  "shortName": "LTU"
+}

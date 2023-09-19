@@ -1,0 +1,21 @@
+{
+  "id": "jakshveil",
+  "name": "Jan Amos Komieński State Higher Vocational Education in Leszno",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa im. Jana Amosa Komeńskiego w Lesznie",
+  "countryIsoAlpha3": "POL",
+  "address": "Leszno\n64-100",
+  "city": "Leszno",
+  "region": "eunuts3:PL417",
+  "coord": [
+    51.849044,
+    16.579958
+  ],
+  "founded": "1999",
+  "web": "http://www.pwsz.edu.pl/",
+  "references": [
+    "eter:PL0096",
+    "ror:https://ror.org/02vnvpc56",
+    "whed:IAU-013342"
+  ],
+  "approximatePopulation": 1620
+}

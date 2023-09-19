@@ -1,0 +1,22 @@
+{
+  "id": "kore-university-of-enna-uke",
+  "name": "Kore University of Enna (UKE)",
+  "nameLocal": "UKE - Università Kore di ENNA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Enna\n94100",
+  "city": "Enna",
+  "region": "eunuts3:ITG16",
+  "coord": [
+    37.553656,
+    14.294141
+  ],
+  "founded": "2004",
+  "web": "http://www.unikore.it",
+  "references": [
+    "eter:IT0022",
+    "ror:https://ror.org/04vd28p53",
+    "whed:IAU-010942"
+  ],
+  "approximatePopulation": 4840,
+  "shortName": "UKE"
+}

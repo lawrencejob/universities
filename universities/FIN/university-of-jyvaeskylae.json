@@ -1,0 +1,22 @@
+{
+  "id": "university-of-jyvaeskylae",
+  "name": "University of Jyväskylä",
+  "nameLocal": "Jyväskylän yliopisto",
+  "countryIsoAlpha3": "FIN",
+  "address": "Jyväskylä\n40014",
+  "city": "Jyväskylä",
+  "region": "eunuts3:FI193",
+  "coord": [
+    62.236532,
+    25.731634
+  ],
+  "founded": "1966",
+  "web": "http://www.jyu.fi/en/",
+  "references": [
+    "eter:FI0006",
+    "ror:https://ror.org/05n3dz165",
+    "whed:IAU-010028"
+  ],
+  "approximatePopulation": 12521,
+  "shortName": "JY"
+}

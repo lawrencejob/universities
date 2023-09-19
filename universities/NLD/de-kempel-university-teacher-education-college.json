@@ -1,0 +1,21 @@
+{
+  "id": "de-kempel-university-teacher-education-college",
+  "name": "De Kempel University Teacher Education College",
+  "nameLocal": "Hogeschool De Kempel",
+  "countryIsoAlpha3": "NLD",
+  "address": "Helmond\n5709 AH",
+  "city": "Helmond",
+  "region": "eunuts3:NL414",
+  "coord": [
+    51.470866,
+    5.709779
+  ],
+  "founded": "1986",
+  "web": "http://www.kempel.nl/",
+  "references": [
+    "eter:NL0037",
+    "ror:https://ror.org/056k6yz11",
+    "whed:IAU-007471"
+  ],
+  "approximatePopulation": 925
+}

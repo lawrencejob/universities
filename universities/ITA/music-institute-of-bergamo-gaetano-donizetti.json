@@ -1,0 +1,19 @@
+{
+  "id": "music-institute-of-bergamo-gaetano-donizetti",
+  "name": "Music Institute of BERGAMO \"Gaetano Donizetti\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di BERGAMO \"Gaetano Donizetti\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bergamo\n24122",
+  "city": "Bergamo",
+  "region": "eunuts3:ITC46",
+  "coord": [
+    45.688536,
+    9.664058
+  ],
+  "founded": "1958",
+  "web": "http://www.consbg.it/",
+  "references": [
+    "eter:IT0198"
+  ],
+  "approximatePopulation": 202
+}

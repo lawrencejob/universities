@@ -1,0 +1,19 @@
+{
+  "id": "academy-of-fine-arts-of-napoli",
+  "name": "Academy of fine arts of Napoli",
+  "nameLocal": "Accademia delle Belle Arti di Napoli",
+  "countryIsoAlpha3": "ITA",
+  "address": "Naples\n80138",
+  "city": "Naples",
+  "region": "eunuts3:ITF33",
+  "coord": [
+    40.851565,
+    14.251478
+  ],
+  "founded": "1752",
+  "web": "http://www.abana.it/it/",
+  "references": [
+    "eter:IT0108"
+  ],
+  "approximatePopulation": 3275
+}

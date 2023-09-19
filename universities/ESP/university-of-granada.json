@@ -1,0 +1,56 @@
+{
+  "id": "university-of-granada",
+  "name": "University of Granada",
+  "nameLocal": "Universidad de Granada",
+  "countryIsoAlpha3": "ESP",
+  "address": "Granada\n18010",
+  "city": "Granada",
+  "region": "eunuts3:ES614",
+  "coord": [
+    37.183949,
+    -3.601022
+  ],
+  "founded": "1531",
+  "web": "http://www.ugr.es",
+  "references": [
+    "eter:ES0004",
+    "ror:https://ror.org/04njjy449",
+    "whed:IAU-017460",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 49685,
+  "shortName": "UGR",
+  "campuses": [
+    {
+      "id": "granada",
+      "type": "primary",
+      "name": "Granada",
+      "city": "Granada",
+      "coord": [
+        37.183949,
+        -3.601022
+      ],
+      "region": "eunuts3:ES614"
+    },
+    {
+      "id": "ceuta",
+      "name": "Ceuta",
+      "city": "Ceuta",
+      "region": "eunuts3:ES630",
+      "coord": [
+        35.89103,
+        -5.299661
+      ]
+    },
+    {
+      "id": "melilla",
+      "name": "Melilla",
+      "city": "Melilla",
+      "region": "eunuts3:ES640",
+      "coord": [
+        35.289784,
+        -2.953137
+      ]
+    }
+  ]
+}

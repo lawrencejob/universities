@@ -1,0 +1,21 @@
+{
+  "id": "atatuerk-university",
+  "name": "Atatürk University",
+  "nameLocal": "Atatürk Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Erzurum\n25240",
+  "city": "Erzurum",
+  "region": "eunuts3:TRA11",
+  "coord": [
+    39.901253,
+    41.248196
+  ],
+  "founded": "1957",
+  "web": "https://www.atauni.edu.tr/en/index",
+  "references": [
+    "eter:TR0016",
+    "ror:https://ror.org/03je5c526",
+    "whed:IAU-001247"
+  ],
+  "approximatePopulation": 492632
+}

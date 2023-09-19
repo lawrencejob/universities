@@ -1,0 +1,44 @@
+{
+  "id": "university-of-applied-sciences-burgenland",
+  "name": "University of Applied Sciences Burgenland",
+  "nameLocal": "Fachhochschule Burgenland GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Eisenstadt\n7000",
+  "city": "Eisenstadt",
+  "region": "eunuts3:AT112",
+  "coord": [
+    47.829455,
+    16.535033
+  ],
+  "founded": "1994",
+  "web": "http://www.fh-burgenland.at/",
+  "references": [
+    "eter:AT0049",
+    "ror:https://ror.org/00t6gnv18",
+    "whed:IAU-004920"
+  ],
+  "approximatePopulation": 5322,
+  "campuses": [
+    {
+      "id": "eisenstadt",
+      "type": "primary",
+      "name": "Eisenstadt",
+      "city": "Eisenstadt",
+      "coord": [
+        47.829455,
+        16.535033
+      ],
+      "region": "eunuts3:AT112"
+    },
+    {
+      "id": "pinkafeld",
+      "name": "Pinkafeld",
+      "city": "Pinkafeld",
+      "region": "eunuts3:AT113",
+      "coord": [
+        47.36252,
+        16.126769
+      ]
+    }
+  ]
+}

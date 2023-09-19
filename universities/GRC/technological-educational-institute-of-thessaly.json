@@ -1,0 +1,44 @@
+{
+  "id": "technological-educational-institute-of-thessaly",
+  "name": "Technological Educational Institute of Thessaly",
+  "nameLocal": "Τεχνολογικό Εκπαιδευτικό Ίδρυμα Θεσσαλίας",
+  "countryIsoAlpha3": "GRC",
+  "address": "Larisa\n41110",
+  "city": "Larisa",
+  "region": "eunuts3:EL612",
+  "coord": [
+    39.626249,
+    22.380061
+  ],
+  "founded": "1983",
+  "web": "http://www.teilar.gr/",
+  "references": [
+    "eter:GR0036",
+    "ror:https://ror.org/04056ja87"
+  ],
+  "approximatePopulation": 18834,
+  "shortName": "TEILAR",
+  "campuses": [
+    {
+      "id": "larisa",
+      "type": "primary",
+      "name": "Larisa",
+      "city": "Larisa",
+      "coord": [
+        39.626249,
+        22.380061
+      ],
+      "region": "eunuts3:EL612"
+    },
+    {
+      "id": "karditsa",
+      "name": "Karditsa",
+      "city": "Karditsa",
+      "region": "eunuts3:EL611",
+      "coord": [
+        39.374031,
+        21.907749
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "phfwutv",
+  "name": "Private Hochschule für Wirtschaft und Technik Vechta/Diepholz/Oldenburg",
+  "nameLocal": "Private Hochschule für Wirtschaft und Technik Vechta/Diepholz/Oldenburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Vechta\n49377",
+  "city": "Vechta",
+  "region": "eunuts3:DE94F",
+  "coord": [
+    52.721298,
+    8.278987
+  ],
+  "founded": "1998",
+  "web": "https://www.phwt.de/",
+  "references": [
+    "eter:DE0307",
+    "ror:https://ror.org/05eyxqf74",
+    "whed:IAU-013748"
+  ],
+  "approximatePopulation": 567,
+  "shortName": "PHWT",
+  "campuses": [
+    {
+      "id": "vechta",
+      "type": "primary",
+      "name": "Vechta",
+      "city": "Vechta",
+      "coord": [
+        52.721298,
+        8.278987
+      ],
+      "region": "eunuts3:DE94F"
+    },
+    {
+      "id": "diepholz",
+      "name": "Diepholz",
+      "city": "Diepholz",
+      "region": "eunuts3:DE922",
+      "coord": [
+        52.612168,
+        8.364421
+      ]
+    }
+  ]
+}

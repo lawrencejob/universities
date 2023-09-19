@@ -1,0 +1,65 @@
+{
+  "id": "hessische-hochschule-fuer-polizei-und-verwaltung",
+  "name": "Hessische Hochschule für Polizei und Verwaltung",
+  "nameLocal": "Hessische Hochschule für Polizei und Verwaltung",
+  "countryIsoAlpha3": "DEU",
+  "address": "Wiesbaden\n65199",
+  "city": "Wiesbaden",
+  "region": "eunuts3:DE714",
+  "coord": [
+    50.086102,
+    8.190619
+  ],
+  "founded": "1980",
+  "web": "https://www.hfpv.de/",
+  "references": [
+    "eter:DE0392",
+    "ror:https://ror.org/01hwhm419",
+    "whed:IAU-023119"
+  ],
+  "approximatePopulation": 3979,
+  "shortName": "HfPV",
+  "campuses": [
+    {
+      "id": "wiesbaden",
+      "type": "primary",
+      "name": "Wiesbaden",
+      "city": "Wiesbaden",
+      "coord": [
+        50.086102,
+        8.190619
+      ],
+      "region": "eunuts3:DE714"
+    },
+    {
+      "id": "kassel",
+      "name": "Kassel",
+      "city": "Kassel",
+      "region": "eunuts3:DE731",
+      "coord": [
+        51.276669,
+        9.463587
+      ]
+    },
+    {
+      "id": "giessen",
+      "name": "Gießen",
+      "city": "Gießen",
+      "region": "eunuts3:DE721",
+      "coord": [
+        50.575434,
+        8.686168
+      ]
+    },
+    {
+      "id": "muehlheim-am-main",
+      "name": "Mühlheim am Main",
+      "city": "Mühlheim am Main",
+      "region": "eunuts3:DE71C",
+      "coord": [
+        50.120236,
+        8.819389
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "kuehne-logistics-university",
+  "name": "Kühne Logistics University",
+  "nameLocal": "KLU Kühne Logistics University (Priv.)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n20457",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.540474,
+    9.994331
+  ],
+  "founded": "2010",
+  "web": "http://www.the-klu.org",
+  "references": [
+    "eter:DE0416",
+    "ror:https://ror.org/00z9cn431",
+    "whed:IAU-023139"
+  ],
+  "approximatePopulation": 347,
+  "shortName": "KLU"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "estonian-academy-of-security-sciences",
+  "name": "Estonian Academy of Security Sciences",
+  "nameLocal": "Sisekaitseakadeemia",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n12012",
+  "city": "Tallinn",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.455962,
+    24.843541
+  ],
+  "founded": "1992",
+  "web": "http://www.sisekaitse.ee",
+  "references": [
+    "eter:EE0013",
+    "ror:https://ror.org/011fxed53"
+  ],
+  "approximatePopulation": 580,
+  "shortName": "SKA",
+  "campuses": [
+    {
+      "id": "tallinn",
+      "type": "primary",
+      "name": "Tallinn",
+      "city": "Tallinn",
+      "coord": [
+        59.455962,
+        24.843541
+      ],
+      "region": "eunuts3:EE001"
+    },
+    {
+      "id": "paikuse",
+      "name": "Paikuse",
+      "city": "Paikuse",
+      "region": "eunuts3:EE004",
+      "coord": [
+        58.378534,
+        24.615162
+      ]
+    },
+    {
+      "id": "vaeike-maarja",
+      "name": "Väike-Maarja",
+      "city": "Väike-Maarja",
+      "region": "eunuts3:EE009",
+      "coord": [
+        59.129141,
+        26.250633
+      ]
+    }
+  ]
+}

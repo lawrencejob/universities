@@ -1,0 +1,65 @@
+{
+  "id": "macromedia-university-of-applied-sciences",
+  "name": "Macromedia University of Applied Sciences",
+  "nameLocal": "Hochschule Macromedia",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n80339",
+  "city": "Munich",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.147396,
+    11.554971
+  ],
+  "founded": "2006",
+  "web": "http://www.macromedia-fachhochschule.de",
+  "references": [
+    "eter:DE0241",
+    "ror:https://ror.org/03czk8k96",
+    "whed:IAU-011138"
+  ],
+  "approximatePopulation": 4534,
+  "shortName": "MHMK",
+  "campuses": [
+    {
+      "id": "munich",
+      "type": "primary",
+      "name": "Munich",
+      "city": "Munich",
+      "coord": [
+        48.147396,
+        11.554971
+      ],
+      "region": "eunuts3:DE212"
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "city": "Berlin",
+      "region": "eunuts3:DE300",
+      "coord": [
+        52.493406,
+        13.388796
+      ]
+    },
+    {
+      "id": "hamburg",
+      "name": "Hamburg",
+      "city": "Hamburg",
+      "region": "eunuts3:DE600",
+      "coord": [
+        53.552875,
+        10.00004
+      ]
+    },
+    {
+      "id": "cologne",
+      "name": "Cologne",
+      "city": "Cologne",
+      "region": "eunuts3:DEA23",
+      "coord": [
+        50.937074,
+        6.950698
+      ]
+    }
+  ]
+}

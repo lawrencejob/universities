@@ -1,0 +1,21 @@
+{
+  "id": "bartin-university",
+  "name": "Bartın University",
+  "nameLocal": "Bartın Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Bartın\n74100",
+  "city": "Bartın",
+  "region": "eunuts3:TR813",
+  "coord": [
+    41.600626,
+    32.345842
+  ],
+  "founded": "2008",
+  "web": "https://en.bartin.edu.tr/",
+  "references": [
+    "eter:TR0018",
+    "ror:https://ror.org/03te4vd35",
+    "whed:IAU-001467"
+  ],
+  "approximatePopulation": 18217
+}

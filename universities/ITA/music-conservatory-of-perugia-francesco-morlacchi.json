@@ -1,0 +1,19 @@
+{
+  "id": "music-conservatory-of-perugia-francesco-morlacchi",
+  "name": "Music Conservatory of PERUGIA \"Francesco Morlacchi\"",
+  "nameLocal": "Conservatorio di PERUGIA \"Francesco Morlacchi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Perugia\n06123",
+  "city": "Perugia",
+  "region": "eunuts3:ITI21",
+  "coord": [
+    43.108995,
+    12.384946
+  ],
+  "founded": "1942",
+  "web": "http://www.conservatorioperugia.it",
+  "references": [
+    "eter:IT0177"
+  ],
+  "approximatePopulation": 393
+}

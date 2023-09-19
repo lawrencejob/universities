@@ -1,0 +1,22 @@
+{
+  "id": "agricultural-university-plovdiv",
+  "name": "Agricultural University – Plovdiv",
+  "nameLocal": "Аграрен университет – Пловдив",
+  "countryIsoAlpha3": "BGR",
+  "address": "Plovdiv\n4000",
+  "city": "Plovdiv",
+  "region": "eunuts3:BG421",
+  "coord": [
+    42.134155,
+    24.765492
+  ],
+  "founded": "1945",
+  "web": "http://www.au-plovdiv.bg/en/",
+  "references": [
+    "eter:BG0019",
+    "ror:https://ror.org/04e5bwf87",
+    "whed:IAU-000176"
+  ],
+  "approximatePopulation": 2511,
+  "shortName": "AU"
+}

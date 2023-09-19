@@ -1,0 +1,44 @@
+{
+  "id": "uomadams",
+  "name": "University of Music and Dramatic Arts Mozarteum Salzburg",
+  "nameLocal": "Universität Mozarteum Salzburg",
+  "countryIsoAlpha3": "AUT",
+  "address": "Salzburg\n5020",
+  "city": "Salzburg",
+  "region": "eunuts3:AT323",
+  "coord": [
+    47.803875,
+    13.043665
+  ],
+  "founded": "1841",
+  "web": "http://www.moz.ac.at/de/",
+  "references": [
+    "eter:AT0020",
+    "ror:https://ror.org/00tfmqe91",
+    "whed:IAU-019353"
+  ],
+  "approximatePopulation": 1279,
+  "campuses": [
+    {
+      "id": "salzburg",
+      "type": "primary",
+      "name": "Salzburg",
+      "city": "Salzburg",
+      "coord": [
+        47.803875,
+        13.043665
+      ],
+      "region": "eunuts3:AT323"
+    },
+    {
+      "id": "innsbruck",
+      "name": "Innsbruck",
+      "city": "Innsbruck",
+      "region": "eunuts3:AT332",
+      "coord": [
+        47.266545,
+        11.390498
+      ]
+    }
+  ]
+}

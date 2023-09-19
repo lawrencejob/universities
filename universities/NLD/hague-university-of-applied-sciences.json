@@ -1,0 +1,44 @@
+{
+  "id": "hague-university-of-applied-sciences",
+  "name": "The Hague University of Applied Sciences",
+  "nameLocal": "De Haagse Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "Den Haag\n2521 EN",
+  "city": "Den Haag",
+  "region": "eunuts3:NL332",
+  "coord": [
+    52.067075,
+    4.323974
+  ],
+  "founded": "1987",
+  "web": "http://www.dehaagsehogeschool.nl/",
+  "references": [
+    "eter:NL0033",
+    "ror:https://ror.org/021zvq422",
+    "whed:IAU-006923"
+  ],
+  "approximatePopulation": 26197,
+  "campuses": [
+    {
+      "id": "den-haag",
+      "type": "primary",
+      "name": "Den Haag",
+      "city": "Den Haag",
+      "coord": [
+        52.067075,
+        4.323974
+      ],
+      "region": "eunuts3:NL332"
+    },
+    {
+      "id": "delft",
+      "name": "Delft",
+      "city": "Delft",
+      "region": "eunuts3:NL333",
+      "coord": [
+        52.001911,
+        4.367822
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-venezia",
+  "name": "Academy of fine arts of Venezia",
+  "nameLocal": "Accademia delle Belle Arti di Venezia",
+  "countryIsoAlpha3": "ITA",
+  "address": "Venice\n30123",
+  "city": "Venice",
+  "region": "eunuts3:ITH35",
+  "coord": [
+    45.430244,
+    12.33093
+  ],
+  "founded": "1750",
+  "web": "http://www.accademiavenezia.it",
+  "references": [
+    "eter:IT0115",
+    "ror:https://ror.org/01cf8y887"
+  ],
+  "approximatePopulation": 1301
+}

@@ -1,0 +1,66 @@
+{
+  "id": "uonralsv",
+  "name": "University of Natural Resources and Life Sciences, Vienna",
+  "nameLocal": "Universität für Bodenkultur Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1180",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.236531,
+    16.337559
+  ],
+  "founded": "1872",
+  "web": "http://www.boku.ac.at/",
+  "references": [
+    "eter:AT0008",
+    "ror:https://ror.org/057ff4y42",
+    "whed:IAU-019335",
+    "eualliance:INT6008"
+  ],
+  "approximatePopulation": 8800,
+  "shortName": "BOKU",
+  "campuses": [
+    {
+      "id": "vienna",
+      "type": "primary",
+      "name": "Vienna",
+      "city": "Vienna",
+      "coord": [
+        48.236531,
+        16.337559
+      ],
+      "region": "eunuts3:AT130"
+    },
+    {
+      "id": "tulln-an-der-donau",
+      "name": "Tulln an der Donau",
+      "city": "Tulln an der Donau",
+      "region": "eunuts3:AT126",
+      "coord": [
+        48.32067,
+        16.065799
+      ]
+    },
+    {
+      "id": "gross-enzersdorf",
+      "name": "Groß-Enzersdorf",
+      "city": "Groß-Enzersdorf",
+      "region": "eunuts3:AT126",
+      "coord": [
+        48.199578,
+        16.560546
+      ]
+    },
+    {
+      "id": "forchtenstein",
+      "name": "Forchtenstein",
+      "city": "Forchtenstein",
+      "region": "eunuts3:AT112",
+      "coord": [
+        47.701042,
+        16.298508
+      ]
+    }
+  ]
+}

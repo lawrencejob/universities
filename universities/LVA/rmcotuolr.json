@@ -1,0 +1,20 @@
+{
+  "id": "rmcotuolr",
+  "name": "Riga Medical College of the University of Latvia (LU RMK)",
+  "nameLocal": "Latvijas Universitates Rigas Medicinas koledža (LU RMK)",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1079",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.972596,
+    24.240387
+  ],
+  "founded": "2004",
+  "web": "http://www.rmkoledza.lu.lv",
+  "references": [
+    "eter:LV0049"
+  ],
+  "approximatePopulation": 441,
+  "shortName": "LU RMK"
+}

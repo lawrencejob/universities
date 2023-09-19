@@ -1,0 +1,22 @@
+{
+  "id": "versailles-saint-quentin-en-yvelines-university",
+  "name": "Versailles Saint-Quentin-en-Yvelines University",
+  "nameLocal": "Université de Versailles Saint-Quentin-en-Yvelines",
+  "countryIsoAlpha3": "FRA",
+  "address": "Versailles\n78035",
+  "city": "Versailles",
+  "region": "eunuts3:FR103",
+  "coord": [
+    48.7995930333,
+    2.14170057217
+  ],
+  "founded": "1991",
+  "web": "http://www.uvsq.fr/",
+  "references": [
+    "eter:FR0229",
+    "ror:https://ror.org/03mkjjy25",
+    "whed:IAU-026989-019664"
+  ],
+  "approximatePopulation": 15135,
+  "shortName": "UVSQ"
+}

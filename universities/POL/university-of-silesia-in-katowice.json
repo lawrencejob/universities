@@ -1,0 +1,22 @@
+{
+  "id": "university-of-silesia-in-katowice",
+  "name": "University of Silesia in Katowice",
+  "nameLocal": "Uniwersytet Śląski w Katowicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Katowice\n40-007",
+  "city": "Katowice",
+  "region": "eunuts3:PL22A",
+  "coord": [
+    50.260743,
+    19.028719
+  ],
+  "founded": "1968",
+  "web": "http://www.us.edu.pl",
+  "references": [
+    "eter:PL0209",
+    "ror:https://ror.org/0104rcc94",
+    "whed:IAU-020739",
+    "eualliance:INT6041"
+  ],
+  "approximatePopulation": 21233
+}

@@ -1,23 +1,46 @@
 {
   "id": "tilburg-university",
   "name": "Tilburg University",
-  "shortName": "TiU",
-  "web": "https://tilburguniversity.edu",
-  "founded": "1927",
-  "approximatePopulation": 9380,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    51.56313,
-    5.04196
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universiteit van Tilburg",
   "countryIsoAlpha3": "NLD",
-  "nearestCity": "Tilburg",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Tilburg\n5037 AB",
+  "city": "Tilburg",
+  "region": "eunuts3:NL412",
+  "coord": [
+    51.563141,
+    5.041974
+  ],
+  "founded": "1927",
+  "web": "http://www.tilburguniversity.edu/",
+  "references": [
+    "eter:NL0011",
+    "ror:https://ror.org/04b8v1s79",
+    "whed:IAU-019865",
+    "eualliance:INT6028"
+  ],
+  "approximatePopulation": 19306,
+  "shortName": "TiU",
+  "campuses": [
+    {
+      "id": "tilburg",
+      "type": "primary",
+      "name": "Tilburg",
+      "city": "Tilburg",
+      "coord": [
+        51.563141,
+        5.041974
+      ],
+      "region": "eunuts3:NL412"
+    },
+    {
+      "id": "utrecht",
+      "name": "Utrecht",
+      "city": "Utrecht",
+      "region": "eunuts3:NL310",
+      "coord": [
+        52.087651,
+        5.125142
+      ]
+    }
+  ]
 }

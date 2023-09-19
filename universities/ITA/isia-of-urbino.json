@@ -1,0 +1,20 @@
+{
+  "id": "isia-of-urbino",
+  "name": "ISIA of Urbino",
+  "nameLocal": "Istituto Superiore per le Industrie Artistiche (ISIA) di URBINO (PU)",
+  "countryIsoAlpha3": "ITA",
+  "address": "Urbino\n61029",
+  "city": "Urbino",
+  "region": "eunuts3:ITI31",
+  "coord": [
+    43.723447,
+    12.637764
+  ],
+  "founded": "1974",
+  "web": "https://isiaurbino.net",
+  "references": [
+    "eter:IT0220",
+    "ror:https://ror.org/04q4kt073"
+  ],
+  "approximatePopulation": 243
+}

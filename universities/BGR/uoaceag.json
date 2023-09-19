@@ -1,0 +1,22 @@
+{
+  "id": "uoaceag",
+  "name": "University of Architecture, Civil Engineering and Geodesy",
+  "nameLocal": "Университет по архитектура, строителство и геодезия",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.684777,
+    23.330903
+  ],
+  "founded": "1942",
+  "web": "https://uacg.bg/?l=2",
+  "references": [
+    "eter:BG0028",
+    "ror:https://ror.org/033cz7157",
+    "whed:IAU-019880"
+  ],
+  "approximatePopulation": 3142,
+  "shortName": "UACG"
+}

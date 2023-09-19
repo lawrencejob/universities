@@ -1,0 +1,22 @@
+{
+  "id": "university-of-flensburg",
+  "name": "University of Flensburg",
+  "nameLocal": "Europa-Universität Flensburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Flensburg\n24943",
+  "city": "Flensburg",
+  "region": "eunuts3:DEF01",
+  "coord": [
+    54.776665,
+    9.458104
+  ],
+  "founded": "1994",
+  "web": "http://www.uni-flensburg.de",
+  "references": [
+    "eter:DE0104",
+    "ror:https://ror.org/046e0mt33",
+    "whed:IAU-019333"
+  ],
+  "approximatePopulation": 6144,
+  "shortName": "EUF"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-performing-arts-in-prague",
+  "name": "Academy of Performing Arts in Prague",
+  "nameLocal": "Akademie múzických umění v Praze",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n118 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.087554,
+    14.402133
+  ],
+  "founded": "1945",
+  "web": "https://www.amu.cz/en/",
+  "references": [
+    "eter:CZ0001",
+    "ror:https://ror.org/05mjwh489",
+    "whed:IAU-000677"
+  ],
+  "approximatePopulation": 1308,
+  "shortName": "AMU"
+}

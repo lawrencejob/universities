@@ -1,0 +1,45 @@
+{
+  "id": "university-of-trnava-in-trnava",
+  "name": "University of Trnava in Trnava",
+  "nameLocal": "Trnavská Univerzita v Trnave",
+  "countryIsoAlpha3": "SVK",
+  "address": "Trnava\n918 43",
+  "city": "Trnava",
+  "region": "eunuts3:SK021",
+  "coord": [
+    48.379576,
+    17.586971
+  ],
+  "founded": "1992",
+  "web": "http://www.truni.sk/en",
+  "references": [
+    "eter:SK0015",
+    "ror:https://ror.org/05nj8rv48",
+    "whed:IAU-016859"
+  ],
+  "approximatePopulation": 4956,
+  "shortName": "TvU",
+  "campuses": [
+    {
+      "id": "trnava",
+      "type": "primary",
+      "name": "Trnava",
+      "city": "Trnava",
+      "coord": [
+        48.379576,
+        17.586971
+      ],
+      "region": "eunuts3:SK021"
+    },
+    {
+      "id": "bratislava",
+      "name": "Bratislava",
+      "city": "Bratislava",
+      "region": "eunuts3:SK010",
+      "coord": [
+        48.144191,
+        17.109025
+      ]
+    }
+  ]
+}

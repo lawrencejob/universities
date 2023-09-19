@@ -1,0 +1,22 @@
+{
+  "id": "university-of-las-palmas-de-gran-canaria",
+  "name": "University of Las Palmas de Gran Canaria",
+  "nameLocal": "Universidad de Las Palmas de Gran Canaria",
+  "countryIsoAlpha3": "ESP",
+  "address": "Las Palmas de Gran Canaria\n35000",
+  "city": "Las Palmas de Gran Canaria",
+  "region": "eunuts3:ES705",
+  "coord": [
+    28.099186,
+    -15.419921
+  ],
+  "founded": "1989",
+  "web": "http://www.ulpgc.es",
+  "references": [
+    "eter:ES0014",
+    "ror:https://ror.org/01teme464",
+    "whed:IAU-017511"
+  ],
+  "approximatePopulation": 16295,
+  "shortName": "UPGC"
+}

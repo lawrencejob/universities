@@ -1,23 +1,75 @@
 {
   "id": "universita-cattolica-del-sacro-cuore",
-  "name": "Universita Cattolica del Sacro Cuore",
-  "shortName": "UCSC",
-  "web": "https://unicatt.it",
-  "founded": "1921",
-  "approximatePopulation": 28725,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    45.46209,
-    9.17718
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "Università Cattolica del Sacro Cuore",
+  "nameLocal": "Università Cattolica del Sacro Cuore",
   "countryIsoAlpha3": "ITA",
-  "nearestCity": "Milano",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Milano\n20123",
+  "city": "Milano",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.462805,
+    9.176897
+  ],
+  "founded": "1921",
+  "web": "http://www.unicatt.it",
+  "references": [
+    "eter:IT0036",
+    "ror:https://ror.org/03h7r5v07",
+    "whed:IAU-018756"
+  ],
+  "approximatePopulation": 46814,
+  "shortName": "UNICATT",
+  "campuses": [
+    {
+      "id": "milano",
+      "type": "primary",
+      "name": "Milano",
+      "city": "Milano",
+      "coord": [
+        45.462805,
+        9.176897
+      ],
+      "region": "eunuts3:ITC4C"
+    },
+    {
+      "id": "piacenza",
+      "name": "Piacenza",
+      "city": "Piacenza",
+      "region": "eunuts3:ITH51",
+      "coord": [
+        45.035926,
+        9.726537
+      ]
+    },
+    {
+      "id": "cremona",
+      "name": "Cremona",
+      "city": "Cremona",
+      "region": "eunuts3:ITC4A",
+      "coord": [
+        45.143607,
+        9.989645
+      ]
+    },
+    {
+      "id": "brescia",
+      "name": "Brescia",
+      "city": "Brescia",
+      "region": "eunuts3:ITC47",
+      "coord": [
+        45.537406,
+        10.225283
+      ]
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "city": "Rome",
+      "region": "eunuts3:ITI43",
+      "coord": [
+        41.933258,
+        12.427455
+      ]
+    }
+  ]
 }

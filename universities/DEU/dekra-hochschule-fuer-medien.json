@@ -1,0 +1,21 @@
+{
+  "id": "dekra-hochschule-fuer-medien",
+  "name": "DEKRA Hochschule für Medien",
+  "nameLocal": "DEKRA Hochschule für Medien",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10245",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.503803,
+    13.452548
+  ],
+  "founded": "2009",
+  "web": "http://dekra-hochschule-berlin.de/hochschule/",
+  "references": [
+    "eter:DE0431",
+    "ror:https://ror.org/04m4shs41"
+  ],
+  "approximatePopulation": 12,
+  "shortName": "DEKRA"
+}

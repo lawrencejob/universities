@@ -1,0 +1,21 @@
+{
+  "id": "aspira-university-college",
+  "name": "Aspira University College",
+  "nameLocal": "Visoka škola za menadžment i dizajn \"Aspira\"",
+  "countryIsoAlpha3": "HRV",
+  "address": "Split\n21000",
+  "city": "Split",
+  "region": "eunuts3:HR035",
+  "coord": [
+    43.5081,
+    16.4402
+  ],
+  "founded": "2008",
+  "web": "https://www.aspira.hr/en/",
+  "references": [
+    "eter:HR0812",
+    "whed:IAU-022654"
+  ],
+  "approximatePopulation": 635,
+  "shortName": "ASPIRA"
+}

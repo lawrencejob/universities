@@ -1,0 +1,21 @@
+{
+  "id": "ueskuedar-university",
+  "name": "Üsküdar University",
+  "nameLocal": "Üsküdar Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34662",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.02495,
+    29.039238
+  ],
+  "founded": "2011",
+  "web": "https://uskudar.edu.tr/en",
+  "references": [
+    "eter:TR0161",
+    "ror:https://ror.org/02dzjmc73",
+    "whed:IAU-020782"
+  ],
+  "approximatePopulation": 22751
+}

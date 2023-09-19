@@ -1,23 +1,23 @@
 {
   "id": "radboud-university-nijmegen",
   "name": "Radboud University Nijmegen",
-  "shortName": "RU",
-  "web": "https://ru.nl/english",
-  "founded": "1923",
-  "approximatePopulation": 20752,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    51.81932,
-    5.85692
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Radboud Universiteit Nijmegen",
   "countryIsoAlpha3": "NLD",
-  "nearestCity": "Nijmegen",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Nijmegen\n6525 HP",
+  "city": "Nijmegen",
+  "region": "eunuts3:NL226",
+  "coord": [
+    51.819315,
+    5.856888
+  ],
+  "founded": "1923",
+  "web": "http://www.ru.nl/",
+  "references": [
+    "eter:NL0009",
+    "ror:https://ror.org/016xsfp80",
+    "whed:IAU-013871",
+    "eualliance:INT6039"
+  ],
+  "approximatePopulation": 23566,
+  "shortName": "RU"
 }

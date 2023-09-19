@@ -1,0 +1,54 @@
+{
+  "id": "university-of-limoges",
+  "name": "University of Limoges",
+  "nameLocal": "Université de Limoges",
+  "countryIsoAlpha3": "FRA",
+  "address": "Limoges\n87032",
+  "city": "Limoges",
+  "region": "eunuts3:FRI23",
+  "coord": [
+    45.8262634293,
+    1.25917089346
+  ],
+  "founded": "1968",
+  "web": "http://www.unilim.fr/",
+  "references": [
+    "eter:FR0240",
+    "ror:https://ror.org/02cp04407",
+    "whed:IAU-019608"
+  ],
+  "approximatePopulation": 19741,
+  "campuses": [
+    {
+      "id": "limoges",
+      "type": "primary",
+      "name": "Limoges",
+      "city": "Limoges",
+      "coord": [
+        45.8262634293,
+        1.25917089346
+      ],
+      "region": "eunuts3:FRI23"
+    },
+    {
+      "id": "gueret",
+      "name": "Guéret",
+      "city": "Guéret",
+      "region": "eunuts3:FRI22",
+      "coord": [
+        46.1725008449,
+        1.86375463829
+      ]
+    },
+    {
+      "id": "tulle",
+      "name": "Tulle",
+      "city": "Tulle",
+      "region": "eunuts3:FRI21",
+      "coord": [
+        45.2640435982,
+        1.77171303811
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "polonia-university-in-czestochowa",
+  "name": "Polonia University in Częstochowa",
+  "nameLocal": "Akademia Polonijna w Częstochowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Częstochowa\n42-200",
+  "city": "Częstochowa",
+  "region": "eunuts3:PL224",
+  "coord": [
+    50.810031,
+    19.103553
+  ],
+  "founded": "1992",
+  "web": "https://en.ap.edu.pl/",
+  "references": [
+    "eter:PL0023",
+    "ror:https://ror.org/00602gv86",
+    "whed:IAU-000656"
+  ],
+  "approximatePopulation": 1192
+}

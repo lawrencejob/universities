@@ -1,0 +1,21 @@
+{
+  "id": "technological-educational-institute-of-peloponnese",
+  "name": "Technological Educational Institute of Peloponnese",
+  "nameLocal": "Τεχνολογικό Εκπαιδευτικό Ίδρυμα Πελοποννήσου",
+  "countryIsoAlpha3": "GRC",
+  "address": "Kalamata\n24100",
+  "city": "Kalamata",
+  "region": "eunuts3:EL653",
+  "coord": [
+    37.061766,
+    22.063135
+  ],
+  "founded": "1989",
+  "web": "http://www.teikal.gr/",
+  "references": [
+    "eter:GR0033",
+    "ror:https://ror.org/04c691616"
+  ],
+  "approximatePopulation": 5521,
+  "shortName": "TEIKAL"
+}

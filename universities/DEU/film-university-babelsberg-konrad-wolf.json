@@ -1,0 +1,22 @@
+{
+  "id": "film-university-babelsberg-konrad-wolf",
+  "name": "Film University Babelsberg Konrad Wolf",
+  "nameLocal": "Filmuniversität Babelsberg Konrad Wolf",
+  "countryIsoAlpha3": "DEU",
+  "address": "Potsdam\n14482",
+  "city": "Potsdam",
+  "region": "eunuts3:DE404",
+  "coord": [
+    52.388812,
+    13.116641
+  ],
+  "founded": "1954",
+  "web": "https://www.filmuniversitaet.de/",
+  "references": [
+    "eter:DE0153",
+    "ror:https://ror.org/04qbqv677",
+    "whed:IAU-007396"
+  ],
+  "approximatePopulation": 887,
+  "shortName": "HFF München"
+}

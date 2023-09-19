@@ -1,0 +1,22 @@
+{
+  "id": "izmir-institute-of-technology",
+  "name": "İzmir Institute of Technology",
+  "nameLocal": "İzmir Yüksek Teknoloji Enstitüsü",
+  "countryIsoAlpha3": "TUR",
+  "address": "İzmir\n35430",
+  "city": "İzmir",
+  "region": "eunuts3:TR310",
+  "coord": [
+    38.319116,
+    26.643217
+  ],
+  "founded": "1992",
+  "web": "http://en.iyte.edu.tr/",
+  "references": [
+    "eter:TR0060",
+    "ror:https://ror.org/03stptj97",
+    "whed:IAU-009725"
+  ],
+  "approximatePopulation": 5762,
+  "shortName": "İYTE"
+}

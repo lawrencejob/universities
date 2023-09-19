@@ -1,0 +1,21 @@
+{
+  "id": "gheorghe-asachi-technical-university-of-iasi",
+  "name": "\"Gheorghe Asachi\" Technical University of Iasi",
+  "nameLocal": "Universitatea Tehnică „Gheorghe Asachi” din Iași",
+  "countryIsoAlpha3": "ROU",
+  "address": "Iaşi\n700050",
+  "city": "Iaşi",
+  "region": "eunuts3:RO213",
+  "coord": [
+    47.154446424188,
+    27.5993005893394
+  ],
+  "founded": "1937",
+  "web": "http://www.tuiasi.ro",
+  "references": [
+    "eter:RO0024",
+    "ror:https://ror.org/014zxnz40",
+    "whed:IAU-019469"
+  ],
+  "shortName": "TUIASI"
+}

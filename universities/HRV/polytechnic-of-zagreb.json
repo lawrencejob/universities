@@ -1,0 +1,22 @@
+{
+  "id": "polytechnic-of-zagreb",
+  "name": "Polytechnic of Zagreb",
+  "nameLocal": "Tehnicko veleučilište u Zagrebu",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "Zagreb",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.795453,
+    15.968948
+  ],
+  "founded": "1998",
+  "web": "http://www.tvz.hr",
+  "references": [
+    "eter:HR0009",
+    "ror:https://ror.org/00mv6sv71",
+    "whed:IAU-016305"
+  ],
+  "approximatePopulation": 4332,
+  "shortName": "TVZ"
+}

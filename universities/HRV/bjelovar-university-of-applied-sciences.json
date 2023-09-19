@@ -1,0 +1,20 @@
+{
+  "id": "bjelovar-university-of-applied-sciences",
+  "name": "Bjelovar University of Applied Sciences",
+  "nameLocal": "Veleučilište u Bjelovaru",
+  "countryIsoAlpha3": "HRV",
+  "address": "Bjelovar\n43000",
+  "city": "Bjelovar",
+  "region": "eunuts3:HR021",
+  "coord": [
+    45.899717,
+    16.8422
+  ],
+  "founded": "2007",
+  "web": "https://vub.hr/en/",
+  "references": [
+    "eter:HR0030",
+    "ror:https://ror.org/019yxat94"
+  ],
+  "approximatePopulation": 812
+}

@@ -1,23 +1,46 @@
 {
   "id": "university-of-groningen",
   "name": "University of Groningen",
-  "shortName": "UOG",
-  "web": "https://rug.nl",
-  "founded": "1614",
-  "approximatePopulation": 28392,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    53.2193,
-    6.56292
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Rijksuniversiteit Groningen",
   "countryIsoAlpha3": "NLD",
-  "nearestCity": "Groningen",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Groningen\n9712 CP",
+  "city": "Groningen",
+  "region": "eunuts3:NL113",
+  "coord": [
+    53.219263,
+    6.562987
+  ],
+  "founded": "1614",
+  "web": "http://www.rug.nl/",
+  "references": [
+    "eter:NL0006",
+    "ror:https://ror.org/012p63287",
+    "whed:IAU-014006",
+    "eualliance:INT6030"
+  ],
+  "approximatePopulation": 34126,
+  "shortName": "RUG",
+  "campuses": [
+    {
+      "id": "groningen",
+      "type": "primary",
+      "name": "Groningen",
+      "city": "Groningen",
+      "coord": [
+        53.219263,
+        6.562987
+      ],
+      "region": "eunuts3:NL113"
+    },
+    {
+      "id": "leeuwarden",
+      "name": "Leeuwarden",
+      "city": "Leeuwarden",
+      "region": "eunuts3:NL124",
+      "coord": [
+        53.197868,
+        5.792896
+      ]
+    }
+  ]
 }

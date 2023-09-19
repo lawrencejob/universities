@@ -1,0 +1,21 @@
+{
+  "id": "educons-university-sremska-kamenica",
+  "name": "Educons University Sremska Kamenica",
+  "nameLocal": "Educons Univerzitet",
+  "countryIsoAlpha3": "SRB",
+  "address": "Sremska Kamenica\n21208",
+  "city": "Sremska Kamenica",
+  "region": "eunuts3:RS123",
+  "coord": [
+    45.22755,
+    19.851408
+  ],
+  "founded": "2009",
+  "web": "https://educons.edu.rs/",
+  "references": [
+    "eter:RS0009",
+    "ror:https://ror.org/037vhb936",
+    "whed:IAU-023184"
+  ],
+  "approximatePopulation": 1620
+}

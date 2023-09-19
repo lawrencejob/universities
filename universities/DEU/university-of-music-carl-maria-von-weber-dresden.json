@@ -1,0 +1,22 @@
+{
+  "id": "university-of-music-carl-maria-von-weber-dresden",
+  "name": "University of Music Carl Maria von Weber Dresden",
+  "nameLocal": "Hochschule für Musik Carla Maria von Weber Dresden",
+  "countryIsoAlpha3": "DEU",
+  "address": "Dresden\n01067",
+  "city": "Dresden",
+  "region": "eunuts3:DED21",
+  "coord": [
+    51.053788,
+    13.724842
+  ],
+  "founded": "1856",
+  "web": "http://www.hfmdd.de",
+  "references": [
+    "eter:DE0175",
+    "ror:https://ror.org/01y01jq30",
+    "whed:IAU-007412"
+  ],
+  "approximatePopulation": 720,
+  "shortName": "HFMDD"
+}

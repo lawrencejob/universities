@@ -1,0 +1,56 @@
+{
+  "id": "university-of-deusto",
+  "name": "University of Deusto",
+  "nameLocal": "Universidad de Deusto",
+  "countryIsoAlpha3": "ESP",
+  "address": "Bilbao\n48007",
+  "city": "Bilbao",
+  "region": "eunuts3:ES213",
+  "coord": [
+    43.271163,
+    -2.938536
+  ],
+  "founded": "1886",
+  "web": "http://www.deusto.es",
+  "references": [
+    "eter:ES0057",
+    "ror:https://ror.org/00ne6sr39",
+    "whed:IAU-017447",
+    "eualliance:INT6043"
+  ],
+  "approximatePopulation": 9508,
+  "shortName": "UDE",
+  "campuses": [
+    {
+      "id": "bilbao",
+      "type": "primary",
+      "name": "Bilbao",
+      "city": "Bilbao",
+      "coord": [
+        43.271163,
+        -2.938536
+      ],
+      "region": "eunuts3:ES213"
+    },
+    {
+      "id": "san-sebastian",
+      "name": "San Sebastian",
+      "city": "San Sebastian",
+      "region": "eunuts3:ES212",
+      "coord": [
+        43.310093,
+        -1.976755
+      ]
+    },
+    {
+      "id": "vitoria-gasteiz",
+      "name": "Vitoria-Gasteiz",
+      "city": "Vitoria-Gasteiz",
+      "region": "eunuts3:ES211",
+      "coord": [
+        42.867541,
+        -2.677656
+      ]
+    }
+  ]
+}

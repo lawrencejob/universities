@@ -1,0 +1,21 @@
+{
+  "id": "lusiada-university-of-lisbon",
+  "name": "Lusíada University of Lisbon",
+  "nameLocal": "Universidade Lusíada",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1349-001",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.6980555555556,
+    -9.1916666666667
+  ],
+  "founded": "1986",
+  "web": "http://www.lis.ulusiada.pt",
+  "references": [
+    "eter:PT0077",
+    "ror:https://ror.org/00zjprf31",
+    "whed:IAU-018696"
+  ],
+  "approximatePopulation": 2301
+}

@@ -1,0 +1,23 @@
+{
+  "id": "slovak-university-of-agriculture-in-nitra",
+  "name": "Slovak University of Agriculture in Nitra",
+  "nameLocal": "Slovenská Poľnohospodárska Univerzita v Nitre",
+  "countryIsoAlpha3": "SVK",
+  "address": "Nitra\n949 76",
+  "city": "Nitra",
+  "region": "eunuts3:SK023",
+  "coord": [
+    48.307167,
+    18.093666
+  ],
+  "founded": "1952",
+  "web": "http://www.uniag.sk",
+  "references": [
+    "eter:SK0026",
+    "ror:https://ror.org/03rfvyw43",
+    "whed:IAU-015484",
+    "eualliance:INT6038"
+  ],
+  "approximatePopulation": 5132,
+  "shortName": "SPU"
+}

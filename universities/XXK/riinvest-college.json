@@ -1,0 +1,19 @@
+{
+  "id": "riinvest-college",
+  "name": "Riinvest College",
+  "nameLocal": "Kolegji Riinvest",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "Prishtina",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.666576,
+    21.158308
+  ],
+  "founded": "2012",
+  "web": "https://www.riinvest.net/en/",
+  "references": [
+    "eter:XK0025"
+  ],
+  "approximatePopulation": 347
+}

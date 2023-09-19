@@ -1,0 +1,23 @@
+{
+  "id": "cyprus-university-of-technology",
+  "name": "Cyprus University of Technology",
+  "nameLocal": "Τεχνολογικό Πανεπιστήμιο Κύπρου",
+  "countryIsoAlpha3": "CYP",
+  "address": "Limassol\n3036",
+  "city": "Limassol",
+  "region": "eunuts3:CY000",
+  "coord": [
+    34.675311,
+    33.044416
+  ],
+  "founded": "2004",
+  "web": "http://www.cut.ac.cy",
+  "references": [
+    "eter:CY0003",
+    "ror:https://ror.org/05qt8tf94",
+    "whed:IAU-003443",
+    "eualliance:INT6036"
+  ],
+  "approximatePopulation": 2395,
+  "shortName": "CUT"
+}

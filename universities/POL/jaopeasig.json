@@ -1,0 +1,22 @@
+{
+  "id": "jaopeasig",
+  "name": "Jędrzej Śniadecki Academy of Physical Education and Sport in Gdańsk",
+  "nameLocal": "Akademia Wychowania Fizycznego i Sportu im. Jędrzeja Śniadeckiego w Gdańsku",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdańsk\n80-336",
+  "city": "Gdańsk",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.419764,
+    18.562343
+  ],
+  "founded": "1969",
+  "web": "http://www.awf.gda.pl",
+  "references": [
+    "eter:PL0035",
+    "ror:https://ror.org/03rq9c547",
+    "whed:IAU-000667"
+  ],
+  "approximatePopulation": 1964,
+  "shortName": "AWFiS"
+}

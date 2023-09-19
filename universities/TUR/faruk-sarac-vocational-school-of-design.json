@@ -1,0 +1,20 @@
+{
+  "id": "faruk-sarac-vocational-school-of-design",
+  "name": "Faruk Saraç Vocational School of Design",
+  "nameLocal": "Faruk Saraç Tasarım Meslek Yüksekokulu",
+  "countryIsoAlpha3": "TUR",
+  "address": "Bursa\n16060",
+  "city": "Bursa",
+  "region": "eunuts3:TR411",
+  "coord": [
+    40.186846,
+    29.048185
+  ],
+  "founded": "2010",
+  "web": "https://www.issb.edu.tr",
+  "references": [
+    "eter:TR0168",
+    "ror:https://ror.org/012qd1w91"
+  ],
+  "approximatePopulation": 866
+}

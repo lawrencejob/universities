@@ -1,0 +1,18 @@
+{
+  "id": "lunex-university",
+  "name": "LUNEX University",
+  "nameLocal": "LUNEX University",
+  "countryIsoAlpha3": "LUX",
+  "address": "Differdange\n4671",
+  "city": "Differdange",
+  "region": "eunuts3:LU000",
+  "coord": [
+    49.514543,
+    5.891568
+  ],
+  "founded": "2014",
+  "web": "http://www.lunex-university.net",
+  "references": [
+    "eter:LU0002"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gdansk-school-of-higher-education",
+  "name": "Gdansk School of Higher Education",
+  "nameLocal": "Gdańska Szkoła Wyższa",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdańsk\n80-875",
+  "city": "Gdańsk",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.344359,
+    18.641076
+  ],
+  "founded": "2002",
+  "web": "http://www.gwsa.pl/",
+  "references": [
+    "eter:PL0058",
+    "ror:https://ror.org/02em10776",
+    "whed:IAU-006596"
+  ],
+  "approximatePopulation": 1594,
+  "shortName": "GSW"
+}

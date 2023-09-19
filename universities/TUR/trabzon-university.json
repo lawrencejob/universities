@@ -1,0 +1,20 @@
+{
+  "id": "trabzon-university",
+  "name": "Trabzon University",
+  "nameLocal": "Trabzon Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Trabzon\n61335",
+  "city": "Trabzon",
+  "region": "eunuts3:TR901",
+  "coord": [
+    41.01202564,
+    39.60722851
+  ],
+  "founded": "2018",
+  "web": "http://www.trabzon.edu.tr/",
+  "references": [
+    "eter:TR0230",
+    "ror:https://ror.org/04mmwq306"
+  ],
+  "approximatePopulation": 11613
+}

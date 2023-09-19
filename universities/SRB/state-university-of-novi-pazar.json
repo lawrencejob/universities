@@ -1,0 +1,21 @@
+{
+  "id": "state-university-of-novi-pazar",
+  "name": "State University of Novi Pazar",
+  "nameLocal": "Државни универзитет у Новом Пазару",
+  "countryIsoAlpha3": "SRB",
+  "address": "Novi  Pazar\n36300",
+  "city": "Novi  Pazar",
+  "region": "eunuts3:RS217",
+  "coord": [
+    43.138266,
+    20.521108
+  ],
+  "founded": "2006",
+  "web": "http://www.np.ac.rs/",
+  "references": [
+    "eter:RS0007",
+    "ror:https://ror.org/00ggq9r86",
+    "whed:IAU-003917"
+  ],
+  "approximatePopulation": 1806
+}

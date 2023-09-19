@@ -1,0 +1,23 @@
+{
+  "id": "university-of-cantabria",
+  "name": "University of Cantabria",
+  "nameLocal": "Universidad de Cantabria",
+  "countryIsoAlpha3": "ESP",
+  "address": "Santander\n39000",
+  "city": "Santander",
+  "region": "eunuts3:ES130",
+  "coord": [
+    43.471039,
+    -3.804115
+  ],
+  "founded": "1972",
+  "web": "http://www.unican.es",
+  "references": [
+    "eter:ES0015",
+    "ror:https://ror.org/046ffzj20",
+    "whed:IAU-017412",
+    "eualliance:INT6032"
+  ],
+  "approximatePopulation": 9682,
+  "shortName": "UCN"
+}

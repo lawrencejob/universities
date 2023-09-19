@@ -1,0 +1,22 @@
+{
+  "id": "riga-stradins-university",
+  "name": "Riga Stradinš University",
+  "nameLocal": "Rigas Stradina universitate",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1007",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.953606,
+    24.054734
+  ],
+  "founded": "1950",
+  "web": "http://www.rsu.lv",
+  "references": [
+    "eter:LV0003",
+    "ror:https://ror.org/03nadks56",
+    "whed:IAU-014003"
+  ],
+  "approximatePopulation": 9316,
+  "shortName": "RSU"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "tbotuoboeai",
+  "name": "The Branch of the University of Bialystok \"Faculty of Economics and Informatics\"",
+  "nameLocal": "Balstoges universiteto filialas \"Ekonomikos-informatikos fakultetas\"",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n8221",
+  "city": "Vilnius",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.715717,
+    25.287332
+  ],
+  "founded": "2007",
+  "web": "http://www.uwb.lt",
+  "references": [
+    "eter:LT0048",
+    "whed:IAU-020741-027271"
+  ],
+  "approximatePopulation": 260,
+  "shortName": "BU FV"
+}

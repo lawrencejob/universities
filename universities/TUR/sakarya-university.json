@@ -1,0 +1,22 @@
+{
+  "id": "sakarya-university",
+  "name": "Sakarya University",
+  "nameLocal": "Sakarya Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Sakarya\n54187",
+  "city": "Sakarya",
+  "region": "eunuts3:TR422",
+  "coord": [
+    40.741043,
+    30.332606
+  ],
+  "founded": "1992",
+  "web": "http://www.sakarya.edu.tr/en",
+  "references": [
+    "eter:TR0089",
+    "ror:https://ror.org/04ttnw109",
+    "whed:IAU-014330"
+  ],
+  "approximatePopulation": 50349,
+  "shortName": "SAÜ"
+}

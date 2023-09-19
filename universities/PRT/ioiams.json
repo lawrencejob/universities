@@ -1,0 +1,22 @@
+{
+  "id": "ioiams",
+  "name": "Institute of Information and Management Sciences (IIMS)",
+  "nameLocal": "Instituto Superior de Ciências da Informação e da Administração",
+  "countryIsoAlpha3": "PRT",
+  "address": "Aveiro\n3810-488",
+  "city": "Aveiro",
+  "region": "eunuts3:PT16D",
+  "coord": [
+    40.6369444444444,
+    -8.6325
+  ],
+  "founded": "1989",
+  "web": "http://www.iscia.edu.pt",
+  "references": [
+    "eter:PT0124",
+    "ror:https://ror.org/02b730m35",
+    "whed:IAU-008895"
+  ],
+  "approximatePopulation": 356,
+  "shortName": "ISCIA"
+}

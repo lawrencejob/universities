@@ -1,0 +1,44 @@
+{
+  "id": "lucerne-university-of-applied-sciences-and-arts",
+  "name": "Lucerne University of Applied Sciences and Arts",
+  "nameLocal": "Hochschule Luzern",
+  "countryIsoAlpha3": "CHE",
+  "address": "Luzern\n6002",
+  "city": "Luzern",
+  "region": "eunuts3:CH061",
+  "coord": [
+    47.046667,
+    8.314852
+  ],
+  "founded": "1997",
+  "web": "http://www.hslu.ch",
+  "references": [
+    "eter:CH0016",
+    "whed:IAU-007444"
+  ],
+  "approximatePopulation": 8353,
+  "shortName": "FHZ",
+  "campuses": [
+    {
+      "id": "luzern",
+      "type": "primary",
+      "name": "Luzern",
+      "city": "Luzern",
+      "coord": [
+        47.046667,
+        8.314852
+      ],
+      "region": "eunuts3:CH061"
+    },
+    {
+      "id": "zug",
+      "name": "Zug",
+      "city": "Zug",
+      "region": "eunuts3:CH066",
+      "coord": [
+        47.174472,
+        8.512388
+      ]
+    }
+  ]
+}

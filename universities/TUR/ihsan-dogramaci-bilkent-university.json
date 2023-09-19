@@ -1,0 +1,21 @@
+{
+  "id": "ihsan-dogramaci-bilkent-university",
+  "name": "İhsan Doğramacı Bilkent University",
+  "nameLocal": "İhsan Doğramacı Bilkent Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06800",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.871294,
+    32.749958
+  ],
+  "founded": "1984",
+  "web": "https://w3.bilkent.edu.tr/bilkent/",
+  "references": [
+    "eter:TR0125",
+    "ror:https://ror.org/02vh8a032",
+    "whed:IAU-001666"
+  ],
+  "approximatePopulation": 11468
+}

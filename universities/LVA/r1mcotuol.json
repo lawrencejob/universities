@@ -1,0 +1,19 @@
+{
+  "id": "r1mcotuol",
+  "name": "Riga 1st Medical College of the University of Latvia",
+  "nameLocal": "Latvijas Universitātes Rīgas 1. medicīnas koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1013",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.968492,
+    24.1289
+  ],
+  "founded": "2005",
+  "web": "http://www.rmk1.lv",
+  "references": [
+    "eter:LV0051"
+  ],
+  "approximatePopulation": 567
+}

@@ -1,0 +1,20 @@
+{
+  "id": "faculy-of-bussines-economics-and-entrepreneurship",
+  "name": "Faculy of Bussines Economics and Entrepreneurship",
+  "nameLocal": "Visoka škola za poslovnu ekonomiju i preduzetništvo",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "Belgrade",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.799258,
+    20.463665
+  ],
+  "founded": "m",
+  "web": "https://vspep.edu.rs/",
+  "references": [
+    "eter:RS0060"
+  ],
+  "approximatePopulation": 1126,
+  "shortName": "VSPEP"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tjpaopeiw",
+  "name": "The Józef Piłsudski Academy of Physical Education in Warsaw",
+  "nameLocal": "Akademia Wychowania Fizycznego im. Józefa Piłsudskiego w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n00-968",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.284415,
+    20.958164
+  ],
+  "founded": "1929",
+  "web": "http://www.awf.edu.pl",
+  "references": [
+    "eter:PL0039",
+    "ror:https://ror.org/043k6re07",
+    "whed:IAU-000671"
+  ],
+  "approximatePopulation": 4264,
+  "campuses": [
+    {
+      "id": "warszawa",
+      "type": "primary",
+      "name": "Warszawa",
+      "city": "Warszawa",
+      "coord": [
+        52.284415,
+        20.958164
+      ],
+      "region": "eunuts3:PL911"
+    },
+    {
+      "id": "biala-podlaska",
+      "name": "Biała Podlaska",
+      "city": "Biała Podlaska",
+      "region": "eunuts3:PL811",
+      "coord": [
+        52.03594,
+        23.107052
+      ]
+    }
+  ]
+}

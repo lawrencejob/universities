@@ -1,0 +1,22 @@
+{
+  "id": "hsocek",
+  "name": "Higher School of Civil Engineering “Lyuben Karavelov“",
+  "nameLocal": "Висше строително училище “Любен Каравелов”",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.694728,
+    23.248373
+  ],
+  "founded": "1973",
+  "web": "http://www.vsu.bg/index.php?lang=en",
+  "references": [
+    "eter:BG0039",
+    "ror:https://ror.org/00rb8n537",
+    "whed:IAU-020915"
+  ],
+  "approximatePopulation": 551,
+  "shortName": "VSU"
+}

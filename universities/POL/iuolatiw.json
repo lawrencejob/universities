@@ -1,0 +1,22 @@
+{
+  "id": "iuolatiw",
+  "name": "International University of Logistics and Transport in Wrocław",
+  "nameLocal": "Międzynarodowa Wyższa Szkoła Logistyki i Transportu we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n51-168",
+  "city": "Wrocław",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.140485,
+    17.071947
+  ],
+  "founded": "2001",
+  "web": "http://www.mwsl.eu/",
+  "references": [
+    "eter:PL0083",
+    "ror:https://ror.org/01qh9t631",
+    "whed:IAU-011985"
+  ],
+  "approximatePopulation": 1635,
+  "shortName": "MWSLiT"
+}

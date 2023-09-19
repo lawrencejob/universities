@@ -1,0 +1,45 @@
+{
+  "id": "pontifical-university-of-salamanca",
+  "name": "Pontifical University of Salamanca",
+  "nameLocal": "Universidad Pontificia de Salamanca",
+  "countryIsoAlpha3": "ESP",
+  "address": "Salamanca\n37002",
+  "city": "Salamanca",
+  "region": "eunuts3:ES415",
+  "coord": [
+    40.96318,
+    -5.666934
+  ],
+  "founded": "1940",
+  "web": "http://www.upsa.es",
+  "references": [
+    "eter:ES0069",
+    "ror:https://ror.org/02jj93564",
+    "whed:IAU-018261"
+  ],
+  "approximatePopulation": 4210,
+  "shortName": "UPSA",
+  "campuses": [
+    {
+      "id": "salamanca",
+      "type": "primary",
+      "name": "Salamanca",
+      "city": "Salamanca",
+      "coord": [
+        40.96318,
+        -5.666934
+      ],
+      "region": "eunuts3:ES415"
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "city": "Madrid",
+      "region": "eunuts3:ES300",
+      "coord": [
+        40.445111,
+        -3.720434
+      ]
+    }
+  ]
+}

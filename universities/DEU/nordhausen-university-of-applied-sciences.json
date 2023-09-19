@@ -1,0 +1,22 @@
+{
+  "id": "nordhausen-university-of-applied-sciences",
+  "name": "Nordhausen University of Applied Sciences",
+  "nameLocal": "Hochschule Nordhausen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Nordhausen\n99734",
+  "city": "Nordhausen",
+  "region": "eunuts3:DEG07",
+  "coord": [
+    51.497925,
+    10.809512
+  ],
+  "founded": "1997",
+  "web": "https://www.hs-nordhausen.de/en/",
+  "references": [
+    "eter:DE0372",
+    "ror:https://ror.org/04nbz6d36",
+    "whed:IAU-004958"
+  ],
+  "approximatePopulation": 2418,
+  "shortName": "HSN"
+}

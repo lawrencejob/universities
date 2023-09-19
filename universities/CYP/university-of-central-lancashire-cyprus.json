@@ -1,0 +1,22 @@
+{
+  "id": "university-of-central-lancashire-cyprus",
+  "name": "University of Central Lancashire - Cyprus",
+  "nameLocal": "University of Central Lancashire - Cyprus",
+  "countryIsoAlpha3": "CYP",
+  "address": "Larnaca\n7080",
+  "city": "Larnaca",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.008035,
+    33.696405
+  ],
+  "founded": "2012",
+  "web": "http://www.uclancyprus.ac.cy",
+  "references": [
+    "eter:CY0042",
+    "ror:https://ror.org/020ps3a34",
+    "whed:IAU-025999"
+  ],
+  "approximatePopulation": 960,
+  "shortName": "UCLAN CY"
+}

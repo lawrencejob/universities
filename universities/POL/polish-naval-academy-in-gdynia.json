@@ -1,0 +1,22 @@
+{
+  "id": "polish-naval-academy-in-gdynia",
+  "name": "Polish Naval Academy in Gdynia",
+  "nameLocal": "Akademia Marynarki Wojennej im. Bohaterów Westerplatte w Gdyni",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdynia\n81-103",
+  "city": "Gdynia",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.543846,
+    18.545019
+  ],
+  "founded": "1922",
+  "web": "https://www.amw.gdynia.pl/index.php/en/",
+  "references": [
+    "eter:PL0007",
+    "ror:https://ror.org/0266t3a64",
+    "whed:IAU-000642"
+  ],
+  "approximatePopulation": 1829,
+  "shortName": "PNA"
+}

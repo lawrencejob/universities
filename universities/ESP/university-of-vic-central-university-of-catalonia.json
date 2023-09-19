@@ -1,0 +1,22 @@
+{
+  "id": "university-of-vic-central-university-of-catalonia",
+  "name": "University of Vic - Central University of Catalonia",
+  "nameLocal": "Universitat de Vic - Universitat Central de Catalunya",
+  "countryIsoAlpha3": "ESP",
+  "address": "Vic\n08500",
+  "city": "Vic",
+  "region": "eunuts3:ES511",
+  "coord": [
+    41.933774,
+    2.247276
+  ],
+  "founded": "1997",
+  "web": "http://www.uvic.es",
+  "references": [
+    "eter:ES0073",
+    "ror:https://ror.org/006zjws59",
+    "whed:IAU-019326"
+  ],
+  "approximatePopulation": 9530,
+  "shortName": "UVic-UCC"
+}

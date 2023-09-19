@@ -1,0 +1,44 @@
+{
+  "id": "cyprus-international-institute-of-management",
+  "name": "Cyprus International Institute of Management",
+  "nameLocal": "Cyprus International Institute of Management",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n2107",
+  "city": "Nicosia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.153328,
+    33.383119
+  ],
+  "founded": "1990",
+  "web": "http://www.ciim.ac.cy",
+  "references": [
+    "eter:CY0021",
+    "ror:https://ror.org/04gmmfj60"
+  ],
+  "approximatePopulation": 695,
+  "shortName": "CIIM",
+  "campuses": [
+    {
+      "id": "nicosia",
+      "type": "primary",
+      "name": "Nicosia",
+      "city": "Nicosia",
+      "coord": [
+        35.153328,
+        33.383119
+      ],
+      "region": "eunuts3:CY000"
+    },
+    {
+      "id": "limassol",
+      "name": "Limassol",
+      "city": "Limassol",
+      "region": "eunuts3:CY000",
+      "coord": [
+        34.68183,
+        33.029491
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "uc-leuven",
+  "name": "UC Leuven",
+  "nameLocal": "UC Leuven",
+  "countryIsoAlpha3": "BEL",
+  "address": "Leuven\n3001",
+  "city": "Leuven",
+  "region": "eunuts3:BE242",
+  "coord": [
+    50.861299,
+    4.680773
+  ],
+  "founded": "1995",
+  "web": "https://www.ucll.be/international",
+  "references": [
+    "eter:BE0076",
+    "ror:https://ror.org/03zq0dg86",
+    "eualliance:INT6025"
+  ],
+  "approximatePopulation": 9400
+}

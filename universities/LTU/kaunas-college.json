@@ -1,0 +1,54 @@
+{
+  "id": "kaunas-college",
+  "name": "Kaunas College",
+  "nameLocal": "Kauno kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Kaunas\n50468",
+  "city": "Kaunas",
+  "region": "eunuts3:LT022",
+  "coord": [
+    54.920044,
+    23.984164
+  ],
+  "founded": "2000",
+  "web": "http://www.kaunokolegija.lt",
+  "references": [
+    "eter:LT0022",
+    "ror:https://ror.org/03qk8fz33"
+  ],
+  "approximatePopulation": 5420,
+  "shortName": "KK",
+  "campuses": [
+    {
+      "id": "kaunas",
+      "type": "primary",
+      "name": "Kaunas",
+      "city": "Kaunas",
+      "coord": [
+        54.920044,
+        23.984164
+      ],
+      "region": "eunuts3:LT022"
+    },
+    {
+      "id": "druskininkai",
+      "name": "Druskininkai",
+      "city": "Druskininkai",
+      "region": "eunuts3:LT021",
+      "coord": [
+        54.004943,
+        23.986368
+      ]
+    },
+    {
+      "id": "taurage",
+      "name": "Taurage",
+      "city": "Taurage",
+      "region": "eunuts3:LT027",
+      "coord": [
+        55.250333,
+        22.290951
+      ]
+    }
+  ]
+}

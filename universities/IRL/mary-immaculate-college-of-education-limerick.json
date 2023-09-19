@@ -1,0 +1,21 @@
+{
+  "id": "mary-immaculate-college-of-education-limerick",
+  "name": "Mary Immaculate College of Education, Limerick",
+  "nameLocal": "Mary Immaculate College of Education, Limerick",
+  "countryIsoAlpha3": "IRL",
+  "address": "Limerick\nV94 VN26",
+  "city": "Limerick",
+  "region": "eunuts3:IE051",
+  "coord": [
+    52.652656,
+    -8.636921
+  ],
+  "founded": "1898",
+  "web": "http://www.mic.ul.ie",
+  "references": [
+    "eter:IE0022",
+    "whed:IAU-022934"
+  ],
+  "approximatePopulation": 4880,
+  "shortName": "MIC"
+}

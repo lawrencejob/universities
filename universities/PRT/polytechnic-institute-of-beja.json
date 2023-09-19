@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-institute-of-beja",
+  "name": "Polytechnic Institute of Beja",
+  "nameLocal": "Instituto Politécnico de Beja",
+  "countryIsoAlpha3": "PRT",
+  "address": "Beja\n7800-295",
+  "city": "Beja",
+  "region": "eunuts3:PT184",
+  "coord": [
+    38.012775,
+    -7.872917
+  ],
+  "founded": "1979",
+  "web": "http://www.ipbeja.pt",
+  "references": [
+    "eter:PT0016",
+    "ror:https://ror.org/00t9n0h58",
+    "whed:IAU-008807"
+  ],
+  "approximatePopulation": 3153
+}

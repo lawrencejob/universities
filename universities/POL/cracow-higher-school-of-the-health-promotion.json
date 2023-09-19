@@ -1,0 +1,22 @@
+{
+  "id": "cracow-higher-school-of-the-health-promotion",
+  "name": "Cracow Higher School of the Health Promotion",
+  "nameLocal": "Krakowska Wyższa Szkoła Promocji Zdrowia",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n31-158",
+  "city": "Kraków",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.072463,
+    19.932994
+  ],
+  "founded": "2002",
+  "web": "http://www.kwspz.pl/",
+  "references": [
+    "eter:PL0073",
+    "ror:https://ror.org/028yp0d20",
+    "whed:IAU-010560"
+  ],
+  "approximatePopulation": 1465,
+  "shortName": "KWSPZ"
+}

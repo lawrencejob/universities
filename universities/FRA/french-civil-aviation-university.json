@@ -1,0 +1,93 @@
+{
+  "id": "french-civil-aviation-university",
+  "name": "French Civil Aviation University",
+  "nameLocal": "École nationale de l'aviation civile",
+  "countryIsoAlpha3": "FRA",
+  "address": "Toulouse\n31055",
+  "city": "Toulouse",
+  "region": "eunuts3:FRJ23",
+  "coord": [
+    43.565156,
+    1.479281
+  ],
+  "founded": "1949",
+  "web": "http://www.enac.fr/",
+  "references": [
+    "eter:FR0036",
+    "ror:https://ror.org/022zdgq74",
+    "whed:IAU-004095"
+  ],
+  "campuses": [
+    {
+      "id": "toulouse",
+      "type": "primary",
+      "name": "Toulouse",
+      "city": "Toulouse",
+      "coord": [
+        43.565156,
+        1.479281
+      ],
+      "region": "eunuts3:FRJ23"
+    },
+    {
+      "id": "biscarrosse",
+      "name": "Biscarrosse",
+      "city": "Biscarrosse",
+      "region": "eunuts3:FRI13",
+      "coord": [
+        44.3696,
+        -1.133128
+      ]
+    },
+    {
+      "id": "carcassonne",
+      "name": "Carcassonne",
+      "city": "Carcassonne",
+      "region": "eunuts3:FRJ11",
+      "coord": [
+        43.213055,
+        2.314744
+      ]
+    },
+    {
+      "id": "mauguio",
+      "name": "Mauguio",
+      "city": "Mauguio",
+      "region": "eunuts3:FRJ13",
+      "coord": [
+        43.579024,
+        3.952577
+      ]
+    },
+    {
+      "id": "moissy-cramayel",
+      "name": "Moissy-Cramayel",
+      "city": "Moissy-Cramayel",
+      "region": "eunuts3:FR102",
+      "coord": [
+        48.614019,
+        2.66618
+      ]
+    },
+    {
+      "id": "saint-etienne-de-saint-geoirs",
+      "name": "Saint-Étienne-de-Saint-Geoirs",
+      "city": "Saint-Étienne-de-Saint-Geoirs",
+      "region": "eunuts3:FRK24",
+      "coord": [
+        45.379262,
+        5.340292
+      ]
+    },
+    {
+      "id": "saint-yan",
+      "name": "Saint-Yan",
+      "city": "Saint-Yan",
+      "region": "eunuts3:FRC13",
+      "coord": [
+        46.412755,
+        4.0275
+      ]
+    }
+  ]
+}

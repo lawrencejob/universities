@@ -1,23 +1,23 @@
 {
   "id": "utrecht-university",
   "name": "Utrecht University",
-  "shortName": "Utrecht",
-  "web": "https://uu.nl",
-  "founded": "1636",
-  "approximatePopulation": 31833,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    52.09014,
-    5.1226
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universiteit Utrecht",
   "countryIsoAlpha3": "NLD",
-  "nearestCity": "Utrecht",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Utrecht\n3584 CS",
+  "city": "Utrecht",
+  "region": "eunuts3:NL310",
+  "coord": [
+    52.085178,
+    5.17569
+  ],
+  "founded": "1636",
+  "web": "http://www.uu.nl/",
+  "references": [
+    "eter:NL0012",
+    "ror:https://ror.org/04pp8hn57",
+    "whed:IAU-019862",
+    "eualliance:INT6003"
+  ],
+  "approximatePopulation": 35294,
+  "shortName": "UU"
 }

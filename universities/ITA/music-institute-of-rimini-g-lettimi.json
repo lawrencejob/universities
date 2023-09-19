@@ -1,0 +1,19 @@
+{
+  "id": "music-institute-of-rimini-g-lettimi",
+  "name": "Music Institute of RIMINI \"G. Lettimi\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di RIMINI \"G. Lettimi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rimini\n47900",
+  "city": "Rimini",
+  "region": "eunuts3:ITH59",
+  "coord": [
+    44.059093,
+    12.565305
+  ],
+  "founded": "1930",
+  "web": "http://www.istitutolettimi.it",
+  "references": [
+    "eter:IT0212"
+  ],
+  "approximatePopulation": 59
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-wuppertal",
+  "name": "University of Wuppertal",
+  "nameLocal": "Bergische Universität Wuppertal",
+  "countryIsoAlpha3": "DEU",
+  "address": "Wuppertal\n42119",
+  "city": "Wuppertal",
+  "region": "eunuts3:DEA1A",
+  "coord": [
+    51.245909,
+    7.148663
+  ],
+  "founded": "1972",
+  "web": "http://www.uni-wuppertal.de",
+  "references": [
+    "eter:DE0082",
+    "ror:https://ror.org/00613ak93",
+    "whed:IAU-001608"
+  ],
+  "approximatePopulation": 21766,
+  "shortName": "BUW"
+}

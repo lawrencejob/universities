@@ -1,0 +1,45 @@
+{
+  "id": "estonian-business-school",
+  "name": "Estonian Business School",
+  "nameLocal": "Estonian Business School",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n10114",
+  "city": "Tallinn",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.432164,
+    24.756638
+  ],
+  "founded": "1988",
+  "web": "http://www.ebs.ee",
+  "references": [
+    "eter:EE0007",
+    "ror:https://ror.org/04e67ap71",
+    "whed:IAU-004830"
+  ],
+  "approximatePopulation": 1059,
+  "shortName": "EBS",
+  "campuses": [
+    {
+      "id": "tallinn",
+      "type": "primary",
+      "name": "Tallinn",
+      "city": "Tallinn",
+      "coord": [
+        59.432164,
+        24.756638
+      ],
+      "region": "eunuts3:EE001"
+    },
+    {
+      "id": "helsinki",
+      "name": "Helsinki",
+      "city": "Helsinki",
+      "region": "eunuts3:FI1B1",
+      "coord": [
+        60.166042,
+        24.900963
+      ]
+    }
+  ]
+}

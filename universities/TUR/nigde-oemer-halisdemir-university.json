@@ -1,0 +1,21 @@
+{
+  "id": "nigde-oemer-halisdemir-university",
+  "name": "Niğde Ömer Halisdemir University",
+  "nameLocal": "Niğde Ömer Halisdemir Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Niğde\n51240",
+  "city": "Niğde",
+  "region": "eunuts3:TR713",
+  "coord": [
+    37.942076,
+    34.622389
+  ],
+  "founded": "1992",
+  "web": "http://www.ohu.edu.tr/",
+  "references": [
+    "eter:TR0082",
+    "ror:https://ror.org/03ejnre35",
+    "whed:IAU-012746"
+  ],
+  "approximatePopulation": 24072
+}

@@ -1,0 +1,23 @@
+{
+  "id": "vytautas-magnus-university",
+  "name": "Vytautas Magnus University",
+  "nameLocal": "Vytauto Didžiojo universitetas",
+  "countryIsoAlpha3": "LTU",
+  "address": "Kaunas\n44248",
+  "city": "Kaunas",
+  "region": "eunuts3:LT022",
+  "coord": [
+    54.898573,
+    23.914095
+  ],
+  "founded": "1922",
+  "web": "http://www.vdu.lt",
+  "references": [
+    "eter:LT0009",
+    "ror:https://ror.org/04y7eh037",
+    "whed:IAU-021107",
+    "eualliance:INT6041"
+  ],
+  "approximatePopulation": null,
+  "shortName": "VDU"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "agora-university-of-oradea",
+  "name": "\"Agora\" University of Oradea",
+  "nameLocal": "Universitatea \"Agora\" din Oradea",
+  "countryIsoAlpha3": "ROU",
+  "address": "Oradea\n410526",
+  "city": "Oradea",
+  "region": "eunuts3:RO111",
+  "coord": [
+    47.0484384961741,
+    21.9512356306087
+  ],
+  "founded": "2012",
+  "web": "http://univagora.ro",
+  "references": [
+    "eter:RO0095",
+    "ror:https://ror.org/00wzhv093",
+    "whed:IAU-022648"
+  ],
+  "shortName": "UAO"
+}

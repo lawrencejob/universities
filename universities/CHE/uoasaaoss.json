@@ -1,0 +1,55 @@
+{
+  "id": "uoasaaoss",
+  "name": "University of Applied Sciences and Arts of Southern Switzerland",
+  "nameLocal": "Scuola Universitaria Professionale della Svizzera italiana",
+  "countryIsoAlpha3": "CHE",
+  "address": "Manno\n6928",
+  "city": "Manno",
+  "region": "eunuts3:CH070",
+  "coord": [
+    46.031166,
+    8.924398
+  ],
+  "founded": "1997",
+  "web": "http://www.supsi.ch",
+  "references": [
+    "eter:CH0017",
+    "ror:https://ror.org/05ep8g269",
+    "whed:IAU-014590"
+  ],
+  "approximatePopulation": 6115,
+  "shortName": "SUPSI",
+  "campuses": [
+    {
+      "id": "manno",
+      "type": "primary",
+      "name": "Manno",
+      "city": "Manno",
+      "coord": [
+        46.031166,
+        8.924398
+      ],
+      "region": "eunuts3:CH070"
+    },
+    {
+      "id": "brig",
+      "name": "Brig",
+      "city": "Brig",
+      "region": "eunuts3:CH012",
+      "coord": [
+        46.317923,
+        7.983177
+      ]
+    },
+    {
+      "id": "landquart",
+      "name": "Landquart",
+      "city": "Landquart",
+      "region": "eunuts3:CH056",
+      "coord": [
+        46.954465,
+        9.559665
+      ]
+    }
+  ]
+}

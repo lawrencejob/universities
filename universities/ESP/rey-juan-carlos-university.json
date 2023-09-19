@@ -1,0 +1,22 @@
+{
+  "id": "rey-juan-carlos-university",
+  "name": "Rey Juan Carlos University",
+  "nameLocal": "Universidad Rey Juan Carlos",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28032",
+  "city": "Madrid",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.406053,
+    -3.610609
+  ],
+  "founded": "1997",
+  "web": "http://www.urjc.es",
+  "references": [
+    "eter:ES0042",
+    "ror:https://ror.org/01v5cv687",
+    "whed:IAU-018315"
+  ],
+  "approximatePopulation": 48736,
+  "shortName": "URJC"
+}

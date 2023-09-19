@@ -1,0 +1,19 @@
+{
+  "id": "miontt",
+  "name": "Music Institute of NOCERA TERINESE (CZ) \"P.I. Tchaikovsky\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di NOCERA TERINESE (CZ) \"P.I. Tchaikovsky\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Nocera Terinese\n88047",
+  "city": "Nocera Terinese",
+  "region": "eunuts3:ITF63",
+  "coord": [
+    39.037723,
+    16.164962
+  ],
+  "founded": "2001",
+  "web": "http://www.altaformazionemusicale.it/",
+  "references": [
+    "eter:IT0208"
+  ],
+  "approximatePopulation": 469
+}

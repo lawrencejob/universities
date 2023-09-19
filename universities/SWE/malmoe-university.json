@@ -1,0 +1,22 @@
+{
+  "id": "malmoe-university",
+  "name": "Malmö University",
+  "nameLocal": "Malmö Universitet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Malmö\n205 06",
+  "city": "Malmö",
+  "region": "eunuts3:SE224",
+  "coord": [
+    55.608795,
+    12.994561
+  ],
+  "founded": "1998",
+  "web": "http://www.mah.se/english",
+  "references": [
+    "eter:SE0020",
+    "ror:https://ror.org/05wp7an13",
+    "whed:IAU-011325"
+  ],
+  "approximatePopulation": 19079,
+  "shortName": "MAU"
+}

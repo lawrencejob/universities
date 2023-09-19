@@ -1,0 +1,45 @@
+{
+  "id": "university-of-zadar",
+  "name": "University of Zadar",
+  "nameLocal": "Sveučilište u Zadru",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zadar\n23000",
+  "city": "Zadar",
+  "region": "eunuts3:HR033",
+  "coord": [
+    44.111424,
+    15.226073
+  ],
+  "founded": "2002",
+  "web": "http://www.unizd.hr",
+  "references": [
+    "eter:HR0006",
+    "ror:https://ror.org/00t89vb53",
+    "whed:IAU-016009",
+    "eualliance:INT6009"
+  ],
+  "approximatePopulation": 4984,
+  "campuses": [
+    {
+      "id": "zadar",
+      "type": "primary",
+      "name": "Zadar",
+      "city": "Zadar",
+      "coord": [
+        44.111424,
+        15.226073
+      ],
+      "region": "eunuts3:HR033"
+    },
+    {
+      "id": "gospic",
+      "name": "Gospić",
+      "city": "Gospić",
+      "region": "eunuts3:HR032",
+      "coord": [
+        44.546665,
+        15.374716
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "arcada-university-of-applied-sciences",
+  "name": "Arcada University of Applied Sciences",
+  "nameLocal": "Yrkeshögskolan Arcada",
+  "countryIsoAlpha3": "FIN",
+  "address": "Helsinki\n550",
+  "city": "Helsinki",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.201531,
+    24.966226
+  ],
+  "founded": "1996",
+  "web": "http://www.arcada.fi/en",
+  "references": [
+    "eter:FI0535",
+    "ror:https://ror.org/02s466x84",
+    "whed:IAU-001049"
+  ],
+  "approximatePopulation": 2714
+}

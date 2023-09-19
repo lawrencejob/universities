@@ -1,0 +1,21 @@
+{
+  "id": "higher-school-of-social-sciences-in-lublin",
+  "name": "Higher School of Social Sciences in Lublin",
+  "nameLocal": "Wyższa Szkoła Nauk Społecznych w Lublinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Lublin\n20-102",
+  "city": "Lublin",
+  "region": "eunuts3:PL814",
+  "coord": [
+    51.240308,
+    22.570024
+  ],
+  "founded": "2001",
+  "web": "http://www.wsns.lublin.pl/",
+  "references": [
+    "eter:PL0373",
+    "whed:IAU-021499"
+  ],
+  "approximatePopulation": 1881,
+  "shortName": "WSNS"
+}

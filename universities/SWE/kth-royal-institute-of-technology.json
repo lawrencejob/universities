@@ -1,0 +1,23 @@
+{
+  "id": "kth-royal-institute-of-technology",
+  "name": "KTH Royal Institute of Technology",
+  "nameLocal": "Kungliga Tekniska högskolan",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n100 44",
+  "city": "Stockholm",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.34982,
+    18.070511
+  ],
+  "founded": "1877",
+  "web": "http://www.kth.se/en",
+  "references": [
+    "eter:SE0008",
+    "ror:https://ror.org/026vcq606",
+    "whed:IAU-010605",
+    "eualliance:INT6015"
+  ],
+  "approximatePopulation": 15132,
+  "shortName": "KTH"
+}

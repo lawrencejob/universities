@@ -1,0 +1,21 @@
+{
+  "id": "national-university-of-music-bucharest",
+  "name": "National University of Music Bucharest",
+  "nameLocal": "Universitatea Naţională de Muzică din Bucureşti",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n010102",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.439508,
+    26.090486
+  ],
+  "founded": "1864",
+  "web": "http://www.unmb.ro",
+  "references": [
+    "eter:RO0051",
+    "ror:https://ror.org/04hj33b78",
+    "whed:IAU-019449"
+  ],
+  "shortName": "UNMB"
+}

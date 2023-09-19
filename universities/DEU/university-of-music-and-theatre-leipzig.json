@@ -1,0 +1,22 @@
+{
+  "id": "university-of-music-and-theatre-leipzig",
+  "name": "University of Music & Theatre Leipzig",
+  "nameLocal": "Hochschule für Musik und Theater Leipzig",
+  "countryIsoAlpha3": "DEU",
+  "address": "Leipzig\n04107",
+  "city": "Leipzig",
+  "region": "eunuts3:DED51",
+  "coord": [
+    51.332717,
+    12.366772
+  ],
+  "founded": "1843",
+  "web": "http://www.hmt-leipzig.de",
+  "references": [
+    "eter:DE0178",
+    "ror:https://ror.org/05k9vmz93",
+    "whed:IAU-007421"
+  ],
+  "approximatePopulation": 1089,
+  "shortName": "HMT-Leipzig"
+}

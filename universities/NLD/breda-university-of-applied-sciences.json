@@ -1,0 +1,21 @@
+{
+  "id": "breda-university-of-applied-sciences",
+  "name": "Breda University of Applied Sciences",
+  "nameLocal": "Breda University of Applied Sciences",
+  "countryIsoAlpha3": "NLD",
+  "address": "Breda\n4817 JT",
+  "city": "Breda",
+  "region": "eunuts3:NL411",
+  "coord": [
+    51.590506,
+    4.795423
+  ],
+  "founded": "1987",
+  "web": "http://www.nhtv.nl/",
+  "references": [
+    "eter:NL0055",
+    "whed:IAU-012665"
+  ],
+  "approximatePopulation": 7059,
+  "shortName": "NHTV"
+}

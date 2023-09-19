@@ -1,0 +1,21 @@
+{
+  "id": "college-of-management-and-enterprise-in-walbrzych",
+  "name": "College of Management and Enterprise in Wałbrzych",
+  "nameLocal": "Wyższa Szkoła Zarządzania i Przedsiębiorczości w Wałbrzychu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wałbrzych\n58-305",
+  "city": "Wałbrzych",
+  "region": "eunuts3:PL517",
+  "coord": [
+    50.79776,
+    16.290422
+  ],
+  "founded": "1996",
+  "web": "http://www.wwszip.pl",
+  "references": [
+    "eter:PL0216",
+    "ror:https://ror.org/038svqn12",
+    "whed:IAU-021150"
+  ],
+  "approximatePopulation": 2852
+}

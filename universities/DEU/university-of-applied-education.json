@@ -1,0 +1,20 @@
+{
+  "id": "university-of-applied-education",
+  "name": "University of Applied Education",
+  "nameLocal": "Hochschule für angewandte Pädagogik",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n12459",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.52,
+    13.405
+  ],
+  "founded": "2013",
+  "web": "https://www.hsap.de/",
+  "references": [
+    "eter:DE0838"
+  ],
+  "approximatePopulation": 320,
+  "shortName": "HSAP"
+}

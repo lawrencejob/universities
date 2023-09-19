@@ -1,0 +1,23 @@
+{
+  "id": "vidzeme-university-of-applied-sciences",
+  "name": "Vidzeme University of Applied Sciences",
+  "nameLocal": "Vidzemes augstskola",
+  "countryIsoAlpha3": "LVA",
+  "address": "Valmiera\nLV-4201",
+  "city": "Valmiera",
+  "region": "eunuts3:LV008",
+  "coord": [
+    57.535038,
+    25.424035
+  ],
+  "founded": "1996",
+  "web": "http://www.va.lv",
+  "references": [
+    "eter:LV0016",
+    "ror:https://ror.org/03jp1kx71",
+    "whed:IAU-020874",
+    "eualliance:INT6025"
+  ],
+  "approximatePopulation": 682,
+  "shortName": "VIA"
+}

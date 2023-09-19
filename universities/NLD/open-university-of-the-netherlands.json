@@ -1,0 +1,20 @@
+{
+  "id": "open-university-of-the-netherlands",
+  "name": "Open University of the Netherlands",
+  "nameLocal": "Open Universiteit",
+  "countryIsoAlpha3": "NLD",
+  "address": "Heerlen\n6419 AT",
+  "city": "Heerlen",
+  "region": "eunuts3:NL423",
+  "coord": [
+    50.878507,
+    5.957793
+  ],
+  "founded": "1984",
+  "web": "http://www.ou.nl/",
+  "references": [
+    "eter:NL0014",
+    "whed:IAU-013096"
+  ],
+  "shortName": "OU"
+}

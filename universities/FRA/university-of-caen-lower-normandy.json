@@ -1,0 +1,54 @@
+{
+  "id": "university-of-caen-lower-normandy",
+  "name": "University of Caen Lower Normandy",
+  "nameLocal": "Université de Caen Basse-Normandie",
+  "countryIsoAlpha3": "FRA",
+  "address": "Caen\n14032",
+  "city": "Caen",
+  "region": "eunuts3:FRD11",
+  "coord": [
+    49.1752693168,
+    -0.341863497472
+  ],
+  "founded": "1896",
+  "web": "http://www.unicaen.fr/",
+  "references": [
+    "eter:FR0008",
+    "ror:https://ror.org/051kpcy16",
+    "whed:IAU-019570"
+  ],
+  "approximatePopulation": 31899,
+  "campuses": [
+    {
+      "id": "caen",
+      "type": "primary",
+      "name": "Caen",
+      "city": "Caen",
+      "coord": [
+        49.1752693168,
+        -0.341863497472
+      ],
+      "region": "eunuts3:FRD11"
+    },
+    {
+      "id": "damigny",
+      "name": "Damigny",
+      "city": "Damigny",
+      "region": "eunuts3:FRD13",
+      "coord": [
+        48.4447169163,
+        0.0575726348719
+      ]
+    },
+    {
+      "id": "cherbourg-en-cotentin",
+      "name": "Cherbourg-en-Cotentin",
+      "city": "Cherbourg-en-Cotentin",
+      "region": "eunuts3:FRD12",
+      "coord": [
+        49.63326594,
+        -1.64533192111
+      ]
+    }
+  ]
+}

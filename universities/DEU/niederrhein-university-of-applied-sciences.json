@@ -1,0 +1,45 @@
+{
+  "id": "niederrhein-university-of-applied-sciences",
+  "name": "Niederrhein University of Applied Sciences",
+  "nameLocal": "Hochschule Niederrhein",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mönchengladbach\n41065",
+  "city": "Mönchengladbach",
+  "region": "eunuts3:DEA15",
+  "coord": [
+    51.180179,
+    6.440079
+  ],
+  "founded": "1971",
+  "web": "http://www.hs-niederrhein.de",
+  "references": [
+    "eter:DE0318",
+    "ror:https://ror.org/027b9qx26",
+    "whed:IAU-007451"
+  ],
+  "approximatePopulation": 14260,
+  "shortName": "HS Niederrhein",
+  "campuses": [
+    {
+      "id": "moenchengladbach",
+      "type": "primary",
+      "name": "Mönchengladbach",
+      "city": "Mönchengladbach",
+      "coord": [
+        51.180179,
+        6.440079
+      ],
+      "region": "eunuts3:DEA15"
+    },
+    {
+      "id": "krefeld",
+      "name": "Krefeld",
+      "city": "Krefeld",
+      "region": "eunuts3:DEA14",
+      "coord": [
+        51.316679,
+        6.570639
+      ]
+    }
+  ]
+}

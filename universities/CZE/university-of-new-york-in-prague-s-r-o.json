@@ -1,0 +1,22 @@
+{
+  "id": "university-of-new-york-in-prague-s-r-o",
+  "name": "University of New York in Prague, s.r.o.",
+  "nameLocal": "University of New York in Prague, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n120 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.07648,
+    14.435613
+  ],
+  "founded": "2001",
+  "web": "http://www.unyp.cz/",
+  "references": [
+    "eter:CZ0046",
+    "ror:https://ror.org/042hb4t21",
+    "whed:IAU-020337"
+  ],
+  "approximatePopulation": 535,
+  "shortName": "UNYP"
+}

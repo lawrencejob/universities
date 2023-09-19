@@ -1,0 +1,22 @@
+{
+  "id": "braunschweig-university-of-art",
+  "name": "Braunschweig University of Art",
+  "nameLocal": "Hochschule für Bildende Künste Braunschweig",
+  "countryIsoAlpha3": "DEU",
+  "address": "Braunschweig\n38118",
+  "city": "Braunschweig",
+  "region": "eunuts3:DE911",
+  "coord": [
+    52.257752,
+    10.502737
+  ],
+  "founded": "1963",
+  "web": "http://www.hbk-bs.de",
+  "references": [
+    "eter:DE0161",
+    "ror:https://ror.org/03aft2f80",
+    "whed:IAU-007391"
+  ],
+  "approximatePopulation": 999,
+  "shortName": "HBKBS"
+}

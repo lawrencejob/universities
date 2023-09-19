@@ -1,0 +1,20 @@
+{
+  "id": "indsahdf",
+  "name": "Institut National des Sciences Appliquées Hauts-de-France",
+  "nameLocal": "Institut National des Sciences Appliquées Hauts-de-France",
+  "countryIsoAlpha3": "FRA",
+  "address": "Aulnoy-lez-Valenciennes\n59300",
+  "city": "Aulnoy-lez-Valenciennes",
+  "region": "eunuts3:FRE11",
+  "coord": [
+    50.3289,
+    3.5228
+  ],
+  "founded": "2020",
+  "web": "https://www.insa-hautsdefrance.fr/",
+  "references": [
+    "eter:FR0463",
+    "whed:IAU-019663-026994"
+  ],
+  "shortName": "INSA HDF"
+}

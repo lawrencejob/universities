@@ -1,0 +1,45 @@
+{
+  "id": "university-of-verona",
+  "name": "University of Verona",
+  "nameLocal": "Università degli Studi di VERONA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Verona\n37129",
+  "city": "Verona",
+  "region": "eunuts3:ITH31",
+  "coord": [
+    45.437443,
+    11.004408
+  ],
+  "founded": "1982",
+  "web": "http://www.univr.it",
+  "references": [
+    "eter:IT0094",
+    "ror:https://ror.org/039bp8j42",
+    "whed:IAU-018804"
+  ],
+  "approximatePopulation": 26191,
+  "shortName": "UNIVR",
+  "campuses": [
+    {
+      "id": "verona",
+      "type": "primary",
+      "name": "Verona",
+      "city": "Verona",
+      "coord": [
+        45.437443,
+        11.004408
+      ],
+      "region": "eunuts3:ITH31"
+    },
+    {
+      "id": "vicenza",
+      "name": "Vicenza",
+      "city": "Vicenza",
+      "region": "eunuts3:ITH32",
+      "coord": [
+        45.543726,
+        11.554223
+      ]
+    }
+  ]
+}

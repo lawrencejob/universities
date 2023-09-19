@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-music-in-cracow",
+  "name": "Academy of Music in Cracow",
+  "nameLocal": "Akademia Muzyczna im. Krzysztofa Pendereckiego w Krakowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n31-027",
+  "city": "Kraków",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.061722,
+    19.94321
+  ],
+  "founded": "1888",
+  "web": "http://www.amuz.krakow.pl",
+  "references": [
+    "eter:PL0019",
+    "ror:https://ror.org/0358k0g48",
+    "whed:IAU-000652"
+  ],
+  "approximatePopulation": 762
+}

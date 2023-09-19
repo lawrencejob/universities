@@ -1,0 +1,22 @@
+{
+  "id": "tkcuot",
+  "name": "Tadeusza Kościuszki Cracow University of Technology",
+  "nameLocal": "Politechnika Krakowska im. Tadeusza Kościuszki",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n31-155",
+  "city": "Kraków",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.071474,
+    19.944071
+  ],
+  "founded": "1954",
+  "web": "http://www.pk.edu.pl",
+  "references": [
+    "eter:PL0137",
+    "ror:https://ror.org/00pdej676",
+    "whed:IAU-013564"
+  ],
+  "approximatePopulation": 13585,
+  "shortName": "CUT"
+}

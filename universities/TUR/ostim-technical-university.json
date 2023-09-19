@@ -1,0 +1,21 @@
+{
+  "id": "ostim-technical-university",
+  "name": "Ostim Technical University",
+  "nameLocal": "Ostim Teknik Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06374",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.9696921,
+    32.74531848
+  ],
+  "founded": "2017",
+  "web": "https://www.ostimteknik.edu.tr/",
+  "references": [
+    "eter:TR0225",
+    "ror:https://ror.org/049xhb141"
+  ],
+  "approximatePopulation": 1537,
+  "shortName": "OSTİMTech"
+}

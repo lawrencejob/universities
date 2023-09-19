@@ -1,0 +1,22 @@
+{
+  "id": "izmir-katip-celebi-university",
+  "name": "İzmir Kâtip Çelebi University",
+  "nameLocal": "İzmir Kâtip Çelebi Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İzmir\n35620",
+  "city": "İzmir",
+  "region": "eunuts3:TR310",
+  "coord": [
+    38.511379,
+    27.032773
+  ],
+  "founded": "2010",
+  "web": "https://biyomut2016.ikcu.edu.tr",
+  "references": [
+    "eter:TR0059",
+    "ror:https://ror.org/024nx4843",
+    "whed:IAU-009723"
+  ],
+  "approximatePopulation": 14806,
+  "shortName": "İKÇÜ"
+}

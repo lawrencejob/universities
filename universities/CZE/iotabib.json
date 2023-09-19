@@ -1,0 +1,21 @@
+{
+  "id": "iotabib",
+  "name": "Institute of Technology and Business in České Budějovice",
+  "nameLocal": "Vysoká škola technická a ekonomická v Českých Budějovicích",
+  "countryIsoAlpha3": "CZE",
+  "address": "České Budějovice\n370 01",
+  "city": "České Budějovice",
+  "region": "eunuts3:CZ031",
+  "coord": [
+    48.996191,
+    14.493984
+  ],
+  "founded": "2006",
+  "web": "http://www.vstecb.cz/",
+  "references": [
+    "eter:CZ0023",
+    "whed:IAU-022633"
+  ],
+  "approximatePopulation": 3273,
+  "shortName": "VSTE"
+}

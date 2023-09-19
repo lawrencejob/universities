@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-piacenza-giuseppe-nicolini",
+  "name": "Music Conservatory of PIACENZA \"Giuseppe Nicolini\"",
+  "nameLocal": "Conservatorio di PIACENZA \"Giuseppe Nicolini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Piacenza\n29100",
+  "city": "Piacenza",
+  "region": "eunuts3:ITH51",
+  "coord": [
+    45.04913,
+    9.690526
+  ],
+  "founded": "1933",
+  "web": "http://wp.conspc.it/",
+  "references": [
+    "eter:IT0180",
+    "ror:https://ror.org/0012bxd45"
+  ],
+  "approximatePopulation": 321
+}

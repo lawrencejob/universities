@@ -1,0 +1,22 @@
+{
+  "id": "university-of-professional-teacher-education-kpz",
+  "name": "University of Professional Teacher Education KPZ",
+  "nameLocal": "Katholieke PABO Zwolle",
+  "countryIsoAlpha3": "NLD",
+  "address": "Zwolle\n8012 EW",
+  "city": "Zwolle",
+  "region": "eunuts3:NL211",
+  "coord": [
+    52.506108,
+    6.107483
+  ],
+  "founded": "1987",
+  "web": "http://www.kpz.nl/",
+  "references": [
+    "eter:NL0054",
+    "ror:https://ror.org/05nrjb178",
+    "whed:IAU-010175"
+  ],
+  "approximatePopulation": 991,
+  "shortName": "KPZ"
+}

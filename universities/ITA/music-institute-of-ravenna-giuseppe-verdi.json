@@ -1,0 +1,20 @@
+{
+  "id": "music-institute-of-ravenna-giuseppe-verdi",
+  "name": "Music Institute of RAVENNA \"Giuseppe Verdi\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di RAVENNA \"Giuseppe Verdi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Ravenna\n48121",
+  "city": "Ravenna",
+  "region": "eunuts3:ITH57",
+  "coord": [
+    44.415158,
+    12.205312
+  ],
+  "founded": "1976",
+  "web": "http://www.istitutoverdi.ra.it",
+  "references": [
+    "eter:IT0210",
+    "ror:https://ror.org/03pbxrn39"
+  ],
+  "approximatePopulation": 63
+}

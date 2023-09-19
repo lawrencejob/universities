@@ -1,0 +1,66 @@
+{
+  "id": "luca-school-of-arts",
+  "name": "LUCA School of Arts",
+  "nameLocal": "LUCA School of Arts",
+  "countryIsoAlpha3": "BEL",
+  "address": "Schaarbeek\n1030",
+  "city": "Schaarbeek",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.857936,
+    4.36792
+  ],
+  "founded": "1995",
+  "web": "http://www.luca-arts.be/en",
+  "references": [
+    "eter:BE0072",
+    "ror:https://ror.org/02gkfsf47",
+    "whed:IAU-007470",
+    "eualliance:INT6037"
+  ],
+  "approximatePopulation": 3376,
+  "shortName": "LUCA",
+  "campuses": [
+    {
+      "id": "schaarbeek",
+      "type": "primary",
+      "name": "Schaarbeek",
+      "city": "Schaarbeek",
+      "coord": [
+        50.857936,
+        4.36792
+      ],
+      "region": "eunuts3:BE100"
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "city": "Gent",
+      "region": "eunuts3:BE234",
+      "coord": [
+        51.051857,
+        3.717472
+      ]
+    },
+    {
+      "id": "leuven",
+      "name": "Leuven",
+      "city": "Leuven",
+      "region": "eunuts3:BE242",
+      "coord": [
+        50.882219,
+        4.681603
+      ]
+    },
+    {
+      "id": "genk",
+      "name": "Genk",
+      "city": "Genk",
+      "region": "eunuts3:BE223",
+      "coord": [
+        50.981969,
+        5.490602
+      ]
+    }
+  ]
+}

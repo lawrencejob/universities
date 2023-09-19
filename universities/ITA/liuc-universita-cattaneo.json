@@ -1,0 +1,22 @@
+{
+  "id": "liuc-universita-cattaneo",
+  "name": "LIUC – Università Cattaneo",
+  "nameLocal": "Università \"Carlo Cattaneo\" - LIUC",
+  "countryIsoAlpha3": "ITA",
+  "address": "Castellanza\n21053",
+  "city": "Castellanza",
+  "region": "eunuts3:ITC41",
+  "coord": [
+    45.610651,
+    8.901944
+  ],
+  "founded": "1991",
+  "web": "http://www.liuc.it",
+  "references": [
+    "eter:IT0018",
+    "ror:https://ror.org/045x2ah69",
+    "whed:IAU-026920"
+  ],
+  "approximatePopulation": 2911,
+  "shortName": "LIUC"
+}

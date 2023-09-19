@@ -1,0 +1,22 @@
+{
+  "id": "frankfurt-university-of-music-and-performing-arts",
+  "name": "Frankfurt University of Music and Performing Arts",
+  "nameLocal": "Hochschule für Musik und Darstellende Kunst Frankfurt a.M.",
+  "countryIsoAlpha3": "DEU",
+  "address": "Frankfurt am Main\n60322",
+  "city": "Frankfurt am Main",
+  "region": "eunuts3:DE712",
+  "coord": [
+    50.120328,
+    8.67619
+  ],
+  "founded": "1938",
+  "web": "http://www.hfmdk-frankfurt.de",
+  "references": [
+    "eter:DE0158",
+    "ror:https://ror.org/03c0qqf32",
+    "whed:IAU-007419"
+  ],
+  "approximatePopulation": 883,
+  "shortName": "HfMDK Frankfurt"
+}

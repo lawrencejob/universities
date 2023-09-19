@@ -1,0 +1,51 @@
+{
+  "id": "gendarmerie-and-coast-guard-academy",
+  "name": "Gendarmerie and Coast Guard Academy",
+  "nameLocal": "Jandarma ve Sahil Güvenlik Akademisi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06805",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.8367725259036,
+    32.7608985430338
+  ],
+  "founded": "2016",
+  "web": "http://en.jsga.edu.tr/",
+  "references": [
+    "eter:TR0232"
+  ],
+  "campuses": [
+    {
+      "id": "ankara",
+      "type": "primary",
+      "name": "Ankara",
+      "city": "Ankara",
+      "coord": [
+        39.8367725259036,
+        32.7608985430338
+      ],
+      "region": "eunuts3:TR510"
+    },
+    {
+      "id": "kirsehir",
+      "name": "Kırşehir",
+      "city": "Kırşehir",
+      "region": "eunuts3:TR715",
+      "coord": [
+        39.142957,
+        34.124721
+      ]
+    },
+    {
+      "id": "bursa",
+      "name": "Bursa",
+      "city": "Bursa",
+      "region": "eunuts3:TR411",
+      "coord": [
+        40.22347,
+        28.869152
+      ]
+    }
+  ]
+}

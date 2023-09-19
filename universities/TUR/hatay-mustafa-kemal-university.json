@@ -1,0 +1,22 @@
+{
+  "id": "hatay-mustafa-kemal-university",
+  "name": "Hatay Mustafa Kemal University",
+  "nameLocal": "Hatay Mustafa Kemal Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Antakya\n31060",
+  "city": "Antakya",
+  "region": "eunuts3:TR631",
+  "coord": [
+    36.333927,
+    36.198643
+  ],
+  "founded": "1992",
+  "web": "http://www.mku.edu.tr/default.aspx",
+  "references": [
+    "eter:TR0077",
+    "ror:https://ror.org/056hcgc41",
+    "whed:IAU-012246"
+  ],
+  "approximatePopulation": 24285,
+  "shortName": "MKU"
+}

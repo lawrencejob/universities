@@ -1,0 +1,19 @@
+{
+  "id": "tifbaib",
+  "name": "The Institute for Business Administration in Bucharest (ASEBUSS)",
+  "nameLocal": "Institutul de Administrare a Afacerilor din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n010731",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.44432,
+    26.089459
+  ],
+  "founded": "2009",
+  "web": "http://www.asebuss.ro",
+  "references": [
+    "eter:RO0092"
+  ],
+  "shortName": "ASEBUSS"
+}

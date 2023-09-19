@@ -1,0 +1,45 @@
+{
+  "id": "katowice-school-of-economics",
+  "name": "Katowice School of Economics",
+  "nameLocal": "Górnośląska Wyższa Szkoła Handlowa im. Wojciecha Korfantego w Katowicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Katowice\n40-659",
+  "city": "Katowice",
+  "region": "eunuts3:PL22A",
+  "coord": [
+    50.21225,
+    18.976965
+  ],
+  "founded": "1994",
+  "web": "http://www.gwsh.pl",
+  "references": [
+    "eter:PL0062",
+    "ror:https://ror.org/00q9bwh14",
+    "whed:IAU-006724"
+  ],
+  "approximatePopulation": 3379,
+  "shortName": "GWSH",
+  "campuses": [
+    {
+      "id": "katowice",
+      "type": "primary",
+      "name": "Katowice",
+      "city": "Katowice",
+      "coord": [
+        50.21225,
+        18.976965
+      ],
+      "region": "eunuts3:PL22A"
+    },
+    {
+      "id": "zory",
+      "name": "Zory",
+      "city": "Zory",
+      "region": "eunuts3:PL227",
+      "coord": [
+        50.041356,
+        18.686297
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "free-academy-of-fine-arts-of-cuneo",
+  "name": "Free Academy of fine arts of CUNEO",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di CUNEO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Cuneo\n12100",
+  "city": "Cuneo",
+  "region": "eunuts3:ITC16",
+  "coord": [
+    44.392554,
+    7.551506
+  ],
+  "founded": "1991",
+  "web": "http://www.accademiabellearticuneo.it",
+  "references": [
+    "eter:IT0122"
+  ],
+  "approximatePopulation": 1095,
+  "campuses": [
+    {
+      "id": "cuneo",
+      "type": "primary",
+      "name": "Cuneo",
+      "city": "Cuneo",
+      "coord": [
+        44.392554,
+        7.551506
+      ],
+      "region": "eunuts3:ITC16"
+    },
+    {
+      "id": "milano",
+      "name": "Milano",
+      "city": "Milano",
+      "region": "eunuts3:ITC4C",
+      "coord": [
+        45.524811,
+        9.216446
+      ]
+    },
+    {
+      "id": "asti",
+      "name": "Asti",
+      "city": "Asti",
+      "region": "eunuts3:ITC17",
+      "coord": [
+        44.903107,
+        8.210953
+      ]
+    }
+  ]
+}

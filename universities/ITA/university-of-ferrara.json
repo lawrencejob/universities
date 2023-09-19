@@ -1,23 +1,22 @@
 {
   "id": "university-of-ferrara",
   "name": "University of Ferrara",
-  "shortName": "UNIFE",
-  "web": "https://unife.it",
-  "founded": "1391",
-  "approximatePopulation": 17025,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    44.83341,
-    11.62614
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Università degli Studi di FERRARA",
   "countryIsoAlpha3": "ITA",
-  "nearestCity": "Ferrara",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Ferrara\n44100",
+  "city": "Ferrara",
+  "region": "eunuts3:ITH56",
+  "coord": [
+    44.833416,
+    11.626228
+  ],
+  "founded": "1391",
+  "web": "http://www.unife.it",
+  "references": [
+    "eter:IT0023",
+    "ror:https://ror.org/041zkgm14",
+    "whed:IAU-018776"
+  ],
+  "approximatePopulation": 26735,
+  "shortName": "UNIFE"
 }

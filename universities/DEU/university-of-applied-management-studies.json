@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-management-studies",
+  "name": "University of Applied Management Studies",
+  "nameLocal": "Hochschule der Wirtschaft für Management (HdWM) Mannheim (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mannheim\n68163",
+  "city": "Mannheim",
+  "region": "eunuts3:DE126",
+  "coord": [
+    49.469703,
+    8.484316
+  ],
+  "founded": "2011",
+  "web": "http://www.hdwm.net/start.html",
+  "references": [
+    "eter:DE0421",
+    "ror:https://ror.org/026c3xn33",
+    "whed:IAU-023120"
+  ],
+  "approximatePopulation": 434,
+  "shortName": "HdWM"
+}

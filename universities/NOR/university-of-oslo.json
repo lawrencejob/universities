@@ -1,0 +1,46 @@
+{
+  "id": "university-of-oslo",
+  "name": "University of Oslo",
+  "nameLocal": "Universitetet i Oslo",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n316",
+  "city": "Oslo",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.939959,
+    10.72175
+  ],
+  "founded": "1811",
+  "web": "http://www.uio.no/english/",
+  "references": [
+    "eter:NO0001",
+    "ror:https://ror.org/01xtthb56",
+    "whed:IAU-019889",
+    "eualliance:INT6024"
+  ],
+  "approximatePopulation": 27566,
+  "shortName": "UiO",
+  "campuses": [
+    {
+      "id": "oslo",
+      "type": "primary",
+      "name": "Oslo",
+      "city": "Oslo",
+      "coord": [
+        59.939959,
+        10.72175
+      ],
+      "region": "eunuts3:NO081"
+    },
+    {
+      "id": "kjeller",
+      "name": "Kjeller",
+      "city": "Kjeller",
+      "region": "eunuts3:NO082",
+      "coord": [
+        59.97437,
+        11.04659
+      ]
+    }
+  ]
+}

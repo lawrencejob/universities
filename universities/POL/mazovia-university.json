@@ -1,0 +1,21 @@
+{
+  "id": "mazovia-university",
+  "name": "Mazovia University",
+  "nameLocal": "Collegium Mazovia Innowacyjna Szkoła Wyższa w Siedlcach",
+  "countryIsoAlpha3": "POL",
+  "address": "Siedlce\n08-110",
+  "city": "Siedlce",
+  "region": "eunuts3:PL925",
+  "coord": [
+    52.191733,
+    22.265294
+  ],
+  "founded": "1999",
+  "web": "http://www.mazovia.edu.pl/",
+  "references": [
+    "eter:PL0291",
+    "ror:https://ror.org/02xm2e940",
+    "whed:IAU-003059"
+  ],
+  "approximatePopulation": 1491
+}

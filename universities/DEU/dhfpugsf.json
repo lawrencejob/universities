@@ -1,0 +1,22 @@
+{
+  "id": "dhfpugsf",
+  "name": "Deutsche Hochschule für Prävention und Gesundheitsmanagement, Saarbrücken (Priv. FH)",
+  "nameLocal": "Deutsche Hochschule für Prävention und Gesundheitsmanagement, Saarbrücken (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Saarbrücken\n66123",
+  "city": "Saarbrücken",
+  "region": "eunuts3:DEC01",
+  "coord": [
+    49.250752,
+    7.036551
+  ],
+  "founded": "1992",
+  "web": "http://www.dhfpg.org",
+  "references": [
+    "eter:DE0346",
+    "ror:https://ror.org/047h65335",
+    "whed:IAU-003688"
+  ],
+  "approximatePopulation": 7811,
+  "shortName": "DHfPG"
+}

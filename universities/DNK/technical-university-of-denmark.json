@@ -1,23 +1,56 @@
 {
   "id": "technical-university-of-denmark",
   "name": "Technical University of Denmark",
-  "shortName": "DTU",
-  "web": "https://dtu.dk/english",
-  "founded": "1829",
-  "approximatePopulation": 9412,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    55.78559,
-    12.5214
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Danmarks Tekniske Universitet",
   "countryIsoAlpha3": "DNK",
-  "nearestCity": "Lyngby",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Lyngby\n2800",
+  "city": "Lyngby",
+  "region": "eunuts3:DK012",
+  "coord": [
+    55.785574,
+    12.521381
+  ],
+  "founded": "1829",
+  "web": "http://www.dtu.dk/english",
+  "references": [
+    "eter:DK0006",
+    "ror:https://ror.org/04qtj9h94",
+    "whed:IAU-003556",
+    "eualliance:INT6035"
+  ],
+  "approximatePopulation": 12670,
+  "shortName": "DTU",
+  "campuses": [
+    {
+      "id": "lyngby",
+      "type": "primary",
+      "name": "Lyngby",
+      "city": "Lyngby",
+      "coord": [
+        55.785574,
+        12.521381
+      ],
+      "region": "eunuts3:DK012"
+    },
+    {
+      "id": "ballerup",
+      "name": "Ballerup",
+      "city": "Ballerup",
+      "region": "eunuts3:DK012",
+      "coord": [
+        55.73152,
+        12.3967
+      ]
+    },
+    {
+      "id": "naestved",
+      "name": "Næstved",
+      "city": "Næstved",
+      "region": "eunuts3:DK022",
+      "coord": [
+        55.236403,
+        11.759545
+      ]
+    }
+  ]
 }

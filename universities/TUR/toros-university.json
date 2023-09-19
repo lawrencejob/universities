@@ -1,0 +1,21 @@
+{
+  "id": "toros-university",
+  "name": "Toros University",
+  "nameLocal": "Toros Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Mersin\n33140",
+  "city": "Mersin",
+  "region": "eunuts3:TR622",
+  "coord": [
+    36.794758,
+    34.591586
+  ],
+  "founded": "2009",
+  "web": "https://www.toros.edu.tr/",
+  "references": [
+    "eter:TR0156",
+    "ror:https://ror.org/040zce739",
+    "whed:IAU-016780"
+  ],
+  "approximatePopulation": 3049
+}

@@ -1,0 +1,45 @@
+{
+  "id": "free-university-maria-ss-assunta-lumsa",
+  "name": "Free University Maria SS. Assunta (LUMSA)",
+  "nameLocal": "Libera Univ. degli Studi \"Maria SS. Assunta\" - LUMSA - Roma",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00193",
+  "city": "Rome",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.903117,
+    12.462925
+  ],
+  "founded": "1939",
+  "web": "http://www.lumsa.it",
+  "references": [
+    "eter:IT0066",
+    "ror:https://ror.org/02d8v0v24",
+    "whed:IAU-011074"
+  ],
+  "approximatePopulation": 8532,
+  "shortName": "LUMSA",
+  "campuses": [
+    {
+      "id": "rome",
+      "type": "primary",
+      "name": "Rome",
+      "city": "Rome",
+      "coord": [
+        41.903117,
+        12.462925
+      ],
+      "region": "eunuts3:ITI43"
+    },
+    {
+      "id": "palermo",
+      "name": "Palermo",
+      "city": "Palermo",
+      "region": "eunuts3:ITG12",
+      "coord": [
+        38.124626,
+        13.344164
+      ]
+    }
+  ]
+}

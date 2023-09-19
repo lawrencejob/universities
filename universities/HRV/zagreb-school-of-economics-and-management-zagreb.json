@@ -1,0 +1,22 @@
+{
+  "id": "zagreb-school-of-economics-and-management-zagreb",
+  "name": "Zagreb School of Economics and Management, Zagreb",
+  "nameLocal": "Zagrebacka škola ekonomije i managementa, Zagreb",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "Zagreb",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.827275,
+    15.998559
+  ],
+  "founded": "2002",
+  "web": "http://www.zsem.hr",
+  "references": [
+    "eter:HR0032",
+    "ror:https://ror.org/04bqkh239",
+    "whed:IAU-021774"
+  ],
+  "approximatePopulation": 465,
+  "shortName": "ZŠEM"
+}

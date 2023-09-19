@@ -1,0 +1,45 @@
+{
+  "id": "university-of-teramo",
+  "name": "University of Teramo",
+  "nameLocal": "Università degli Studi di TERAMO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Teramo\n64100",
+  "city": "Teramo",
+  "region": "eunuts3:ITF12",
+  "coord": [
+    42.670308,
+    13.70119
+  ],
+  "founded": "1993",
+  "web": "http://www.unite.it",
+  "references": [
+    "eter:IT0081",
+    "ror:https://ror.org/01yetye73",
+    "whed:IAU-018799"
+  ],
+  "approximatePopulation": 5977,
+  "shortName": "UNITE",
+  "campuses": [
+    {
+      "id": "teramo",
+      "type": "primary",
+      "name": "Teramo",
+      "city": "Teramo",
+      "coord": [
+        42.670308,
+        13.70119
+      ],
+      "region": "eunuts3:ITF12"
+    },
+    {
+      "id": "avezzano",
+      "name": "Avezzano",
+      "city": "Avezzano",
+      "region": "eunuts3:ITF11",
+      "coord": [
+        42.030786,
+        13.426329
+      ]
+    }
+  ]
+}

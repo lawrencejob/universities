@@ -1,23 +1,23 @@
 {
   "id": "autonomous-university-of-barcelona",
   "name": "Autonomous University of Barcelona",
-  "shortName": "UAB",
-  "web": "https://uab.es",
-  "founded": "1968",
-  "approximatePopulation": 31248,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.50268,
-    2.10434
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universitat Autònoma de Barcelona",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Cerdanyola del Valles, Catalonia",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Barcelona\n08193",
+  "city": "Barcelona",
+  "region": "eunuts3:ES511",
+  "coord": [
+    41.503787,
+    2.108425
+  ],
+  "founded": "1968",
+  "web": "http://www.uab.es",
+  "references": [
+    "eter:ES0016",
+    "ror:https://ror.org/052g8jq94",
+    "whed:IAU-019313",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 35831,
+  "shortName": "UAB"
 }

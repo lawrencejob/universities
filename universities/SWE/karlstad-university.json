@@ -1,0 +1,22 @@
+{
+  "id": "karlstad-university",
+  "name": "Karlstad University",
+  "nameLocal": "Karlstads universitet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Karlstad\n651 88",
+  "city": "Karlstad",
+  "region": "eunuts3:SE311",
+  "coord": [
+    59.406399,
+    13.582588
+  ],
+  "founded": "1977",
+  "web": "http://www.kau.se/en",
+  "references": [
+    "eter:SE0013",
+    "ror:https://ror.org/05s754026",
+    "whed:IAU-010149"
+  ],
+  "approximatePopulation": 17279,
+  "shortName": "KAU"
+}

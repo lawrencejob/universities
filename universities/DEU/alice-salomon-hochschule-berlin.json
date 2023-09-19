@@ -1,0 +1,22 @@
+{
+  "id": "alice-salomon-hochschule-berlin",
+  "name": "Alice Salomon Hochschule Berlin",
+  "nameLocal": "Alice Salomon Hochschule Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n12627",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.537383,
+    13.605998
+  ],
+  "founded": "1971",
+  "web": "https://www.ash-berlin.eu/",
+  "references": [
+    "eter:DE0246",
+    "ror:https://ror.org/04b404920",
+    "whed:IAU-000833"
+  ],
+  "approximatePopulation": 4248,
+  "shortName": "ASH"
+}

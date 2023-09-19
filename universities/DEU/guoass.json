@@ -1,0 +1,20 @@
+{
+  "id": "guoass",
+  "name": "German University of Administrative Sciences Speyer",
+  "nameLocal": "Deutsche Universität für Verwaltungswissenschaften Speyer",
+  "countryIsoAlpha3": "DEU",
+  "address": "Speyer\n67346",
+  "city": "Speyer",
+  "region": "eunuts3:DEB38",
+  "coord": [
+    49.316535,
+    8.415371
+  ],
+  "founded": "1947",
+  "web": "https://www.uni-speyer.de/",
+  "references": [
+    "eter:DE0089",
+    "ror:https://ror.org/01d30w739"
+  ],
+  "approximatePopulation": 247
+}

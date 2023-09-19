@@ -1,0 +1,22 @@
+{
+  "id": "high-school-of-economics-and-innovation-in-lublin",
+  "name": "High School of Economics and Innovation in Lublin",
+  "nameLocal": "Wyższa Szkoła Ekonomii i Innowacji w Lublinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Lublin\n20-209",
+  "city": "Lublin",
+  "region": "eunuts3:PL814",
+  "coord": [
+    51.245736,
+    22.610792
+  ],
+  "founded": "2001",
+  "web": "http://www.wsei.lublin.pl/",
+  "references": [
+    "eter:PL0282",
+    "ror:https://ror.org/012a85e51",
+    "whed:IAU-021417"
+  ],
+  "approximatePopulation": 6869,
+  "shortName": "WSEI"
+}

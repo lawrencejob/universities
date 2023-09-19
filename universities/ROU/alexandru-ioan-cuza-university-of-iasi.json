@@ -1,0 +1,22 @@
+{
+  "id": "alexandru-ioan-cuza-university-of-iasi",
+  "name": "\"Alexandru Ioan Cuza\" University of Iași",
+  "nameLocal": "Universitatea „Alexandru Ioan Cuza” din Iași",
+  "countryIsoAlpha3": "ROU",
+  "address": "Iaşi\n700506",
+  "city": "Iaşi",
+  "region": "eunuts3:RO213",
+  "coord": [
+    47.173961,
+    27.572106
+  ],
+  "founded": "1860",
+  "web": "http://www.uaic.ro",
+  "references": [
+    "eter:RO0025",
+    "ror:https://ror.org/022kvet57",
+    "whed:IAU-019382",
+    "eualliance:INT6026"
+  ],
+  "shortName": "UAIC"
+}

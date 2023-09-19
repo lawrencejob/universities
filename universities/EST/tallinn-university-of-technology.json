@@ -1,0 +1,56 @@
+{
+  "id": "tallinn-university-of-technology",
+  "name": "Tallinn University of Technology",
+  "nameLocal": "Tallinna Tehnikaülikool",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n19086",
+  "city": "Tallinn",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.394328,
+    24.669469
+  ],
+  "founded": "1918",
+  "web": "http://www.ttu.ee",
+  "references": [
+    "eter:EE0002",
+    "ror:https://ror.org/0443cwa12",
+    "whed:IAU-016119",
+    "eualliance:INT6035"
+  ],
+  "approximatePopulation": 9338,
+  "shortName": "TTÜ/TUT",
+  "campuses": [
+    {
+      "id": "tallinn",
+      "type": "primary",
+      "name": "Tallinn",
+      "city": "Tallinn",
+      "coord": [
+        59.394328,
+        24.669469
+      ],
+      "region": "eunuts3:EE001"
+    },
+    {
+      "id": "kohtla-jaerve",
+      "name": "Kohtla-Järve",
+      "city": "Kohtla-Järve",
+      "region": "eunuts3:EE00A",
+      "coord": [
+        59.401894,
+        27.290292
+      ]
+    },
+    {
+      "id": "tartu",
+      "name": "Tartu",
+      "city": "Tartu",
+      "region": "eunuts3:EE008",
+      "coord": [
+        58.389282,
+        26.730172
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "tu-dortmund-university",
+  "name": "TU Dortmund University",
+  "nameLocal": "Technische Universität Dortmund",
+  "countryIsoAlpha3": "DEU",
+  "address": "Dortmund\n44227",
+  "city": "Dortmund",
+  "region": "eunuts3:DEA52",
+  "coord": [
+    51.492831,
+    7.41213
+  ],
+  "founded": "1968",
+  "web": "https://www.tu-dortmund.de/",
+  "references": [
+    "eter:DE0073",
+    "ror:https://ror.org/01k97gp34",
+    "whed:IAU-016249"
+  ],
+  "approximatePopulation": 31314
+}

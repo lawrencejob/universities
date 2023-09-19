@@ -1,0 +1,22 @@
+{
+  "id": "vita-salute-san-raffaele-university",
+  "name": "Vita-Salute San Raffaele University",
+  "nameLocal": "Libera Università \"Vita Salute S.Raffaele\" MILANO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20132",
+  "city": "Milano",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.506914,
+    9.267154
+  ],
+  "founded": "1996",
+  "web": "http://www.unisr.it",
+  "references": [
+    "eter:IT0039",
+    "ror:https://ror.org/01gmqr298",
+    "whed:IAU-018831"
+  ],
+  "approximatePopulation": 4276,
+  "shortName": "UNISR"
+}

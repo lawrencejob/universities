@@ -1,0 +1,45 @@
+{
+  "id": "mondragon-university",
+  "name": "Mondragon University",
+  "nameLocal": "Universidad Mondragón Unibertsitatea",
+  "countryIsoAlpha3": "ESP",
+  "address": "Arrasate\n20500",
+  "city": "Arrasate",
+  "region": "eunuts3:ES212",
+  "coord": [
+    43.062172,
+    -2.496897
+  ],
+  "founded": "1997",
+  "web": "http://www.mondragon.edu",
+  "references": [
+    "eter:ES0066",
+    "ror:https://ror.org/00wvqgd19",
+    "whed:IAU-012029"
+  ],
+  "approximatePopulation": 5754,
+  "shortName": "UMON",
+  "campuses": [
+    {
+      "id": "arrasate",
+      "type": "primary",
+      "name": "Arrasate",
+      "city": "Arrasate",
+      "coord": [
+        43.062172,
+        -2.496897
+      ],
+      "region": "eunuts3:ES212"
+    },
+    {
+      "id": "bilbao",
+      "name": "Bilbao",
+      "city": "Bilbao",
+      "region": "eunuts3:ES213",
+      "coord": [
+        43.264166,
+        -2.927308
+      ]
+    }
+  ]
+}

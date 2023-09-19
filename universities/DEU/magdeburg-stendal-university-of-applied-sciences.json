@@ -1,0 +1,44 @@
+{
+  "id": "magdeburg-stendal-university-of-applied-sciences",
+  "name": "Magdeburg-Stendal University of Applied Sciences",
+  "nameLocal": "Hochschule Magdeburg-Stendal (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Magdeburg\n39114",
+  "city": "Magdeburg",
+  "region": "eunuts3:DEE03",
+  "coord": [
+    52.141692,
+    11.67544
+  ],
+  "founded": "2000",
+  "web": "http://www.hs-magdeburg.de",
+  "references": [
+    "eter:DE0360",
+    "ror:https://ror.org/04vjfp916",
+    "whed:IAU-007445"
+  ],
+  "approximatePopulation": 5452,
+  "campuses": [
+    {
+      "id": "magdeburg",
+      "type": "primary",
+      "name": "Magdeburg",
+      "city": "Magdeburg",
+      "coord": [
+        52.141692,
+        11.67544
+      ],
+      "region": "eunuts3:DEE03"
+    },
+    {
+      "id": "stendal",
+      "name": "Stendal",
+      "city": "Stendal",
+      "region": "eunuts3:DEE0D",
+      "coord": [
+        52.614466,
+        11.848595
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "fffbikw",
+  "name": "Fachhochschule für Finanzen Brandenburg in Königs Wusterhausen",
+  "nameLocal": "Fachhochschule für Finanzen Brandenburg in Königs Wusterhausen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Königs Wusterhausen\n15711",
+  "city": "Königs Wusterhausen",
+  "region": "eunuts3:DE406",
+  "coord": [
+    52.292694,
+    13.616837
+  ],
+  "founded": "2008",
+  "web": "http://www.fhf-kw.brandenburg.de",
+  "references": [
+    "eter:DE0386",
+    "ror:https://ror.org/00jvbme10"
+  ],
+  "approximatePopulation": 822,
+  "shortName": "FHF"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "higher-school-of-health-santa-maria",
+  "name": "Higher School of Health Santa Maria",
+  "nameLocal": "Escola Superior de Saúde de Santa Maria",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4049-024",
+  "city": "Porto",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.160214,
+    -8.608637
+  ],
+  "founded": "1952",
+  "web": "https://www.santamariasaude.pt",
+  "references": [
+    "eter:PT0101",
+    "ror:https://ror.org/02evem426",
+    "whed:IAU-004579"
+  ],
+  "approximatePopulation": 543,
+  "shortName": "ESSSM"
+}

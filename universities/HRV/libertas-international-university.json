@@ -1,0 +1,54 @@
+{
+  "id": "libertas-international-university",
+  "name": "Libertas International University",
+  "nameLocal": "Libertas Međunarodno Sveučilište",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "Zagreb",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.815161,
+    16.012595
+  ],
+  "founded": "2016",
+  "web": "http://www.libertas.hr/?lang=en",
+  "references": [
+    "eter:HR0040",
+    "ror:https://ror.org/03wz5pw26",
+    "whed:IAU-003760"
+  ],
+  "approximatePopulation": 2429,
+  "campuses": [
+    {
+      "id": "zagreb",
+      "type": "primary",
+      "name": "Zagreb",
+      "city": "Zagreb",
+      "coord": [
+        45.815161,
+        16.012595
+      ],
+      "region": "eunuts3:HR050"
+    },
+    {
+      "id": "kutina",
+      "name": "Kutina",
+      "city": "Kutina",
+      "region": "eunuts3:HR028",
+      "coord": [
+        45.486083,
+        16.781954
+      ]
+    },
+    {
+      "id": "dubrovnik",
+      "name": "Dubrovnik",
+      "city": "Dubrovnik",
+      "region": "eunuts3:HR037",
+      "coord": [
+        42.641665,
+        18.111229
+      ]
+    }
+  ]
+}

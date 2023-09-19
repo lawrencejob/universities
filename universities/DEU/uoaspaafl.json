@@ -1,0 +1,20 @@
+{
+  "id": "uoaspaafl",
+  "name": "University of Applied Sciences - Public Administration and Finance Ludwigsburg",
+  "nameLocal": "Hochschule Ludwigsburg für öffentliche Verwaltung und Finanzen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ludwigsburg\n71634",
+  "city": "Ludwigsburg",
+  "region": "eunuts3:DE115",
+  "coord": [
+    48.908027,
+    9.183345
+  ],
+  "founded": "1999",
+  "web": "http://www.hs-ludwigsburg.de",
+  "references": [
+    "eter:DE0378",
+    "ror:https://ror.org/03gzxs418"
+  ],
+  "approximatePopulation": 2912
+}

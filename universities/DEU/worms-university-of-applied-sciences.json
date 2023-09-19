@@ -1,0 +1,20 @@
+{
+  "id": "worms-university-of-applied-sciences",
+  "name": "Worms University of Applied Sciences",
+  "nameLocal": "Hochschule Worms",
+  "countryIsoAlpha3": "DEU",
+  "address": "Worms\n67549",
+  "city": "Worms",
+  "region": "eunuts3:DEB39",
+  "coord": [
+    49.6349,
+    8.345107
+  ],
+  "founded": "1978",
+  "web": "https://www.hs-worms.de/",
+  "references": [
+    "eter:DE0342",
+    "ror:https://ror.org/031ph8d53"
+  ],
+  "approximatePopulation": 3661
+}

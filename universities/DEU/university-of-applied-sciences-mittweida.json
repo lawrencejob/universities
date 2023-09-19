@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-mittweida",
+  "name": "University of Applied Sciences Mittweida",
+  "nameLocal": "Hochschule Mittweida (University of Applied Sciences)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mittweida\n09648",
+  "city": "Mittweida",
+  "region": "eunuts3:DED43",
+  "coord": [
+    50.987463,
+    12.973015
+  ],
+  "founded": "1867",
+  "web": "http://www.hs-mittweida.de",
+  "references": [
+    "eter:DE0349",
+    "ror:https://ror.org/024ga3r86",
+    "eualliance:INT6034"
+  ],
+  "approximatePopulation": 6908,
+  "shortName": "HSMW"
+}

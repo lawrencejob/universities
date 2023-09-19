@@ -1,23 +1,23 @@
 {
   "id": "warsaw-university-of-technology",
   "name": "Warsaw University of Technology",
-  "shortName": "WUT",
-  "web": "https://pw.edu.pl/engpw",
-  "founded": "1826",
-  "approximatePopulation": 28414,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    52.22118,
-    21.00811
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Politechnika Warszawska",
   "countryIsoAlpha3": "POL",
-  "nearestCity": "Warsaw",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Warszawa\n00-661",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.221203,
+    21.008069
+  ],
+  "founded": "1826",
+  "web": "http://www.pw.edu.pl/",
+  "references": [
+    "eter:PL0147",
+    "ror:https://ror.org/00y0xnp53",
+    "whed:IAU-013573",
+    "eualliance:INT6029"
+  ],
+  "approximatePopulation": 25476,
+  "shortName": "PW"
 }

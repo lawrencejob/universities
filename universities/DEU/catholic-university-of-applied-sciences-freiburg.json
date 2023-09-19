@@ -1,0 +1,45 @@
+{
+  "id": "catholic-university-of-applied-sciences-freiburg",
+  "name": "Catholic University of Applied Sciences Freiburg",
+  "nameLocal": "Katholische Hochschule Freiburg i.Br.",
+  "countryIsoAlpha3": "DEU",
+  "address": "Freiburg im Breisgau\n79104",
+  "city": "Freiburg im Breisgau",
+  "region": "eunuts3:DE131",
+  "coord": [
+    48.003872,
+    7.857438
+  ],
+  "founded": "1971",
+  "web": "https://www.kh-freiburg.de/en",
+  "references": [
+    "eter:DE0220",
+    "ror:https://ror.org/00vd2h880",
+    "whed:IAU-010181"
+  ],
+  "approximatePopulation": 1774,
+  "shortName": "KH Freiburg",
+  "campuses": [
+    {
+      "id": "freiburg-im-breisgau",
+      "type": "primary",
+      "name": "Freiburg im Breisgau",
+      "city": "Freiburg im Breisgau",
+      "coord": [
+        48.003872,
+        7.857438
+      ],
+      "region": "eunuts3:DE131"
+    },
+    {
+      "id": "stuttgart",
+      "name": "Stuttgart",
+      "city": "Stuttgart",
+      "region": "eunuts3:DE111",
+      "coord": [
+        48.744984,
+        9.161721
+      ]
+    }
+  ]
+}

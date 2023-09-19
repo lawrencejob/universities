@@ -1,0 +1,20 @@
+{
+  "id": "pontifical-lateran-university",
+  "name": "Pontifical Lateran University",
+  "nameLocal": "Pontificia Università Lateranense",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00184",
+  "city": "Rome",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.8864,
+    12.505
+  ],
+  "founded": "1773",
+  "web": "https://www.pul.va/en/",
+  "references": [
+    "eter:VA0004",
+    "ror:https://ror.org/05sd29c29",
+    "whed:IAU-013678"
+  ]
+}

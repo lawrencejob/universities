@@ -1,0 +1,21 @@
+{
+  "id": "krizevci-college-of-agriculture",
+  "name": "Križevci College of Agriculture",
+  "nameLocal": "Visoko gospodarsko učilište u Križevcima",
+  "countryIsoAlpha3": "HRV",
+  "address": "Križevci\n48260",
+  "city": "Križevci",
+  "region": "eunuts3:HR063",
+  "coord": [
+    46.027579,
+    16.551122
+  ],
+  "founded": "1998",
+  "web": "http://www.vguk.hr",
+  "references": [
+    "eter:HR0023",
+    "ror:https://ror.org/022485d27",
+    "whed:IAU-020949"
+  ],
+  "approximatePopulation": 381
+}

@@ -1,0 +1,75 @@
+{
+  "id": "university-of-western-macedonia",
+  "name": "University of Western Macedonia",
+  "nameLocal": "Πανεπιστήμιο Δυτικής Μακεδονίας",
+  "countryIsoAlpha3": "GRC",
+  "address": "Kozani\n50100",
+  "city": "Kozani",
+  "region": "eunuts3:EL531",
+  "coord": [
+    40.302807,
+    21.793186
+  ],
+  "founded": "2003",
+  "web": "http://www.uowm.gr/",
+  "references": [
+    "eter:GR0005",
+    "ror:https://ror.org/00a5pe906",
+    "whed:IAU-020628"
+  ],
+  "approximatePopulation": 12341,
+  "shortName": "UOWM",
+  "campuses": [
+    {
+      "id": "kozani",
+      "type": "primary",
+      "name": "Kozani",
+      "city": "Kozani",
+      "coord": [
+        40.302807,
+        21.793186
+      ],
+      "region": "eunuts3:EL531"
+    },
+    {
+      "id": "florina",
+      "name": "Florina",
+      "city": "Florina",
+      "region": "eunuts3:EL533",
+      "coord": [
+        40.801318,
+        21.423242
+      ]
+    },
+    {
+      "id": "florina",
+      "name": "Florina",
+      "city": "Florina",
+      "region": "eunuts3:EL533",
+      "coord": [
+        40.778539,
+        21.382093
+      ]
+    },
+    {
+      "id": "kastoria",
+      "name": "Kastoria",
+      "city": "Kastoria",
+      "region": "eunuts3:EL532",
+      "coord": [
+        40.504761,
+        21.247471
+      ]
+    },
+    {
+      "id": "kozani",
+      "name": "Kozani",
+      "city": "Kozani",
+      "region": "eunuts3:EL531",
+      "coord": [
+        40.322009,
+        21.790868
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "potsdam-university-of-applied-sciences",
+  "name": "Potsdam University of Applied Sciences",
+  "nameLocal": "Fachhochschule Potsdam",
+  "countryIsoAlpha3": "DEU",
+  "address": "Potsdam\n14469",
+  "city": "Potsdam",
+  "region": "eunuts3:DE404",
+  "coord": [
+    52.413229,
+    13.050553
+  ],
+  "founded": "1991",
+  "web": "http://www.fh-potsdam.de",
+  "references": [
+    "eter:DE0267",
+    "ror:https://ror.org/012m9bp23",
+    "whed:IAU-004961"
+  ],
+  "approximatePopulation": 3594,
+  "shortName": "FHP"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "gustave-eiffel-university",
+  "name": "Gustave Eiffel University",
+  "nameLocal": "Université Gustave-Eiffel",
+  "countryIsoAlpha3": "FRA",
+  "address": "Paris\n77083",
+  "city": "Paris",
+  "region": "eunuts3:FR102",
+  "coord": [
+    48.8529,
+    2.6027
+  ],
+  "founded": "2020",
+  "web": "http://www.univ-gustave-eiffel.fr/",
+  "references": [
+    "eter:FR0867",
+    "ror:https://ror.org/03x42jk29",
+    "whed:IAU-026995"
+  ],
+  "approximatePopulation": 12125
+}

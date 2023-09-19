@@ -1,0 +1,20 @@
+{
+  "id": "flensburg-university-of-applied-sciences",
+  "name": "Flensburg University of Applied Sciences",
+  "nameLocal": "Hochschule Flensburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Flensburg\n24943",
+  "city": "Flensburg",
+  "region": "eunuts3:DEF01",
+  "coord": [
+    54.774174,
+    9.449371
+  ],
+  "founded": "1886",
+  "web": "http://www.fh-flensburg.de",
+  "references": [
+    "eter:DE0363",
+    "ror:https://ror.org/01xpfrc74"
+  ],
+  "approximatePopulation": 3598
+}

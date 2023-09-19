@@ -1,0 +1,64 @@
+{
+  "id": "nhl-stenden-university-of-applied-sciences",
+  "name": "NHL Stenden University of Applied Sciences",
+  "nameLocal": "NHL Stenden Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "Leeuwarden\n8917 DD",
+  "city": "Leeuwarden",
+  "region": "eunuts3:NL124",
+  "coord": [
+    53.211227,
+    5.79738
+  ],
+  "founded": "2018",
+  "web": "http://www.nhlstenden.com/en",
+  "references": [
+    "eter:NL0064",
+    "whed:IAU-012664",
+    "eualliance:INT6040"
+  ],
+  "approximatePopulation": 24394,
+  "campuses": [
+    {
+      "id": "leeuwarden",
+      "type": "primary",
+      "name": "Leeuwarden",
+      "city": "Leeuwarden",
+      "coord": [
+        53.211227,
+        5.79738
+      ],
+      "region": "eunuts3:NL124"
+    },
+    {
+      "id": "emmen",
+      "name": "Emmen",
+      "city": "Emmen",
+      "region": "eunuts3:NL132",
+      "coord": [
+        52.778219,
+        6.912128
+      ]
+    },
+    {
+      "id": "meppel",
+      "name": "Meppel",
+      "city": "Meppel",
+      "region": "eunuts3:NL133",
+      "coord": [
+        52.703334,
+        6.199966
+      ]
+    },
+    {
+      "id": "groningen",
+      "name": "Groningen",
+      "city": "Groningen",
+      "region": "eunuts3:NL113",
+      "coord": [
+        53.244679,
+        6.534596
+      ]
+    }
+  ]
+}

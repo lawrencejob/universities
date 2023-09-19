@@ -1,0 +1,21 @@
+{
+  "id": "atlantico-business-school",
+  "name": "Atlântico Business School",
+  "nameLocal": "Escola Superior de Negócios Atlântico",
+  "countryIsoAlpha3": "PRT",
+  "address": "Vila Nova de Gaia\n4405-604",
+  "city": "Vila Nova de Gaia",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.085724,
+    -8.651609
+  ],
+  "founded": "1990",
+  "web": "https://www.abs.pt",
+  "references": [
+    "eter:PT0114",
+    "whed:IAU-008607"
+  ],
+  "approximatePopulation": 590,
+  "shortName": "ABS"
+}

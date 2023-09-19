@@ -1,0 +1,21 @@
+{
+  "id": "hochschule-21-buxtehude-priv-fh",
+  "name": "Hochschule 21, Buxtehude (Priv. FH)",
+  "nameLocal": "Hochschule 21, Buxtehude (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Buxtehude\n21614",
+  "city": "Buxtehude",
+  "region": "eunuts3:DE939",
+  "coord": [
+    53.477609,
+    9.704659
+  ],
+  "founded": "2004",
+  "web": "http://www.hs21.de",
+  "references": [
+    "eter:DE0303",
+    "ror:https://ror.org/00xdvw685"
+  ],
+  "approximatePopulation": 1017,
+  "shortName": "HS21"
+}

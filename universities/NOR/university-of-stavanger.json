@@ -1,0 +1,23 @@
+{
+  "id": "university-of-stavanger",
+  "name": "University of Stavanger",
+  "nameLocal": "Universitetet i Stavanger",
+  "countryIsoAlpha3": "NOR",
+  "address": "Stavanger\n4036",
+  "city": "Stavanger",
+  "region": "eunuts3:NO0A1",
+  "coord": [
+    58.937299,
+    5.697201
+  ],
+  "founded": "1994",
+  "web": "https://www.uis.no/en",
+  "references": [
+    "eter:NO0006",
+    "ror:https://ror.org/02qte9q33",
+    "whed:IAU-019890",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 12797,
+  "shortName": "UiS"
+}

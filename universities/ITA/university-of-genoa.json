@@ -1,23 +1,66 @@
 {
   "id": "university-of-genoa",
   "name": "University of Genoa",
-  "shortName": "UniGe",
-  "web": "https://unige.it",
-  "founded": "1481",
-  "approximatePopulation": 23405,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    44.41492,
-    8.92673
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Università degli Studi di GENOVA",
   "countryIsoAlpha3": "ITA",
-  "nearestCity": "Genoa",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Genova\n16126",
+  "city": "Genova",
+  "region": "eunuts3:ITC33",
+  "coord": [
+    44.414684,
+    8.926736
+  ],
+  "founded": "1481",
+  "web": "http://www.unige.it",
+  "references": [
+    "eter:IT0028",
+    "ror:https://ror.org/0107c5v14",
+    "whed:IAU-018779",
+    "eualliance:INT6042"
+  ],
+  "approximatePopulation": 34020,
+  "shortName": "UNIGE",
+  "campuses": [
+    {
+      "id": "genova",
+      "type": "primary",
+      "name": "Genova",
+      "city": "Genova",
+      "coord": [
+        44.414684,
+        8.926736
+      ],
+      "region": "eunuts3:ITC33"
+    },
+    {
+      "id": "savona",
+      "name": "Savona",
+      "city": "Savona",
+      "region": "eunuts3:ITC32",
+      "coord": [
+        44.298839,
+        8.45249
+      ]
+    },
+    {
+      "id": "imperia",
+      "name": "Imperia",
+      "city": "Imperia",
+      "region": "eunuts3:ITC31",
+      "coord": [
+        43.872342,
+        8.010109
+      ]
+    },
+    {
+      "id": "la-spezia",
+      "name": "La Spezia",
+      "city": "La Spezia",
+      "region": "eunuts3:ITC34",
+      "coord": [
+        44.110026,
+        9.820776
+      ]
+    }
+  ]
 }

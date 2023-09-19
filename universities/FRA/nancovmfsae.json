@@ -1,0 +1,21 @@
+{
+  "id": "nancovmfsae",
+  "name": "Nantes-Atlantic national college of veterinary medicine, food science and engineering",
+  "nameLocal": "École nationale vétérinaire, agroalimentaire et de l'alimentation, Nantes-Atlantique",
+  "countryIsoAlpha3": "FRA",
+  "address": "Nantes\n44307",
+  "city": "Nantes",
+  "region": "eunuts3:FRG01",
+  "coord": [
+    47.2172747497,
+    -1.55391629441
+  ],
+  "founded": "2010",
+  "web": "http://www.oniris-nantes.fr/",
+  "references": [
+    "eter:FR0331",
+    "ror:https://ror.org/05q0ncs32",
+    "whed:IAU-004189"
+  ],
+  "shortName": "ONIRIS"
+}

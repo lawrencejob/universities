@@ -1,0 +1,20 @@
+{
+  "id": "kirchliche-hochschule-wuppertal-bethel-ev",
+  "name": "Kirchliche Hochschule Wuppertal / Bethel (ev)",
+  "nameLocal": "Kirchliche Hochschule Wuppertal / Bethel (ev)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Wuppertal\n42285",
+  "city": "Wuppertal",
+  "region": "eunuts3:DEA1A",
+  "coord": [
+    51.265741,
+    7.170272
+  ],
+  "founded": "1935",
+  "web": "https://kiho-wuppertal.de/",
+  "references": [
+    "eter:DE0129",
+    "ror:https://ror.org/05n1ym881"
+  ],
+  "approximatePopulation": 160
+}

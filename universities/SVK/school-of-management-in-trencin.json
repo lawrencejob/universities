@@ -1,0 +1,44 @@
+{
+  "id": "school-of-management-in-trencin",
+  "name": "School of Management in Trenčín",
+  "nameLocal": "Vysoká Škola Manažmentu v Trenčíne",
+  "countryIsoAlpha3": "SVK",
+  "address": "Trenčín\n911 01",
+  "city": "Trenčín",
+  "region": "eunuts3:SK022",
+  "coord": [
+    48.887725,
+    18.029527
+  ],
+  "founded": "1999",
+  "web": "http://www.vsm.sk",
+  "references": [
+    "eter:SK0023",
+    "whed:IAU-021087"
+  ],
+  "approximatePopulation": 513,
+  "shortName": "VSM",
+  "campuses": [
+    {
+      "id": "trencin",
+      "type": "primary",
+      "name": "Trenčín",
+      "city": "Trenčín",
+      "coord": [
+        48.887725,
+        18.029527
+      ],
+      "region": "eunuts3:SK022"
+    },
+    {
+      "id": "bratislava",
+      "name": "Bratislava",
+      "city": "Bratislava",
+      "region": "eunuts3:SK010",
+      "coord": [
+        48.116926,
+        17.097541
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "karol-szymanowski-academy-of-music-in-katowice",
+  "name": "The Karol Szymanowski Academy of Music in Katowice",
+  "nameLocal": "Akademia Muzyczna im. Karola Szymanowskiego w Katowicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Katowice\n40-025",
+  "city": "Katowice",
+  "region": "eunuts3:PL22A",
+  "coord": [
+    50.254999,
+    19.02976
+  ],
+  "founded": "1929",
+  "web": "http://am.katowice.pl",
+  "references": [
+    "eter:PL0017",
+    "ror:https://ror.org/0108chx74",
+    "whed:IAU-000650"
+  ],
+  "approximatePopulation": 900
+}

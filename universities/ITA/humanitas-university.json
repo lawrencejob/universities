@@ -1,0 +1,22 @@
+{
+  "id": "humanitas-university",
+  "name": "Humanitas University",
+  "nameLocal": "Humanitas University",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pieve Emanuele\n20090",
+  "city": "Pieve Emanuele",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.369024,
+    9.172198
+  ],
+  "founded": "2014",
+  "web": "http://www.hunimed.eu",
+  "references": [
+    "eter:IT0248",
+    "ror:https://ror.org/020dggs04",
+    "whed:IAU-025542"
+  ],
+  "approximatePopulation": 1815,
+  "shortName": "HUNIMED"
+}

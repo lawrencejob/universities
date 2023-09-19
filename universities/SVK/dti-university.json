@@ -1,0 +1,22 @@
+{
+  "id": "dti-university",
+  "name": "DTI University",
+  "nameLocal": "Vysoká škola DTI",
+  "countryIsoAlpha3": "SVK",
+  "address": "Dubnica nad Váhom\n018 41",
+  "city": "Dubnica nad Váhom",
+  "region": "eunuts3:SK022",
+  "coord": [
+    48.960276,
+    18.160397
+  ],
+  "founded": "2006",
+  "web": "http://www.dti.sk",
+  "references": [
+    "eter:SK0018",
+    "ror:https://ror.org/00xk3ch77",
+    "whed:IAU-003921"
+  ],
+  "approximatePopulation": 2186,
+  "shortName": "DTI"
+}

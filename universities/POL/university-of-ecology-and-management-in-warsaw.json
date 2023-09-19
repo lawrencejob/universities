@@ -1,0 +1,22 @@
+{
+  "id": "university-of-ecology-and-management-in-warsaw",
+  "name": "University of Ecology and Management in Warsaw",
+  "nameLocal": "Wyższa Szkoła Ekologii i Zarządzania w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-001",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.209173,
+    21.020414
+  ],
+  "founded": "1995",
+  "web": "http://www.wseiz.pl",
+  "references": [
+    "eter:PL0270",
+    "ror:https://ror.org/005vjg312",
+    "whed:IAU-021407"
+  ],
+  "approximatePopulation": 2990,
+  "shortName": "WSEiZ"
+}

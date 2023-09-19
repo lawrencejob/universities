@@ -1,0 +1,21 @@
+{
+  "id": "kcofaee",
+  "name": "Kaunas College of Forestry and Environmental Engineering",
+  "nameLocal": "Kauno mišku ir aplinkos inžinerijos kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Girionys\n53101",
+  "city": "Girionys",
+  "region": "eunuts3:LT022",
+  "coord": [
+    54.855589,
+    24.045392
+  ],
+  "founded": "2002",
+  "web": "http://www.kmaik.lt",
+  "references": [
+    "eter:LT0024",
+    "ror:https://ror.org/05649x844"
+  ],
+  "approximatePopulation": 849,
+  "shortName": "KMAIK"
+}

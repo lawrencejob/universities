@@ -1,0 +1,21 @@
+{
+  "id": "vilnius-college-of-technologies-and-design",
+  "name": "Vilnius College of Technologies and Design",
+  "nameLocal": "Vilniaus technologiju ir dizaino kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n10303",
+  "city": "Vilnius",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.705896,
+    25.30989
+  ],
+  "founded": "2008",
+  "web": "http://www.vtdko.lt",
+  "references": [
+    "eter:LT0021",
+    "ror:https://ror.org/020hkyk57"
+  ],
+  "approximatePopulation": 1554,
+  "shortName": "VTDK"
+}

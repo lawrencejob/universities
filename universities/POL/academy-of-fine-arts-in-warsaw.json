@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-fine-arts-in-warsaw",
+  "name": "Academy of Fine Arts in Warsaw",
+  "nameLocal": "Akademia Sztuk Pięknych w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n00-068",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.239403,
+    21.015074
+  ],
+  "founded": "1904",
+  "web": "http://www.asp.waw.pl/",
+  "references": [
+    "eter:PL0031",
+    "ror:https://ror.org/036d1w285",
+    "whed:IAU-000663"
+  ],
+  "approximatePopulation": 1580
+}

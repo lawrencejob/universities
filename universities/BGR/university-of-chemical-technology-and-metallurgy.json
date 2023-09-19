@@ -1,0 +1,22 @@
+{
+  "id": "university-of-chemical-technology-and-metallurgy",
+  "name": "University of Chemical Technology and Metallurgy",
+  "nameLocal": "Химикотехнологичен и металургичен университет",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.655332,
+    23.35845
+  ],
+  "founded": "1953",
+  "web": "https://uctm.edu/en/",
+  "references": [
+    "eter:BG0030",
+    "ror:https://ror.org/0402pty94",
+    "whed:IAU-007337"
+  ],
+  "approximatePopulation": 1977,
+  "shortName": "UCTM"
+}

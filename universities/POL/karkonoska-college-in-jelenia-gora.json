@@ -1,0 +1,21 @@
+{
+  "id": "karkonoska-college-in-jelenia-gora",
+  "name": "Karkonoska College in Jelenia Góra",
+  "nameLocal": "Karkonoska Państwowa Szkoła Wyższa w Jeleniej Górze",
+  "countryIsoAlpha3": "POL",
+  "address": "Jelenia Góra\n58-503",
+  "city": "Jelenia Góra",
+  "region": "eunuts3:PL515",
+  "coord": [
+    50.914447,
+    15.732652
+  ],
+  "founded": "1998",
+  "web": "http://www.kpswjg.pl",
+  "references": [
+    "eter:PL0070",
+    "ror:https://ror.org/025ye0d12",
+    "whed:IAU-010145"
+  ],
+  "approximatePopulation": 713
+}

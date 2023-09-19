@@ -1,0 +1,22 @@
+{
+  "id": "institute-of-technology-carlow",
+  "name": "Institute of Technology, Carlow",
+  "nameLocal": "Institute of Technology, Carlow",
+  "countryIsoAlpha3": "IRL",
+  "address": "Carlow\nR93 V960",
+  "city": "Carlow",
+  "region": "eunuts3:IE052",
+  "coord": [
+    52.827298,
+    -6.936106
+  ],
+  "founded": "1964",
+  "web": "http://www.itcarlow.ie",
+  "references": [
+    "eter:IE0015",
+    "ror:https://ror.org/02frwys47",
+    "whed:IAU-007855"
+  ],
+  "approximatePopulation": 9520,
+  "shortName": "ITC"
+}

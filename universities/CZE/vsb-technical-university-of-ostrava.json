@@ -1,0 +1,22 @@
+{
+  "id": "vsb-technical-university-of-ostrava",
+  "name": "VŠB – Technical University of Ostrava",
+  "nameLocal": "Vysoká škola báňská - Technická univerzita Ostrava",
+  "countryIsoAlpha3": "CZE",
+  "address": "Ostrava\n708 00",
+  "city": "Ostrava",
+  "region": "eunuts3:CZ080",
+  "coord": [
+    49.830796,
+    18.162868
+  ],
+  "founded": "1849",
+  "web": "http://www.vsb.cz/cs/",
+  "references": [
+    "eter:CZ0019",
+    "ror:https://ror.org/05x8mcb75",
+    "whed:IAU-021072"
+  ],
+  "approximatePopulation": 9826,
+  "shortName": "VSBTU"
+}

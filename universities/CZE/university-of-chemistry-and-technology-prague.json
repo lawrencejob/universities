@@ -1,0 +1,45 @@
+{
+  "id": "university-of-chemistry-and-technology-prague",
+  "name": "University of Chemistry and Technology, Prague",
+  "nameLocal": "Vysoká škola chemicko-technologická v Praze",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n160 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.103386,
+    14.389883
+  ],
+  "founded": "1952",
+  "web": "http://www.vscht.cz/",
+  "references": [
+    "eter:CZ0021",
+    "ror:https://ror.org/05ggn0a85",
+    "whed:IAU-021075"
+  ],
+  "approximatePopulation": 2978,
+  "shortName": "VSCHT",
+  "campuses": [
+    {
+      "id": "prague",
+      "type": "primary",
+      "name": "Prague",
+      "city": "Prague",
+      "coord": [
+        50.103386,
+        14.389883
+      ],
+      "region": "eunuts3:CZ010"
+    },
+    {
+      "id": "prague",
+      "name": "Prague",
+      "city": "Prague",
+      "region": "eunuts3:CZ042",
+      "coord": [
+        50.019944,
+        14.493291
+      ]
+    }
+  ]
+}

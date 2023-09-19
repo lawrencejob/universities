@@ -1,0 +1,22 @@
+{
+  "id": "ymca-university-of-applied-sciences",
+  "name": "YMCA University of Applied Sciences",
+  "nameLocal": "CVJM-Hochschule Kassel (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kassel\n34131",
+  "city": "Kassel",
+  "region": "eunuts3:DE731",
+  "coord": [
+    51.303688,
+    9.414495
+  ],
+  "founded": "2009",
+  "web": "http://www.cvjm-hochschule.de",
+  "references": [
+    "eter:DE0437",
+    "ror:https://ror.org/05dbw7b97",
+    "whed:IAU-023115"
+  ],
+  "approximatePopulation": 467,
+  "shortName": "CVJM"
+}

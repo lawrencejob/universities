@@ -1,0 +1,20 @@
+{
+  "id": "university-of-applied-sciences-in-ferizaj",
+  "name": "University of Applied Sciences in Ferizaj",
+  "nameLocal": "Universiteti i Shkencave të Aplikuara në Ferizaj",
+  "countryIsoAlpha3": "XXK",
+  "address": "Ferizaj\n70000",
+  "city": "Ferizaj",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.366313,
+    21.168274
+  ],
+  "founded": "2005",
+  "web": "https://www.ushaf.net/?lang=en",
+  "references": [
+    "eter:XK0009"
+  ],
+  "approximatePopulation": 646,
+  "shortName": "UASF"
+}

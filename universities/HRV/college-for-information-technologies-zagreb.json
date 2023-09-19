@@ -1,0 +1,22 @@
+{
+  "id": "college-for-information-technologies-zagreb",
+  "name": "College for Information Technologies, Zagreb",
+  "nameLocal": "Visoka škola za informacijske tehnologije, Zagreb",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "Zagreb",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.809094,
+    15.962404
+  ],
+  "founded": "2006",
+  "web": "http://www.vsite.hr",
+  "references": [
+    "eter:HR0027",
+    "ror:https://ror.org/00r9vb833",
+    "whed:IAU-022655"
+  ],
+  "approximatePopulation": 453,
+  "shortName": "VSITE"
+}

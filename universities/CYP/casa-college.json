@@ -1,0 +1,45 @@
+{
+  "id": "casa-college",
+  "name": "Casa College",
+  "nameLocal": "Casa College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n1160",
+  "city": "Nicosia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.196351,
+    33.359827
+  ],
+  "founded": "1997",
+  "web": "http://www.casacollege.com",
+  "references": [
+    "eter:CY0016",
+    "ror:https://ror.org/03cjdzf13",
+    "whed:IAU-002008"
+  ],
+  "approximatePopulation": 455,
+  "shortName": "CASA",
+  "campuses": [
+    {
+      "id": "nicosia",
+      "type": "primary",
+      "name": "Nicosia",
+      "city": "Nicosia",
+      "coord": [
+        35.196351,
+        33.359827
+      ],
+      "region": "eunuts3:CY000"
+    },
+    {
+      "id": "nicosia",
+      "name": "Nicosia",
+      "city": "Nicosia",
+      "region": "eunuts3:CY000",
+      "coord": [
+        35.161554,
+        33.360006
+      ]
+    }
+  ]
+}

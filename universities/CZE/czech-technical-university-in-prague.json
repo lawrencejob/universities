@@ -1,0 +1,56 @@
+{
+  "id": "czech-technical-university-in-prague",
+  "name": "Czech Technical University in Prague",
+  "nameLocal": "České vysoké učení technické v Praze",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n160 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.101761,
+    14.390674
+  ],
+  "founded": "1707",
+  "web": "http://www.cvut.cz/",
+  "references": [
+    "eter:CZ0004",
+    "ror:https://ror.org/03kqpb082",
+    "whed:IAU-004414",
+    "eualliance:INT6035"
+  ],
+  "approximatePopulation": 15562,
+  "shortName": "CVUT",
+  "campuses": [
+    {
+      "id": "prague",
+      "type": "primary",
+      "name": "Prague",
+      "city": "Prague",
+      "coord": [
+        50.101761,
+        14.390674
+      ],
+      "region": "eunuts3:CZ010"
+    },
+    {
+      "id": "kladno",
+      "name": "Kladno",
+      "city": "Kladno",
+      "region": "eunuts3:CZ020",
+      "coord": [
+        50.135468,
+        14.104335
+      ]
+    },
+    {
+      "id": "decin",
+      "name": "Děčín",
+      "city": "Děčín",
+      "region": "eunuts3:CZ042",
+      "coord": [
+        50.779006,
+        14.216043
+      ]
+    }
+  ]
+}

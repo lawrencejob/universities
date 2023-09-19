@@ -1,0 +1,21 @@
+{
+  "id": "st-angelas-college-sligo",
+  "name": "St. Angela's College, Sligo",
+  "nameLocal": "St. Angela's College, Sligo",
+  "countryIsoAlpha3": "IRL",
+  "address": "Sligo\nF91 C634",
+  "city": "Sligo",
+  "region": "eunuts3:IE041",
+  "coord": [
+    54.25912,
+    -8.383619
+  ],
+  "founded": "1952",
+  "web": "http://www.stangelas.nuigalway.ie",
+  "references": [
+    "eter:IE0026",
+    "whed:IAU-013067-013065"
+  ],
+  "approximatePopulation": 1350,
+  "shortName": "STACS"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "maastricht-university",
+  "name": "Maastricht University",
+  "nameLocal": "Universiteit Maastricht",
+  "countryIsoAlpha3": "NLD",
+  "address": "Maastricht\n6211 LK",
+  "city": "Maastricht",
+  "region": "eunuts3:NL423",
+  "coord": [
+    50.847142,
+    5.686402
+  ],
+  "founded": "1976",
+  "web": "http://www.maastrichtuniversity.nl/",
+  "references": [
+    "eter:NL0008",
+    "ror:https://ror.org/02jz4aj89",
+    "whed:IAU-019860",
+    "eualliance:INT6016"
+  ],
+  "approximatePopulation": 19723,
+  "shortName": "UM",
+  "campuses": [
+    {
+      "id": "maastricht",
+      "type": "primary",
+      "name": "Maastricht",
+      "city": "Maastricht",
+      "coord": [
+        50.847142,
+        5.686402
+      ],
+      "region": "eunuts3:NL423"
+    },
+    {
+      "id": "venlo",
+      "name": "Venlo",
+      "city": "Venlo",
+      "region": "eunuts3:NL421",
+      "coord": [
+        51.369143,
+        6.173988
+      ]
+    }
+  ]
+}

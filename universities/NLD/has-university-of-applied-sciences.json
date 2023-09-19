@@ -1,0 +1,44 @@
+{
+  "id": "has-university-of-applied-sciences",
+  "name": "HAS University of Applied Sciences",
+  "nameLocal": "HAS Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "’s-Hertogenbosch\n5223 DE",
+  "city": "’s-Hertogenbosch",
+  "region": "eunuts3:NL413",
+  "coord": [
+    51.686437,
+    5.285946
+  ],
+  "founded": "1947",
+  "web": "http://www.hashogeschool.nl/",
+  "references": [
+    "eter:NL0035",
+    "whed:IAU-007042"
+  ],
+  "approximatePopulation": 3817,
+  "shortName": "HAS",
+  "campuses": [
+    {
+      "id": "s-hertogenbosch",
+      "type": "primary",
+      "name": "’s-Hertogenbosch",
+      "city": "’s-Hertogenbosch",
+      "coord": [
+        51.686437,
+        5.285946
+      ],
+      "region": "eunuts3:NL413"
+    },
+    {
+      "id": "venlo",
+      "name": "Venlo",
+      "city": "Venlo",
+      "region": "eunuts3:NL421",
+      "coord": [
+        51.366718,
+        6.169257
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ankara-music-and-fine-arts-university",
+  "name": "Ankara Music and Fine Arts University",
+  "nameLocal": "Ankara Müzik ve Güzel Sanatlar Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06550",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.85911896,
+    32.84623472
+  ],
+  "founded": "2017",
+  "web": "http://www.mgu.edu.tr",
+  "references": [
+    "eter:TR0207"
+  ],
+  "approximatePopulation": 379
+}

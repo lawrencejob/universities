@@ -1,0 +1,22 @@
+{
+  "id": "huoasaaio",
+  "name": "HKS - University of applied sciences and arts in Ottersberg",
+  "nameLocal": "Hochschule für Künste im Sozialen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ottersberg\n28870",
+  "city": "Ottersberg",
+  "region": "eunuts3:DE93B",
+  "coord": [
+    53.106617,
+    9.163344
+  ],
+  "founded": "1967",
+  "web": "https://www.hks-ottersberg.de/EN/",
+  "references": [
+    "eter:DE0306",
+    "ror:https://ror.org/00xnq7h44",
+    "whed:IAU-007410"
+  ],
+  "approximatePopulation": 315,
+  "shortName": "HKS"
+}

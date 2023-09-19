@@ -1,0 +1,22 @@
+{
+  "id": "international-online-university-uninettuno",
+  "name": "International Online University UNINETTUNO",
+  "nameLocal": "Università Telematica Internazionale UNINETTUNO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00186",
+  "city": "Rome",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.896067,
+    12.47766
+  ],
+  "founded": "2005",
+  "web": "http://www.uninettunouniversity.net",
+  "references": [
+    "eter:IT0075",
+    "ror:https://ror.org/04q0nep37",
+    "whed:IAU-018827"
+  ],
+  "approximatePopulation": 16945,
+  "shortName": "UNINETTUNO"
+}

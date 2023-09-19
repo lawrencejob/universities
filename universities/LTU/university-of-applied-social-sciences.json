@@ -1,0 +1,54 @@
+{
+  "id": "university-of-applied-social-sciences",
+  "name": "University of Applied Social Sciences",
+  "nameLocal": "Viešoji istaiga Socialiniu mokslu kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Klaipeda\n91199",
+  "city": "Klaipeda",
+  "region": "eunuts3:LT023",
+  "coord": [
+    55.69915,
+    21.135592
+  ],
+  "founded": "2001",
+  "web": "http://www.smk.lt",
+  "references": [
+    "eter:LT0038",
+    "ror:https://ror.org/00g11es29"
+  ],
+  "approximatePopulation": 4722,
+  "shortName": "SMK",
+  "campuses": [
+    {
+      "id": "klaipeda",
+      "type": "primary",
+      "name": "Klaipeda",
+      "city": "Klaipeda",
+      "coord": [
+        55.69915,
+        21.135592
+      ],
+      "region": "eunuts3:LT023"
+    },
+    {
+      "id": "vilnius",
+      "name": "Vilnius",
+      "city": "Vilnius",
+      "region": "eunuts3:LT011",
+      "coord": [
+        54.716775,
+        25.287631
+      ]
+    },
+    {
+      "id": "kaunas",
+      "name": "Kaunas",
+      "city": "Kaunas",
+      "region": "eunuts3:LT022",
+      "coord": [
+        54.889097,
+        23.927161
+      ]
+    }
+  ]
+}

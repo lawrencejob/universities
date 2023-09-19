@@ -1,0 +1,21 @@
+{
+  "id": "ufuk-university",
+  "name": "Ufuk University",
+  "nameLocal": "Ufuk Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06510",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.910297,
+    32.813429
+  ],
+  "founded": "1999",
+  "web": "https://www.ufuk.edu.tr/",
+  "references": [
+    "eter:TR0159",
+    "ror:https://ror.org/04dj8ng22",
+    "whed:IAU-016983"
+  ],
+  "approximatePopulation": 4736
+}

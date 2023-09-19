@@ -1,0 +1,22 @@
+{
+  "id": "university-of-music-karlsruhe",
+  "name": "University of Music Karlsruhe",
+  "nameLocal": "Staatliche Hochschule für Musik Karlsruhe",
+  "countryIsoAlpha3": "DEU",
+  "address": "Karlsruhe\n76131",
+  "city": "Karlsruhe",
+  "region": "eunuts3:DE122",
+  "coord": [
+    49.004974,
+    8.425534
+  ],
+  "founded": "1971",
+  "web": "http://www.hfm-karlsruhe.de",
+  "references": [
+    "eter:DE0136",
+    "ror:https://ror.org/03ps48j85",
+    "whed:IAU-007416"
+  ],
+  "approximatePopulation": 545,
+  "shortName": "Hfm-karlsruhe"
+}

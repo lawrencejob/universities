@@ -1,0 +1,22 @@
+{
+  "id": "music-and-arts-university-of-the-city-of-vienna",
+  "name": "Music and Arts University of the City of Vienna",
+  "nameLocal": "Musik und Kunst Privatuniversität der Stadt Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1010",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.204724,
+    16.372188
+  ],
+  "founded": "2005",
+  "web": "http://www.muk.ac.at/en/home.html",
+  "references": [
+    "eter:AT0031",
+    "ror:https://ror.org/03y1x4f32",
+    "whed:IAU-010518"
+  ],
+  "approximatePopulation": 741,
+  "shortName": "MUK"
+}

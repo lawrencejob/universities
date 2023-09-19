@@ -1,0 +1,22 @@
+{
+  "id": "isvouga-entre-douro-e-vouga-higher-institute",
+  "name": "ISVOUGA - Entre Douro e Vouga Higher Institute",
+  "nameLocal": "Instituto Superior de Entre Douro e Vouga",
+  "countryIsoAlpha3": "PRT",
+  "address": "Santa Maria da Feira\n4520-909",
+  "city": "Santa Maria da Feira",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    40.9240278333333,
+    -8.5457
+  ],
+  "founded": "1990",
+  "web": "http://www.isvouga.pt",
+  "references": [
+    "eter:PT0129",
+    "ror:https://ror.org/00w53b262",
+    "whed:IAU-008987"
+  ],
+  "approximatePopulation": 510,
+  "shortName": "ISVOUGA"
+}

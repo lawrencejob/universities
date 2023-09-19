@@ -1,0 +1,21 @@
+{
+  "id": "vasile-alecsandri-university-of-bacau",
+  "name": "\"Vasile Alecsandri\" University of Bacau",
+  "nameLocal": "Universitatea \"Vasile Alecsandri\" din Bacău",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bacău\n600115",
+  "city": "Bacău",
+  "region": "eunuts3:RO211",
+  "coord": [
+    46.5551093302549,
+    26.9144088375141
+  ],
+  "founded": "1990",
+  "web": "http://www.ub.ro",
+  "references": [
+    "eter:RO0004",
+    "ror:https://ror.org/03x3axr33",
+    "whed:IAU-019475"
+  ],
+  "shortName": "UB"
+}

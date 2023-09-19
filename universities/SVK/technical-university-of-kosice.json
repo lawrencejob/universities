@@ -1,0 +1,46 @@
+{
+  "id": "technical-university-of-kosice",
+  "name": "Technical University of Košice",
+  "nameLocal": "Technická Univerzita v Košiciach",
+  "countryIsoAlpha3": "SVK",
+  "address": "Košice\n042 00",
+  "city": "Košice",
+  "region": "eunuts3:SK042",
+  "coord": [
+    48.730518000000004,
+    21.245459
+  ],
+  "founded": "1952",
+  "web": "http://www.tuke.sk",
+  "references": [
+    "eter:SK0017",
+    "ror:https://ror.org/05xm08015",
+    "whed:IAU-016236",
+    "eualliance:INT6042"
+  ],
+  "approximatePopulation": 8869,
+  "shortName": "TUKE",
+  "campuses": [
+    {
+      "id": "kosice",
+      "type": "primary",
+      "name": "Košice",
+      "city": "Košice",
+      "coord": [
+        48.730518000000004,
+        21.245459
+      ],
+      "region": "eunuts3:SK042"
+    },
+    {
+      "id": "presov",
+      "name": "Prešov",
+      "city": "Prešov",
+      "region": "eunuts3:SK041",
+      "coord": [
+        48.991987,
+        21.248213
+      ]
+    }
+  ]
+}

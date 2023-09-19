@@ -1,0 +1,22 @@
+{
+  "id": "daugavpils-university",
+  "name": "Daugavpils University",
+  "nameLocal": "Daugavpils Universitate",
+  "countryIsoAlpha3": "LVA",
+  "address": "Daugavpils\nLV-5400",
+  "city": "Daugavpils",
+  "region": "eunuts3:LV005",
+  "coord": [
+    55.868962,
+    26.515468
+  ],
+  "founded": "1921",
+  "web": "http://www.du.lv",
+  "references": [
+    "eter:LV0005",
+    "ror:https://ror.org/01mrkb883",
+    "whed:IAU-003576"
+  ],
+  "approximatePopulation": 1964,
+  "shortName": "DU"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "han-university-of-applied-sciences",
+  "name": "HAN University of Applied Sciences",
+  "nameLocal": "Hogeschool van Arnhem en Nijmegen",
+  "countryIsoAlpha3": "NLD",
+  "address": "Arnhem\n6826 CC",
+  "city": "Arnhem",
+  "region": "eunuts3:NL226",
+  "coord": [
+    51.989034,
+    5.949413
+  ],
+  "founded": "1996",
+  "web": "http://www.han.nl/",
+  "references": [
+    "eter:NL0047",
+    "ror:https://ror.org/0500gea42",
+    "whed:IAU-007483"
+  ],
+  "approximatePopulation": 37208,
+  "shortName": "HAN",
+  "campuses": [
+    {
+      "id": "arnhem",
+      "type": "primary",
+      "name": "Arnhem",
+      "city": "Arnhem",
+      "coord": [
+        51.989034,
+        5.949413
+      ],
+      "region": "eunuts3:NL226"
+    },
+    {
+      "id": "nijmegen",
+      "name": "Nijmegen",
+      "city": "Nijmegen",
+      "region": "eunuts3:NL226",
+      "coord": [
+        51.826786,
+        5.864572
+      ]
+    }
+  ]
+}

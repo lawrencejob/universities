@@ -1,0 +1,21 @@
+{
+  "id": "romanian-american-university-of-bucharest",
+  "name": "Romanian-American University of Bucharest",
+  "nameLocal": "Universitatea Româno-Americană din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n012101",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.47339,
+    26.065491
+  ],
+  "founded": "2002",
+  "web": "http://www.rau.ro",
+  "references": [
+    "eter:RO0078",
+    "ror:https://ror.org/028jcy673",
+    "whed:IAU-019461"
+  ],
+  "shortName": "URA"
+}

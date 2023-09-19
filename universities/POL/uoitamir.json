@@ -1,0 +1,22 @@
+{
+  "id": "uoitamir",
+  "name": "University of Information Technology and Management in Rzeszów",
+  "nameLocal": "Wyższa Szkoła Informatyki i Zarządzania w Rzeszowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Rzeszów\n35-225",
+  "city": "Rzeszów",
+  "region": "eunuts3:PL823",
+  "coord": [
+    50.048896,
+    21.981694
+  ],
+  "founded": "1996",
+  "web": "http://www.wsiz.rzeszow.pl/",
+  "references": [
+    "eter:PL0331",
+    "ror:https://ror.org/01t81sv44",
+    "whed:IAU-021459"
+  ],
+  "approximatePopulation": 6216,
+  "shortName": "WSIiZ"
+}

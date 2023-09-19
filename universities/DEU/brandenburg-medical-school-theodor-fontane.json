@@ -1,0 +1,22 @@
+{
+  "id": "brandenburg-medical-school-theodor-fontane",
+  "name": "Brandenburg Medical School Theodor Fontane",
+  "nameLocal": "Medizinische Hochschule Brandenburg in Neuruppin (Priv. U)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Brandenburg\n16816",
+  "city": "Brandenburg",
+  "region": "eunuts3:DE401",
+  "coord": [
+    52.905273,
+    12.794767
+  ],
+  "founded": "2014",
+  "web": "https://www.mhb-fontane.de/",
+  "references": [
+    "eter:DE0461",
+    "ror:https://ror.org/04839sh14",
+    "whed:IAU-025998"
+  ],
+  "approximatePopulation": 519,
+  "shortName": "MHB"
+}

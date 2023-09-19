@@ -1,0 +1,94 @@
+{
+  "id": "university-of-humanities-and-economics-in-lodz",
+  "name": "University of Humanities and Economics in Lodz",
+  "nameLocal": "Akademia Humanistyczno-Ekonomiczna w Łodzi",
+  "countryIsoAlpha3": "POL",
+  "address": "Łódź\n90-212",
+  "city": "Łódź",
+  "region": "eunuts3:PL711",
+  "coord": [
+    51.77501,
+    19.469679
+  ],
+  "founded": "1993",
+  "web": "http://www.ahe.lodz.pl/",
+  "references": [
+    "eter:PL0320",
+    "ror:https://ror.org/05ty46q84",
+    "whed:IAU-000638"
+  ],
+  "approximatePopulation": 7985,
+  "campuses": [
+    {
+      "id": "lodz",
+      "type": "primary",
+      "name": "Łódź",
+      "city": "Łódź",
+      "coord": [
+        51.77501,
+        19.469679
+      ],
+      "region": "eunuts3:PL711"
+    },
+    {
+      "id": "grudziadz",
+      "name": "Grudziądz",
+      "city": "Grudziądz",
+      "region": "eunuts3:PL638",
+      "coord": [
+        53.452863,
+        18.715277
+      ]
+    },
+    {
+      "id": "wielun",
+      "name": "Wieluń",
+      "city": "Wieluń",
+      "region": "eunuts3:PL714",
+      "coord": [
+        51.217479,
+        18.569234
+      ]
+    },
+    {
+      "id": "warszawa",
+      "name": "Warszawa",
+      "city": "Warszawa",
+      "region": "eunuts3:PL911",
+      "coord": [
+        52.2628,
+        20.987386
+      ]
+    },
+    {
+      "id": "wodzislaw-slaski",
+      "name": "Wodzisław Śląski",
+      "city": "Wodzisław Śląski",
+      "region": "eunuts3:PL227",
+      "coord": [
+        49.977556,
+        18.49939
+      ]
+    },
+    {
+      "id": "zabkowice-slaskie",
+      "name": "Ząbkowice Śląskie",
+      "city": "Ząbkowice Śląskie",
+      "region": "eunuts3:PL517",
+      "coord": [
+        50.590975,
+        16.823109
+      ]
+    },
+    {
+      "id": "jaslo",
+      "name": "Jasło",
+      "city": "Jasło",
+      "region": "eunuts3:PL821",
+      "coord": [
+        49.74716,
+        21.461704
+      ]
+    }
+  ]
+}

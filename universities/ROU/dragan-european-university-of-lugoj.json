@@ -1,0 +1,21 @@
+{
+  "id": "dragan-european-university-of-lugoj",
+  "name": "\"Dragan\" European University of Lugoj",
+  "nameLocal": "Universitatea Europeană \"Drăgan\" din Lugoj",
+  "countryIsoAlpha3": "ROU",
+  "address": "Lugoj\n305500",
+  "city": "Lugoj",
+  "region": "eunuts3:RO424",
+  "coord": [
+    45.689135,
+    21.903423
+  ],
+  "founded": "2003",
+  "web": "http://www.universitateaeuropeanadragan.ro",
+  "references": [
+    "eter:RO0067",
+    "ror:https://ror.org/05w2mtm47",
+    "whed:IAU-019438"
+  ],
+  "shortName": "UED"
+}

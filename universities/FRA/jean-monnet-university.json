@@ -1,0 +1,22 @@
+{
+  "id": "jean-monnet-university",
+  "name": "Jean Monnet University",
+  "nameLocal": "Université Jean Monnet",
+  "countryIsoAlpha3": "FRA",
+  "address": "Saint-Étienne\n42023",
+  "city": "Saint-Étienne",
+  "region": "eunuts3:FRK25",
+  "coord": [
+    45.4247719723,
+    4.39270132858
+  ],
+  "founded": "1969",
+  "web": "https://www.univ-st-etienne.fr/fr/index.html",
+  "references": [
+    "eter:FR0082",
+    "ror:https://ror.org/04yznqr36",
+    "whed:IAU-019742",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 18623
+}

@@ -1,0 +1,20 @@
+{
+  "id": "nikola-tesla-union-university-belgrade",
+  "name": "Nikola Tesla - Union University Belgrade",
+  "nameLocal": "Универзитет Унион — Никола Тесла",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "Belgrade",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.821671,
+    20.462925
+  ],
+  "founded": "2010",
+  "web": "http://www.unionnikolatesla.edu.rs/",
+  "references": [
+    "eter:RS0013",
+    "whed:IAU-022345"
+  ],
+  "approximatePopulation": 5020
+}

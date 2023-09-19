@@ -1,0 +1,21 @@
+{
+  "id": "bard-college-berlin",
+  "name": "Bard College Berlin",
+  "nameLocal": "Bard College Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n13156",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.584167,
+    13.393889
+  ],
+  "founded": "1999",
+  "web": "https://berlin.bard.edu/",
+  "references": [
+    "eter:DE0424",
+    "ror:https://ror.org/05k2sh226"
+  ],
+  "approximatePopulation": 243,
+  "shortName": "BCB"
+}

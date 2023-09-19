@@ -1,0 +1,19 @@
+{
+  "id": "university-of-slavonski-brod",
+  "name": "University of Slavonski Brod",
+  "nameLocal": "Sveučilište u Slavonskom Brodu",
+  "countryIsoAlpha3": "HRV",
+  "address": "Slavonski Brod\n35000",
+  "city": "Slavonski Brod",
+  "region": "eunuts3:HR024",
+  "coord": [
+    45.154601,
+    18.012402
+  ],
+  "founded": "2020",
+  "web": "https://www.unisb.hr/english/",
+  "references": [
+    "eter:HR0041"
+  ],
+  "approximatePopulation": 2225
+}

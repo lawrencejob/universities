@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-fine-arts-in-prague",
+  "name": "Academy of Fine Arts in Prague",
+  "nameLocal": "Akademie výtvarných umění v Praze",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n170 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.102709,
+    14.42457
+  ],
+  "founded": "1799",
+  "web": "http://www.avu.cz/",
+  "references": [
+    "eter:CZ0002",
+    "ror:https://ror.org/04nvnkt69",
+    "whed:IAU-000679"
+  ],
+  "approximatePopulation": 267,
+  "shortName": "AVU"
+}

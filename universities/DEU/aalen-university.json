@@ -1,0 +1,22 @@
+{
+  "id": "aalen-university",
+  "name": "Aalen University",
+  "nameLocal": "Hochschule Aalen - Technik und Wirtschaft",
+  "countryIsoAlpha3": "DEU",
+  "address": "Aalen\n73430",
+  "city": "Aalen",
+  "region": "eunuts3:DE11D",
+  "coord": [
+    48.837775,
+    10.073613
+  ],
+  "founded": "1962",
+  "web": "https://www.hs-aalen.de/",
+  "references": [
+    "eter:DE0185",
+    "ror:https://ror.org/04gg60e72",
+    "whed:IAU-007363"
+  ],
+  "approximatePopulation": 6014,
+  "shortName": "HS-Aalen"
+}

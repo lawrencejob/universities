@@ -1,0 +1,19 @@
+{
+  "id": "academy-of-fine-arts-mario-sironi-sassari",
+  "name": "Academy of fine arts \"Mario Sironi\" - Sassari",
+  "nameLocal": "Accademia delle Belle Arti \"Mario Sironi\" - Sassari",
+  "countryIsoAlpha3": "ITA",
+  "address": "Sassari\n07100",
+  "city": "Sassari",
+  "region": "eunuts3:ITG2D",
+  "coord": [
+    40.717922,
+    8.570329
+  ],
+  "founded": "1989",
+  "web": "http://www.accademiasironi.it/",
+  "references": [
+    "eter:IT0112"
+  ],
+  "approximatePopulation": 550
+}

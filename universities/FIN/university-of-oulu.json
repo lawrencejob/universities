@@ -1,23 +1,23 @@
 {
   "id": "university-of-oulu",
   "name": "University of Oulu",
-  "shortName": "UO",
-  "web": "https://oulu.fi/english",
-  "founded": "1958",
-  "approximatePopulation": 10086,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    65.05931,
-    25.46636
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Oulun yliopisto",
   "countryIsoAlpha3": "FIN",
-  "nearestCity": "Oulu",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Oulu\n90014",
+  "city": "Oulu",
+  "region": "eunuts3:FI1D9",
+  "coord": [
+    65.059318,
+    25.466294
+  ],
+  "founded": "1958",
+  "web": "http://www.oulu.fi/english/",
+  "references": [
+    "eter:FI0004",
+    "ror:https://ror.org/03yj89h83",
+    "whed:IAU-013203",
+    "eualliance:INT6043"
+  ],
+  "approximatePopulation": 11659,
+  "shortName": "OY"
 }

@@ -1,0 +1,45 @@
+{
+  "id": "danish-national-academy-of-music",
+  "name": "Danish National Academy of Music",
+  "nameLocal": "Syddansk Musikkonservatorium",
+  "countryIsoAlpha3": "DNK",
+  "address": "Odense\n5000",
+  "city": "Odense",
+  "region": "eunuts3:DK031",
+  "coord": [
+    55.39976801,
+    10.39145119
+  ],
+  "founded": "2010",
+  "web": "https://www.sdmk.dk/en/",
+  "references": [
+    "eter:DK0043",
+    "ror:https://ror.org/04zbzhb67",
+    "whed:IAU-016025"
+  ],
+  "approximatePopulation": 257,
+  "shortName": "SDMK",
+  "campuses": [
+    {
+      "id": "odense",
+      "type": "primary",
+      "name": "Odense",
+      "city": "Odense",
+      "coord": [
+        55.39976801,
+        10.39145119
+      ],
+      "region": "eunuts3:DK031"
+    },
+    {
+      "id": "esbjerg",
+      "name": "Esbjerg",
+      "city": "Esbjerg",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.491332,
+        8.445765
+      ]
+    }
+  ]
+}

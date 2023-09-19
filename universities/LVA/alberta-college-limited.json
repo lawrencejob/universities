@@ -1,0 +1,20 @@
+{
+  "id": "alberta-college-limited",
+  "name": "Alberta College, Limited",
+  "nameLocal": "Alberta koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1010",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.958257,
+    24.119591
+  ],
+  "founded": "2001",
+  "web": "http://www.alberta-koledza.lv",
+  "references": [
+    "eter:LV0053",
+    "ror:https://ror.org/02tr1pz26"
+  ],
+  "approximatePopulation": 568
+}

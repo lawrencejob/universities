@@ -1,0 +1,22 @@
+{
+  "id": "school-of-medical-science-of-bialystok",
+  "name": "The School of Medical Science of Bialystok",
+  "nameLocal": "Wyższa Szkoła Medyczna z siedzibą w Białymstoku",
+  "countryIsoAlpha3": "POL",
+  "address": "Białystok\n15-875",
+  "city": "Białystok",
+  "region": "eunuts3:PL841",
+  "coord": [
+    53.131788,
+    23.147308
+  ],
+  "founded": "2003",
+  "web": "http://wsmed.edu.pl/pl/",
+  "references": [
+    "eter:PL0349",
+    "ror:https://ror.org/00y4ya841",
+    "whed:IAU-010543"
+  ],
+  "approximatePopulation": 797,
+  "shortName": "WSM Białystok"
+}

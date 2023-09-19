@@ -1,0 +1,21 @@
+{
+  "id": "kaunas-technical-college",
+  "name": "Kaunas Technical College",
+  "nameLocal": "Kauno technikos kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Kaunas\n50155",
+  "city": "Kaunas",
+  "region": "eunuts3:LT022",
+  "coord": [
+    54.913628,
+    23.928889
+  ],
+  "founded": "2002",
+  "web": "http://www.ktk.lt",
+  "references": [
+    "eter:LT0023",
+    "ror:https://ror.org/05450rm96"
+  ],
+  "approximatePopulation": 1157,
+  "shortName": "KTK"
+}

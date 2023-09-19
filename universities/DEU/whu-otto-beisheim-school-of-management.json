@@ -1,0 +1,45 @@
+{
+  "id": "whu-otto-beisheim-school-of-management",
+  "name": "WHU – Otto Beisheim School of Management",
+  "nameLocal": "WHU – Otto Beisheim School of Management",
+  "countryIsoAlpha3": "DEU",
+  "address": "Vallendar\n56179",
+  "city": "Vallendar",
+  "region": "eunuts3:DEB17",
+  "coord": [
+    50.40035,
+    7.6135
+  ],
+  "founded": "1984",
+  "web": "http://www.whu.edu",
+  "references": [
+    "eter:DE0091",
+    "ror:https://ror.org/01yhahq71",
+    "whed:IAU-021294"
+  ],
+  "approximatePopulation": 1618,
+  "shortName": "WHU",
+  "campuses": [
+    {
+      "id": "vallendar",
+      "type": "primary",
+      "name": "Vallendar",
+      "city": "Vallendar",
+      "coord": [
+        50.40035,
+        7.6135
+      ],
+      "region": "eunuts3:DEB17"
+    },
+    {
+      "id": "duesseldorf",
+      "name": "Düsseldorf",
+      "city": "Düsseldorf",
+      "region": "eunuts3:DEA11",
+      "coord": [
+        51.219697,
+        6.814785
+      ]
+    }
+  ]
+}

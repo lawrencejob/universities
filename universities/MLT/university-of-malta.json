@@ -1,0 +1,46 @@
+{
+  "id": "university-of-malta",
+  "name": "University of Malta",
+  "nameLocal": "University of Malta (L'Universita` ta` Malta)",
+  "countryIsoAlpha3": "MLT",
+  "address": "Msida\nMSD 2080",
+  "city": "Msida",
+  "region": "eunuts3:MT001",
+  "coord": [
+    35.901908,
+    14.484705
+  ],
+  "founded": "1769",
+  "web": "http://www.um.edu.mt",
+  "references": [
+    "eter:MT0001",
+    "ror:https://ror.org/03a62bv60",
+    "whed:IAU-010746",
+    "eualliance:INT6013"
+  ],
+  "approximatePopulation": 10864,
+  "shortName": "UOM",
+  "campuses": [
+    {
+      "id": "msida",
+      "type": "primary",
+      "name": "Msida",
+      "city": "Msida",
+      "coord": [
+        35.901908,
+        14.484705
+      ],
+      "region": "eunuts3:MT001"
+    },
+    {
+      "id": "ix-xewkija",
+      "name": "Ix-Xewkija",
+      "city": "Ix-Xewkija",
+      "region": "eunuts3:MT002",
+      "coord": [
+        36.034223,
+        14.264586
+      ]
+    }
+  ]
+}

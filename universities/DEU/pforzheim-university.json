@@ -1,0 +1,21 @@
+{
+  "id": "pforzheim-university",
+  "name": "Pforzheim University",
+  "nameLocal": "Hochschule Pforzheim - Gestaltung, Technik, Wirtschaft und Recht",
+  "countryIsoAlpha3": "DEU",
+  "address": "Pforzheim\n75175",
+  "city": "Pforzheim",
+  "region": "eunuts3:DE129",
+  "coord": [
+    48.878525,
+    8.717244
+  ],
+  "founded": "1877",
+  "web": "http://www.hs-pforzheim.de",
+  "references": [
+    "eter:DE0197",
+    "ror:https://ror.org/00qakfc35",
+    "whed:IAU-007455"
+  ],
+  "approximatePopulation": 5913
+}

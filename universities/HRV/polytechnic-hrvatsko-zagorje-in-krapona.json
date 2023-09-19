@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-hrvatsko-zagorje-in-krapona",
+  "name": "Polytechnic Hrvatsko Zagorje in Krapona",
+  "nameLocal": "Veleučilište Hrvatsko zagorje u Krapini",
+  "countryIsoAlpha3": "HRV",
+  "address": "Krapina\n49000",
+  "city": "Krapina",
+  "region": "eunuts3:HR064",
+  "coord": [
+    46.1605,
+    15.8724
+  ],
+  "founded": "2007",
+  "web": "http://www.vhzk.hr/",
+  "references": [
+    "eter:HR0810",
+    "ror:https://ror.org/019yxat94"
+  ],
+  "approximatePopulation": 232,
+  "shortName": "VHZK"
+}

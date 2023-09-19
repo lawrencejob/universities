@@ -1,0 +1,22 @@
+{
+  "id": "medical-university-of-bialystok",
+  "name": "Medical University of Białystok",
+  "nameLocal": "Uniwersytet Medyczny w Białymstoku",
+  "countryIsoAlpha3": "POL",
+  "address": "Białystok\n15-089",
+  "city": "Białystok",
+  "region": "eunuts3:PL841",
+  "coord": [
+    53.13056,
+    23.165377
+  ],
+  "founded": "1950",
+  "web": "http://www.umb.edu.pl",
+  "references": [
+    "eter:PL0197",
+    "ror:https://ror.org/00y4ya841",
+    "whed:IAU-020723"
+  ],
+  "approximatePopulation": 5491,
+  "shortName": "UMB"
+}

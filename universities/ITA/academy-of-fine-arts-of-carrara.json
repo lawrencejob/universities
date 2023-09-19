@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-carrara",
+  "name": "Academy of fine arts of Carrara",
+  "nameLocal": "Accademia delle Belle Arti di Carrara",
+  "countryIsoAlpha3": "ITA",
+  "address": "Carrara\n54033",
+  "city": "Carrara",
+  "region": "eunuts3:ITI11",
+  "coord": [
+    44.078055,
+    10.099265
+  ],
+  "founded": "1769",
+  "web": "http://www.accademiacarrara.it",
+  "references": [
+    "eter:IT0098",
+    "ror:https://ror.org/000367g23"
+  ],
+  "approximatePopulation": 794
+}

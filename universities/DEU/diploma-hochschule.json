@@ -1,0 +1,44 @@
+{
+  "id": "diploma-hochschule",
+  "name": "DIPLOMA Hochschule",
+  "nameLocal": "DIPLOMA Hochschule",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bückeburg\n31675",
+  "city": "Bückeburg",
+  "region": "eunuts3:DE928",
+  "coord": [
+    52.256239,
+    9.058067
+  ],
+  "founded": "1998",
+  "web": "http://diploma.de",
+  "references": [
+    "eter:DE0292",
+    "ror:https://ror.org/051rc7j94",
+    "whed:IAU-003737"
+  ],
+  "approximatePopulation": 7833,
+  "campuses": [
+    {
+      "id": "bueckeburg",
+      "type": "primary",
+      "name": "Bückeburg",
+      "city": "Bückeburg",
+      "coord": [
+        52.256239,
+        9.058067
+      ],
+      "region": "eunuts3:DE928"
+    },
+    {
+      "id": "bad-sooden-allendorf",
+      "name": "Bad Sooden-Allendorf",
+      "city": "Bad Sooden-Allendorf",
+      "region": "eunuts3:DE737",
+      "coord": [
+        51.266354,
+        9.962713
+      ]
+    }
+  ]
+}

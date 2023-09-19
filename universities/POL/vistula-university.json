@@ -1,0 +1,21 @@
+{
+  "id": "vistula-university",
+  "name": "Vistula University",
+  "nameLocal": "Akademia Finansów i Biznesu Vistula",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-787",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.158948,
+    21.034477
+  ],
+  "founded": "1992",
+  "web": "http://www.vistula.edu.pl/",
+  "references": [
+    "eter:PL0276",
+    "ror:https://ror.org/044sqta95",
+    "whed:IAU-000635"
+  ],
+  "approximatePopulation": 7500
+}

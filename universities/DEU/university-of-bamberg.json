@@ -1,0 +1,22 @@
+{
+  "id": "university-of-bamberg",
+  "name": "University of Bamberg",
+  "nameLocal": "Otto-Friedrich-Universität Bamberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bamberg\n96047",
+  "city": "Bamberg",
+  "region": "eunuts3:DE241",
+  "coord": [
+    49.893839,
+    10.886134
+  ],
+  "founded": "1647",
+  "web": "http://www.uni-bamberg.de",
+  "references": [
+    "eter:DE0017",
+    "ror:https://ror.org/01c1w6d29",
+    "whed:IAU-013198"
+  ],
+  "approximatePopulation": 12267,
+  "shortName": "OFUB"
+}

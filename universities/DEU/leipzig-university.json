@@ -1,0 +1,22 @@
+{
+  "id": "leipzig-university",
+  "name": "Leipzig University",
+  "nameLocal": "Universität Leipzig",
+  "countryIsoAlpha3": "DEU",
+  "address": "Leipzig\n04109",
+  "city": "Leipzig",
+  "region": "eunuts3:DED51",
+  "coord": [
+    51.341311,
+    12.380246
+  ],
+  "founded": "1409",
+  "web": "http://www.uni-leipzig.de",
+  "references": [
+    "eter:DE0097",
+    "ror:https://ror.org/03s7gtk40",
+    "whed:IAU-019349",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 28478
+}

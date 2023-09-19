@@ -1,0 +1,19 @@
+{
+  "id": "kuetahya-university-of-health-sciences",
+  "name": "Kütahya University of Health Sciences",
+  "nameLocal": "Kütahya Sağlık Bilimleri Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kütahya\n43100",
+  "city": "Kütahya",
+  "region": "eunuts3:TR333",
+  "coord": [
+    39.48016047,
+    29.89998412
+  ],
+  "founded": "2018",
+  "web": "https://ksbu.edu.tr/Website/Contents.aspx?PageID=1743&LangID=1",
+  "references": [
+    "eter:TR0199"
+  ],
+  "approximatePopulation": 3618
+}

@@ -1,0 +1,21 @@
+{
+  "id": "partium-christian-university-oradea",
+  "name": "\"Partium\" Christian University, Oradea",
+  "nameLocal": "Universitatea Creştină \"Partium\" din Oradea",
+  "countryIsoAlpha3": "ROU",
+  "address": "Oradea\n410209",
+  "city": "Oradea",
+  "region": "eunuts3:RO111",
+  "coord": [
+    47.0569314961741,
+    21.9224446306087
+  ],
+  "founded": "2008",
+  "web": "http://www.partium.ro",
+  "references": [
+    "eter:RO0084",
+    "ror:https://ror.org/05yj5ep86",
+    "whed:IAU-019395"
+  ],
+  "shortName": "PCU"
+}

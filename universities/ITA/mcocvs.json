@@ -1,0 +1,20 @@
+{
+  "id": "mcocvs",
+  "name": "Music Conservatory of CASTELFRANCO VENETO (TV) \"Agostino Steffani\"",
+  "nameLocal": "Conservatorio di CASTELFRANCO VENETO (TV) \"Agostino Steffani\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Castelfranco Veneto\n31033",
+  "city": "Castelfranco Veneto",
+  "region": "eunuts3:ITH34",
+  "coord": [
+    45.671136,
+    11.929283
+  ],
+  "founded": "1980",
+  "web": "https://www.conscfv.it/",
+  "references": [
+    "eter:IT0152",
+    "ror:https://ror.org/03yv7qm57"
+  ],
+  "approximatePopulation": 297
+}

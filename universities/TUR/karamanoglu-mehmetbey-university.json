@@ -1,0 +1,22 @@
+{
+  "id": "karamanoglu-mehmetbey-university",
+  "name": "Karamanoğlu Mehmetbey University",
+  "nameLocal": "Karamanoğlu Mehmetbey Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Karaman\n70100",
+  "city": "Karaman",
+  "region": "eunuts3:TR522",
+  "coord": [
+    37.177284,
+    33.2543
+  ],
+  "founded": "2007",
+  "web": "http://www.kmu.edu.tr/en/",
+  "references": [
+    "eter:TR0064",
+    "ror:https://ror.org/037vvf096",
+    "whed:IAU-010139"
+  ],
+  "approximatePopulation": 17186,
+  "shortName": "KMÜ"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "antwerp-maritime-academy",
+  "name": "Antwerp maritime academy",
+  "nameLocal": "Hogere Zeevaartschool",
+  "countryIsoAlpha3": "BEL",
+  "address": "Antwerp\n2030",
+  "city": "Antwerp",
+  "region": "eunuts3:BE211",
+  "coord": [
+    51.240545,
+    4.39816
+  ],
+  "founded": "1800",
+  "web": "http://www.hzs.be",
+  "references": [
+    "eter:BE0066",
+    "ror:https://ror.org/04ag58v20",
+    "whed:IAU-007469"
+  ],
+  "approximatePopulation": 491,
+  "shortName": "HZS"
+}

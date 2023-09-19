@@ -1,0 +1,45 @@
+{
+  "id": "university-of-klagenfurt",
+  "name": "University of Klagenfurt",
+  "nameLocal": "Universität Klagenfurt",
+  "countryIsoAlpha3": "AUT",
+  "address": "Klagenfurt\n9020",
+  "city": "Klagenfurt",
+  "region": "eunuts3:AT211",
+  "coord": [
+    46.616655,
+    14.264863
+  ],
+  "founded": "1970",
+  "web": "https://www.aau.at/en/",
+  "references": [
+    "eter:AT0012",
+    "ror:https://ror.org/05q9m0937",
+    "whed:IAU-000867"
+  ],
+  "approximatePopulation": 7362,
+  "shortName": "AAU",
+  "campuses": [
+    {
+      "id": "klagenfurt",
+      "type": "primary",
+      "name": "Klagenfurt",
+      "city": "Klagenfurt",
+      "coord": [
+        46.616655,
+        14.264863
+      ],
+      "region": "eunuts3:AT211"
+    },
+    {
+      "id": "vienna",
+      "name": "Vienna",
+      "city": "Vienna",
+      "region": "eunuts3:AT130",
+      "coord": [
+        48.199823,
+        16.343043
+      ]
+    }
+  ]
+}

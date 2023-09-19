@@ -1,0 +1,22 @@
+{
+  "id": "leuphana-university-of-lueneburg",
+  "name": "Leuphana University of Lüneburg",
+  "nameLocal": "Leuphana Universität Lüneburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Lüneburg\n21335",
+  "city": "Lüneburg",
+  "region": "eunuts3:DE935",
+  "coord": [
+    53.229092,
+    10.401898
+  ],
+  "founded": "2005",
+  "web": "http://www.leuphana.de",
+  "references": [
+    "eter:DE0065",
+    "ror:https://ror.org/02w2y2t16",
+    "whed:IAU-010919"
+  ],
+  "approximatePopulation": 9135,
+  "shortName": "LUL"
+}

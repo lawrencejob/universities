@@ -1,0 +1,44 @@
+{
+  "id": "ephec-university-college",
+  "name": "EPHEC University College",
+  "nameLocal": "Haute Ecole Ephec",
+  "countryIsoAlpha3": "BEL",
+  "address": "Woluwe-Saint-Lambert\n1200",
+  "city": "Woluwe-Saint-Lambert",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.8501243,
+    4.4487108
+  ],
+  "founded": "1995",
+  "web": "http://www.ephec.be",
+  "references": [
+    "eter:BE0023",
+    "ror:https://ror.org/05fj0ng27"
+  ],
+  "approximatePopulation": 5592,
+  "shortName": "EPHEC",
+  "campuses": [
+    {
+      "id": "woluwe-saint-lambert",
+      "type": "primary",
+      "name": "Woluwe-Saint-Lambert",
+      "city": "Woluwe-Saint-Lambert",
+      "coord": [
+        50.8501243,
+        4.4487108
+      ],
+      "region": "eunuts3:BE100"
+    },
+    {
+      "id": "louvain-la-neuve",
+      "name": "Louvain-La-Neuve",
+      "city": "Louvain-La-Neuve",
+      "region": "eunuts3:BE310",
+      "coord": [
+        50.6652318,
+        4.612351
+      ]
+    }
+  ]
+}

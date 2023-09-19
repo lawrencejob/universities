@@ -1,0 +1,20 @@
+{
+  "id": "istinye-university",
+  "name": "İstinye University",
+  "nameLocal": "İstinye Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34010",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.014548,
+    28.905046
+  ],
+  "founded": "2015",
+  "web": "https://www.istinye.edu.tr/en",
+  "references": [
+    "eter:TR0194",
+    "ror:https://ror.org/03081nz23"
+  ],
+  "approximatePopulation": 10573
+}

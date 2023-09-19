@@ -1,23 +1,22 @@
 {
   "id": "athens-university-of-economics-and-business",
   "name": "Athens University of Economics and Business",
-  "shortName": "AUEB",
-  "web": "https://aueb.gr",
-  "founded": "1920",
-  "approximatePopulation": 9620,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    37.99408,
-    23.73243
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Οικονομικό Πανεπιστήμιο Αθηνών",
   "countryIsoAlpha3": "GRC",
-  "nearestCity": "Athens",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Athens\n10434",
+  "city": "Athens",
+  "region": "eunuts3:EL303",
+  "coord": [
+    37.994124,
+    23.732089
+  ],
+  "founded": "1920",
+  "web": "http://www.aueb.gr/",
+  "references": [
+    "eter:GR0013",
+    "ror:https://ror.org/03s262162",
+    "whed:IAU-007726"
+  ],
+  "approximatePopulation": 27583,
+  "shortName": "AUEB (ΟΠΑ)"
 }

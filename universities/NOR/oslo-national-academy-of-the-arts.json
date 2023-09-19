@@ -1,0 +1,21 @@
+{
+  "id": "oslo-national-academy-of-the-arts",
+  "name": "Oslo National Academy of the Arts",
+  "nameLocal": "Kunsthøgskolen i Oslo",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n551",
+  "city": "Oslo",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.925343,
+    10.754757
+  ],
+  "founded": "1996",
+  "web": "http://www.khio.no/Engelsk/",
+  "references": [
+    "eter:NO0042",
+    "whed:IAU-010620"
+  ],
+  "approximatePopulation": 573,
+  "shortName": "KHIO"
+}

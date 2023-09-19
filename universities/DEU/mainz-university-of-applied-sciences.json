@@ -1,0 +1,21 @@
+{
+  "id": "mainz-university-of-applied-sciences",
+  "name": "Mainz University of Applied Sciences",
+  "nameLocal": "Hochschule Mainz",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mainz\n55128",
+  "city": "Mainz",
+  "region": "eunuts3:DEB35",
+  "coord": [
+    49.989118,
+    8.224961
+  ],
+  "founded": "1996",
+  "web": "https://www.hs-mainz.de/",
+  "references": [
+    "eter:DE0340",
+    "ror:https://ror.org/02re32a17",
+    "whed:IAU-004956"
+  ],
+  "approximatePopulation": 5867
+}

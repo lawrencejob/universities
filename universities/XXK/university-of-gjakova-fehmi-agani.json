@@ -1,0 +1,20 @@
+{
+  "id": "university-of-gjakova-fehmi-agani",
+  "name": "University of Gjakova \"Fehmi Agani\"",
+  "nameLocal": "Universiteti i Gjakovës \"Fehmi Agani\"",
+  "countryIsoAlpha3": "XXK",
+  "address": "Gjakova\n50000",
+  "city": "Gjakova",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.383258,
+    20.436052
+  ],
+  "founded": "1977",
+  "web": "https://uni-gjk.org/",
+  "references": [
+    "eter:XK0008"
+  ],
+  "approximatePopulation": 323,
+  "shortName": "UGJFA"
+}

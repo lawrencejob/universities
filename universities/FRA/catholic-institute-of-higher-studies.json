@@ -1,0 +1,21 @@
+{
+  "id": "catholic-institute-of-higher-studies",
+  "name": "Catholic Institute of Higher Studies",
+  "nameLocal": "Institut catholique d'études supérieures",
+  "countryIsoAlpha3": "FRA",
+  "address": "La Roche-sur-Yon\n85017",
+  "city": "La Roche-sur-Yon",
+  "region": "eunuts3:FRG05",
+  "coord": [
+    46.672868,
+    -1.419782
+  ],
+  "founded": "1990",
+  "web": "http://www.ices.fr/",
+  "references": [
+    "eter:FR0237",
+    "ror:https://ror.org/02tqmhd47",
+    "whed:IAU-007897"
+  ],
+  "shortName": "ICES"
+}

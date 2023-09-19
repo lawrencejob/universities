@@ -1,0 +1,22 @@
+{
+  "id": "arcsopassk",
+  "name": "Academia Rerum Civilium – School of Political and Social Sciences, Kolín",
+  "nameLocal": "Academia Rerum Civilium - Vysoká škola politických a společenských věd, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Kutná Hora\n284 01",
+  "city": "Kutná Hora",
+  "region": "eunuts3:CZ020",
+  "coord": [
+    49.946996,
+    15.263527
+  ],
+  "founded": "2003",
+  "web": "http://www.vspsv.cz/",
+  "references": [
+    "eter:CZ0052",
+    "ror:https://ror.org/05xw54w34",
+    "whed:IAU-000050"
+  ],
+  "approximatePopulation": 68,
+  "shortName": "ARC"
+}

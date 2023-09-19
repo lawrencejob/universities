@@ -1,0 +1,22 @@
+{
+  "id": "gran-sasso-science-institute",
+  "name": "Gran Sasso Science Institute",
+  "nameLocal": "Gran Sasso Science Institute",
+  "countryIsoAlpha3": "ITA",
+  "address": "L’Aquila\n67100",
+  "city": "L’Aquila",
+  "region": "eunuts3:ITF11",
+  "coord": [
+    42.365282,
+    13.372749
+  ],
+  "founded": "2016",
+  "web": "http://cs.gssi.it/",
+  "references": [
+    "eter:IT0249",
+    "ror:https://ror.org/043qcb444",
+    "whed:IAU-027478"
+  ],
+  "approximatePopulation": 0,
+  "shortName": "GSSI"
+}

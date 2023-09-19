@@ -1,0 +1,64 @@
+{
+  "id": "hanze-university-of-applied-sciences",
+  "name": "Hanze University of Applied Sciences",
+  "nameLocal": "Hanzehogeschool Groningen",
+  "countryIsoAlpha3": "NLD",
+  "address": "Groningen\n9747 AS",
+  "city": "Groningen",
+  "region": "eunuts3:NL113",
+  "coord": [
+    53.241266,
+    6.532617
+  ],
+  "founded": "1986",
+  "web": "http://www.hanze.nl/",
+  "references": [
+    "eter:NL0034",
+    "ror:https://ror.org/00xqtxw43",
+    "whed:IAU-007001"
+  ],
+  "approximatePopulation": 30875,
+  "campuses": [
+    {
+      "id": "groningen",
+      "type": "primary",
+      "name": "Groningen",
+      "city": "Groningen",
+      "coord": [
+        53.241266,
+        6.532617
+      ],
+      "region": "eunuts3:NL113"
+    },
+    {
+      "id": "assen",
+      "name": "Assen",
+      "city": "Assen",
+      "region": "eunuts3:NL131",
+      "coord": [
+        53.004668,
+        6.57014
+      ]
+    },
+    {
+      "id": "leeuwarden",
+      "name": "Leeuwarden",
+      "city": "Leeuwarden",
+      "region": "eunuts3:NL124",
+      "coord": [
+        53.198382,
+        5.801388
+      ]
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "city": "Amsterdam",
+      "region": "eunuts3:NL329",
+      "coord": [
+        52.351206,
+        4.888474
+      ]
+    }
+  ]
+}

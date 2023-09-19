@@ -1,0 +1,22 @@
+{
+  "id": "medical-university-of-lodz",
+  "name": "Medical University of Łódź",
+  "nameLocal": "Uniwersytet Medyczny w Łodzi",
+  "countryIsoAlpha3": "POL",
+  "address": "Łódź\n90-419",
+  "city": "Łódź",
+  "region": "eunuts3:PL711",
+  "coord": [
+    51.76989,
+    19.454086
+  ],
+  "founded": "2002",
+  "web": "http://www.umed.pl",
+  "references": [
+    "eter:PL0198",
+    "ror:https://ror.org/02t4ekc95",
+    "whed:IAU-020725"
+  ],
+  "approximatePopulation": 9814,
+  "shortName": "MUL"
+}

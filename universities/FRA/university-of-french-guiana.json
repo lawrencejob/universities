@@ -1,0 +1,44 @@
+{
+  "id": "university-of-french-guiana",
+  "name": "University of French Guiana",
+  "nameLocal": "Université de Guyane",
+  "countryIsoAlpha3": "FRA",
+  "address": "Cayenne\n97337",
+  "city": "Cayenne",
+  "region": "eunuts3:FRY30",
+  "coord": [
+    4.93175386061,
+    -52.3015038308
+  ],
+  "founded": "2014",
+  "web": "http://www.univ-guyane.fr/",
+  "references": [
+    "eter:FR0327",
+    "ror:https://ror.org/00nb39k71",
+    "whed:IAU-019672"
+  ],
+  "approximatePopulation": 3913,
+  "campuses": [
+    {
+      "id": "cayenne",
+      "type": "primary",
+      "name": "Cayenne",
+      "city": "Cayenne",
+      "coord": [
+        4.93175386061,
+        -52.3015038308
+      ],
+      "region": "eunuts3:FRY30"
+    },
+    {
+      "id": "schoelcher",
+      "name": "Schoelcher",
+      "city": "Schoelcher",
+      "region": "eunuts3:FRY20",
+      "coord": [
+        14.6220575993,
+        -61.0961269516
+      ]
+    }
+  ]
+}

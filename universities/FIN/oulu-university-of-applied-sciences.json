@@ -1,0 +1,21 @@
+{
+  "id": "oulu-university-of-applied-sciences",
+  "name": "Oulu University of Applied Sciences",
+  "nameLocal": "Oulun ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Oulu\n90101",
+  "city": "Oulu",
+  "region": "eunuts3:FI1D9",
+  "coord": [
+    64.999658,
+    25.510703
+  ],
+  "founded": "1996",
+  "web": "http://www.oamk.fi/english/",
+  "references": [
+    "eter:FI0471",
+    "ror:https://ror.org/03dvp8k55",
+    "whed:IAU-013202"
+  ],
+  "approximatePopulation": 8320
+}

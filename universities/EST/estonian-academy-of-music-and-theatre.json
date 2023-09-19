@@ -1,0 +1,22 @@
+{
+  "id": "estonian-academy-of-music-and-theatre",
+  "name": "Estonian Academy of Music and Theatre",
+  "nameLocal": "Eesti Muusika- ja Teatriakadeemia",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n10143",
+  "city": "Tallinn",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.431299,
+    24.748214
+  ],
+  "founded": "1919",
+  "web": "http://www.ema.edu.ee",
+  "references": [
+    "eter:EE0022",
+    "ror:https://ror.org/046p0fc17",
+    "whed:IAU-004423"
+  ],
+  "approximatePopulation": 513,
+  "shortName": "EMTA"
+}

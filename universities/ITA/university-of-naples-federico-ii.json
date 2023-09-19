@@ -1,0 +1,23 @@
+{
+  "id": "university-of-naples-federico-ii",
+  "name": "University of Naples Federico II",
+  "nameLocal": "Università degli Studi di NAPOLI \"Federico II\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Naples\n80138",
+  "city": "Naples",
+  "region": "eunuts3:ITF33",
+  "coord": [
+    40.845417,
+    14.257791
+  ],
+  "founded": "1224",
+  "web": "http://www.unina.it",
+  "references": [
+    "eter:IT0045",
+    "ror:https://ror.org/05290cv24",
+    "whed:IAU-018785",
+    "eualliance:INT6023"
+  ],
+  "approximatePopulation": 78883,
+  "shortName": "UNINA"
+}

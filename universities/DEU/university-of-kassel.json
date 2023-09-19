@@ -1,0 +1,44 @@
+{
+  "id": "university-of-kassel",
+  "name": "University of Kassel",
+  "nameLocal": "Universität Kassel",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kassel\n34109",
+  "city": "Kassel",
+  "region": "eunuts3:DE731",
+  "coord": [
+    51.322809,
+    9.507348
+  ],
+  "founded": "1970",
+  "web": "http://www.uni-kassel.de",
+  "references": [
+    "eter:DE0051",
+    "ror:https://ror.org/04zc7p361",
+    "whed:IAU-019345"
+  ],
+  "approximatePopulation": 24315,
+  "campuses": [
+    {
+      "id": "kassel",
+      "type": "primary",
+      "name": "Kassel",
+      "city": "Kassel",
+      "coord": [
+        51.322809,
+        9.507348
+      ],
+      "region": "eunuts3:DE731"
+    },
+    {
+      "id": "witzenhausen",
+      "name": "Witzenhausen",
+      "city": "Witzenhausen",
+      "region": "eunuts3:DE737",
+      "coord": [
+        51.344273,
+        9.859825
+      ]
+    }
+  ]
+}

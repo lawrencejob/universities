@@ -1,0 +1,22 @@
+{
+  "id": "silesian-university-in-opava",
+  "name": "Silesian University in Opava",
+  "nameLocal": "Slezská univerzita v Opavě",
+  "countryIsoAlpha3": "CZE",
+  "address": "Opava\n746 01",
+  "city": "Opava",
+  "region": "eunuts3:CZ080",
+  "coord": [
+    49.938837,
+    17.898106
+  ],
+  "founded": "1991",
+  "web": "http://www.slu.cz/",
+  "references": [
+    "eter:CZ0010",
+    "ror:https://ror.org/02w4f2z17",
+    "whed:IAU-015479"
+  ],
+  "approximatePopulation": 5139,
+  "shortName": "SU"
+}

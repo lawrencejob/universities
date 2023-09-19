@@ -1,0 +1,22 @@
+{
+  "id": "international-school-for-advanced-studies-sissa",
+  "name": "International School for Advanced Studies (SISSA)",
+  "nameLocal": "Scuola Internazionale Superiore di Studi Avanzati di TRIESTE",
+  "countryIsoAlpha3": "ITA",
+  "address": "Trieste\n34136",
+  "city": "Trieste",
+  "region": "eunuts3:ITH44",
+  "coord": [
+    45.680414,
+    13.773402
+  ],
+  "founded": "1978",
+  "web": "http://www.sissa.it",
+  "references": [
+    "eter:IT0086",
+    "ror:https://ror.org/004fze387",
+    "whed:IAU-014587"
+  ],
+  "approximatePopulation": 0,
+  "shortName": "SISSA"
+}

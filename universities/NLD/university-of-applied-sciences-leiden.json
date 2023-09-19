@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-sciences-leiden",
+  "name": "University of Applied Sciences Leiden",
+  "nameLocal": "Hogeschool Leiden",
+  "countryIsoAlpha3": "NLD",
+  "address": "Leiden\n2333 CK",
+  "city": "Leiden",
+  "region": "eunuts3:NL337",
+  "coord": [
+    52.167188,
+    4.470611
+  ],
+  "founded": "1987",
+  "web": "http://www.hsleiden.nl/",
+  "references": [
+    "eter:NL0044",
+    "ror:https://ror.org/0093src13",
+    "whed:IAU-007478"
+  ],
+  "approximatePopulation": 12430
+}

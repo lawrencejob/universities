@@ -1,0 +1,22 @@
+{
+  "id": "georg-agricola-university-of-applied-sciences",
+  "name": "Georg Agricola University of Applied Sciences",
+  "nameLocal": "Technische FH (TFH) Georg Agricola zu Bochum (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bochum\n44787",
+  "city": "Bochum",
+  "region": "eunuts3:DEA51",
+  "coord": [
+    51.487927,
+    7.213687
+  ],
+  "founded": "1816",
+  "web": "https://www.thga.de/",
+  "references": [
+    "eter:DE0322",
+    "ror:https://ror.org/033jd5r25",
+    "whed:IAU-016240"
+  ],
+  "approximatePopulation": 2412,
+  "shortName": "THGA"
+}

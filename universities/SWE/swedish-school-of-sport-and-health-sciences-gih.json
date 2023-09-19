@@ -1,0 +1,22 @@
+{
+  "id": "swedish-school-of-sport-and-health-sciences-gih",
+  "name": "Swedish School of Sport and Health Sciences, GIH",
+  "nameLocal": "Gymnastik- och idrottshögskolan",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n114 86",
+  "city": "Stockholm",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.346735,
+    18.081192
+  ],
+  "founded": "1992",
+  "web": "http://www.gih.se/In-English/",
+  "references": [
+    "eter:SE0022",
+    "ror:https://ror.org/046hach49",
+    "whed:IAU-006917"
+  ],
+  "approximatePopulation": 1294,
+  "shortName": "GIH"
+}

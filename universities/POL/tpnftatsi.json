@@ -1,0 +1,21 @@
+{
+  "id": "tpnftatsi",
+  "name": "The Polish National Film, Television and Theatre School in Łódź",
+  "nameLocal": "Państwowa Wyższa Szkoła Filmowa, Telewizyjna i Teatralna im. Leona Schillera w Łodzi",
+  "countryIsoAlpha3": "POL",
+  "address": "Łódź\n90-323",
+  "city": "Łódź",
+  "region": "eunuts3:PL711",
+  "coord": [
+    51.757327,
+    19.473071
+  ],
+  "founded": "1948",
+  "web": "http://www.filmschool.lodz.pl/",
+  "references": [
+    "eter:PL0091",
+    "ror:https://ror.org/000vknf06",
+    "whed:IAU-013336"
+  ],
+  "approximatePopulation": 948
+}

@@ -1,0 +1,21 @@
+{
+  "id": "wuoastbad",
+  "name": "Wismar University of Applied Sciences Technology, Business and Design",
+  "nameLocal": "Hochschule Wismar",
+  "countryIsoAlpha3": "DEU",
+  "address": "Wismar\n23966",
+  "city": "Wismar",
+  "region": "eunuts3:DE80M",
+  "coord": [
+    53.891425,
+    11.445157
+  ],
+  "founded": "1992",
+  "web": "http://www.hs-wismar.de",
+  "references": [
+    "eter:DE0296",
+    "ror:https://ror.org/00s1ckt27",
+    "whed:IAU-007465"
+  ],
+  "approximatePopulation": 8279
+}

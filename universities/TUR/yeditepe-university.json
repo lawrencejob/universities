@@ -1,0 +1,22 @@
+{
+  "id": "yeditepe-university",
+  "name": "Yeditepe University",
+  "nameLocal": "Yeditepe Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34858",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.97304,
+    29.152818
+  ],
+  "founded": "1996",
+  "web": "https://www.yeditepe.edu.tr/en",
+  "references": [
+    "eter:TR0163",
+    "ror:https://ror.org/025mx2575",
+    "whed:IAU-021680"
+  ],
+  "approximatePopulation": 20633,
+  "shortName": "YeditepeU"
+}

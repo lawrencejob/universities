@@ -1,0 +1,22 @@
+{
+  "id": "stockholm-school-of-economics-in-riga",
+  "name": "Stockholm School of Economics in Riga",
+  "nameLocal": "Rigas Ekonomikas augstskola \"Stockholm School of Economics in Riga\"",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1010",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.95915,
+    24.107532
+  ],
+  "founded": "1994",
+  "web": "http://www.sseriga.edu",
+  "references": [
+    "eter:LV0014",
+    "ror:https://ror.org/00qaje814",
+    "whed:IAU-013999"
+  ],
+  "approximatePopulation": 485,
+  "shortName": "SSE Riga"
+}

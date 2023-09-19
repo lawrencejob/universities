@@ -1,23 +1,23 @@
 {
   "id": "dublin-city-university",
   "name": "Dublin City University",
-  "shortName": "DCU",
-  "web": "https://dcu.ie",
-  "founded": "1989",
-  "approximatePopulation": 12619,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    53.38507,
-    -6.2568
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Dublin City University",
   "countryIsoAlpha3": "IRL",
-  "nearestCity": "Dublin, Co. Dublin",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Dublin\nD09 Y074",
+  "city": "Dublin",
+  "region": "eunuts3:IE061",
+  "coord": [
+    53.385062,
+    -6.256786
+  ],
+  "founded": "1980",
+  "web": "http://www.dcu.ie",
+  "references": [
+    "eter:IE0006",
+    "ror:https://ror.org/04a1a1e81",
+    "whed:IAU-013059",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 15830,
+  "shortName": "DCU"
 }

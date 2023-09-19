@@ -1,0 +1,21 @@
+{
+  "id": "merchant-marine-academy-of-chios",
+  "name": "Merchant Marine Academy of Chios",
+  "nameLocal": "Ακαδημίες Εμπορικού Ναυτικού Χίου",
+  "countryIsoAlpha3": "GRC",
+  "address": "Chios\n82100",
+  "city": "Chios",
+  "region": "eunuts3:EL413",
+  "coord": [
+    38.373226,
+    26.13302
+  ],
+  "founded": "1998",
+  "web": "http://aenmchiou.webnode.gr/",
+  "references": [
+    "eter:GR0050",
+    "ror:https://ror.org/04cdzwd37"
+  ],
+  "approximatePopulation": 386,
+  "shortName": "AEN CHIOS"
+}

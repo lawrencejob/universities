@@ -1,0 +1,21 @@
+{
+  "id": "catholic-university-college-for-education-graz",
+  "name": "Catholic University College for Education Graz",
+  "nameLocal": "Kirchliche Pädagogische Hochschule der Stiftung der Diözese Graz-Seckau",
+  "countryIsoAlpha3": "AUT",
+  "address": "Graz\n8010",
+  "city": "Graz",
+  "region": "eunuts3:AT221",
+  "coord": [
+    47.082157,
+    15.437974
+  ],
+  "founded": "2007",
+  "web": "http://www.kphgraz.at/",
+  "references": [
+    "eter:AT0042",
+    "ror:https://ror.org/02nhe4p66"
+  ],
+  "approximatePopulation": 696,
+  "shortName": "KPH Graz"
+}

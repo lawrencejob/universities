@@ -1,0 +1,19 @@
+{
+  "id": "academy-of-fine-arts-of-catania",
+  "name": "Academy of fine arts of Catania",
+  "nameLocal": "Accademia delle Belle Arti di Catania",
+  "countryIsoAlpha3": "ITA",
+  "address": "Catania\n95125",
+  "city": "Catania",
+  "region": "eunuts3:ITG17",
+  "coord": [
+    37.529631,
+    15.079053
+  ],
+  "founded": "1967",
+  "web": "http://www.accademiadicatania.it",
+  "references": [
+    "eter:IT0099"
+  ],
+  "approximatePopulation": 2015
+}

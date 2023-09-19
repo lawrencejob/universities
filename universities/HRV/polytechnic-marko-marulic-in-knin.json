@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-marko-marulic-in-knin",
+  "name": "Polytechnic \"Marko Marulić\" in Knin",
+  "nameLocal": "Veleučilište \"Marko Marulić\" u Kninu",
+  "countryIsoAlpha3": "HRV",
+  "address": "Knin\n22300",
+  "city": "Knin",
+  "region": "eunuts3:HR034",
+  "coord": [
+    44.035775,
+    16.195791
+  ],
+  "founded": "2005",
+  "web": "http://www.veleknin.hr",
+  "references": [
+    "eter:HR0012",
+    "ror:https://ror.org/0163r0829",
+    "whed:IAU-020841"
+  ],
+  "approximatePopulation": 288
+}

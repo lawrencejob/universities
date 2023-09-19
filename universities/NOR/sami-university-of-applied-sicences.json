@@ -1,0 +1,22 @@
+{
+  "id": "sami-university-of-applied-sicences",
+  "name": "Sámi University Of Applied Sicences",
+  "nameLocal": "Sámi allskuvla/ Samisk høgskole",
+  "countryIsoAlpha3": "NOR",
+  "address": "Kautokeino\n9520",
+  "city": "Kautokeino",
+  "region": "eunuts3:NO074",
+  "coord": [
+    69.013698,
+    23.03867
+  ],
+  "founded": "1989",
+  "web": "http://www.samas.no",
+  "references": [
+    "eter:NO0038",
+    "ror:https://ror.org/028ahgk39",
+    "whed:IAU-014377"
+  ],
+  "approximatePopulation": 119,
+  "shortName": "SH"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-rome-foro-italico",
+  "name": "University of Rome \"Foro Italico\"",
+  "nameLocal": "Università degli Studi di ROMA \"Foro Italico\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00135",
+  "city": "Rome",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.930646,
+    12.458054
+  ],
+  "founded": "1998",
+  "web": "http://www.uniroma4.it",
+  "references": [
+    "eter:IT0069",
+    "ror:https://ror.org/03j4zvd18",
+    "whed:IAU-018794"
+  ],
+  "approximatePopulation": 2159,
+  "shortName": "UNIROMA4"
+}

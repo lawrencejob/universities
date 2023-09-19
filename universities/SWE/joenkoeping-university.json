@@ -1,0 +1,22 @@
+{
+  "id": "joenkoeping-university",
+  "name": "Jönköping University",
+  "nameLocal": "Stiftelsen Högskolan i Jönköping",
+  "countryIsoAlpha3": "SWE",
+  "address": "Jönköping\n551 11",
+  "city": "Jönköping",
+  "region": "eunuts3:SE211",
+  "coord": [
+    57.778556,
+    14.161934
+  ],
+  "founded": "1977",
+  "web": "http://hj.se/en.html",
+  "references": [
+    "eter:SE0018",
+    "ror:https://ror.org/03t54am93",
+    "whed:IAU-007497"
+  ],
+  "approximatePopulation": 11199,
+  "shortName": "JU"
+}

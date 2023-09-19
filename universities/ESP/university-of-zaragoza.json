@@ -1,23 +1,56 @@
 {
   "id": "university-of-zaragoza",
   "name": "University of Zaragoza",
-  "shortName": "No information",
-  "web": "https://unizar.es/",
-  "founded": "1542",
-  "approximatePopulation": 28034,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.64195,
-    -0.90156
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidad de Zaragoza",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Zaragoza",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Zaragoza\n50000",
+  "city": "Zaragoza",
+  "region": "eunuts3:ES243",
+  "coord": [
+    41.64207,
+    -0.90152
+  ],
+  "founded": "1474",
+  "web": "http://www.unizar.es/",
+  "references": [
+    "eter:ES0010",
+    "ror:https://ror.org/012a91z28",
+    "whed:IAU-017630",
+    "eualliance:INT6044"
+  ],
+  "approximatePopulation": 29470,
+  "shortName": "UZA",
+  "campuses": [
+    {
+      "id": "zaragoza",
+      "type": "primary",
+      "name": "Zaragoza",
+      "city": "Zaragoza",
+      "coord": [
+        41.64207,
+        -0.90152
+      ],
+      "region": "eunuts3:ES243"
+    },
+    {
+      "id": "huesca",
+      "name": "Huesca",
+      "city": "Huesca",
+      "region": "eunuts3:ES241",
+      "coord": [
+        42.133268,
+        -0.467869
+      ]
+    },
+    {
+      "id": "teruel",
+      "name": "Teruel",
+      "city": "Teruel",
+      "region": "eunuts3:ES242",
+      "coord": [
+        40.353918,
+        -1.113958
+      ]
+    }
+  ]
 }

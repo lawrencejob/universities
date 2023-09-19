@@ -1,0 +1,21 @@
+{
+  "id": "uoasavmcn",
+  "name": "University of Agricultural Sciences and Veterinary Medicine Cluj-Napoca",
+  "nameLocal": "Universitatea de Științe Agricole și Medicină Veterinară din Cluj-Napoca",
+  "countryIsoAlpha3": "ROU",
+  "address": "Cluj-Napoca\n400372",
+  "city": "Cluj-Napoca",
+  "region": "eunuts3:RO113",
+  "coord": [
+    46.760999,
+    23.570802
+  ],
+  "founded": "1869",
+  "web": "http://www.usamvcluj.ro",
+  "references": [
+    "eter:RO0011",
+    "ror:https://ror.org/05hak1h47",
+    "whed:IAU-019424"
+  ],
+  "shortName": "USAMV CN"
+}

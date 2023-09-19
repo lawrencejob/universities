@@ -1,0 +1,46 @@
+{
+  "id": "miguel-hernandez-university-of-elche",
+  "name": "Miguel Hernández University of Elche",
+  "nameLocal": "Universidad Miguel Hernández de Elche",
+  "countryIsoAlpha3": "ESP",
+  "address": "Alicante\n03000",
+  "city": "Alicante",
+  "region": "eunuts3:ES521",
+  "coord": [
+    38.276674,
+    -0.689577
+  ],
+  "founded": "1997",
+  "web": "http://www.umh.es",
+  "references": [
+    "eter:ES0026",
+    "ror:https://ror.org/01azzms13",
+    "whed:IAU-017983",
+    "eualliance:INT6039"
+  ],
+  "approximatePopulation": 12772,
+  "shortName": "UMH",
+  "campuses": [
+    {
+      "id": "alicante",
+      "type": "primary",
+      "name": "Alicante",
+      "city": "Alicante",
+      "coord": [
+        38.276674,
+        -0.689577
+      ],
+      "region": "eunuts3:ES521"
+    },
+    {
+      "id": "valencia",
+      "name": "València",
+      "city": "València",
+      "region": "eunuts3:ES523",
+      "coord": [
+        39.475604,
+        -0.351265
+      ]
+    }
+  ]
+}

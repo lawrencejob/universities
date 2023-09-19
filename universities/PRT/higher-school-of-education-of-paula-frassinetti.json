@@ -1,0 +1,21 @@
+{
+  "id": "higher-school-of-education-of-paula-frassinetti",
+  "name": "Higher School of Education of Paula Frassinetti",
+  "nameLocal": "Escola Superior de Educação de Paula Frassinetti",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4000-255",
+  "city": "Porto",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.1604166666667,
+    -8.6020555555556
+  ],
+  "founded": "1963",
+  "web": "http://www.esepf.pt",
+  "references": [
+    "eter:PT0091",
+    "ror:https://ror.org/03a4d8673",
+    "whed:IAU-004569"
+  ],
+  "approximatePopulation": 324
+}

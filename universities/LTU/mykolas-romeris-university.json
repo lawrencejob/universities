@@ -1,0 +1,45 @@
+{
+  "id": "mykolas-romeris-university",
+  "name": "Mykolas Romeris University",
+  "nameLocal": "Mykolo Romerio universitetas",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n8303",
+  "city": "Vilnius",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.73397,
+    25.258384
+  ],
+  "founded": "1990",
+  "web": "http://www.mruni.eu",
+  "references": [
+    "eter:LT0006",
+    "ror:https://ror.org/0052k0e03",
+    "whed:IAU-012258"
+  ],
+  "approximatePopulation": null,
+  "shortName": "MRU",
+  "campuses": [
+    {
+      "id": "vilnius",
+      "type": "primary",
+      "name": "Vilnius",
+      "city": "Vilnius",
+      "coord": [
+        54.73397,
+        25.258384
+      ],
+      "region": "eunuts3:LT011"
+    },
+    {
+      "id": "kaunas",
+      "name": "Kaunas",
+      "city": "Kaunas",
+      "region": "eunuts3:LT022",
+      "coord": [
+        54.900916,
+        23.910248
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "stuttgart-university-of-applied-sciences",
+  "name": "Stuttgart University of Applied Sciences",
+  "nameLocal": "Hochschule für Technik Stuttgart",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70173",
+  "city": "Stuttgart",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.780365,
+    9.172641
+  ],
+  "founded": "1971",
+  "web": "http://www.hft-stuttgart.de",
+  "references": [
+    "eter:DE0204",
+    "ror:https://ror.org/039gdg280",
+    "whed:IAU-007430"
+  ],
+  "approximatePopulation": 4051,
+  "shortName": "HFT Stuttgart"
+}

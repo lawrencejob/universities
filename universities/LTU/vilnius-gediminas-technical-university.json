@@ -1,0 +1,23 @@
+{
+  "id": "vilnius-gediminas-technical-university",
+  "name": "Vilnius Gediminas Technical University",
+  "nameLocal": "Vilniaus Gedimino technikos universitetas",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n10223",
+  "city": "Vilnius",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.722323,
+    25.335736
+  ],
+  "founded": "1956",
+  "web": "http://www.vgtu.lt",
+  "references": [
+    "eter:LT0002",
+    "ror:https://ror.org/02x3e4q36",
+    "whed:IAU-020886",
+    "eualliance:INT6022"
+  ],
+  "approximatePopulation": 6989,
+  "shortName": "VGTU"
+}

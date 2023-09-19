@@ -1,0 +1,22 @@
+{
+  "id": "ardahan-university",
+  "name": "Ardahan University",
+  "nameLocal": "Ardahan Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ardahan\n75000",
+  "city": "Ardahan",
+  "region": "eunuts3:TRA24",
+  "coord": [
+    41.131579,
+    42.780231
+  ],
+  "founded": "2008",
+  "web": "https://www.ardahan.edu.tr/",
+  "references": [
+    "eter:TR0015",
+    "ror:https://ror.org/042ejbk14",
+    "whed:IAU-001052"
+  ],
+  "approximatePopulation": 5516,
+  "shortName": "ARU"
+}

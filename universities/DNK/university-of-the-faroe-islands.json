@@ -1,0 +1,19 @@
+{
+  "id": "university-of-the-faroe-islands",
+  "name": "University of the Faroe Islands",
+  "nameLocal": "Fróðskaparsetur Føroya",
+  "countryIsoAlpha3": "DNK",
+  "address": "Tórshavn\n110",
+  "city": "Tórshavn",
+  "region": "eunuts3:DKZZZ",
+  "coord": [
+    62.007864,
+    -6.790982
+  ],
+  "founded": "2008",
+  "web": "http://setur.fo/en/",
+  "references": [
+    "eter:DK0036"
+  ],
+  "shortName": "SETUR"
+}

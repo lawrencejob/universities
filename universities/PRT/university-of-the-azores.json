@@ -1,0 +1,22 @@
+{
+  "id": "university-of-the-azores",
+  "name": "University of the Azores",
+  "nameLocal": "Universidade dos Açores",
+  "countryIsoAlpha3": "PRT",
+  "address": "Ponta Delgada\n9501-801",
+  "city": "Ponta Delgada",
+  "region": "eunuts3:PT200",
+  "coord": [
+    37.7460416666667,
+    -25.6638055555556
+  ],
+  "founded": "1976",
+  "web": "http://www.uac.pt",
+  "references": [
+    "eter:PT0001",
+    "ror:https://ror.org/04276xd64",
+    "whed:IAU-018599"
+  ],
+  "approximatePopulation": 2534,
+  "shortName": "U Aç"
+}

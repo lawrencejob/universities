@@ -1,0 +1,23 @@
+{
+  "id": "university-of-potsdam",
+  "name": "University of Potsdam",
+  "nameLocal": "Universität Potsdam",
+  "countryIsoAlpha3": "DEU",
+  "address": "Potsdam\n14469",
+  "city": "Potsdam",
+  "region": "eunuts3:DE404",
+  "coord": [
+    52.401125,
+    13.012033
+  ],
+  "founded": "1991",
+  "web": "http://www.uni-potsdam.de",
+  "references": [
+    "eter:DE0039",
+    "ror:https://ror.org/03bnmw459",
+    "whed:IAU-019361",
+    "eualliance:INT6007"
+  ],
+  "approximatePopulation": 20420,
+  "shortName": "UP"
+}

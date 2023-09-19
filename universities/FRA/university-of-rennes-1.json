@@ -1,0 +1,45 @@
+{
+  "id": "university-of-rennes-1",
+  "name": "University of Rennes 1",
+  "nameLocal": "Université de Rennes 1",
+  "countryIsoAlpha3": "FRA",
+  "address": "Rennes\n35065",
+  "city": "Rennes",
+  "region": "eunuts3:FRH03",
+  "coord": [
+    48.1159730993,
+    -1.67302183427
+  ],
+  "founded": "1970",
+  "web": "http://www.univ-rennes1.fr/",
+  "references": [
+    "eter:FR0062",
+    "ror:https://ror.org/015m7wh34",
+    "whed:IAU-019641",
+    "eualliance:INT6007"
+  ],
+  "approximatePopulation": 29553,
+  "campuses": [
+    {
+      "id": "rennes",
+      "type": "primary",
+      "name": "Rennes",
+      "city": "Rennes",
+      "coord": [
+        48.1159730993,
+        -1.67302183427
+      ],
+      "region": "eunuts3:FRH03"
+    },
+    {
+      "id": "lannion",
+      "name": "Lannion",
+      "city": "Lannion",
+      "region": "eunuts3:FRH01",
+      "coord": [
+        48.7583965973,
+        -3.45128347698
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-ss-cyril-and-methodius-in-trnava",
+  "name": "University of Ss. Cyril and Methodius in Trnava",
+  "nameLocal": "Univerzita Sv. Cyrila A Metoda v Trnave",
+  "countryIsoAlpha3": "SVK",
+  "address": "Trnava\n917 01",
+  "city": "Trnava",
+  "region": "eunuts3:SK021",
+  "coord": [
+    48.383376,
+    17.589026
+  ],
+  "founded": "1997",
+  "web": "http://www.ucm.sk",
+  "references": [
+    "eter:SK0004",
+    "ror:https://ror.org/04xdyq509",
+    "whed:IAU-020678"
+  ],
+  "approximatePopulation": 5463,
+  "shortName": "UCM"
+}

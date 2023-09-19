@@ -1,0 +1,21 @@
+{
+  "id": "university-of-greifswald",
+  "name": "University of Greifswald",
+  "nameLocal": "Universität Greifswald",
+  "countryIsoAlpha3": "DEU",
+  "address": "Greifswald\n17489",
+  "city": "Greifswald",
+  "region": "eunuts3:DE80N",
+  "coord": [
+    54.09495,
+    13.37468
+  ],
+  "founded": "1456",
+  "web": "http://www.uni-greifswald.de",
+  "references": [
+    "eter:DE0055",
+    "ror:https://ror.org/00r1edq15",
+    "whed:IAU-004517"
+  ],
+  "approximatePopulation": 9330
+}

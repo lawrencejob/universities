@@ -1,0 +1,21 @@
+{
+  "id": "constanta-maritime-university",
+  "name": "Constanta Maritime University",
+  "nameLocal": "Universitatea Maritimă din Constanța",
+  "countryIsoAlpha3": "ROU",
+  "address": "Constanța\n900663",
+  "city": "Constanța",
+  "region": "eunuts3:RO223",
+  "coord": [
+    44.182467,
+    28.650486
+  ],
+  "founded": "1990",
+  "web": "http://www.cmu-edu.eu/",
+  "references": [
+    "eter:RO0015",
+    "ror:https://ror.org/03xay8k75",
+    "whed:IAU-019445"
+  ],
+  "shortName": "UMC"
+}

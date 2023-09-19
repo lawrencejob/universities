@@ -1,0 +1,22 @@
+{
+  "id": "city-university-of-applied-sciences-bremen",
+  "name": "City University of Applied Sciences Bremen",
+  "nameLocal": "Hochschule Bremen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bremen\n28199",
+  "city": "Bremen",
+  "region": "eunuts3:DE501",
+  "coord": [
+    53.072658,
+    8.793755
+  ],
+  "founded": "1982",
+  "web": "http://www.hs-bremen.de",
+  "references": [
+    "eter:DE0271",
+    "ror:https://ror.org/04f7jc139",
+    "whed:IAU-007372"
+  ],
+  "approximatePopulation": 8730,
+  "shortName": "HSB"
+}

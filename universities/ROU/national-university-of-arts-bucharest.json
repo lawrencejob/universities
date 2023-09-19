@@ -1,0 +1,21 @@
+{
+  "id": "national-university-of-arts-bucharest",
+  "name": "National University of Arts Bucharest",
+  "nameLocal": "Universitatea Națională de Arte din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n010733",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.444966,
+    26.08706
+  ],
+  "founded": "1864",
+  "web": "http://www.unarte.org",
+  "references": [
+    "eter:RO0050",
+    "ror:https://ror.org/04hkzty24",
+    "whed:IAU-019448"
+  ],
+  "shortName": "UNArte"
+}

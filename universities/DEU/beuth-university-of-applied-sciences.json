@@ -1,0 +1,22 @@
+{
+  "id": "beuth-university-of-applied-sciences",
+  "name": "Beuth University of Applied Sciences",
+  "nameLocal": "Beuth Hochschule für Technik Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n13353",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.545199,
+    13.351619
+  ],
+  "founded": "1971",
+  "web": "http://www.beuth-hochschule.de",
+  "references": [
+    "eter:DE0247",
+    "ror:https://ror.org/00w7whj55",
+    "whed:IAU-001633"
+  ],
+  "approximatePopulation": 13136,
+  "shortName": "BHT Berlin"
+}

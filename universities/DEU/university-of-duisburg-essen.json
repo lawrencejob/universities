@@ -1,0 +1,46 @@
+{
+  "id": "university-of-duisburg-essen",
+  "name": "University of Duisburg-Essen",
+  "nameLocal": "Universität Duisburg-Essen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Essen\n45141",
+  "city": "Essen",
+  "region": "eunuts3:DEA13",
+  "coord": [
+    51.464204,
+    7.004998
+  ],
+  "founded": "2003",
+  "web": "http://www.uni-due.de",
+  "references": [
+    "eter:DE0075",
+    "ror:https://ror.org/04mz5ra38",
+    "whed:IAU-019330",
+    "eualliance:INT6023"
+  ],
+  "approximatePopulation": 40189,
+  "shortName": "UDE",
+  "campuses": [
+    {
+      "id": "essen",
+      "type": "primary",
+      "name": "Essen",
+      "city": "Essen",
+      "coord": [
+        51.464204,
+        7.004998
+      ],
+      "region": "eunuts3:DEA13"
+    },
+    {
+      "id": "duisburg",
+      "name": "Duisburg",
+      "city": "Duisburg",
+      "region": "eunuts3:DEA12",
+      "coord": [
+        51.428657,
+        6.799549
+      ]
+    }
+  ]
+}

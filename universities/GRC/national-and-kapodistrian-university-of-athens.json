@@ -1,0 +1,23 @@
+{
+  "id": "national-and-kapodistrian-university-of-athens",
+  "name": "National and Kapodistrian University of Athens",
+  "nameLocal": "Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών",
+  "countryIsoAlpha3": "GRC",
+  "address": "Athens\n10679",
+  "city": "Athens",
+  "region": "eunuts3:EL303",
+  "coord": [
+    37.980084,
+    23.734195
+  ],
+  "founded": "1837",
+  "web": "http://www.uoa.gr/",
+  "references": [
+    "eter:GR0020",
+    "ror:https://ror.org/04gnjpq42",
+    "whed:IAU-004835",
+    "eualliance:INT6005"
+  ],
+  "approximatePopulation": 104592,
+  "shortName": "UOA (ΕΚΠΑ)"
+}

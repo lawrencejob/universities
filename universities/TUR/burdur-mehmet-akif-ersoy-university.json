@@ -1,0 +1,22 @@
+{
+  "id": "burdur-mehmet-akif-ersoy-university",
+  "name": "Burdur Mehmet Akif Ersoy University",
+  "nameLocal": "Burdur Mehmet Akif Ersoy Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Burdur\n15030",
+  "city": "Burdur",
+  "region": "eunuts3:TR613",
+  "coord": [
+    37.690945,
+    30.34321
+  ],
+  "founded": "2006",
+  "web": "https://www.mehmetakif.edu.tr/",
+  "references": [
+    "eter:TR0073",
+    "ror:https://ror.org/04xk0dc21",
+    "whed:IAU-011539"
+  ],
+  "approximatePopulation": 31263,
+  "shortName": "MAKÜ"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "puitpol",
+  "name": "Private University in the Principality of Liechtenstein",
+  "nameLocal": "Private Universität im Fürstentum Liechtenstein",
+  "countryIsoAlpha3": "LIE",
+  "address": "Triesen\n9495",
+  "city": "Triesen",
+  "region": "eunuts3:LI000",
+  "coord": [
+    47.108317,
+    9.5265
+  ],
+  "founded": "2000",
+  "web": "https://www.ufl.li",
+  "references": [
+    "eter:LI0002",
+    "ror:https://ror.org/02pg2aq98",
+    "whed:IAU-013754"
+  ],
+  "approximatePopulation": 0,
+  "shortName": "UFL"
+}

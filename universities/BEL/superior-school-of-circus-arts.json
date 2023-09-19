@@ -1,0 +1,21 @@
+{
+  "id": "superior-school-of-circus-arts",
+  "name": "Superior School of Circus Arts",
+  "nameLocal": "Ecole supérieure des Arts du Cirque",
+  "countryIsoAlpha3": "BEL",
+  "address": "Anderlecht\n1070",
+  "city": "Anderlecht",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.8150669,
+    4.2975849
+  ],
+  "founded": "1999",
+  "web": "http://www.esac.be",
+  "references": [
+    "eter:BE0038",
+    "ror:https://ror.org/03khyar38"
+  ],
+  "approximatePopulation": 53,
+  "shortName": "ESAC"
+}

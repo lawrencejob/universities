@@ -1,0 +1,21 @@
+{
+  "id": "msbhfgumf",
+  "name": "Medical School Berlin, Hochschule für Gesundheit und Medizin (Priv. FH)",
+  "nameLocal": "Medical School Berlin, Hochschule für Gesundheit und Medizin (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n12247",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.438735,
+    13.328546
+  ],
+  "founded": "2012",
+  "web": "http://www.medicalschool-berlin.de/",
+  "references": [
+    "eter:DE0452",
+    "whed:IAU-023141"
+  ],
+  "approximatePopulation": 2036,
+  "shortName": "MSB"
+}

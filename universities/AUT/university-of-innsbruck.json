@@ -1,23 +1,23 @@
 {
   "id": "university-of-innsbruck",
   "name": "University of Innsbruck",
-  "shortName": "UI",
-  "web": "https://uibk.ac.at",
-  "founded": "1669",
-  "approximatePopulation": 13493,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    47.26336,
-    11.38378
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universität Innsbruck",
   "countryIsoAlpha3": "AUT",
-  "nearestCity": "Innsbruck, osterreich",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Innsbruck\n6020",
+  "city": "Innsbruck",
+  "region": "eunuts3:AT332",
+  "coord": [
+    47.263299,
+    11.383684
+  ],
+  "founded": "1669",
+  "web": "http://www.uibk.ac.at/index.html.de",
+  "references": [
+    "eter:AT0003",
+    "ror:https://ror.org/054pv6659",
+    "whed:IAU-010908",
+    "eualliance:INT6023"
+  ],
+  "approximatePopulation": 24097,
+  "shortName": "LFU"
 }

@@ -1,0 +1,21 @@
+{
+  "id": "twsuoasil",
+  "name": "The Witelon State University of Applied Sciences in Legnica",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa im. Witelona w Legnicy",
+  "countryIsoAlpha3": "POL",
+  "address": "Legnica\n59-220",
+  "city": "Legnica",
+  "region": "eunuts3:PL516",
+  "coord": [
+    51.204461,
+    16.1501
+  ],
+  "founded": "1998",
+  "web": "http://www.pwsz.legnica.edu.pl/",
+  "references": [
+    "eter:PL0103",
+    "ror:https://ror.org/0163kd003",
+    "whed:IAU-013349"
+  ],
+  "approximatePopulation": 2549
+}

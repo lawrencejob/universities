@@ -1,0 +1,55 @@
+{
+  "id": "huoasfmcam",
+  "name": "HMKW University of Applied Sciences for Media, Communication and Management",
+  "nameLocal": "Hochschule für Medien, Kommunikation und Wirtschaft (HMKW)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n13355",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.538513,
+    13.384342
+  ],
+  "founded": "2008",
+  "web": "http://www.hmkw.de/",
+  "references": [
+    "eter:DE0411",
+    "ror:https://ror.org/00jbwpt44",
+    "whed:IAU-025958"
+  ],
+  "approximatePopulation": 2351,
+  "shortName": "HMKW",
+  "campuses": [
+    {
+      "id": "berlin",
+      "type": "primary",
+      "name": "Berlin",
+      "city": "Berlin",
+      "coord": [
+        52.538513,
+        13.384342
+      ],
+      "region": "eunuts3:DE300"
+    },
+    {
+      "id": "cologne",
+      "name": "Cologne",
+      "city": "Cologne",
+      "region": "eunuts3:DEA23",
+      "coord": [
+        50.913976,
+        6.943158
+      ]
+    },
+    {
+      "id": "frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "city": "Frankfurt am Main",
+      "region": "eunuts3:DE712",
+      "coord": [
+        50.116015,
+        8.631865
+      ]
+    }
+  ]
+}

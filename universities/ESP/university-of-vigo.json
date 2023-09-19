@@ -1,23 +1,45 @@
 {
   "id": "university-of-vigo",
   "name": "University of Vigo",
-  "shortName": "UVIGO",
-  "web": "https://uvigo.es",
-  "founded": "1990",
-  "approximatePopulation": 18868,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.16945,
-    -8.68344
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidad de Vigo",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Vigo, Galicia",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Vigo\n36208",
+  "city": "Vigo",
+  "region": "eunuts3:ES114",
+  "coord": [
+    42.227345,
+    -8.734255
+  ],
+  "founded": "1989",
+  "web": "http://www.uvigo.es",
+  "references": [
+    "eter:ES0036",
+    "ror:https://ror.org/05rdf8595",
+    "whed:IAU-017624"
+  ],
+  "approximatePopulation": 18109,
+  "shortName": "UVI",
+  "campuses": [
+    {
+      "id": "vigo",
+      "type": "primary",
+      "name": "Vigo",
+      "city": "Vigo",
+      "coord": [
+        42.227345,
+        -8.734255
+      ],
+      "region": "eunuts3:ES114"
+    },
+    {
+      "id": "ourense",
+      "name": "Ourense",
+      "city": "Ourense",
+      "region": "eunuts3:ES113",
+      "coord": [
+        42.343562,
+        -7.850605
+      ]
+    }
+  ]
 }

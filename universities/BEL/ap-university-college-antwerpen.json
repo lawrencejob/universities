@@ -1,0 +1,44 @@
+{
+  "id": "ap-university-college-antwerpen",
+  "name": "AP University College Antwerpen",
+  "nameLocal": "AP Hogeschool Antwerpen",
+  "countryIsoAlpha3": "BEL",
+  "address": "Antwerp\n2000",
+  "city": "Antwerp",
+  "region": "eunuts3:BE211",
+  "coord": [
+    51.219624,
+    4.412155
+  ],
+  "founded": "2013",
+  "web": "https://www.ap.be/",
+  "references": [
+    "eter:BE0091",
+    "ror:https://ror.org/0075f1c08"
+  ],
+  "approximatePopulation": 13887,
+  "shortName": "AP",
+  "campuses": [
+    {
+      "id": "antwerp",
+      "type": "primary",
+      "name": "Antwerp",
+      "city": "Antwerp",
+      "coord": [
+        51.219624,
+        4.412155
+      ],
+      "region": "eunuts3:BE211"
+    },
+    {
+      "id": "mechelen",
+      "name": "Mechelen",
+      "city": "Mechelen",
+      "region": "eunuts3:BE212",
+      "coord": [
+        51.019304,
+        4.479006
+      ]
+    }
+  ]
+}

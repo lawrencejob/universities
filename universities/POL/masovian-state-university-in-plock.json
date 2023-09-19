@@ -1,0 +1,20 @@
+{
+  "id": "masovian-state-university-in-plock",
+  "name": "Masovian State University in Płock",
+  "nameLocal": "Mazowiecka Uczelnia Publiczna w Płocku",
+  "countryIsoAlpha3": "POL",
+  "address": "Płock\n09-402",
+  "city": "Płock",
+  "region": "eunuts3:PL923",
+  "coord": [
+    52.53906,
+    19.696154
+  ],
+  "founded": "1999",
+  "web": "https://mazowiecka.edu.pl/en/",
+  "references": [
+    "eter:PL0115",
+    "whed:IAU-013361"
+  ],
+  "approximatePopulation": 1789
+}

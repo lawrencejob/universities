@@ -1,0 +1,22 @@
+{
+  "id": "pablo-de-olavide-university",
+  "name": "Pablo de Olavide University",
+  "nameLocal": "Universidad Pablo de Olavide",
+  "countryIsoAlpha3": "ESP",
+  "address": "Seville\n41000",
+  "city": "Seville",
+  "region": "eunuts3:ES618",
+  "coord": [
+    37.355731,
+    -5.940202
+  ],
+  "founded": "1997",
+  "web": "http://www.upo.es",
+  "references": [
+    "eter:ES0008",
+    "ror:https://ror.org/02z749649",
+    "whed:IAU-018148"
+  ],
+  "approximatePopulation": 11773,
+  "shortName": "UPO"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "maria-curie-sklodowska-university-in-lublin",
+  "name": "Maria Curie-Skłodowska University in Lublin",
+  "nameLocal": "Uniwersytet Marii Curie-Skłodowskiej w Lublinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Lublin\n20-031",
+  "city": "Lublin",
+  "region": "eunuts3:PL814",
+  "coord": [
+    51.245338,
+    22.540431
+  ],
+  "founded": "1944",
+  "web": "https://www.umcs.pl/en/",
+  "references": [
+    "eter:PL0195",
+    "ror:https://ror.org/015h0qg34",
+    "whed:IAU-020721"
+  ],
+  "approximatePopulation": 18369,
+  "shortName": "UMCS",
+  "campuses": [
+    {
+      "id": "lublin",
+      "type": "primary",
+      "name": "Lublin",
+      "city": "Lublin",
+      "coord": [
+        51.245338,
+        22.540431
+      ],
+      "region": "eunuts3:PL814"
+    },
+    {
+      "id": "pulawy",
+      "name": "Puławy",
+      "city": "Puławy",
+      "region": "eunuts3:PL815",
+      "coord": [
+        51.412824,
+        21.955663
+      ]
+    }
+  ]
+}

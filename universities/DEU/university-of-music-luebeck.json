@@ -1,0 +1,22 @@
+{
+  "id": "university-of-music-luebeck",
+  "name": "University of Music Lübeck",
+  "nameLocal": "Musikhochschule Lübeck",
+  "countryIsoAlpha3": "DEU",
+  "address": "Lübeck\n23552",
+  "city": "Lübeck",
+  "region": "eunuts3:DEF03",
+  "coord": [
+    53.865019,
+    10.682032
+  ],
+  "founded": "1911",
+  "web": "http://www.mh-luebeck.de",
+  "references": [
+    "eter:DE0183",
+    "ror:https://ror.org/021f61w41",
+    "whed:IAU-012243"
+  ],
+  "approximatePopulation": 391,
+  "shortName": "MHL"
+}

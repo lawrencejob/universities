@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-forest-sciences-rottenburg",
+  "name": "University of Applied Forest Sciences Rottenburg",
+  "nameLocal": "Hochschule für Forstwirtschaft Rottenburg (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Rottenburg am Neckar\n72762",
+  "city": "Rottenburg am Neckar",
+  "region": "eunuts3:DE142",
+  "coord": [
+    48.458019,
+    8.943818
+  ],
+  "founded": "1954",
+  "web": "http://www.hs-rottenburg.net",
+  "references": [
+    "eter:DE0201",
+    "ror:https://ror.org/02pnhcc10"
+  ],
+  "approximatePopulation": 951,
+  "shortName": "HFR"
+}

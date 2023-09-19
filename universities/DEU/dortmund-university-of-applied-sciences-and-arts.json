@@ -1,0 +1,22 @@
+{
+  "id": "dortmund-university-of-applied-sciences-and-arts",
+  "name": "Dortmund University of Applied Sciences and Arts",
+  "nameLocal": "Fachhochschule Dortmund",
+  "countryIsoAlpha3": "DEU",
+  "address": "Dortmund\n44139",
+  "city": "Dortmund",
+  "region": "eunuts3:DEA52",
+  "coord": [
+    51.506267,
+    7.45677
+  ],
+  "founded": "1971",
+  "web": "http://www.fh-dortmund.de",
+  "references": [
+    "eter:DE0312",
+    "ror:https://ror.org/03dv91853",
+    "whed:IAU-004934"
+  ],
+  "approximatePopulation": 15022,
+  "shortName": "DUASA"
+}

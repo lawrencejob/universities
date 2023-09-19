@@ -1,0 +1,21 @@
+{
+  "id": "istanbul-arel-university",
+  "name": "İstanbul Arel University",
+  "nameLocal": "İstanbul Arel Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34537",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.055218,
+    28.500325
+  ],
+  "founded": "2007",
+  "web": "https://www.istanbularel.edu.tr",
+  "references": [
+    "eter:TR0127",
+    "ror:https://ror.org/03natay60",
+    "whed:IAU-009651"
+  ],
+  "approximatePopulation": 11965
+}

@@ -1,0 +1,45 @@
+{
+  "id": "medical-university-sofia",
+  "name": "Medical University - Sofia",
+  "nameLocal": "Медицински университет - София",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.683857,
+    23.307348
+  ],
+  "founded": "1950",
+  "web": "http://www.mu-sofia.bg/en",
+  "references": [
+    "eter:BG0033",
+    "ror:https://ror.org/01n9zy652",
+    "whed:IAU-011520"
+  ],
+  "approximatePopulation": 10122,
+  "shortName": "MU - Sofia",
+  "campuses": [
+    {
+      "id": "sofia",
+      "type": "primary",
+      "name": "Sofia",
+      "city": "Sofia",
+      "coord": [
+        42.683857,
+        23.307348
+      ],
+      "region": "eunuts3:BG411"
+    },
+    {
+      "id": "vratsa",
+      "name": "Vratsa",
+      "city": "Vratsa",
+      "region": "eunuts3:BG313",
+      "coord": [
+        43.194067,
+        23.57116
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "reykjavik-university",
+  "name": "Reykjavik University",
+  "nameLocal": "Háskólinn í Reykjavík",
+  "countryIsoAlpha3": "ISL",
+  "address": "Reykjavík\n101",
+  "city": "Reykjavík",
+  "region": "eunuts3:IS001",
+  "coord": [
+    64.123726,
+    -21.925436
+  ],
+  "founded": "1998",
+  "web": "http://en.ru.is/",
+  "references": [
+    "eter:IS0005",
+    "ror:https://ror.org/05d2kyx68",
+    "whed:IAU-007048"
+  ],
+  "approximatePopulation": 3201,
+  "shortName": "RU"
+}

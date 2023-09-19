@@ -1,0 +1,22 @@
+{
+  "id": "university-of-television-and-film-munich",
+  "name": "University of Television and Film Munich",
+  "nameLocal": "Hochschule für Fernsehen und Film München",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n80333",
+  "city": "Munich",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.146691,
+    11.56957
+  ],
+  "founded": "1966",
+  "web": "https://www.hff-muc.de/",
+  "references": [
+    "eter:DE0142",
+    "ror:https://ror.org/01a7snz60",
+    "whed:IAU-007395"
+  ],
+  "approximatePopulation": 349,
+  "shortName": "HFF München"
+}

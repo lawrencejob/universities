@@ -1,0 +1,22 @@
+{
+  "id": "german-sport-university-cologne",
+  "name": "German Sport University Cologne",
+  "nameLocal": "Deutsche Sporthochschule Köln",
+  "countryIsoAlpha3": "DEU",
+  "address": "Cologne\n50933",
+  "city": "Cologne",
+  "region": "eunuts3:DEA23",
+  "coord": [
+    50.935179,
+    6.870086
+  ],
+  "founded": "1947",
+  "web": "http://www.dshs-koeln.de",
+  "references": [
+    "eter:DE0078",
+    "ror:https://ror.org/0189raq88",
+    "whed:IAU-003690"
+  ],
+  "approximatePopulation": 5575,
+  "shortName": "DSHS"
+}

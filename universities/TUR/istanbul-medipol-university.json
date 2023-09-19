@@ -1,23 +1,22 @@
 {
   "id": "istanbul-medipol-university",
-  "name": "Istanbul Medipol University",
-  "shortName": "IMU",
-  "web": "https://medipol.edu.tr",
-  "founded": "2009",
-  "approximatePopulation": 30456,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.0216,
-    28.95893
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "İstanbul Medipol University",
+  "nameLocal": "İstanbul Medipol Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Unkapanı",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "İstanbul\n34083",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.021387,
+    28.959405
+  ],
+  "founded": "2009",
+  "web": "https://www.medipol.edu.tr",
+  "references": [
+    "eter:TR0134",
+    "ror:https://ror.org/037jwzz50",
+    "whed:IAU-009659"
+  ],
+  "approximatePopulation": 36421,
+  "shortName": "IMU"
 }

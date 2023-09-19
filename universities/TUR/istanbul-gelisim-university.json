@@ -1,23 +1,22 @@
 {
   "id": "istanbul-gelisim-university",
-  "name": "Istanbul Gelisim University",
-  "shortName": "IGU",
-  "web": "https://gelisim.edu.tr",
-  "founded": "2008",
-  "approximatePopulation": 22412,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.9988,
-    28.69889
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "İstanbul Gelişim University",
+  "nameLocal": "İstanbul Gelişim Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "ISTANBUL, Turkey\\n",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "İstanbul\n34310",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.99794,
+    28.698867
+  ],
+  "founded": "2008",
+  "web": "https://www.gelisim.edu.tr/tr/gelisim-anasayfa",
+  "references": [
+    "eter:TR0131",
+    "ror:https://ror.org/0188hvh39",
+    "whed:IAU-009655"
+  ],
+  "approximatePopulation": 31480,
+  "shortName": "IGU"
 }

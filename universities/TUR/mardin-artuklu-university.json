@@ -1,0 +1,22 @@
+{
+  "id": "mardin-artuklu-university",
+  "name": "Mardin Artuklu University",
+  "nameLocal": "Mardin Artuklu Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Mardin\n47200",
+  "city": "Mardin",
+  "region": "eunuts3:TRC31",
+  "coord": [
+    37.335057,
+    40.706632
+  ],
+  "founded": "2007",
+  "web": "http://www.artuklu.edu.tr/en",
+  "references": [
+    "eter:TR0071",
+    "ror:https://ror.org/0396cd675",
+    "whed:IAU-011384"
+  ],
+  "approximatePopulation": 13055,
+  "shortName": "MAU"
+}

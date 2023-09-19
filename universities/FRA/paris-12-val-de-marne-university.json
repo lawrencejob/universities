@@ -1,0 +1,54 @@
+{
+  "id": "paris-12-val-de-marne-university",
+  "name": "Paris 12 Val de Marne University",
+  "nameLocal": "Université Paris-Est Créteil Val-de-Marne",
+  "countryIsoAlpha3": "FRA",
+  "address": "Créteil\n94010",
+  "city": "Créteil",
+  "region": "eunuts3:FR107",
+  "coord": [
+    48.7884814573,
+    2.44417825203
+  ],
+  "founded": "1971",
+  "web": "http://www.u-pec.fr/",
+  "references": [
+    "eter:FR0266",
+    "ror:https://ror.org/05ggc9x40"
+  ],
+  "approximatePopulation": 36356,
+  "shortName": "UPEC",
+  "campuses": [
+    {
+      "id": "creteil",
+      "type": "primary",
+      "name": "Créteil",
+      "city": "Créteil",
+      "coord": [
+        48.7884814573,
+        2.44417825203
+      ],
+      "region": "eunuts3:FR107"
+    },
+    {
+      "id": "lieusaint",
+      "name": "Lieusaint",
+      "city": "Lieusaint",
+      "region": "eunuts3:FR102",
+      "coord": [
+        48.62684,
+        2.562342
+      ]
+    },
+    {
+      "id": "livry-gargan",
+      "name": "Livry-Gargan",
+      "city": "Livry-Gargan",
+      "region": "eunuts3:FR106",
+      "coord": [
+        48.915383,
+        2.538329
+      ]
+    }
+  ]
+}

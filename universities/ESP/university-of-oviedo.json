@@ -1,0 +1,22 @@
+{
+  "id": "university-of-oviedo",
+  "name": "University of Oviedo",
+  "nameLocal": "Universidad de Oviedo",
+  "countryIsoAlpha3": "ESP",
+  "address": "Oviedo\n33003",
+  "city": "Oviedo",
+  "region": "eunuts3:ES120",
+  "coord": [
+    43.36174,
+    -5.846303
+  ],
+  "founded": "1604",
+  "web": "http://www.uniovi.es",
+  "references": [
+    "eter:ES0011",
+    "ror:https://ror.org/006gksa02",
+    "whed:IAU-017564"
+  ],
+  "approximatePopulation": 19309,
+  "shortName": "UOV"
+}

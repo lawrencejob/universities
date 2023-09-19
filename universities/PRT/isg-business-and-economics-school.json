@@ -1,0 +1,22 @@
+{
+  "id": "isg-business-and-economics-school",
+  "name": "ISG - Business & Economics School",
+  "nameLocal": "Instituto Superior de Gestão",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1700-284",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.759301,
+    -9.189468
+  ],
+  "founded": "1978",
+  "web": "http://www.isg.pt",
+  "references": [
+    "eter:PT0060",
+    "ror:https://ror.org/05mnej980",
+    "whed:IAU-009000"
+  ],
+  "approximatePopulation": 483,
+  "shortName": "ISG"
+}

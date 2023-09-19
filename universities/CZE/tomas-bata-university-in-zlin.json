@@ -1,0 +1,22 @@
+{
+  "id": "tomas-bata-university-in-zlin",
+  "name": "Tomas Bata University in Zlín",
+  "nameLocal": "Univerzita Tomáše Bati ve Zlíně",
+  "countryIsoAlpha3": "CZE",
+  "address": "Zlín\n760 01",
+  "city": "Zlín",
+  "region": "eunuts3:CZ072",
+  "coord": [
+    49.222878,
+    17.667008
+  ],
+  "founded": "2000",
+  "web": "http://www.utb.cz/",
+  "references": [
+    "eter:CZ0017",
+    "ror:https://ror.org/04nayfw11",
+    "whed:IAU-020679"
+  ],
+  "approximatePopulation": 8573,
+  "shortName": "UTB"
+}

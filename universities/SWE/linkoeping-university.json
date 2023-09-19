@@ -1,0 +1,46 @@
+{
+  "id": "linkoeping-university",
+  "name": "Linköping University",
+  "nameLocal": "Linköpings universitet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Linköping\n581 83",
+  "city": "Linköping",
+  "region": "eunuts3:SE123",
+  "coord": [
+    58.397836,
+    15.576007
+  ],
+  "founded": "1975",
+  "web": "http://www.liu.se/?l=en",
+  "references": [
+    "eter:SE0006",
+    "ror:https://ror.org/05ynxx418",
+    "whed:IAU-010996",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 28390,
+  "shortName": "LIU",
+  "campuses": [
+    {
+      "id": "linkoeping",
+      "type": "primary",
+      "name": "Linköping",
+      "city": "Linköping",
+      "coord": [
+        58.397836,
+        15.576007
+      ],
+      "region": "eunuts3:SE123"
+    },
+    {
+      "id": "lidingoe",
+      "name": "Lidingö",
+      "city": "Lidingö",
+      "region": "eunuts3:SE110",
+      "coord": [
+        59.351079,
+        18.143153
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "justus-liebig-university-giessen",
+  "name": "Justus Liebig University Giessen",
+  "nameLocal": "Justus-Liebig-Universität Gießen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Gießen\n35390",
+  "city": "Gießen",
+  "region": "eunuts3:DE721",
+  "coord": [
+    50.580495,
+    8.677112
+  ],
+  "founded": "1607",
+  "web": "http://www.uni-giessen.de",
+  "references": [
+    "eter:DE0049",
+    "ror:https://ror.org/033eqas34",
+    "whed:IAU-010010"
+  ],
+  "approximatePopulation": 27401,
+  "shortName": "JLU"
+}

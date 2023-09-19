@@ -1,0 +1,45 @@
+{
+  "id": "mendel-university-in-brno",
+  "name": "Mendel University in Brno",
+  "nameLocal": "Mendelova univerzita v Brně",
+  "countryIsoAlpha3": "CZE",
+  "address": "Brno\n613 00",
+  "city": "Brno",
+  "region": "eunuts3:CZ063",
+  "coord": [
+    49.209922,
+    16.616183
+  ],
+  "founded": "1919",
+  "web": "http://www.mendelu.cz/",
+  "references": [
+    "eter:CZ0008",
+    "ror:https://ror.org/058aeep47",
+    "whed:IAU-011560"
+  ],
+  "approximatePopulation": 8253,
+  "shortName": "MZLU",
+  "campuses": [
+    {
+      "id": "brno",
+      "type": "primary",
+      "name": "Brno",
+      "city": "Brno",
+      "coord": [
+        49.209922,
+        16.616183
+      ],
+      "region": "eunuts3:CZ063"
+    },
+    {
+      "id": "lednice",
+      "name": "Lednice",
+      "city": "Lednice",
+      "region": "eunuts3:CZ064",
+      "coord": [
+        48.795521,
+        16.798753
+      ]
+    }
+  ]
+}

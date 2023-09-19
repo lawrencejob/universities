@@ -1,0 +1,22 @@
+{
+  "id": "university-of-naples-parthenope",
+  "name": "University of Naples \"Parthenope\"",
+  "nameLocal": "Università degli Studi di NAPOLI \"Parthenope\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Naples\n80133",
+  "city": "Naples",
+  "region": "eunuts3:ITF33",
+  "coord": [
+    40.841073,
+    14.255583
+  ],
+  "founded": "1919",
+  "web": "http://www.uniparthenope.it",
+  "references": [
+    "eter:IT0047",
+    "ror:https://ror.org/05pcv4v03",
+    "whed:IAU-018787"
+  ],
+  "approximatePopulation": 11332,
+  "shortName": "UNIPARTHENOPE"
+}

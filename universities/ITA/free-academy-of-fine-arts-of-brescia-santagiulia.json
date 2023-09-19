@@ -1,0 +1,19 @@
+{
+  "id": "free-academy-of-fine-arts-of-brescia-santagiulia",
+  "name": "Free Academy of fine arts of BRESCIA \"Santagiulia\"",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di BRESCIA \"Santagiulia\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Brescia\n25128",
+  "city": "Brescia",
+  "region": "eunuts3:ITC47",
+  "coord": [
+    45.55123,
+    10.213558
+  ],
+  "founded": "2002",
+  "web": "http://www.accademiasantagiulia.it/",
+  "references": [
+    "eter:IT0118"
+  ],
+  "approximatePopulation": 1012
+}

@@ -1,0 +1,22 @@
+{
+  "id": "brandenburg-university-of-applied-sciences",
+  "name": "Brandenburg University of Applied Sciences",
+  "nameLocal": "Technische Hochschule Brandenburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Brandenburg\n14770",
+  "city": "Brandenburg",
+  "region": "eunuts3:DE401",
+  "coord": [
+    52.411704,
+    12.536953
+  ],
+  "founded": "1992",
+  "web": "https://www.th-brandenburg.de/startseite/",
+  "references": [
+    "eter:DE0264",
+    "ror:https://ror.org/04qj3gf68",
+    "whed:IAU-004926"
+  ],
+  "approximatePopulation": 2755,
+  "shortName": "THB"
+}

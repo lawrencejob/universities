@@ -1,0 +1,21 @@
+{
+  "id": "lazarski-university",
+  "name": "Łazarski University",
+  "nameLocal": "Uczelnia Łazarskiego w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-662",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.177669,
+    21.015676
+  ],
+  "founded": "1993",
+  "web": "http://www.lazarski.pl/",
+  "references": [
+    "eter:PL0307",
+    "ror:https://ror.org/0375f2x73",
+    "whed:IAU-016973"
+  ],
+  "approximatePopulation": 5181
+}

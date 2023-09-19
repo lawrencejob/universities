@@ -1,0 +1,45 @@
+{
+  "id": "university-fernando-pessoa",
+  "name": "University Fernando Pessoa",
+  "nameLocal": "Universidade Fernando Pessoa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4249-004",
+  "city": "Porto",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.172919,
+    -8.611185
+  ],
+  "founded": "1996",
+  "web": "http://www.ufp.pt/",
+  "references": [
+    "eter:PT0076",
+    "ror:https://ror.org/04h8e7606",
+    "whed:IAU-018676"
+  ],
+  "approximatePopulation": 2984,
+  "shortName": "UFP",
+  "campuses": [
+    {
+      "id": "porto",
+      "type": "primary",
+      "name": "Porto",
+      "city": "Porto",
+      "coord": [
+        41.172919,
+        -8.611185
+      ],
+      "region": "eunuts3:PT11A"
+    },
+    {
+      "id": "ponte-de-lima",
+      "name": "Ponte de Lima",
+      "city": "Ponte de Lima",
+      "region": "eunuts3:PT111",
+      "coord": [
+        41.770921,
+        -8.579043
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "politechnica-university-of-bucharest",
+  "name": "The Politechnica University of Bucharest",
+  "nameLocal": "Universitatea Politehnica din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n060042",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.438606,
+    26.049493
+  ],
+  "founded": "1938",
+  "web": "http://www.upb.ro",
+  "references": [
+    "eter:RO0041",
+    "ror:https://ror.org/0558j5q12",
+    "whed:IAU-019457",
+    "eualliance:INT6027"
+  ],
+  "shortName": "UPB"
+}

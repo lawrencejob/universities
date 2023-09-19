@@ -1,0 +1,22 @@
+{
+  "id": "pxl-university-college",
+  "name": "PXL University College",
+  "nameLocal": "Hogeschool PXL",
+  "countryIsoAlpha3": "BEL",
+  "address": "Hasselt\n3500",
+  "city": "Hasselt",
+  "region": "eunuts3:BE224",
+  "coord": [
+    50.937535,
+    5.347871
+  ],
+  "founded": "2013",
+  "web": "http://www.pxl.be/",
+  "references": [
+    "eter:BE0092",
+    "ror:https://ror.org/03qsbr555",
+    "whed:IAU-013769"
+  ],
+  "approximatePopulation": 9492,
+  "shortName": "PXL"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "university-of-bonn",
+  "name": "University of Bonn",
+  "nameLocal": "Rheinische Friedrich-Wilhelms-Universität Bonn",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bonn\n53113",
+  "city": "Bonn",
+  "region": "eunuts3:DEA22",
+  "coord": [
+    50.734208,
+    7.104002
+  ],
+  "founded": "1818",
+  "web": "http://www.uni-bonn.de",
+  "references": [
+    "eter:DE0072",
+    "ror:https://ror.org/041nas322",
+    "whed:IAU-013983",
+    "eualliance:INT6039"
+  ],
+  "approximatePopulation": 34262,
+  "shortName": "RFWUB"
+}

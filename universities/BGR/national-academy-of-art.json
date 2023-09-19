@@ -1,0 +1,22 @@
+{
+  "id": "national-academy-of-art",
+  "name": "National Academy of Art",
+  "nameLocal": "Национална художествена академия",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.695092,
+    23.334188
+  ],
+  "founded": "1896",
+  "web": "http://www.nha.bg/en",
+  "references": [
+    "eter:BG0036",
+    "ror:https://ror.org/01psx1920",
+    "whed:IAU-012281"
+  ],
+  "approximatePopulation": 1012,
+  "shortName": "NHA"
+}

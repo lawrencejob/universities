@@ -1,0 +1,18 @@
+{
+  "id": "flidsedi",
+  "name": "Fundaţia Ştefan Lupaşcu - Institutul De Studii Europene Din Iaşi",
+  "nameLocal": "Fundaţia Ştefan Lupaşcu - Institutul De Studii Europene Din Iaşi",
+  "countryIsoAlpha3": "ROU",
+  "address": "Iaşi\n700517",
+  "city": "Iaşi",
+  "region": "eunuts3:RO213",
+  "coord": [
+    47.176103,
+    27.570764
+  ],
+  "founded": "1999",
+  "web": "http://univ-st-lupascu.ro/",
+  "references": [
+    "eter:RO0097"
+  ]
+}

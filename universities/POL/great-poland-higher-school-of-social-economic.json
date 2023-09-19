@@ -1,0 +1,22 @@
+{
+  "id": "great-poland-higher-school-of-social-economic",
+  "name": "The Great Poland Higher School of Social-Economic",
+  "nameLocal": "Wielkopolska Wyższa Szkoła Społeczno-Ekonomiczna w Środzie Wielkopolskiej",
+  "countryIsoAlpha3": "POL",
+  "address": "Sroda Wielkopolska\n63-000",
+  "city": "Sroda Wielkopolska",
+  "region": "eunuts3:PL418",
+  "coord": [
+    52.235119,
+    17.268062
+  ],
+  "founded": "2006",
+  "web": "http://www.wwsse.pl/",
+  "references": [
+    "eter:PL0224",
+    "ror:https://ror.org/03cps2823",
+    "whed:IAU-021260"
+  ],
+  "approximatePopulation": 1433,
+  "shortName": "WWSSE"
+}

@@ -1,23 +1,66 @@
 {
   "id": "university-of-tartu",
   "name": "University of Tartu",
-  "shortName": "UT",
-  "web": "https://ut.ee",
-  "founded": "1632",
-  "approximatePopulation": 8735,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    58.3811,
-    26.71987
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Tartu Ülikool",
   "countryIsoAlpha3": "EST",
-  "nearestCity": "Tartu",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Tartu\n50090",
+  "city": "Tartu",
+  "region": "eunuts3:EE008",
+  "coord": [
+    58.381084,
+    26.719866
+  ],
+  "founded": "1632",
+  "web": "http://www.ut.ee/",
+  "references": [
+    "eter:EE0001",
+    "ror:https://ror.org/03z77qz90",
+    "whed:IAU-016165",
+    "eualliance:INT6030"
+  ],
+  "approximatePopulation": 12315,
+  "shortName": "TÜ/UT",
+  "campuses": [
+    {
+      "id": "tartu",
+      "type": "primary",
+      "name": "Tartu",
+      "city": "Tartu",
+      "coord": [
+        58.381084,
+        26.719866
+      ],
+      "region": "eunuts3:EE008"
+    },
+    {
+      "id": "tallinn",
+      "name": "Tallinn",
+      "city": "Tallinn",
+      "region": "eunuts3:EE001",
+      "coord": [
+        59.432291,
+        24.742218
+      ]
+    },
+    {
+      "id": "paernu",
+      "name": "Pärnu",
+      "city": "Pärnu",
+      "region": "eunuts3:EE004",
+      "coord": [
+        58.385018,
+        24.488988
+      ]
+    },
+    {
+      "id": "narva",
+      "name": "Narva",
+      "city": "Narva",
+      "region": "eunuts3:EE00A",
+      "coord": [
+        59.379129,
+        28.19936
+      ]
+    }
+  ]
 }

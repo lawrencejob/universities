@@ -1,23 +1,23 @@
 {
   "id": "lund-university",
   "name": "Lund University",
-  "shortName": "LU (Sweden)",
-  "web": "https://lunduniversity.lu.se",
-  "founded": "1666",
-  "approximatePopulation": 27443,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    55.71194,
-    13.20349
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Lunds universitet",
   "countryIsoAlpha3": "SWE",
-  "nearestCity": "Lund, Scania",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Lund\n221 00",
+  "city": "Lund",
+  "region": "eunuts3:SE224",
+  "coord": [
+    55.712166,
+    13.203922
+  ],
+  "founded": "1666",
+  "web": "http://www.lunduniversity.lu.se/",
+  "references": [
+    "eter:SE0002",
+    "ror:https://ror.org/012a77v79",
+    "whed:IAU-011077",
+    "eualliance:INT6010"
+  ],
+  "approximatePopulation": 39300,
+  "shortName": "LU"
 }

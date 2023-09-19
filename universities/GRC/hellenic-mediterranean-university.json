@@ -1,0 +1,22 @@
+{
+  "id": "hellenic-mediterranean-university",
+  "name": "Hellenic Mediterranean University",
+  "nameLocal": "Ελληνικό Μεσογειακό Πανεπιστήμιο",
+  "countryIsoAlpha3": "GRC",
+  "address": "Heraklion\n71004",
+  "city": "Heraklion",
+  "region": "eunuts3:EL431",
+  "coord": [
+    35.317628,
+    25.102412
+  ],
+  "founded": "2019",
+  "web": "http://www.hmu.gr",
+  "references": [
+    "eter:GR0066",
+    "ror:https://ror.org/039ce0m20",
+    "eualliance:INT6022"
+  ],
+  "approximatePopulation": 4574,
+  "shortName": "HMU"
+}

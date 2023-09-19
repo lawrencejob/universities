@@ -1,23 +1,23 @@
 {
   "id": "koc-university",
-  "name": "Koc University",
-  "shortName": "Koc",
-  "web": "https://ku.edu.tr",
-  "founded": "1993",
-  "approximatePopulation": 5440,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.19755,
-    29.06697
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "Koç University",
+  "nameLocal": "Koç Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Sar?yer, Istanbul",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "İstanbul\n34450",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.200659,
+    29.07303
+  ],
+  "founded": "1993",
+  "web": "https://www.ku.edu.tr/en/",
+  "references": [
+    "eter:TR0141",
+    "ror:https://ror.org/00jzwgz36",
+    "whed:IAU-010435",
+    "eualliance:INT6043"
+  ],
+  "approximatePopulation": 8156,
+  "shortName": "KU"
 }

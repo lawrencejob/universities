@@ -1,0 +1,21 @@
+{
+  "id": "university-of-telecommunications-and-post",
+  "name": "University of Telecommunications and Post",
+  "nameLocal": "Висше училище по телекомуникации и пощи",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.656085,
+    23.347652
+  ],
+  "founded": "1997",
+  "web": "https://www.utp.bg/en/",
+  "references": [
+    "eter:BG0044",
+    "ror:https://ror.org/03gtr6m06"
+  ],
+  "approximatePopulation": 1348,
+  "shortName": "UTP"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "kristiania-university-college",
+  "name": "Kristiania University College",
+  "nameLocal": "Høyskolen Kristiania",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n107",
+  "city": "Oslo",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.911087,
+    10.745956
+  ],
+  "founded": "2012",
+  "web": "http://www.campuskristiania.no/",
+  "references": [
+    "eter:NO0043",
+    "ror:https://ror.org/03gss5916"
+  ],
+  "approximatePopulation": 13688,
+  "shortName": "HK",
+  "campuses": [
+    {
+      "id": "oslo",
+      "type": "primary",
+      "name": "Oslo",
+      "city": "Oslo",
+      "coord": [
+        59.911087,
+        10.745956
+      ],
+      "region": "eunuts3:NO081"
+    },
+    {
+      "id": "bergen",
+      "name": "Bergen",
+      "city": "Bergen",
+      "region": "eunuts3:NO0A2",
+      "coord": [
+        60.386186,
+        5.349041
+      ]
+    },
+    {
+      "id": "trondheim",
+      "name": "Trondheim",
+      "city": "Trondheim",
+      "region": "eunuts3:NO060",
+      "coord": [
+        63.432717,
+        10.40448
+      ]
+    }
+  ]
+}

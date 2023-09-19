@@ -1,0 +1,65 @@
+{
+  "id": "technological-educational-institute-of-crete",
+  "name": "Technological Educational Institute of Crete",
+  "nameLocal": "Τεχνολογικό Εκπαιδευτικό Ίδρυμα Κρήτης",
+  "countryIsoAlpha3": "GRC",
+  "address": "Heraklion\n71004",
+  "city": "Heraklion",
+  "region": "eunuts3:EL431",
+  "coord": [
+    35.317628,
+    25.102412
+  ],
+  "founded": "1983",
+  "web": "http://www.teicrete.gr/tei/el/index.php",
+  "references": [
+    "eter:GR0035",
+    "ror:https://ror.org/04brn7x66",
+    "whed:IAU-016269"
+  ],
+  "approximatePopulation": 16939,
+  "shortName": "TEICRETE",
+  "campuses": [
+    {
+      "id": "heraklion",
+      "type": "primary",
+      "name": "Heraklion",
+      "city": "Heraklion",
+      "coord": [
+        35.317628,
+        25.102412
+      ],
+      "region": "eunuts3:EL431"
+    },
+    {
+      "id": "agios-nikolaos",
+      "name": "Agios Nikolaos",
+      "city": "Agios Nikolaos",
+      "region": "eunuts3:EL432",
+      "coord": [
+        35.317628,
+        25.102412
+      ]
+    },
+    {
+      "id": "chania",
+      "name": "Chania",
+      "city": "Chania",
+      "region": "eunuts3:EL434",
+      "coord": [
+        35.519053,
+        24.042189
+      ]
+    },
+    {
+      "id": "rethymno",
+      "name": "Rethymno",
+      "city": "Rethymno",
+      "region": "eunuts3:EL433",
+      "coord": [
+        35.364875,
+        24.501474
+      ]
+    }
+  ]
+}

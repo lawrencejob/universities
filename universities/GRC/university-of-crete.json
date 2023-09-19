@@ -1,23 +1,45 @@
 {
   "id": "university-of-crete",
   "name": "University of Crete",
-  "shortName": "UOC",
-  "web": "https://uoc.gr",
-  "founded": "1973",
-  "approximatePopulation": 13649,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    35.3073,
-    25.08261
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Πανεπιστήμιο Κρήτης",
   "countryIsoAlpha3": "GRC",
-  "nearestCity": "Rethymnon",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Rethymno\n74100",
+  "city": "Rethymno",
+  "region": "eunuts3:EL433",
+  "coord": [
+    35.354319,
+    24.450288
+  ],
+  "founded": "1973",
+  "web": "http://www.uoc.gr/",
+  "references": [
+    "eter:GR0017",
+    "ror:https://ror.org/00dr28g20",
+    "whed:IAU-013316"
+  ],
+  "approximatePopulation": 23295,
+  "shortName": "UOC (ΠΚ)",
+  "campuses": [
+    {
+      "id": "rethymno",
+      "type": "primary",
+      "name": "Rethymno",
+      "city": "Rethymno",
+      "coord": [
+        35.354319,
+        24.450288
+      ],
+      "region": "eunuts3:EL433"
+    },
+    {
+      "id": "heraklion",
+      "name": "Heraklion",
+      "city": "Heraklion",
+      "region": "eunuts3:EL431",
+      "coord": [
+        35.307315,
+        25.082653
+      ]
+    }
+  ]
 }

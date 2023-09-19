@@ -1,0 +1,21 @@
+{
+  "id": "philips-college",
+  "name": "The Philips College",
+  "nameLocal": "The Philips College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n2001",
+  "city": "Nicosia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.156406,
+    33.365489
+  ],
+  "founded": "1978",
+  "web": "http://www.philips.ac.cy",
+  "references": [
+    "eter:CY0035",
+    "ror:https://ror.org/02m5vr132"
+  ],
+  "approximatePopulation": 232,
+  "shortName": "PHIL"
+}

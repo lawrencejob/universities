@@ -1,0 +1,22 @@
+{
+  "id": "jan-matejko-academy-of-fine-arts-in-cracow",
+  "name": "Jan Matejko Academy of Fine Arts in Cracow",
+  "nameLocal": "Akademia Sztuk Pięknych im. Jana Matejki w Krakowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n31-157",
+  "city": "Kraków",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.066251,
+    19.941563
+  ],
+  "founded": "1873",
+  "web": "http://www.asp.krakow.pl/",
+  "references": [
+    "eter:PL0026",
+    "ror:https://ror.org/02s7fqp87",
+    "whed:IAU-000659"
+  ],
+  "approximatePopulation": 1030,
+  "shortName": "ASP"
+}

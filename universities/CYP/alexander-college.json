@@ -1,0 +1,45 @@
+{
+  "id": "alexander-college",
+  "name": "Alexander College",
+  "nameLocal": "Alexander College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Larnaca\n7102",
+  "city": "Larnaca",
+  "region": "eunuts3:CY000",
+  "coord": [
+    34.932487,
+    33.597768
+  ],
+  "founded": "1991",
+  "web": "http://www.alexander.ac.cy",
+  "references": [
+    "eter:CY0013",
+    "ror:https://ror.org/00amea583",
+    "whed:IAU-000824"
+  ],
+  "approximatePopulation": 562,
+  "shortName": "ALEX C.",
+  "campuses": [
+    {
+      "id": "larnaca",
+      "type": "primary",
+      "name": "Larnaca",
+      "city": "Larnaca",
+      "coord": [
+        34.932487,
+        33.597768
+      ],
+      "region": "eunuts3:CY000"
+    },
+    {
+      "id": "paphos",
+      "name": "Paphos",
+      "city": "Paphos",
+      "region": "eunuts3:CY000",
+      "coord": [
+        34.787066,
+        32.441251
+      ]
+    }
+  ]
+}

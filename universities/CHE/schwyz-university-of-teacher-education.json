@@ -1,0 +1,21 @@
+{
+  "id": "schwyz-university-of-teacher-education",
+  "name": "Schwyz University of Teacher Education",
+  "nameLocal": "Pädagogische Hochschule Schwyz",
+  "countryIsoAlpha3": "CHE",
+  "address": "Goldau\n6410",
+  "city": "Goldau",
+  "region": "eunuts3:CH063",
+  "coord": [
+    47.045054,
+    8.553235
+  ],
+  "founded": "2012",
+  "web": "http://www.phsz.ch/",
+  "references": [
+    "eter:CH0037",
+    "ror:https://ror.org/00rqdn375"
+  ],
+  "approximatePopulation": 395,
+  "shortName": "PH SZ"
+}

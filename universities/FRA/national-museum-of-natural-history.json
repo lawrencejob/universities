@@ -1,0 +1,135 @@
+{
+  "id": "national-museum-of-natural-history",
+  "name": "National museum of natural history",
+  "nameLocal": "Muséum national d'histoire naturelle",
+  "countryIsoAlpha3": "FRA",
+  "address": "Paris\n75005",
+  "city": "Paris",
+  "region": "eunuts3:FR101",
+  "coord": [
+    48.844344,
+    2.356206
+  ],
+  "founded": "1793",
+  "web": "https://www.mnhn.fr/en",
+  "references": [
+    "eter:FR0200",
+    "ror:https://ror.org/03wkt5x30",
+    "whed:IAU-026893"
+  ],
+  "approximatePopulation": 271,
+  "shortName": "MNHN",
+  "campuses": [
+    {
+      "id": "paris",
+      "type": "primary",
+      "name": "Paris",
+      "city": "Paris",
+      "coord": [
+        48.844344,
+        2.356206
+      ],
+      "region": "eunuts3:FR101"
+    },
+    {
+      "id": "biarritz",
+      "name": "Biarritz",
+      "city": "Biarritz",
+      "region": "eunuts3:FRI15",
+      "coord": [
+        43.4837254674,
+        -1.5669171066
+      ]
+    },
+    {
+      "id": "cayenne",
+      "name": "Cayenne",
+      "city": "Cayenne",
+      "region": "eunuts3:FRY30",
+      "coord": [
+        4.93800231963,
+        -52.2988702138
+      ]
+    },
+    {
+      "id": "concarneau",
+      "name": "Concarneau",
+      "city": "Concarneau",
+      "region": "eunuts3:FRH02",
+      "coord": [
+        47.8689216513,
+        -3.91631428777
+      ]
+    },
+    {
+      "id": "dinard",
+      "name": "Dinard",
+      "city": "Dinard",
+      "region": "eunuts3:FRH03",
+      "coord": [
+        48.6349424431,
+        -2.07694480787
+      ]
+    },
+    {
+      "id": "les-eyzies-de-tayac-sireuil",
+      "name": "Les Eyzies-de-Tayac-Sireuil",
+      "city": "Les Eyzies-de-Tayac-Sireuil",
+      "region": "eunuts3:FRI11",
+      "coord": [
+        44.9368594389,
+        1.0127715461
+      ]
+    },
+    {
+      "id": "menton",
+      "name": "Menton",
+      "city": "Menton",
+      "region": "eunuts3:FRL03",
+      "coord": [
+        43.7833616576,
+        7.51182665776
+      ]
+    },
+    {
+      "id": "par-bouko",
+      "name": "Par Bouko",
+      "city": "Par Bouko",
+      "region": "eunuts3:a",
+      "coord": [
+        3.8319,
+        17.8459
+      ]
+    },
+    {
+      "id": "samoens",
+      "name": "Samoëns",
+      "city": "Samoëns",
+      "region": "eunuts3:FRK28",
+      "coord": [
+        46.0838824317,
+        6.72554095251
+      ]
+    },
+    {
+      "id": "serignan-du-comtat",
+      "name": "Sérignan-du-Comtat",
+      "city": "Sérignan-du-Comtat",
+      "region": "eunuts3:FRL06",
+      "coord": [
+        44.1884046193,
+        4.84074700692
+      ]
+    },
+    {
+      "id": "tautavel",
+      "name": "Tautavel",
+      "city": "Tautavel",
+      "region": "eunuts3:FRJ15",
+      "coord": [
+        42.8151218001,
+        2.7502456209
+      ]
+    }
+  ]
+}

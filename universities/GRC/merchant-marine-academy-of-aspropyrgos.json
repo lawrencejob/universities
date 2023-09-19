@@ -1,0 +1,21 @@
+{
+  "id": "merchant-marine-academy-of-aspropyrgos",
+  "name": "Merchant Marine Academy of Aspropyrgos",
+  "nameLocal": "Ακαδημίες Εμπορικού Ναυτικού Ασπροπύργου",
+  "countryIsoAlpha3": "GRC",
+  "address": "Aspropyrgos\n19300",
+  "city": "Aspropyrgos",
+  "region": "eunuts3:EL306",
+  "coord": [
+    38.038728,
+    23.586927
+  ],
+  "founded": "1998",
+  "web": "http://www.aen.edu.gr/ link unreachable on 06.06.2018",
+  "references": [
+    "eter:GR0041",
+    "ror:https://ror.org/04cdzwd37"
+  ],
+  "approximatePopulation": 1402,
+  "shortName": "AEN ASPROPYRGOS"
+}

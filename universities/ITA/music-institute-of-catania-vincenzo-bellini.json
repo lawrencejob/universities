@@ -1,0 +1,20 @@
+{
+  "id": "music-institute-of-catania-vincenzo-bellini",
+  "name": "Music Institute of CATANIA \"Vincenzo Bellini\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di CATANIA \"Vincenzo Bellini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Catania\n95124",
+  "city": "Catania",
+  "region": "eunuts3:ITG17",
+  "coord": [
+    37.520346,
+    15.082238
+  ],
+  "founded": "1996",
+  "web": "http://www.istitutobellini.it/",
+  "references": [
+    "eter:IT0202",
+    "ror:https://ror.org/0522bga53"
+  ],
+  "approximatePopulation": 549
+}

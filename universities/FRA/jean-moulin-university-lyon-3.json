@@ -1,0 +1,45 @@
+{
+  "id": "jean-moulin-university-lyon-3",
+  "name": "Jean Moulin University Lyon 3",
+  "nameLocal": "Université Jean Moulin - Lyon 3",
+  "countryIsoAlpha3": "FRA",
+  "address": "Lyon\n69239",
+  "city": "Lyon",
+  "region": "eunuts3:FRK26",
+  "coord": [
+    45.7518568143,
+    4.83740345143
+  ],
+  "founded": "1974",
+  "web": "http://www.univ-lyon3.fr/",
+  "references": [
+    "eter:FR0161",
+    "ror:https://ror.org/05b5c0584",
+    "whed:IAU-019743",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 23433,
+  "campuses": [
+    {
+      "id": "lyon",
+      "type": "primary",
+      "name": "Lyon",
+      "city": "Lyon",
+      "coord": [
+        45.7518568143,
+        4.83740345143
+      ],
+      "region": "eunuts3:FRK26"
+    },
+    {
+      "id": "bourg-en-bresse",
+      "name": "Bourg-en-Bresse",
+      "city": "Bourg-en-Bresse",
+      "region": "eunuts3:FRK21",
+      "coord": [
+        46.2047921511,
+        5.22227566008
+      ]
+    }
+  ]
+}

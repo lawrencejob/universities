@@ -1,0 +1,21 @@
+{
+  "id": "ehfsad",
+  "name": "Evangelische Hochschule für Soziale Arbeit, Dresden (FH)",
+  "nameLocal": "Evangelische Hochschule für Soziale Arbeit, Dresden (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Dresden\n01307",
+  "city": "Dresden",
+  "region": "eunuts3:DED21",
+  "coord": [
+    51.051993,
+    13.760164
+  ],
+  "founded": "1991",
+  "web": "http://www.ehs-dresden.de",
+  "references": [
+    "eter:DE0356",
+    "ror:https://ror.org/04wb1en98",
+    "whed:IAU-004889"
+  ],
+  "approximatePopulation": 853
+}

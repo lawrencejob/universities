@@ -1,0 +1,23 @@
+{
+  "id": "tampere-university",
+  "name": "Tampere University",
+  "nameLocal": "Tampereen yliopisto",
+  "countryIsoAlpha3": "FIN",
+  "address": "Tampere\n33100",
+  "city": "Tampere",
+  "region": "eunuts3:FI197",
+  "coord": [
+    61.494167,
+    23.778056
+  ],
+  "founded": "2019",
+  "web": "https://www.tuni.fi/en/",
+  "references": [
+    "eter:FI0067",
+    "ror:https://ror.org/033003e23",
+    "whed:IAU-016139",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 18349,
+  "shortName": "TAU"
+}

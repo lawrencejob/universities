@@ -1,0 +1,22 @@
+{
+  "id": "hku-university-of-the-arts-utrecht",
+  "name": "HKU University of the Arts Utrecht",
+  "nameLocal": "Hogeschool voor de Kunsten Utrecht",
+  "countryIsoAlpha3": "NLD",
+  "address": "Utrecht\n3511 RV",
+  "city": "Utrecht",
+  "region": "eunuts3:NL310",
+  "coord": [
+    52.095753,
+    5.111539
+  ],
+  "founded": "1987",
+  "web": "http://www.hku.nl",
+  "references": [
+    "eter:NL0050",
+    "ror:https://ror.org/018bzp792",
+    "whed:IAU-007485"
+  ],
+  "approximatePopulation": 4242,
+  "shortName": "HKU"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "athlone-institute-of-technology",
+  "name": "Athlone Institute of Technology",
+  "nameLocal": "Athlone Institute of Technology",
+  "countryIsoAlpha3": "IRL",
+  "address": "Athlone\nN37 HD68",
+  "city": "Athlone",
+  "region": "eunuts3:IE063",
+  "coord": [
+    53.418939,
+    -7.905093
+  ],
+  "founded": "1970",
+  "web": "http://www.ait.ie",
+  "references": [
+    "eter:IE0008",
+    "ror:https://ror.org/02dyxwz31",
+    "whed:IAU-007854",
+    "eualliance:INT6040"
+  ],
+  "approximatePopulation": 4470,
+  "shortName": "AIT"
+}

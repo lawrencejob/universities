@@ -1,0 +1,44 @@
+{
+  "id": "ipabo-university-of-professional-teacher-education",
+  "name": "IPABO University of Professional Teacher Education",
+  "nameLocal": "Hogeschool IPABO",
+  "countryIsoAlpha3": "NLD",
+  "address": "Amsterdam\n1061 AD",
+  "city": "Amsterdam",
+  "region": "eunuts3:NL329",
+  "coord": [
+    52.367488,
+    4.836886
+  ],
+  "founded": "1986",
+  "web": "https://www.ipabo.nl",
+  "references": [
+    "eter:NL0042",
+    "whed:IAU-007477"
+  ],
+  "approximatePopulation": 1222,
+  "shortName": "iPABO",
+  "campuses": [
+    {
+      "id": "amsterdam",
+      "type": "primary",
+      "name": "Amsterdam",
+      "city": "Amsterdam",
+      "coord": [
+        52.367488,
+        4.836886
+      ],
+      "region": "eunuts3:NL329"
+    },
+    {
+      "id": "alkmaar",
+      "name": "Alkmaar",
+      "city": "Alkmaar",
+      "region": "eunuts3:NL328",
+      "coord": [
+        52.634728,
+        4.722079
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "hochschule-fuer-den-oeffentlichen-dienst-in-bayern",
+  "name": "Hochschule für den öffentlichen Dienst in Bayern",
+  "nameLocal": "Hochschule für den öffentlichen Dienst in Bayern",
+  "countryIsoAlpha3": "DEU",
+  "address": "Fürstenfeldbruck\n82211",
+  "city": "Fürstenfeldbruck",
+  "region": "eunuts3:DE21C",
+  "coord": [
+    48.17127,
+    11.251419
+  ],
+  "founded": "1974",
+  "web": "https://www.fhvr.bayern.de/",
+  "references": [
+    "eter:DE0382",
+    "ror:https://ror.org/01v7j8968"
+  ],
+  "approximatePopulation": 5601,
+  "campuses": [
+    {
+      "id": "fuerstenfeldbruck",
+      "type": "primary",
+      "name": "Fürstenfeldbruck",
+      "city": "Fürstenfeldbruck",
+      "coord": [
+        48.17127,
+        11.251419
+      ],
+      "region": "eunuts3:DE21C"
+    },
+    {
+      "id": "munich",
+      "name": "Munich",
+      "city": "Munich",
+      "region": "eunuts3:DE212",
+      "coord": [
+        48.142436,
+        11.588668
+      ]
+    },
+    {
+      "id": "hof",
+      "name": "Hof",
+      "city": "Hof",
+      "region": "eunuts3:DE244",
+      "coord": [
+        50.324717,
+        11.936955
+      ]
+    },
+    {
+      "id": "starnberg",
+      "name": "Starnberg",
+      "city": "Starnberg",
+      "region": "eunuts3:DE21L",
+      "coord": [
+        48.010582,
+        11.344469
+      ]
+    }
+  ]
+}

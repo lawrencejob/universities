@@ -1,0 +1,55 @@
+{
+  "id": "mediadesign-university-of-applied-sciences",
+  "name": "Mediadesign University of Applied Sciences",
+  "nameLocal": "Mediadesign Hochschule Berlin (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10587",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.518069,
+    13.325045
+  ],
+  "founded": "2004",
+  "web": "http://www.mediadesign.de",
+  "references": [
+    "eter:DE0257",
+    "ror:https://ror.org/03aky0p13",
+    "whed:IAU-011509"
+  ],
+  "approximatePopulation": 808,
+  "shortName": "MD.H",
+  "campuses": [
+    {
+      "id": "berlin",
+      "type": "primary",
+      "name": "Berlin",
+      "city": "Berlin",
+      "coord": [
+        52.518069,
+        13.325045
+      ],
+      "region": "eunuts3:DE300"
+    },
+    {
+      "id": "duesseldorf",
+      "name": "Düsseldorf",
+      "city": "Düsseldorf",
+      "region": "eunuts3:DEA11",
+      "coord": [
+        51.217231,
+        6.80401
+      ]
+    },
+    {
+      "id": "munich",
+      "name": "Munich",
+      "city": "Munich",
+      "region": "eunuts3:DE212",
+      "coord": [
+        48.116537,
+        11.603636
+      ]
+    }
+  ]
+}

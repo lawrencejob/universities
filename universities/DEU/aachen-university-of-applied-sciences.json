@@ -1,0 +1,45 @@
+{
+  "id": "aachen-university-of-applied-sciences",
+  "name": "Aachen University of Applied Sciences",
+  "nameLocal": "Fachhochschule Aachen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Aachen\n52066",
+  "city": "Aachen",
+  "region": "eunuts3:DEA2D",
+  "coord": [
+    50.75486,
+    6.096808
+  ],
+  "founded": "1971",
+  "web": "http://www.fh-aachen.de",
+  "references": [
+    "eter:DE0308",
+    "ror:https://ror.org/04tqgg260",
+    "whed:IAU-004922"
+  ],
+  "approximatePopulation": 14955,
+  "shortName": "FH Aachen",
+  "campuses": [
+    {
+      "id": "aachen",
+      "type": "primary",
+      "name": "Aachen",
+      "city": "Aachen",
+      "coord": [
+        50.75486,
+        6.096808
+      ],
+      "region": "eunuts3:DEA2D"
+    },
+    {
+      "id": "juelich",
+      "name": "Jülich",
+      "city": "Jülich",
+      "region": "eunuts3:DEA26",
+      "coord": [
+        50.93682,
+        6.375142
+      ]
+    }
+  ]
+}

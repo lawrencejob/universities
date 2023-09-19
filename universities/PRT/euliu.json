@@ -1,0 +1,21 @@
+{
+  "id": "euliu",
+  "name": "European University - Laureate International Universities",
+  "nameLocal": "Universidade Europeia",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1500-210",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7600166666667,
+    -9.1937583333333
+  ],
+  "founded": "1962",
+  "web": "https://www.europeia.pt",
+  "references": [
+    "eter:PT0063",
+    "ror:https://ror.org/04bcdt432",
+    "whed:IAU-009009"
+  ],
+  "approximatePopulation": 3753
+}

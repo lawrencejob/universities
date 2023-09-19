@@ -1,0 +1,21 @@
+{
+  "id": "university-of-defence-belgrade",
+  "name": "University of Defence Belgrade",
+  "nameLocal": "Универзитета одбране у Београду",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11050",
+  "city": "Belgrade",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.776064,
+    20.468289
+  ],
+  "founded": "2010",
+  "web": "http://www.uo.mod.gov.rs/en/#.XEh-yVVKiUk",
+  "references": [
+    "eter:RS0043",
+    "ror:https://ror.org/04mmq3h75",
+    "whed:IAU-004835"
+  ],
+  "approximatePopulation": 867
+}

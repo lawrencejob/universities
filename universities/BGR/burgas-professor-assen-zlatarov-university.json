@@ -1,0 +1,21 @@
+{
+  "id": "burgas-professor-assen-zlatarov-university",
+  "name": "Burgas Professor Assen Zlatarov University",
+  "nameLocal": "Университет “Проф. д-р Асен Златаров”",
+  "countryIsoAlpha3": "BGR",
+  "address": "Burgas\n8010",
+  "city": "Burgas",
+  "region": "eunuts3:BG341",
+  "coord": [
+    42.526552,
+    27.449715
+  ],
+  "founded": "1963",
+  "web": "http://www.btu.bg/index.php/en/",
+  "references": [
+    "eter:BG0004",
+    "ror:https://ror.org/020ak9w19",
+    "whed:IAU-019871"
+  ],
+  "approximatePopulation": 4161
+}

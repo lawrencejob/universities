@@ -1,0 +1,20 @@
+{
+  "id": "uoapssa",
+  "name": "University of Applied Police Sciences Saxony-Anhalt",
+  "nameLocal": "Fachhochschule Polizei Sachsen-Anhalt, Aschersleben",
+  "countryIsoAlpha3": "DEU",
+  "address": "Aschersleben\n06449",
+  "city": "Aschersleben",
+  "region": "eunuts3:DEE0C",
+  "coord": [
+    51.7554,
+    11.493953
+  ],
+  "founded": "1997",
+  "web": "http://www.polizei.sachsen-anhalt.de",
+  "references": [
+    "eter:DE0407",
+    "ror:https://ror.org/04mvanw22"
+  ],
+  "approximatePopulation": 764
+}

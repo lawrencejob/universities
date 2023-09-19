@@ -1,23 +1,23 @@
 {
   "id": "ludwig-maximilian-university-of-munich",
   "name": "Ludwig Maximilian University of Munich",
-  "shortName": "LMU",
-  "web": "https://en.uni-muenchen.de",
-  "founded": "1472",
-  "approximatePopulation": 34252,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    48.15065,
-    11.58014
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Ludwig-Maximilians-Universität München",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Munich",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Munich\n80539",
+  "city": "Munich",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.150952,
+    11.579841
+  ],
+  "founded": "1472",
+  "web": "http://www.uni-muenchen.de/index.html",
+  "references": [
+    "eter:DE0021",
+    "ror:https://ror.org/05591te55",
+    "whed:IAU-011066",
+    "eualliance:INT6010"
+  ],
+  "approximatePopulation": 47951,
+  "shortName": "LMU"
 }

@@ -1,0 +1,22 @@
+{
+  "id": "istanbul-bilgi-university",
+  "name": "İstanbul Bilgi University",
+  "nameLocal": "İstanbul Bilgi Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34387",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.072894,
+    28.991525
+  ],
+  "founded": "1996",
+  "web": "https://www.bilgi.edu.tr/en/",
+  "references": [
+    "eter:TR0129",
+    "ror:https://ror.org/04pm4x478",
+    "whed:IAU-009653"
+  ],
+  "approximatePopulation": 21699,
+  "shortName": "BilgiU"
+}

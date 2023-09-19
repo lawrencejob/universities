@@ -1,0 +1,22 @@
+{
+  "id": "iba-international-business-academy",
+  "name": "IBA International Business Academy",
+  "nameLocal": "IBA Erhvervsakademi Kolding",
+  "countryIsoAlpha3": "DNK",
+  "address": "Kolding\n6000",
+  "city": "Kolding",
+  "region": "eunuts3:DK032",
+  "coord": [
+    55.495973,
+    9.473052
+  ],
+  "founded": "1992",
+  "web": "http://www.iba.dk/international",
+  "references": [
+    "eter:DK0026",
+    "ror:https://ror.org/04gd58c86",
+    "whed:IAU-027225"
+  ],
+  "approximatePopulation": 1321,
+  "shortName": "IBA"
+}

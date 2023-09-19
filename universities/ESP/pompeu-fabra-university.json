@@ -1,23 +1,23 @@
 {
   "id": "pompeu-fabra-university",
   "name": "Pompeu Fabra University",
-  "shortName": "UPF",
-  "web": "https://upf.edu",
-  "founded": "1990",
-  "approximatePopulation": 11914,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.37887,
-    2.17995
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universitat Pompeu Fabra",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Barcelona, Catalonia",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Barcelona\n08002",
+  "city": "Barcelona",
+  "region": "eunuts3:ES511",
+  "coord": [
+    41.378973,
+    2.179794
+  ],
+  "founded": "1990",
+  "web": "http://www.upf.edu",
+  "references": [
+    "eter:ES0021",
+    "ror:https://ror.org/04n0g0b29",
+    "whed:IAU-019360",
+    "eualliance:INT6011"
+  ],
+  "approximatePopulation": 19552,
+  "shortName": "UPF"
 }

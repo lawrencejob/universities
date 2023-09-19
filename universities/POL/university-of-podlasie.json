@@ -1,0 +1,21 @@
+{
+  "id": "university-of-podlasie",
+  "name": "University of Podlasie",
+  "nameLocal": "Uniwersytet Przyrodniczo-Humanistyczny w Siedlcach",
+  "countryIsoAlpha3": "POL",
+  "address": "Siedlce\n08-110",
+  "city": "Siedlce",
+  "region": "eunuts3:PL925",
+  "coord": [
+    52.169621,
+    22.284276
+  ],
+  "founded": "1969",
+  "web": "http://www.uph.edu.pl/",
+  "references": [
+    "eter:PL0022",
+    "whed:IAU-020731"
+  ],
+  "approximatePopulation": 4939,
+  "shortName": "UPH"
+}

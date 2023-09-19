@@ -1,0 +1,20 @@
+{
+  "id": "ucfaaep",
+  "name": "University College for Agrarian and Environmental Pedagogy",
+  "nameLocal": "Hochschule für Agrar- und Umweltpädagogik Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1130",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.184207,
+    16.266374
+  ],
+  "founded": "2007",
+  "web": "http://www.agrarumweltpaedagogik.ac.at/",
+  "references": [
+    "eter:AT0048",
+    "ror:https://ror.org/01eajxh73"
+  ],
+  "approximatePopulation": 748
+}

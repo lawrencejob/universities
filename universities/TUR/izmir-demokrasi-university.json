@@ -1,0 +1,20 @@
+{
+  "id": "izmir-demokrasi-university",
+  "name": "İzmir Demokrasi University",
+  "nameLocal": "İzmir Demokrasi Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İzmir\n35140",
+  "city": "İzmir",
+  "region": "eunuts3:TR310",
+  "coord": [
+    38.39357,
+    27.073676
+  ],
+  "founded": "2016",
+  "web": "http://www.idu.edu.tr/",
+  "references": [
+    "eter:TR0200"
+  ],
+  "approximatePopulation": 7197,
+  "shortName": "IDU"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "hochschule-geisenheim-university-fh",
+  "name": "Hochschule Geisenheim University (FH)",
+  "nameLocal": "Hochschule Geisenheim University (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Geisenheim\n65366",
+  "city": "Geisenheim",
+  "region": "eunuts3:DE71D",
+  "coord": [
+    49.984385,
+    7.961379
+  ],
+  "founded": "2013",
+  "web": "https://www.hs-geisenheim.de/en/",
+  "references": [
+    "eter:DE0458",
+    "ror:https://ror.org/05myv7q56",
+    "whed:IAU-023121"
+  ],
+  "approximatePopulation": 1826,
+  "shortName": "HGU"
+}

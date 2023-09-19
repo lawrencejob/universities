@@ -1,0 +1,20 @@
+{
+  "id": "pttamaoask",
+  "name": "Preschool Teacher Training and Medical Academy of Applied Studies - Kruševac",
+  "nameLocal": "Академија васпитачко-медицинских струковних студија - Крушевац",
+  "countryIsoAlpha3": "SRB",
+  "address": "Kruševac\n37000",
+  "city": "Kruševac",
+  "region": "eunuts3:RS216",
+  "coord": [
+    43.580889,
+    21.328101
+  ],
+  "founded": "2020",
+  "web": "http://www.vaspks.edu.rs/",
+  "references": [
+    "eter:RS0054"
+  ],
+  "approximatePopulation": 1633,
+  "shortName": "AVMSS"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "norwegian-academy-of-music",
+  "name": "Norwegian Academy of Music",
+  "nameLocal": "Norges musikkhøgskole",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n363",
+  "city": "Oslo",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.932369,
+    10.714164
+  ],
+  "founded": "1973",
+  "web": "http://nmh.no/en/",
+  "references": [
+    "eter:NO0014",
+    "ror:https://ror.org/052dy9793",
+    "whed:IAU-012762"
+  ],
+  "approximatePopulation": 772,
+  "shortName": "NMH"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "muenster-university-of-applied-sciences",
+  "name": "Münster University of Applied Sciences",
+  "nameLocal": "Fachhochschule Münster",
+  "countryIsoAlpha3": "DEU",
+  "address": "Münster\n48149",
+  "city": "Münster",
+  "region": "eunuts3:DEA33",
+  "coord": [
+    51.960242,
+    7.608045
+  ],
+  "founded": "1971",
+  "web": "http://www.fh-muenster.de",
+  "references": [
+    "eter:DE0317",
+    "ror:https://ror.org/00pv45a02",
+    "whed:IAU-004957"
+  ],
+  "approximatePopulation": 15129,
+  "shortName": "FH Münster",
+  "campuses": [
+    {
+      "id": "muenster",
+      "type": "primary",
+      "name": "Münster",
+      "city": "Münster",
+      "coord": [
+        51.960242,
+        7.608045
+      ],
+      "region": "eunuts3:DEA33"
+    },
+    {
+      "id": "steinfurt",
+      "name": "Steinfurt",
+      "city": "Steinfurt",
+      "region": "eunuts3:DEA37",
+      "coord": [
+        52.143237,
+        7.323194
+      ]
+    }
+  ]
+}

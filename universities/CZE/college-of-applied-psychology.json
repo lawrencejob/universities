@@ -1,0 +1,21 @@
+{
+  "id": "college-of-applied-psychology",
+  "name": "College of Applied Psychology",
+  "nameLocal": "Vysoká škola aplikované psychologie, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Terezin\n411 55",
+  "city": "Terezin",
+  "region": "eunuts3:CZ042",
+  "coord": [
+    50.513536,
+    14.148294
+  ],
+  "founded": "2007",
+  "web": "http://www.vsaps.cz/",
+  "references": [
+    "eter:CZ0075",
+    "ror:https://ror.org/00382bg18"
+  ],
+  "approximatePopulation": 120,
+  "shortName": "VSAPS"
+}

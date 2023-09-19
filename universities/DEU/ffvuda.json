@@ -1,0 +1,44 @@
+{
+  "id": "ffvuda",
+  "name": "Fachhochschule für Verwaltung und Dienstleistung Altenholz",
+  "nameLocal": "Fachhochschule für Verwaltung und Dienstleistung Altenholz",
+  "countryIsoAlpha3": "DEU",
+  "address": "Altenholz\n24161",
+  "city": "Altenholz",
+  "region": "eunuts3:DEF0B",
+  "coord": [
+    54.402051,
+    10.132964
+  ],
+  "founded": "1975",
+  "web": "http://fhvd-sh.de/",
+  "references": [
+    "eter:DE0408",
+    "ror:https://ror.org/003xt6d81"
+  ],
+  "approximatePopulation": 1667,
+  "shortName": "AZV",
+  "campuses": [
+    {
+      "id": "altenholz",
+      "type": "primary",
+      "name": "Altenholz",
+      "city": "Altenholz",
+      "coord": [
+        54.402051,
+        10.132964
+      ],
+      "region": "eunuts3:DEF0B"
+    },
+    {
+      "id": "rheinfeld",
+      "name": "Rheinfeld",
+      "city": "Rheinfeld",
+      "region": "eunuts3:DEF0F",
+      "coord": [
+        53.834796,
+        10.488508
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "hhsobaf",
+  "name": "HSBA Hamburg School of Business Administration (Priv. FH)",
+  "nameLocal": "HSBA Hamburg School of Business Administration (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n20457",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.549487,
+    9.991508
+  ],
+  "founded": "2004",
+  "web": "http://www.hsba.de",
+  "references": [
+    "eter:DE0278",
+    "ror:https://ror.org/0560e8961",
+    "whed:IAU-006956"
+  ],
+  "approximatePopulation": 1061,
+  "shortName": "HSBA"
+}

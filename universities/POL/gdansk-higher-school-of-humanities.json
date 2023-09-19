@@ -1,0 +1,45 @@
+{
+  "id": "gdansk-higher-school-of-humanities",
+  "name": "Gdańsk Higher School of Humanities",
+  "nameLocal": "Gdańska Wyższa Szkoła Humanistyczna",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdańsk\n80-208",
+  "city": "Gdańsk",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.362638,
+    18.635129
+  ],
+  "founded": "1999",
+  "web": "http://www.gwsh.gda.pl",
+  "references": [
+    "eter:PL0059",
+    "ror:https://ror.org/01zmze177",
+    "whed:IAU-006598"
+  ],
+  "approximatePopulation": 1125,
+  "shortName": "GWSH",
+  "campuses": [
+    {
+      "id": "gdansk",
+      "type": "primary",
+      "name": "Gdańsk",
+      "city": "Gdańsk",
+      "coord": [
+        54.362638,
+        18.635129
+      ],
+      "region": "eunuts3:PL633"
+    },
+    {
+      "id": "koszalin",
+      "name": "Koszalin",
+      "city": "Koszalin",
+      "region": "eunuts3:PL426",
+      "coord": [
+        54.190359,
+        16.191065
+      ]
+    }
+  ]
+}

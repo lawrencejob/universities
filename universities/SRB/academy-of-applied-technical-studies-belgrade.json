@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-applied-technical-studies-belgrade",
+  "name": "Academy of Applied Technical Studies Belgrade",
+  "nameLocal": "Академија техничких струковних студија Београд",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "Belgrade",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.799258,
+    20.463665
+  ],
+  "founded": "2020",
+  "web": "https://atssb.edu.rs/",
+  "references": [
+    "eter:RS0052"
+  ],
+  "approximatePopulation": 3035,
+  "shortName": "ATSSB"
+}

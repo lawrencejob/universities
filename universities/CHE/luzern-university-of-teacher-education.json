@@ -1,0 +1,21 @@
+{
+  "id": "luzern-university-of-teacher-education",
+  "name": "Luzern University of Teacher Education",
+  "nameLocal": "Pädagogische Hochschule Luzern",
+  "countryIsoAlpha3": "CHE",
+  "address": "Luzern\n6004",
+  "city": "Luzern",
+  "region": "eunuts3:CH061",
+  "coord": [
+    47.051045,
+    8.302332
+  ],
+  "founded": "2012",
+  "web": "https://www.phlu.ch/",
+  "references": [
+    "eter:CH0036",
+    "ror:https://ror.org/0235ynq74"
+  ],
+  "approximatePopulation": 2480,
+  "shortName": "PH Luzern"
+}

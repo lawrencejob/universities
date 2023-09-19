@@ -1,0 +1,53 @@
+{
+  "id": "abb-college",
+  "name": "ABB College",
+  "nameLocal": "Kolegji AAB",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "Prishtina",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.639812,
+    21.112032
+  ],
+  "founded": "2002",
+  "web": "https://aab-edu.net/en/",
+  "references": [
+    "eter:XK0011",
+    "ror:https://ror.org/0395pak08"
+  ],
+  "approximatePopulation": 5615,
+  "campuses": [
+    {
+      "id": "prishtina",
+      "type": "primary",
+      "name": "Prishtina",
+      "city": "Prishtina",
+      "coord": [
+        42.639812,
+        21.112032
+      ],
+      "region": "eunuts3:XK000"
+    },
+    {
+      "id": "ferizaj",
+      "name": "Ferizaj",
+      "city": "Ferizaj",
+      "region": "eunuts3:XK000",
+      "coord": [
+        42.362397,
+        21.156965
+      ]
+    },
+    {
+      "id": "gjakova",
+      "name": "Gjakova",
+      "city": "Gjakova",
+      "region": "eunuts3:XK000",
+      "coord": [
+        42.385132,
+        20.436271
+      ]
+    }
+  ]
+}

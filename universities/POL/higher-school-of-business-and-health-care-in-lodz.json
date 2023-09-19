@@ -1,0 +1,21 @@
+{
+  "id": "higher-school-of-business-and-health-care-in-lodz",
+  "name": "Higher School of Business and Health Care in Łódź",
+  "nameLocal": "Wyższa Szkoła Biznesu i Nauk o Zdrowiu w Łodzi",
+  "countryIsoAlpha3": "POL",
+  "address": "Łódź\n90-361",
+  "city": "Łódź",
+  "region": "eunuts3:PL711",
+  "coord": [
+    51.746385,
+    19.461632
+  ],
+  "founded": "2007",
+  "web": "http://www.medyk.edu.pl",
+  "references": [
+    "eter:PL0257",
+    "ror:https://ror.org/01yms7j39",
+    "whed:IAU-021393"
+  ],
+  "approximatePopulation": 1397
+}

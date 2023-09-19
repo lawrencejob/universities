@@ -1,0 +1,54 @@
+{
+  "id": "university-of-perpignan",
+  "name": "University of Perpignan",
+  "nameLocal": "Université de Perpignan - Via Domitia",
+  "countryIsoAlpha3": "FRA",
+  "address": "Perpignan\n66860",
+  "city": "Perpignan",
+  "region": "eunuts3:FRJ15",
+  "coord": [
+    42.6845512961,
+    2.89904952649
+  ],
+  "founded": "1979",
+  "web": "http://www.univ-perp.fr/",
+  "references": [
+    "eter:FR0144",
+    "ror:https://ror.org/03am2jy38",
+    "whed:IAU-019637"
+  ],
+  "approximatePopulation": 7977,
+  "campuses": [
+    {
+      "id": "perpignan",
+      "type": "primary",
+      "name": "Perpignan",
+      "city": "Perpignan",
+      "coord": [
+        42.6845512961,
+        2.89904952649
+      ],
+      "region": "eunuts3:FRJ15"
+    },
+    {
+      "id": "mende",
+      "name": "Mende",
+      "city": "Mende",
+      "region": "eunuts3:FRJ14",
+      "coord": [
+        44.518046,
+        3.493718
+      ]
+    },
+    {
+      "id": "narbonne",
+      "name": "Narbonne",
+      "city": "Narbonne",
+      "region": "eunuts3:FRJ11",
+      "coord": [
+        43.183718,
+        3.022604
+      ]
+    }
+  ]
+}

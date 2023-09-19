@@ -1,0 +1,45 @@
+{
+  "id": "university-of-west-bohemia-in-pilsen",
+  "name": "University of West Bohemia in Pilsen",
+  "nameLocal": "Západočeská univerzita v Plzni",
+  "countryIsoAlpha3": "CZE",
+  "address": "Plzeň\n301 00",
+  "city": "Plzeň",
+  "region": "eunuts3:CZ032",
+  "coord": [
+    49.723687,
+    13.351566
+  ],
+  "founded": "1991",
+  "web": "http://www.zcu.cz/",
+  "references": [
+    "eter:CZ0026",
+    "ror:https://ror.org/040t43x18",
+    "whed:IAU-021804"
+  ],
+  "approximatePopulation": 10384,
+  "shortName": "ZCU",
+  "campuses": [
+    {
+      "id": "plzen",
+      "type": "primary",
+      "name": "Plzeň",
+      "city": "Plzeň",
+      "coord": [
+        49.723687,
+        13.351566
+      ],
+      "region": "eunuts3:CZ032"
+    },
+    {
+      "id": "cheb",
+      "name": "Cheb",
+      "city": "Cheb",
+      "region": "eunuts3:CZ041",
+      "coord": [
+        50.076242,
+        12.364039
+      ]
+    }
+  ]
+}

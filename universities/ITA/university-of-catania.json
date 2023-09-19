@@ -1,0 +1,46 @@
+{
+  "id": "university-of-catania",
+  "name": "University of Catania",
+  "nameLocal": "Università degli Studi di CATANIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Catania\n95131",
+  "city": "Catania",
+  "region": "eunuts3:ITG17",
+  "coord": [
+    37.503567,
+    15.086498
+  ],
+  "founded": "1434",
+  "web": "http://www.unict.it",
+  "references": [
+    "eter:IT0019",
+    "ror:https://ror.org/03a64bh57",
+    "whed:IAU-018774",
+    "eualliance:INT6032"
+  ],
+  "approximatePopulation": 39895,
+  "shortName": "UNICT",
+  "campuses": [
+    {
+      "id": "catania",
+      "type": "primary",
+      "name": "Catania",
+      "city": "Catania",
+      "coord": [
+        37.503567,
+        15.086498
+      ],
+      "region": "eunuts3:ITG17"
+    },
+    {
+      "id": "siracusa",
+      "name": "Siracusa",
+      "city": "Siracusa",
+      "region": "eunuts3:ITG19",
+      "coord": [
+        37.055318,
+        15.294921
+      ]
+    }
+  ]
+}

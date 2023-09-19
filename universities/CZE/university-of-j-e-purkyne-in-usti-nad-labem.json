@@ -1,0 +1,22 @@
+{
+  "id": "university-of-j-e-purkyne-in-usti-nad-labem",
+  "name": "University of J. E. Purkyně in Ústí nad Labem",
+  "nameLocal": "Univerzita J. E. Purkyně v Ústí nad Labem",
+  "countryIsoAlpha3": "CZE",
+  "address": "Ústí nad Labem\n400 01",
+  "city": "Ústí nad Labem",
+  "region": "eunuts3:CZ042",
+  "coord": [
+    50.665497,
+    14.025494
+  ],
+  "founded": "1991",
+  "web": "http://www.ujep.cz/",
+  "references": [
+    "eter:CZ0013",
+    "ror:https://ror.org/04vjwcp92",
+    "whed:IAU-020669"
+  ],
+  "approximatePopulation": 7637,
+  "shortName": "UJEP"
+}

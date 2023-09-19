@@ -1,0 +1,20 @@
+{
+  "id": "ovidius-university-of-constanta",
+  "name": "\"Ovidius\" University of Constanta",
+  "nameLocal": "Universitatea \"Ovidius\" din Constanța",
+  "countryIsoAlpha3": "ROU",
+  "address": "Constanța\n900470",
+  "city": "Constanța",
+  "region": "eunuts3:RO223",
+  "coord": [
+    44.217056,
+    28.623401
+  ],
+  "founded": "1990",
+  "web": "http://www.univ-ovidius.ro",
+  "references": [
+    "eter:RO0016",
+    "ror:https://ror.org/050ccpd76",
+    "whed:IAU-019452"
+  ]
+}

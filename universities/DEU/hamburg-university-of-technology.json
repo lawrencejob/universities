@@ -1,0 +1,23 @@
+{
+  "id": "hamburg-university-of-technology",
+  "name": "Hamburg University of Technology",
+  "nameLocal": "Technische Universität Hamburg-Harburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n21073",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.463459,
+    9.969641
+  ],
+  "founded": "1978",
+  "web": "https://www.tuhh.de/tuhh/en/startpage",
+  "references": [
+    "eter:DE0043",
+    "ror:https://ror.org/04bs1pb34",
+    "whed:IAU-016252",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 7162,
+  "shortName": "TUHH"
+}

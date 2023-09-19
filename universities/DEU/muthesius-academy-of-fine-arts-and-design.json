@@ -1,0 +1,21 @@
+{
+  "id": "muthesius-academy-of-fine-arts-and-design",
+  "name": "Muthesius Academy of Fine Arts and Design",
+  "nameLocal": "Muthesius Kunsthochschule Kiel",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kiel\n24103",
+  "city": "Kiel",
+  "region": "eunuts3:DEF02",
+  "coord": [
+    54.327818,
+    10.129057
+  ],
+  "founded": "2005",
+  "web": "http://www.muthesius-kunsthochschule.de",
+  "references": [
+    "eter:DE0182",
+    "ror:https://ror.org/000tpgs13",
+    "whed:IAU-012250"
+  ],
+  "approximatePopulation": 542
+}

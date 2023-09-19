@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-foggia",
+  "name": "Academy of fine arts of Foggia",
+  "nameLocal": "Accademia delle Belle Arti di Foggia",
+  "countryIsoAlpha3": "ITA",
+  "address": "Foggia\n71121",
+  "city": "Foggia",
+  "region": "eunuts3:ITF46",
+  "coord": [
+    41.461821,
+    15.54343
+  ],
+  "founded": "1970",
+  "web": "http://www.abafg.it",
+  "references": [
+    "eter:IT0102",
+    "ror:https://ror.org/03zsz9v82"
+  ],
+  "approximatePopulation": 679
+}

@@ -1,0 +1,21 @@
+{
+  "id": "kolping-college",
+  "name": "Kolping College",
+  "nameLocal": "Viešoji istaiga Kolpingo kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Kaunas\n44275",
+  "city": "Kaunas",
+  "region": "eunuts3:LT022",
+  "coord": [
+    54.89807,
+    23.88741
+  ],
+  "founded": "2001",
+  "web": "http://kolegija.kolping.lt",
+  "references": [
+    "eter:LT0036",
+    "ror:https://ror.org/03jjt5g98"
+  ],
+  "approximatePopulation": 267,
+  "shortName": "KOK"
+}

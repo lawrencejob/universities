@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-mannheim",
+  "name": "University of Applied Sciences Mannheim",
+  "nameLocal": "Hochschule Mannheim (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mannheim\n68163",
+  "city": "Mannheim",
+  "region": "eunuts3:DE126",
+  "coord": [
+    49.470011,
+    8.482379
+  ],
+  "founded": "2006",
+  "web": "http://www.hs-mannheim.de",
+  "references": [
+    "eter:DE0194",
+    "ror:https://ror.org/04p61dj41",
+    "whed:IAU-007446"
+  ],
+  "approximatePopulation": 5468,
+  "shortName": "HS Mannheim"
+}

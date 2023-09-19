@@ -1,0 +1,45 @@
+{
+  "id": "technische-hochschule-ingolstadt",
+  "name": "Technische Hochschule Ingolstadt",
+  "nameLocal": "Technische Hochschule Ingolstadt",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ingolstadt\n85049",
+  "city": "Ingolstadt",
+  "region": "eunuts3:DE211",
+  "coord": [
+    48.766924,
+    11.432055
+  ],
+  "founded": "1994",
+  "web": "https://www.thi.de/",
+  "references": [
+    "eter:DE0228",
+    "ror:https://ror.org/02bxzcy64",
+    "whed:IAU-007388"
+  ],
+  "approximatePopulation": 6018,
+  "shortName": "THI",
+  "campuses": [
+    {
+      "id": "ingolstadt",
+      "type": "primary",
+      "name": "Ingolstadt",
+      "city": "Ingolstadt",
+      "coord": [
+        48.766924,
+        11.432055
+      ],
+      "region": "eunuts3:DE211"
+    },
+    {
+      "id": "neuburg-an-der-donau",
+      "name": "Neuburg an der Donau",
+      "city": "Neuburg an der Donau",
+      "region": "eunuts3:DE21I",
+      "coord": [
+        48.736778,
+        11.175269
+      ]
+    }
+  ]
+}

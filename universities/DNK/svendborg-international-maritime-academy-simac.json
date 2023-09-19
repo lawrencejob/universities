@@ -1,0 +1,22 @@
+{
+  "id": "svendborg-international-maritime-academy-simac",
+  "name": "Svendborg International Maritime Academy (SIMAC)",
+  "nameLocal": "SIMAC",
+  "countryIsoAlpha3": "DNK",
+  "address": "Svendborg\n5700",
+  "city": "Svendborg",
+  "region": "eunuts3:DK031",
+  "coord": [
+    55.067434,
+    10.607282
+  ],
+  "founded": "2001",
+  "web": "https://simac.dk/bliv-studerende/adgangskursus",
+  "references": [
+    "eter:DK0033",
+    "ror:https://ror.org/01v2b9475",
+    "whed:IAU-024217"
+  ],
+  "approximatePopulation": 830,
+  "shortName": "SIMAC"
+}

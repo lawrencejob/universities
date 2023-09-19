@@ -1,24 +1,22 @@
 {
   "id": "university-of-bucharest",
   "name": "University of Bucharest",
-  "shortName": "UB",
-  "web": "https://unibuc.ro",
-  "founded": "1864",
-  "approximatePopulation": 32371,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    44.4354,
-    26.10163
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universitatea din București",
   "countryIsoAlpha3": "ROU",
-  "nearestCity": "Bucharest",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": [],
-  "city": "geon:683506"
+  "address": "Bucharest\n050107",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.435321,
+    26.082121
+  ],
+  "founded": "1864",
+  "web": "http://www.unibuc.ro",
+  "references": [
+    "eter:RO0044",
+    "ror:https://ror.org/02x2v6p15",
+    "whed:IAU-019429",
+    "eualliance:INT6005"
+  ],
+  "shortName": "UNIBUC"
 }

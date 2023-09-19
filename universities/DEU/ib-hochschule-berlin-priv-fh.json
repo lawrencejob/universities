@@ -1,0 +1,21 @@
+{
+  "id": "ib-hochschule-berlin-priv-fh",
+  "name": "IB-Hochschule Berlin (Priv. FH)",
+  "nameLocal": "IB-Hochschule Berlin (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n13347",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.545164,
+    13.371756
+  ],
+  "founded": "2007",
+  "web": "http://www.ib-hochschule.de",
+  "references": [
+    "eter:DE0255",
+    "ror:https://ror.org/0530gbs37",
+    "whed:IAU-007697"
+  ],
+  "approximatePopulation": 828
+}

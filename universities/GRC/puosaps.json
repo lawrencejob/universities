@@ -1,0 +1,22 @@
+{
+  "id": "puosaps",
+  "name": "Panteion University of Social and Political Sciences",
+  "nameLocal": "Πάντειον Πανεπιστήμιο Κοινωνικών και Πολιτικών Επιστημών",
+  "countryIsoAlpha3": "GRC",
+  "address": "Athens\n17671",
+  "city": "Athens",
+  "region": "eunuts3:EL304",
+  "coord": [
+    37.959613,
+    23.71928
+  ],
+  "founded": "1937",
+  "web": "http://www.panteion.gr/",
+  "references": [
+    "eter:GR0012",
+    "ror:https://ror.org/056ddyv20",
+    "whed:IAU-013370"
+  ],
+  "approximatePopulation": 19965,
+  "shortName": "PANTEION"
+}

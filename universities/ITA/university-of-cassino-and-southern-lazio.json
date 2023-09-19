@@ -1,0 +1,22 @@
+{
+  "id": "university-of-cassino-and-southern-lazio",
+  "name": "University of Cassino and Southern Lazio",
+  "nameLocal": "Universita degli studi di Cassino e del Lazio Meridionale",
+  "countryIsoAlpha3": "ITA",
+  "address": "Cassino\n03043",
+  "city": "Cassino",
+  "region": "eunuts3:ITI45",
+  "coord": [
+    41.471948,
+    13.828331
+  ],
+  "founded": "1979",
+  "web": "http://www.unicas.it",
+  "references": [
+    "eter:IT0017",
+    "ror:https://ror.org/04nxkaq16",
+    "whed:IAU-018773"
+  ],
+  "approximatePopulation": 7311,
+  "shortName": "UNICAS"
+}

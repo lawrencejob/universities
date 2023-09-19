@@ -1,0 +1,45 @@
+{
+  "id": "nuijfc",
+  "name": "National University Institute Jean-Francois Champollion",
+  "nameLocal": "Institut national universitaire Jean-François-Champollion",
+  "countryIsoAlpha3": "FRA",
+  "address": "Albi\n81012",
+  "city": "Albi",
+  "region": "eunuts3:FRJ27",
+  "coord": [
+    43.919655,
+    2.139412
+  ],
+  "founded": "2002",
+  "web": "http://www.univ-jfc.fr/",
+  "references": [
+    "eter:FR0233",
+    "ror:https://ror.org/03078mv10",
+    "whed:IAU-002168"
+  ],
+  "approximatePopulation": 4078,
+  "shortName": "INU Albi",
+  "campuses": [
+    {
+      "id": "albi",
+      "type": "primary",
+      "name": "Albi",
+      "city": "Albi",
+      "coord": [
+        43.919655,
+        2.139412
+      ],
+      "region": "eunuts3:FRJ27"
+    },
+    {
+      "id": "rodez",
+      "name": "Rodez",
+      "city": "Rodez",
+      "region": "eunuts3:FRJ22",
+      "coord": [
+        44.354189,
+        2.56395
+      ]
+    }
+  ]
+}

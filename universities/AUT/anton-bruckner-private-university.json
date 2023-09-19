@@ -1,0 +1,21 @@
+{
+  "id": "anton-bruckner-private-university",
+  "name": "Anton Bruckner Private University",
+  "nameLocal": "Anton Bruckner Privatuniversität",
+  "countryIsoAlpha3": "AUT",
+  "address": "Linz\n4040",
+  "city": "Linz",
+  "region": "eunuts3:AT312",
+  "coord": [
+    48.311278,
+    14.268935
+  ],
+  "founded": "1923",
+  "web": "http://www.bruckneruni.at/",
+  "references": [
+    "eter:AT0028",
+    "ror:https://ror.org/03rh9qr65",
+    "whed:IAU-001012"
+  ],
+  "approximatePopulation": 692
+}

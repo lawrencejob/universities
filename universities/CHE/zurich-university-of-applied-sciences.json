@@ -1,0 +1,22 @@
+{
+  "id": "zurich-university-of-applied-sciences",
+  "name": "Zurich University of Applied Sciences",
+  "nameLocal": "Zürcher Fachhochschule",
+  "countryIsoAlpha3": "CHE",
+  "address": "Winterthur\n8401",
+  "city": "Winterthur",
+  "region": "eunuts3:CH040",
+  "coord": [
+    47.499913,
+    8.720522
+  ],
+  "founded": "1997",
+  "web": "http://www.zfh.ch",
+  "references": [
+    "eter:CH0019",
+    "ror:https://ror.org/01sxmzj91",
+    "whed:IAU-021864"
+  ],
+  "approximatePopulation": 23944,
+  "shortName": "ZFH"
+}

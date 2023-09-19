@@ -1,0 +1,20 @@
+{
+  "id": "powisle-university",
+  "name": "The Powiśle University",
+  "nameLocal": "Powiślańska Szkoła Wyższa",
+  "countryIsoAlpha3": "POL",
+  "address": "Kwidzyn\n82-500",
+  "city": "Kwidzyn",
+  "region": "eunuts3:PL638",
+  "coord": [
+    53.72915,
+    18.926307
+  ],
+  "founded": "1999",
+  "web": "https://psw.kwidzyn.edu.pl/",
+  "references": [
+    "eter:PL0154",
+    "whed:IAU-013705"
+  ],
+  "approximatePopulation": 849
+}

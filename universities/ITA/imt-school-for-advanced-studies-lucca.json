@@ -1,0 +1,22 @@
+{
+  "id": "imt-school-for-advanced-studies-lucca",
+  "name": "IMT School for Advanced Studies Lucca",
+  "nameLocal": "Scuola IMT - Istituzioni, Mercati, Tecnologie - Alti Studi - LUCCA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Lucca\n55100",
+  "city": "Lucca",
+  "region": "eunuts3:ITI12",
+  "coord": [
+    43.843389,
+    10.512382
+  ],
+  "founded": "2004",
+  "web": "http://www.imtlucca.it",
+  "references": [
+    "eter:IT0031",
+    "ror:https://ror.org/035gh3a49",
+    "whed:IAU-014586"
+  ],
+  "approximatePopulation": 0,
+  "shortName": "IMT"
+}

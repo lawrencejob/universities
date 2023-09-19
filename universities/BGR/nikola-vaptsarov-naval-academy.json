@@ -1,0 +1,22 @@
+{
+  "id": "nikola-vaptsarov-naval-academy",
+  "name": "Nikola Vaptsarov Naval Academy’",
+  "nameLocal": "Висше военноморско училище \"Н. Й. Вапцаров\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Varna\n9000",
+  "city": "Varna",
+  "region": "eunuts3:BG331",
+  "coord": [
+    43.21193,
+    27.933013
+  ],
+  "founded": "1942",
+  "web": "http://www.naval-acad.bg/en",
+  "references": [
+    "eter:BG0010",
+    "ror:https://ror.org/04rszy995",
+    "whed:IAU-020918"
+  ],
+  "approximatePopulation": 3478,
+  "shortName": "NVNA"
+}

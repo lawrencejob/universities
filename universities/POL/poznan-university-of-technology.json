@@ -1,0 +1,22 @@
+{
+  "id": "poznan-university-of-technology",
+  "name": "Poznań University of Technology",
+  "nameLocal": "Politechnika Poznańska",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n60-965",
+  "city": "Poznań",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.394116,
+    16.918359
+  ],
+  "founded": "1955",
+  "web": "http://www.put.poznan.pl",
+  "references": [
+    "eter:PL0141",
+    "ror:https://ror.org/00p7p3302",
+    "whed:IAU-013567",
+    "eualliance:INT6032"
+  ],
+  "approximatePopulation": 15321
+}

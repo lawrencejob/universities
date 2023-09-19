@@ -1,0 +1,22 @@
+{
+  "id": "bundeswehr-university-munich",
+  "name": "Bundeswehr University Munich",
+  "nameLocal": "Universität der Bundeswehr München",
+  "countryIsoAlpha3": "DEU",
+  "address": "Neubiberg\n85577",
+  "city": "Neubiberg",
+  "region": "eunuts3:DE21H",
+  "coord": [
+    48.080222,
+    11.638355
+  ],
+  "founded": "1973",
+  "web": "http://www.unibw.de",
+  "references": [
+    "eter:DE0023",
+    "ror:https://ror.org/05kkv3f82",
+    "whed:IAU-019327"
+  ],
+  "approximatePopulation": 3775,
+  "shortName": "UniBwM"
+}

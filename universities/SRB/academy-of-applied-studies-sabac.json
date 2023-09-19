@@ -1,0 +1,19 @@
+{
+  "id": "academy-of-applied-studies-sabac",
+  "name": "Academy of Applied Studies Šabac",
+  "nameLocal": "Академија струковних студија Шабац",
+  "countryIsoAlpha3": "SRB",
+  "address": "Šabac\n15000",
+  "city": "Šabac",
+  "region": "eunuts3:RS213",
+  "coord": [
+    44.747669,
+    19.712226
+  ],
+  "founded": "2020",
+  "web": "http://www.akademijasabac.edu.rs/",
+  "references": [
+    "eter:RS0056"
+  ],
+  "approximatePopulation": 1644
+}

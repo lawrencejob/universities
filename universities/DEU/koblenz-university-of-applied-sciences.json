@@ -1,0 +1,54 @@
+{
+  "id": "koblenz-university-of-applied-sciences",
+  "name": "Koblenz University of Applied Sciences",
+  "nameLocal": "Hochschule Koblenz",
+  "countryIsoAlpha3": "DEU",
+  "address": "Koblenz\n56075",
+  "city": "Koblenz",
+  "region": "eunuts3:DEB11",
+  "coord": [
+    50.33605,
+    7.569567
+  ],
+  "founded": "1996",
+  "web": "https://www.hs-koblenz.de/en/home/",
+  "references": [
+    "eter:DE0338",
+    "ror:https://ror.org/04j351e79",
+    "whed:IAU-004951"
+  ],
+  "approximatePopulation": 9847,
+  "campuses": [
+    {
+      "id": "koblenz",
+      "type": "primary",
+      "name": "Koblenz",
+      "city": "Koblenz",
+      "coord": [
+        50.33605,
+        7.569567
+      ],
+      "region": "eunuts3:DEB11"
+    },
+    {
+      "id": "remagen",
+      "name": "Remagen",
+      "city": "Remagen",
+      "region": "eunuts3:DEB12",
+      "coord": [
+        50.572691,
+        7.253437
+      ]
+    },
+    {
+      "id": "hoehr-grenzhausen",
+      "name": "Höhr-Grenzhausen",
+      "city": "Höhr-Grenzhausen",
+      "region": "eunuts3:DEB1B",
+      "coord": [
+        50.432297,
+        7.666511
+      ]
+    }
+  ]
+}

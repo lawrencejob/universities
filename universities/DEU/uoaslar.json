@@ -1,0 +1,20 @@
+{
+  "id": "uoaslar",
+  "name": "University of Applied Sciences Ludwigshafen am Rhein",
+  "nameLocal": "Hochschule Ludwigshafen am Rhein (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ludwigshafen am Rhein\n67059",
+  "city": "Ludwigshafen am Rhein",
+  "region": "eunuts3:DEB34",
+  "coord": [
+    49.473005,
+    8.4233
+  ],
+  "founded": "2008",
+  "web": "https://www.hs-lu.de/en.html",
+  "references": [
+    "eter:DE0339",
+    "ror:https://ror.org/042xxdh20"
+  ],
+  "approximatePopulation": 4831
+}

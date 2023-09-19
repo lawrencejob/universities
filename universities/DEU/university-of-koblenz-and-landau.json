@@ -1,0 +1,55 @@
+{
+  "id": "university-of-koblenz-and-landau",
+  "name": "University of Koblenz and Landau",
+  "nameLocal": "Universität Koblenz-Landau",
+  "countryIsoAlpha3": "DEU",
+  "address": "Koblenz\n56072",
+  "city": "Koblenz",
+  "region": "eunuts3:DEB11",
+  "coord": [
+    50.363392,
+    7.55837
+  ],
+  "founded": "1990",
+  "web": "http://www.uni-koblenz-landau.de",
+  "references": [
+    "eter:DE0086",
+    "ror:https://ror.org/01j9f6752",
+    "whed:IAU-019346"
+  ],
+  "approximatePopulation": 17764,
+  "shortName": "UKL",
+  "campuses": [
+    {
+      "id": "koblenz",
+      "type": "primary",
+      "name": "Koblenz",
+      "city": "Koblenz",
+      "coord": [
+        50.363392,
+        7.55837
+      ],
+      "region": "eunuts3:DEB11"
+    },
+    {
+      "id": "mainz",
+      "name": "Mainz",
+      "city": "Mainz",
+      "region": "eunuts3:DEB35",
+      "coord": [
+        50.003137,
+        8.259818
+      ]
+    },
+    {
+      "id": "landau-in-der-pfalz",
+      "name": "Landau in der Pfalz",
+      "city": "Landau in der Pfalz",
+      "region": "eunuts3:DEB33",
+      "coord": [
+        49.204215,
+        8.107541
+      ]
+    }
+  ]
+}

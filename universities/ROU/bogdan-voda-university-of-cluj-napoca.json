@@ -1,0 +1,21 @@
+{
+  "id": "bogdan-voda-university-of-cluj-napoca",
+  "name": "\"Bogdan-Voda\" University of Cluj Napoca",
+  "nameLocal": "Universitatea \"Bogdan Vodă\"din Cluj-Napoka",
+  "countryIsoAlpha3": "ROU",
+  "address": "Cluj-Napoca\n400451",
+  "city": "Cluj-Napoca",
+  "region": "eunuts3:RO113",
+  "coord": [
+    46.756107,
+    23.547019
+  ],
+  "founded": "2005",
+  "web": "http://www.ubv.ro",
+  "references": [
+    "eter:RO0061",
+    "ror:https://ror.org/02152vc29",
+    "whed:IAU-019391"
+  ],
+  "shortName": "UBV"
+}

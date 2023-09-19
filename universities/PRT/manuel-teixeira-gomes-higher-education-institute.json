@@ -1,0 +1,22 @@
+{
+  "id": "manuel-teixeira-gomes-higher-education-institute",
+  "name": "Manuel Teixeira Gomes Higher Education Institute",
+  "nameLocal": "Instituto Superior Manuel Teixeira Gomes",
+  "countryIsoAlpha3": "PRT",
+  "address": "Portimão\n8500-656",
+  "city": "Portimão",
+  "region": "eunuts3:PT150",
+  "coord": [
+    37.14,
+    -8.535
+  ],
+  "founded": "2004",
+  "web": "http://www.ismat.pt/",
+  "references": [
+    "eter:PT0070",
+    "ror:https://ror.org/00jkkm943",
+    "whed:IAU-009030"
+  ],
+  "approximatePopulation": 518,
+  "shortName": "ISMAT"
+}

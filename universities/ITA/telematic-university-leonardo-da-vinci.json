@@ -1,0 +1,21 @@
+{
+  "id": "telematic-university-leonardo-da-vinci",
+  "name": "Telematic University Leonardo da Vinci",
+  "nameLocal": "Università Telematica \"LEONARDO da VINCI\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Torrevecchia Teatina\n66010",
+  "city": "Torrevecchia Teatina",
+  "region": "eunuts3:ITF14",
+  "coord": [
+    42.380654,
+    14.208386
+  ],
+  "founded": "2004",
+  "web": "http://www.unidav.it",
+  "references": [
+    "eter:IT0084",
+    "whed:IAU-018828"
+  ],
+  "approximatePopulation": 74,
+  "shortName": "UNIDAV"
+}

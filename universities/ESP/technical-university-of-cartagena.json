@@ -1,0 +1,23 @@
+{
+  "id": "technical-university-of-cartagena",
+  "name": "Technical University of Cartagena",
+  "nameLocal": "Universidad Politécnica de Cartagena",
+  "countryIsoAlpha3": "ESP",
+  "address": "Cartagena\n30202",
+  "city": "Cartagena",
+  "region": "eunuts3:ES620",
+  "coord": [
+    37.604269,
+    -0.979589
+  ],
+  "founded": "1998",
+  "web": "http://www.upct.es",
+  "references": [
+    "eter:ES0044",
+    "ror:https://ror.org/02k5kx966",
+    "whed:IAU-018211",
+    "eualliance:INT6036"
+  ],
+  "approximatePopulation": 5044,
+  "shortName": "UPCT"
+}

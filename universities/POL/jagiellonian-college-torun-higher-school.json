@@ -1,0 +1,22 @@
+{
+  "id": "jagiellonian-college-torun-higher-school",
+  "name": "Jagiellonian College - Toruń Higher School",
+  "nameLocal": "Kolegium Jagiellońskie Toruńska Szkoła Wyższa",
+  "countryIsoAlpha3": "POL",
+  "address": "Toruń\n87-100",
+  "city": "Toruń",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.012059,
+    18.609706
+  ],
+  "founded": "2003",
+  "web": "http://kj.edu.pl/en/",
+  "references": [
+    "eter:PL0182",
+    "ror:https://ror.org/048sd1581",
+    "whed:IAU-016781"
+  ],
+  "approximatePopulation": 747,
+  "shortName": "KJ-TSW"
+}

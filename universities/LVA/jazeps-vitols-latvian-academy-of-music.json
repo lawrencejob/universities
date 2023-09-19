@@ -1,0 +1,22 @@
+{
+  "id": "jazeps-vitols-latvian-academy-of-music",
+  "name": "Jazeps Vitols Latvian Academy of Music",
+  "nameLocal": "Jazepa Vitola Latvijas Muzikas akademija",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1050",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.949515,
+    24.117557
+  ],
+  "founded": "1919",
+  "web": "http://www.jvlma.lv",
+  "references": [
+    "eter:LV0009",
+    "ror:https://ror.org/014zenb08",
+    "whed:IAU-009884"
+  ],
+  "approximatePopulation": 549,
+  "shortName": "JVLMA"
+}

@@ -1,23 +1,22 @@
 {
   "id": "university-of-cologne",
   "name": "University of Cologne",
-  "shortName": "U Cologne",
-  "web": "https://uni-koeln.de",
-  "founded": "1919",
-  "approximatePopulation": 36965,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    50.92809,
-    6.92873
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universität zu Köln",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Cologne, NRW",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Cologne\n50931",
+  "city": "Cologne",
+  "region": "eunuts3:DEA23",
+  "coord": [
+    50.927977,
+    6.928326
+  ],
+  "founded": "1388",
+  "web": "http://www.uni-koeln.de",
+  "references": [
+    "eter:DE0077",
+    "ror:https://ror.org/00rcxh774",
+    "whed:IAU-019375",
+    "eualliance:INT6033"
+  ],
+  "approximatePopulation": 50680
 }

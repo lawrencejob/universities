@@ -1,0 +1,22 @@
+{
+  "id": "stuttgart-media-university",
+  "name": "Stuttgart Media University",
+  "nameLocal": "Fachhochschule Stuttgart, Hochschule der Medien",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70569",
+  "city": "Stuttgart",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.742009,
+    9.100758
+  ],
+  "founded": "2001",
+  "web": "http://www.hdm-stuttgart.de",
+  "references": [
+    "eter:DE0203",
+    "ror:https://ror.org/022r03w28",
+    "whed:IAU-007378"
+  ],
+  "approximatePopulation": 5579,
+  "shortName": "HdM"
+}

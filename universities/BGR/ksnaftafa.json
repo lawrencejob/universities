@@ -1,0 +1,21 @@
+{
+  "id": "ksnaftafa",
+  "name": "Krastyo Sarafov National Academy for Theatre and Film Arts",
+  "nameLocal": "Национална Академия за Театрално и Филмово Изкуство \"Кръстьо Сарафов\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.692336,
+    23.326081
+  ],
+  "founded": "1948",
+  "web": "http://en.natfiz.bg/",
+  "references": [
+    "eter:BG0035",
+    "ror:https://ror.org/003tr6n25"
+  ],
+  "approximatePopulation": 651,
+  "shortName": "NATFIZ"
+}

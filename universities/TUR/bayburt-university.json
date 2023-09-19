@@ -1,0 +1,22 @@
+{
+  "id": "bayburt-university",
+  "name": "Bayburt University",
+  "nameLocal": "Bayburt Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Bayburt\n69000",
+  "city": "Bayburt",
+  "region": "eunuts3:TRA13",
+  "coord": [
+    40.249417,
+    40.23131
+  ],
+  "founded": "2008",
+  "web": "https://www.bayburt.edu.tr/en/",
+  "references": [
+    "eter:TR0020",
+    "ror:https://ror.org/050ed7z50",
+    "whed:IAU-001500"
+  ],
+  "approximatePopulation": 13291,
+  "shortName": "BU"
+}

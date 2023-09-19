@@ -1,0 +1,45 @@
+{
+  "id": "lab-university-of-applied-sciences",
+  "name": "LAB University of Applied Sciences",
+  "nameLocal": "LAB-ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Lahti\n15210",
+  "city": "Lahti",
+  "region": "eunuts3:FI1C3",
+  "coord": [
+    60.989444,
+    25.683611
+  ],
+  "founded": "2020",
+  "web": "https://www.lab.fi/en",
+  "references": [
+    "eter:FI0806",
+    "ror:https://ror.org/01qdmn762",
+    "whed:IAU-010801"
+  ],
+  "approximatePopulation": 8735,
+  "shortName": "LAB",
+  "campuses": [
+    {
+      "id": "lahti",
+      "type": "primary",
+      "name": "Lahti",
+      "city": "Lahti",
+      "coord": [
+        60.989444,
+        25.683611
+      ],
+      "region": "eunuts3:FI1C3"
+    },
+    {
+      "id": "lappeenranta",
+      "name": "Lappeenranta",
+      "city": "Lappeenranta",
+      "region": "eunuts3:FI1C5",
+      "coord": [
+        61.055,
+        28.1897
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "san-damaso-ecclesiastical-university",
+  "name": "San Damaso Ecclesiastical University",
+  "nameLocal": "Universidad Eclesiastica San Dámaso",
+  "countryIsoAlpha3": "VAT",
+  "address": "Madrid\n28005",
+  "city": "Madrid",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.411019,
+    -3.715592
+  ],
+  "founded": "1990",
+  "web": "http://www.sandamaso.es/",
+  "references": [
+    "eter:VA0013"
+  ]
+}

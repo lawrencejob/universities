@@ -1,0 +1,55 @@
+{
+  "id": "vasil-levski-national-military-university",
+  "name": "Vasil Levski National Military University",
+  "nameLocal": "Националeн военен университет “Васил Левски",
+  "countryIsoAlpha3": "BGR",
+  "address": "Veliko Tarnovo\n5000",
+  "city": "Veliko Tarnovo",
+  "region": "eunuts3:BG321",
+  "coord": [
+    43.08223,
+    25.60191
+  ],
+  "founded": "1924",
+  "web": "http://www.nvu.bg/en",
+  "references": [
+    "eter:BG0012",
+    "ror:https://ror.org/00a9b0g29",
+    "whed:IAU-022550"
+  ],
+  "approximatePopulation": 1450,
+  "shortName": "NVU",
+  "campuses": [
+    {
+      "id": "veliko-tarnovo",
+      "type": "primary",
+      "name": "Veliko Tarnovo",
+      "city": "Veliko Tarnovo",
+      "coord": [
+        43.08223,
+        25.60191
+      ],
+      "region": "eunuts3:BG321"
+    },
+    {
+      "id": "pleven",
+      "name": "Pleven",
+      "city": "Pleven",
+      "region": "eunuts3:BG314",
+      "coord": [
+        43.396273,
+        24.622647
+      ]
+    },
+    {
+      "id": "shumen",
+      "name": "Shumen",
+      "city": "Shumen",
+      "region": "eunuts3:BG333",
+      "coord": [
+        43.27006,
+        26.928121
+      ]
+    }
+  ]
+}

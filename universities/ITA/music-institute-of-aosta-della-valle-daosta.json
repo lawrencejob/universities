@@ -1,0 +1,20 @@
+{
+  "id": "music-institute-of-aosta-della-valle-daosta",
+  "name": "Music Institute of AOSTA della Valle d'Aosta",
+  "nameLocal": "Istituto Superiore di Studi Musicali di AOSTA della Valle d'Aosta",
+  "countryIsoAlpha3": "ITA",
+  "address": "Aosta\n11100",
+  "city": "Aosta",
+  "region": "eunuts3:ITC20",
+  "coord": [
+    45.740289,
+    7.322148
+  ],
+  "founded": "1999",
+  "web": "http://www.imaosta.com/",
+  "references": [
+    "eter:IT0197"
+  ],
+  "approximatePopulation": 81,
+  "shortName": "ISSM-VDA"
+}

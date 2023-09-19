@@ -1,0 +1,45 @@
+{
+  "id": "university-of-applied-sciences-zwickau",
+  "name": "University of Applied Sciences Zwickau",
+  "nameLocal": "Westsächsische Hochschule Zwickau",
+  "countryIsoAlpha3": "DEU",
+  "address": "Zwickau\n08056",
+  "city": "Zwickau",
+  "region": "eunuts3:DED45",
+  "coord": [
+    50.715918,
+    12.494517
+  ],
+  "founded": "1897",
+  "web": "http://www.fh-zwickau.de",
+  "references": [
+    "eter:DE0351",
+    "ror:https://ror.org/04ms51788",
+    "whed:IAU-021241"
+  ],
+  "approximatePopulation": 3290,
+  "shortName": "WHZ",
+  "campuses": [
+    {
+      "id": "zwickau",
+      "type": "primary",
+      "name": "Zwickau",
+      "city": "Zwickau",
+      "coord": [
+        50.715918,
+        12.494517
+      ],
+      "region": "eunuts3:DED45"
+    },
+    {
+      "id": "schneeberg",
+      "name": "Schneeberg",
+      "city": "Schneeberg",
+      "region": "eunuts3:DED42",
+      "coord": [
+        50.602712,
+        12.642806
+      ]
+    }
+  ]
+}

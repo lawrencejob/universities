@@ -1,0 +1,22 @@
+{
+  "id": "university-of-bydgoszcz",
+  "name": "University of Bydgoszcz",
+  "nameLocal": "Bydgoska Szkoła Wyższa",
+  "countryIsoAlpha3": "POL",
+  "address": "Bydgoszcz\n85-059",
+  "city": "Bydgoszcz",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.132815,
+    17.991537
+  ],
+  "founded": "2004",
+  "web": "http://bsw.edu.pl/",
+  "references": [
+    "eter:PL0327",
+    "ror:https://ror.org/01c4qa656",
+    "whed:IAU-001864"
+  ],
+  "approximatePopulation": 1805,
+  "shortName": "BSW"
+}

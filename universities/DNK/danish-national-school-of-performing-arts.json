@@ -1,0 +1,64 @@
+{
+  "id": "danish-national-school-of-performing-arts",
+  "name": "The Danish National School of Performing Arts",
+  "nameLocal": "Den Danske Scenekunstskole",
+  "countryIsoAlpha3": "DNK",
+  "address": "Copenhagen\n1437",
+  "city": "Copenhagen",
+  "region": "eunuts3:DK011",
+  "coord": [
+    55.6816978,
+    12.6062163
+  ],
+  "founded": "1968",
+  "web": "https://ddsks.dk/en",
+  "references": [
+    "eter:DK0045",
+    "whed:IAU-015852"
+  ],
+  "approximatePopulation": 176,
+  "shortName": "DASPA",
+  "campuses": [
+    {
+      "id": "copenhagen",
+      "type": "primary",
+      "name": "Copenhagen",
+      "city": "Copenhagen",
+      "coord": [
+        55.6816978,
+        12.6062163
+      ],
+      "region": "eunuts3:DK011"
+    },
+    {
+      "id": "odense",
+      "name": "Odense",
+      "city": "Odense",
+      "region": "eunuts3:DK031",
+      "coord": [
+        55.39976801,
+        10.39145119
+      ]
+    },
+    {
+      "id": "fredericia",
+      "name": "Fredericia",
+      "city": "Fredericia",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.55992528,
+        9.76378665
+      ]
+    },
+    {
+      "id": "aarhus",
+      "name": "Aarhus",
+      "city": "Aarhus",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.15562291,
+        10.21192137
+      ]
+    }
+  ]
+}

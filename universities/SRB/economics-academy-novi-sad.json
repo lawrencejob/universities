@@ -1,0 +1,53 @@
+{
+  "id": "economics-academy-novi-sad",
+  "name": "Economics Academy Novi Sad",
+  "nameLocal": "Универзитет Привредна академија у Новом Саду",
+  "countryIsoAlpha3": "SRB",
+  "address": "Novi Sad\n21000",
+  "city": "Novi Sad",
+  "region": "eunuts3:RS123",
+  "coord": [
+    45.244791,
+    19.818001
+  ],
+  "founded": "2000",
+  "web": "http://www.privrednaakademija.edu.rs/",
+  "references": [
+    "eter:RS0014",
+    "whed:IAU-023185"
+  ],
+  "approximatePopulation": 4499,
+  "campuses": [
+    {
+      "id": "novi-sad",
+      "type": "primary",
+      "name": "Novi Sad",
+      "city": "Novi Sad",
+      "coord": [
+        45.244791,
+        19.818001
+      ],
+      "region": "eunuts3:RS123"
+    },
+    {
+      "id": "pancevo",
+      "name": "Pančevo",
+      "city": "Pančevo",
+      "region": "eunuts3:RS222",
+      "coord": [
+        44.8528,
+        20.659403
+      ]
+    },
+    {
+      "id": "belgrade",
+      "name": "Belgrade",
+      "city": "Belgrade",
+      "region": "eunuts3:RS110",
+      "coord": [
+        44.827247,
+        20.457364
+      ]
+    }
+  ]
+}

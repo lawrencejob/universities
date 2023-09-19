@@ -1,0 +1,46 @@
+{
+  "id": "polytechnic-institute-of-cavado-and-ave",
+  "name": "Polytechnic Institute of Cávado and Ave",
+  "nameLocal": "Instituto Politécnico do Cávado e do Ave",
+  "countryIsoAlpha3": "PRT",
+  "address": "Barcelos\n4750-810",
+  "city": "Barcelos",
+  "region": "eunuts3:PT112",
+  "coord": [
+    41.532196,
+    -8.613461
+  ],
+  "founded": "1994",
+  "web": "http://www.ipca.pt",
+  "references": [
+    "eter:PT0019",
+    "ror:https://ror.org/0448qsq10",
+    "whed:IAU-008820",
+    "eualliance:INT6040"
+  ],
+  "approximatePopulation": 5542,
+  "shortName": "IPCA",
+  "campuses": [
+    {
+      "id": "barcelos",
+      "type": "primary",
+      "name": "Barcelos",
+      "city": "Barcelos",
+      "coord": [
+        41.532196,
+        -8.613461
+      ],
+      "region": "eunuts3:PT112"
+    },
+    {
+      "id": "braga",
+      "name": "Braga",
+      "city": "Braga",
+      "region": "eunuts3:PT112",
+      "coord": [
+        41.533971,
+        -8.616893
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "agri-ibrahim-cecen-university",
+  "name": "Ağrı İbrahim Çeçen University",
+  "nameLocal": "Ağrı İbrahim Çeçen Universitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ağrı\n04000",
+  "city": "Ağrı",
+  "region": "eunuts3:TRA21",
+  "coord": [
+    39.721907,
+    42.992496
+  ],
+  "founded": "2007",
+  "web": "https://www.agri.edu.tr/default.aspx?dil=en-US",
+  "references": [
+    "eter:TR0007",
+    "ror:https://ror.org/054y2mb78",
+    "whed:IAU-001344"
+  ],
+  "approximatePopulation": 12359,
+  "shortName": "ICUA"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "augsburg-university-of-applied-sciences",
+  "name": "Augsburg University of Applied Sciences",
+  "nameLocal": "Hochschule für angewandte Wissenschaften Augsburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Augsburg\n86161",
+  "city": "Augsburg",
+  "region": "eunuts3:DE271",
+  "coord": [
+    48.355129,
+    10.90365
+  ],
+  "founded": "1971",
+  "web": "http://www.hs-augsburg.de",
+  "references": [
+    "eter:DE0224",
+    "ror:https://ror.org/016604a03",
+    "whed:IAU-007368"
+  ],
+  "approximatePopulation": 6536
+}

@@ -1,0 +1,53 @@
+{
+  "id": "teiowm",
+  "name": "Technological Educational Institute of Western Macedonia",
+  "nameLocal": "Τεχνολογικό Εκπαιδευτικό Ίδρυμα Δυτικής Μακεδονίας",
+  "countryIsoAlpha3": "GRC",
+  "address": "Kozani\n50100",
+  "city": "Kozani",
+  "region": "eunuts3:EL531",
+  "coord": [
+    40.322009,
+    21.790868
+  ],
+  "founded": "1983",
+  "web": "http://www.teiwm.gr/index.php?lang=el",
+  "references": [
+    "eter:GR0032"
+  ],
+  "approximatePopulation": 21054,
+  "shortName": "TEIWM",
+  "campuses": [
+    {
+      "id": "kozani",
+      "type": "primary",
+      "name": "Kozani",
+      "city": "Kozani",
+      "coord": [
+        40.322009,
+        21.790868
+      ],
+      "region": "eunuts3:EL531"
+    },
+    {
+      "id": "florina",
+      "name": "Florina",
+      "city": "Florina",
+      "region": "eunuts3:EL533",
+      "coord": [
+        40.778539,
+        21.382093
+      ]
+    },
+    {
+      "id": "kastoria",
+      "name": "Kastoria",
+      "city": "Kastoria",
+      "region": "eunuts3:EL532",
+      "coord": [
+        40.504761,
+        21.247471
+      ]
+    }
+  ]
+}

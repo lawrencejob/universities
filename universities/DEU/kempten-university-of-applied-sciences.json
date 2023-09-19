@@ -1,0 +1,22 @@
+{
+  "id": "kempten-university-of-applied-sciences",
+  "name": "Kempten University of Applied Sciences",
+  "nameLocal": "Hochschule für angewandte Wissenschaften Kempten",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kempten\n87435",
+  "city": "Kempten",
+  "region": "eunuts3:DE273",
+  "coord": [
+    47.715982,
+    10.313844
+  ],
+  "founded": "1977",
+  "web": "http://www.hochschule-kempten.de",
+  "references": [
+    "eter:DE0229",
+    "ror:https://ror.org/02m4p8096",
+    "whed:IAU-007387"
+  ],
+  "approximatePopulation": 5728,
+  "shortName": "HS Kempten"
+}

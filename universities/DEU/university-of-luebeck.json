@@ -1,0 +1,21 @@
+{
+  "id": "university-of-luebeck",
+  "name": "University of Lübeck",
+  "nameLocal": "Universität Lübeck",
+  "countryIsoAlpha3": "DEU",
+  "address": "Lübeck\n23562",
+  "city": "Lübeck",
+  "region": "eunuts3:DEF03",
+  "coord": [
+    53.839042,
+    10.708686
+  ],
+  "founded": "1964",
+  "web": "http://www.uni-lübeck.de",
+  "references": [
+    "eter:DE0106",
+    "ror:https://ror.org/00t3r8h32",
+    "whed:IAU-019376"
+  ],
+  "approximatePopulation": 4948
+}

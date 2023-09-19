@@ -1,0 +1,22 @@
+{
+  "id": "conservatoire-royal-de-liege",
+  "name": "Conservatoire royal de Liège",
+  "nameLocal": "Conservatoire royal de musique de Liège",
+  "countryIsoAlpha3": "BEL",
+  "address": "Liège\n4000",
+  "city": "Liège",
+  "region": "eunuts3:BE332",
+  "coord": [
+    50.635406,
+    5.570046
+  ],
+  "founded": "1830",
+  "web": "http://www.crlg.be",
+  "references": [
+    "eter:BE0036",
+    "ror:https://ror.org/01zb1m871",
+    "whed:IAU-003187"
+  ],
+  "approximatePopulation": 351,
+  "shortName": "CRLG"
+}

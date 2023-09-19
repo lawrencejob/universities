@@ -1,0 +1,20 @@
+{
+  "id": "luxembourg-school-of-business",
+  "name": "Luxembourg  School of Business",
+  "nameLocal": "Luxembourg  School of Business",
+  "countryIsoAlpha3": "LUX",
+  "address": "Luxembourg\n1450",
+  "city": "Luxembourg",
+  "region": "eunuts3:LU000",
+  "coord": [
+    49.607038,
+    6.108133
+  ],
+  "founded": "2014",
+  "web": "https://luxsb.lu/",
+  "references": [
+    "eter:LU0003",
+    "ror:https://ror.org/0096z2k33"
+  ],
+  "shortName": "LSB"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-urbino-carlo-bo",
+  "name": "University of Urbino Carlo Bo",
+  "nameLocal": "Università degli Studi di URBINO \"Carlo BO\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Urbino\n61029",
+  "city": "Urbino",
+  "region": "eunuts3:ITI31",
+  "coord": [
+    43.723227,
+    12.636867
+  ],
+  "founded": "1506",
+  "web": "http://www.uniurb.it",
+  "references": [
+    "eter:IT0089",
+    "ror:https://ror.org/04q4kt073",
+    "whed:IAU-018758"
+  ],
+  "approximatePopulation": 15137,
+  "shortName": "UNIURB"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ruhr-west-university-of-applied-sciences",
+  "name": "Ruhr West University of Applied Sciences",
+  "nameLocal": "Hochschule Ruhr West (HRW)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mülheim an der Ruhr\n45479",
+  "city": "Mülheim an der Ruhr",
+  "region": "eunuts3:DEA16",
+  "coord": [
+    51.427149,
+    6.860292
+  ],
+  "founded": "2009",
+  "web": "https://www.hochschule-ruhr-west.de/",
+  "references": [
+    "eter:DE0422",
+    "ror:https://ror.org/02nkxrq89",
+    "whed:IAU-007462"
+  ],
+  "approximatePopulation": 6602,
+  "shortName": "HRW",
+  "campuses": [
+    {
+      "id": "muelheim-an-der-ruhr",
+      "type": "primary",
+      "name": "Mülheim an der Ruhr",
+      "city": "Mülheim an der Ruhr",
+      "coord": [
+        51.427149,
+        6.860292
+      ],
+      "region": "eunuts3:DEA16"
+    },
+    {
+      "id": "bottrop",
+      "name": "Bottrop",
+      "city": "Bottrop",
+      "region": "eunuts3:DEA31",
+      "coord": [
+        51.528034,
+        6.926805
+      ]
+    }
+  ]
+}

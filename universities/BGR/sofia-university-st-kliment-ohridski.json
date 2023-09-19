@@ -1,0 +1,23 @@
+{
+  "id": "sofia-university-st-kliment-ohridski",
+  "name": "Sofia University St. Kliment Ohridski",
+  "nameLocal": "Софийски университет \"Св. Климент Охридски\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.693508,
+    23.334793
+  ],
+  "founded": "1888",
+  "web": "http://www.uni-sofia.bg/index.php/eng",
+  "references": [
+    "eter:BG0026",
+    "ror:https://ror.org/02jv3k292",
+    "whed:IAU-015509",
+    "eualliance:INT6041"
+  ],
+  "approximatePopulation": 22453,
+  "shortName": "SU/UNI - Sofia"
+}

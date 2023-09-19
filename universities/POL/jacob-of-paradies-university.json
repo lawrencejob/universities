@@ -1,0 +1,21 @@
+{
+  "id": "jacob-of-paradies-university",
+  "name": "The Jacob of Paradies University",
+  "nameLocal": "Akademia im. Jakuba z Paradyża",
+  "countryIsoAlpha3": "POL",
+  "address": "Gorzów\n66-400",
+  "city": "Gorzów",
+  "region": "eunuts3:PL431",
+  "coord": [
+    52.732004,
+    15.252166
+  ],
+  "founded": "1998",
+  "web": "http://ajp.edu.pl/",
+  "references": [
+    "eter:PL0109",
+    "ror:https://ror.org/025c3rs34",
+    "whed:IAU-013354"
+  ],
+  "approximatePopulation": 2040
+}

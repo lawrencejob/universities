@@ -1,0 +1,44 @@
+{
+  "id": "wittenborg-university-of-applied-sciences",
+  "name": "Wittenborg University of Applied Sciences",
+  "nameLocal": "Wittenborg University of Applied Sciences",
+  "countryIsoAlpha3": "NLD",
+  "address": "Apeldoorn\n7311 PE",
+  "city": "Apeldoorn",
+  "region": "eunuts3:NL329",
+  "coord": [
+    52.208837,
+    5.967427
+  ],
+  "founded": "1987",
+  "web": "https://www.wittenborg.eu",
+  "references": [
+    "eter:NL0805",
+    "whed:IAU-007489"
+  ],
+  "approximatePopulation": 1085,
+  "shortName": "WUAS",
+  "campuses": [
+    {
+      "id": "apeldoorn",
+      "type": "primary",
+      "name": "Apeldoorn",
+      "city": "Apeldoorn",
+      "coord": [
+        52.208837,
+        5.967427
+      ],
+      "region": "eunuts3:NL329"
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "city": "Amsterdam",
+      "region": "eunuts3:NL329",
+      "coord": [
+        52.30795,
+        49.4105
+      ]
+    }
+  ]
+}

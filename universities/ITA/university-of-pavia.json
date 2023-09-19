@@ -1,0 +1,46 @@
+{
+  "id": "university-of-pavia",
+  "name": "University of Pavia",
+  "nameLocal": "Università degli Studi di PAVIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pavia\n27100",
+  "city": "Pavia",
+  "region": "eunuts3:ITC48",
+  "coord": [
+    45.187054,
+    9.157137
+  ],
+  "founded": "1361",
+  "web": "http://www.unipv.it",
+  "references": [
+    "eter:IT0054",
+    "ror:https://ror.org/00s6t1f81",
+    "whed:IAU-018791",
+    "eualliance:INT6026"
+  ],
+  "approximatePopulation": 26047,
+  "shortName": "UNIPV",
+  "campuses": [
+    {
+      "id": "pavia",
+      "type": "primary",
+      "name": "Pavia",
+      "city": "Pavia",
+      "coord": [
+        45.187054,
+        9.157137
+      ],
+      "region": "eunuts3:ITC48"
+    },
+    {
+      "id": "cremona",
+      "name": "Cremona",
+      "city": "Cremona",
+      "region": "eunuts3:ITC4A",
+      "coord": [
+        45.139577,
+        10.015785
+      ]
+    }
+  ]
+}

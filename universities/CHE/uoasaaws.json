@@ -1,0 +1,85 @@
+{
+  "id": "uoasaaws",
+  "name": "University of Applied Sciences and Arts Western Switzerland",
+  "nameLocal": "Haute Ecole Spécialisée de la Suisse Occidentale",
+  "countryIsoAlpha3": "CHE",
+  "address": "Délémont\n2800",
+  "city": "Délémont",
+  "region": "eunuts3:CH025",
+  "coord": [
+    47.362533,
+    7.352284
+  ],
+  "founded": "1997",
+  "web": "http://www.hes-so.ch",
+  "references": [
+    "eter:CH0014",
+    "ror:https://ror.org/01xkakk17",
+    "whed:IAU-007097"
+  ],
+  "approximatePopulation": 21508,
+  "shortName": "HESSO",
+  "campuses": [
+    {
+      "id": "delemont",
+      "type": "primary",
+      "name": "Délémont",
+      "city": "Délémont",
+      "coord": [
+        47.362533,
+        7.352284
+      ],
+      "region": "eunuts3:CH025"
+    },
+    {
+      "id": "neuchatel",
+      "name": "Neuchâtel",
+      "city": "Neuchâtel",
+      "region": "eunuts3:CH024",
+      "coord": [
+        46.997606,
+        6.938739
+      ]
+    },
+    {
+      "id": "fribourg",
+      "name": "Fribourg",
+      "city": "Fribourg",
+      "region": "eunuts3:CH022",
+      "coord": [
+        46.793393,
+        7.159078
+      ]
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "city": "Geneva",
+      "region": "eunuts3:CH013",
+      "coord": [
+        46.174563,
+        6.139652
+      ]
+    },
+    {
+      "id": "sion",
+      "name": "Sion",
+      "city": "Sion",
+      "region": "eunuts3:CH012",
+      "coord": [
+        46.241094,
+        7.360131
+      ]
+    },
+    {
+      "id": "lausanne",
+      "name": "Lausanne",
+      "city": "Lausanne",
+      "region": "eunuts3:CH011",
+      "coord": [
+        46.523103,
+        6.6104
+      ]
+    }
+  ]
+}

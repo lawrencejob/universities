@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-sciences-technikum-vienna",
+  "name": "University of Applied Sciences Technikum Vienna",
+  "nameLocal": "Fachhochschule Technikum Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1200",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.239347,
+    16.377303
+  ],
+  "founded": "1994",
+  "web": "http://www.technikum-wien.at/",
+  "references": [
+    "eter:AT0064",
+    "ror:https://ror.org/04jsx0x49",
+    "whed:IAU-004970"
+  ],
+  "approximatePopulation": 4652
+}

@@ -1,0 +1,22 @@
+{
+  "id": "uoosmik",
+  "name": "University of Occupational Safety Management in Katowice",
+  "nameLocal": "Wyższa Szkoła Zarządzania Ochroną Pracy w Katowicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Katowice\n40-007",
+  "city": "Katowice",
+  "region": "eunuts3:PL22A",
+  "coord": [
+    50.259294,
+    19.028067
+  ],
+  "founded": "2002",
+  "web": "http://www.wszop.edu.pl",
+  "references": [
+    "eter:PL0439",
+    "ror:https://ror.org/033a3s432",
+    "whed:IAU-021567"
+  ],
+  "approximatePopulation": 1827,
+  "shortName": "WSZOP"
+}

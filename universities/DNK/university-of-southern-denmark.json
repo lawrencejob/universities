@@ -1,0 +1,95 @@
+{
+  "id": "university-of-southern-denmark",
+  "name": "University of Southern Denmark",
+  "nameLocal": "Syddansk Universitet",
+  "countryIsoAlpha3": "DNK",
+  "address": "Odense\n5230",
+  "city": "Odense",
+  "region": "eunuts3:DK031",
+  "coord": [
+    55.379062,
+    10.40334
+  ],
+  "founded": "1998",
+  "web": "http://www.sdu.dk/en/",
+  "references": [
+    "eter:DK0003",
+    "ror:https://ror.org/03yrrjy16",
+    "whed:IAU-016026"
+  ],
+  "approximatePopulation": 21452,
+  "shortName": "SDU",
+  "campuses": [
+    {
+      "id": "odense",
+      "type": "primary",
+      "name": "Odense",
+      "city": "Odense",
+      "coord": [
+        55.379062,
+        10.40334
+      ],
+      "region": "eunuts3:DK031"
+    },
+    {
+      "id": "copenhagen",
+      "name": "Copenhagen",
+      "city": "Copenhagen",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.679758,
+        12.563621
+      ]
+    },
+    {
+      "id": "kolding",
+      "name": "Kolding",
+      "city": "Kolding",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.487143,
+        9.482797
+      ]
+    },
+    {
+      "id": "slagelse",
+      "name": "Slagelse",
+      "city": "Slagelse",
+      "region": "eunuts3:DK022",
+      "coord": [
+        55.407185,
+        11.346925
+      ]
+    },
+    {
+      "id": "flensburg",
+      "name": "Flensburg",
+      "city": "Flensburg",
+      "region": "eunuts3:DE001",
+      "coord": [
+        54.77868,
+        9.43752
+      ]
+    },
+    {
+      "id": "sonderborg",
+      "name": "Sønderborg",
+      "city": "Sønderborg",
+      "region": "eunuts3:DE001",
+      "coord": [
+        55.49102556,
+        8.44957336
+      ]
+    },
+    {
+      "id": "esbjerg",
+      "name": "Esbjerg",
+      "city": "Esbjerg",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.491332,
+        8.445765
+      ]
+    }
+  ]
+}

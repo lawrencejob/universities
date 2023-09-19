@@ -1,0 +1,20 @@
+{
+  "id": "akkon-university-for-applied-sciences",
+  "name": "Akkon University for Applied Sciences",
+  "nameLocal": "Akkon HS Berlin (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n12099",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.455779,
+    13.394467
+  ],
+  "founded": "2009",
+  "web": "https://www.akkon-hochschule.de/",
+  "references": [
+    "eter:DE0430",
+    "whed:IAU-025933"
+  ],
+  "approximatePopulation": 930
+}

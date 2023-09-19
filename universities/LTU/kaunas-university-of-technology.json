@@ -1,0 +1,46 @@
+{
+  "id": "kaunas-university-of-technology",
+  "name": "Kaunas University of Technology",
+  "nameLocal": "Kauno technologijos universitetas",
+  "countryIsoAlpha3": "LTU",
+  "address": "Kaunas\n44249",
+  "city": "Kaunas",
+  "region": "eunuts3:LT022",
+  "coord": [
+    54.898991,
+    23.912825
+  ],
+  "founded": "1922",
+  "web": "http://www.ktu.lt",
+  "references": [
+    "eter:LT0008",
+    "ror:https://ror.org/01me6gb93",
+    "whed:IAU-010192",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": null,
+  "shortName": "KTU",
+  "campuses": [
+    {
+      "id": "kaunas",
+      "type": "primary",
+      "name": "Kaunas",
+      "city": "Kaunas",
+      "coord": [
+        54.898991,
+        23.912825
+      ],
+      "region": "eunuts3:LT022"
+    },
+    {
+      "id": "panevezys",
+      "name": "Panevezys",
+      "city": "Panevezys",
+      "region": "eunuts3:LT025",
+      "coord": [
+        55.720599,
+        24.342385
+      ]
+    }
+  ]
+}

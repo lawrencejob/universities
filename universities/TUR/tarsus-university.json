@@ -1,0 +1,20 @@
+{
+  "id": "tarsus-university",
+  "name": "Tarsus University",
+  "nameLocal": "Tarsus Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Mersin\n33400",
+  "city": "Mersin",
+  "region": "eunuts3:TR622",
+  "coord": [
+    36.95539247,
+    34.84915418
+  ],
+  "founded": "2018",
+  "web": "https://www.tarsus.edu.tr/Website/Default.aspx",
+  "references": [
+    "eter:TR0229",
+    "ror:https://ror.org/0397szj42"
+  ],
+  "approximatePopulation": 2518
+}

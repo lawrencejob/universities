@@ -1,0 +1,84 @@
+{
+  "id": "gdansk-school-of-banking",
+  "name": "Gdańsk School of Banking",
+  "nameLocal": "Wyższa Szkoła Bankowa w Gdańsku",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdańsk\n80-266",
+  "city": "Gdańsk",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.38902,
+    18.584447
+  ],
+  "founded": "1998",
+  "web": "https://www.wsb.pl/gdansk/",
+  "references": [
+    "eter:PL0247",
+    "ror:https://ror.org/01arx1p46"
+  ],
+  "approximatePopulation": 16387,
+  "shortName": "WSB Gdańsk",
+  "campuses": [
+    {
+      "id": "gdansk",
+      "type": "primary",
+      "name": "Gdańsk",
+      "city": "Gdańsk",
+      "coord": [
+        54.38902,
+        18.584447
+      ],
+      "region": "eunuts3:PL633"
+    },
+    {
+      "id": "bydgoszcz",
+      "name": "Bydgoszcz",
+      "city": "Bydgoszcz",
+      "region": "eunuts3:PL613",
+      "coord": [
+        53.120047,
+        18.056016
+      ]
+    },
+    {
+      "id": "chorzow",
+      "name": "Chorzów",
+      "city": "Chorzów",
+      "region": "eunuts3:PL22A",
+      "coord": [
+        50.278359,
+        18.956997
+      ]
+    },
+    {
+      "id": "opole",
+      "name": "Opole",
+      "city": "Opole",
+      "region": "eunuts3:PL524",
+      "coord": [
+        50.670119,
+        17.941134
+      ]
+    },
+    {
+      "id": "szczecin",
+      "name": "Szczecin",
+      "city": "Szczecin",
+      "region": "eunuts3:PL424",
+      "coord": [
+        53.441714,
+        14.529383
+      ]
+    },
+    {
+      "id": "warszawa",
+      "name": "Warszawa",
+      "city": "Warszawa",
+      "region": "eunuts3:PL911",
+      "coord": [
+        52.297768,
+        21.032547
+      ]
+    }
+  ]
+}

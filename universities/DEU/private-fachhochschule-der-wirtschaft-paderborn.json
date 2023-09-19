@@ -1,0 +1,75 @@
+{
+  "id": "private-fachhochschule-der-wirtschaft-paderborn",
+  "name": "Private Fachhochschule der Wirtschaft Paderborn",
+  "nameLocal": "Private Fachhochschule der Wirtschaft Paderborn",
+  "countryIsoAlpha3": "DEU",
+  "address": "Paderborn\n33102",
+  "city": "Paderborn",
+  "region": "eunuts3:DEA47",
+  "coord": [
+    51.731008,
+    8.736285
+  ],
+  "founded": "1992",
+  "web": "http://www.fhdw.de",
+  "references": [
+    "eter:DE0332",
+    "ror:https://ror.org/046ns5110",
+    "whed:IAU-004942"
+  ],
+  "approximatePopulation": 2072,
+  "shortName": "FHDW",
+  "campuses": [
+    {
+      "id": "paderborn",
+      "type": "primary",
+      "name": "Paderborn",
+      "city": "Paderborn",
+      "coord": [
+        51.731008,
+        8.736285
+      ],
+      "region": "eunuts3:DEA47"
+    },
+    {
+      "id": "bielefeld",
+      "name": "Bielefeld",
+      "city": "Bielefeld",
+      "region": "eunuts3:DEA41",
+      "coord": [
+        52.013462,
+        8.569012
+      ]
+    },
+    {
+      "id": "marburg",
+      "name": "Marburg",
+      "city": "Marburg",
+      "region": "eunuts3:DE724",
+      "coord": [
+        50.818292,
+        8.773603
+      ]
+    },
+    {
+      "id": "bergisch-gladbach",
+      "name": "Bergisch Gladbach",
+      "city": "Bergisch Gladbach",
+      "region": "eunuts3:DEA2B",
+      "coord": [
+        50.983832,
+        7.119594
+      ]
+    },
+    {
+      "id": "mettmann",
+      "name": "Mettmann",
+      "city": "Mettmann",
+      "region": "eunuts3:DEA1C",
+      "coord": [
+        51.251608,
+        6.951395
+      ]
+    }
+  ]
+}

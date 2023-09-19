@@ -1,0 +1,19 @@
+{
+  "id": "university-alfa-belgrade",
+  "name": "University Alfa Belgrade",
+  "nameLocal": "Алфа БК Универзитет",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "Belgrade",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.827221,
+    20.413297
+  ],
+  "founded": "2008",
+  "web": "http://www.alfa.edu.rs/",
+  "references": [
+    "eter:RS0015"
+  ],
+  "approximatePopulation": 930
+}

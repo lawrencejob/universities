@@ -1,0 +1,106 @@
+{
+  "id": "university-of-copenhagen",
+  "name": "University of Copenhagen",
+  "nameLocal": "Københavns Universitet",
+  "countryIsoAlpha3": "DNK",
+  "address": "Copenhagen\n1165",
+  "city": "Copenhagen",
+  "region": "eunuts3:DK011",
+  "coord": [
+    55.680428,
+    12.571031
+  ],
+  "founded": "1479",
+  "web": "http://www.ku.dk/english",
+  "references": [
+    "eter:DK0001",
+    "ror:https://ror.org/035b05819",
+    "whed:IAU-010745",
+    "eualliance:INT6001"
+  ],
+  "approximatePopulation": 37060,
+  "shortName": "KU",
+  "campuses": [
+    {
+      "id": "copenhagen",
+      "type": "primary",
+      "name": "Copenhagen",
+      "city": "Copenhagen",
+      "coord": [
+        55.680428,
+        12.571031
+      ],
+      "region": "eunuts3:DK011"
+    },
+    {
+      "id": "tastrup",
+      "name": "Tåstrup",
+      "city": "Tåstrup",
+      "region": "eunuts3:DK012",
+      "coord": [
+        55.6796,
+        12.5421
+      ]
+    },
+    {
+      "id": "fredensborg",
+      "name": "Fredensborg",
+      "city": "Fredensborg",
+      "region": "eunuts3:DK013",
+      "coord": [
+        55.988743,
+        12.346539
+      ]
+    },
+    {
+      "id": "copenhagen",
+      "name": "Copenhagen",
+      "city": "Copenhagen",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.69479,
+        12.56165
+      ]
+    },
+    {
+      "id": "copenhagen",
+      "name": "Copenhagen",
+      "city": "Copenhagen",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.98869,
+        12.34658
+      ]
+    },
+    {
+      "id": "copenhagen",
+      "name": "Copenhagen",
+      "city": "Copenhagen",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.66267,
+        12.58936
+      ]
+    },
+    {
+      "id": "frederiksberg",
+      "name": "Frederiksberg",
+      "city": "Frederiksberg",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.70256,
+        12.55954
+      ]
+    },
+    {
+      "id": "auning",
+      "name": "Auning",
+      "city": "Auning",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.43560837,
+        10.4326463
+      ]
+    }
+  ]
+}

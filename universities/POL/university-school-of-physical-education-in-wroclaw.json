@@ -1,0 +1,22 @@
+{
+  "id": "university-school-of-physical-education-in-wroclaw",
+  "name": "University School of Physical Education in Wrocław",
+  "nameLocal": "Akademia Wychowania Fizycznego we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n51-612",
+  "city": "Wrocław",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.1177,
+    17.090769
+  ],
+  "founded": "1946",
+  "web": "http://www.awf.wroc.pl",
+  "references": [
+    "eter:PL0040",
+    "ror:https://ror.org/03gn3ta84",
+    "whed:IAU-000672"
+  ],
+  "approximatePopulation": 3241,
+  "shortName": "AWF Wrocław"
+}

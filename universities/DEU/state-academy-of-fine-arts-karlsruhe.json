@@ -1,0 +1,21 @@
+{
+  "id": "state-academy-of-fine-arts-karlsruhe",
+  "name": "State Academy of Fine Arts Karlsruhe",
+  "nameLocal": "Staatliche Akademie der Bildenden Künste Karlsruhe",
+  "countryIsoAlpha3": "DEU",
+  "address": "Karlsruhe\n76133",
+  "city": "Karlsruhe",
+  "region": "eunuts3:DE122",
+  "coord": [
+    49.013043,
+    8.387318
+  ],
+  "founded": "1854",
+  "web": "http://www.kunstakademie-karlsruhe.de",
+  "references": [
+    "eter:DE0134",
+    "ror:https://ror.org/02hdve317",
+    "whed:IAU-015803"
+  ],
+  "approximatePopulation": 333
+}

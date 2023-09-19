@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-bonn-rhein-sieg",
+  "name": "University of Applied Sciences Bonn-Rhein-Sieg",
+  "nameLocal": "Hochschule Bonn-Rhein-Sieg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Sankt Augustin\n53757",
+  "city": "Sankt Augustin",
+  "region": "eunuts3:DEA2C",
+  "coord": [
+    50.779689,
+    7.182514
+  ],
+  "founded": "1995",
+  "web": "https://www.h-brs.de/en",
+  "references": [
+    "eter:DE0311",
+    "ror:https://ror.org/04m2anh63",
+    "whed:IAU-007371"
+  ],
+  "approximatePopulation": 9387,
+  "shortName": "HBRS"
+}

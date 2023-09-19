@@ -1,0 +1,74 @@
+{
+  "id": "seuohaswibno",
+  "name": "St. Elizabeth University of Health and Social Work in Bratislava, n. o.",
+  "nameLocal": "Vysoká Škola Zdravotníctva A Sociálnej Práce Sv. Alžbety v Bratislave, N.O.",
+  "countryIsoAlpha3": "SVK",
+  "address": "Bratislava\n810 00",
+  "city": "Bratislava",
+  "region": "eunuts3:SK010",
+  "coord": [
+    48.141854,
+    17.111244
+  ],
+  "founded": "2003",
+  "web": "http://www.vssvalzbety.sk",
+  "references": [
+    "eter:SK0011",
+    "whed:IAU-021101"
+  ],
+  "approximatePopulation": 7385,
+  "shortName": "VSZaSP",
+  "campuses": [
+    {
+      "id": "bratislava",
+      "type": "primary",
+      "name": "Bratislava",
+      "city": "Bratislava",
+      "coord": [
+        48.141854,
+        17.111244
+      ],
+      "region": "eunuts3:SK010"
+    },
+    {
+      "id": "kosice",
+      "name": "Košice",
+      "city": "Košice",
+      "region": "eunuts3:SK042",
+      "coord": [
+        48.72423,
+        21.256439
+      ]
+    },
+    {
+      "id": "piestany",
+      "name": "Piešťany",
+      "city": "Piešťany",
+      "region": "eunuts3:SK021",
+      "coord": [
+        48.590443,
+        17.833812
+      ]
+    },
+    {
+      "id": "banska-bystrica",
+      "name": "Banská Bystrica",
+      "city": "Banská Bystrica",
+      "region": "eunuts3:SK032",
+      "coord": [
+        48.760737,
+        19.168516
+      ]
+    },
+    {
+      "id": "trstena",
+      "name": "Trstená",
+      "city": "Trstená",
+      "region": "eunuts3:SK031",
+      "coord": [
+        49.360133,
+        19.615767
+      ]
+    }
+  ]
+}

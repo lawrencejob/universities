@@ -1,0 +1,19 @@
+{
+  "id": "music-conservatory-of-bologna-giovan-b-martini",
+  "name": "Music Conservatory of BOLOGNA \"Giovan B. Martini\"",
+  "nameLocal": "Conservatorio di BOLOGNA \"Giovan B. Martini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bologna\n40126",
+  "city": "Bologna",
+  "region": "eunuts3:ITH55",
+  "coord": [
+    44.495819,
+    11.350221
+  ],
+  "founded": "1804",
+  "web": "http://www.consbo.it/home",
+  "references": [
+    "eter:IT0147"
+  ],
+  "approximatePopulation": 581
+}

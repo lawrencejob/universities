@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-parma-arrigo-boito",
+  "name": "Music Conservatory of PARMA \"Arrigo Boito\"",
+  "nameLocal": "Conservatorio di PARMA \"Arrigo Boito\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Parma\n43121",
+  "city": "Parma",
+  "region": "eunuts3:ITH52",
+  "coord": [
+    44.79936,
+    10.324936
+  ],
+  "founded": "1855",
+  "web": "http://www.conservatorio.pr.it/",
+  "references": [
+    "eter:IT0176",
+    "ror:https://ror.org/007hhp583"
+  ],
+  "approximatePopulation": 760
+}

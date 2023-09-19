@@ -1,0 +1,45 @@
+{
+  "id": "andrzej-frycz-modrzewski-cracow-college",
+  "name": "Andrzej Frycz Modrzewski Cracow College",
+  "nameLocal": "Krakowska Akademia im. Andrzeja Frycza Modrzewskiego",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n30-705",
+  "city": "Kraków",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.051022,
+    19.965134
+  ],
+  "founded": "2000",
+  "web": "http://www.ka.edu.pl/",
+  "references": [
+    "eter:PL0072",
+    "ror:https://ror.org/03m9nwf24",
+    "whed:IAU-010559"
+  ],
+  "approximatePopulation": 8240,
+  "shortName": "KA",
+  "campuses": [
+    {
+      "id": "krakow",
+      "type": "primary",
+      "name": "Kraków",
+      "city": "Kraków",
+      "coord": [
+        50.051022,
+        19.965134
+      ],
+      "region": "eunuts3:PL213"
+    },
+    {
+      "id": "tychy",
+      "name": "Tychy",
+      "city": "Tychy",
+      "region": "eunuts3:PL22C",
+      "coord": [
+        50.120075,
+        18.98675
+      ]
+    }
+  ]
+}

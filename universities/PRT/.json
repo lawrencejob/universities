@@ -1,0 +1,21 @@
+{
+  "id": "",
+  "name": "",
+  "nameLocal": "Instituto Politécnico da Lusofonia",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1950-396",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7469444444444,
+    -9.1001944444444
+  ],
+  "founded": "2019",
+  "web": "https://www.ipluso.pt/",
+  "references": [
+    "eter:PT0150",
+    "whed:IAU-004597"
+  ],
+  "approximatePopulation": 793,
+  "shortName": "IPLUSO"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "soeamopaib",
+  "name": "School of Economics and Management of Public Administration in Bratislava",
+  "nameLocal": "Vysoká Škola Ekonómie A Manažmentu Verejnej Správy v Bratislave",
+  "countryIsoAlpha3": "SVK",
+  "address": "Bratislava\n821 07",
+  "city": "Bratislava",
+  "region": "eunuts3:SK010",
+  "coord": [
+    48.126287,
+    17.12314
+  ],
+  "founded": "2004",
+  "web": "http://www.vsemvs.sk",
+  "references": [
+    "eter:SK0022",
+    "ror:https://ror.org/0077sy889",
+    "whed:IAU-021078"
+  ],
+  "approximatePopulation": 1410,
+  "shortName": "VSEMVS"
+}

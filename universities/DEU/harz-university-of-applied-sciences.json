@@ -1,0 +1,21 @@
+{
+  "id": "harz-university-of-applied-sciences",
+  "name": "Harz University of Applied Sciences",
+  "nameLocal": "Hochschule Harz (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Wernigerode\n38855",
+  "city": "Wernigerode",
+  "region": "eunuts3:DEE09",
+  "coord": [
+    51.82723,
+    10.75975
+  ],
+  "founded": "1991",
+  "web": "http://www.hs-harz.de",
+  "references": [
+    "eter:DE0359",
+    "ror:https://ror.org/048yn7628",
+    "whed:IAU-007438"
+  ],
+  "approximatePopulation": 3268
+}

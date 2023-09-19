@@ -1,0 +1,22 @@
+{
+  "id": "hioiatsoa",
+  "name": "Higher Institute of Intercultural and Transdisciplinary Studies of Almada",
+  "nameLocal": "Instituto Superior de Estudos Interculturais e Transdisciplinares de Almada",
+  "countryIsoAlpha3": "PRT",
+  "address": "Almada\n2805-059",
+  "city": "Almada",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.6664,
+    -9.1769
+  ],
+  "founded": "1996",
+  "web": "https://ipiaget.org/iseit-ensino-universitario-almada/",
+  "references": [
+    "eter:PT0056",
+    "ror:https://ror.org/044k31203",
+    "whed:IAU-008799"
+  ],
+  "approximatePopulation": 471,
+  "shortName": "ISEIT"
+}

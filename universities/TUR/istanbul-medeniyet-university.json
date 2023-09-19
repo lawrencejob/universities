@@ -1,0 +1,22 @@
+{
+  "id": "istanbul-medeniyet-university",
+  "name": "İstanbul Medeniyet University",
+  "nameLocal": "İstanbul Medeniyet Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34000",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.995309,
+    29.064563
+  ],
+  "founded": "2010",
+  "web": "https://www.medeniyet.edu.tr/en",
+  "references": [
+    "eter:TR0055",
+    "ror:https://ror.org/05j1qpr59",
+    "whed:IAU-009658"
+  ],
+  "approximatePopulation": 11437,
+  "shortName": "IMU"
+}

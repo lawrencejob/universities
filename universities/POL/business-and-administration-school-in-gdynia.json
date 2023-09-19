@@ -1,0 +1,22 @@
+{
+  "id": "business-and-administration-school-in-gdynia",
+  "name": "Business and Administration School in Gdynia",
+  "nameLocal": "Wyższa Szkoła Administracji i Biznesu im. Eugeniusza Kwiatkowskiego w Gdyni",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdynia\n81-303",
+  "city": "Gdynia",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.507623,
+    18.530354
+  ],
+  "founded": "1994",
+  "web": "https://wsaib.pl/",
+  "references": [
+    "eter:PL0237",
+    "ror:https://ror.org/00jnbe692",
+    "whed:IAU-021372"
+  ],
+  "approximatePopulation": 3610,
+  "shortName": "UBA"
+}

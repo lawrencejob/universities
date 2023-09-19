@@ -1,0 +1,21 @@
+{
+  "id": "gaya-politechnic-superior-institute",
+  "name": "Gaya Politechnic Superior Institute",
+  "nameLocal": "Instituto Superior Politécnico Gaya",
+  "countryIsoAlpha3": "PRT",
+  "address": "Vila Nova de Gaia\n4400-103",
+  "city": "Vila Nova de Gaia",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.11968,
+    -8.623498
+  ],
+  "founded": "1990",
+  "web": "http://www.ispgaya.pt",
+  "references": [
+    "eter:PT0137",
+    "ror:https://ror.org/04k26n974"
+  ],
+  "approximatePopulation": 629,
+  "shortName": "ISPGaya"
+}

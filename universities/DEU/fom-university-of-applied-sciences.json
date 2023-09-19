@@ -1,0 +1,315 @@
+{
+  "id": "fom-university-of-applied-sciences",
+  "name": "FOM University of Applied Sciences",
+  "nameLocal": "Private Fachhochschule für Ökonomie und Management Essen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Essen\n45127",
+  "city": "Essen",
+  "region": "eunuts3:DEA13",
+  "coord": [
+    51.457002,
+    7.023428
+  ],
+  "founded": "1993",
+  "web": "http://www.fom.de",
+  "references": [
+    "eter:DE0327",
+    "ror:https://ror.org/05m3vpd98",
+    "whed:IAU-025955"
+  ],
+  "approximatePopulation": 56223,
+  "shortName": "FOM",
+  "campuses": [
+    {
+      "id": "essen",
+      "type": "primary",
+      "name": "Essen",
+      "city": "Essen",
+      "coord": [
+        51.457002,
+        7.023428
+      ],
+      "region": "eunuts3:DEA13"
+    },
+    {
+      "id": "aachen",
+      "name": "Aachen",
+      "city": "Aachen",
+      "region": "eunuts3:DEA2D",
+      "coord": [
+        50.780311,
+        6.104856
+      ]
+    },
+    {
+      "id": "augsburg",
+      "name": "Augsburg",
+      "city": "Augsburg",
+      "region": "eunuts3:DE271",
+      "coord": [
+        48.353197,
+        10.895898
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "city": "Berlin",
+      "region": "eunuts3:DE300",
+      "coord": [
+        52.511963,
+        13.316266
+      ]
+    },
+    {
+      "id": "bochum",
+      "name": "Bochum",
+      "city": "Bochum",
+      "region": "eunuts3:DEA51",
+      "coord": [
+        51.444635,
+        7.257844
+      ]
+    },
+    {
+      "id": "bonn",
+      "name": "Bonn",
+      "city": "Bonn",
+      "region": "eunuts3:DEA22",
+      "coord": [
+        50.718628,
+        7.14971
+      ]
+    },
+    {
+      "id": "bremen",
+      "name": "Bremen",
+      "city": "Bremen",
+      "region": "eunuts3:DE501",
+      "coord": [
+        53.541226,
+        8.580791
+      ]
+    },
+    {
+      "id": "cologne",
+      "name": "Cologne",
+      "city": "Cologne",
+      "region": "eunuts3:DEA23",
+      "coord": [
+        50.921897,
+        6.967956
+      ]
+    },
+    {
+      "id": "dortmund",
+      "name": "Dortmund",
+      "city": "Dortmund",
+      "region": "eunuts3:DEA52",
+      "coord": [
+        51.499727,
+        7.523124
+      ]
+    },
+    {
+      "id": "duisburg",
+      "name": "Duisburg",
+      "city": "Duisburg",
+      "region": "eunuts3:DEA12",
+      "coord": [
+        51.429986,
+        6.788177
+      ]
+    },
+    {
+      "id": "duesseldorf",
+      "name": "Düsseldorf",
+      "city": "Düsseldorf",
+      "region": "eunuts3:DEA11",
+      "coord": [
+        51.246469,
+        6.794212
+      ]
+    },
+    {
+      "id": "frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "city": "Frankfurt am Main",
+      "region": "eunuts3:DE712",
+      "coord": [
+        50.116324,
+        8.63247
+      ]
+    },
+    {
+      "id": "guetersloh",
+      "name": "Gütersloh",
+      "city": "Gütersloh",
+      "region": "eunuts3:DEA42",
+      "coord": [
+        51.897874,
+        8.35209
+      ]
+    },
+    {
+      "id": "hagen",
+      "name": "Hagen",
+      "city": "Hagen",
+      "region": "eunuts3:DEA53",
+      "coord": [
+        51.364357,
+        7.502385
+      ]
+    },
+    {
+      "id": "hamburg",
+      "name": "Hamburg",
+      "city": "Hamburg",
+      "region": "eunuts3:DE600",
+      "coord": [
+        53.568342,
+        9.969213
+      ]
+    },
+    {
+      "id": "hannover",
+      "name": "Hannover",
+      "city": "Hannover",
+      "region": "eunuts3:DE929",
+      "coord": [
+        52.378785,
+        9.747739
+      ]
+    },
+    {
+      "id": "karlsruhe",
+      "name": "Karlsruhe",
+      "city": "Karlsruhe",
+      "region": "eunuts3:DE122",
+      "coord": [
+        49.001958,
+        8.365012
+      ]
+    },
+    {
+      "id": "kassel",
+      "name": "Kassel",
+      "city": "Kassel",
+      "region": "eunuts3:DE731",
+      "coord": [
+        51.316766,
+        9.484107
+      ]
+    },
+    {
+      "id": "leipzig",
+      "name": "Leipzig",
+      "city": "Leipzig",
+      "region": "eunuts3:DED51",
+      "coord": [
+        51.342596,
+        12.374269
+      ]
+    },
+    {
+      "id": "mannheim",
+      "name": "Mannheim",
+      "city": "Mannheim",
+      "region": "eunuts3:DE126",
+      "coord": [
+        49.461264,
+        8.477356
+      ]
+    },
+    {
+      "id": "marl",
+      "name": "Marl",
+      "city": "Marl",
+      "region": "eunuts3:DEA36",
+      "coord": [
+        51.660897,
+        7.097175
+      ]
+    },
+    {
+      "id": "munich",
+      "name": "Munich",
+      "city": "Munich",
+      "region": "eunuts3:DE212",
+      "coord": [
+        48.142396,
+        11.555518
+      ]
+    },
+    {
+      "id": "muenster",
+      "name": "Münster",
+      "city": "Münster",
+      "region": "eunuts3:DEA33",
+      "coord": [
+        51.934121,
+        7.652616
+      ]
+    },
+    {
+      "id": "neuss",
+      "name": "Neuss",
+      "city": "Neuss",
+      "region": "eunuts3:DEA1D",
+      "coord": [
+        51.19128,
+        6.709602
+      ]
+    },
+    {
+      "id": "nuremberg",
+      "name": "Nuremberg",
+      "city": "Nuremberg",
+      "region": "eunuts3:DE254",
+      "coord": [
+        49.445553,
+        11.071523
+      ]
+    },
+    {
+      "id": "siegen",
+      "name": "Siegen",
+      "city": "Siegen",
+      "region": "eunuts3:DEA5A",
+      "coord": [
+        50.908562,
+        8.007645
+      ]
+    },
+    {
+      "id": "stuttgart",
+      "name": "Stuttgart",
+      "city": "Stuttgart",
+      "region": "eunuts3:DE111",
+      "coord": [
+        48.770684,
+        9.159448
+      ]
+    },
+    {
+      "id": "wesel",
+      "name": "Wesel",
+      "city": "Wesel",
+      "region": "eunuts3:DEA1F",
+      "coord": [
+        51.6566,
+        6.6113
+      ]
+    },
+    {
+      "id": "wuppertal",
+      "name": "Wuppertal",
+      "city": "Wuppertal",
+      "region": "eunuts3:DEA1A",
+      "coord": [
+        51.259042,
+        7.144879
+      ]
+    }
+  ]
+}

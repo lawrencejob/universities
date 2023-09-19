@@ -1,23 +1,23 @@
 {
   "id": "trinity-college-dublin",
   "name": "Trinity College Dublin",
-  "shortName": "TCD",
-  "web": "https://tcd.ie",
-  "founded": "1592",
-  "approximatePopulation": 17154,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    53.34381,
-    -6.25462
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Trinity College Dublin",
   "countryIsoAlpha3": "IRL",
-  "nearestCity": "Dublin, Co. Dublin",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Dublin\nD02 PN40",
+  "city": "Dublin",
+  "region": "eunuts3:IE061",
+  "coord": [
+    53.343794,
+    -6.254572
+  ],
+  "founded": "1592",
+  "web": "http://www.tcd.ie",
+  "references": [
+    "eter:IE0004",
+    "ror:https://ror.org/02tyrky19",
+    "whed:IAU-002879",
+    "eualliance:INT6003"
+  ],
+  "approximatePopulation": 16450,
+  "shortName": "TCD"
 }

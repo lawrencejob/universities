@@ -1,0 +1,21 @@
+{
+  "id": "state-higher-vocational-school-in-raciborz",
+  "name": "State Higher Vocational School in Racibórz",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa w Raciborzu",
+  "countryIsoAlpha3": "POL",
+  "address": "Racibórz\n47-400",
+  "city": "Racibórz",
+  "region": "eunuts3:PL227",
+  "coord": [
+    50.086688,
+    18.205428
+  ],
+  "founded": "2002",
+  "web": "http://www.pwsz.raciborz.edu.pl/",
+  "references": [
+    "eter:PL0116",
+    "ror:https://ror.org/04age2m32",
+    "whed:IAU-013362"
+  ],
+  "approximatePopulation": 1250
+}

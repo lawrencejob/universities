@@ -1,0 +1,22 @@
+{
+  "id": "university-of-warmia-and-mazury-in-olsztyn",
+  "name": "University of Warmia and Mazury in Olsztyn",
+  "nameLocal": "Uniwersytet Warmińsko-Mazurski w Olsztynie",
+  "countryIsoAlpha3": "POL",
+  "address": "Olsztyn\n10-724",
+  "city": "Olsztyn",
+  "region": "eunuts3:PL622",
+  "coord": [
+    53.760188,
+    20.46078
+  ],
+  "founded": "1999",
+  "web": "http://www.uwm.edu.pl",
+  "references": [
+    "eter:PL0212",
+    "ror:https://ror.org/05s4feg49",
+    "whed:IAU-020742"
+  ],
+  "approximatePopulation": 17689,
+  "shortName": "UWM"
+}

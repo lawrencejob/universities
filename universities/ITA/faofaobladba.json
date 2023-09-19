@@ -1,0 +1,20 @@
+{
+  "id": "faofaobladba",
+  "name": "Free Academy of fine arts of BRESCIA \"LABA\" - libera accademia di belle arti",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di BRESCIA \"LABA\" - libera accademia di belle arti",
+  "countryIsoAlpha3": "ITA",
+  "address": "Brescia\n25128",
+  "city": "Brescia",
+  "region": "eunuts3:ITC47",
+  "coord": [
+    45.559735,
+    10.203251
+  ],
+  "founded": "2000",
+  "web": "http://www.laba.edu",
+  "references": [
+    "eter:IT0119"
+  ],
+  "approximatePopulation": 1153,
+  "shortName": "LABA"
+}

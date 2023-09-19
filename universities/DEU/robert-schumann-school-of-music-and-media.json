@@ -1,0 +1,22 @@
+{
+  "id": "robert-schumann-school-of-music-and-media",
+  "name": "Robert Schumann School of Music and Media",
+  "nameLocal": "Robert-Schumann-Hochschule Düsseldorf",
+  "countryIsoAlpha3": "DEU",
+  "address": "Düsseldorf\n40476",
+  "city": "Düsseldorf",
+  "region": "eunuts3:DEA11",
+  "coord": [
+    51.242559,
+    6.772534
+  ],
+  "founded": "1972",
+  "web": "http://www.rsh-duesseldorf.de",
+  "references": [
+    "eter:DE0165",
+    "ror:https://ror.org/04e1yzk82",
+    "whed:IAU-014039"
+  ],
+  "approximatePopulation": 976,
+  "shortName": "RSH Dusseldorf"
+}

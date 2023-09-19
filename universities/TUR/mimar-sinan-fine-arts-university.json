@@ -1,0 +1,22 @@
+{
+  "id": "mimar-sinan-fine-arts-university",
+  "name": "Mimar Sinan Fine Arts University",
+  "nameLocal": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34427",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.029487,
+    28.988688
+  ],
+  "founded": "1882",
+  "web": "http://www.msgsu.edu.tr/",
+  "references": [
+    "eter:TR0075",
+    "ror:https://ror.org/04e9czp26",
+    "whed:IAU-011684"
+  ],
+  "approximatePopulation": 9469,
+  "shortName": "MSGSÜ"
+}

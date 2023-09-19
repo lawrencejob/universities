@@ -1,0 +1,21 @@
+{
+  "id": "dthftlf",
+  "name": "Deutsche Telekom Hochschule für Telekommunikation, Leipzig (Priv. FH)",
+  "nameLocal": "Deutsche Telekom Hochschule für Telekommunikation, Leipzig (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Leipzig\n04277",
+  "city": "Leipzig",
+  "region": "eunuts3:DED51",
+  "coord": [
+    49.503063,
+    5.976128
+  ],
+  "founded": "1954",
+  "web": "http://www.hft-leipzig.de",
+  "references": [
+    "eter:DE0353",
+    "ror:https://ror.org/05k9vmz93"
+  ],
+  "approximatePopulation": 290,
+  "shortName": "HfTL"
+}

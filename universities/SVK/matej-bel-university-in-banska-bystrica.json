@@ -1,0 +1,22 @@
+{
+  "id": "matej-bel-university-in-banska-bystrica",
+  "name": "Matej Bel University in Banská Bystrica",
+  "nameLocal": "Univerzita Mateja Bela v Banskej Bystrici",
+  "countryIsoAlpha3": "SVK",
+  "address": "Banská Bystrica\n974 01",
+  "city": "Banská Bystrica",
+  "region": "eunuts3:SK032",
+  "coord": [
+    48.733366,
+    19.145616
+  ],
+  "founded": "1992",
+  "web": "http://www.umb.sk/en/",
+  "references": [
+    "eter:SK0014",
+    "ror:https://ror.org/016e5hy63",
+    "whed:IAU-020674"
+  ],
+  "approximatePopulation": 6793,
+  "shortName": "UMB"
+}

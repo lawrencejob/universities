@@ -1,0 +1,21 @@
+{
+  "id": "frankfurt-university",
+  "name": "Frankfurt University",
+  "nameLocal": "Johann Wolfgang Goethe-Universität Frankfurt am Main",
+  "countryIsoAlpha3": "DEU",
+  "address": "Frankfurt am Main\n60323",
+  "city": "Frankfurt am Main",
+  "region": "eunuts3:DE712",
+  "coord": [
+    50.125492,
+    8.667547
+  ],
+  "founded": "1914",
+  "web": "http://www.goethe-university-frankfurt.de/en?locale=en",
+  "references": [
+    "eter:DE0048",
+    "ror:https://ror.org/04cvxnb49"
+  ],
+  "approximatePopulation": 43396,
+  "shortName": "JWGU"
+}

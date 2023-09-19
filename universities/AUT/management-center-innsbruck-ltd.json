@@ -1,0 +1,23 @@
+{
+  "id": "management-center-innsbruck-ltd",
+  "name": "Management Center Innsbruck Ltd.",
+  "nameLocal": "MCI - Management Center Innsbruck Internationale Hochschule GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Innsbruck\n6020",
+  "city": "Innsbruck",
+  "region": "eunuts3:AT332",
+  "coord": [
+    47.269325,
+    11.398077
+  ],
+  "founded": "1996",
+  "web": "http://www.mci.edu/de/",
+  "references": [
+    "eter:AT0054",
+    "ror:https://ror.org/021kg9v06",
+    "whed:IAU-011328",
+    "eualliance:INT6042"
+  ],
+  "approximatePopulation": 3527,
+  "shortName": "MCI"
+}

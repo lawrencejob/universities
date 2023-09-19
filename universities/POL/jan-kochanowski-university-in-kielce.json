@@ -1,0 +1,22 @@
+{
+  "id": "jan-kochanowski-university-in-kielce",
+  "name": "Jan Kochanowski University in Kielce",
+  "nameLocal": "Uniwersytet im. Jana Kochanowskiego w Kielcach",
+  "countryIsoAlpha3": "POL",
+  "address": "Kielce\n25-369",
+  "city": "Kielce",
+  "region": "eunuts3:PL721",
+  "coord": [
+    50.866673,
+    20.637352
+  ],
+  "founded": "1969",
+  "web": "http://www.ujk.edu.pl",
+  "references": [
+    "eter:PL0189",
+    "ror:https://ror.org/00krbh354",
+    "whed:IAU-020716"
+  ],
+  "approximatePopulation": 10663,
+  "shortName": "UJK"
+}

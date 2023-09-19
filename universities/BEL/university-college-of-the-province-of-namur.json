@@ -1,0 +1,45 @@
+{
+  "id": "university-college-of-the-province-of-namur",
+  "name": "University College of the Province of Namur",
+  "nameLocal": "Haute Ecole de la Province de Namur",
+  "countryIsoAlpha3": "BEL",
+  "address": "Namur\n5000",
+  "city": "Namur",
+  "region": "eunuts3:BE352",
+  "coord": [
+    50.4653515,
+    4.8395318
+  ],
+  "founded": "1995",
+  "web": "http://www.hepn.be/",
+  "references": [
+    "eter:BE0020",
+    "ror:https://ror.org/03d1maw17",
+    "whed:IAU-007066"
+  ],
+  "approximatePopulation": 1304,
+  "shortName": "HEPN",
+  "campuses": [
+    {
+      "id": "namur",
+      "type": "primary",
+      "name": "Namur",
+      "city": "Namur",
+      "coord": [
+        50.4653515,
+        4.8395318
+      ],
+      "region": "eunuts3:BE352"
+    },
+    {
+      "id": "ciney",
+      "name": "Ciney",
+      "city": "Ciney",
+      "region": "eunuts3:BE351",
+      "coord": [
+        50.3056773,
+        5.0978708
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "medical-university-of-graz",
+  "name": "Medical University of Graz",
+  "nameLocal": "Medizinische Universität Graz",
+  "countryIsoAlpha3": "AUT",
+  "address": "Graz\n8010",
+  "city": "Graz",
+  "region": "eunuts3:AT221",
+  "coord": [
+    47.080202,
+    15.471401
+  ],
+  "founded": "2004",
+  "web": "http://www.medunigraz.at/en/",
+  "references": [
+    "eter:AT0015",
+    "ror:https://ror.org/02n0bts35",
+    "whed:IAU-011526"
+  ],
+  "approximatePopulation": 3507,
+  "shortName": "MedUni Graz"
+}

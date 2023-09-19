@@ -1,0 +1,20 @@
+{
+  "id": "bbaaaoasb",
+  "name": "Belgrade Business and Arts Academy of Applied Studies  Belgrade",
+  "nameLocal": "Београдска академија пословних и уметничких струковних студија",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "Belgrade",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.8043967250585,
+    20.4810520387563
+  ],
+  "founded": "2020",
+  "web": "https://www.bpa.edu.rs/",
+  "references": [
+    "eter:RS0050"
+  ],
+  "approximatePopulation": 3090,
+  "shortName": "BPA"
+}

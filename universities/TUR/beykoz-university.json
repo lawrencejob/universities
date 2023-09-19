@@ -1,0 +1,20 @@
+{
+  "id": "beykoz-university",
+  "name": "Beykoz University",
+  "nameLocal": "Beykoz Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34805",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.095768,
+    29.092072
+  ],
+  "founded": "2008",
+  "web": "https://www.beykoz.edu.tr/",
+  "references": [
+    "eter:TR0167",
+    "ror:https://ror.org/01wmq0x68"
+  ],
+  "approximatePopulation": 4940
+}

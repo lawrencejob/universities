@@ -1,0 +1,46 @@
+{
+  "id": "ulb",
+  "name": "ULB",
+  "nameLocal": "Université libre de Bruxelles",
+  "countryIsoAlpha3": "BEL",
+  "address": "Brussels\n1050",
+  "city": "Brussels",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.8119483,
+    4.3826169
+  ],
+  "founded": "1834",
+  "web": "http://www.ulb.ac.be/",
+  "references": [
+    "eter:BE0010",
+    "ror:https://ror.org/01r9htc13",
+    "whed:IAU-019756",
+    "eualliance:INT6005"
+  ],
+  "approximatePopulation": 32829,
+  "shortName": "ULB",
+  "campuses": [
+    {
+      "id": "brussels",
+      "type": "primary",
+      "name": "Brussels",
+      "city": "Brussels",
+      "coord": [
+        50.8119483,
+        4.3826169
+      ],
+      "region": "eunuts3:BE100"
+    },
+    {
+      "id": "charleroi",
+      "name": "Charleroi",
+      "city": "Charleroi",
+      "region": "eunuts3:BE32B",
+      "coord": [
+        50.4717799,
+        4.4674995
+      ]
+    }
+  ]
+}

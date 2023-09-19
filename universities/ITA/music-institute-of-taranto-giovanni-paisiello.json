@@ -1,0 +1,19 @@
+{
+  "id": "music-institute-of-taranto-giovanni-paisiello",
+  "name": "Music Institute of TARANTO \"Giovanni Paisiello\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di TARANTO \"Giovanni Paisiello\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Taranto\n74123",
+  "city": "Taranto",
+  "region": "eunuts3:ITF43",
+  "coord": [
+    40.474488,
+    17.232451
+  ],
+  "founded": "1927",
+  "web": "http://www.paisiello.it",
+  "references": [
+    "eter:IT0214"
+  ],
+  "approximatePopulation": 229
+}

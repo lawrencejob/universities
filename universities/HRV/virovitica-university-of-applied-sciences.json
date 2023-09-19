@@ -1,0 +1,21 @@
+{
+  "id": "virovitica-university-of-applied-sciences",
+  "name": "Virovitica University of Applied Sciences",
+  "nameLocal": "Veleučilište u Virovitici",
+  "countryIsoAlpha3": "HRV",
+  "address": "Virovitica\n33000",
+  "city": "Virovitica",
+  "region": "eunuts3:HR022",
+  "coord": [
+    45.841854,
+    17.387174
+  ],
+  "founded": "2007",
+  "web": "http://www.vsmti.hr",
+  "references": [
+    "eter:HR0024",
+    "ror:https://ror.org/03e9akr35",
+    "whed:IAU-022621"
+  ],
+  "approximatePopulation": 372
+}

@@ -1,23 +1,23 @@
 {
   "id": "university-of-seville",
   "name": "University of Seville",
-  "shortName": "US",
-  "web": "https://us.es",
-  "founded": "1505",
-  "approximatePopulation": 50970,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    37.38074,
-    -5.99123
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidad de Sevilla",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Seville, Andalucia",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Seville\n41000",
+  "city": "Seville",
+  "region": "eunuts3:ES618",
+  "coord": [
+    37.38071,
+    -5.990835
+  ],
+  "founded": "1505",
+  "web": "http://www.us.es",
+  "references": [
+    "eter:ES0009",
+    "ror:https://ror.org/03yxnpp24",
+    "whed:IAU-017611",
+    "eualliance:INT6042"
+  ],
+  "approximatePopulation": 57733,
+  "shortName": "USE"
 }

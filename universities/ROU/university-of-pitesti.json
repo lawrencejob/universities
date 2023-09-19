@@ -1,0 +1,20 @@
+{
+  "id": "university-of-pitesti",
+  "name": "University of Pitesti",
+  "nameLocal": "Universitatea din Piteşti",
+  "countryIsoAlpha3": "ROU",
+  "address": "Pitesti\n110040",
+  "city": "Pitesti",
+  "region": "eunuts3:RO311",
+  "coord": [
+    44.854537,
+    24.881962
+  ],
+  "founded": "1991",
+  "web": "http://www.upit.ro",
+  "references": [
+    "eter:RO0003",
+    "ror:https://ror.org/058b16x44",
+    "whed:IAU-019433"
+  ]
+}

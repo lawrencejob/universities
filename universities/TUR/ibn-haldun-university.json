@@ -1,0 +1,22 @@
+{
+  "id": "ibn-haldun-university",
+  "name": "İbn Haldun University",
+  "nameLocal": "İbn Haldun Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34480",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.13906359,
+    28.79679007
+  ],
+  "founded": "2015",
+  "web": "https://www.ihu.edu.tr/en/",
+  "references": [
+    "eter:TR0212",
+    "ror:https://ror.org/02y5xdw18",
+    "whed:IAU-009553"
+  ],
+  "approximatePopulation": 1327,
+  "shortName": "IHU"
+}

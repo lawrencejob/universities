@@ -1,0 +1,21 @@
+{
+  "id": "lithuanian-maritime-academy",
+  "name": "Lithuanian Maritime Academy",
+  "nameLocal": "Lietuvos aukštoji jureivystes mokykla",
+  "countryIsoAlpha3": "LTU",
+  "address": "Klaipeda\n92123",
+  "city": "Klaipeda",
+  "region": "eunuts3:LT023",
+  "coord": [
+    55.71625,
+    21.12429
+  ],
+  "founded": "2001",
+  "web": "http://www.lajm.lt",
+  "references": [
+    "eter:LT0026",
+    "ror:https://ror.org/03hmgxr98"
+  ],
+  "approximatePopulation": 690,
+  "shortName": "LAJM"
+}

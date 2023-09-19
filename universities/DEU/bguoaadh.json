@@ -1,0 +1,22 @@
+{
+  "id": "bguoaadh",
+  "name": "Burg Giebichenstein University of Art and Design Halle",
+  "nameLocal": "Burg Giebichenstein Kunsthochschule Halle",
+  "countryIsoAlpha3": "DEU",
+  "address": "Halle (Saale)\n06108",
+  "city": "Halle (Saale)",
+  "region": "eunuts3:DEE02",
+  "coord": [
+    51.491473,
+    11.957568
+  ],
+  "founded": "1879",
+  "web": "http://www.burg-halle.de",
+  "references": [
+    "eter:DE0180",
+    "ror:https://ror.org/05re2x545",
+    "whed:IAU-001842"
+  ],
+  "approximatePopulation": 1165,
+  "shortName": "BURG Halle"
+}

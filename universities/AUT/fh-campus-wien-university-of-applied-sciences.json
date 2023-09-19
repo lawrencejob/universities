@@ -1,0 +1,44 @@
+{
+  "id": "fh-campus-wien-university-of-applied-sciences",
+  "name": "FH Campus Wien - University of Applied Sciences",
+  "nameLocal": "Fachhochschule Campus Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1100",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.157933,
+    16.381835
+  ],
+  "founded": "2001",
+  "web": "http://www.fh-campuswien.ac.at/",
+  "references": [
+    "eter:AT0058",
+    "ror:https://ror.org/003f4pg83",
+    "whed:IAU-004927"
+  ],
+  "approximatePopulation": 6804,
+  "campuses": [
+    {
+      "id": "vienna",
+      "type": "primary",
+      "name": "Vienna",
+      "city": "Vienna",
+      "coord": [
+        48.157933,
+        16.381835
+      ],
+      "region": "eunuts3:AT130"
+    },
+    {
+      "id": "linz",
+      "name": "Linz",
+      "city": "Linz",
+      "region": "eunuts3:AT312",
+      "coord": [
+        48.298488,
+        14.288114
+      ]
+    }
+  ]
+}

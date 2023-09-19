@@ -1,0 +1,22 @@
+{
+  "id": "arts-academy-of-arts",
+  "name": "Arts² Academy of Arts",
+  "nameLocal": "Arts²",
+  "countryIsoAlpha3": "BEL",
+  "address": "Mons\n7000",
+  "city": "Mons",
+  "region": "eunuts3:BE323",
+  "coord": [
+    50.4552803,
+    3.9531354
+  ],
+  "founded": "2011",
+  "web": "http://esapv.be/",
+  "references": [
+    "eter:BE0089",
+    "ror:https://ror.org/051e52h07",
+    "whed:IAU-004315"
+  ],
+  "approximatePopulation": 616,
+  "shortName": "Arts²"
+}

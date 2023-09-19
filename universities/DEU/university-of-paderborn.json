@@ -1,0 +1,21 @@
+{
+  "id": "university-of-paderborn",
+  "name": "University of Paderborn",
+  "nameLocal": "Universität Paderborn",
+  "countryIsoAlpha3": "DEU",
+  "address": "Paderborn\n33098",
+  "city": "Paderborn",
+  "region": "eunuts3:DEA47",
+  "coord": [
+    51.706522,
+    8.771477
+  ],
+  "founded": "1972",
+  "web": "http://www.uni-paderborn.de",
+  "references": [
+    "eter:DE0080",
+    "ror:https://ror.org/058kzsd48",
+    "whed:IAU-019357"
+  ],
+  "approximatePopulation": 19215
+}

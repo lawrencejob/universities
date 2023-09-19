@@ -1,0 +1,22 @@
+{
+  "id": "todor-kableshkov-higher-school-of-transport",
+  "name": "Todor Kableshkov Higher School of Transport",
+  "nameLocal": "Висше транспортно училище \"Тодор Каблешков\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.679081,
+    23.381867
+  ],
+  "founded": "1984",
+  "web": "http://old.vtu.bg",
+  "references": [
+    "eter:BG0040",
+    "ror:https://ror.org/02myn8n47",
+    "whed:IAU-020916"
+  ],
+  "approximatePopulation": 2033,
+  "shortName": "VTU"
+}

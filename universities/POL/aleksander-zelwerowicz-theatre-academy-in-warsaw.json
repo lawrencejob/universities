@@ -1,0 +1,21 @@
+{
+  "id": "aleksander-zelwerowicz-theatre-academy-in-warsaw",
+  "name": "The Aleksander Zelwerowicz Theatre Academy in Warsaw",
+  "nameLocal": "Akademia Teatralna im. Aleksandra Zelwerowicza w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n00-246",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.248428,
+    21.007083
+  ],
+  "founded": "1932",
+  "web": "http://akademia.at.edu.pl/",
+  "references": [
+    "eter:PL0033",
+    "ror:https://ror.org/01przwh33",
+    "whed:IAU-000664"
+  ],
+  "approximatePopulation": 392
+}

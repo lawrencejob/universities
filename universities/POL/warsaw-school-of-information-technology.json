@@ -1,0 +1,22 @@
+{
+  "id": "warsaw-school-of-information-technology",
+  "name": "Warsaw School of Information Technology",
+  "nameLocal": "Wyższa Szkoła Informatyki Stosowanej i Zarządzania w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n01-447",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.245909,
+    20.940271
+  ],
+  "founded": "1996",
+  "web": "http://www.wit.edu.pl/",
+  "references": [
+    "eter:PL0332",
+    "ror:https://ror.org/02wbgfm85",
+    "whed:IAU-021461"
+  ],
+  "approximatePopulation": 2992,
+  "shortName": "WIT"
+}

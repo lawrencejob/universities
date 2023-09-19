@@ -1,0 +1,22 @@
+{
+  "id": "clausthal-university-of-technology",
+  "name": "Clausthal University of Technology",
+  "nameLocal": "Technische Universität Clausthal",
+  "countryIsoAlpha3": "DEU",
+  "address": "Clausthal\n38678",
+  "city": "Clausthal",
+  "region": "eunuts3:DE916",
+  "coord": [
+    51.804557,
+    10.334145
+  ],
+  "founded": "1775",
+  "web": "http://www.tu-clausthal.de",
+  "references": [
+    "eter:DE0059",
+    "ror:https://ror.org/04qb8nc58",
+    "whed:IAU-016247"
+  ],
+  "approximatePopulation": 3204,
+  "shortName": "TU Clausthal"
+}

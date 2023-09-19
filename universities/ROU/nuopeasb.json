@@ -1,0 +1,22 @@
+{
+  "id": "nuopeasb",
+  "name": "National University of Physical Education and Sport, Bucharest",
+  "nameLocal": "Universitatea Naţională de Educaţie Fizică şi Sport din Bucureşti",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n011464",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.439725,
+    26.069446
+  ],
+  "founded": "2002",
+  "web": "http://unefsb.ro/",
+  "references": [
+    "eter:RO0045",
+    "ror:https://ror.org/05a3mms16",
+    "whed:IAU-019450"
+  ],
+  "approximatePopulation": 1521,
+  "shortName": "UNEFS"
+}

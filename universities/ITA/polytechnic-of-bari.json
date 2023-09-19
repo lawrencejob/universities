@@ -1,0 +1,55 @@
+{
+  "id": "polytechnic-of-bari",
+  "name": "Polytechnic of Bari",
+  "nameLocal": "Politecnico di BARI",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bari\n70126",
+  "city": "Bari",
+  "region": "eunuts3:ITF47",
+  "coord": [
+    41.108943,
+    16.878343
+  ],
+  "founded": "1991",
+  "web": "http://www.poliba.it",
+  "references": [
+    "eter:IT0004",
+    "ror:https://ror.org/03c44v465",
+    "whed:IAU-013580"
+  ],
+  "approximatePopulation": 10019,
+  "shortName": "POLIBA",
+  "campuses": [
+    {
+      "id": "bari",
+      "type": "primary",
+      "name": "Bari",
+      "city": "Bari",
+      "coord": [
+        41.108943,
+        16.878343
+      ],
+      "region": "eunuts3:ITF47"
+    },
+    {
+      "id": "foggia",
+      "name": "Foggia",
+      "city": "Foggia",
+      "region": "eunuts3:ITF46",
+      "coord": [
+        41.458436,
+        15.556874
+      ]
+    },
+    {
+      "id": "taranto",
+      "name": "Taranto",
+      "city": "Taranto",
+      "region": "eunuts3:ITF48",
+      "coord": [
+        40.526842,
+        17.284042
+      ]
+    }
+  ]
+}

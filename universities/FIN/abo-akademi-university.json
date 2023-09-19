@@ -1,0 +1,45 @@
+{
+  "id": "abo-akademi-university",
+  "name": "Åbo Akademi University",
+  "nameLocal": "Åbo Akademi",
+  "countryIsoAlpha3": "FIN",
+  "address": "Turku\n20500",
+  "city": "Turku",
+  "region": "eunuts3:FI1C1",
+  "coord": [
+    60.450987,
+    22.2776
+  ],
+  "founded": "1918",
+  "web": "http://www.abo.fi/?lang=en",
+  "references": [
+    "eter:FI0003",
+    "ror:https://ror.org/029pk6x14",
+    "whed:IAU-000027"
+  ],
+  "approximatePopulation": 5089,
+  "shortName": "ÅA",
+  "campuses": [
+    {
+      "id": "turku",
+      "type": "primary",
+      "name": "Turku",
+      "city": "Turku",
+      "coord": [
+        60.450987,
+        22.2776
+      ],
+      "region": "eunuts3:FI1C1"
+    },
+    {
+      "id": "vaasa",
+      "name": "Vaasa",
+      "city": "Vaasa",
+      "region": "eunuts3:FI195",
+      "coord": [
+        63.098123,
+        21.601212
+      ]
+    }
+  ]
+}

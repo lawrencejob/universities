@@ -1,0 +1,22 @@
+{
+  "id": "ledra-college",
+  "name": "Ledra College",
+  "nameLocal": "Ledra College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n2023",
+  "city": "Nicosia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.146823,
+    33.35485
+  ],
+  "founded": "2007",
+  "web": "http://ledra.ac.cy/",
+  "references": [
+    "eter:CY0037",
+    "ror:https://ror.org/05xjkag81",
+    "whed:IAU-022807"
+  ],
+  "approximatePopulation": 341,
+  "shortName": "LEDRA"
+}

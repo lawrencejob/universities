@@ -1,0 +1,44 @@
+{
+  "id": "catholic-university-college-vives-noord",
+  "name": "Catholic University College Vives Noord",
+  "nameLocal": "Katholieke Hogeschool Vives Noord",
+  "countryIsoAlpha3": "BEL",
+  "address": "Brugge\n8200",
+  "city": "Brugge",
+  "region": "eunuts3:BE251",
+  "coord": [
+    51.187424,
+    3.203423
+  ],
+  "founded": "1995",
+  "web": "http://www.vives.be",
+  "references": [
+    "eter:BE0074",
+    "ror:https://ror.org/0113zvv22"
+  ],
+  "approximatePopulation": 3800,
+  "shortName": "VIVES",
+  "campuses": [
+    {
+      "id": "brugge",
+      "type": "primary",
+      "name": "Brugge",
+      "city": "Brugge",
+      "coord": [
+        51.187424,
+        3.203423
+      ],
+      "region": "eunuts3:BE251"
+    },
+    {
+      "id": "oostende",
+      "name": "Oostende",
+      "city": "Oostende",
+      "region": "eunuts3:BE255",
+      "coord": [
+        51.225691,
+        2.925755
+      ]
+    }
+  ]
+}

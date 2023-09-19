@@ -1,0 +1,22 @@
+{
+  "id": "university-of-hradec-kralove",
+  "name": "University of Hradec Králové",
+  "nameLocal": "Univerzita Hradec Králové",
+  "countryIsoAlpha3": "CZE",
+  "address": "Hradec Králové\n500 03",
+  "city": "Hradec Králové",
+  "region": "eunuts3:CZ052",
+  "coord": [
+    50.208964,
+    15.830452
+  ],
+  "founded": "2000",
+  "web": "http://www.uhk.cz/",
+  "references": [
+    "eter:CZ0012",
+    "ror:https://ror.org/05k238v14",
+    "whed:IAU-020667"
+  ],
+  "approximatePopulation": 6127,
+  "shortName": "UHK"
+}

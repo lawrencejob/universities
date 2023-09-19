@@ -1,0 +1,22 @@
+{
+  "id": "university-of-muenster",
+  "name": "University of Münster",
+  "nameLocal": "Westfälische Wilhelms-Universität Münster",
+  "countryIsoAlpha3": "DEU",
+  "address": "Münster\n48149",
+  "city": "Münster",
+  "region": "eunuts3:DEA33",
+  "coord": [
+    51.963577,
+    7.61307
+  ],
+  "founded": "1780",
+  "web": "http://www.uni-muenster.de",
+  "references": [
+    "eter:DE0079",
+    "ror:https://ror.org/00pd74e08",
+    "whed:IAU-021234"
+  ],
+  "approximatePopulation": 40481,
+  "shortName": "WWU"
+}

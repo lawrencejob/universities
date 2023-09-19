@@ -1,0 +1,22 @@
+{
+  "id": "kocaeli-university",
+  "name": "Kocaeli University",
+  "nameLocal": "Kocaeli Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kocaeli\n41380",
+  "city": "Kocaeli",
+  "region": "eunuts3:TR421",
+  "coord": [
+    40.822762,
+    29.922097
+  ],
+  "founded": "1992",
+  "web": "http://www.kocaeli.edu.tr/int/index.php",
+  "references": [
+    "eter:TR0070",
+    "ror:https://ror.org/0411seq30",
+    "whed:IAU-010436"
+  ],
+  "approximatePopulation": 65862,
+  "shortName": "KOU"
+}

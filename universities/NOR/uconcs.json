@@ -1,0 +1,21 @@
+{
+  "id": "uconcs",
+  "name": "University college of Norwegian Correctional Service (KRUS)",
+  "nameLocal": "Kriminalomsorgens høgskole og utdanningssenter KRUS",
+  "countryIsoAlpha3": "NOR",
+  "address": "Lillestrøm\n2001",
+  "city": "Lillestrøm",
+  "region": "eunuts3:NO082",
+  "coord": [
+    59.957385,
+    11.051619
+  ],
+  "founded": "2012",
+  "web": "https://www.krus.no/",
+  "references": [
+    "eter:NO0075",
+    "ror:https://ror.org/05486d596"
+  ],
+  "approximatePopulation": 388,
+  "shortName": "KRUS"
+}

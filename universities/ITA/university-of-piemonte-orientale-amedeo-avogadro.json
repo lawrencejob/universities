@@ -1,0 +1,65 @@
+{
+  "id": "university-of-piemonte-orientale-amedeo-avogadro",
+  "name": "University of Piemonte Orientale \"Amedeo Avogadro\"",
+  "nameLocal": "Università degli Studi del PIEMONTE ORIENTALE \"Amedeo Avogadro\"-Vercelli",
+  "countryIsoAlpha3": "ITA",
+  "address": "Vercelli\n13100",
+  "city": "Vercelli",
+  "region": "eunuts3:ITC12",
+  "coord": [
+    45.327756,
+    8.424691
+  ],
+  "founded": "1998",
+  "web": "http://www.unipmn.it/",
+  "references": [
+    "eter:IT0093",
+    "ror:https://ror.org/04387x656",
+    "whed:IAU-018760"
+  ],
+  "approximatePopulation": 14482,
+  "shortName": "UNIPMN",
+  "campuses": [
+    {
+      "id": "vercelli",
+      "type": "primary",
+      "name": "Vercelli",
+      "city": "Vercelli",
+      "coord": [
+        45.327756,
+        8.424691
+      ],
+      "region": "eunuts3:ITC12"
+    },
+    {
+      "id": "alessandria",
+      "name": "Alessandria",
+      "city": "Alessandria",
+      "region": "eunuts3:ITC18",
+      "coord": [
+        44.908963,
+        8.615934
+      ]
+    },
+    {
+      "id": "novara",
+      "name": "Novara",
+      "city": "Novara",
+      "region": "eunuts3:ITC15",
+      "coord": [
+        45.449863,
+        8.638292
+      ]
+    },
+    {
+      "id": "asti",
+      "name": "Asti",
+      "city": "Asti",
+      "region": "eunuts3:ITC17",
+      "coord": [
+        44.902131,
+        8.210271
+      ]
+    }
+  ]
+}

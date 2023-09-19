@@ -1,0 +1,20 @@
+{
+  "id": "istanbul-university-cerrahpasa",
+  "name": "İstanbul University-Cerrahpaşa",
+  "nameLocal": "Istanbul Üniversitesi-Cerrahpaşa",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34320",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.9892866,
+    28.72581013
+  ],
+  "founded": "2018",
+  "web": "https://istanbulc.edu.tr",
+  "references": [
+    "eter:TR0217",
+    "ror:https://ror.org/01dzn5f42"
+  ],
+  "approximatePopulation": 31000
+}

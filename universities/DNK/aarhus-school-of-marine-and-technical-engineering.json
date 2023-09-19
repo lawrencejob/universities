@@ -1,0 +1,45 @@
+{
+  "id": "aarhus-school-of-marine-and-technical-engineering",
+  "name": "Aarhus School of Marine and Technical Engineering",
+  "nameLocal": "Aarhus Maskinmesterskole",
+  "countryIsoAlpha3": "DNK",
+  "address": "Aarhus\n8000",
+  "city": "Aarhus",
+  "region": "eunuts3:DK042",
+  "coord": [
+    56.159024,
+    10.21519867
+  ],
+  "founded": "1896",
+  "web": "https://aams.dk/en/",
+  "references": [
+    "eter:DK0039",
+    "ror:https://ror.org/05gs3fb07",
+    "whed:IAU-024220"
+  ],
+  "approximatePopulation": 891,
+  "shortName": "AAMS",
+  "campuses": [
+    {
+      "id": "aarhus",
+      "type": "primary",
+      "name": "Aarhus",
+      "city": "Aarhus",
+      "coord": [
+        56.159024,
+        10.21519867
+      ],
+      "region": "eunuts3:DK042"
+    },
+    {
+      "id": "viborg",
+      "name": "Viborg",
+      "city": "Viborg",
+      "region": "eunuts3:DK041",
+      "coord": [
+        56.453569,
+        9.401235
+      ]
+    }
+  ]
+}

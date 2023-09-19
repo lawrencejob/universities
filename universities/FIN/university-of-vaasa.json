@@ -1,0 +1,23 @@
+{
+  "id": "university-of-vaasa",
+  "name": "University of Vaasa",
+  "nameLocal": "Vaasan yliopisto",
+  "countryIsoAlpha3": "FIN",
+  "address": "Vaasa\n65101",
+  "city": "Vaasa",
+  "region": "eunuts3:FI195",
+  "coord": [
+    63.104345,
+    21.593229
+  ],
+  "founded": "1968",
+  "web": "http://www.uva.fi/en/",
+  "references": [
+    "eter:FI0013",
+    "ror:https://ror.org/03769b225",
+    "whed:IAU-020808",
+    "eualliance:INT6032"
+  ],
+  "approximatePopulation": 4875,
+  "shortName": "VY"
+}

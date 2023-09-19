@@ -1,0 +1,23 @@
+{
+  "id": "national-polytechnic-institute-of-toulouse",
+  "name": "National Polytechnic Institute of Toulouse",
+  "nameLocal": "Institut national polytechnique de Toulouse",
+  "countryIsoAlpha3": "FRA",
+  "address": "Toulouse\n31029",
+  "city": "Toulouse",
+  "region": "eunuts3:FRJ23",
+  "coord": [
+    43.555454,
+    1.503866
+  ],
+  "founded": "1969",
+  "web": "http://www.inp-toulouse.fr/",
+  "references": [
+    "eter:FR0037",
+    "ror:https://ror.org/033p9g875",
+    "whed:IAU-008088",
+    "eualliance:INT6045"
+  ],
+  "approximatePopulation": 6663,
+  "shortName": "INPT"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "swps-university-of-social-sciences-and-humanities",
+  "name": "SWPS University of Social Sciences and Humanities",
+  "nameLocal": "SWPS Uniwersytet Humanistycznospołeczny",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n03-815",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.248463,
+    21.065973
+  ],
+  "founded": "1996",
+  "web": "http://www.swps.pl/",
+  "references": [
+    "eter:PL0175",
+    "ror:https://ror.org/0407f1r36",
+    "whed:IAU-016050"
+  ],
+  "approximatePopulation": 18925,
+  "shortName": "SWPS",
+  "campuses": [
+    {
+      "id": "warszawa",
+      "type": "primary",
+      "name": "Warszawa",
+      "city": "Warszawa",
+      "coord": [
+        52.248463,
+        21.065973
+      ],
+      "region": "eunuts3:PL911"
+    },
+    {
+      "id": "poznan",
+      "name": "Poznań",
+      "city": "Poznań",
+      "region": "eunuts3:PL415",
+      "coord": [
+        52.401,
+        16.906691
+      ]
+    },
+    {
+      "id": "wroclaw",
+      "name": "Wrocław",
+      "city": "Wrocław",
+      "region": "eunuts3:PL514",
+      "coord": [
+        51.094909,
+        16.973568
+      ]
+    },
+    {
+      "id": "katowice",
+      "name": "Katowice",
+      "city": "Katowice",
+      "region": "eunuts3:PL22A",
+      "coord": [
+        50.273471,
+        19.061243
+      ]
+    },
+    {
+      "id": "sopot",
+      "name": "Sopot",
+      "city": "Sopot",
+      "region": "eunuts3:PL633",
+      "coord": [
+        54.431221,
+        18.567221
+      ]
+    }
+  ]
+}

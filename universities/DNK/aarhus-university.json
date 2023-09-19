@@ -1,23 +1,66 @@
 {
   "id": "aarhus-university",
   "name": "Aarhus University",
-  "shortName": "AU",
-  "web": "https://au.dk/en",
-  "founded": "1928",
-  "approximatePopulation": 26318,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    56.16813,
-    10.20296
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Aarhus Universitet",
   "countryIsoAlpha3": "DNK",
-  "nearestCity": "Aarhus",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Aarhus\n8000",
+  "city": "Aarhus",
+  "region": "eunuts3:DK042",
+  "coord": [
+    56.146047,
+    10.202726
+  ],
+  "founded": "1928",
+  "web": "http://www.au.dk/en/",
+  "references": [
+    "eter:DK0002",
+    "ror:https://ror.org/01aj84f44",
+    "whed:IAU-000015",
+    "eualliance:INT6024"
+  ],
+  "approximatePopulation": 32940,
+  "shortName": "AU",
+  "campuses": [
+    {
+      "id": "aarhus",
+      "type": "primary",
+      "name": "Aarhus",
+      "city": "Aarhus",
+      "coord": [
+        56.146047,
+        10.202726
+      ],
+      "region": "eunuts3:DK042"
+    },
+    {
+      "id": "copenhagen",
+      "name": "Copenhagen",
+      "city": "Copenhagen",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.721261,
+        12.542967
+      ]
+    },
+    {
+      "id": "herning",
+      "name": "Herning",
+      "city": "Herning",
+      "region": "eunuts3:DK041",
+      "coord": [
+        56.129501,
+        9.027012
+      ]
+    },
+    {
+      "id": "risskov",
+      "name": "Risskov",
+      "city": "Risskov",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.19294039,
+        10.18116742
+      ]
+    }
+  ]
 }

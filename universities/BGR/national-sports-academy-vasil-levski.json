@@ -1,0 +1,22 @@
+{
+  "id": "national-sports-academy-vasil-levski",
+  "name": "National Sports Academy Vasil Levski",
+  "nameLocal": "Национална спортна академия “Васил Левски\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.646666,
+    23.349828
+  ],
+  "founded": "1942",
+  "web": "http://www.nsa.bg/en",
+  "references": [
+    "eter:BG0034",
+    "ror:https://ror.org/00a9b0g29",
+    "whed:IAU-012282"
+  ],
+  "approximatePopulation": 3040,
+  "shortName": "NSA"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "central-european-university-private-university",
+  "name": "Central European University Private University",
+  "nameLocal": "Central European University Private University",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1100",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.174503967751,
+    16.3880539846571
+  ],
+  "founded": "1991",
+  "web": "https://www.ceu.edu/vienna",
+  "references": [
+    "eter:AT0075"
+  ],
+  "approximatePopulation": 681,
+  "shortName": "CEU"
+}

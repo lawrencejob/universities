@@ -1,23 +1,23 @@
 {
   "id": "university-of-gothenburg",
   "name": "University of Gothenburg",
-  "shortName": "UGOT",
-  "web": "https://gu.se",
-  "founded": "1954",
-  "approximatePopulation": 19618,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    57.69815,
-    11.97185
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Göteborgs universitet",
   "countryIsoAlpha3": "SWE",
-  "nearestCity": "Gothenburg",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Göteborg\n405 30",
+  "city": "Göteborg",
+  "region": "eunuts3:SE232",
+  "coord": [
+    57.698172,
+    11.971878
+  ],
+  "founded": "1891",
+  "web": "http://www.gu.se/english",
+  "references": [
+    "eter:SE0003",
+    "ror:https://ror.org/01tm6cn81",
+    "whed:IAU-006745",
+    "eualliance:INT6011"
+  ],
+  "approximatePopulation": 47840,
+  "shortName": "GU"
 }

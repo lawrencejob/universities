@@ -1,0 +1,22 @@
+{
+  "id": "warsaw-university-of-life-sciences",
+  "name": "Warsaw University of Life Sciences",
+  "nameLocal": "Szkoła Główna Gospodarstwa Wiejskiego",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-787",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.162119,
+    21.046699
+  ],
+  "founded": "1816",
+  "web": "http://www.sggw.pl/",
+  "references": [
+    "eter:PL0169",
+    "ror:https://ror.org/05srvzs48",
+    "whed:IAU-016044"
+  ],
+  "approximatePopulation": 17653,
+  "shortName": "SGGW"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "heinrich-heine-university-duesseldorf",
+  "name": "Heinrich Heine University Düsseldorf",
+  "nameLocal": "Heinrich-Heine-Universität Düsseldorf",
+  "countryIsoAlpha3": "DEU",
+  "address": "Düsseldorf\n40225",
+  "city": "Düsseldorf",
+  "region": "eunuts3:DEA11",
+  "coord": [
+    51.188889,
+    6.793446
+  ],
+  "founded": "1965",
+  "web": "http://www.uni-duesseldorf.de/",
+  "references": [
+    "eter:DE0074",
+    "ror:https://ror.org/024z2rq82",
+    "whed:IAU-007155",
+    "eualliance:INT6045"
+  ],
+  "approximatePopulation": 33731,
+  "shortName": "HHU"
+}

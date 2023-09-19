@@ -1,0 +1,21 @@
+{
+  "id": "bilecik-seyh-edebali-university",
+  "name": "Bilecik Şeyh Edebali University",
+  "nameLocal": "Bilecik Şeyh Edebali Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Bilecik\n11230",
+  "city": "Bilecik",
+  "region": "eunuts3:TR413",
+  "coord": [
+    40.188924,
+    29.968945
+  ],
+  "founded": "2007",
+  "web": "http://bilecik.edu.tr/en/",
+  "references": [
+    "eter:TR0021",
+    "ror:https://ror.org/00dzfx204",
+    "whed:IAU-001665"
+  ],
+  "approximatePopulation": 15925
+}

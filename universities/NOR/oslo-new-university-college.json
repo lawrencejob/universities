@@ -1,0 +1,19 @@
+{
+  "id": "oslo-new-university-college",
+  "name": "Oslo New University College",
+  "nameLocal": "Oslo Nye Høyskole",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n0456",
+  "city": "Oslo",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.931796,
+    10.746326
+  ],
+  "founded": "2007",
+  "web": "https://oslonyehoyskole.no/",
+  "references": [
+    "eter:NO0076"
+  ],
+  "shortName": "ONH"
+}

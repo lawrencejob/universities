@@ -1,0 +1,55 @@
+{
+  "id": "university-of-tromso-norways-arctic-university",
+  "name": "University of Tromso - Norway's Arctic University",
+  "nameLocal": "Universitetet i Tromsø - Norges arktiske universitet",
+  "countryIsoAlpha3": "NOR",
+  "address": "Tromsø\n9037",
+  "city": "Tromsø",
+  "region": "eunuts3:NO074",
+  "coord": [
+    69.679788,
+    18.971008
+  ],
+  "founded": "1968",
+  "web": "http://en.uit.no/startsida",
+  "references": [
+    "eter:NO0003",
+    "ror:https://ror.org/00wge5k78",
+    "whed:IAU-019891"
+  ],
+  "approximatePopulation": 17326,
+  "shortName": "UiT",
+  "campuses": [
+    {
+      "id": "tromso",
+      "type": "primary",
+      "name": "Tromsø",
+      "city": "Tromsø",
+      "coord": [
+        69.679788,
+        18.971008
+      ],
+      "region": "eunuts3:NO074"
+    },
+    {
+      "id": "alta",
+      "name": "Alta",
+      "city": "Alta",
+      "region": "eunuts3:NO074",
+      "coord": [
+        69.96926,
+        23.288608
+      ]
+    },
+    {
+      "id": "narvik",
+      "name": "Narvik",
+      "city": "Narvik",
+      "region": "eunuts3:NO071",
+      "coord": [
+        68.436098,
+        17.434807
+      ]
+    }
+  ]
+}

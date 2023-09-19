@@ -1,0 +1,22 @@
+{
+  "id": "technische-universitaet-dresden",
+  "name": "Technische Universität Dresden",
+  "nameLocal": "Technische Universität Dresden",
+  "countryIsoAlpha3": "DEU",
+  "address": "Dresden\n01069",
+  "city": "Dresden",
+  "region": "eunuts3:DED21",
+  "coord": [
+    51.029271,
+    13.728794
+  ],
+  "founded": "1828",
+  "web": "http://www.tu-dresden.de",
+  "references": [
+    "eter:DE0094",
+    "ror:https://ror.org/042aqky30",
+    "whed:IAU-016250"
+  ],
+  "approximatePopulation": 27737,
+  "shortName": "TUD"
+}

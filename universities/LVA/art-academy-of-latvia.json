@@ -1,0 +1,23 @@
+{
+  "id": "art-academy-of-latvia",
+  "name": "Art Academy of Latvia",
+  "nameLocal": "Latvijas Makslas akademija",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1867",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.955004,
+    24.111852
+  ],
+  "founded": "1919",
+  "web": "http://www.lma.lv",
+  "references": [
+    "eter:LV0008",
+    "ror:https://ror.org/015j3ky41",
+    "whed:IAU-010862",
+    "eualliance:INT6021"
+  ],
+  "approximatePopulation": 843,
+  "shortName": "LMA"
+}

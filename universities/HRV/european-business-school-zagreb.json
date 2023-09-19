@@ -1,0 +1,22 @@
+{
+  "id": "european-business-school-zagreb",
+  "name": "European Business School Zagreb",
+  "nameLocal": "Europska poslovna škola Zagreb",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "Zagreb",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.815,
+    15.9819
+  ],
+  "founded": "2018",
+  "web": "http://ebus.hr",
+  "references": [
+    "eter:HR0816",
+    "ror:https://ror.org/03jn6k846",
+    "whed:IAU-022656"
+  ],
+  "approximatePopulation": 200,
+  "shortName": "EBUS"
+}

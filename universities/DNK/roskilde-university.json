@@ -1,0 +1,23 @@
+{
+  "id": "roskilde-university",
+  "name": "Roskilde University",
+  "nameLocal": "Roskilde Universitet",
+  "countryIsoAlpha3": "DNK",
+  "address": "Roskilde\n4000",
+  "city": "Roskilde",
+  "region": "eunuts3:DK021",
+  "coord": [
+    55.64191,
+    12.087845
+  ],
+  "founded": "1972",
+  "web": "http://www.ruc.dk/en/",
+  "references": [
+    "eter:DK0004",
+    "ror:https://ror.org/014axpa37",
+    "whed:IAU-014064",
+    "eualliance:INT6031"
+  ],
+  "approximatePopulation": 7365,
+  "shortName": "RUC"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "novikontas-maritime-college",
+  "name": "Novikontas Maritime College",
+  "nameLocal": "Novikontas Jūras koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1005",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.995833,
+    24.116667
+  ],
+  "founded": "2009",
+  "web": "http://www.novikontas.lv/en/",
+  "references": [
+    "eter:LV0063"
+  ],
+  "approximatePopulation": 253,
+  "shortName": "NJK"
+}

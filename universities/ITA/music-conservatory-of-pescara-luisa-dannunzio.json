@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-pescara-luisa-dannunzio",
+  "name": "Music Conservatory of PESCARA \"Luisa d’Annunzio\"",
+  "nameLocal": "Conservatorio di PESCARA \"Luisa d’Annunzio\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pescara\n65123",
+  "city": "Pescara",
+  "region": "eunuts3:ITF13",
+  "coord": [
+    42.474015,
+    14.201672
+  ],
+  "founded": "1933",
+  "web": "https://www.conservatoriopescara.it",
+  "references": [
+    "eter:IT0179",
+    "ror:https://ror.org/01pdwm065"
+  ],
+  "approximatePopulation": 482
+}

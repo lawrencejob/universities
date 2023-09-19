@@ -1,0 +1,22 @@
+{
+  "id": "hsuotfafh",
+  "name": "Helmut Schmidt University of the Federal Armed Forces Hamburg",
+  "nameLocal": "Helmut-Schmidt-Universität Hamburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n22043",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.568563,
+    10.110203
+  ],
+  "founded": "1973",
+  "web": "http://www.hsu-hh.de",
+  "references": [
+    "eter:DE0045",
+    "ror:https://ror.org/04e8jbs38",
+    "whed:IAU-007162"
+  ],
+  "approximatePopulation": 2603,
+  "shortName": "HSU"
+}

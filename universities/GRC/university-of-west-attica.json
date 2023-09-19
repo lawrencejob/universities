@@ -1,0 +1,22 @@
+{
+  "id": "university-of-west-attica",
+  "name": "University Of West Attica",
+  "nameLocal": "Πανεπιστημιο Δυτικης Αττικης",
+  "countryIsoAlpha3": "GRC",
+  "address": "Aigaleo\n12243",
+  "city": "Aigaleo",
+  "region": "eunuts3:EL302",
+  "coord": [
+    38.002608,
+    23.675885
+  ],
+  "founded": "2018",
+  "web": "http://www.uniwa.gr/",
+  "references": [
+    "eter:GR0065",
+    "ror:https://ror.org/00r2r5k05",
+    "whed:IAU-016262"
+  ],
+  "approximatePopulation": 57530,
+  "shortName": "UNIWA"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "psl-research-university",
+  "name": "PSL Research University",
+  "nameLocal": "Université Paris sciences et lettres",
+  "countryIsoAlpha3": "FRA",
+  "address": "Paris\n75006",
+  "city": "Paris",
+  "region": "eunuts3:FR101",
+  "coord": [
+    48.854663,
+    2.337819
+  ],
+  "founded": "2019",
+  "web": "https://psl.eu/",
+  "references": [
+    "eter:FR0468",
+    "ror:https://ror.org/013cjyk83"
+  ],
+  "approximatePopulation": 470,
+  "shortName": "PSL"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "state-university-of-applied-sciences-in-elblag",
+  "name": "The State University of Applied Sciences in Elbląg",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa w Elblągu",
+  "countryIsoAlpha3": "POL",
+  "address": "Elbląg\n82-300",
+  "city": "Elbląg",
+  "region": "eunuts3:PL621",
+  "coord": [
+    54.15573,
+    19.419358
+  ],
+  "founded": "1998",
+  "web": "http://www.pwsz.elblag.pl/",
+  "references": [
+    "eter:PL0106",
+    "ror:https://ror.org/01km55q65",
+    "whed:IAU-013352"
+  ],
+  "approximatePopulation": 1267
+}

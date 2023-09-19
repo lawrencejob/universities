@@ -1,0 +1,22 @@
+{
+  "id": "jaomapaib",
+  "name": "Janáček Academy of Music and Performing Arts in Brno",
+  "nameLocal": "Janáčkova akademie múzických umění v Brně",
+  "countryIsoAlpha3": "CZE",
+  "address": "Brno\n602 00",
+  "city": "Brno",
+  "region": "eunuts3:CZ031",
+  "coord": [
+    49.196166,
+    16.610353
+  ],
+  "founded": "1947",
+  "web": "http://www.jamu.cz/",
+  "references": [
+    "eter:CZ0005",
+    "ror:https://ror.org/01n7dqn92",
+    "whed:IAU-009860"
+  ],
+  "approximatePopulation": 615,
+  "shortName": "JAMU"
+}

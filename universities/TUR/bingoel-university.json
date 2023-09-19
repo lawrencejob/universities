@@ -1,0 +1,21 @@
+{
+  "id": "bingoel-university",
+  "name": "Bingöl University",
+  "nameLocal": "Bingöl Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Bingöl\n12000",
+  "city": "Bingöl",
+  "region": "eunuts3:TRB13",
+  "coord": [
+    38.896414,
+    40.489279
+  ],
+  "founded": "2007",
+  "web": "http://www.bingol.edu.tr/en",
+  "references": [
+    "eter:TR0022",
+    "ror:https://ror.org/03hx84x94",
+    "whed:IAU-001672"
+  ],
+  "approximatePopulation": 15487
+}

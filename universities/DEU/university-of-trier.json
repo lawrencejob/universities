@@ -1,0 +1,21 @@
+{
+  "id": "university-of-trier",
+  "name": "University of Trier",
+  "nameLocal": "Universität Trier",
+  "countryIsoAlpha3": "DEU",
+  "address": "Trier\n54296",
+  "city": "Trier",
+  "region": "eunuts3:DEB21",
+  "coord": [
+    49.744366,
+    6.684923
+  ],
+  "founded": "1473",
+  "web": "http://www.uni-trier.de",
+  "references": [
+    "eter:DE0090",
+    "ror:https://ror.org/02778hg05",
+    "whed:IAU-019370"
+  ],
+  "approximatePopulation": 11513
+}

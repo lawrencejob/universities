@@ -1,0 +1,22 @@
+{
+  "id": "kirklareli-university",
+  "name": "Kırklareli University",
+  "nameLocal": "Kırklareli Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kırklareli\n39020",
+  "city": "Kırklareli",
+  "region": "eunuts3:TR213",
+  "coord": [
+    41.795504,
+    27.168568
+  ],
+  "founded": "2007",
+  "web": "http://www.klu.edu.tr/dil/en",
+  "references": [
+    "eter:TR0068",
+    "ror:https://ror.org/00jb0e673",
+    "whed:IAU-010395"
+  ],
+  "approximatePopulation": 23068,
+  "shortName": "KLÜ"
+}

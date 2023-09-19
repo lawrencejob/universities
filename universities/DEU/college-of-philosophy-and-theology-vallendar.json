@@ -1,0 +1,21 @@
+{
+  "id": "college-of-philosophy-and-theology-vallendar",
+  "name": "College of Philosophy and Theology, Vallendar",
+  "nameLocal": "Theologische Hochschule Vallendar",
+  "countryIsoAlpha3": "DEU",
+  "address": "Vallendar\n56179",
+  "city": "Vallendar",
+  "region": "eunuts3:DEB17",
+  "coord": [
+    50.401566,
+    7.626789
+  ],
+  "founded": "1896",
+  "web": "https://vp-uni.de/",
+  "references": [
+    "eter:DE0131",
+    "whed:IAU-013506"
+  ],
+  "approximatePopulation": 275,
+  "shortName": "PTHV"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "amsterdam-school-of-the-arts",
+  "name": "Amsterdam School of the Arts",
+  "nameLocal": "Amsterdamse Hogeschool voor de Kunsten",
+  "countryIsoAlpha3": "NLD",
+  "address": "Amsterdam\n1011 NG",
+  "city": "Amsterdam",
+  "region": "eunuts3:NL329",
+  "coord": [
+    52.369639,
+    4.902015
+  ],
+  "founded": "1987",
+  "web": "http://www.ahk.nl/",
+  "references": [
+    "eter:NL0021",
+    "ror:https://ror.org/04dde1554",
+    "whed:IAU-000943"
+  ],
+  "approximatePopulation": 3196,
+  "shortName": "AHK"
+}

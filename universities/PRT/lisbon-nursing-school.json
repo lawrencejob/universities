@@ -1,0 +1,21 @@
+{
+  "id": "lisbon-nursing-school",
+  "name": "Lisbon Nursing School",
+  "nameLocal": "Escola Superior de Enfermagem de Lisboa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1700-063",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.756454,
+    -9.14772
+  ],
+  "founded": "2004",
+  "web": "http://www.esel.pt/",
+  "references": [
+    "eter:PT0033",
+    "ror:https://ror.org/027065c48",
+    "whed:IAU-004578"
+  ],
+  "approximatePopulation": 1459
+}

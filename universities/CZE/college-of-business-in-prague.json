@@ -1,0 +1,22 @@
+{
+  "id": "college-of-business-in-prague",
+  "name": "College of Business in Prague",
+  "nameLocal": "Vysoká škola obchodní v Praze, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n110 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.024711,
+    14.380944
+  ],
+  "founded": "2000",
+  "web": "http://www.vso.cz/",
+  "references": [
+    "eter:CZ0037",
+    "ror:https://ror.org/04rgg2p32",
+    "whed:IAU-021091"
+  ],
+  "approximatePopulation": 1579,
+  "shortName": "VSO"
+}

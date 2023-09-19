@@ -1,0 +1,22 @@
+{
+  "id": "esa-saint-luc-liege",
+  "name": "ESA Saint-Luc Liège",
+  "nameLocal": "Ecole supérieure des Arts Saint-Luc de Liège",
+  "countryIsoAlpha3": "BEL",
+  "address": "Liège\n4020",
+  "city": "Liège",
+  "region": "eunuts3:BE332",
+  "coord": [
+    50.643502,
+    5.5849651
+  ],
+  "founded": "1890",
+  "web": "http://www.saint-luc.be/",
+  "references": [
+    "eter:BE0042",
+    "ror:https://ror.org/02zwsc421",
+    "whed:IAU-004317"
+  ],
+  "approximatePopulation": 1168,
+  "shortName": "ESA Saint-Luc Liège"
+}

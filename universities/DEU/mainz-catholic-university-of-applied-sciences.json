@@ -1,0 +1,21 @@
+{
+  "id": "mainz-catholic-university-of-applied-sciences",
+  "name": "Mainz Catholic University of Applied Sciences",
+  "nameLocal": "Katholische Hochschule Mainz",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mainz\n55122",
+  "city": "Mainz",
+  "region": "eunuts3:DEB35",
+  "coord": [
+    49.997162,
+    8.253553
+  ],
+  "founded": "1972",
+  "web": "https://www.kh-mz.de/katholische-hochschule/",
+  "references": [
+    "eter:DE0343",
+    "ror:https://ror.org/02re32a17",
+    "whed:IAU-010180"
+  ],
+  "approximatePopulation": 1525
+}

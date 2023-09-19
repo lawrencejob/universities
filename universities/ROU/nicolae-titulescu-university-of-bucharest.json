@@ -1,0 +1,20 @@
+{
+  "id": "nicolae-titulescu-university-of-bucharest",
+  "name": "\"Nicolae Titulescu\" University of Bucharest",
+  "nameLocal": "Universitatea \"Nicolae Titulescu\" din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n040051",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.414372,
+    26.114525
+  ],
+  "founded": "2002",
+  "web": "http://www.univnt.ro",
+  "references": [
+    "eter:RO0071",
+    "ror:https://ror.org/03rj79307",
+    "whed:IAU-019451"
+  ]
+}

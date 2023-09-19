@@ -1,0 +1,53 @@
+{
+  "id": "fachhochschule-fuer-finanzen-nrw",
+  "name": "Fachhochschule für Finanzen NRW",
+  "nameLocal": "Fachhochschule für Finanzen NRW",
+  "countryIsoAlpha3": "DEU",
+  "address": "Nordkirchen\n59394",
+  "city": "Nordkirchen",
+  "region": "eunuts3:DEA35",
+  "coord": [
+    51.73261,
+    7.533655
+  ],
+  "founded": "1958",
+  "web": "https://www.finanzverwaltung.nrw.de/duales-studium-der-fhf-nrw",
+  "references": [
+    "eter:DE0398"
+  ],
+  "approximatePopulation": 2824,
+  "shortName": "FHF NRW",
+  "campuses": [
+    {
+      "id": "nordkirchen",
+      "type": "primary",
+      "name": "Nordkirchen",
+      "city": "Nordkirchen",
+      "coord": [
+        51.73261,
+        7.533655
+      ],
+      "region": "eunuts3:DEA35"
+    },
+    {
+      "id": "herford",
+      "name": "Herford",
+      "city": "Herford",
+      "region": "eunuts3:DEA43",
+      "coord": [
+        52.114812,
+        8.692136
+      ]
+    },
+    {
+      "id": "hamminkeln",
+      "name": "Hamminkeln",
+      "city": "Hamminkeln",
+      "region": "eunuts3:DEA1F",
+      "coord": [
+        51.773285,
+        6.632895
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ventspils-university-college",
+  "name": "Ventspils University College",
+  "nameLocal": "Ventspils augstskola",
+  "countryIsoAlpha3": "LVA",
+  "address": "Ventspils\nLV-3601",
+  "city": "Ventspils",
+  "region": "eunuts3:LV003",
+  "coord": [
+    57.384186,
+    21.544899
+  ],
+  "founded": "1997",
+  "web": "http://www.venta.lv",
+  "references": [
+    "eter:LV0015",
+    "ror:https://ror.org/03sc6wx59",
+    "whed:IAU-020852"
+  ],
+  "approximatePopulation": 751,
+  "shortName": "VeA"
+}

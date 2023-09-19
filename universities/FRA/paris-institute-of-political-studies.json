@@ -1,0 +1,76 @@
+{
+  "id": "paris-institute-of-political-studies",
+  "name": "Paris Institute of political studies",
+  "nameLocal": "Institut d'études politiques de Paris",
+  "countryIsoAlpha3": "FRA",
+  "address": "Paris\n75337",
+  "city": "Paris",
+  "region": "eunuts3:FR101",
+  "coord": [
+    48.8541335036,
+    2.32839514909
+  ],
+  "founded": "1872",
+  "web": "http://www.sciencespo.fr/",
+  "references": [
+    "eter:FR0189",
+    "ror:https://ror.org/05fe7ax82",
+    "whed:IAU-007908",
+    "eualliance:INT6004"
+  ],
+  "approximatePopulation": 13890,
+  "shortName": "IEP de Paris",
+  "campuses": [
+    {
+      "id": "paris",
+      "type": "primary",
+      "name": "Paris",
+      "city": "Paris",
+      "coord": [
+        48.8541335036,
+        2.32839514909
+      ],
+      "region": "eunuts3:FR101"
+    },
+    {
+      "id": "dijon",
+      "name": "Dijon",
+      "city": "Dijon",
+      "region": "eunuts3:FRC11",
+      "coord": [
+        47.3265432041,
+        5.03021949473
+      ]
+    },
+    {
+      "id": "nancy",
+      "name": "Nancy",
+      "city": "Nancy",
+      "region": "eunuts3:FRF31",
+      "coord": [
+        48.6827371418,
+        6.19068892268
+      ]
+    },
+    {
+      "id": "reims",
+      "name": "Reims",
+      "city": "Reims",
+      "region": "eunuts3:FRF23",
+      "coord": [
+        49.24652688,
+        4.04007088097
+      ]
+    },
+    {
+      "id": "le-havre",
+      "name": "Le Havre",
+      "city": "Le Havre",
+      "region": "eunuts3:FRD22",
+      "coord": [
+        49.489609915,
+        0.117927297462
+      ]
+    }
+  ]
+}

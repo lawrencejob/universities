@@ -1,23 +1,56 @@
 {
   "id": "university-of-salamanca",
   "name": "University of Salamanca",
-  "shortName": "USAL",
-  "web": "https://usal.es",
-  "founded": "1218",
-  "approximatePopulation": 28709,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.96134,
-    -5.66698
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidad de Salamanca",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Salamanca",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Salamanca\n37008",
+  "city": "Salamanca",
+  "region": "eunuts3:ES415",
+  "coord": [
+    40.961327,
+    -5.66701
+  ],
+  "founded": "1218",
+  "web": "http://www.usal.es",
+  "references": [
+    "eter:ES0031",
+    "ror:https://ror.org/02f40zc51",
+    "whed:IAU-017595",
+    "eualliance:INT6026"
+  ],
+  "approximatePopulation": 22805,
+  "shortName": "USAL",
+  "campuses": [
+    {
+      "id": "salamanca",
+      "type": "primary",
+      "name": "Salamanca",
+      "city": "Salamanca",
+      "coord": [
+        40.961327,
+        -5.66701
+      ],
+      "region": "eunuts3:ES415"
+    },
+    {
+      "id": "avila",
+      "name": "Ávila",
+      "city": "Ávila",
+      "region": "eunuts3:ES411",
+      "coord": [
+        40.652333,
+        -4.684303
+      ]
+    },
+    {
+      "id": "zamora",
+      "name": "Zamora",
+      "city": "Zamora",
+      "region": "eunuts3:ES419",
+      "coord": [
+        41.511818,
+        -5.734817
+      ]
+    }
+  ]
 }

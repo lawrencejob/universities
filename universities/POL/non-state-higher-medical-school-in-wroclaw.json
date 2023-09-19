@@ -1,0 +1,22 @@
+{
+  "id": "non-state-higher-medical-school-in-wroclaw",
+  "name": "Non State Higher Medical School in Wrocław",
+  "nameLocal": "Niepubliczna Wyższa Szkoła Medyczna we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n50-340",
+  "city": "Wrocław",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.11883,
+    17.058044
+  ],
+  "founded": "2006",
+  "web": "http://www.nwsm.pl",
+  "references": [
+    "eter:PL0086",
+    "ror:https://ror.org/005mjtj84",
+    "whed:IAU-012671"
+  ],
+  "approximatePopulation": 684,
+  "shortName": "NWSM"
+}

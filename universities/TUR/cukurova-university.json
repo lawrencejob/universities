@@ -1,0 +1,22 @@
+{
+  "id": "cukurova-university",
+  "name": "Cukurova University",
+  "nameLocal": "Çukurova Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Adana\n01330",
+  "city": "Adana",
+  "region": "eunuts3:TR621",
+  "coord": [
+    37.058263,
+    35.355607
+  ],
+  "founded": "1973",
+  "web": "https://www.cu.edu.tr/",
+  "references": [
+    "eter:TR0032",
+    "ror:https://ror.org/05wxkj555",
+    "whed:IAU-003358"
+  ],
+  "approximatePopulation": 47678,
+  "shortName": "CUKUROVAU"
+}

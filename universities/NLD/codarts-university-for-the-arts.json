@@ -1,0 +1,21 @@
+{
+  "id": "codarts-university-for-the-arts",
+  "name": "Codarts, University for the Arts",
+  "nameLocal": "Codarts, Hogeschool voor de Kunsten",
+  "countryIsoAlpha3": "NLD",
+  "address": "Rotterdam\n3012 CC",
+  "city": "Rotterdam",
+  "region": "eunuts3:NL33C",
+  "coord": [
+    51.921998,
+    4.471687
+  ],
+  "founded": "1986",
+  "web": "http://www.codarts.nl/",
+  "references": [
+    "eter:NL0020",
+    "whed:IAU-002874"
+  ],
+  "approximatePopulation": 1048,
+  "shortName": "Codarts"
+}

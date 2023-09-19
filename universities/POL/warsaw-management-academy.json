@@ -1,0 +1,55 @@
+{
+  "id": "warsaw-management-academy",
+  "name": "Warsaw Management Academy",
+  "nameLocal": "Wyższa Szkoła Menedżerska w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n03-772",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.257709,
+    21.057991
+  ],
+  "founded": "1995",
+  "web": "http://www.wsm.warszawa.pl/",
+  "references": [
+    "eter:PL0367",
+    "ror:https://ror.org/04pjj9g71",
+    "whed:IAU-021494"
+  ],
+  "approximatePopulation": 3948,
+  "shortName": "WSM Warszawa",
+  "campuses": [
+    {
+      "id": "warszawa",
+      "type": "primary",
+      "name": "Warszawa",
+      "city": "Warszawa",
+      "coord": [
+        52.257709,
+        21.057991
+      ],
+      "region": "eunuts3:PL911"
+    },
+    {
+      "id": "belchatow",
+      "name": "Bełchatów",
+      "city": "Bełchatów",
+      "region": "eunuts3:PL713",
+      "coord": [
+        51.356489,
+        19.366854
+      ]
+    },
+    {
+      "id": "ciechanow",
+      "name": "Ciechanów",
+      "city": "Ciechanów",
+      "region": "eunuts3:PL922",
+      "coord": [
+        52.871282,
+        20.598989
+      ]
+    }
+  ]
+}

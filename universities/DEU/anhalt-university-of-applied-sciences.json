@@ -1,0 +1,54 @@
+{
+  "id": "anhalt-university-of-applied-sciences",
+  "name": "Anhalt University of Applied Sciences",
+  "nameLocal": "Hochschule Anhalt (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Köthen\n06366",
+  "city": "Köthen",
+  "region": "eunuts3:DEE05",
+  "coord": [
+    51.754758,
+    11.968159
+  ],
+  "founded": "1991",
+  "web": "http://www.hs-anhalt.de",
+  "references": [
+    "eter:DE0358",
+    "ror:https://ror.org/0076zct58",
+    "whed:IAU-007366"
+  ],
+  "approximatePopulation": 6679,
+  "campuses": [
+    {
+      "id": "koethen",
+      "type": "primary",
+      "name": "Köthen",
+      "city": "Köthen",
+      "coord": [
+        51.754758,
+        11.968159
+      ],
+      "region": "eunuts3:DEE05"
+    },
+    {
+      "id": "bernburg",
+      "name": "Bernburg",
+      "city": "Bernburg",
+      "region": "eunuts3:DEE0C",
+      "coord": [
+        51.8239,
+        11.707656
+      ]
+    },
+    {
+      "id": "dessau",
+      "name": "Dessau",
+      "city": "Dessau",
+      "region": "eunuts3:DEE01",
+      "coord": [
+        51.839704,
+        12.228909
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "university-of-rzeszow",
+  "name": "University of Rzeszów",
+  "nameLocal": "Uniwersytet Rzeszowski",
+  "countryIsoAlpha3": "POL",
+  "address": "Rzeszów\n35-959",
+  "city": "Rzeszów",
+  "region": "eunuts3:PL823",
+  "coord": [
+    50.030334,
+    22.015536
+  ],
+  "founded": "2001",
+  "web": "http://www.ur.edu.pl/en",
+  "references": [
+    "eter:PL0207",
+    "ror:https://ror.org/03pfsnq21",
+    "whed:IAU-020736"
+  ],
+  "approximatePopulation": 16394
+}

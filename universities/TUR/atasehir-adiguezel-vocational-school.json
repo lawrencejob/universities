@@ -1,0 +1,19 @@
+{
+  "id": "atasehir-adiguezel-vocational-school",
+  "name": "Ataşehir Adıgüzel Vocational School",
+  "nameLocal": "Ataşehir Adıgüzel Meslek Yüksekokulu",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34398",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.995433,
+    29.142251
+  ],
+  "founded": "2012",
+  "web": "https://www.adiguzel.edu.tr/",
+  "references": [
+    "eter:TR0181"
+  ],
+  "approximatePopulation": 1001
+}

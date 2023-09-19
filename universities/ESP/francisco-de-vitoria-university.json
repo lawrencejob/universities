@@ -1,0 +1,22 @@
+{
+  "id": "francisco-de-vitoria-university",
+  "name": "Francisco de Vitoria University",
+  "nameLocal": "Universidad Francisco de Vitoria",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28223",
+  "city": "Madrid",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.440338,
+    -3.834792
+  ],
+  "founded": "1993",
+  "web": "http://www.ufv.es",
+  "references": [
+    "eter:ES0061",
+    "ror:https://ror.org/03ha64j07",
+    "whed:IAU-017779"
+  ],
+  "approximatePopulation": 12072,
+  "shortName": "UFV"
+}

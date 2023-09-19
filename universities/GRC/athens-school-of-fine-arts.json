@@ -1,0 +1,45 @@
+{
+  "id": "athens-school-of-fine-arts",
+  "name": "Athens School of Fine Arts",
+  "nameLocal": "Ανωτάτη Σχολή Καλών Τεχνών",
+  "countryIsoAlpha3": "GRC",
+  "address": "Athens\n10434",
+  "city": "Athens",
+  "region": "eunuts3:EL303",
+  "coord": [
+    37.993296,
+    23.717552
+  ],
+  "founded": "1930",
+  "web": "http://www.asfa.gr/",
+  "references": [
+    "eter:GR0008",
+    "ror:https://ror.org/01rk3xf02",
+    "whed:IAU-001002"
+  ],
+  "approximatePopulation": 2428,
+  "shortName": "ASFA (ΑΣΚΤ)",
+  "campuses": [
+    {
+      "id": "athens",
+      "type": "primary",
+      "name": "Athens",
+      "city": "Athens",
+      "coord": [
+        37.993296,
+        23.717552
+      ],
+      "region": "eunuts3:EL303"
+    },
+    {
+      "id": "agios-ioannis-rentis",
+      "name": "Agios Ioannis Rentis",
+      "city": "Agios Ioannis Rentis",
+      "region": "eunuts3:EL307",
+      "coord": [
+        37.962469,
+        23.689253
+      ]
+    }
+  ]
+}

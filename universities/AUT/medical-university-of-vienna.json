@@ -1,23 +1,22 @@
 {
   "id": "medical-university-of-vienna",
   "name": "Medical University of Vienna",
-  "shortName": "MedUni Wien",
-  "web": "https://meduniwien.ac.at",
-  "founded": "1365",
-  "approximatePopulation": 7466,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    48.21966,
-    16.35159
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Medizinische Universität Wien",
   "countryIsoAlpha3": "AUT",
-  "nearestCity": "Vienna",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Vienna\n1090",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.220412,
+    16.351584
+  ],
+  "founded": "2004",
+  "web": "http://www.meduniwien.ac.at/web/en/",
+  "references": [
+    "eter:AT0014",
+    "ror:https://ror.org/05n3x4p02",
+    "whed:IAU-011528"
+  ],
+  "approximatePopulation": 5419,
+  "shortName": "MedUni Wien"
 }

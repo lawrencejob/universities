@@ -1,0 +1,22 @@
+{
+  "id": "alfonso-x-el-sabio-university",
+  "name": "Alfonso X El Sabio University",
+  "nameLocal": "Universidad Alfonso X El Sabio",
+  "countryIsoAlpha3": "ESP",
+  "address": "Villanueva de la Cañada\n28691",
+  "city": "Villanueva de la Cañada",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.45317,
+    -3.985226
+  ],
+  "founded": "1993",
+  "web": "http://www.uax.es",
+  "references": [
+    "eter:ES0050",
+    "ror:https://ror.org/054ewwr15",
+    "whed:IAU-017133"
+  ],
+  "approximatePopulation": 8518,
+  "shortName": "UAX"
+}

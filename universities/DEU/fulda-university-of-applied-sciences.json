@@ -1,0 +1,21 @@
+{
+  "id": "fulda-university-of-applied-sciences",
+  "name": "Fulda University of Applied Sciences",
+  "nameLocal": "Hochschule Fulda",
+  "countryIsoAlpha3": "DEU",
+  "address": "Fulda\n36037",
+  "city": "Fulda",
+  "region": "eunuts3:DE732",
+  "coord": [
+    50.565378,
+    9.688272
+  ],
+  "founded": "1974",
+  "web": "http://www.hs-fulda.de",
+  "references": [
+    "eter:DE0284",
+    "ror:https://ror.org/041bz9r75",
+    "whed:IAU-007383"
+  ],
+  "approximatePopulation": 9727
+}

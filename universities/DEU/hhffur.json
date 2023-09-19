@@ -1,0 +1,20 @@
+{
+  "id": "hhffur",
+  "name": "Hessische Hochschule für Finanzen und Rechtspflege",
+  "nameLocal": "Hessische Hochschule für Finanzen und Rechtspflege",
+  "countryIsoAlpha3": "DEU",
+  "address": "Rotenburg an der Fulda\n36199",
+  "city": "Rotenburg an der Fulda",
+  "region": "eunuts3:DE733",
+  "coord": [
+    50.991327,
+    9.731088
+  ],
+  "founded": "1980",
+  "web": "http://www.studienzentrum-rotenburg.de",
+  "references": [
+    "eter:DE0391",
+    "ror:https://ror.org/035jc1316"
+  ],
+  "approximatePopulation": 1781
+}

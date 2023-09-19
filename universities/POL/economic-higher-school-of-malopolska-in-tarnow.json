@@ -1,0 +1,22 @@
+{
+  "id": "economic-higher-school-of-malopolska-in-tarnow",
+  "name": "Economic Higher School of Małopolska in Tarnów",
+  "nameLocal": "Małopolska Wyższa Szkoła Ekonomiczna w Tarnowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Tarnów\n33-100",
+  "city": "Tarnów",
+  "region": "eunuts3:PL217",
+  "coord": [
+    50.014767,
+    20.992899
+  ],
+  "founded": "1995",
+  "web": "http://www.mwse.edu.pl/",
+  "references": [
+    "eter:PL0080",
+    "ror:https://ror.org/02kx91r96",
+    "whed:IAU-011477"
+  ],
+  "approximatePopulation": 533,
+  "shortName": "MWSE"
+}

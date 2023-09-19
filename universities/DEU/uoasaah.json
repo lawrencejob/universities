@@ -1,0 +1,45 @@
+{
+  "id": "uoasaah",
+  "name": "University of Applied Sciences and Arts Hildesheim/Holzminden/Göttingen",
+  "nameLocal": "HAWK Hochschule für Angewandte Wissenschaften und Kunst Hildesheim/Holzminden/Göttingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hildesheim\n31134",
+  "city": "Hildesheim",
+  "region": "eunuts3:DE925",
+  "coord": [
+    52.142389,
+    9.958007
+  ],
+  "founded": "1971",
+  "web": "https://www.hawk.de/de",
+  "references": [
+    "eter:DE0300",
+    "ror:https://ror.org/00f5q5839",
+    "whed:IAU-007385"
+  ],
+  "approximatePopulation": 6451,
+  "shortName": "HAWK",
+  "campuses": [
+    {
+      "id": "hildesheim",
+      "type": "primary",
+      "name": "Hildesheim",
+      "city": "Hildesheim",
+      "coord": [
+        52.142389,
+        9.958007
+      ],
+      "region": "eunuts3:DE925"
+    },
+    {
+      "id": "holzminden",
+      "name": "Holzminden",
+      "city": "Holzminden",
+      "region": "eunuts3:DE926",
+      "coord": [
+        51.81202,
+        9.450511
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "higher-school-of-national-economics-in-kutno",
+  "name": "Higher School of National Economics in Kutno",
+  "nameLocal": "Wyższa Szkoła Gospodarki Krajowej w Kutnie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kutno\n99-300",
+  "city": "Kutno",
+  "region": "eunuts3:PL715",
+  "coord": [
+    52.236128,
+    19.362202
+  ],
+  "founded": "2005",
+  "web": "http://www.wsgk.com.pl/",
+  "references": [
+    "eter:PL0298",
+    "ror:https://ror.org/03q4jaz23",
+    "whed:IAU-021431"
+  ],
+  "approximatePopulation": 912,
+  "shortName": "WSGK"
+}

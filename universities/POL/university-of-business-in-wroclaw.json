@@ -1,0 +1,22 @@
+{
+  "id": "university-of-business-in-wroclaw",
+  "name": "The University of Business in Wrocław",
+  "nameLocal": "Wyższa Szkoła Handlowa we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n53-238",
+  "city": "Wrocław",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.094685,
+    16.974892
+  ],
+  "founded": "1997",
+  "web": "https://www.handlowa.eu/pl/",
+  "references": [
+    "eter:PL0305",
+    "ror:https://ror.org/04qxzae03",
+    "whed:IAU-021439"
+  ],
+  "approximatePopulation": 1639,
+  "shortName": "WSH"
+}

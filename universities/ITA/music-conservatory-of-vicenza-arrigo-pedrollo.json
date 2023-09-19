@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-vicenza-arrigo-pedrollo",
+  "name": "Music Conservatory of VICENZA \"Arrigo Pedrollo\"",
+  "nameLocal": "Conservatorio di VICENZA \"Arrigo Pedrollo\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Vicenza\n36100",
+  "city": "Vicenza",
+  "region": "eunuts3:ITH32",
+  "coord": [
+    45.550554,
+    11.55395
+  ],
+  "founded": "1979",
+  "web": "http://www.consvi.it",
+  "references": [
+    "eter:IT0195",
+    "ror:https://ror.org/020s1wt84"
+  ],
+  "approximatePopulation": 396
+}

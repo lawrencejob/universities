@@ -1,23 +1,22 @@
 {
   "id": "ege-university",
   "name": "Ege University",
-  "shortName": "EU",
-  "web": "https://ege.edu.tr",
-  "founded": "1955",
-  "approximatePopulation": 42173,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    38.46307,
-    27.22041
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Ege Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Bornova",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "İzmir\n35040",
+  "city": "İzmir",
+  "region": "eunuts3:TR310",
+  "coord": [
+    38.455871,
+    27.228945
+  ],
+  "founded": "1955",
+  "web": "https://ege.edu.tr/eng-0/Homepage.html",
+  "references": [
+    "eter:TR0037",
+    "ror:https://ror.org/02eaafc18",
+    "whed:IAU-004431"
+  ],
+  "approximatePopulation": 54805,
+  "shortName": "EgeU"
 }

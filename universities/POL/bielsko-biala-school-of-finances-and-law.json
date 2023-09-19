@@ -1,0 +1,21 @@
+{
+  "id": "bielsko-biala-school-of-finances-and-law",
+  "name": "Bielsko-Biała School of Finances and Law",
+  "nameLocal": "Wyższa Szkoła Finansów i Prawa w Bielsku Białej",
+  "countryIsoAlpha3": "POL",
+  "address": "Bielsko-Biała\n43-382",
+  "city": "Bielsko-Biała",
+  "region": "eunuts3:PL225",
+  "coord": [
+    49.813346,
+    18.998822
+  ],
+  "founded": "1995",
+  "web": "http://wsfip.edu.pl/",
+  "references": [
+    "eter:PL0251",
+    "ror:https://ror.org/031j7r736",
+    "whed:IAU-021386"
+  ],
+  "approximatePopulation": 786
+}

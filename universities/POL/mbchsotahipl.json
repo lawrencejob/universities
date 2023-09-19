@@ -1,0 +1,19 @@
+{
+  "id": "mbchsotahipl",
+  "name": "Michał Belina-Czechowski Higher School of Theology and Humanities in Podkowa Leśna",
+  "nameLocal": "Wyższa Szkoła Teologiczno-Humanistyczna im. Michała Beliny-Czechowskiego w Podkowie Leśnej",
+  "countryIsoAlpha3": "POL",
+  "address": "Podkowa Leśna\n05-807",
+  "city": "Podkowa Leśna",
+  "region": "eunuts3:PL913",
+  "coord": [
+    52.114334,
+    20.726998
+  ],
+  "founded": "1995",
+  "web": "http://www.wsth.pl/",
+  "references": [
+    "eter:PL0465"
+  ],
+  "shortName": "WSTH"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "valencian-international-university",
+  "name": "Valencian International University",
+  "nameLocal": "Universitat Internacional Valenciana (VIU)",
+  "countryIsoAlpha3": "ESP",
+  "address": "València\n46002",
+  "city": "València",
+  "region": "eunuts3:ES523",
+  "coord": [
+    39.47154,
+    -0.371984
+  ],
+  "founded": "2008",
+  "web": "https://www.universidadviu.es/",
+  "references": [
+    "eter:ES0075",
+    "whed:IAU-023035"
+  ],
+  "approximatePopulation": 13434,
+  "shortName": "VIU"
+}

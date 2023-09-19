@@ -1,0 +1,22 @@
+{
+  "id": "martin-luther-university",
+  "name": "Martin Luther University",
+  "nameLocal": "Martin-Luther-Universität Halle-Wittenberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Halle (Saale)\n06108",
+  "city": "Halle (Saale)",
+  "region": "eunuts3:DEE02",
+  "coord": [
+    51.486137,
+    11.969521
+  ],
+  "founded": "1817",
+  "web": "http://www.uni-halle.de",
+  "references": [
+    "eter:DE0102",
+    "ror:https://ror.org/009c3s802",
+    "whed:IAU-011421"
+  ],
+  "approximatePopulation": 19772,
+  "shortName": "MLU"
+}

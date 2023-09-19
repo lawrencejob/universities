@@ -1,0 +1,22 @@
+{
+  "id": "university-of-algarve",
+  "name": "University of Algarve",
+  "nameLocal": "Universidade do Algarve",
+  "countryIsoAlpha3": "PRT",
+  "address": "Faro\n8005-139",
+  "city": "Faro",
+  "region": "eunuts3:PT150",
+  "coord": [
+    37.044377,
+    -7.97156
+  ],
+  "founded": "1979",
+  "web": "http://www.ualg.pt/",
+  "references": [
+    "eter:PT0002",
+    "ror:https://ror.org/014g34x36",
+    "whed:IAU-018571"
+  ],
+  "approximatePopulation": 8400,
+  "shortName": "UALG"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ostbayerische-technische-hochschule-regensburg",
+  "name": "Ostbayerische Technische Hochschule Regensburg",
+  "nameLocal": "Ostbayerische Technische Hochschule Regensburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Regensburg\n93049",
+  "city": "Regensburg",
+  "region": "eunuts3:DE232",
+  "coord": [
+    49.016843,
+    12.070464
+  ],
+  "founded": "1971",
+  "web": "https://www.oth-regensburg.de/",
+  "references": [
+    "eter:DE0234",
+    "ror:https://ror.org/04b9vrm74",
+    "whed:IAU-007457"
+  ],
+  "approximatePopulation": 11003,
+  "shortName": "OTH Regensburg"
+}

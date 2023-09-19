@@ -1,0 +1,23 @@
+{
+  "id": "agh-university-of-science-and-technology-in-cracow",
+  "name": "AGH University of Science and Technology in Cracow",
+  "nameLocal": "Akademia Górniczo-Hutnicza im. St. Staszica w Krakowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n30-059",
+  "city": "Kraków",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.066891,
+    19.913624
+  ],
+  "founded": "1919",
+  "web": "http://www.agh.edu.pl",
+  "references": [
+    "eter:PL0003",
+    "ror:https://ror.org/00bas1c41",
+    "whed:IAU-000636",
+    "eualliance:INT6045"
+  ],
+  "approximatePopulation": 22059,
+  "shortName": "AGH"
+}

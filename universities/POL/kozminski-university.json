@@ -1,0 +1,22 @@
+{
+  "id": "kozminski-university",
+  "name": "Kozminski University",
+  "nameLocal": "Akademia Leona Koźmińskiego",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n03-301",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.271382,
+    21.014905
+  ],
+  "founded": "1993",
+  "web": "https://www.kozminski.edu.pl/en/",
+  "references": [
+    "eter:PL0006",
+    "ror:https://ror.org/033wpf256",
+    "whed:IAU-000641"
+  ],
+  "approximatePopulation": 9835,
+  "shortName": "ALK"
+}

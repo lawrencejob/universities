@@ -1,0 +1,45 @@
+{
+  "id": "paracelsus-medical-university",
+  "name": "Paracelsus Medical University",
+  "nameLocal": "Paracelsus Medizinische Privatuniversität Salzburg",
+  "countryIsoAlpha3": "AUT",
+  "address": "Salzburg\n5020",
+  "city": "Salzburg",
+  "region": "eunuts3:AT323",
+  "coord": [
+    47.809023,
+    13.031273
+  ],
+  "founded": "2002",
+  "web": "http://www.pmu.ac.at/",
+  "references": [
+    "eter:AT0026",
+    "ror:https://ror.org/03z3mg085",
+    "whed:IAU-013380"
+  ],
+  "approximatePopulation": 1622,
+  "shortName": "PMU",
+  "campuses": [
+    {
+      "id": "salzburg",
+      "type": "primary",
+      "name": "Salzburg",
+      "city": "Salzburg",
+      "coord": [
+        47.809023,
+        13.031273
+      ],
+      "region": "eunuts3:AT323"
+    },
+    {
+      "id": "nuremberg",
+      "name": "Nuremberg",
+      "city": "Nuremberg",
+      "region": "eunuts3:DE254",
+      "coord": [
+        49.462742,
+        11.063569
+      ]
+    }
+  ]
+}

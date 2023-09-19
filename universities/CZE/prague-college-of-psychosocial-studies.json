@@ -1,0 +1,22 @@
+{
+  "id": "prague-college-of-psychosocial-studies",
+  "name": "Prague College of Psychosocial Studies",
+  "nameLocal": "Pražská vysoká škola psychosociálních studií, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n149 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ020",
+  "coord": [
+    50.021146,
+    14.520295
+  ],
+  "founded": "2001",
+  "web": "http://www.pvsps.cz/en/",
+  "references": [
+    "eter:CZ0043",
+    "ror:https://ror.org/03bp0k446",
+    "whed:IAU-013713"
+  ],
+  "approximatePopulation": 323,
+  "shortName": "PVSPS"
+}

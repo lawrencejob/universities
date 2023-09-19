@@ -1,0 +1,21 @@
+{
+  "id": "kuetahya-dumlupinar-university",
+  "name": "Kütahya Dumlupınar University",
+  "nameLocal": "Kütahya Dumlupınar  Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kütahya\n43000",
+  "city": "Kütahya",
+  "region": "eunuts3:TR333",
+  "coord": [
+    39.478715,
+    29.897684
+  ],
+  "founded": "1992",
+  "web": "http://www.dumlupinar.edu.tr/",
+  "references": [
+    "eter:TR0035",
+    "ror:https://ror.org/03jtrja12",
+    "whed:IAU-003926"
+  ],
+  "approximatePopulation": 45501
+}

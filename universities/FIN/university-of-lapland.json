@@ -1,0 +1,22 @@
+{
+  "id": "university-of-lapland",
+  "name": "University of Lapland",
+  "nameLocal": "Lapin yliopisto",
+  "countryIsoAlpha3": "FIN",
+  "address": "Rovaniemi\n96101",
+  "city": "Rovaniemi",
+  "region": "eunuts3:FI1D7",
+  "coord": [
+    66.485339,
+    25.715048
+  ],
+  "founded": "1979",
+  "web": "http://www.ulapland.fi/InEnglish",
+  "references": [
+    "eter:FI0021",
+    "ror:https://ror.org/05jzt8766",
+    "whed:IAU-010850"
+  ],
+  "approximatePopulation": 3979,
+  "shortName": "LY"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "csommtcionag",
+  "name": "Cyprus School of Molecular Medicine-The Cyprus Institute of Neurology and Genetics",
+  "nameLocal": "Cyprus School of Molecular Medicine-The Cyprus Institute of Neurology and Genetics",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n1683",
+  "city": "Nicosia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.168397,
+    33.314351
+  ],
+  "founded": "2010",
+  "web": "http://www.cing.ac.cy/csmm/",
+  "references": [
+    "eter:CY0041",
+    "ror:https://ror.org/01ggsp920"
+  ],
+  "approximatePopulation": 32,
+  "shortName": "CSMM"
+}

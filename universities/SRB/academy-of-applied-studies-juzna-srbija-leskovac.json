@@ -1,0 +1,42 @@
+{
+  "id": "academy-of-applied-studies-juzna-srbija-leskovac",
+  "name": "Academy of Applied Studies Južna Srbija - Leskovac",
+  "nameLocal": "Академија струковних студија Јужна Србија - Лесковац",
+  "countryIsoAlpha3": "SRB",
+  "address": "Leskovac\n16000",
+  "city": "Leskovac",
+  "region": "eunuts3:RS224",
+  "coord": [
+    42.996407,
+    21.952629
+  ],
+  "founded": "2020",
+  "web": "m",
+  "references": [
+    "eter:RS0058"
+  ],
+  "approximatePopulation": 2335,
+  "campuses": [
+    {
+      "id": "leskovac",
+      "type": "primary",
+      "name": "Leskovac",
+      "city": "Leskovac",
+      "coord": [
+        42.996407,
+        21.952629
+      ],
+      "region": "eunuts3:RS224"
+    },
+    {
+      "id": "bujanovac",
+      "name": "Bujanovac",
+      "city": "Bujanovac",
+      "region": "eunuts3:RS228",
+      "coord": [
+        42.4530189949726,
+        21.7586801966267
+      ]
+    }
+  ]
+}

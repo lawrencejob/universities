@@ -1,0 +1,22 @@
+{
+  "id": "jacobs-university-bremen",
+  "name": "Jacobs University Bremen",
+  "nameLocal": "Jacobs University Bremen (Priv. H)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bremen\n28759",
+  "city": "Bremen",
+  "region": "eunuts3:DE501",
+  "coord": [
+    53.167695,
+    8.654148
+  ],
+  "founded": "2001",
+  "web": "http://www.jacobs-university.de",
+  "references": [
+    "eter:DE0041",
+    "ror:https://ror.org/02yrs2n53",
+    "whed:IAU-009736"
+  ],
+  "approximatePopulation": 1207,
+  "shortName": "JUB"
+}

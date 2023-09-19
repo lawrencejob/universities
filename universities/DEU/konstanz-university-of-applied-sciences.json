@@ -1,0 +1,21 @@
+{
+  "id": "konstanz-university-of-applied-sciences",
+  "name": "Konstanz University of Applied Sciences",
+  "nameLocal": "Hochschule Konstanz - Technik, Wirtschaft und Gestaltung",
+  "countryIsoAlpha3": "DEU",
+  "address": "Konstanz\n78462",
+  "city": "Konstanz",
+  "region": "eunuts3:DE138",
+  "coord": [
+    47.667614,
+    9.171794
+  ],
+  "founded": "1906",
+  "web": "http://www.htwg-konstanz.de",
+  "references": [
+    "eter:DE0192",
+    "ror:https://ror.org/051qw9f78"
+  ],
+  "approximatePopulation": 4882,
+  "shortName": "HTWG"
+}

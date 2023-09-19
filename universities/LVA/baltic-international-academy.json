@@ -1,0 +1,22 @@
+{
+  "id": "baltic-international-academy",
+  "name": "Baltic International Academy",
+  "nameLocal": "Baltijas Starptautiska akademija",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1003",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.938259,
+    24.157137
+  ],
+  "founded": "1992",
+  "web": "http://www.bsa.edu.lv",
+  "references": [
+    "eter:LV0025",
+    "ror:https://ror.org/02r52cf76",
+    "whed:IAU-001419"
+  ],
+  "approximatePopulation": 1873,
+  "shortName": "BSA"
+}

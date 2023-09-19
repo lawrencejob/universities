@@ -1,0 +1,22 @@
+{
+  "id": "burgas-free-university",
+  "name": "Burgas Free University",
+  "nameLocal": "Бургаски свободен университет",
+  "countryIsoAlpha3": "BGR",
+  "address": "Burgas\n8001",
+  "city": "Burgas",
+  "region": "eunuts3:BG341",
+  "coord": [
+    42.503572,
+    27.468998
+  ],
+  "founded": "1991",
+  "web": "https://www.bfu.bg/en",
+  "references": [
+    "eter:BG0005",
+    "ror:https://ror.org/02ek1bx64",
+    "whed:IAU-001843"
+  ],
+  "approximatePopulation": 1912,
+  "shortName": "BFU"
+}

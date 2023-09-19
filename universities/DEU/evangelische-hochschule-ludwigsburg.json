@@ -1,0 +1,21 @@
+{
+  "id": "evangelische-hochschule-ludwigsburg",
+  "name": "Evangelische Hochschule Ludwigsburg",
+  "nameLocal": "Evangelische Hochschule Ludwigsburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ludwigsburg\n71638",
+  "city": "Ludwigsburg",
+  "region": "eunuts3:DE115",
+  "coord": [
+    48.883728,
+    9.196028
+  ],
+  "founded": "1954",
+  "web": "http://www.efh-ludwigsburg.de",
+  "references": [
+    "eter:DE0219",
+    "ror:https://ror.org/03ccc5z68"
+  ],
+  "approximatePopulation": 1309,
+  "shortName": "EH Ludwigsburg"
+}

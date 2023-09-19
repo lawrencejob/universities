@@ -1,0 +1,20 @@
+{
+  "id": "podkarpacka-higher-school-in-jaslo",
+  "name": "Podkarpacka Higher School in Jasło",
+  "nameLocal": "Podkarpacka Szkoła Wyższa im. bł. ks. Władysława Findysza w Jaśle",
+  "countryIsoAlpha3": "POL",
+  "address": "Jasło\n38-200",
+  "city": "Jasło",
+  "region": "eunuts3:PL821",
+  "coord": [
+    49.756191,
+    21.484962
+  ],
+  "founded": "2001",
+  "web": "http://www.psw.jaslo.pl/",
+  "references": [
+    "eter:PL0131",
+    "whed:IAU-013547"
+  ],
+  "approximatePopulation": 312
+}

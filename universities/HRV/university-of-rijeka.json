@@ -1,23 +1,22 @@
 {
   "id": "university-of-rijeka",
   "name": "University of Rijeka",
-  "shortName": "UR",
-  "web": "https://uniri.hr",
-  "founded": "1973",
-  "approximatePopulation": 17493,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    45.32775,
-    14.4666
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Sveučilište u Rijeci",
   "countryIsoAlpha3": "HRV",
-  "nearestCity": "Rijeka",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Rijeka\n51000",
+  "city": "Rijeka",
+  "region": "eunuts3:HR031",
+  "coord": [
+    45.325739,
+    14.454044
+  ],
+  "founded": "1973",
+  "web": "http://www.uniri.hr",
+  "references": [
+    "eter:HR0004",
+    "ror:https://ror.org/05r8dqr10",
+    "whed:IAU-016007"
+  ],
+  "approximatePopulation": 15214,
+  "shortName": "UniRi"
 }

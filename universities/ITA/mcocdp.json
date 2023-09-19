@@ -1,0 +1,20 @@
+{
+  "id": "mcocdp",
+  "name": "Music Conservatory of CAGLIARI \"Pierluigi da Palestrina\"",
+  "nameLocal": "Conservatorio di CAGLIARI \"Pierluigi da Palestrina\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Cagliari\n09128",
+  "city": "Cagliari",
+  "region": "eunuts3:ITG2F",
+  "coord": [
+    39.225377,
+    9.121325
+  ],
+  "founded": "1939",
+  "web": "http://www.conservatoriocagliari.it/",
+  "references": [
+    "eter:IT0150",
+    "ror:https://ror.org/03ywbpv23"
+  ],
+  "approximatePopulation": 341
+}

@@ -1,0 +1,55 @@
+{
+  "id": "san-antonio-catholic-university-of-murcia",
+  "name": "San Antonio Catholic University of Murcia",
+  "nameLocal": "Universidad Católica San Antonio de Murcia",
+  "countryIsoAlpha3": "ESP",
+  "address": "Guadalupe\n30107",
+  "city": "Guadalupe",
+  "region": "eunuts3:ES620",
+  "coord": [
+    37.991486,
+    -1.18548
+  ],
+  "founded": "1996",
+  "web": "http://www.ucam.edu",
+  "references": [
+    "eter:ES0056",
+    "ror:https://ror.org/05b1rsv17",
+    "whed:IAU-017317"
+  ],
+  "approximatePopulation": 14521,
+  "shortName": "UCAM",
+  "campuses": [
+    {
+      "id": "guadalupe",
+      "type": "primary",
+      "name": "Guadalupe",
+      "city": "Guadalupe",
+      "coord": [
+        37.991486,
+        -1.18548
+      ],
+      "region": "eunuts3:ES620"
+    },
+    {
+      "id": "jakarta",
+      "name": "Jakarta",
+      "city": "Jakarta",
+      "region": "eunuts3:a",
+      "coord": [
+        -6.243973,
+        106.857347
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "city": "Dubai",
+      "region": "eunuts3:a",
+      "coord": [
+        25.069208,
+        55.146034
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "university-of-education-weingarten",
+  "name": "University of Education Weingarten",
+  "nameLocal": "Pädagogische Hochschule Weingarten",
+  "countryIsoAlpha3": "DEU",
+  "address": "Weingarten\n88250",
+  "city": "Weingarten",
+  "region": "eunuts3:DE148",
+  "coord": [
+    47.809854,
+    9.644707
+  ],
+  "founded": "1949",
+  "web": "http://www.ph-weingarten.de",
+  "references": [
+    "eter:DE0117",
+    "ror:https://ror.org/031eq5e98",
+    "whed:IAU-013253"
+  ],
+  "approximatePopulation": 3538
+}

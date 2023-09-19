@@ -1,0 +1,21 @@
+{
+  "id": "bezmialem-foundation-university",
+  "name": "Bezmiâlem Foundation University",
+  "nameLocal": "Bezmiâlem Vakıf Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34093",
+  "city": "İstanbul",
+  "region": "eunuts3:TRC11",
+  "coord": [
+    41.018405,
+    28.936374
+  ],
+  "founded": "2010",
+  "web": "http://bezmialem.edu.tr",
+  "references": [
+    "eter:TR0112",
+    "ror:https://ror.org/04z60tq39",
+    "whed:IAU-001637"
+  ],
+  "approximatePopulation": 3331
+}

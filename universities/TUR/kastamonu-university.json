@@ -1,0 +1,21 @@
+{
+  "id": "kastamonu-university",
+  "name": "Kastamonu University",
+  "nameLocal": "Kastamonu Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kastamonu\n37200",
+  "city": "Kastamonu",
+  "region": "eunuts3:TR821",
+  "coord": [
+    41.375876,
+    33.777631
+  ],
+  "founded": "2006",
+  "web": "https://www.kastamonu.edu.tr/index.php/en/",
+  "references": [
+    "eter:TR0066",
+    "ror:https://ror.org/015scty35",
+    "whed:IAU-010164"
+  ],
+  "approximatePopulation": 27196
+}

@@ -1,23 +1,44 @@
 {
   "id": "university-of-minho",
   "name": "University of Minho",
-  "shortName": "U Minho",
-  "web": "https://uminho.pt",
-  "founded": "1973",
-  "approximatePopulation": 18504,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.5599,
-    -8.39664
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidade do Minho",
   "countryIsoAlpha3": "PRT",
-  "nearestCity": "Braga",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Braga\n4704-553",
+  "city": "Braga",
+  "region": "eunuts3:PT112",
+  "coord": [
+    41.5507888888889,
+    -8.4263361111111
+  ],
+  "founded": "1973",
+  "web": "http://www.uminho.pt",
+  "references": [
+    "eter:PT0011",
+    "ror:https://ror.org/037wpkx04",
+    "whed:IAU-018587"
+  ],
+  "approximatePopulation": 17132,
+  "campuses": [
+    {
+      "id": "braga",
+      "type": "primary",
+      "name": "Braga",
+      "city": "Braga",
+      "coord": [
+        41.5507888888889,
+        -8.4263361111111
+      ],
+      "region": "eunuts3:PT112"
+    },
+    {
+      "id": "guimaraes",
+      "name": "Guimarães",
+      "city": "Guimarães",
+      "region": "eunuts3:PT119",
+      "coord": [
+        41.450671,
+        -8.293496
+      ]
+    }
+  ]
 }

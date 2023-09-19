@@ -1,0 +1,45 @@
+{
+  "id": "social-sciences-university-of-ankara",
+  "name": "Social Sciences University of Ankara",
+  "nameLocal": "Ankara Sosyal Bilimler Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06050",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.942763,
+    32.856413
+  ],
+  "founded": "2013",
+  "web": "https://www.asbu.edu.tr/en",
+  "references": [
+    "eter:TR0182",
+    "ror:https://ror.org/025y36b60",
+    "whed:IAU-024831"
+  ],
+  "approximatePopulation": 2913,
+  "shortName": "ASBU",
+  "campuses": [
+    {
+      "id": "ankara",
+      "type": "primary",
+      "name": "Ankara",
+      "city": "Ankara",
+      "coord": [
+        39.942763,
+        32.856413
+      ],
+      "region": "eunuts3:TR510"
+    },
+    {
+      "id": "lefkosa",
+      "name": "Lefkoşa",
+      "city": "Lefkoşa",
+      "region": "eunuts3:CY000",
+      "coord": [
+        35.2197978878017,
+        33.4250151447906
+      ]
+    }
+  ]
+}

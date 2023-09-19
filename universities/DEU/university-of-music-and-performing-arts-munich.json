@@ -1,0 +1,22 @@
+{
+  "id": "university-of-music-and-performing-arts-munich",
+  "name": "University of Music and Performing Arts Munich",
+  "nameLocal": "Hochschule für Musik und Theater München",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n80333",
+  "city": "Munich",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.146013,
+    11.567598
+  ],
+  "founded": "1846",
+  "web": "http://website.musikhochschule-muenchen.de/de/index.php",
+  "references": [
+    "eter:DE0143",
+    "ror:https://ror.org/02m7p2c22",
+    "whed:IAU-007423"
+  ],
+  "approximatePopulation": 1254,
+  "shortName": "HMTM"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-cesena-fc-bruno-maderna",
+  "name": "Music Conservatory of CESENA (FC) \"Bruno Maderna\"",
+  "nameLocal": "Conservatorio di CESENA (FC) \"Bruno Maderna\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Cesena\n47521",
+  "city": "Cesena",
+  "region": "eunuts3:ITH58",
+  "coord": [
+    44.136107,
+    12.250044
+  ],
+  "founded": "1988",
+  "web": "http://www.conservatoriomaderna-cesena.it",
+  "references": [
+    "eter:IT0153",
+    "ror:https://ror.org/04pcmyb41"
+  ],
+  "approximatePopulation": 209
+}

@@ -1,0 +1,20 @@
+{
+  "id": "theological-seminary",
+  "name": "Theological Seminary",
+  "nameLocal": "EEKBKL Kõrgem Usuteaduslik Seminar",
+  "countryIsoAlpha3": "EST",
+  "address": "Tartu\n50708",
+  "city": "Tartu",
+  "region": "eunuts3:EE008",
+  "coord": [
+    58.377387,
+    26.776191
+  ],
+  "founded": "1989",
+  "web": "https://kus.kogudused.ee/",
+  "references": [
+    "eter:EE0034"
+  ],
+  "approximatePopulation": 64,
+  "shortName": "EELKUS"
+}

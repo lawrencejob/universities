@@ -1,0 +1,22 @@
+{
+  "id": "opole-university-of-technology",
+  "name": "Opole University of Technology",
+  "nameLocal": "Politechnika Opolska",
+  "countryIsoAlpha3": "POL",
+  "address": "Opole\n45-758",
+  "city": "Opole",
+  "region": "eunuts3:PL524",
+  "coord": [
+    50.654118,
+    17.905041
+  ],
+  "founded": "1966",
+  "web": "http://www.po.opole.pl",
+  "references": [
+    "eter:PL0140",
+    "ror:https://ror.org/05sj5k538",
+    "whed:IAU-013566"
+  ],
+  "approximatePopulation": 5524,
+  "shortName": "OUTech"
+}

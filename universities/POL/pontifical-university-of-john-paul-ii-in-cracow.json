@@ -1,0 +1,45 @@
+{
+  "id": "pontifical-university-of-john-paul-ii-in-cracow",
+  "name": "The Pontifical University of John Paul II in Cracow",
+  "nameLocal": "Uniwersytet Papieski Jana Pawła II w Krakowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n31-002",
+  "city": "Kraków",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.055578,
+    19.936675
+  ],
+  "founded": "1981",
+  "web": "http://upjp2.edu.pl/",
+  "references": [
+    "eter:PL0125",
+    "ror:https://ror.org/0583g9182",
+    "whed:IAU-020729"
+  ],
+  "approximatePopulation": 2757,
+  "shortName": "UPJPII",
+  "campuses": [
+    {
+      "id": "krakow",
+      "type": "primary",
+      "name": "Kraków",
+      "city": "Kraków",
+      "coord": [
+        50.055578,
+        19.936675
+      ],
+      "region": "eunuts3:PL213"
+    },
+    {
+      "id": "tarnow",
+      "name": "Tarnów",
+      "city": "Tarnów",
+      "region": "eunuts3:PL217",
+      "coord": [
+        50.014545,
+        20.985669
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "higher-school-of-safety-in-poznan",
+  "name": "Higher School of Safety in Poznań",
+  "nameLocal": "Wyższa Szkoła Bezpieczeństwa w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n60-778",
+  "city": "Poznań",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.40247,
+    16.900029
+  ],
+  "founded": "2005",
+  "web": "http://www.wsb.net.pl",
+  "references": [
+    "eter:PL0255",
+    "ror:https://ror.org/05834nb68",
+    "whed:IAU-021390"
+  ],
+  "approximatePopulation": 3081
+}

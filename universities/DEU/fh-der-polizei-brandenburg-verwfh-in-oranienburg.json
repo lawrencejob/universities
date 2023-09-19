@@ -1,0 +1,21 @@
+{
+  "id": "fh-der-polizei-brandenburg-verwfh-in-oranienburg",
+  "name": "FH der Polizei Brandenburg (VerwFH) in Oranienburg",
+  "nameLocal": "FH der Polizei Brandenburg (VerwFH) in Oranienburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Oranienburg\n16515",
+  "city": "Oranienburg",
+  "region": "eunuts3:DE40A",
+  "coord": [
+    52.762803,
+    13.269108
+  ],
+  "founded": "1998",
+  "web": "https://hpolbb.de/",
+  "references": [
+    "eter:DE0385",
+    "ror:https://ror.org/05k17x772"
+  ],
+  "approximatePopulation": 759,
+  "shortName": "FHPol"
+}

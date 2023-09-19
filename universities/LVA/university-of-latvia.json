@@ -1,0 +1,22 @@
+{
+  "id": "university-of-latvia",
+  "name": "University of Latvia",
+  "nameLocal": "Latvijas Universitate",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1586",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.95081,
+    24.116313
+  ],
+  "founded": "1919",
+  "web": "http://www.lu.lv",
+  "references": [
+    "eter:LV0001",
+    "ror:https://ror.org/05g3mes96",
+    "whed:IAU-010867"
+  ],
+  "approximatePopulation": 14626,
+  "shortName": "LU"
+}

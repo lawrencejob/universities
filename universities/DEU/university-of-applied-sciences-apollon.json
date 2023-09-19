@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-sciences-apollon",
+  "name": "University of Applied Sciences Apollon",
+  "nameLocal": "APOLLON Hochschule der Gesundheitswirtschaft Bremen (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bremen\n28359",
+  "city": "Bremen",
+  "region": "eunuts3:DE501",
+  "coord": [
+    53.10315,
+    8.85946
+  ],
+  "founded": "2005",
+  "web": "http://www.apollon-hochschule.de",
+  "references": [
+    "eter:DE0273",
+    "ror:https://ror.org/04kzfg204",
+    "whed:IAU-001025"
+  ],
+  "approximatePopulation": 3195
+}

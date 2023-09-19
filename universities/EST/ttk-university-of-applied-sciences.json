@@ -1,0 +1,44 @@
+{
+  "id": "ttk-university-of-applied-sciences",
+  "name": "TTK University of Applied Sciences",
+  "nameLocal": "Tallinna Tehnikakõrgkool",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n10135",
+  "city": "Tallinn",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.426348,
+    24.741397
+  ],
+  "founded": "1998",
+  "web": "http://www.tktk.ee",
+  "references": [
+    "eter:EE0006",
+    "ror:https://ror.org/00w0nv972"
+  ],
+  "approximatePopulation": 2932,
+  "shortName": "TTK",
+  "campuses": [
+    {
+      "id": "tallinn",
+      "type": "primary",
+      "name": "Tallinn",
+      "city": "Tallinn",
+      "coord": [
+        59.426348,
+        24.741397
+      ],
+      "region": "eunuts3:EE001"
+    },
+    {
+      "id": "modriku",
+      "name": "Mõdriku",
+      "city": "Mõdriku",
+      "region": "eunuts3:EE009",
+      "coord": [
+        59.304752,
+        26.454664
+      ]
+    }
+  ]
+}

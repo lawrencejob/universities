@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-fine-arts-in-gdansk",
+  "name": "Academy of Fine Arts in Gdańsk",
+  "nameLocal": "Akademia Sztuk Pięknych w Gdańsku",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdańsk\n80-836",
+  "city": "Gdańsk",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.350705,
+    18.649065
+  ],
+  "founded": "1945",
+  "web": "http://www.asp.gda.pl",
+  "references": [
+    "eter:PL0028",
+    "ror:https://ror.org/01b33j376",
+    "whed:IAU-000661"
+  ],
+  "approximatePopulation": 797
+}

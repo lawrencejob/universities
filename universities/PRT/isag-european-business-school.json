@@ -1,0 +1,22 @@
+{
+  "id": "isag-european-business-school",
+  "name": "ISAG - European Business School",
+  "nameLocal": "Instituto Superior de Administração e Gestão",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4100-442",
+  "city": "Porto",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.154,
+    -8.643
+  ],
+  "founded": "1979",
+  "web": "http://www.isag.pt",
+  "references": [
+    "eter:PT0121",
+    "ror:https://ror.org/05fb8h434",
+    "whed:IAU-008884"
+  ],
+  "approximatePopulation": 899,
+  "shortName": "ISAG"
+}

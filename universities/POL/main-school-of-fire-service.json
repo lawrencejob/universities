@@ -1,0 +1,22 @@
+{
+  "id": "main-school-of-fire-service",
+  "name": "The Main School of Fire Service",
+  "nameLocal": "Szkoła Główna Służby Pożarniczej",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n01-629",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.271867,
+    20.974833
+  ],
+  "founded": "1982",
+  "web": "http://www.sgsp.edu.pl/",
+  "references": [
+    "eter:PL0171",
+    "ror:https://ror.org/03s53tn92",
+    "whed:IAU-016046"
+  ],
+  "approximatePopulation": 2654,
+  "shortName": "SGSP"
+}

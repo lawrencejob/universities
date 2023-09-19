@@ -1,0 +1,22 @@
+{
+  "id": "medical-university-of-warsaw",
+  "name": "Medical University of Warsaw",
+  "nameLocal": "Warszawski Uniwersytet Medyczny",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-091",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.206015,
+    20.985614
+  ],
+  "founded": "1949",
+  "web": "http://www.wum.edu.pl",
+  "references": [
+    "eter:PL0221",
+    "ror:https://ror.org/04p2y4s44",
+    "whed:IAU-021136"
+  ],
+  "approximatePopulation": 10396,
+  "shortName": "WUM"
+}

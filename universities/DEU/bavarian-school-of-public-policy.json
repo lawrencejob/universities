@@ -1,0 +1,20 @@
+{
+  "id": "bavarian-school-of-public-policy",
+  "name": "Bavarian School of Public Policy",
+  "nameLocal": "Hochschule für Politik München",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n80333",
+  "city": "Munich",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.147037,
+    11.5626
+  ],
+  "founded": "1950",
+  "web": "https://www.hfp.tum.de/en/hfp/home/",
+  "references": [
+    "eter:DE0024"
+  ],
+  "approximatePopulation": 570,
+  "shortName": "HFP TUM"
+}

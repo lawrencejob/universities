@@ -1,0 +1,21 @@
+{
+  "id": "catholic-private-university-linz",
+  "name": "Catholic Private University Linz",
+  "nameLocal": "Katholische Privatuniversität Linz",
+  "countryIsoAlpha3": "AUT",
+  "address": "Linz\n4020",
+  "city": "Linz",
+  "region": "eunuts3:AT312",
+  "coord": [
+    48.303627,
+    14.291625
+  ],
+  "founded": "1971",
+  "web": "http://ku-linz.at/en",
+  "references": [
+    "eter:AT0023",
+    "ror:https://ror.org/00mepd532"
+  ],
+  "approximatePopulation": 234,
+  "shortName": "KU Linz"
+}

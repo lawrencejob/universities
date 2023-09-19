@@ -1,0 +1,21 @@
+{
+  "id": "college-of-physical-education-and-sport-palestra",
+  "name": "College of Physical Education and Sport Palestra",
+  "nameLocal": "Vysoká škola tělesné výchovy a sportu Palestra, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n197 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ032",
+  "coord": [
+    50.129563,
+    14.549398
+  ],
+  "founded": "2004",
+  "web": "http://www.palestra.cz/",
+  "references": [
+    "eter:CZ0057",
+    "ror:https://ror.org/02a5sx544"
+  ],
+  "approximatePopulation": 552,
+  "shortName": "PALES"
+}

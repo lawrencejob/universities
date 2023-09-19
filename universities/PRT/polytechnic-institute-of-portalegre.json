@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-institute-of-portalegre",
+  "name": "Polytechnic Institute of Portalegre",
+  "nameLocal": "Instituto Politécnico de Portalegre",
+  "countryIsoAlpha3": "PRT",
+  "address": "Portalegre\n7301-901",
+  "city": "Portalegre",
+  "region": "eunuts3:PT186",
+  "coord": [
+    39.2912805555556,
+    -7.4329416666667
+  ],
+  "founded": "1985",
+  "web": "http://www.ipportalegre.pt",
+  "references": [
+    "eter:PT0024",
+    "ror:https://ror.org/05vnksv67",
+    "whed:IAU-008814"
+  ],
+  "approximatePopulation": 2137
+}

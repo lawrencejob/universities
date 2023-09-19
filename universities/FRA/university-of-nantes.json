@@ -1,0 +1,75 @@
+{
+  "id": "university-of-nantes",
+  "name": "University of Nantes",
+  "nameLocal": "Université de Nantes",
+  "countryIsoAlpha3": "FRA",
+  "address": "Nantes\n44035",
+  "city": "Nantes",
+  "region": "eunuts3:FRG01",
+  "coord": [
+    47.2097222391,
+    -1.55586883614
+  ],
+  "founded": "1961",
+  "web": "http://www.univ-nantes.fr/",
+  "references": [
+    "eter:FR0087",
+    "ror:https://ror.org/03gnr7b55",
+    "whed:IAU-019627",
+    "eualliance:INT6033"
+  ],
+  "approximatePopulation": 42296,
+  "campuses": [
+    {
+      "id": "nantes",
+      "type": "primary",
+      "name": "Nantes",
+      "city": "Nantes",
+      "coord": [
+        47.2097222391,
+        -1.55586883614
+      ],
+      "region": "eunuts3:FRG01"
+    },
+    {
+      "id": "angers",
+      "name": "Angers",
+      "city": "Angers",
+      "region": "eunuts3:FRG02",
+      "coord": [
+        47.4790595454,
+        -0.56740352814
+      ]
+    },
+    {
+      "id": "la-roche-sur-yon",
+      "name": "La Roche-sur-Yon",
+      "city": "La Roche-sur-Yon",
+      "region": "eunuts3:FRG05",
+      "coord": [
+        46.677079,
+        -1.405064
+      ]
+    },
+    {
+      "id": "laval",
+      "name": "Laval",
+      "city": "Laval",
+      "region": "eunuts3:FRG03",
+      "coord": [
+        48.0683186722,
+        -0.781755483484
+      ]
+    },
+    {
+      "id": "le-mans",
+      "name": "Le Mans",
+      "city": "Le Mans",
+      "region": "eunuts3:FRG04",
+      "coord": [
+        48.0176511866,
+        0.155756601939
+      ]
+    }
+  ]
+}

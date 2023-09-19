@@ -1,0 +1,21 @@
+{
+  "id": "algebra-university-college",
+  "name": "Algebra University College",
+  "nameLocal": "Visoko učilište Algebra",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "Zagreb",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.814992,
+    15.944925
+  ],
+  "founded": "2008",
+  "web": "http://www.algebra.hr",
+  "references": [
+    "eter:HR0035",
+    "ror:https://ror.org/019m6wk21",
+    "whed:IAU-022653"
+  ],
+  "approximatePopulation": 1446
+}

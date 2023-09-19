@@ -1,0 +1,22 @@
+{
+  "id": "university-of-wroclaw",
+  "name": "University of Wrocław",
+  "nameLocal": "Uniwersytet Wrocławski",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n50-137",
+  "city": "Wrocław",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.113997,
+    17.034008
+  ],
+  "founded": "1702",
+  "web": "http://www.uni.wroc.pl",
+  "references": [
+    "eter:PL0214",
+    "ror:https://ror.org/00yae6e25",
+    "whed:IAU-020744"
+  ],
+  "approximatePopulation": 23331,
+  "shortName": "Uwr"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "lusiada-university-north",
+  "name": "Lusíada University - North",
+  "nameLocal": "Universidade Lusíada - Norte",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4369-006",
+  "city": "Porto",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.1679725,
+    -8.6270628
+  ],
+  "founded": "2015",
+  "web": "m",
+  "references": [
+    "eter:PT0143",
+    "ror:https://ror.org/052kcks88"
+  ],
+  "approximatePopulation": 2760,
+  "campuses": [
+    {
+      "id": "porto",
+      "type": "primary",
+      "name": "Porto",
+      "city": "Porto",
+      "coord": [
+        41.1679725,
+        -8.6270628
+      ],
+      "region": "eunuts3:PT11A"
+    },
+    {
+      "id": "vila-nova-de-famalicao",
+      "name": "Vila Nova de Famalicão",
+      "city": "Vila Nova de Famalicão",
+      "region": "eunuts3:PT119",
+      "coord": [
+        41.410061,
+        -8.522483
+      ]
+    }
+  ]
+}

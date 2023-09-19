@@ -1,0 +1,22 @@
+{
+  "id": "stuttgart-state-academy-of-art-and-design",
+  "name": "Stuttgart State Academy of Art and Design",
+  "nameLocal": "Staatliche Akademie der Bildenden Künste Stuttgart",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70191",
+  "city": "Stuttgart",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.799831,
+    9.174632
+  ],
+  "founded": "1761",
+  "web": "http://www.abk-stuttgart.de",
+  "references": [
+    "eter:DE0138",
+    "ror:https://ror.org/00zayq578",
+    "whed:IAU-015804"
+  ],
+  "approximatePopulation": 810,
+  "shortName": "ABK"
+}

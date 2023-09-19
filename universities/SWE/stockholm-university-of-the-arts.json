@@ -1,0 +1,22 @@
+{
+  "id": "stockholm-university-of-the-arts",
+  "name": "Stockholm University of the Arts",
+  "nameLocal": "Stockholms konstnärliga Högskola",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n115 23",
+  "city": "Stockholm",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.334717,
+    18.095102
+  ],
+  "founded": "2014",
+  "web": "http://www.uniarts.se/english",
+  "references": [
+    "eter:SE0052",
+    "ror:https://ror.org/04tf6q291",
+    "whed:IAU-022628"
+  ],
+  "approximatePopulation": 858,
+  "shortName": "SKH"
+}

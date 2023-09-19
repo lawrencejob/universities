@@ -1,0 +1,45 @@
+{
+  "id": "helena-chodkowska-technical-university-in-warsaw",
+  "name": "Helena Chodkowska Technical University in Warsaw",
+  "nameLocal": "Uczelnia Techniczno-Handlowa im. Heleny Chodkowskiej w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-486",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.243605,
+    21.038213
+  ],
+  "founded": "1992",
+  "web": "http://wsm.warszawa.pl",
+  "references": [
+    "eter:PL0436",
+    "ror:https://ror.org/04pjj9g71",
+    "whed:IAU-021494"
+  ],
+  "approximatePopulation": 5796,
+  "shortName": "UTH",
+  "campuses": [
+    {
+      "id": "warszawa",
+      "type": "primary",
+      "name": "Warszawa",
+      "city": "Warszawa",
+      "coord": [
+        52.243605,
+        21.038213
+      ],
+      "region": "eunuts3:PL911"
+    },
+    {
+      "id": "plonsk",
+      "name": "Płońsk",
+      "city": "Płońsk",
+      "region": "eunuts3:PL922",
+      "coord": [
+        52.629328,
+        20.377917
+      ]
+    }
+  ]
+}

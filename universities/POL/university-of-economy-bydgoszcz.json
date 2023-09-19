@@ -1,0 +1,95 @@
+{
+  "id": "university-of-economy-bydgoszcz",
+  "name": "University of Economy Bydgoszcz",
+  "nameLocal": "Wyższa Szkoła Gospodarki w Bydgoszczy",
+  "countryIsoAlpha3": "POL",
+  "address": "Bydgoszcz\n85-229",
+  "city": "Bydgoszcz",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.127188,
+    17.993756
+  ],
+  "founded": "2004",
+  "web": "http://www.wsg.byd.pl/strona-glowna.1.html",
+  "references": [
+    "eter:PL0299",
+    "ror:https://ror.org/04hjmn382",
+    "whed:IAU-021432"
+  ],
+  "approximatePopulation": 3514,
+  "shortName": "WSG",
+  "campuses": [
+    {
+      "id": "bydgoszcz",
+      "type": "primary",
+      "name": "Bydgoszcz",
+      "city": "Bydgoszcz",
+      "coord": [
+        53.127188,
+        17.993756
+      ],
+      "region": "eunuts3:PL613"
+    },
+    {
+      "id": "pila",
+      "name": "Piła",
+      "city": "Piła",
+      "region": "eunuts3:PL411",
+      "coord": [
+        53.153368,
+        16.737182
+      ]
+    },
+    {
+      "id": "inowroclaw",
+      "name": "Inowrocław",
+      "city": "Inowrocław",
+      "region": "eunuts3:PL617",
+      "coord": [
+        52.790427,
+        18.261865
+      ]
+    },
+    {
+      "id": "malbork",
+      "name": "Malbork",
+      "city": "Malbork",
+      "region": "eunuts3:PL638",
+      "coord": [
+        54.031457,
+        19.041362
+      ]
+    },
+    {
+      "id": "elk",
+      "name": "Ełk",
+      "city": "Ełk",
+      "region": "eunuts3:PL623",
+      "coord": [
+        53.831706,
+        22.3357
+      ]
+    },
+    {
+      "id": "slupsk",
+      "name": "Słupsk",
+      "city": "Słupsk",
+      "region": "eunuts3:PL636",
+      "coord": [
+        54.472141,
+        17.027699
+      ]
+    },
+    {
+      "id": "chojnice",
+      "name": "Chojnice",
+      "city": "Chojnice",
+      "region": "eunuts3:PL637",
+      "coord": [
+        53.692975,
+        17.571331
+      ]
+    }
+  ]
+}

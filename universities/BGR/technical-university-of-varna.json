@@ -1,0 +1,45 @@
+{
+  "id": "technical-university-of-varna",
+  "name": "Technical University of Varna",
+  "nameLocal": "Технически университет - Варна",
+  "countryIsoAlpha3": "BGR",
+  "address": "Varna\n9010",
+  "city": "Varna",
+  "region": "eunuts3:BG331",
+  "coord": [
+    43.222892,
+    27.936767
+  ],
+  "founded": "1962",
+  "web": "https://fs.tu-varna.bg",
+  "references": [
+    "eter:BG0007",
+    "ror:https://ror.org/03zrwm897",
+    "whed:IAU-016304"
+  ],
+  "approximatePopulation": 4498,
+  "shortName": "TU - Varna",
+  "campuses": [
+    {
+      "id": "varna",
+      "type": "primary",
+      "name": "Varna",
+      "city": "Varna",
+      "coord": [
+        43.222892,
+        27.936767
+      ],
+      "region": "eunuts3:BG331"
+    },
+    {
+      "id": "dobrich",
+      "name": "Dobrich",
+      "city": "Dobrich",
+      "region": "eunuts3:BG332",
+      "coord": [
+        43.5536,
+        27.832828
+      ]
+    }
+  ]
+}

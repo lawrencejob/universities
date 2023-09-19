@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-fine-arts-in-munich",
+  "name": "Academy of Fine Arts in Munich",
+  "nameLocal": "Akademie der Bildenden Künste München",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n80799",
+  "city": "Munich",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.153162,
+    11.580332
+  ],
+  "founded": "1808",
+  "web": "http://www.adbk.de",
+  "references": [
+    "eter:DE0141",
+    "ror:https://ror.org/044rf5p19",
+    "whed:IAU-000675"
+  ],
+  "approximatePopulation": 744,
+  "shortName": "ADBK"
+}

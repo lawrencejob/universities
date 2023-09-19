@@ -1,0 +1,45 @@
+{
+  "id": "oslo-metropolitan-university",
+  "name": "Oslo Metropolitan University",
+  "nameLocal": "Oslomet – storbyuniversitetet",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n167",
+  "city": "Oslo",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.921093,
+    10.733639
+  ],
+  "founded": "2011",
+  "web": "https://www.oslomet.no/en",
+  "references": [
+    "eter:NO0069",
+    "ror:https://ror.org/04q12yn84",
+    "whed:IAU-007685"
+  ],
+  "approximatePopulation": 22030,
+  "shortName": "OSLOMET",
+  "campuses": [
+    {
+      "id": "oslo",
+      "type": "primary",
+      "name": "Oslo",
+      "city": "Oslo",
+      "coord": [
+        59.921093,
+        10.733639
+      ],
+      "region": "eunuts3:NO081"
+    },
+    {
+      "id": "kjeller",
+      "name": "Kjeller",
+      "city": "Kjeller",
+      "region": "eunuts3:NO082",
+      "coord": [
+        59.976454,
+        11.04455
+      ]
+    }
+  ]
+}

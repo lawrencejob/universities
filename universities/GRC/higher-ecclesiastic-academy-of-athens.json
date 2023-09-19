@@ -1,0 +1,21 @@
+{
+  "id": "higher-ecclesiastic-academy-of-athens",
+  "name": "Higher Ecclesiastic Academy Of Athens",
+  "nameLocal": "Ανωτατη Εκκλησιαστικη Ακαδημια Αθηνων",
+  "countryIsoAlpha3": "GRC",
+  "address": "Kifisià\n14561",
+  "city": "Kifisià",
+  "region": "eunuts3:EL301",
+  "coord": [
+    38.085478,
+    23.807365
+  ],
+  "founded": "1977",
+  "web": "http://www.aeaa.gr/",
+  "references": [
+    "eter:GR0057",
+    "ror:https://ror.org/03rvrbb45"
+  ],
+  "approximatePopulation": 998,
+  "shortName": "AEAA"
+}

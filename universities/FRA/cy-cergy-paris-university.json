@@ -1,0 +1,21 @@
+{
+  "id": "cy-cergy-paris-university",
+  "name": "CY Cergy Paris University",
+  "nameLocal": "CY Cergy Paris Université",
+  "countryIsoAlpha3": "FRA",
+  "address": "Cergy\n95000",
+  "city": "Cergy",
+  "region": "eunuts3:FR108",
+  "coord": [
+    49.038889,
+    2.075
+  ],
+  "founded": "2020",
+  "web": "http://www.cyu.fr",
+  "references": [
+    "eter:FR0366",
+    "ror:https://ror.org/043htjv09",
+    "eualliance:INT6011"
+  ],
+  "approximatePopulation": 24597
+}

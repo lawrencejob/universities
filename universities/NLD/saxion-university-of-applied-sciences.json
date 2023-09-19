@@ -1,0 +1,53 @@
+{
+  "id": "saxion-university-of-applied-sciences",
+  "name": "Saxion University of Applied Sciences",
+  "nameLocal": "Saxion Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "Enschede\n7513 AB",
+  "city": "Enschede",
+  "region": "eunuts3:NL213",
+  "coord": [
+    52.220682,
+    6.886494
+  ],
+  "founded": "1998",
+  "web": "http://www.saxion.nl/",
+  "references": [
+    "eter:NL0058",
+    "whed:IAU-007473"
+  ],
+  "approximatePopulation": 27992,
+  "campuses": [
+    {
+      "id": "enschede",
+      "type": "primary",
+      "name": "Enschede",
+      "city": "Enschede",
+      "coord": [
+        52.220682,
+        6.886494
+      ],
+      "region": "eunuts3:NL213"
+    },
+    {
+      "id": "denventer",
+      "name": "Denventer",
+      "city": "Denventer",
+      "region": "eunuts3:NL212",
+      "coord": [
+        52.254246,
+        6.16837
+      ]
+    },
+    {
+      "id": "apeldoorn",
+      "name": "Apeldoorn",
+      "city": "Apeldoorn",
+      "region": "eunuts3:NL221",
+      "coord": [
+        52.209501,
+        5.973887
+      ]
+    }
+  ]
+}

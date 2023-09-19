@@ -1,0 +1,56 @@
+{
+  "id": "university-of-national-and-world-economy",
+  "name": "University of National and World Economy",
+  "nameLocal": "Университет за национално и световно стопанство",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.651266,
+    23.348848
+  ],
+  "founded": "1920",
+  "web": "http://www.unwe.bg/en/",
+  "references": [
+    "eter:BG0027",
+    "ror:https://ror.org/017ph0934",
+    "whed:IAU-019884",
+    "eualliance:INT6028"
+  ],
+  "approximatePopulation": 17514,
+  "shortName": "UNSS/UNWE",
+  "campuses": [
+    {
+      "id": "sofia",
+      "type": "primary",
+      "name": "Sofia",
+      "city": "Sofia",
+      "coord": [
+        42.651266,
+        23.348848
+      ],
+      "region": "eunuts3:BG411"
+    },
+    {
+      "id": "plovdiv",
+      "name": "Plovdiv",
+      "city": "Plovdiv",
+      "region": "eunuts3:BG421",
+      "coord": [
+        42.121253,
+        24.761062
+      ]
+    },
+    {
+      "id": "haskovo",
+      "name": "Haskovo",
+      "city": "Haskovo",
+      "region": "eunuts3:BG422",
+      "coord": [
+        41.928873,
+        25.562962
+      ]
+    }
+  ]
+}

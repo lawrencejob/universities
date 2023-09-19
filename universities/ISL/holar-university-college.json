@@ -1,0 +1,22 @@
+{
+  "id": "holar-university-college",
+  "name": "Hólar University College",
+  "nameLocal": "Háskólinn á Hólum",
+  "countryIsoAlpha3": "ISL",
+  "address": "Sauðárkrókur\n551",
+  "city": "Sauðárkrókur",
+  "region": "eunuts3:IS002",
+  "coord": [
+    65.733563,
+    -19.11334
+  ],
+  "founded": "2007",
+  "web": "http://www.holar.is/en/english",
+  "references": [
+    "eter:IS0003",
+    "ror:https://ror.org/0042wf948",
+    "whed:IAU-007519"
+  ],
+  "approximatePopulation": 125,
+  "shortName": "Holar"
+}

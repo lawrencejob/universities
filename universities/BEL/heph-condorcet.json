@@ -1,0 +1,85 @@
+{
+  "id": "heph-condorcet",
+  "name": "HEPH-Condorcet",
+  "nameLocal": "Haute Ecole Provinciale du Hainaut - Condorcet",
+  "countryIsoAlpha3": "BEL",
+  "address": "Mons\n7000",
+  "city": "Mons",
+  "region": "eunuts3:BE323",
+  "coord": [
+    50.46385,
+    3.9527548
+  ],
+  "founded": "2009",
+  "web": "http://www.condorcet.be/",
+  "references": [
+    "eter:BE0031",
+    "ror:https://ror.org/02a22tx41",
+    "whed:IAU-007090"
+  ],
+  "approximatePopulation": 9567,
+  "shortName": "HEPH-Condorcet",
+  "campuses": [
+    {
+      "id": "mons",
+      "type": "primary",
+      "name": "Mons",
+      "city": "Mons",
+      "coord": [
+        50.46385,
+        3.9527548
+      ],
+      "region": "eunuts3:BE323"
+    },
+    {
+      "id": "ath",
+      "name": "Ath",
+      "city": "Ath",
+      "region": "eunuts3:BE32A",
+      "coord": [
+        50.6227956,
+        3.7748139
+      ]
+    },
+    {
+      "id": "charleroi",
+      "name": "Charleroi",
+      "city": "Charleroi",
+      "region": "eunuts3:BE32B",
+      "coord": [
+        50.4172111,
+        4.4504066
+      ]
+    },
+    {
+      "id": "mouscron",
+      "name": "Mouscron",
+      "city": "Mouscron",
+      "region": "eunuts3:BE328",
+      "coord": [
+        50.7395958,
+        3.2199886
+      ]
+    },
+    {
+      "id": "tournai",
+      "name": "Tournai",
+      "city": "Tournai",
+      "region": "eunuts3:BE328",
+      "coord": [
+        50.6093297,
+        3.4035927
+      ]
+    },
+    {
+      "id": "morlanwelz",
+      "name": "Morlanwelz",
+      "city": "Morlanwelz",
+      "region": "eunuts3:BE32D",
+      "coord": [
+        50.4589675,
+        4.2471796
+      ]
+    }
+  ]
+}

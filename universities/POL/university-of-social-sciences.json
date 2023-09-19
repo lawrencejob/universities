@@ -1,0 +1,64 @@
+{
+  "id": "university-of-social-sciences",
+  "name": "University of Social Sciences",
+  "nameLocal": "Społeczna Akademia Nauk w Łodzi",
+  "countryIsoAlpha3": "POL",
+  "address": "Łódź\n90-113",
+  "city": "Łódź",
+  "region": "eunuts3:PL711",
+  "coord": [
+    51.764633,
+    19.462276
+  ],
+  "founded": "1995",
+  "web": "https://en.san.edu.pl/",
+  "references": [
+    "eter:PL0166",
+    "ror:https://ror.org/01ck3zk14",
+    "whed:IAU-015688"
+  ],
+  "approximatePopulation": 13208,
+  "campuses": [
+    {
+      "id": "lodz",
+      "type": "primary",
+      "name": "Łódź",
+      "city": "Łódź",
+      "coord": [
+        51.764633,
+        19.462276
+      ],
+      "region": "eunuts3:PL711"
+    },
+    {
+      "id": "warszawa",
+      "name": "Warszawa",
+      "city": "Warszawa",
+      "region": "eunuts3:PL911",
+      "coord": [
+        52.232405,
+        20.988442
+      ]
+    },
+    {
+      "id": "krakow",
+      "name": "Kraków",
+      "city": "Kraków",
+      "region": "eunuts3:PL213",
+      "coord": [
+        50.078547,
+        20.067262
+      ]
+    },
+    {
+      "id": "fulham",
+      "name": "Fulham",
+      "city": "Fulham",
+      "region": "eunuts3:UKI33",
+      "coord": [
+        51.468559,
+        -0.210567
+      ]
+    }
+  ]
+}

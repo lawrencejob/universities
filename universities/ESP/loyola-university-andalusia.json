@@ -1,0 +1,45 @@
+{
+  "id": "loyola-university-andalusia",
+  "name": "Loyola University Andalusia",
+  "nameLocal": "Universidad Loyola Andalucia",
+  "countryIsoAlpha3": "ESP",
+  "address": "Seville\n41014",
+  "city": "Seville",
+  "region": "eunuts3:ES618",
+  "coord": [
+    37.338927,
+    -5.977729
+  ],
+  "founded": "2011",
+  "web": "http://www.uloyola.es/",
+  "references": [
+    "eter:ES0080",
+    "ror:https://ror.org/0075gfd51",
+    "whed:IAU-023033"
+  ],
+  "approximatePopulation": 3432,
+  "shortName": "ULA",
+  "campuses": [
+    {
+      "id": "seville",
+      "type": "primary",
+      "name": "Seville",
+      "city": "Seville",
+      "coord": [
+        37.338927,
+        -5.977729
+      ],
+      "region": "eunuts3:ES618"
+    },
+    {
+      "id": "cordoba",
+      "name": "Córdoba",
+      "city": "Córdoba",
+      "region": "eunuts3:ES613",
+      "coord": [
+        37.868546,
+        -4.790058
+      ]
+    }
+  ]
+}

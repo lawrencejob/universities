@@ -1,0 +1,22 @@
+{
+  "id": "bern-university-of-applied-sciences",
+  "name": "Bern University of Applied Sciences",
+  "nameLocal": "Berner Fachhochschule",
+  "countryIsoAlpha3": "CHE",
+  "address": "Bern\n3012",
+  "city": "Bern",
+  "region": "eunuts3:CH021",
+  "coord": [
+    46.951389,
+    7.435204
+  ],
+  "founded": "1997",
+  "web": "http://www.bfh.ch",
+  "references": [
+    "eter:CH0013",
+    "ror:https://ror.org/02bnkt322",
+    "whed:IAU-001615"
+  ],
+  "approximatePopulation": 7722,
+  "shortName": "BFH"
+}

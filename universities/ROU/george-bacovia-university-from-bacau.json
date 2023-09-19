@@ -1,0 +1,21 @@
+{
+  "id": "george-bacovia-university-from-bacau",
+  "name": "\"George Bacovia\" University from Bacau",
+  "nameLocal": "Universitatea \"George Bacovia\" din Bacău",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bacău\n600164",
+  "city": "Bacău",
+  "region": "eunuts3:RO211",
+  "coord": [
+    46.559567,
+    26.914158
+  ],
+  "founded": "1992",
+  "web": "http://www.ugb.ro",
+  "references": [
+    "eter:RO0058",
+    "ror:https://ror.org/04yh8vz11",
+    "whed:IAU-019440"
+  ],
+  "shortName": "UGB"
+}

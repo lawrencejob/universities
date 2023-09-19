@@ -1,0 +1,20 @@
+{
+  "id": "uc-limburg",
+  "name": "UC Limburg",
+  "nameLocal": "UC Limburg",
+  "countryIsoAlpha3": "BEL",
+  "address": "Diepenbeek\n3590",
+  "city": "Diepenbeek",
+  "region": "eunuts3:BE224",
+  "coord": [
+    50.908246,
+    5.406091
+  ],
+  "founded": "1994",
+  "web": "https://www.ucll.be/",
+  "references": [
+    "eter:BE0077",
+    "ror:https://ror.org/03zq0dg86"
+  ],
+  "approximatePopulation": 5405
+}

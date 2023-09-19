@@ -1,0 +1,22 @@
+{
+  "id": "munich-business-school-muenchen-priv-fh",
+  "name": "Munich Business School München (Priv. FH)",
+  "nameLocal": "Munich Business School München (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n80687",
+  "city": "Munich",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.136127,
+    11.524289
+  ],
+  "founded": "1991",
+  "web": "http://www.munich-business-school.de",
+  "references": [
+    "eter:DE0242",
+    "ror:https://ror.org/00jw3g525",
+    "whed:IAU-012223"
+  ],
+  "approximatePopulation": 579,
+  "shortName": "MBS"
+}

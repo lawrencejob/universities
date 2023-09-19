@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-velika-gorica",
+  "name": "University of Applied Sciences Velika Gorica",
+  "nameLocal": "Veleučilište Velika Gorica",
+  "countryIsoAlpha3": "HRV",
+  "address": "Velika Gorica\n10410",
+  "city": "Velika Gorica",
+  "region": "eunuts3:HR065",
+  "coord": [
+    45.714439,
+    16.073946
+  ],
+  "founded": "2003",
+  "web": "http://www.vvg.hr",
+  "references": [
+    "eter:HR0020",
+    "ror:https://ror.org/035ghve61",
+    "whed:IAU-022668"
+  ],
+  "approximatePopulation": 1026,
+  "shortName": "VVG"
+}

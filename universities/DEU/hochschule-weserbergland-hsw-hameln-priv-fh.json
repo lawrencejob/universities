@@ -1,0 +1,22 @@
+{
+  "id": "hochschule-weserbergland-hsw-hameln-priv-fh",
+  "name": "Hochschule Weserbergland (HSW), Hameln (Priv.FH)",
+  "nameLocal": "Hochschule Weserbergland (HSW), Hameln (Priv.FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hameln\n31785",
+  "city": "Hameln",
+  "region": "eunuts3:DE923",
+  "coord": [
+    52.098707,
+    9.35513
+  ],
+  "founded": "2010",
+  "web": "http://www.hsw-hameln.de/",
+  "references": [
+    "eter:DE0438",
+    "ror:https://ror.org/0367m1n91",
+    "whed:IAU-023133"
+  ],
+  "approximatePopulation": 478,
+  "shortName": "HSW"
+}

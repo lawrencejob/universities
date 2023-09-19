@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-sciences-of-the-grisons",
+  "name": "University of Applied Sciences of the Grisons",
+  "nameLocal": "Fachhochschule Graubünden",
+  "countryIsoAlpha3": "CHE",
+  "address": "Chur\n7000",
+  "city": "Chur",
+  "region": "eunuts3:CH056",
+  "coord": [
+    48.85,
+    9.533333
+  ],
+  "founded": "2020",
+  "web": "https://www.fhgr.ch/en/",
+  "references": [
+    "eter:CH0811",
+    "whed:IAU-027248"
+  ],
+  "approximatePopulation": 2143,
+  "shortName": "FHGR"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "university-of-rennes-2-upper-brittany",
+  "name": "University of Rennes 2 – Upper Brittany",
+  "nameLocal": "Université Rennes 2",
+  "countryIsoAlpha3": "FRA",
+  "address": "Rennes\n35043",
+  "city": "Rennes",
+  "region": "eunuts3:FRH03",
+  "coord": [
+    48.1191077626,
+    -1.64047456038
+  ],
+  "founded": "1969",
+  "web": "http://www.univ-rennes2.fr/",
+  "references": [
+    "eter:FR0063",
+    "ror:https://ror.org/01m84wm78",
+    "whed:IAU-019828"
+  ],
+  "approximatePopulation": 19621,
+  "campuses": [
+    {
+      "id": "rennes",
+      "type": "primary",
+      "name": "Rennes",
+      "city": "Rennes",
+      "coord": [
+        48.1191077626,
+        -1.64047456038
+      ],
+      "region": "eunuts3:FRH03"
+    },
+    {
+      "id": "saint-brieuc",
+      "name": "Saint-Brieuc",
+      "city": "Saint-Brieuc",
+      "region": "eunuts3:FRH01",
+      "coord": [
+        48.5139102675,
+        -2.74179748796
+      ]
+    }
+  ]
+}

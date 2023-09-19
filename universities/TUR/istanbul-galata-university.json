@@ -1,0 +1,20 @@
+{
+  "id": "istanbul-galata-university",
+  "name": "İstanbul Galata University",
+  "nameLocal": "Istanbul Galata Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34430",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.03027304,
+    28.97284
+  ],
+  "founded": "2019",
+  "web": "https://www.galata.edu.tr/",
+  "references": [
+    "eter:TR0215",
+    "ror:https://ror.org/00btgsb62"
+  ],
+  "approximatePopulation": 682
+}

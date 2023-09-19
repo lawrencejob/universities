@@ -1,0 +1,21 @@
+{
+  "id": "state-higher-vocational-school-in-nysa",
+  "name": "The State Higher Vocational School in Nysa",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa w Nysie",
+  "countryIsoAlpha3": "POL",
+  "address": "Nysa\n48-300",
+  "city": "Nysa",
+  "region": "eunuts3:PL523",
+  "coord": [
+    50.474741,
+    17.337602
+  ],
+  "founded": "2001",
+  "web": "http://www.pwsz.nysa.pl/",
+  "references": [
+    "eter:PL0113",
+    "ror:https://ror.org/029mfc453",
+    "whed:IAU-013360"
+  ],
+  "approximatePopulation": 1748
+}

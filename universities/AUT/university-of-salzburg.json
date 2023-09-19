@@ -1,0 +1,22 @@
+{
+  "id": "university-of-salzburg",
+  "name": "University of Salzburg",
+  "nameLocal": "Universität Salzburg",
+  "countryIsoAlpha3": "AUT",
+  "address": "Salzburg\n5020",
+  "city": "Salzburg",
+  "region": "eunuts3:AT323",
+  "coord": [
+    47.788325,
+    13.060472
+  ],
+  "founded": "1622",
+  "web": "http://www.uni-salzburg.at/",
+  "references": [
+    "eter:AT0004",
+    "ror:https://ror.org/05gs8cd61",
+    "whed:IAU-019366"
+  ],
+  "approximatePopulation": 13474,
+  "shortName": "PLUS"
+}

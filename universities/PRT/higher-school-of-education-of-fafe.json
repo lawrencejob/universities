@@ -1,0 +1,21 @@
+{
+  "id": "higher-school-of-education-of-fafe",
+  "name": "Higher School of Education of Fafe",
+  "nameLocal": "Escola Superior de Educação de Fafe",
+  "countryIsoAlpha3": "PRT",
+  "address": "Medelo\n4824-909",
+  "city": "Medelo",
+  "region": "eunuts3:PT119",
+  "coord": [
+    41.463566,
+    -8.153696
+  ],
+  "founded": "1985",
+  "web": "http://www.iesfafe.pt",
+  "references": [
+    "eter:PT0089",
+    "ror:https://ror.org/03378k036"
+  ],
+  "approximatePopulation": 344,
+  "shortName": "ESEF"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "atlantica-high-health-school",
+  "name": "Atlântica High Health School",
+  "nameLocal": "Escola Superior de Saúde Atlântica",
+  "countryIsoAlpha3": "PRT",
+  "address": "Barcarena\n2730-036",
+  "city": "Barcarena",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7414055555556,
+    -9.284575
+  ],
+  "founded": "2017",
+  "web": "https://www.essatla.pt/",
+  "references": [
+    "eter:PT0148",
+    "ror:https://ror.org/00jrpyg10"
+  ],
+  "approximatePopulation": 408
+}

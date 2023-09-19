@@ -1,0 +1,22 @@
+{
+  "id": "university-of-la-rioja",
+  "name": "University of La Rioja",
+  "nameLocal": "Universidad de La Rioja",
+  "countryIsoAlpha3": "ESP",
+  "address": "Logroño\n26006",
+  "city": "Logroño",
+  "region": "eunuts3:ES230",
+  "coord": [
+    42.463116,
+    -2.428072
+  ],
+  "founded": "1992",
+  "web": "http://www.unirioja.es",
+  "references": [
+    "eter:ES0047",
+    "ror:https://ror.org/0553yr311",
+    "whed:IAU-017492"
+  ],
+  "approximatePopulation": 4112,
+  "shortName": "UR"
+}

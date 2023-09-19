@@ -1,0 +1,45 @@
+{
+  "id": "west-pomeranian-business-school-in-szczecin",
+  "name": "The West Pomeranian Business School in Szczecin",
+  "nameLocal": "Zachodniopomorska Szkoła Biznesu w Szczecinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Szczecin\n71-210",
+  "city": "Szczecin",
+  "region": "eunuts3:PL424",
+  "coord": [
+    53.449065,
+    14.492058
+  ],
+  "founded": "1993",
+  "web": "http://www.zpsb.szczecin.pl",
+  "references": [
+    "eter:PL0457",
+    "ror:https://ror.org/00gz03w45",
+    "whed:IAU-021771"
+  ],
+  "approximatePopulation": 1261,
+  "shortName": "ZPSB",
+  "campuses": [
+    {
+      "id": "szczecin",
+      "type": "primary",
+      "name": "Szczecin",
+      "city": "Szczecin",
+      "coord": [
+        53.449065,
+        14.492058
+      ],
+      "region": "eunuts3:PL424"
+    },
+    {
+      "id": "stargard",
+      "name": "Stargard",
+      "city": "Stargard",
+      "region": "eunuts3:PL428",
+      "coord": [
+        53.334775,
+        15.037524
+      ]
+    }
+  ]
+}

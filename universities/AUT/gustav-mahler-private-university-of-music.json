@@ -1,0 +1,20 @@
+{
+  "id": "gustav-mahler-private-university-of-music",
+  "name": "Gustav Mahler Private University of Music",
+  "nameLocal": "Gustav Mahler Privatuniversität für Musik",
+  "countryIsoAlpha3": "AUT",
+  "address": "Klagenfurt\n9020",
+  "city": "Klagenfurt",
+  "region": "eunuts3:AT211",
+  "coord": [
+    46.6445,
+    14.3271
+  ],
+  "founded": "2019",
+  "web": "https://www.gmpu.ac.at/",
+  "references": [
+    "eter:AT0803"
+  ],
+  "approximatePopulation": 173,
+  "shortName": "GMPU"
+}

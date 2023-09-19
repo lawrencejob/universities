@@ -1,0 +1,21 @@
+{
+  "id": "eastern-switzerland-university-of-applied-sciences",
+  "name": "Eastern Switzerland University of Applied Sciences",
+  "nameLocal": "Ostschweizer Fachhochschule",
+  "countryIsoAlpha3": "CHE",
+  "address": "Rapperswil\n8640",
+  "city": "Rapperswil",
+  "region": "eunuts3:CH055",
+  "coord": [
+    47.223361,
+    8.817363
+  ],
+  "founded": "2020",
+  "web": "https://www.ost.ch/en/",
+  "references": [
+    "eter:CH0817",
+    "whed:IAU-004960"
+  ],
+  "approximatePopulation": 4156,
+  "shortName": "OST"
+}

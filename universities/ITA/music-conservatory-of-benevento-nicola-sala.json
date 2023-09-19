@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-benevento-nicola-sala",
+  "name": "Music Conservatory of BENEVENTO \"Nicola Sala\"",
+  "nameLocal": "Conservatorio di BENEVENTO \"Nicola Sala\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Benevento\n82100",
+  "city": "Benevento",
+  "region": "eunuts3:ITF32",
+  "coord": [
+    41.130838,
+    14.781936
+  ],
+  "founded": "1988",
+  "web": "http://www.conservatorio.bn.it/",
+  "references": [
+    "eter:IT0146",
+    "ror:https://ror.org/059hj0296"
+  ],
+  "approximatePopulation": 828
+}

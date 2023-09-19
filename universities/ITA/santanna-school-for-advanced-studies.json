@@ -1,0 +1,23 @@
+{
+  "id": "santanna-school-for-advanced-studies",
+  "name": "Sant'Anna School for Advanced Studies",
+  "nameLocal": "Scuola Superiore di Studi Universitari e Perfezionamento Sant'Anna",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pisa\n56127",
+  "city": "Pisa",
+  "region": "eunuts3:ITI17",
+  "coord": [
+    43.719823,
+    10.402926
+  ],
+  "founded": "1987",
+  "web": "http://www.santannapisa.it/it",
+  "references": [
+    "eter:IT0058",
+    "ror:https://ror.org/025602r80",
+    "whed:IAU-014589",
+    "eualliance:INT6027"
+  ],
+  "approximatePopulation": 187,
+  "shortName": "SSSUP"
+}

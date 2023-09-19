@@ -1,0 +1,65 @@
+{
+  "id": "nwcuoas",
+  "name": "Nordrhein-Westfalen Catholic University of Applied Sciences",
+  "nameLocal": "Katholische Hochschule Nordrhein-Westfalen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Münster\n48147",
+  "city": "Münster",
+  "region": "eunuts3:DEA33",
+  "coord": [
+    51.968553,
+    7.639676
+  ],
+  "founded": "1971",
+  "web": "http://www.katho-nrw.de",
+  "references": [
+    "eter:DE0335",
+    "ror:https://ror.org/024nr0776",
+    "whed:IAU-010182"
+  ],
+  "approximatePopulation": 5416,
+  "shortName": "KFH NW",
+  "campuses": [
+    {
+      "id": "muenster",
+      "type": "primary",
+      "name": "Münster",
+      "city": "Münster",
+      "coord": [
+        51.968553,
+        7.639676
+      ],
+      "region": "eunuts3:DEA33"
+    },
+    {
+      "id": "aachen",
+      "name": "Aachen",
+      "city": "Aachen",
+      "region": "eunuts3:DEA2D",
+      "coord": [
+        50.756994,
+        6.095176
+      ]
+    },
+    {
+      "id": "paderborn",
+      "name": "Paderborn",
+      "city": "Paderborn",
+      "region": "eunuts3:DEA47",
+      "coord": [
+        51.714082,
+        8.756931
+      ]
+    },
+    {
+      "id": "cologne",
+      "name": "Cologne",
+      "city": "Cologne",
+      "region": "eunuts3:DEA23",
+      "coord": [
+        50.953148,
+        6.96446
+      ]
+    }
+  ]
+}

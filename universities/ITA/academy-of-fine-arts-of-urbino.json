@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-urbino",
+  "name": "Academy of fine arts of Urbino",
+  "nameLocal": "Accademia delle Belle Arti di Urbino",
+  "countryIsoAlpha3": "ITA",
+  "address": "Urbino\n61029",
+  "city": "Urbino",
+  "region": "eunuts3:ITI31",
+  "coord": [
+    43.727555,
+    12.634048
+  ],
+  "founded": "1967",
+  "web": "http://www.accademiadiurbino.it",
+  "references": [
+    "eter:IT0114",
+    "ror:https://ror.org/018jcmk18"
+  ],
+  "approximatePopulation": 506
+}

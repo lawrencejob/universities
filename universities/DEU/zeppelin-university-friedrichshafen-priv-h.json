@@ -1,0 +1,22 @@
+{
+  "id": "zeppelin-university-friedrichshafen-priv-h",
+  "name": "Zeppelin University Friedrichshafen (Priv. H)",
+  "nameLocal": "Zeppelin Universität Friedrichshafen (Priv. H)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Friedrichshafen\n88045",
+  "city": "Friedrichshafen",
+  "region": "eunuts3:DE147",
+  "coord": [
+    47.65871,
+    9.433777
+  ],
+  "founded": "2003",
+  "web": "http://www.zeppelin-university.de",
+  "references": [
+    "eter:DE0012",
+    "ror:https://ror.org/05tbp1g38",
+    "whed:IAU-021818"
+  ],
+  "approximatePopulation": 793,
+  "shortName": "ZU"
+}

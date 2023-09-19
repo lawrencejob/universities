@@ -1,0 +1,65 @@
+{
+  "id": "university-of-castilla-la-mancha",
+  "name": "University of Castilla-La Mancha",
+  "nameLocal": "Universidad de Castilla-La Mancha",
+  "countryIsoAlpha3": "ESP",
+  "address": "Ciudad Real\n13071",
+  "city": "Ciudad Real",
+  "region": "eunuts3:ES422",
+  "coord": [
+    38.994004,
+    -3.9205
+  ],
+  "founded": "1982",
+  "web": "http://www.uclm.es",
+  "references": [
+    "eter:ES0023",
+    "ror:https://ror.org/05r78ng12",
+    "whed:IAU-017416"
+  ],
+  "approximatePopulation": 25175,
+  "shortName": "UCLM",
+  "campuses": [
+    {
+      "id": "ciudad-real",
+      "type": "primary",
+      "name": "Ciudad Real",
+      "city": "Ciudad Real",
+      "coord": [
+        38.994004,
+        -3.9205
+      ],
+      "region": "eunuts3:ES422"
+    },
+    {
+      "id": "albacete",
+      "name": "Albacete",
+      "city": "Albacete",
+      "region": "eunuts3:ES421",
+      "coord": [
+        38.977144,
+        -1.854028
+      ]
+    },
+    {
+      "id": "cuenca",
+      "name": "Cuenca",
+      "city": "Cuenca",
+      "region": "eunuts3:ES423",
+      "coord": [
+        40.078513,
+        -2.147547
+      ]
+    },
+    {
+      "id": "talavera-de-la-reina",
+      "name": "Talavera de la Reina",
+      "city": "Talavera de la Reina",
+      "region": "eunuts3:ES425",
+      "coord": [
+        39.952991,
+        -4.843319
+      ]
+    }
+  ]
+}

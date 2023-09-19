@@ -1,23 +1,45 @@
 {
   "id": "middle-east-technical-university",
   "name": "Middle East Technical University",
-  "shortName": "METU",
-  "web": "https://metu.edu",
-  "founded": "1956",
-  "approximatePopulation": 23330,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.88999,
-    32.78032
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Orta Doğu Teknik Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "cankaya, Ankara",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Ankara\n06800",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.894903,
+    32.783803
+  ],
+  "founded": "1956",
+  "web": "https://www.metu.edu.tr/",
+  "references": [
+    "eter:TR0085",
+    "ror:https://ror.org/014weej12",
+    "whed:IAU-013142"
+  ],
+  "approximatePopulation": 27469,
+  "shortName": "ODTÜ",
+  "campuses": [
+    {
+      "id": "ankara",
+      "type": "primary",
+      "name": "Ankara",
+      "city": "Ankara",
+      "coord": [
+        39.894903,
+        32.783803
+      ],
+      "region": "eunuts3:TR510"
+    },
+    {
+      "id": "guezelyurt",
+      "name": "Güzelyurt",
+      "city": "Güzelyurt",
+      "region": "eunuts3:CY000",
+      "coord": [
+        35.2497003175105,
+        33.0242047460366
+      ]
+    }
+  ]
 }

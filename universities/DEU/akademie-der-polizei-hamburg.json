@@ -1,0 +1,20 @@
+{
+  "id": "akademie-der-polizei-hamburg",
+  "name": "Akademie der Polizei Hamburg",
+  "nameLocal": "Akademie der Polizei Hamburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n22297",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.602919,
+    10.005268
+  ],
+  "founded": "2013",
+  "web": "https://akademie-der-polizei.hamburg.de/akademie/",
+  "references": [
+    "eter:DE0475",
+    "ror:https://ror.org/05tn39y33"
+  ],
+  "approximatePopulation": 759
+}

@@ -1,0 +1,22 @@
+{
+  "id": "college-for-foreign-languages-in-czestochowa",
+  "name": "College for Foreign Languages in Częstochowa",
+  "nameLocal": "Wyższa Szkoła Lingwistyczna w Częstochowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Częstochowa\n42-200",
+  "city": "Częstochowa",
+  "region": "eunuts3:PL224",
+  "coord": [
+    50.810273,
+    19.130579
+  ],
+  "founded": "1996",
+  "web": "http://www.wsl.edu.pl/",
+  "references": [
+    "eter:PL0355",
+    "ror:https://ror.org/04xak9f33",
+    "whed:IAU-021483"
+  ],
+  "approximatePopulation": 592,
+  "shortName": "WSL"
+}

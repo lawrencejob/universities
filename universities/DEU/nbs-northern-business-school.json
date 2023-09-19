@@ -1,0 +1,21 @@
+{
+  "id": "nbs-northern-business-school",
+  "name": "NBS Northern Business School",
+  "nameLocal": "NBS Northern Business School Hamburg (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n22043",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.570902,
+    10.104867
+  ],
+  "founded": "2014",
+  "web": "https://www.nbs.de/",
+  "references": [
+    "eter:DE0469",
+    "whed:IAU-026002"
+  ],
+  "approximatePopulation": 985,
+  "shortName": "NBS"
+}

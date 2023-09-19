@@ -1,0 +1,19 @@
+{
+  "id": "university-of-new-caledonia",
+  "name": "University of New Caledonia",
+  "nameLocal": "Université de la Nouvelle-Calédonie",
+  "countryIsoAlpha3": "FRA",
+  "address": "Nouméa\n98851",
+  "city": "Nouméa",
+  "region": "eunuts3:FRZZZ",
+  "coord": [
+    -22.263126,
+    166.403145
+  ],
+  "founded": "1999",
+  "web": "https://unc.nc/",
+  "references": [
+    "eter:FR0285",
+    "whed:IAU-019602"
+  ]
+}

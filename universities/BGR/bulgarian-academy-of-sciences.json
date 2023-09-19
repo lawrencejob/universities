@@ -1,0 +1,54 @@
+{
+  "id": "bulgarian-academy-of-sciences",
+  "name": "Bulgarian Academy of Sciences",
+  "nameLocal": "Българска академия на науките",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.694443,
+    23.332013
+  ],
+  "founded": "1869",
+  "web": "https://www.bas.bg/",
+  "references": [
+    "eter:BG0054",
+    "ror:https://ror.org/01x8hew03"
+  ],
+  "approximatePopulation": 0,
+  "shortName": "BAS",
+  "campuses": [
+    {
+      "id": "sofia",
+      "type": "primary",
+      "name": "Sofia",
+      "city": "Sofia",
+      "coord": [
+        42.694443,
+        23.332013
+      ],
+      "region": "eunuts3:BG411"
+    },
+    {
+      "id": "plovdiv",
+      "name": "Plovdiv",
+      "city": "Plovdiv",
+      "region": "eunuts3:BG421",
+      "coord": [
+        42.138498,
+        24.771595
+      ]
+    },
+    {
+      "id": "plovdiv",
+      "name": "Plovdiv",
+      "city": "Plovdiv",
+      "region": "eunuts3:BG421",
+      "coord": [
+        42.138498,
+        24.771595
+      ]
+    }
+  ]
+}

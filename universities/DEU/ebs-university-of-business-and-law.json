@@ -1,0 +1,45 @@
+{
+  "id": "ebs-university-of-business-and-law",
+  "name": "EBS University of Business and Law",
+  "nameLocal": "EBS Universität für Wirtschaft und Recht (Priv.)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Oestrich-Winkel\n65375",
+  "city": "Oestrich-Winkel",
+  "region": "eunuts3:DE71D",
+  "coord": [
+    50.012179,
+    8.050376
+  ],
+  "founded": "1971",
+  "web": "http://www.ebs.edu",
+  "references": [
+    "eter:DE0054",
+    "ror:https://ror.org/01js9jv94",
+    "whed:IAU-004856"
+  ],
+  "approximatePopulation": 1578,
+  "shortName": "EBS",
+  "campuses": [
+    {
+      "id": "oestrich-winkel",
+      "type": "primary",
+      "name": "Oestrich-Winkel",
+      "city": "Oestrich-Winkel",
+      "coord": [
+        50.012179,
+        8.050376
+      ],
+      "region": "eunuts3:DE71D"
+    },
+    {
+      "id": "wiesbaden",
+      "name": "Wiesbaden",
+      "city": "Wiesbaden",
+      "region": "eunuts3:DE714",
+      "coord": [
+        50.07122,
+        8.247722
+      ]
+    }
+  ]
+}

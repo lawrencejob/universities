@@ -1,0 +1,20 @@
+{
+  "id": "marnix-academy-university-for-teacher-education",
+  "name": "Marnix Academy, University for Teacher Education",
+  "nameLocal": "Marnix Academie",
+  "countryIsoAlpha3": "NLD",
+  "address": "Utrecht\n3571 ZM",
+  "city": "Utrecht",
+  "region": "eunuts3:NL310",
+  "coord": [
+    52.103504,
+    5.132953
+  ],
+  "founded": "1984",
+  "web": "http://www.marnixacademie.nl",
+  "references": [
+    "eter:NL0057",
+    "whed:IAU-011412"
+  ],
+  "approximatePopulation": 1663
+}

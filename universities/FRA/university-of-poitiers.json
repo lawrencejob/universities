@@ -1,0 +1,65 @@
+{
+  "id": "university-of-poitiers",
+  "name": "University of Poitiers",
+  "nameLocal": "Université de Poitiers",
+  "countryIsoAlpha3": "FRA",
+  "address": "Poitiers\n86034",
+  "city": "Poitiers",
+  "region": "eunuts3:FRI34",
+  "coord": [
+    46.586057225,
+    0.346653589033
+  ],
+  "founded": "1431",
+  "web": "http://www.univ-poitiers.fr/",
+  "references": [
+    "eter:FR0239",
+    "ror:https://ror.org/04xhy8q59",
+    "whed:IAU-019639",
+    "eualliance:INT6026"
+  ],
+  "approximatePopulation": 30239,
+  "campuses": [
+    {
+      "id": "poitiers",
+      "type": "primary",
+      "name": "Poitiers",
+      "city": "Poitiers",
+      "coord": [
+        46.586057225,
+        0.346653589033
+      ],
+      "region": "eunuts3:FRI34"
+    },
+    {
+      "id": "angouleme",
+      "name": "Angoulême",
+      "city": "Angoulême",
+      "region": "eunuts3:FRI31",
+      "coord": [
+        45.6480506879,
+        0.137499273677
+      ]
+    },
+    {
+      "id": "la-rochelle",
+      "name": "La Rochelle",
+      "city": "La Rochelle",
+      "region": "eunuts3:FRI32",
+      "coord": [
+        46.165841665,
+        -1.16440679505
+      ]
+    },
+    {
+      "id": "niort",
+      "name": "Niort",
+      "city": "Niort",
+      "region": "eunuts3:FRI33",
+      "coord": [
+        46.3275816192,
+        -0.490698380268
+      ]
+    }
+  ]
+}

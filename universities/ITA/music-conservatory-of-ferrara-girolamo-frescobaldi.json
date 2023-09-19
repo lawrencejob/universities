@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-ferrara-girolamo-frescobaldi",
+  "name": "Music Conservatory of FERRARA \"Girolamo Frescobaldi\"",
+  "nameLocal": "Conservatorio di FERRARA \"Girolamo Frescobaldi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Ferrara\n44121",
+  "city": "Ferrara",
+  "region": "eunuts3:ITH56",
+  "coord": [
+    44.838252,
+    11.621953
+  ],
+  "founded": "1870",
+  "web": "http://www.conservatorioferrara.it",
+  "references": [
+    "eter:IT0158",
+    "ror:https://ror.org/02zcvj403"
+  ],
+  "approximatePopulation": 261
+}

@@ -1,0 +1,55 @@
+{
+  "id": "universite-claude-bernard-lyon-1",
+  "name": "Université Claude Bernard Lyon 1",
+  "nameLocal": "Université Claude Bernard - Lyon 1",
+  "countryIsoAlpha3": "FRA",
+  "address": "Villeurbanne\n69622",
+  "city": "Villeurbanne",
+  "region": "eunuts3:FRK26",
+  "coord": [
+    45.7818389635,
+    4.86820956981
+  ],
+  "founded": "1971",
+  "web": "http://www.univ-lyon1.fr/",
+  "references": [
+    "eter:FR0157",
+    "ror:https://ror.org/029brtt94",
+    "whed:IAU-019538",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 46432,
+  "campuses": [
+    {
+      "id": "villeurbanne",
+      "type": "primary",
+      "name": "Villeurbanne",
+      "city": "Villeurbanne",
+      "coord": [
+        45.7818389635,
+        4.86820956981
+      ],
+      "region": "eunuts3:FRK26"
+    },
+    {
+      "id": "bourg-en-bresse",
+      "name": "Bourg-en-Bresse",
+      "city": "Bourg-en-Bresse",
+      "region": "eunuts3:FRK21",
+      "coord": [
+        46.1947021697,
+        5.21880004046
+      ]
+    },
+    {
+      "id": "saint-etienne",
+      "name": "Saint-Étienne",
+      "city": "Saint-Étienne",
+      "region": "eunuts3:FRK25",
+      "coord": [
+        45.4367883842,
+        4.40865875364
+      ]
+    }
+  ]
+}

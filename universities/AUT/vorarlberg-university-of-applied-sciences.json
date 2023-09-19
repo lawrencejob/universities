@@ -1,0 +1,22 @@
+{
+  "id": "vorarlberg-university-of-applied-sciences",
+  "name": "Vorarlberg University of Applied Sciences",
+  "nameLocal": "Fachhochschule Vorarlberg GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Dornbirn\n6850",
+  "city": "Dornbirn",
+  "region": "eunuts3:AT342",
+  "coord": [
+    47.406375,
+    9.744306
+  ],
+  "founded": "1992",
+  "web": "http://www.fhv.at/",
+  "references": [
+    "eter:AT0063",
+    "ror:https://ror.org/031wyx077",
+    "whed:IAU-004972",
+    "eualliance:INT6040"
+  ],
+  "approximatePopulation": 1692
+}

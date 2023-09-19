@@ -1,0 +1,21 @@
+{
+  "id": "vasile-goldis-western-university-of-arad",
+  "name": "\"Vasile Goldis\" Western University of Arad",
+  "nameLocal": "Universitatea de Vest \"Vasile Goldiș\" din Arad",
+  "countryIsoAlpha3": "ROU",
+  "address": "Arad\n310130",
+  "city": "Arad",
+  "region": "eunuts3:RO421",
+  "coord": [
+    46.173147,
+    21.315956
+  ],
+  "founded": "1990",
+  "web": "http://www.uvvg.ro",
+  "references": [
+    "eter:RO0056",
+    "ror:https://ror.org/01e0stw12",
+    "whed:IAU-019422"
+  ],
+  "shortName": "UVVG"
+}

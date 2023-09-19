@@ -1,0 +1,45 @@
+{
+  "id": "iubh-university-of-applied-sciences",
+  "name": "IUBH University of Applied Sciences",
+  "nameLocal": "IUBH Internationale Hochschule",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bad Honnef\n53604",
+  "city": "Bad Honnef",
+  "region": "eunuts3:DEA2C",
+  "coord": [
+    50.641947,
+    7.228796
+  ],
+  "founded": "1998",
+  "web": "https://www.iubh.de/",
+  "references": [
+    "eter:DE0320",
+    "ror:https://ror.org/04fdat027",
+    "whed:IAU-009596"
+  ],
+  "approximatePopulation": 56806,
+  "shortName": "IUBH",
+  "campuses": [
+    {
+      "id": "bad-honnef",
+      "type": "primary",
+      "name": "Bad Honnef",
+      "city": "Bad Honnef",
+      "coord": [
+        50.641947,
+        7.228796
+      ],
+      "region": "eunuts3:DEA2C"
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "city": "Berlin",
+      "region": "eunuts3:DE300",
+      "coord": [
+        52.51555,
+        13.414451
+      ]
+    }
+  ]
+}

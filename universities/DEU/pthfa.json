@@ -1,0 +1,22 @@
+{
+  "id": "pthfa",
+  "name": "Philosophisch-Theologische Hochschule Frankfurt a.M. (rk)",
+  "nameLocal": "Philosophisch-Theologische Hochschule Frankfurt a.M. (rk)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Frankfurt am Main\n60599",
+  "city": "Frankfurt am Main",
+  "region": "eunuts3:DE712",
+  "coord": [
+    50.098865,
+    8.713172
+  ],
+  "founded": "1926",
+  "web": "http://www.sankt-georgen.de",
+  "references": [
+    "eter:DE0121",
+    "ror:https://ror.org/01x84xc38",
+    "whed:IAU-013505"
+  ],
+  "approximatePopulation": 189,
+  "shortName": "PTH Sankt Georgen"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-macedonia",
+  "name": "University of Macedonia",
+  "nameLocal": "Πανεπιστήμιο Μακεδονίας",
+  "countryIsoAlpha3": "GRC",
+  "address": "Thessaloniki\n54006",
+  "city": "Thessaloniki",
+  "region": "eunuts3:EL522",
+  "coord": [
+    40.62527,
+    22.960057
+  ],
+  "founded": "1957",
+  "web": "http://www.uom.gr/",
+  "references": [
+    "eter:GR0010",
+    "ror:https://ror.org/05fg6gr82",
+    "whed:IAU-013320"
+  ],
+  "approximatePopulation": 17666,
+  "shortName": "UOM (ΠΑΜΑΚ)"
+}

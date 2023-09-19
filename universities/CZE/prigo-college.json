@@ -1,0 +1,20 @@
+{
+  "id": "prigo-college",
+  "name": "PRIGO College",
+  "nameLocal": "Vysoká škola PRIGO",
+  "countryIsoAlpha3": "CZE",
+  "address": "Havířov\n736 01",
+  "city": "Havířov",
+  "region": "eunuts3:CZ080",
+  "coord": [
+    49.77335,
+    18.439547
+  ],
+  "founded": "2007",
+  "web": "http://www.vsss.cz/",
+  "references": [
+    "eter:CZ0069",
+    "whed:IAU-022368"
+  ],
+  "approximatePopulation": 199
+}

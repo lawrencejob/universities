@@ -1,0 +1,22 @@
+{
+  "id": "pomeranian-medical-university-in-szczecin",
+  "name": "Pomeranian Medical University in Szczecin",
+  "nameLocal": "Pomorski Uniwersytet Medyczny w Szczecinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Szczecin\n70-204",
+  "city": "Szczecin",
+  "region": "eunuts3:PL424",
+  "coord": [
+    53.423008,
+    14.554617
+  ],
+  "founded": "1948",
+  "web": "http://www.pum.edu.pl/",
+  "references": [
+    "eter:PL0151",
+    "ror:https://ror.org/01v1rak05",
+    "whed:IAU-013073-013643"
+  ],
+  "approximatePopulation": 4644,
+  "shortName": "PUM"
+}

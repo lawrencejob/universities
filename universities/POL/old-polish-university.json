@@ -1,0 +1,20 @@
+{
+  "id": "old-polish-university",
+  "name": "Old Polish University",
+  "nameLocal": "Staropolska Akademia Nauk Stosowanych w Kielcach",
+  "countryIsoAlpha3": "POL",
+  "address": "Kielce\n25-666",
+  "city": "Kielce",
+  "region": "eunuts3:PL721",
+  "coord": [
+    50.892919,
+    20.613271
+  ],
+  "founded": "2001",
+  "web": "http://www.etins.edu.pl/",
+  "references": [
+    "eter:PL0284",
+    "whed:IAU-021419"
+  ],
+  "approximatePopulation": 2160
+}

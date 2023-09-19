@@ -1,0 +1,21 @@
+{
+  "id": "zittau-goerlitz-university-of-applied-sciences",
+  "name": "Zittau/Görlitz University of Applied Sciences",
+  "nameLocal": "Hochschule Zittau/Görlitz (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Zittau\n2763",
+  "city": "Zittau",
+  "region": "eunuts3:DED2D",
+  "coord": [
+    50.893244,
+    14.804184
+  ],
+  "founded": "1992",
+  "web": "https://www.hszg.de/en",
+  "references": [
+    "eter:DE0350",
+    "ror:https://ror.org/056tzgr32",
+    "whed:IAU-007466"
+  ],
+  "approximatePopulation": 2769
+}

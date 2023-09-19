@@ -1,0 +1,22 @@
+{
+  "id": "university-of-split",
+  "name": "University of Split",
+  "nameLocal": "Sveučilište u Splitu",
+  "countryIsoAlpha3": "HRV",
+  "address": "Split\n21000",
+  "city": "Split",
+  "region": "eunuts3:HR035",
+  "coord": [
+    43.512161,
+    16.441861
+  ],
+  "founded": "1974",
+  "web": "http://www.unist.hr",
+  "references": [
+    "eter:HR0005",
+    "ror:https://ror.org/00m31ft63",
+    "whed:IAU-016008",
+    "eualliance:INT6013"
+  ],
+  "approximatePopulation": 18049
+}

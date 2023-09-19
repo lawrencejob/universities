@@ -1,0 +1,22 @@
+{
+  "id": "police-academy-of-the-czech-republic-in-prague",
+  "name": "Police Academy of the Czech Republic in Prague",
+  "nameLocal": "Policejní akademie České republiky v Praze",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n143 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ020",
+  "coord": [
+    50.017094,
+    14.43154
+  ],
+  "founded": "1992",
+  "web": "http://www.polac.cz/",
+  "references": [
+    "eter:CZ0072",
+    "ror:https://ror.org/02h92td50",
+    "whed:IAU-013558"
+  ],
+  "approximatePopulation": 2353,
+  "shortName": "PACR"
+}

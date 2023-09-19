@@ -1,0 +1,20 @@
+{
+  "id": "luben-groys-theatre-college",
+  "name": "Luben Groys Theatre College",
+  "nameLocal": "Театрален колеж \"Любен Гройс\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.695289,
+    23.346242
+  ],
+  "founded": "1991",
+  "web": "https://lgroys-college.com",
+  "references": [
+    "eter:BG0046",
+    "ror:https://ror.org/00vk6ps98"
+  ],
+  "approximatePopulation": 49
+}

@@ -1,0 +1,45 @@
+{
+  "id": "modul-university-vienna",
+  "name": "MODUL University Vienna",
+  "nameLocal": "MODUL University Vienna",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1190",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.274919,
+    16.336149
+  ],
+  "founded": "2007",
+  "web": "http://www.modul.ac.at",
+  "references": [
+    "eter:AT0033",
+    "ror:https://ror.org/04v2brz27",
+    "whed:IAU-011996"
+  ],
+  "approximatePopulation": 797,
+  "shortName": "MU Vienna",
+  "campuses": [
+    {
+      "id": "vienna",
+      "type": "primary",
+      "name": "Vienna",
+      "city": "Vienna",
+      "coord": [
+        48.274919,
+        16.336149
+      ],
+      "region": "eunuts3:AT130"
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "city": "Dubai",
+      "region": "eunuts3:a",
+      "coord": [
+        25.071947,
+        55.145175
+      ]
+    }
+  ]
+}

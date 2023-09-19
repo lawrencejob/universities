@@ -1,0 +1,22 @@
+{
+  "id": "college-danubius",
+  "name": "College Danubius",
+  "nameLocal": "Vysoká škola Danubius",
+  "countryIsoAlpha3": "SVK",
+  "address": "Sládkovičovo\n925 21",
+  "city": "Sládkovičovo",
+  "region": "eunuts3:SK021",
+  "coord": [
+    48.202767,
+    17.631988
+  ],
+  "founded": "2005",
+  "web": "http://www.vsdanubius.eu",
+  "references": [
+    "eter:SK0008",
+    "ror:https://ror.org/02vg6t997",
+    "whed:IAU-021098"
+  ],
+  "approximatePopulation": 676,
+  "shortName": "VSD"
+}

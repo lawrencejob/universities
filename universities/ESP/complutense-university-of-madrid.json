@@ -1,23 +1,23 @@
 {
   "id": "complutense-university-of-madrid",
   "name": "Complutense University of Madrid",
-  "shortName": "UCM",
-  "web": "https://ucm.es",
-  "founded": "1499",
-  "approximatePopulation": 61732,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.44781,
-    -3.72856
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidad Complutense de Madrid",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Madrid",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Madrid\n28040",
+  "city": "Madrid",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.437579,
+    -3.725252
+  ],
+  "founded": "1508",
+  "web": "http://www.ucm.es",
+  "references": [
+    "eter:ES0040",
+    "ror:https://ror.org/02p0gd045",
+    "whed:IAU-017362",
+    "eualliance:INT6014"
+  ],
+  "approximatePopulation": 63153,
+  "shortName": "UCM"
 }

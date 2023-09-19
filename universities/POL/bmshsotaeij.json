@@ -1,0 +1,22 @@
+{
+  "id": "bmshsotaeij",
+  "name": "Bronisław Markiewicz State Higher School of Technology and Economics in Jarosław",
+  "nameLocal": "Państwowa Wyższa Szkoła Techniczno Ekonomiczna im. ks. Bronisława Markiewicza w Jarosławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Jarosław\n37-500",
+  "city": "Jarosław",
+  "region": "eunuts3:PL822",
+  "coord": [
+    50.01246,
+    22.674384
+  ],
+  "founded": "1998",
+  "web": "http://www.pwste.edu.pl/",
+  "references": [
+    "eter:PL0098",
+    "ror:https://ror.org/03a3j6h47",
+    "whed:IAU-013339"
+  ],
+  "approximatePopulation": 2422,
+  "shortName": "PWSTE"
+}

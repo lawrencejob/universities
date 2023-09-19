@@ -1,0 +1,21 @@
+{
+  "id": "ateiot",
+  "name": "Alexander Technological Educational Institute of Thessaloniki",
+  "nameLocal": "Αλεξάνδρειο Τεχνολογικό Εκπαιδευτικό Ίδρυμα Θεσσαλονίκης",
+  "countryIsoAlpha3": "GRC",
+  "address": "Sindos\n57400",
+  "city": "Sindos",
+  "region": "eunuts3:EL522",
+  "coord": [
+    40.656953,
+    22.803834
+  ],
+  "founded": "1983",
+  "web": "http://www.teithe.gr/",
+  "references": [
+    "eter:GR0039",
+    "ror:https://ror.org/04h36ea57"
+  ],
+  "approximatePopulation": 16064,
+  "shortName": "ATEITH (ΑΤΕΙ-Θ)"
+}

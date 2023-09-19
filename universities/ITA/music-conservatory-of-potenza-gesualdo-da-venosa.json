@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-potenza-gesualdo-da-venosa",
+  "name": "Music Conservatory of POTENZA \"Gesualdo da Venosa\"",
+  "nameLocal": "Conservatorio di POTENZA \"Gesualdo da Venosa\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Potenza\n85100",
+  "city": "Potenza",
+  "region": "eunuts3:ITF51",
+  "coord": [
+    40.639266,
+    15.792205
+  ],
+  "founded": "1970",
+  "web": "http://www.conservatoriopotenza.it",
+  "references": [
+    "eter:IT0181",
+    "ror:https://ror.org/00r8emz85"
+  ],
+  "approximatePopulation": 213
+}

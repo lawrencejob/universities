@@ -1,0 +1,21 @@
+{
+  "id": "university-of-la-reunion",
+  "name": "University of La Réunion",
+  "nameLocal": "Université de La Réunion",
+  "countryIsoAlpha3": "FRA",
+  "address": "Saint-Clotilde\n97715",
+  "city": "Saint-Clotilde",
+  "region": "eunuts3:FRY40",
+  "coord": [
+    -20.902707,
+    55.481474
+  ],
+  "founded": "1982",
+  "web": "http://www.univ-reunion.fr/",
+  "references": [
+    "eter:FR0283",
+    "ror:https://ror.org/005ypkf75",
+    "whed:IAU-019604"
+  ],
+  "approximatePopulation": 17900
+}

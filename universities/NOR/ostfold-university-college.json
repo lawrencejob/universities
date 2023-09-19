@@ -1,0 +1,22 @@
+{
+  "id": "ostfold-university-college",
+  "name": "Østfold University College",
+  "nameLocal": "Høgskolen i Østfold",
+  "countryIsoAlpha3": "NOR",
+  "address": "Halden\n1783",
+  "city": "Halden",
+  "region": "eunuts3:NO082",
+  "coord": [
+    59.128854,
+    11.353201
+  ],
+  "founded": "1994",
+  "web": "https://www.hiof.no/?gclid=Cj0KCQjwz7uRBhDRARIsAFqjulmyrGcYN_9mZNFR29kl-BbvKCbrOrSC1kciv50izITPgXOlFhbKucUaAn7NEALw_wcB",
+  "references": [
+    "eter:NO0036",
+    "ror:https://ror.org/04gf7fp41",
+    "whed:IAU-007691"
+  ],
+  "approximatePopulation": 7274,
+  "shortName": "HIOF"
+}

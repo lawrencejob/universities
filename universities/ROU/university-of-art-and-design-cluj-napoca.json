@@ -1,0 +1,22 @@
+{
+  "id": "university-of-art-and-design-cluj-napoca",
+  "name": "University of Art and Design Cluj-Napoca",
+  "nameLocal": "Universitatea de Artă și Design Cluj-Napoca",
+  "countryIsoAlpha3": "ROU",
+  "address": "Cluj-Napoca\n400098",
+  "city": "Cluj-Napoca",
+  "region": "eunuts3:RO113",
+  "coord": [
+    46.779582,
+    23.618497
+  ],
+  "founded": "1925",
+  "web": "http://www.uad.ro",
+  "references": [
+    "eter:RO0013",
+    "ror:https://ror.org/04gbk4749",
+    "whed:IAU-019399"
+  ],
+  "approximatePopulation": 1062,
+  "shortName": "UAD"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "university-college-of-northern-denmark",
+  "name": "University College of Northern Denmark",
+  "nameLocal": "Professionshøjskolen University College Nordjylland",
+  "countryIsoAlpha3": "DNK",
+  "address": "Hjørring\n9220",
+  "city": "Hjørring",
+  "region": "eunuts3:DK050",
+  "coord": [
+    57.01613825,
+    9.99420607
+  ],
+  "founded": "2008",
+  "web": "http://www.ucn.dk/english/home",
+  "references": [
+    "eter:DK0018",
+    "ror:https://ror.org/056c4z730",
+    "whed:IAU-024177"
+  ],
+  "approximatePopulation": 9554,
+  "shortName": "UCN",
+  "campuses": [
+    {
+      "id": "hjorring",
+      "type": "primary",
+      "name": "Hjørring",
+      "city": "Hjørring",
+      "coord": [
+        57.01613825,
+        9.99420607
+      ],
+      "region": "eunuts3:DK050"
+    },
+    {
+      "id": "ho-chi-minh-city",
+      "name": "Ho Chi Minh City",
+      "city": "Ho Chi Minh City",
+      "region": "eunuts3:a",
+      "coord": [
+        10.77146,
+        106.703947
+      ]
+    },
+    {
+      "id": "aalborg",
+      "name": "Aalborg",
+      "city": "Aalborg",
+      "region": "eunuts3:DK050",
+      "coord": [
+        57.048216,
+        9.929298
+      ]
+    },
+    {
+      "id": "aalborg",
+      "name": "Aalborg",
+      "city": "Aalborg",
+      "region": "eunuts3:DK050",
+      "coord": [
+        57.01614,
+        9.994206
+      ]
+    },
+    {
+      "id": "aalborg",
+      "name": "Aalborg",
+      "city": "Aalborg",
+      "region": "eunuts3:DK050",
+      "coord": [
+        57.01844,
+        9.948574
+      ]
+    },
+    {
+      "id": "thisted",
+      "name": "Thisted",
+      "city": "Thisted",
+      "region": "eunuts3:DK050",
+      "coord": [
+        56.96777,
+        8.700909
+      ]
+    },
+    {
+      "id": "hjorring",
+      "name": "Hjørring",
+      "city": "Hjørring",
+      "region": "eunuts3:DK050",
+      "coord": [
+        57.02105,
+        9.885186
+      ]
+    }
+  ]
+}

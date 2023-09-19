@@ -1,0 +1,23 @@
+{
+  "id": "tuebingen-university",
+  "name": "Tübingen University",
+  "nameLocal": "Eberhard Karls Universität Tübingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Tübingen\n72074",
+  "city": "Tübingen",
+  "region": "eunuts3:DE142",
+  "coord": [
+    48.524519,
+    9.059531
+  ],
+  "founded": "1477",
+  "web": "http://www.uni-tuebingen.de/",
+  "references": [
+    "eter:DE0008",
+    "ror:https://ror.org/03a1kwz48",
+    "whed:IAU-003989",
+    "eualliance:INT6005"
+  ],
+  "approximatePopulation": 24673,
+  "shortName": "EKUT"
+}

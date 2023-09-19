@@ -1,0 +1,21 @@
+{
+  "id": "higher-institute-of-education-and-science",
+  "name": "Higher Institute of Education and Science",
+  "nameLocal": "ISEC Lisboa - Instituto Superior de Educação e Ciências",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1750-142",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.768893418,
+    -9.1591592788698
+  ],
+  "founded": "1991",
+  "web": "http://www.iseclisboa.pt",
+  "references": [
+    "eter:PT0128",
+    "ror:https://ror.org/042vq9b25",
+    "whed:IAU-008958"
+  ],
+  "approximatePopulation": 1329
+}

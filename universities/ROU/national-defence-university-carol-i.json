@@ -1,0 +1,20 @@
+{
+  "id": "national-defence-university-carol-i",
+  "name": "National Defence University \"Carol I\"",
+  "nameLocal": "Universitatea Naţională de Apărare \"Carol I\" din Bucureşti",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n050662",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.429457,
+    26.065535
+  ],
+  "founded": "1889",
+  "web": "http://www.unap.ro",
+  "references": [
+    "eter:RO0055",
+    "ror:https://ror.org/03qfy7r49"
+  ],
+  "shortName": "UNAP"
+}

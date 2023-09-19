@@ -1,0 +1,20 @@
+{
+  "id": "bursa-uludag-university",
+  "name": "Bursa Uludağ University",
+  "nameLocal": "Bursa Uludağ Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Bursa\n16059",
+  "city": "Bursa",
+  "region": "eunuts3:TR411",
+  "coord": [
+    40.22347,
+    28.869152
+  ],
+  "founded": "1975",
+  "web": "http://english.uludag.edu.tr/",
+  "references": [
+    "eter:TR0098",
+    "ror:https://ror.org/03tg3eb07"
+  ],
+  "approximatePopulation": 64873
+}

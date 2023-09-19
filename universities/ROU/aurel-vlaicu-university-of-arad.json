@@ -1,0 +1,21 @@
+{
+  "id": "aurel-vlaicu-university-of-arad",
+  "name": "\"Aurel Vlaicu\" University of Arad",
+  "nameLocal": "Universitatea \"Aurel Vlaicu\" din Arad",
+  "countryIsoAlpha3": "ROU",
+  "address": "Arad\n310130",
+  "city": "Arad",
+  "region": "eunuts3:RO421",
+  "coord": [
+    46.174977,
+    21.318881
+  ],
+  "founded": "1990",
+  "web": "http://www.uav.ro",
+  "references": [
+    "eter:RO0002",
+    "ror:https://ror.org/05w5rsy15",
+    "whed:IAU-019387"
+  ],
+  "shortName": "UAV"
+}

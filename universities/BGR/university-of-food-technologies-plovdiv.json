@@ -1,0 +1,22 @@
+{
+  "id": "university-of-food-technologies-plovdiv",
+  "name": "University of Food Technologies – Plovdiv",
+  "nameLocal": "Университетът по хранителни технологии",
+  "countryIsoAlpha3": "BGR",
+  "address": "Plovdiv\n4000",
+  "city": "Plovdiv",
+  "region": "eunuts3:BG421",
+  "coord": [
+    42.1523,
+    24.7322
+  ],
+  "founded": "1953",
+  "web": "http://uft-plovdiv.bg/index.php",
+  "references": [
+    "eter:BG0018",
+    "ror:https://ror.org/0014fb593",
+    "whed:IAU-019881"
+  ],
+  "approximatePopulation": 3471,
+  "shortName": "UHT"
+}

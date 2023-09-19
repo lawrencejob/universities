@@ -1,0 +1,21 @@
+{
+  "id": "pontifical-faculty-of-theology-in-wroclaw",
+  "name": "Pontifical Faculty of Theology in Wrocław",
+  "nameLocal": "Papieski Wydział Teologiczny we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n50-328",
+  "city": "Wrocław",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.113886,
+    17.045721
+  ],
+  "founded": "1968",
+  "web": "http://www.pwt.wroc.pl/",
+  "references": [
+    "eter:PL0128",
+    "whed:IAU-013373"
+  ],
+  "approximatePopulation": 608,
+  "shortName": "PWT"
+}

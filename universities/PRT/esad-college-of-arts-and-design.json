@@ -1,0 +1,22 @@
+{
+  "id": "esad-college-of-arts-and-design",
+  "name": "ESAD - College of Arts and Design",
+  "nameLocal": "Escola Superior de Artes e Design",
+  "countryIsoAlpha3": "PRT",
+  "address": "Matosinhos\n4460-268",
+  "city": "Matosinhos",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.184712,
+    -8.662153
+  ],
+  "founded": "1989",
+  "web": "http://www.esad.pt",
+  "references": [
+    "eter:PT0087",
+    "ror:https://ror.org/04ptfwx96",
+    "whed:IAU-004558"
+  ],
+  "approximatePopulation": 893,
+  "shortName": "ESAD"
+}

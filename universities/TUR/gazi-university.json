@@ -1,23 +1,21 @@
 {
   "id": "gazi-university",
   "name": "Gazi University",
-  "shortName": "GU",
-  "web": "https://gazi.edu.tr",
-  "founded": "1926",
-  "approximatePopulation": 43518,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.94203,
-    32.82295
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Gazi Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Ankara",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Ankara\n06560",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.942017,
+    32.823005
+  ],
+  "founded": "1926",
+  "web": "http://gazi.edu.tr/?language=en_US",
+  "references": [
+    "eter:TR0044",
+    "ror:https://ror.org/054xkpr46",
+    "whed:IAU-006593"
+  ],
+  "approximatePopulation": 37835
 }

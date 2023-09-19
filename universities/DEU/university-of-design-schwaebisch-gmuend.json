@@ -1,0 +1,22 @@
+{
+  "id": "university-of-design-schwaebisch-gmuend",
+  "name": "University of Design Schwäbisch-Gmünd",
+  "nameLocal": "Hochschule für Gestaltung Schwäbisch Gmünd",
+  "countryIsoAlpha3": "DEU",
+  "address": "Schwäbisch Gmünd\n73529",
+  "city": "Schwäbisch Gmünd",
+  "region": "eunuts3:DE11D",
+  "coord": [
+    48.793235,
+    9.793772
+  ],
+  "founded": "1776",
+  "web": "http://www.hfg-gmuend.de",
+  "references": [
+    "eter:DE0202",
+    "ror:https://ror.org/016zq4f37",
+    "whed:IAU-007399"
+  ],
+  "approximatePopulation": 697,
+  "shortName": "HfG Schwäbisch Gmünd"
+}

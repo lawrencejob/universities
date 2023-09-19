@@ -1,0 +1,21 @@
+{
+  "id": "international-business-school",
+  "name": "International Business School",
+  "nameLocal": "Международно висше бизнес училище",
+  "countryIsoAlpha3": "BGR",
+  "address": "Botevgrad\n2140",
+  "city": "Botevgrad",
+  "region": "eunuts3:BG412",
+  "coord": [
+    42.906769,
+    23.78863
+  ],
+  "founded": "2002",
+  "web": "http://ibsedu.bg/en",
+  "references": [
+    "eter:BG0048",
+    "ror:https://ror.org/00xcb0s16",
+    "whed:IAU-011608"
+  ],
+  "approximatePopulation": 1495
+}

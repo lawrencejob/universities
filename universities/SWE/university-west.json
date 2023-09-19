@@ -1,0 +1,22 @@
+{
+  "id": "university-west",
+  "name": "University West",
+  "nameLocal": "Högskolan Väst",
+  "countryIsoAlpha3": "SWE",
+  "address": "Trollhättan\n461 32",
+  "city": "Trollhättan",
+  "region": "eunuts3:SE232",
+  "coord": [
+    58.282875,
+    12.293782
+  ],
+  "founded": "2006",
+  "web": "http://www.hv.se/en",
+  "references": [
+    "eter:SE0030",
+    "ror:https://ror.org/0257kt353",
+    "whed:IAU-007502"
+  ],
+  "approximatePopulation": 9646,
+  "shortName": "HV"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "humak-university-of-applied-sciences",
+  "name": "Humak University of Applied Sciences",
+  "nameLocal": "Humanistinen ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Helsinki\n120",
+  "city": "Helsinki",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.221161,
+    24.902511
+  ],
+  "founded": "2000",
+  "web": "http://www.humak.fi/en",
+  "references": [
+    "eter:FI0631",
+    "ror:https://ror.org/000rak666",
+    "whed:IAU-007623"
+  ],
+  "approximatePopulation": 1760,
+  "campuses": [
+    {
+      "id": "helsinki",
+      "type": "primary",
+      "name": "Helsinki",
+      "city": "Helsinki",
+      "coord": [
+        60.221161,
+        24.902511
+      ],
+      "region": "eunuts3:FI1B1"
+    },
+    {
+      "id": "jyvaeskylae",
+      "name": "Jyväskylä",
+      "city": "Jyväskylä",
+      "region": "eunuts3:FI193",
+      "coord": [
+        62.010428,
+        25.553217
+      ]
+    },
+    {
+      "id": "kuopio",
+      "name": "Kuopio",
+      "city": "Kuopio",
+      "region": "eunuts3:FI1D2",
+      "coord": [
+        62.815366,
+        27.627012
+      ]
+    },
+    {
+      "id": "turku",
+      "name": "Turku",
+      "city": "Turku",
+      "region": "eunuts3:FI1C1",
+      "coord": [
+        60.371585,
+        22.29038
+      ]
+    },
+    {
+      "id": "tornio",
+      "name": "Tornio",
+      "city": "Tornio",
+      "region": "eunuts3:FI1D7",
+      "coord": [
+        65.859834,
+        24.162597
+      ]
+    }
+  ]
+}

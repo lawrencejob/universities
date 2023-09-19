@@ -1,0 +1,105 @@
+{
+  "id": "international-hellenic-university",
+  "name": "International Hellenic University",
+  "nameLocal": "Διεθνές Πανεπιστήμιο της Ελλάδος",
+  "countryIsoAlpha3": "GRC",
+  "address": "Thessaloniki\n57001",
+  "city": "Thessaloniki",
+  "region": "eunuts3:EL522",
+  "coord": [
+    40.537339,
+    23.008514
+  ],
+  "founded": "2005",
+  "web": "http://www.ihu.edu.gr/",
+  "references": [
+    "eter:GR0002",
+    "ror:https://ror.org/00708jp83",
+    "whed:IAU-009553"
+  ],
+  "approximatePopulation": 17758,
+  "shortName": "IHU",
+  "campuses": [
+    {
+      "id": "thessaloniki",
+      "type": "primary",
+      "name": "Thessaloniki",
+      "city": "Thessaloniki",
+      "coord": [
+        40.537339,
+        23.008514
+      ],
+      "region": "eunuts3:EL522"
+    },
+    {
+      "id": "katerini",
+      "name": "Katerini",
+      "city": "Katerini",
+      "region": "eunuts3:EL525",
+      "coord": [
+        40.280559,
+        22.50584
+      ]
+    },
+    {
+      "id": "kilkis",
+      "name": "Kilkis",
+      "city": "Kilkis",
+      "region": "eunuts3:EL523",
+      "coord": [
+        40.991163,
+        22.886439
+      ]
+    },
+    {
+      "id": "serres",
+      "name": "Serres",
+      "city": "Serres",
+      "region": "eunuts3:EL526",
+      "coord": [
+        41.074798,
+        23.553702
+      ]
+    },
+    {
+      "id": "didimoticho",
+      "name": "Didimoticho",
+      "city": "Didimoticho",
+      "region": "eunuts3:EL511",
+      "coord": [
+        41.347829,
+        26.495624
+      ]
+    },
+    {
+      "id": "drama",
+      "name": "Drama",
+      "city": "Drama",
+      "region": "eunuts3:EL514",
+      "coord": [
+        41.150105,
+        24.146937
+      ]
+    },
+    {
+      "id": "kavala",
+      "name": "Kavala",
+      "city": "Kavala",
+      "region": "eunuts3:EL515",
+      "coord": [
+        40.929319,
+        24.379031
+      ]
+    },
+    {
+      "id": "sindos",
+      "name": "Sindos",
+      "city": "Sindos",
+      "region": "eunuts3:EL522",
+      "coord": [
+        40.656953,
+        22.803834
+      ]
+    }
+  ]
+}

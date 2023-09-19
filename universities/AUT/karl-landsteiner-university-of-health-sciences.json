@@ -1,0 +1,22 @@
+{
+  "id": "karl-landsteiner-university-of-health-sciences",
+  "name": "Karl Landsteiner University of Health Sciences",
+  "nameLocal": "Karl Landsteiner Privatuniversität für Gesundheitswissenschaften",
+  "countryIsoAlpha3": "AUT",
+  "address": "Krems an der Donau\n3500",
+  "city": "Krems an der Donau",
+  "region": "eunuts3:AT124",
+  "coord": [
+    48.407426,
+    15.588643
+  ],
+  "founded": "2013",
+  "web": "http://www.kl.ac.at/",
+  "references": [
+    "eter:AT0071",
+    "ror:https://ror.org/04t79ze18",
+    "whed:IAU-023180"
+  ],
+  "approximatePopulation": 528,
+  "shortName": "KL"
+}

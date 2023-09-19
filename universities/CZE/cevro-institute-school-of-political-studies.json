@@ -1,0 +1,21 @@
+{
+  "id": "cevro-institute-school-of-political-studies",
+  "name": "CEVRO Institute /School of Political Studies",
+  "nameLocal": "CEVRO Institut, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n110 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.079647,
+    14.421999
+  ],
+  "founded": "2005",
+  "web": "http://cevroinstitut.cz/en/",
+  "references": [
+    "eter:CZ0065",
+    "whed:IAU-022371"
+  ],
+  "approximatePopulation": 618,
+  "shortName": "CEVRO"
+}

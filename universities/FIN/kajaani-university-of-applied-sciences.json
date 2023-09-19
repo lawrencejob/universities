@@ -1,0 +1,22 @@
+{
+  "id": "kajaani-university-of-applied-sciences",
+  "name": "Kajaani University of Applied Sciences",
+  "nameLocal": "Kajaanin ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Kajaani\n87101",
+  "city": "Kajaani",
+  "region": "eunuts3:FI1D8",
+  "coord": [
+    64.215065,
+    27.710553
+  ],
+  "founded": "1992",
+  "web": "http://www.kamk.fi/en",
+  "references": [
+    "eter:FI0473",
+    "ror:https://ror.org/02ec8mb70",
+    "whed:IAU-010053"
+  ],
+  "approximatePopulation": 2868,
+  "shortName": "KAMK"
+}

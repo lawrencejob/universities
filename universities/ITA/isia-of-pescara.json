@@ -1,0 +1,20 @@
+{
+  "id": "isia-of-pescara",
+  "name": "ISIA of Pescara",
+  "nameLocal": "Istituto Superiore per le Industrie Artistiche (ISIA) di PESCARA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00131",
+  "city": "Rome",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.9344614490465,
+    12.602477418122
+  ],
+  "founded": "2016",
+  "web": "https://www.unicamillus.org/",
+  "references": [
+    "eter:IT0250"
+  ],
+  "approximatePopulation": 157,
+  "shortName": "UNICAMILLUS"
+}

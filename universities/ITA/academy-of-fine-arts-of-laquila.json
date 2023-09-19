@@ -1,0 +1,19 @@
+{
+  "id": "academy-of-fine-arts-of-laquila",
+  "name": "Academy of fine arts of L'Aquila",
+  "nameLocal": "Accademia delle Belle Arti dell'Aquila",
+  "countryIsoAlpha3": "ITA",
+  "address": "L'Aquila\n67100",
+  "city": "L'Aquila",
+  "region": "eunuts3:ITF11",
+  "coord": [
+    42.365282,
+    13.372749
+  ],
+  "founded": "1969",
+  "web": "https://www.abaq.it/",
+  "references": [
+    "eter:IT0104"
+  ],
+  "approximatePopulation": 371
+}

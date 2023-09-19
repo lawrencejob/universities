@@ -1,0 +1,22 @@
+{
+  "id": "uofbae",
+  "name": "University of finance, business and entrepreneurship",
+  "nameLocal": "Висше училище по застраховане и финанси",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.67049,
+    23.267689
+  ],
+  "founded": "2002",
+  "web": "http://www.vuzf.bg/?Template=VUZF&LanguageID=2",
+  "references": [
+    "eter:BG0047",
+    "ror:https://ror.org/053mnhb64",
+    "whed:IAU-020917"
+  ],
+  "approximatePopulation": 488,
+  "shortName": "VUZF"
+}

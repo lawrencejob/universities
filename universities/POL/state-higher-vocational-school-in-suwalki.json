@@ -1,0 +1,21 @@
+{
+  "id": "state-higher-vocational-school-in-suwalki",
+  "name": "State Higher Vocational School in Suwałki",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa im. prof. Edwarda F. Szczepaniaka w Suwałkach",
+  "countryIsoAlpha3": "POL",
+  "address": "Suwałki\n16-400",
+  "city": "Suwałki",
+  "region": "eunuts3:PL843",
+  "coord": [
+    54.096685,
+    22.932713
+  ],
+  "founded": "2005",
+  "web": "http://pwsz.suwalki.pl/",
+  "references": [
+    "eter:PL0120",
+    "ror:https://ror.org/047njqg32",
+    "whed:IAU-013366"
+  ],
+  "approximatePopulation": 1315
+}

@@ -1,0 +1,21 @@
+{
+  "id": "higher-school-of-health-of-alcoitao",
+  "name": "Higher School of Health of Alcoitão",
+  "nameLocal": "Escola Superior de Saúde do Alcoitão",
+  "countryIsoAlpha3": "PRT",
+  "address": "Cascais\n2649-506",
+  "city": "Cascais",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.733113,
+    -9.399351
+  ],
+  "founded": "1994",
+  "web": "http://www.essa.pt",
+  "references": [
+    "eter:PT0105",
+    "ror:https://ror.org/05gzcpj23",
+    "whed:IAU-004595"
+  ],
+  "approximatePopulation": 443
+}

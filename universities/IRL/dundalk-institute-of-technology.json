@@ -1,0 +1,22 @@
+{
+  "id": "dundalk-institute-of-technology",
+  "name": "Dundalk Institute of Technology",
+  "nameLocal": "Dundalk Institute of Technology",
+  "countryIsoAlpha3": "IRL",
+  "address": "Dundalk\nA91 K584",
+  "city": "Dundalk",
+  "region": "eunuts3:IE062",
+  "coord": [
+    53.98488,
+    -6.393995
+  ],
+  "founded": "1970",
+  "web": "http://www.dkit.ie",
+  "references": [
+    "eter:IE0012",
+    "ror:https://ror.org/01800zd49",
+    "whed:IAU-007862"
+  ],
+  "approximatePopulation": 5080,
+  "shortName": "DKIT"
+}

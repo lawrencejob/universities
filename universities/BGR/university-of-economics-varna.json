@@ -1,0 +1,21 @@
+{
+  "id": "university-of-economics-varna",
+  "name": "University of Economics - Varna",
+  "nameLocal": "Икономически университет - Варна",
+  "countryIsoAlpha3": "BGR",
+  "address": "Varna\n9002",
+  "city": "Varna",
+  "region": "eunuts3:BG331",
+  "coord": [
+    43.209057,
+    27.923601
+  ],
+  "founded": "1920",
+  "web": "http://www.ue-varna.bg/en/",
+  "references": [
+    "eter:BG0006",
+    "ror:https://ror.org/03g67sb77",
+    "whed:IAU-007725"
+  ],
+  "approximatePopulation": 6267
+}

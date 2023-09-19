@@ -1,0 +1,21 @@
+{
+  "id": "gheorghe-dima-music-academy-from-cluj-napoca",
+  "name": "\"Gheorghe Dima\" Music Academy from Cluj-Napoca",
+  "nameLocal": "Academia de Muzică „Gheorghe Dima” din Cluj-Napoca",
+  "countryIsoAlpha3": "ROU",
+  "address": "Cluj-Napoca\n400079",
+  "city": "Cluj-Napoca",
+  "region": "eunuts3:RO113",
+  "coord": [
+    46.768649,
+    23.592696
+  ],
+  "founded": "1919",
+  "web": "http://www.amgd.ro",
+  "references": [
+    "eter:RO0014",
+    "ror:https://ror.org/01jm65960",
+    "whed:IAU-000036"
+  ],
+  "shortName": "AMDG"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-venezia-benedetto-marcello",
+  "name": "Music Conservatory of VENEZIA \"Benedetto Marcello\"",
+  "nameLocal": "Conservatorio di VENEZIA \"Benedetto Marcello\" - palazzo pisani",
+  "countryIsoAlpha3": "ITA",
+  "address": "Venice\n30124",
+  "city": "Venice",
+  "region": "eunuts3:ITH35",
+  "coord": [
+    45.435199,
+    12.330571
+  ],
+  "founded": "1940",
+  "web": "http://www.conservatoriovenezia.net/portale/index.php/it/",
+  "references": [
+    "eter:IT0192",
+    "ror:https://ror.org/04k70g465"
+  ],
+  "approximatePopulation": 288
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kayseri-university",
+  "name": "Kayseri University",
+  "nameLocal": "Kayseri Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kayseri\n38280",
+  "city": "Kayseri",
+  "region": "eunuts3:TR721",
+  "coord": [
+    38.71317059,
+    35.55405281
+  ],
+  "founded": "2018",
+  "web": "http://www.kayseri.edu.tr",
+  "references": [
+    "eter:TR0220"
+  ],
+  "approximatePopulation": 17601
+}

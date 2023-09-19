@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-roma-santa-cecilia",
+  "name": "Music Conservatory of ROMA \"Santa Cecilia\"",
+  "nameLocal": "Conservatorio di ROMA \"Santa Cecilia\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00187",
+  "city": "Rome",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.907268,
+    12.477937
+  ],
+  "founded": "1875",
+  "web": "http://www.conservatoriosantacecilia.it",
+  "references": [
+    "eter:IT0183",
+    "ror:https://ror.org/02rrha849"
+  ],
+  "approximatePopulation": 1074
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ilmenau-university-of-technology",
+  "name": "Ilmenau University of Technology",
+  "nameLocal": "Technische Universität Ilmenau",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ilmenau\n98693",
+  "city": "Ilmenau",
+  "region": "eunuts3:DEG0F",
+  "coord": [
+    50.680838,
+    10.932576
+  ],
+  "founded": "1953",
+  "web": "http://www.tu-ilmenau.de",
+  "references": [
+    "eter:DE0109",
+    "ror:https://ror.org/01weqhp73",
+    "whed:IAU-016253"
+  ],
+  "approximatePopulation": 4707,
+  "shortName": "TU Ilmenau"
+}

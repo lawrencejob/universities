@@ -1,0 +1,22 @@
+{
+  "id": "university-institute-of-maia-ismai",
+  "name": "University Institute of Maia - ISMAI",
+  "nameLocal": "Instituto Universitário da Maia - ISMAI",
+  "countryIsoAlpha3": "PRT",
+  "address": "Maia\n4475-690",
+  "city": "Maia",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.267792,
+    -8.617047
+  ],
+  "founded": "1990",
+  "web": "http://www.ismai.pt",
+  "references": [
+    "eter:PT0051",
+    "ror:https://ror.org/04f761z39",
+    "whed:IAU-008883"
+  ],
+  "approximatePopulation": 3767,
+  "shortName": "ISMAI"
+}

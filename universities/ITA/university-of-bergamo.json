@@ -1,0 +1,22 @@
+{
+  "id": "university-of-bergamo",
+  "name": "University of Bergamo",
+  "nameLocal": "Università degli Studi di BERGAMO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bergamo\n24129",
+  "city": "Bergamo",
+  "region": "eunuts3:ITC46",
+  "coord": [
+    45.704412,
+    9.66053
+  ],
+  "founded": "1968",
+  "web": "http://www.unibg.it",
+  "references": [
+    "eter:IT0008",
+    "ror:https://ror.org/02mbd5571",
+    "whed:IAU-018769"
+  ],
+  "approximatePopulation": 21032,
+  "shortName": "UNIBG"
+}

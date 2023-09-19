@@ -1,0 +1,22 @@
+{
+  "id": "nicolaus-copernicus-university-in-torun",
+  "name": "Nicolaus Copernicus University in Toruń",
+  "nameLocal": "Uniwersytet Mikołaja Kopernika w Toruniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Toruń\n87-100",
+  "city": "Toruń",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.019511,
+    18.571165
+  ],
+  "founded": "1945",
+  "web": "http://www.umk.pl",
+  "references": [
+    "eter:PL0199",
+    "ror:https://ror.org/0102mm775",
+    "whed:IAU-020726"
+  ],
+  "approximatePopulation": 20370,
+  "shortName": "UMK"
+}

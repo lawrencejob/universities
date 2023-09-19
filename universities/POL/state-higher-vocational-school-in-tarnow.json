@@ -1,0 +1,22 @@
+{
+  "id": "state-higher-vocational-school-in-tarnow",
+  "name": "State Higher Vocational School in Tarnów",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa w Tarnowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Tarnów\n33-100",
+  "city": "Tarnów",
+  "region": "eunuts3:PL217",
+  "coord": [
+    50.015619,
+    20.990297
+  ],
+  "founded": "1998",
+  "web": "http://pwsztar.edu.pl/",
+  "references": [
+    "eter:PL0121",
+    "ror:https://ror.org/0496n3z90",
+    "whed:IAU-013367"
+  ],
+  "approximatePopulation": 3807,
+  "shortName": "PWSZ Tarnów"
+}

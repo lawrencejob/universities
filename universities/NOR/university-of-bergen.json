@@ -1,23 +1,23 @@
 {
   "id": "university-of-bergen",
   "name": "University of Bergen",
-  "shortName": "UBergen",
-  "web": "https://uib.no",
-  "founded": "1946",
-  "approximatePopulation": 14297,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    60.38783,
-    5.3218
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universitetet i Bergen",
   "countryIsoAlpha3": "NOR",
-  "nearestCity": "Bergen",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Bergen\n5007",
+  "city": "Bergen",
+  "region": "eunuts3:NO0A2",
+  "coord": [
+    60.387859,
+    5.321755
+  ],
+  "founded": "1946",
+  "web": "http://www.uib.no/en",
+  "references": [
+    "eter:NO0002",
+    "ror:https://ror.org/03zga2b32",
+    "whed:IAU-019887",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 19472,
+  "shortName": "UiB"
 }

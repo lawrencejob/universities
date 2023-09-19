@@ -1,0 +1,21 @@
+{
+  "id": "university-of-science-and-technology",
+  "name": "University of Science and Technology",
+  "nameLocal": "Uniwersytet Technologiczno-Przyrodniczy im. Jana i Jędrzeja Śniadeckich w Bydgoszczy",
+  "countryIsoAlpha3": "POL",
+  "address": "Bydgoszcz\n85-796",
+  "city": "Bydgoszcz",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.143322,
+    18.131266
+  ],
+  "founded": "1951",
+  "web": "http://www.utp.edu.pl",
+  "references": [
+    "eter:PL0210",
+    "whed:IAU-020738"
+  ],
+  "approximatePopulation": 5868,
+  "shortName": "UTP"
+}

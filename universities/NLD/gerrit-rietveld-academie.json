@@ -1,0 +1,20 @@
+{
+  "id": "gerrit-rietveld-academie",
+  "name": "Gerrit Rietveld Academie",
+  "nameLocal": "Gerrit Rietveld Academie",
+  "countryIsoAlpha3": "NLD",
+  "address": "Amsterdam\n1076 ED",
+  "city": "Amsterdam",
+  "region": "eunuts3:NL329",
+  "coord": [
+    52.341985,
+    4.859782
+  ],
+  "founded": "1968",
+  "web": "http://www.gerritrietveldacademie.nl/",
+  "references": [
+    "eter:NL0032",
+    "whed:IAU-006641"
+  ],
+  "approximatePopulation": 874
+}

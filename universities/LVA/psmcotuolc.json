@@ -1,0 +1,20 @@
+{
+  "id": "psmcotuolc",
+  "name": "P. Stradins Medical College of the University of Latvia College",
+  "nameLocal": "LU P. Stradina medicinas koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Jurmala\nLV-2010",
+  "city": "Jurmala",
+  "region": "eunuts3:LV007",
+  "coord": [
+    56.983234,
+    23.854769
+  ],
+  "founded": "2004",
+  "web": "http://www.psk.lu.lv",
+  "references": [
+    "eter:LV0048"
+  ],
+  "approximatePopulation": 1079,
+  "shortName": "LU PSK"
+}

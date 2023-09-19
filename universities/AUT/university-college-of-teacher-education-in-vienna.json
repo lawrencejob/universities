@@ -1,0 +1,22 @@
+{
+  "id": "university-college-of-teacher-education-in-vienna",
+  "name": "University College of Teacher Education in Vienna",
+  "nameLocal": "Pädagogische Hochschule Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1100",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.164943,
+    16.374042
+  ],
+  "founded": "2007",
+  "web": "http://www.phwien.ac.at/",
+  "references": [
+    "eter:AT0046",
+    "ror:https://ror.org/0105rz203",
+    "whed:IAU-027030"
+  ],
+  "approximatePopulation": 3509,
+  "shortName": "PH Wien"
+}

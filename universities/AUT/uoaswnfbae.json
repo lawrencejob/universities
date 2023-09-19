@@ -1,0 +1,22 @@
+{
+  "id": "uoaswnfbae",
+  "name": "University of Applied Sciences Wiener Neustadt for Business and Engineering",
+  "nameLocal": "Fachhochschule Wiener Neustadt für Wirtschaft und Technik GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Wiener Neustadt\n2700",
+  "city": "Wiener Neustadt",
+  "region": "eunuts3:AT122",
+  "coord": [
+    47.838749,
+    16.247791
+  ],
+  "founded": "1994",
+  "web": "http://www.fhwn.ac.at/",
+  "references": [
+    "eter:AT0066",
+    "ror:https://ror.org/03k7r0z51",
+    "whed:IAU-004975"
+  ],
+  "approximatePopulation": 4400,
+  "shortName": "FHWN"
+}

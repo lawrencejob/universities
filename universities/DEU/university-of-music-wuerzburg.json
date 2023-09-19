@@ -1,0 +1,22 @@
+{
+  "id": "university-of-music-wuerzburg",
+  "name": "University of Music Würzburg",
+  "nameLocal": "Hochschule für Musik Würzburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Würzburg\n97070",
+  "city": "Würzburg",
+  "region": "eunuts3:DE263",
+  "coord": [
+    49.794402,
+    9.940563
+  ],
+  "founded": "1973",
+  "web": "http://www.hfm-wuerzburg.de",
+  "references": [
+    "eter:DE0146",
+    "ror:https://ror.org/05m1pqv80",
+    "whed:IAU-007425"
+  ],
+  "approximatePopulation": 415,
+  "shortName": "HFM Wuerzburg"
+}

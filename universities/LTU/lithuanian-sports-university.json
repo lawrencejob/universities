@@ -1,0 +1,22 @@
+{
+  "id": "lithuanian-sports-university",
+  "name": "Lithuanian Sports University",
+  "nameLocal": "Lietuvos sporto universitetas",
+  "countryIsoAlpha3": "LTU",
+  "address": "Kaunas\n44221",
+  "city": "Kaunas",
+  "region": "eunuts3:LT022",
+  "coord": [
+    54.898328,
+    23.934617
+  ],
+  "founded": "1934",
+  "web": "http://www.lsu.lt",
+  "references": [
+    "eter:LT0013",
+    "ror:https://ror.org/00hxk7s55",
+    "whed:IAU-022868"
+  ],
+  "approximatePopulation": 1481,
+  "shortName": "LSU"
+}

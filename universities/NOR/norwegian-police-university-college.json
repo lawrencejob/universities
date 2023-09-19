@@ -1,0 +1,65 @@
+{
+  "id": "norwegian-police-university-college",
+  "name": "The Norwegian Police University College",
+  "nameLocal": "Politihøgskolen",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n369",
+  "city": "Oslo",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.931915,
+    10.713946
+  ],
+  "founded": "1992",
+  "web": "http://www.phs.no/en/",
+  "references": [
+    "eter:NO0051",
+    "ror:https://ror.org/05486d596",
+    "whed:IAU-013622"
+  ],
+  "approximatePopulation": 2241,
+  "shortName": "PHS",
+  "campuses": [
+    {
+      "id": "oslo",
+      "type": "primary",
+      "name": "Oslo",
+      "city": "Oslo",
+      "coord": [
+        59.931915,
+        10.713946
+      ],
+      "region": "eunuts3:NO081"
+    },
+    {
+      "id": "bodo",
+      "name": "Bodø",
+      "city": "Bodø",
+      "region": "eunuts3:NO071",
+      "coord": [
+        67.287498,
+        14.559317
+      ]
+    },
+    {
+      "id": "stavern",
+      "name": "Stavern",
+      "city": "Stavern",
+      "region": "eunuts3:NO091",
+      "coord": [
+        58.992935,
+        10.037042
+      ]
+    },
+    {
+      "id": "kongsvinger",
+      "name": "Kongsvinger",
+      "city": "Kongsvinger",
+      "region": "eunuts3:NO020",
+      "coord": [
+        60.218826,
+        12.013904
+      ]
+    }
+  ]
+}

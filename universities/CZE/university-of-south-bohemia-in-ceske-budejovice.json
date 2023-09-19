@@ -1,0 +1,22 @@
+{
+  "id": "university-of-south-bohemia-in-ceske-budejovice",
+  "name": "University of South Bohemia in České Budějovice",
+  "nameLocal": "Jihočeská univerzita v Českých Budějovicích",
+  "countryIsoAlpha3": "CZE",
+  "address": "České Budějovice\n370 05",
+  "city": "České Budějovice",
+  "region": "eunuts3:CZ031",
+  "coord": [
+    48.97729,
+    14.447943
+  ],
+  "founded": "1991",
+  "web": "http://www.jcu.cz/",
+  "references": [
+    "eter:CZ0006",
+    "ror:https://ror.org/033n3pw66",
+    "whed:IAU-009913"
+  ],
+  "approximatePopulation": 8248,
+  "shortName": "JUCB"
+}

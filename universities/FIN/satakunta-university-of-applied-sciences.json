@@ -1,0 +1,21 @@
+{
+  "id": "satakunta-university-of-applied-sciences",
+  "name": "Satakunta University of Applied Sciences",
+  "nameLocal": "Satakunnan ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Pori\n28600",
+  "city": "Pori",
+  "region": "eunuts3:FI196",
+  "coord": [
+    61.477577,
+    21.790498
+  ],
+  "founded": "1992",
+  "web": "http://www.samk.fi/english/",
+  "references": [
+    "eter:FI0507",
+    "ror:https://ror.org/008wzdf98",
+    "whed:IAU-014542"
+  ],
+  "approximatePopulation": 6171
+}

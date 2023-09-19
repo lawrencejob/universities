@@ -1,0 +1,525 @@
+{
+  "id": "national-university-of-distance-education",
+  "name": "National University of Distance Education",
+  "nameLocal": "Universidad Nacional de Educación a Distancia",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28015",
+  "city": "Madrid",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.438102,
+    -3.703706
+  ],
+  "founded": "1972",
+  "web": "http://www.uned.es",
+  "references": [
+    "eter:ES0067",
+    "ror:https://ror.org/01r9skd65",
+    "whed:IAU-018028"
+  ],
+  "approximatePopulation": 149318,
+  "shortName": "UNED",
+  "campuses": [
+    {
+      "id": "madrid",
+      "type": "primary",
+      "name": "Madrid",
+      "city": "Madrid",
+      "coord": [
+        40.438102,
+        -3.703706
+      ],
+      "region": "eunuts3:ES300"
+    },
+    {
+      "id": "a-coruna",
+      "name": "A Coruña",
+      "city": "A Coruña",
+      "region": "eunuts3:ES113",
+      "coord": [
+        43.370375,
+        -8.424109
+      ]
+    },
+    {
+      "id": "albacete",
+      "name": "Albacete",
+      "city": "Albacete",
+      "region": "eunuts3:ES421",
+      "coord": [
+        39.00941,
+        -1.86743
+      ]
+    },
+    {
+      "id": "almeria",
+      "name": "Almería",
+      "city": "Almería",
+      "region": "eunuts3:ES611",
+      "coord": [
+        36.839623,
+        -2.46746
+      ]
+    },
+    {
+      "id": "alzira",
+      "name": "Alzira",
+      "city": "Alzira",
+      "region": "eunuts3:ES523",
+      "coord": [
+        39.146673,
+        -0.430281
+      ]
+    },
+    {
+      "id": "gijon",
+      "name": "Gijón",
+      "city": "Gijón",
+      "region": "eunuts3:ES120",
+      "coord": [
+        43.526028,
+        -5.622263
+      ]
+    },
+    {
+      "id": "avila",
+      "name": "Ávila",
+      "city": "Ávila",
+      "region": "eunuts3:ES411",
+      "coord": [
+        40.667105,
+        -4.705356
+      ]
+    },
+    {
+      "id": "barbastro",
+      "name": "Barbastro",
+      "city": "Barbastro",
+      "region": "eunuts3:ES241",
+      "coord": [
+        42.036641,
+        0.124208
+      ]
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "city": "Barcelona",
+      "region": "eunuts3:ES511",
+      "coord": [
+        41.436181,
+        2.180589
+      ]
+    },
+    {
+      "id": "baza",
+      "name": "Baza",
+      "city": "Baza",
+      "region": "eunuts3:ES614",
+      "coord": [
+        37.484004,
+        -2.768404
+      ]
+    },
+    {
+      "id": "bergara",
+      "name": "Bergara",
+      "city": "Bergara",
+      "region": "eunuts3:ES212",
+      "coord": [
+        43.117617,
+        -2.413584
+      ]
+    },
+    {
+      "id": "bizkaia",
+      "name": "Bizkaia",
+      "city": "Bizkaia",
+      "region": "eunuts3:ES213",
+      "coord": [
+        43.324331,
+        -3.022114
+      ]
+    },
+    {
+      "id": "burgos",
+      "name": "Burgos",
+      "city": "Burgos",
+      "region": "eunuts3:ES412",
+      "coord": [
+        42.351585,
+        -3.688542
+      ]
+    },
+    {
+      "id": "cadiz",
+      "name": "Cádiz",
+      "city": "Cádiz",
+      "region": "eunuts3:ES612",
+      "coord": [
+        36.535316,
+        -6.298768
+      ]
+    },
+    {
+      "id": "calatayud",
+      "name": "Calatayud",
+      "city": "Calatayud",
+      "region": "eunuts3:ES243",
+      "coord": [
+        41.352356,
+        -1.643752
+      ]
+    },
+    {
+      "id": "santander",
+      "name": "Santander",
+      "city": "Santander",
+      "region": "eunuts3:ES130",
+      "coord": [
+        43.458504,
+        -3.822796
+      ]
+    },
+    {
+      "id": "cartagena",
+      "name": "Cartagena",
+      "city": "Cartagena",
+      "region": "eunuts3:ES620",
+      "coord": [
+        37.61038,
+        -0.977504
+      ]
+    },
+    {
+      "id": "vila-real",
+      "name": "Vila-Real",
+      "city": "Vila-Real",
+      "region": "eunuts3:ES522",
+      "coord": [
+        39.935188,
+        -0.104169
+      ]
+    },
+    {
+      "id": "cervera",
+      "name": "Cervera",
+      "city": "Cervera",
+      "region": "eunuts3:ES513",
+      "coord": [
+        41.670285,
+        1.273683
+      ]
+    },
+    {
+      "id": "ceuta",
+      "name": "Ceuta",
+      "city": "Ceuta",
+      "region": "eunuts3:ES630",
+      "coord": [
+        35.890697,
+        -5.298395
+      ]
+    },
+    {
+      "id": "valdepenas",
+      "name": "Valdepeñas",
+      "city": "Valdepeñas",
+      "region": "eunuts3:ES422",
+      "coord": [
+        38.762536,
+        -3.387045
+      ]
+    },
+    {
+      "id": "cordoba",
+      "name": "Córdoba",
+      "city": "Córdoba",
+      "region": "eunuts3:ES613",
+      "coord": [
+        37.886104,
+        -4.769587
+      ]
+    },
+    {
+      "id": "cuenca",
+      "name": "Cuenca",
+      "city": "Cuenca",
+      "region": "eunuts3:ES423",
+      "coord": [
+        40.076497,
+        -2.138478
+      ]
+    },
+    {
+      "id": "denia",
+      "name": "Dénia",
+      "city": "Dénia",
+      "region": "eunuts3:ES521",
+      "coord": [
+        38.834769,
+        0.103908
+      ]
+    },
+    {
+      "id": "girona",
+      "name": "Girona",
+      "city": "Girona",
+      "region": "eunuts3:ES512",
+      "coord": [
+        41.977667,
+        2.79585
+      ]
+    },
+    {
+      "id": "guadalajara",
+      "name": "Guadalajara",
+      "city": "Guadalajara",
+      "region": "eunuts3:ES424",
+      "coord": [
+        40.629923,
+        -3.170538
+      ]
+    },
+    {
+      "id": "huelva",
+      "name": "Huelva",
+      "city": "Huelva",
+      "region": "eunuts3:ES615",
+      "coord": [
+        37.255139,
+        -6.957208
+      ]
+    },
+    {
+      "id": "jaen",
+      "name": "Jaén",
+      "city": "Jaén",
+      "region": "eunuts3:ES616",
+      "coord": [
+        37.777298,
+        -3.797452
+      ]
+    },
+    {
+      "id": "palma",
+      "name": "Palma",
+      "city": "Palma",
+      "region": "eunuts3:ES532",
+      "coord": [
+        39.608653,
+        2.673667
+      ]
+    },
+    {
+      "id": "logrono",
+      "name": "Logroño",
+      "city": "Logroño",
+      "region": "eunuts3:ES230",
+      "coord": [
+        42.467304,
+        -2.448862
+      ]
+    },
+    {
+      "id": "arrecife",
+      "name": "Arrecife",
+      "city": "Arrecife",
+      "region": "eunuts3:ES708",
+      "coord": [
+        28.957476,
+        -13.550812
+      ]
+    },
+    {
+      "id": "lugo",
+      "name": "Lugo",
+      "city": "Lugo",
+      "region": "eunuts3:ES112",
+      "coord": [
+        42.988404,
+        -7.536166
+      ]
+    },
+    {
+      "id": "malaga",
+      "name": "Málaga",
+      "city": "Málaga",
+      "region": "eunuts3:ES617",
+      "coord": [
+        36.710591,
+        -4.461147
+      ]
+    },
+    {
+      "id": "melilla",
+      "name": "Melilla",
+      "city": "Melilla",
+      "region": "eunuts3:ES640",
+      "coord": [
+        35.294537,
+        -2.942799
+      ]
+    },
+    {
+      "id": "merida",
+      "name": "Mérida",
+      "city": "Mérida",
+      "region": "eunuts3:ES431",
+      "coord": [
+        38.918512,
+        -6.344414
+      ]
+    },
+    {
+      "id": "ourense",
+      "name": "Ourense",
+      "city": "Ourense",
+      "region": "eunuts3:ES113",
+      "coord": [
+        42.354613,
+        -7.880388
+      ]
+    },
+    {
+      "id": "palencia",
+      "name": "Palencia",
+      "city": "Palencia",
+      "region": "eunuts3:ES414",
+      "coord": [
+        42.008571,
+        -4.528983
+      ]
+    },
+    {
+      "id": "pamplona",
+      "name": "Pamplona",
+      "city": "Pamplona",
+      "region": "eunuts3:ES220",
+      "coord": [
+        42.796,
+        -1.631229
+      ]
+    },
+    {
+      "id": "plasencia",
+      "name": "Plasencia",
+      "city": "Plasencia",
+      "region": "eunuts3:ES432",
+      "coord": [
+        40.031827,
+        -6.087671
+      ]
+    },
+    {
+      "id": "ponferrada",
+      "name": "Ponferrada",
+      "city": "Ponferrada",
+      "region": "eunuts3:ES413",
+      "coord": [
+        42.55028,
+        -6.581916
+      ]
+    },
+    {
+      "id": "pontevedra",
+      "name": "Pontevedra",
+      "city": "Pontevedra",
+      "region": "eunuts3:ES114",
+      "coord": [
+        42.443074,
+        -8.626944
+      ]
+    },
+    {
+      "id": "segovia",
+      "name": "Segovia",
+      "city": "Segovia",
+      "region": "eunuts3:ES416",
+      "coord": [
+        40.950613,
+        -4.117834
+      ]
+    },
+    {
+      "id": "seville",
+      "name": "Seville",
+      "city": "Seville",
+      "region": "eunuts3:ES618",
+      "coord": [
+        37.393446,
+        -5.959448
+      ]
+    },
+    {
+      "id": "soria",
+      "name": "Soria",
+      "city": "Soria",
+      "region": "eunuts3:ES417",
+      "coord": [
+        41.762361,
+        -2.463987
+      ]
+    },
+    {
+      "id": "talavera-de-la-reina",
+      "name": "Talavera de la Reina",
+      "city": "Talavera de la Reina",
+      "region": "eunuts3:ES425",
+      "coord": [
+        39.964253,
+        -4.830904
+      ]
+    },
+    {
+      "id": "vitoria-gasteiz",
+      "name": "Vitoria-Gasteiz",
+      "city": "Vitoria-Gasteiz",
+      "region": "eunuts3:ES211",
+      "coord": [
+        42.850979,
+        -2.688424
+      ]
+    },
+    {
+      "id": "santa-cruz-de-la-palma",
+      "name": "Santa Cruz de La Palma",
+      "city": "Santa Cruz de La Palma",
+      "region": "eunuts3:ES707",
+      "coord": [
+        28.683187,
+        -17.764947
+      ]
+    },
+    {
+      "id": "tortosa",
+      "name": "Tortosa",
+      "city": "Tortosa",
+      "region": "eunuts3:ES514",
+      "coord": [
+        40.809413,
+        0.522241
+      ]
+    },
+    {
+      "id": "teruel",
+      "name": "Teruel",
+      "city": "Teruel",
+      "region": "eunuts3:ES242",
+      "coord": [
+        40.35267,
+        -1.111441
+      ]
+    },
+    {
+      "id": "zamora",
+      "name": "Zamora",
+      "city": "Zamora",
+      "region": "eunuts3:ES419",
+      "coord": [
+        41.507386,
+        -5.744013
+      ]
+    }
+  ]
+}

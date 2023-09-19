@@ -1,0 +1,46 @@
+{
+  "id": "rovira-i-virgili-university",
+  "name": "Rovira i Virgili University",
+  "nameLocal": "Universitat Rovira i Virgili",
+  "countryIsoAlpha3": "ESP",
+  "address": "Tarragona\n43000",
+  "city": "Tarragona",
+  "region": "eunuts3:ES514",
+  "coord": [
+    41.122694,
+    1.249866
+  ],
+  "founded": "1992",
+  "web": "http://www.urv.cat",
+  "references": [
+    "eter:ES0022",
+    "ror:https://ror.org/00g5sqv46",
+    "whed:IAU-019365",
+    "eualliance:INT6023"
+  ],
+  "approximatePopulation": 14516,
+  "shortName": "URV",
+  "campuses": [
+    {
+      "id": "tarragona",
+      "type": "primary",
+      "name": "Tarragona",
+      "city": "Tarragona",
+      "coord": [
+        41.122694,
+        1.249866
+      ],
+      "region": "eunuts3:ES514"
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "city": "Barcelona",
+      "region": "eunuts3:ES511",
+      "coord": [
+        41.385187,
+        2.173379
+      ]
+    }
+  ]
+}

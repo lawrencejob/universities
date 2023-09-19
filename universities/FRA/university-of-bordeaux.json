@@ -1,23 +1,75 @@
 {
   "id": "university-of-bordeaux",
   "name": "University of Bordeaux",
-  "shortName": "UB",
-  "web": "https://univ-bordeaux.fr",
-  "founded": "1441",
-  "approximatePopulation": 54812,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    44.80785,
-    -0.59539
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Université de Bordeaux",
   "countryIsoAlpha3": "FRA",
-  "nearestCity": "Bordeaux",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Bordeaux\n33000",
+  "city": "Bordeaux",
+  "region": "eunuts3:FRI12",
+  "coord": [
+    44.8370716706,
+    -0.578101465267
+  ],
+  "founded": "2014",
+  "web": "http://www.u-bordeaux.fr/",
+  "references": [
+    "eter:FR0288",
+    "ror:https://ror.org/057qpr032",
+    "whed:IAU-019504",
+    "eualliance:INT6030"
+  ],
+  "approximatePopulation": 54577,
+  "campuses": [
+    {
+      "id": "bordeaux",
+      "type": "primary",
+      "name": "Bordeaux",
+      "city": "Bordeaux",
+      "coord": [
+        44.8370716706,
+        -0.578101465267
+      ],
+      "region": "eunuts3:FRI12"
+    },
+    {
+      "id": "agen",
+      "name": "Agen",
+      "city": "Agen",
+      "region": "eunuts3:FRI14",
+      "coord": [
+        44.1837097871,
+        0.624289921382
+      ]
+    },
+    {
+      "id": "mont-de-marsan",
+      "name": "Mont-de-Marsan",
+      "city": "Mont-de-Marsan",
+      "region": "eunuts3:FRI13",
+      "coord": [
+        43.8854626659,
+        -0.512370475458
+      ]
+    },
+    {
+      "id": "pau",
+      "name": "Pau",
+      "city": "Pau",
+      "region": "eunuts3:FRI15",
+      "coord": [
+        43.3097780993,
+        -0.371969625611
+      ]
+    },
+    {
+      "id": "perigueux",
+      "name": "Périgueux",
+      "city": "Périgueux",
+      "region": "eunuts3:FRI11",
+      "coord": [
+        45.1840635331,
+        0.718024726308
+      ]
+    }
+  ]
 }

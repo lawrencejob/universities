@@ -1,0 +1,55 @@
+{
+  "id": "hsospidg",
+  "name": "High School of Strategic Planning in Dabrowa Górnicza",
+  "nameLocal": "Wyższa Szkoła Planowania Strategicznego w Dąbrowie Górniczej",
+  "countryIsoAlpha3": "POL",
+  "address": "Dąbrowa Górnicza\n41-303",
+  "city": "Dąbrowa Górnicza",
+  "region": "eunuts3:PL22B",
+  "coord": [
+    50.336181,
+    19.230405
+  ],
+  "founded": "2004",
+  "web": "http://www.wsps.pl",
+  "references": [
+    "eter:PL0383",
+    "ror:https://ror.org/00qz2zp29",
+    "whed:IAU-021511"
+  ],
+  "approximatePopulation": 3276,
+  "shortName": "WSPS",
+  "campuses": [
+    {
+      "id": "dabrowa-gornicza",
+      "type": "primary",
+      "name": "Dąbrowa Górnicza",
+      "city": "Dąbrowa Górnicza",
+      "coord": [
+        50.336181,
+        19.230405
+      ],
+      "region": "eunuts3:PL22B"
+    },
+    {
+      "id": "piotrkow-trybunalski",
+      "name": "Piotrków Trybunalski",
+      "city": "Piotrków Trybunalski",
+      "region": "eunuts3:PL713",
+      "coord": [
+        51.4089,
+        19.687835
+      ]
+    },
+    {
+      "id": "jarocin",
+      "name": "Jarocin",
+      "city": "Jarocin",
+      "region": "eunuts3:PL416",
+      "coord": [
+        51.969395,
+        17.497837
+      ]
+    }
+  ]
+}

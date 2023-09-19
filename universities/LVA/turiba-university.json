@@ -1,0 +1,21 @@
+{
+  "id": "turiba-university",
+  "name": "Turība University",
+  "nameLocal": "Biznesa augstskola Turiba",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1058",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.910743,
+    24.079703
+  ],
+  "founded": "1993",
+  "web": "http://www.turiba.lv",
+  "references": [
+    "eter:LV0021",
+    "ror:https://ror.org/01hhj0x41",
+    "whed:IAU-001693"
+  ],
+  "approximatePopulation": 3271
+}

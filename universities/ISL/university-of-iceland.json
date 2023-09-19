@@ -1,23 +1,23 @@
 {
   "id": "university-of-iceland",
   "name": "University of Iceland",
-  "shortName": "UICE",
-  "web": "https://hi.is",
-  "founded": "1911",
-  "approximatePopulation": 8309,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    64.13967,
-    -21.95192
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Háskóli Íslands",
   "countryIsoAlpha3": "ISL",
-  "nearestCity": "Reykjavik",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Reykjavík\n102",
+  "city": "Reykjavík",
+  "region": "eunuts3:IS001",
+  "coord": [
+    64.13962,
+    -21.95189
+  ],
+  "founded": "1911",
+  "web": "http://www.hi.is",
+  "references": [
+    "eter:IS0007",
+    "ror:https://ror.org/01db6h964",
+    "whed:IAU-007045",
+    "eualliance:INT6023"
+  ],
+  "approximatePopulation": 13882,
+  "shortName": "HI"
 }

@@ -1,23 +1,56 @@
 {
   "id": "university-of-the-basque-country",
   "name": "University of the Basque Country",
-  "shortName": "UPV/EHU",
-  "web": "https://ehu.eus",
-  "founded": "1980",
-  "approximatePopulation": 42724,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    43.33093,
-    -2.96786
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidad del País Vasco / Euskal Herriko Unibertsitatea",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "San Sebastian",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Lejoa\n48940",
+  "city": "Lejoa",
+  "region": "eunuts3:ES213",
+  "coord": [
+    43.33097,
+    -2.967907
+  ],
+  "founded": "1980",
+  "web": "http://www.ehu.es",
+  "references": [
+    "eter:ES0046",
+    "ror:https://ror.org/000xsnr85",
+    "whed:IAU-017682",
+    "eualliance:INT6030"
+  ],
+  "approximatePopulation": 39815,
+  "shortName": "UPV / EHU",
+  "campuses": [
+    {
+      "id": "lejoa",
+      "type": "primary",
+      "name": "Lejoa",
+      "city": "Lejoa",
+      "coord": [
+        43.33097,
+        -2.967907
+      ],
+      "region": "eunuts3:ES213"
+    },
+    {
+      "id": "vitoria-gasteiz",
+      "name": "Vitoria-Gasteiz",
+      "city": "Vitoria-Gasteiz",
+      "region": "eunuts3:ES211",
+      "coord": [
+        42.839461,
+        -2.670362
+      ]
+    },
+    {
+      "id": "donostia-san-sebastian",
+      "name": "Donostia-San Sebastián",
+      "city": "Donostia-San Sebastián",
+      "region": "eunuts3:ES212",
+      "coord": [
+        43.310465,
+        -2.011351
+      ]
+    }
+  ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "istanbul-kent-university",
+  "name": "İstanbul Kent University",
+  "nameLocal": "İstanbul Kent Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34433",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.033447,
+    28.98408
+  ],
+  "founded": "2016",
+  "web": "https://www.kent.edu.tr/EN",
+  "references": [
+    "eter:TR0201",
+    "ror:https://ror.org/01w9wgg77"
+  ],
+  "approximatePopulation": 3655
+}

@@ -1,0 +1,21 @@
+{
+  "id": "st-ignatius-of-loyola-college",
+  "name": "St. Ignatius of Loyola College",
+  "nameLocal": "Šv. Ignaco Lojolos kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Kaunas\n44286",
+  "city": "Kaunas",
+  "region": "eunuts3:LT022",
+  "coord": [
+    54.896922,
+    23.894802
+  ],
+  "founded": "2010",
+  "web": "http://www.ilk.lt/en",
+  "references": [
+    "eter:LT0049",
+    "ror:https://ror.org/05w61r586"
+  ],
+  "approximatePopulation": null,
+  "shortName": "LK"
+}

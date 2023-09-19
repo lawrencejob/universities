@@ -1,0 +1,22 @@
+{
+  "id": "european-humanities-university",
+  "name": "European Humanities University",
+  "nameLocal": "Viešoji istaiga \"Europos Humanitarinis Universitetas\"",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n01127",
+  "city": "Vilnius",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.726818,
+    25.31872
+  ],
+  "founded": "2006",
+  "web": "http://www.ehu.lt",
+  "references": [
+    "eter:LT0042",
+    "ror:https://ror.org/04ymc4274",
+    "whed:IAU-004874"
+  ],
+  "approximatePopulation": 678,
+  "shortName": "EHU"
+}

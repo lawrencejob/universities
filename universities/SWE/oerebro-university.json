@@ -1,0 +1,22 @@
+{
+  "id": "oerebro-university",
+  "name": "Örebro University",
+  "nameLocal": "Örebro universitet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Örebro\n701 82",
+  "city": "Örebro",
+  "region": "eunuts3:SE124",
+  "coord": [
+    59.254276,
+    15.24923
+  ],
+  "founded": "1977",
+  "web": "http://www.oru.se/English/",
+  "references": [
+    "eter:SE0015",
+    "ror:https://ror.org/05kytsw45",
+    "whed:IAU-013109"
+  ],
+  "approximatePopulation": 14337,
+  "shortName": "ORU"
+}

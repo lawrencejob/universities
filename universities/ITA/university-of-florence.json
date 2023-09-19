@@ -1,0 +1,23 @@
+{
+  "id": "university-of-florence",
+  "name": "University of Florence",
+  "nameLocal": "Università degli Studi di FIRENZE",
+  "countryIsoAlpha3": "ITA",
+  "address": "Firenze\n50121",
+  "city": "Firenze",
+  "region": "eunuts3:ITI14",
+  "coord": [
+    43.777518,
+    11.258827
+  ],
+  "founded": "1924",
+  "web": "http://www.unifi.it",
+  "references": [
+    "eter:IT0025",
+    "ror:https://ror.org/04jr1s763",
+    "whed:IAU-018777",
+    "eualliance:INT6033"
+  ],
+  "approximatePopulation": 56809,
+  "shortName": "UNIFI"
+}

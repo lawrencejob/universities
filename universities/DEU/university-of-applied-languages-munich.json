@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-languages-munich",
+  "name": "University of Applied Languages Munich",
+  "nameLocal": "Hochschule für angewandte Sprachen, München, SDI (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n81379",
+  "city": "Munich",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.096939,
+    11.532177
+  ],
+  "founded": "2006",
+  "web": "http://www.sdi-muenchen.de/hochschule",
+  "references": [
+    "eter:DE0240",
+    "ror:https://ror.org/0355d9b09",
+    "whed:IAU-007384"
+  ],
+  "approximatePopulation": 285,
+  "shortName": "SDIMUC"
+}

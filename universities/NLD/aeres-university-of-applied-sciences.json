@@ -1,0 +1,43 @@
+{
+  "id": "aeres-university-of-applied-sciences",
+  "name": "Aeres University of Applied Sciences",
+  "nameLocal": "Aeres Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "Almere\n1315 AC",
+  "city": "Almere",
+  "region": "eunuts3:NL230",
+  "coord": [
+    52.371451,
+    5.219077
+  ],
+  "founded": "2012",
+  "web": "http://www.aeresuas.com/",
+  "references": [
+    "eter:NL0060",
+    "whed:IAU-001877"
+  ],
+  "approximatePopulation": 3864,
+  "campuses": [
+    {
+      "id": "almere",
+      "type": "primary",
+      "name": "Almere",
+      "city": "Almere",
+      "coord": [
+        52.371451,
+        5.219077
+      ],
+      "region": "eunuts3:NL230"
+    },
+    {
+      "id": "wageningen",
+      "name": "Wageningen",
+      "city": "Wageningen",
+      "region": "eunuts3:NL221",
+      "coord": [
+        51.986156,
+        5.672152
+      ]
+    }
+  ]
+}

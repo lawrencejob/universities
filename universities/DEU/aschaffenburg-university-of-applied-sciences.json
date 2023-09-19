@@ -1,0 +1,22 @@
+{
+  "id": "aschaffenburg-university-of-applied-sciences",
+  "name": "Aschaffenburg University of Applied Sciences",
+  "nameLocal": "Hochschule für angewandte Wissenschaften Aschaffenburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Aschaffenburg\n63743",
+  "city": "Aschaffenburg",
+  "region": "eunuts3:DE261",
+  "coord": [
+    49.971232,
+    9.160553
+  ],
+  "founded": "1995",
+  "web": "https://www.th-ab.de/en/",
+  "references": [
+    "eter:DE0223",
+    "ror:https://ror.org/04sms9203",
+    "whed:IAU-007367"
+  ],
+  "approximatePopulation": 3329,
+  "shortName": "FH Aschaffenburg"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "university-college-copenhagen",
+  "name": "University College Copenhagen",
+  "nameLocal": "Københavns Professionshøjskole",
+  "countryIsoAlpha3": "DNK",
+  "address": "Copenhagen\n1799",
+  "city": "Copenhagen",
+  "region": "eunuts3:DK011",
+  "coord": [
+    55.664251,
+    12.535944
+  ],
+  "founded": "2018",
+  "web": "https://www.kp.dk/",
+  "references": [
+    "eter:DK0038",
+    "ror:https://ror.org/004r9h172"
+  ],
+  "approximatePopulation": 19950,
+  "shortName": "KP",
+  "campuses": [
+    {
+      "id": "copenhagen",
+      "type": "primary",
+      "name": "Copenhagen",
+      "city": "Copenhagen",
+      "coord": [
+        55.664251,
+        12.535944
+      ],
+      "region": "eunuts3:DK011"
+    },
+    {
+      "id": "hillerod",
+      "name": "Hillerød",
+      "city": "Hillerød",
+      "region": "eunuts3:DK013",
+      "coord": [
+        55.930418,
+        12.313142
+      ]
+    },
+    {
+      "id": "aarhus",
+      "name": "Aarhus",
+      "city": "Aarhus",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.156049,
+        10.190215
+      ]
+    },
+    {
+      "id": "frederiksberg",
+      "name": "Frederiksberg",
+      "city": "Frederiksberg",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.677097,
+        12.513227
+      ]
+    },
+    {
+      "id": "copenhagen",
+      "name": "Copenhagen",
+      "city": "Copenhagen",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.69151317,
+        12.5551276
+      ]
+    },
+    {
+      "id": "fredensborg",
+      "name": "Fredensborg",
+      "city": "Fredensborg",
+      "region": "eunuts3:DK013",
+      "coord": [
+        55.988743,
+        12.346539
+      ]
+    },
+    {
+      "id": "ronne",
+      "name": "Rønne",
+      "city": "Rønne",
+      "region": "eunuts3:DK014",
+      "coord": [
+        55.10831,
+        14.745019
+      ]
+    }
+  ]
+}

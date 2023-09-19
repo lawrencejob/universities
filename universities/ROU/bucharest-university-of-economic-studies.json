@@ -1,0 +1,21 @@
+{
+  "id": "bucharest-university-of-economic-studies",
+  "name": "Bucharest University of Economic Studies",
+  "nameLocal": "Academia de Studii Economice din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n010374",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.447551,
+    26.096787
+  ],
+  "founded": "1913",
+  "web": "http://www.ase.ro",
+  "references": [
+    "eter:RO0047",
+    "ror:https://ror.org/04yvncj21",
+    "whed:IAU-000042"
+  ],
+  "shortName": "ASE"
+}

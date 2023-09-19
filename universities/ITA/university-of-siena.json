@@ -1,0 +1,55 @@
+{
+  "id": "university-of-siena",
+  "name": "University of Siena",
+  "nameLocal": "Università degli Studi di SIENA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Siena\n53100",
+  "city": "Siena",
+  "region": "eunuts3:ITI19",
+  "coord": [
+    43.319128,
+    11.332753
+  ],
+  "founded": "1240",
+  "web": "http://www.unisi.it",
+  "references": [
+    "eter:IT0079",
+    "ror:https://ror.org/01tevnk56",
+    "whed:IAU-018798"
+  ],
+  "approximatePopulation": 17399,
+  "shortName": "UNISI",
+  "campuses": [
+    {
+      "id": "siena",
+      "type": "primary",
+      "name": "Siena",
+      "city": "Siena",
+      "coord": [
+        43.319128,
+        11.332753
+      ],
+      "region": "eunuts3:ITI19"
+    },
+    {
+      "id": "arezzo",
+      "name": "Arezzo",
+      "city": "Arezzo",
+      "region": "eunuts3:ITI18",
+      "coord": [
+        43.463356,
+        11.865417
+      ]
+    },
+    {
+      "id": "grosseto",
+      "name": "Grosseto",
+      "city": "Grosseto",
+      "region": "eunuts3:ITI1A",
+      "coord": [
+        42.762013,
+        11.115425
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "konstantin-preslavsky-university-of-shumen",
+  "name": "Konstantin Preslavsky University of Shumen",
+  "nameLocal": "Шуменски университет “Епископ Константин Преславски”",
+  "countryIsoAlpha3": "BGR",
+  "address": "Shumen\n9700",
+  "city": "Shumen",
+  "region": "eunuts3:BG333",
+  "coord": [
+    43.27966,
+    26.947925
+  ],
+  "founded": "1971",
+  "web": "http://shu.bg/?language=en",
+  "references": [
+    "eter:BG0051",
+    "ror:https://ror.org/03yht3k11",
+    "whed:IAU-015944"
+  ],
+  "approximatePopulation": 6245,
+  "shortName": "SHU",
+  "campuses": [
+    {
+      "id": "shumen",
+      "type": "primary",
+      "name": "Shumen",
+      "city": "Shumen",
+      "coord": [
+        43.27966,
+        26.947925
+      ],
+      "region": "eunuts3:BG333"
+    },
+    {
+      "id": "dobrich",
+      "name": "Dobrich",
+      "city": "Dobrich",
+      "region": "eunuts3:BG332",
+      "coord": [
+        43.553453,
+        27.832841
+      ]
+    }
+  ]
+}

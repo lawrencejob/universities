@@ -1,0 +1,22 @@
+{
+  "id": "university-of-veterinary-medicine-vienna",
+  "name": "University of Veterinary Medicine Vienna",
+  "nameLocal": "Veterinärmedizinische Universität Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1210",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.254179,
+    16.430152
+  ],
+  "founded": "1897",
+  "web": "http://www.vetmeduni.ac.at/",
+  "references": [
+    "eter:AT0009",
+    "ror:https://ror.org/01w6qp003",
+    "whed:IAU-020865"
+  ],
+  "approximatePopulation": 1673,
+  "shortName": "Vetmeduni Vienna"
+}

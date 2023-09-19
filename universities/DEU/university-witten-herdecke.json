@@ -1,0 +1,22 @@
+{
+  "id": "university-witten-herdecke",
+  "name": "University Witten/Herdecke",
+  "nameLocal": "Universität Witten/Herdecke",
+  "countryIsoAlpha3": "DEU",
+  "address": "Witten-Herdecke\n58448",
+  "city": "Witten-Herdecke",
+  "region": "eunuts3:DEA56",
+  "coord": [
+    51.452244,
+    7.356925
+  ],
+  "founded": "1982",
+  "web": "http://www.uni-wh.de",
+  "references": [
+    "eter:DE0083",
+    "ror:https://ror.org/00yq55g44",
+    "whed:IAU-019374"
+  ],
+  "approximatePopulation": 2109,
+  "shortName": "UW/H"
+}

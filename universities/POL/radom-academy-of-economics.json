@@ -1,0 +1,21 @@
+{
+  "id": "radom-academy-of-economics",
+  "name": "Radom Academy of Economics",
+  "nameLocal": "Wyższa Szkoła Handlowa w Radomiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Radom\n26-600",
+  "city": "Radom",
+  "region": "eunuts3:PL921",
+  "coord": [
+    51.400463,
+    21.148415
+  ],
+  "founded": "1998",
+  "web": "http://www.wsh.pl/",
+  "references": [
+    "eter:PL0304",
+    "ror:https://ror.org/02mfyea49",
+    "whed:IAU-021438"
+  ],
+  "approximatePopulation": 2477
+}

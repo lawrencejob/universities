@@ -1,0 +1,124 @@
+{
+  "id": "fresenius-university-applied-sciences",
+  "name": "Fresenius University Applied Sciences",
+  "nameLocal": "Hochschule Fresenius Idstein (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Idstein\n65510",
+  "city": "Idstein",
+  "region": "eunuts3:DE71D",
+  "coord": [
+    50.221402,
+    8.266728
+  ],
+  "founded": "1948",
+  "web": "http://www.hs-fresenius.de",
+  "references": [
+    "eter:DE0291",
+    "ror:https://ror.org/03hj50651",
+    "whed:IAU-007382"
+  ],
+  "approximatePopulation": 14994,
+  "campuses": [
+    {
+      "id": "idstein",
+      "type": "primary",
+      "name": "Idstein",
+      "city": "Idstein",
+      "coord": [
+        50.221402,
+        8.266728
+      ],
+      "region": "eunuts3:DE71D"
+    },
+    {
+      "id": "cologne",
+      "name": "Cologne",
+      "city": "Cologne",
+      "region": "eunuts3:DEA23",
+      "coord": [
+        50.94886,
+        6.946595
+      ]
+    },
+    {
+      "id": "hamburg",
+      "name": "Hamburg",
+      "city": "Hamburg",
+      "region": "eunuts3:DE600",
+      "coord": [
+        53.567034,
+        10.000597
+      ]
+    },
+    {
+      "id": "munich",
+      "name": "Munich",
+      "city": "Munich",
+      "region": "eunuts3:DE212",
+      "coord": [
+        48.159135,
+        11.554416
+      ]
+    },
+    {
+      "id": "duesseldorf",
+      "name": "Düsseldorf",
+      "city": "Düsseldorf",
+      "region": "eunuts3:DEA11",
+      "coord": [
+        51.251649,
+        6.774398
+      ]
+    },
+    {
+      "id": "frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "city": "Frankfurt am Main",
+      "region": "eunuts3:DE712",
+      "coord": [
+        50.092153,
+        8.65012
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "city": "Berlin",
+      "region": "eunuts3:DE300",
+      "coord": [
+        52.514124,
+        13.396461
+      ]
+    },
+    {
+      "id": "new-york",
+      "name": "New York",
+      "city": "New York",
+      "region": "eunuts3:a",
+      "coord": [
+        40.752336,
+        -73.980731
+      ]
+    },
+    {
+      "id": "heidelberg",
+      "name": "Heidelberg",
+      "city": "Heidelberg",
+      "region": "eunuts3:DE125",
+      "coord": [
+        49.384042,
+        8.680109
+      ]
+    },
+    {
+      "id": "wiesbaden",
+      "name": "Wiesbaden",
+      "city": "Wiesbaden",
+      "region": "eunuts3:DE714",
+      "coord": [
+        50.07553,
+        8.238347
+      ]
+    }
+  ]
+}

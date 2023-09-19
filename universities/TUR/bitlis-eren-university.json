@@ -1,0 +1,22 @@
+{
+  "id": "bitlis-eren-university",
+  "name": "Bitlis Eren University",
+  "nameLocal": "Bitlis Eren Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Bitlis\n13000",
+  "city": "Bitlis",
+  "region": "eunuts3:TRB23",
+  "coord": [
+    38.478611,
+    42.161721
+  ],
+  "founded": "2007",
+  "web": "https://www.beu.edu.tr",
+  "references": [
+    "eter:TR0023",
+    "ror:https://ror.org/00mm4ys28",
+    "whed:IAU-001689"
+  ],
+  "approximatePopulation": 9683,
+  "shortName": "BEU"
+}

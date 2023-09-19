@@ -1,0 +1,44 @@
+{
+  "id": "riseba-university-of-applied-sciences",
+  "name": "RISEBA University of Applied Sciences",
+  "nameLocal": "Biznesa, mākslas un tehnoloģiju augstskola RISEBA",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1007",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.944309,
+    24.079664
+  ],
+  "founded": "1992",
+  "web": "http://www.riseba.lv",
+  "references": [
+    "eter:LV0020",
+    "whed:IAU-014002"
+  ],
+  "approximatePopulation": 2419,
+  "shortName": "RISEBA",
+  "campuses": [
+    {
+      "id": "riga",
+      "type": "primary",
+      "name": "Riga",
+      "city": "Riga",
+      "coord": [
+        56.944309,
+        24.079664
+      ],
+      "region": "eunuts3:LV006"
+    },
+    {
+      "id": "daugavpils",
+      "name": "Daugavpils",
+      "city": "Daugavpils",
+      "region": "eunuts3:LV005",
+      "coord": [
+        55.871879,
+        26.521237
+      ]
+    }
+  ]
+}

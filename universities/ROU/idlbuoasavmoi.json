@@ -1,0 +1,21 @@
+{
+  "id": "idlbuoasavmoi",
+  "name": "\"Ion Ionescu de la Brad\" University of Agricultural Sciences and Veterinary Medicine of Iasi",
+  "nameLocal": "Universitatea de Științe Agricole și Medicină Veterinară „Ion Ionescu de la Brad” din Iași",
+  "countryIsoAlpha3": "ROU",
+  "address": "Iaşi\n700490",
+  "city": "Iaşi",
+  "region": "eunuts3:RO213",
+  "coord": [
+    47.191152,
+    27.556859
+  ],
+  "founded": "1992",
+  "web": "http://www.uaiasi.ro",
+  "references": [
+    "eter:RO0026",
+    "ror:https://ror.org/01s1a1r54",
+    "whed:IAU-019425"
+  ],
+  "shortName": "USAMV"
+}

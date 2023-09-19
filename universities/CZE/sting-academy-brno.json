@@ -1,0 +1,22 @@
+{
+  "id": "sting-academy-brno",
+  "name": "STING Academy, Brno",
+  "nameLocal": "Akademie STING, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Brno\n637 00",
+  "city": "Brno",
+  "region": "eunuts3:CZ064",
+  "coord": [
+    49.207918,
+    16.546308
+  ],
+  "founded": "2000",
+  "web": "http://www.sting.cz/",
+  "references": [
+    "eter:CZ0038",
+    "ror:https://ror.org/00cyrce09",
+    "whed:IAU-000678"
+  ],
+  "approximatePopulation": 140,
+  "shortName": "STING"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "shvsmopstit",
+  "name": "State Higher Vocational School Memorial of Prof. Stanislaw Tarnowski in Tarnobrzeg",
+  "nameLocal": "Państwowa Uczelnia Zawodowa im. prof. Stanisława Tarnowskiego w Tarnobrzegu",
+  "countryIsoAlpha3": "POL",
+  "address": "Tarnobrzeg\n39-400",
+  "city": "Tarnobrzeg",
+  "region": "eunuts3:PL824",
+  "coord": [
+    50.571102,
+    21.688119
+  ],
+  "founded": "2001",
+  "web": "http://www.pwsz.tarnobrzeg.pl/",
+  "references": [
+    "eter:PL0101",
+    "ror:https://ror.org/001154j50",
+    "whed:IAU-013345"
+  ],
+  "approximatePopulation": 825
+}

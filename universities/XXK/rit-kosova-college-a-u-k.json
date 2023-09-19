@@ -1,0 +1,21 @@
+{
+  "id": "rit-kosova-college-a-u-k",
+  "name": "RIT Kosova College A.U.K.",
+  "nameLocal": "RIT Kosova Kolegji A.U.K.",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "Prishtina",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.670349,
+    21.192252
+  ],
+  "founded": "2003",
+  "web": "http://kosovo.rit.edu/",
+  "references": [
+    "eter:XK0010",
+    "ror:https://ror.org/00xtqnh37"
+  ],
+  "approximatePopulation": 163,
+  "shortName": "AUK"
+}

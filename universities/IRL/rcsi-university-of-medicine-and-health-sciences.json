@@ -1,0 +1,22 @@
+{
+  "id": "rcsi-university-of-medicine-and-health-sciences",
+  "name": "RCSI University of Medicine and Health Sciences",
+  "nameLocal": "RCSI University of Medicine and Health Sciences",
+  "countryIsoAlpha3": "IRL",
+  "address": "Dublin\nD02 YN77",
+  "city": "Dublin",
+  "region": "eunuts3:IE061",
+  "coord": [
+    53.338962,
+    -6.262036
+  ],
+  "founded": "1784",
+  "web": "http://www.rcsi.ie",
+  "references": [
+    "eter:IE0025",
+    "ror:https://ror.org/01hxy9878",
+    "whed:IAU-013067-013072"
+  ],
+  "approximatePopulation": 3990,
+  "shortName": "RCSI"
+}

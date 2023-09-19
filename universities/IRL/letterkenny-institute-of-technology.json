@@ -1,0 +1,22 @@
+{
+  "id": "letterkenny-institute-of-technology",
+  "name": "Letterkenny Institute of Technology",
+  "nameLocal": "Letterkenny Institute of Technology",
+  "countryIsoAlpha3": "IRL",
+  "address": "Letterkenny\nF92 FC93",
+  "city": "Letterkenny",
+  "region": "eunuts3:IE041",
+  "coord": [
+    54.952413,
+    -7.720889
+  ],
+  "founded": "1971",
+  "web": "http://www.lyit.ie",
+  "references": [
+    "eter:IE0019",
+    "ror:https://ror.org/04ps1tq95",
+    "whed:IAU-007857"
+  ],
+  "approximatePopulation": 4195,
+  "shortName": "LYIT"
+}

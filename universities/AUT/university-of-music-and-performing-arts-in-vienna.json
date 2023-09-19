@@ -1,0 +1,22 @@
+{
+  "id": "university-of-music-and-performing-arts-in-vienna",
+  "name": "University of Music and Performing Arts in Vienna",
+  "nameLocal": "Universität für Musik und darstellende Kunst Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1030",
+  "city": "Vienna",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.20185,
+    16.384875
+  ],
+  "founded": "1817",
+  "web": "http://www.mdw.ac.at/",
+  "references": [
+    "eter:AT0019",
+    "ror:https://ror.org/000ymgt65",
+    "whed:IAU-019338"
+  ],
+  "approximatePopulation": 2312,
+  "shortName": "mdw"
+}

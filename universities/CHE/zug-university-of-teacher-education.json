@@ -1,0 +1,21 @@
+{
+  "id": "zug-university-of-teacher-education",
+  "name": "Zug University of Teacher Education",
+  "nameLocal": "Pädagogische Hochschule Zug",
+  "countryIsoAlpha3": "CHE",
+  "address": "Zug\n6300",
+  "city": "Zug",
+  "region": "eunuts3:CH066",
+  "coord": [
+    47.162181,
+    8.518755
+  ],
+  "founded": "2012",
+  "web": "http://www.zg.ch/behoerden/direktion-fur-bildung-und-kultur/phzg",
+  "references": [
+    "eter:CH0038",
+    "ror:https://ror.org/05ghhx264"
+  ],
+  "approximatePopulation": 346,
+  "shortName": "PH Zug"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "uomapdb",
+  "name": "University of Medicine and Pharmacy \"CAROL DAVILA\" Bucharest",
+  "nameLocal": "Universitatea de Medicină și Farmacie „Carol Davila” din Bucuresti",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n030167",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.434988,
+    26.069722
+  ],
+  "founded": "1857",
+  "web": "http://www.umfcd.ro",
+  "references": [
+    "eter:RO0048",
+    "ror:https://ror.org/04fm87419",
+    "whed:IAU-019403"
+  ],
+  "shortName": "UMFCD"
+}

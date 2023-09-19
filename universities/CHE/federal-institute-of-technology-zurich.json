@@ -1,0 +1,55 @@
+{
+  "id": "federal-institute-of-technology-zurich",
+  "name": "Federal Institute of Technology Zurich",
+  "nameLocal": "Eidgenössische Technische Hochschule Zürich",
+  "countryIsoAlpha3": "CHE",
+  "address": "Zurich\n8092",
+  "city": "Zurich",
+  "region": "eunuts3:CH040",
+  "coord": [
+    47.376536,
+    8.548093
+  ],
+  "founded": "1855",
+  "web": "http://www.ethz.ch",
+  "references": [
+    "eter:CH0012",
+    "ror:https://ror.org/05a28rw58",
+    "whed:IAU-004439"
+  ],
+  "approximatePopulation": 18591,
+  "shortName": "ETHZ",
+  "campuses": [
+    {
+      "id": "zurich",
+      "type": "primary",
+      "name": "Zurich",
+      "city": "Zurich",
+      "coord": [
+        47.376536,
+        8.548093
+      ],
+      "region": "eunuts3:CH040"
+    },
+    {
+      "id": "basel",
+      "name": "Basel",
+      "city": "Basel",
+      "region": "eunuts3:CH031",
+      "coord": [
+        47.566553,
+        7.602362
+      ]
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "city": "Singapore",
+      "region": "eunuts3:a",
+      "coord": [
+        1.303884,
+        103.774449
+      ]
+    }
+  ]
+}

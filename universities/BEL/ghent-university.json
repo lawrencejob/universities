@@ -1,23 +1,46 @@
 {
   "id": "ghent-university",
   "name": "Ghent University",
-  "shortName": "Ugent",
-  "web": "https://ugent.be/en",
-  "founded": "1817",
-  "approximatePopulation": 37587,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    51.04653,
-    3.72791
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universiteit Gent",
   "countryIsoAlpha3": "BEL",
-  "nearestCity": "Ghent",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Gent\n9000",
+  "city": "Gent",
+  "region": "eunuts3:BE234",
+  "coord": [
+    51.046562,
+    3.727918
+  ],
+  "founded": "1817",
+  "web": "http://www.ugent.be",
+  "references": [
+    "eter:BE0060",
+    "ror:https://ror.org/00cv9y106",
+    "whed:IAU-019857",
+    "eualliance:INT6030"
+  ],
+  "approximatePopulation": 40086,
+  "shortName": "UGent",
+  "campuses": [
+    {
+      "id": "gent",
+      "type": "primary",
+      "name": "Gent",
+      "city": "Gent",
+      "coord": [
+        51.046562,
+        3.727918
+      ],
+      "region": "eunuts3:BE234"
+    },
+    {
+      "id": "kortrijk",
+      "name": "Kortrijk",
+      "city": "Kortrijk",
+      "region": "eunuts3:BE254",
+      "coord": [
+        50.8252,
+        3.249834
+      ]
+    }
+  ]
 }

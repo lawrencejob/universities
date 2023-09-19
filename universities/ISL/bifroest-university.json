@@ -1,0 +1,22 @@
+{
+  "id": "bifroest-university",
+  "name": "Bifröst University",
+  "nameLocal": "Háskólinn á Bifröst",
+  "countryIsoAlpha3": "ISL",
+  "address": "Bifröst\n311",
+  "city": "Bifröst",
+  "region": "eunuts3:IS002",
+  "coord": [
+    64.766708,
+    -21.551807
+  ],
+  "founded": "1990",
+  "web": "http://www.bifrost.is",
+  "references": [
+    "eter:IS0002",
+    "ror:https://ror.org/049m34h22",
+    "whed:IAU-007047"
+  ],
+  "approximatePopulation": 753,
+  "shortName": "Bifrost"
+}

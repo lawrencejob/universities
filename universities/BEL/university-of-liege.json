@@ -1,0 +1,56 @@
+{
+  "id": "university-of-liege",
+  "name": "University of Liège",
+  "nameLocal": "Université de Liège",
+  "countryIsoAlpha3": "BEL",
+  "address": "Liège\n4000",
+  "city": "Liège",
+  "region": "eunuts3:BE332",
+  "coord": [
+    50.583055,
+    5.559106
+  ],
+  "founded": "1817",
+  "web": "http://www.ulg.ac.be/",
+  "references": [
+    "eter:BE0008",
+    "ror:https://ror.org/00afp2z80",
+    "whed:IAU-019607",
+    "eualliance:INT6043"
+  ],
+  "approximatePopulation": 22748,
+  "shortName": "ULiège",
+  "campuses": [
+    {
+      "id": "liege",
+      "type": "primary",
+      "name": "Liège",
+      "city": "Liège",
+      "coord": [
+        50.583055,
+        5.559106
+      ],
+      "region": "eunuts3:BE332"
+    },
+    {
+      "id": "gembloux",
+      "name": "Gembloux",
+      "city": "Gembloux",
+      "region": "eunuts3:BE352",
+      "coord": [
+        50.5614718,
+        4.6964476
+      ]
+    },
+    {
+      "id": "arlon",
+      "name": "Arlon",
+      "city": "Arlon",
+      "region": "eunuts3:BE341",
+      "coord": [
+        49.6795531,
+        5.8242381
+      ]
+    }
+  ]
+}

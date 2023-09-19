@@ -1,0 +1,22 @@
+{
+  "id": "university-for-foreigners-of-siena",
+  "name": "University for Foreigners of Siena",
+  "nameLocal": "Università per Stranieri di SIENA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Siena\n53100",
+  "city": "Siena",
+  "region": "eunuts3:ITI19",
+  "coord": [
+    43.330905,
+    11.324226
+  ],
+  "founded": "1916",
+  "web": "http://www.unistrasi.it",
+  "references": [
+    "eter:IT0080",
+    "ror:https://ror.org/05p2kf948",
+    "whed:IAU-018820"
+  ],
+  "approximatePopulation": 2337,
+  "shortName": "UNISTRASI"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "technical-university-of-gabrovo",
+  "name": "Technical University of Gabrovo",
+  "nameLocal": "Технически университет - Габрово",
+  "countryIsoAlpha3": "BGR",
+  "address": "Gabrovo\n5300",
+  "city": "Gabrovo",
+  "region": "eunuts3:BG322",
+  "coord": [
+    42.875467,
+    25.316204
+  ],
+  "founded": "1964",
+  "web": "http://www.tugab.bg/en",
+  "references": [
+    "eter:BG0014",
+    "ror:https://ror.org/028d5by70",
+    "whed:IAU-016300"
+  ],
+  "approximatePopulation": 5071,
+  "shortName": "TU - Gabrovo",
+  "campuses": [
+    {
+      "id": "gabrovo",
+      "type": "primary",
+      "name": "Gabrovo",
+      "city": "Gabrovo",
+      "coord": [
+        42.875467,
+        25.316204
+      ],
+      "region": "eunuts3:BG322"
+    },
+    {
+      "id": "lovech",
+      "name": "Lovech",
+      "city": "Lovech",
+      "region": "eunuts3:BG315",
+      "coord": [
+        43.13147,
+        24.704264
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "tibiscus-university-of-timisoara",
+  "name": "\"Tibiscus\" University of Timisoara",
+  "nameLocal": "Universitatea \"Tibiscus\" din Timișoara",
+  "countryIsoAlpha3": "ROU",
+  "address": "Timișoara\n300559",
+  "city": "Timișoara",
+  "region": "eunuts3:RO424",
+  "coord": [
+    45.750561,
+    21.243477
+  ],
+  "founded": "2002",
+  "web": "http://www.tibiscus.ro",
+  "references": [
+    "eter:RO0068",
+    "ror:https://ror.org/05sfaa624",
+    "whed:IAU-019470"
+  ]
+}

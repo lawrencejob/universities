@@ -1,0 +1,21 @@
+{
+  "id": "german-graduate-school-of-management-and-law",
+  "name": "German Graduate School of Management and Law",
+  "nameLocal": "German Graduate School of Management and Law",
+  "countryIsoAlpha3": "DEU",
+  "address": "Heilbronn\n74076",
+  "city": "Heilbronn",
+  "region": "eunuts3:DE117",
+  "coord": [
+    49.146686,
+    9.217537
+  ],
+  "founded": "2005",
+  "web": "https://www.ggs.de/",
+  "references": [
+    "eter:DE0209",
+    "ror:https://ror.org/04tenkb98",
+    "whed:IAU-006635"
+  ],
+  "approximatePopulation": 136
+}

@@ -1,0 +1,22 @@
+{
+  "id": "institute-for-advanced-study-iuss-of-pavia",
+  "name": "Institute for Advanced Study - IUSS of Pavia",
+  "nameLocal": "I.U.S.S. - Istituto Universitario di Studi Superiori - PAVIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pavia\n27100",
+  "city": "Pavia",
+  "region": "eunuts3:ITC48",
+  "coord": [
+    45.184738,
+    9.154249
+  ],
+  "founded": "2005",
+  "web": "http://www.iusspavia.it/",
+  "references": [
+    "eter:IT0053",
+    "ror:https://ror.org/0290wsh42",
+    "whed:IAU-027480"
+  ],
+  "approximatePopulation": 0,
+  "shortName": "IUSS"
+}

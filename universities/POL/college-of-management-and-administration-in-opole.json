@@ -1,0 +1,45 @@
+{
+  "id": "college-of-management-and-administration-in-opole",
+  "name": "College of Management and Administration in Opole",
+  "nameLocal": "Wyższa Szkoła Zarządzania i Administracji w Opolu",
+  "countryIsoAlpha3": "POL",
+  "address": "Opole\n45-085",
+  "city": "Opole",
+  "region": "eunuts3:PL524",
+  "coord": [
+    50.663016,
+    17.920737
+  ],
+  "founded": "1996",
+  "web": "http://www.wszia.opole.pl/",
+  "references": [
+    "eter:PL0429",
+    "ror:https://ror.org/01cyvd251",
+    "whed:IAU-021555"
+  ],
+  "approximatePopulation": 2187,
+  "shortName": "WSZiA",
+  "campuses": [
+    {
+      "id": "opole",
+      "type": "primary",
+      "name": "Opole",
+      "city": "Opole",
+      "coord": [
+        50.663016,
+        17.920737
+      ],
+      "region": "eunuts3:PL524"
+    },
+    {
+      "id": "tarnowskie-gory",
+      "name": "Tarnowskie Góry",
+      "city": "Tarnowskie Góry",
+      "region": "eunuts3:PL228",
+      "coord": [
+        50.447769,
+        18.860532
+      ]
+    }
+  ]
+}

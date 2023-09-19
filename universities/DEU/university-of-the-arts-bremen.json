@@ -1,0 +1,22 @@
+{
+  "id": "university-of-the-arts-bremen",
+  "name": "University of the Arts Bremen",
+  "nameLocal": "Hochschule für Künste Bremen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bremen\n28217",
+  "city": "Bremen",
+  "region": "eunuts3:DE501",
+  "coord": [
+    53.097481,
+    8.769404
+  ],
+  "founded": "1873",
+  "web": "http://www.hfk-bremen.de",
+  "references": [
+    "eter:DE0154",
+    "ror:https://ror.org/02fstjp34",
+    "whed:IAU-007409"
+  ],
+  "approximatePopulation": 986,
+  "shortName": "HFK Bremen"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "st-ivan-rilski-university-of-mining-and-geology",
+  "name": "St. Ivan Rilski University of Mining and Geology",
+  "nameLocal": "Минно-геоложкият университет \"Св. Иван Рилски\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.660106,
+    23.352877
+  ],
+  "founded": "1953",
+  "web": "https://mgu.bg/",
+  "references": [
+    "eter:BG0031",
+    "ror:https://ror.org/01z014940",
+    "whed:IAU-011931"
+  ],
+  "approximatePopulation": 1804,
+  "shortName": "MGU",
+  "campuses": [
+    {
+      "id": "sofia",
+      "type": "primary",
+      "name": "Sofia",
+      "city": "Sofia",
+      "coord": [
+        42.660106,
+        23.352877
+      ],
+      "region": "eunuts3:BG411"
+    },
+    {
+      "id": "kardzhali",
+      "name": "Kardzhali",
+      "city": "Kardzhali",
+      "region": "eunuts3:BG425",
+      "coord": [
+        41.638966,
+        25.37494
+      ]
+    }
+  ]
+}

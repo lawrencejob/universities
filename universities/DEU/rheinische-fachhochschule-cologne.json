@@ -1,0 +1,22 @@
+{
+  "id": "rheinische-fachhochschule-cologne",
+  "name": "Rheinische Fachhochschule Cologne",
+  "nameLocal": "Private Rheinische Fachhochschule Köln",
+  "countryIsoAlpha3": "DEU",
+  "address": "Cologne\n50676",
+  "city": "Cologne",
+  "region": "eunuts3:DEA23",
+  "coord": [
+    50.933198,
+    6.941602
+  ],
+  "founded": "1971",
+  "web": "http://www.rfh-koeln.de",
+  "references": [
+    "eter:DE0331",
+    "ror:https://ror.org/00txhpa83",
+    "whed:IAU-013982"
+  ],
+  "approximatePopulation": 6224,
+  "shortName": "RFH"
+}

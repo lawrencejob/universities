@@ -1,0 +1,20 @@
+{
+  "id": "istanbul-sehir-university",
+  "name": "İstanbul Şehir University",
+  "nameLocal": "İstanbul Şehir Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34865",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.905118,
+    29.15624
+  ],
+  "founded": "2008",
+  "web": "http://www.sehir.edu.tr",
+  "references": [
+    "eter:TR0136",
+    "ror:https://ror.org/020ddy191",
+    "whed:IAU-009664"
+  ]
+}

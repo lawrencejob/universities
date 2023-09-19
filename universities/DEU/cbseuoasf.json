@@ -1,0 +1,22 @@
+{
+  "id": "cbseuoasf",
+  "name": "Cologne Business School (CBS) - European University of Applied Sciences (Priv. FH)",
+  "nameLocal": "Cologne Business School (CBS) - European University of Applied Sciences (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Cologne\n50677",
+  "city": "Cologne",
+  "region": "eunuts3:DEA23",
+  "coord": [
+    50.924443,
+    6.949137
+  ],
+  "founded": "1993",
+  "web": "http://www.cbs.de/de/",
+  "references": [
+    "eter:DE0420",
+    "ror:https://ror.org/05w6fhk97",
+    "whed:IAU-023114"
+  ],
+  "approximatePopulation": 1807,
+  "shortName": "CBS"
+}

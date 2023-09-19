@@ -1,0 +1,20 @@
+{
+  "id": "music-institute-of-cremona-claudio-monteverdi",
+  "name": "Music Institute of CREMONA \"Claudio Monteverdi\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di CREMONA \"Claudio Monteverdi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Cremona\n26100",
+  "city": "Cremona",
+  "region": "eunuts3:ITC4A",
+  "coord": [
+    45.131485,
+    10.027923
+  ],
+  "founded": "2003",
+  "web": "http://www.istitutomonteverdi.it",
+  "references": [
+    "eter:IT0203",
+    "ror:https://ror.org/041ws6x07"
+  ],
+  "approximatePopulation": 65
+}

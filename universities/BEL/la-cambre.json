@@ -1,0 +1,22 @@
+{
+  "id": "la-cambre",
+  "name": "La Cambre",
+  "nameLocal": "Ecole nationale supérieure des Arts visuels de La Cambre",
+  "countryIsoAlpha3": "BEL",
+  "address": "Brussels\n1000",
+  "city": "Brussels",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.8178008,
+    4.3751015
+  ],
+  "founded": "1926",
+  "web": "http://www.lacambre.be/fr",
+  "references": [
+    "eter:BE0040",
+    "ror:https://ror.org/00y3r0391",
+    "whed:IAU-004167"
+  ],
+  "approximatePopulation": 791,
+  "shortName": "ENSAV - La Cambre"
+}

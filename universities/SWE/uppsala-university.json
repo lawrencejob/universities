@@ -1,0 +1,46 @@
+{
+  "id": "uppsala-university",
+  "name": "Uppsala University",
+  "nameLocal": "Uppsala universitet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Uppsala\n752 36",
+  "city": "Uppsala",
+  "region": "eunuts3:SE121",
+  "coord": [
+    59.8509,
+    17.630009
+  ],
+  "founded": "1477",
+  "web": "http://www.uu.se/en/",
+  "references": [
+    "eter:SE0001",
+    "ror:https://ror.org/048a87296",
+    "whed:IAU-020749",
+    "eualliance:INT6030"
+  ],
+  "approximatePopulation": 47892,
+  "shortName": "UU",
+  "campuses": [
+    {
+      "id": "uppsala",
+      "type": "primary",
+      "name": "Uppsala",
+      "city": "Uppsala",
+      "coord": [
+        59.8509,
+        17.630009
+      ],
+      "region": "eunuts3:SE121"
+    },
+    {
+      "id": "visby",
+      "name": "Visby",
+      "city": "Visby",
+      "region": "eunuts3:SE214",
+      "coord": [
+        57.639392,
+        18.288618
+      ]
+    }
+  ]
+}

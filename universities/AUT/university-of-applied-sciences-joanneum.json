@@ -1,0 +1,55 @@
+{
+  "id": "university-of-applied-sciences-joanneum",
+  "name": "University of Applied Sciences Joanneum",
+  "nameLocal": "FH JOANNEUM Gesellschaft mbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Graz\n8020",
+  "city": "Graz",
+  "region": "eunuts3:AT221",
+  "coord": [
+    47.069076,
+    15.409886
+  ],
+  "founded": "1995",
+  "web": "https://www.fh-joanneum.at/en/",
+  "references": [
+    "eter:AT0068",
+    "ror:https://ror.org/03kkbqm48",
+    "whed:IAU-006334"
+  ],
+  "approximatePopulation": 5117,
+  "shortName": "FH JOANNEUM",
+  "campuses": [
+    {
+      "id": "graz",
+      "type": "primary",
+      "name": "Graz",
+      "city": "Graz",
+      "coord": [
+        47.069076,
+        15.409886
+      ],
+      "region": "eunuts3:AT221"
+    },
+    {
+      "id": "bad-gleichenberg",
+      "name": "Bad Gleichenberg",
+      "city": "Bad Gleichenberg",
+      "region": "eunuts3:AT224",
+      "coord": [
+        46.872725,
+        15.906428
+      ]
+    },
+    {
+      "id": "kapfenberg",
+      "name": "Kapfenberg",
+      "city": "Kapfenberg",
+      "region": "eunuts3:AT223",
+      "coord": [
+        47.453624,
+        15.331806
+      ]
+    }
+  ]
+}

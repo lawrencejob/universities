@@ -1,0 +1,21 @@
+{
+  "id": "northern-health-school-of-portuguese-red-cross",
+  "name": "Northern Health School of Portuguese Red Cross",
+  "nameLocal": "Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Oliveira de Azeméis\n3720-126",
+  "city": "Oliveira de Azeméis",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    40.8369083333333,
+    -8.4723583333333
+  ],
+  "founded": "2002",
+  "web": "http://www.essnortecvp.pt",
+  "references": [
+    "eter:PT0099",
+    "ror:https://ror.org/015nkmw43"
+  ],
+  "approximatePopulation": 359,
+  "shortName": "ESSNorteCVP"
+}

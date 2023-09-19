@@ -1,0 +1,55 @@
+{
+  "id": "technische-hochschule-mittelhessen",
+  "name": "Technische Hochschule Mittelhessen",
+  "nameLocal": "Technische Hochschule Mittelhessen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Gießen\n35390",
+  "city": "Gießen",
+  "region": "eunuts3:DE721",
+  "coord": [
+    50.587009,
+    8.68348
+  ],
+  "founded": "1971",
+  "web": "http://www.thm.de/site/",
+  "references": [
+    "eter:DE0285",
+    "ror:https://ror.org/02qdc9985",
+    "whed:IAU-016241"
+  ],
+  "approximatePopulation": 18796,
+  "shortName": "THM",
+  "campuses": [
+    {
+      "id": "giessen",
+      "type": "primary",
+      "name": "Gießen",
+      "city": "Gießen",
+      "coord": [
+        50.587009,
+        8.68348
+      ],
+      "region": "eunuts3:DE721"
+    },
+    {
+      "id": "wetzlar",
+      "name": "Wetzlar",
+      "city": "Wetzlar",
+      "region": "eunuts3:DE722",
+      "coord": [
+        50.550624,
+        8.522868
+      ]
+    },
+    {
+      "id": "friedberg",
+      "name": "Friedberg",
+      "city": "Friedberg",
+      "region": "eunuts3:DE71E",
+      "coord": [
+        50.330373,
+        8.75888
+      ]
+    }
+  ]
+}

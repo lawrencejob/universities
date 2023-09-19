@@ -1,0 +1,21 @@
+{
+  "id": "avrasya-university",
+  "name": "Avrasya University",
+  "nameLocal": "Avrasya Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Trabzon\n61000",
+  "city": "Trabzon",
+  "region": "eunuts3:TR901",
+  "coord": [
+    40.987814,
+    39.805411
+  ],
+  "founded": "2011",
+  "web": "https://www.avrasya.edu.tr/",
+  "references": [
+    "eter:TR0108",
+    "ror:https://ror.org/00pv8s374",
+    "whed:IAU-001317"
+  ],
+  "approximatePopulation": 5459
+}

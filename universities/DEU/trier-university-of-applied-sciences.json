@@ -1,0 +1,44 @@
+{
+  "id": "trier-university-of-applied-sciences",
+  "name": "Trier University of Applied Sciences",
+  "nameLocal": "Hochschule Trier",
+  "countryIsoAlpha3": "DEU",
+  "address": "Trier\n54293",
+  "city": "Trier",
+  "region": "eunuts3:DEB21",
+  "coord": [
+    49.767695,
+    6.628654
+  ],
+  "founded": "1996",
+  "web": "https://www.hochschule-trier.de/en/",
+  "references": [
+    "eter:DE0341",
+    "ror:https://ror.org/02e3hdx05",
+    "whed:IAU-004971"
+  ],
+  "approximatePopulation": 6992,
+  "campuses": [
+    {
+      "id": "trier",
+      "type": "primary",
+      "name": "Trier",
+      "city": "Trier",
+      "coord": [
+        49.767695,
+        6.628654
+      ],
+      "region": "eunuts3:DEB21"
+    },
+    {
+      "id": "idar-oberstein",
+      "name": "Idar-Oberstein",
+      "city": "Idar-Oberstein",
+      "region": "eunuts3:DEB15",
+      "coord": [
+        49.719155,
+        7.313191
+      ]
+    }
+  ]
+}

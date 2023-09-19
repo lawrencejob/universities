@@ -1,0 +1,21 @@
+{
+  "id": "balikesir-university",
+  "name": "Balıkesir University",
+  "nameLocal": "Balıkesir Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Balıkesir\n10145",
+  "city": "Balıkesir",
+  "region": "eunuts3:TR221",
+  "coord": [
+    39.541188,
+    28.008706
+  ],
+  "founded": "1992",
+  "web": "https://www.balikesir.edu.tr/en",
+  "references": [
+    "eter:TR0017",
+    "ror:https://ror.org/02tv7db43",
+    "whed:IAU-001409"
+  ],
+  "approximatePopulation": 30006
+}

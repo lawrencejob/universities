@@ -1,0 +1,45 @@
+{
+  "id": "bielefeld-university-of-applied-sciences",
+  "name": "Bielefeld University of Applied Sciences",
+  "nameLocal": "Fachhochschule Bielefeld",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bielefeld\n33615",
+  "city": "Bielefeld",
+  "region": "eunuts3:DEA41",
+  "coord": [
+    52.034699,
+    8.502966
+  ],
+  "founded": "1971",
+  "web": "http://www.fh-bielefeld.de",
+  "references": [
+    "eter:DE0309",
+    "ror:https://ror.org/00edvg943",
+    "whed:IAU-004924"
+  ],
+  "approximatePopulation": 10976,
+  "shortName": "FH Bielefeld",
+  "campuses": [
+    {
+      "id": "bielefeld",
+      "type": "primary",
+      "name": "Bielefeld",
+      "city": "Bielefeld",
+      "coord": [
+        52.034699,
+        8.502966
+      ],
+      "region": "eunuts3:DEA41"
+    },
+    {
+      "id": "minden",
+      "name": "Minden",
+      "city": "Minden",
+      "region": "eunuts3:DEA46",
+      "coord": [
+        52.296043,
+        8.907024
+      ]
+    }
+  ]
+}

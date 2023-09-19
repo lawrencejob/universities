@@ -1,0 +1,22 @@
+{
+  "id": "bucerius-law-school",
+  "name": "Bucerius Law School",
+  "nameLocal": "Bucerius Law School Hamburg (Priv. H)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n20355",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.560034,
+    9.984106
+  ],
+  "founded": "2000",
+  "web": "http://www.law-school.de",
+  "references": [
+    "eter:DE0046",
+    "ror:https://ror.org/05c11k793",
+    "whed:IAU-001807"
+  ],
+  "approximatePopulation": 668,
+  "shortName": "BLS"
+}

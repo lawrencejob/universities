@@ -1,0 +1,22 @@
+{
+  "id": "hannover-university-of-applied-sciences-and-arts",
+  "name": "Hannover University of Applied Sciences and Arts",
+  "nameLocal": "Hochschule Hannover (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hannover\n30459",
+  "city": "Hannover",
+  "region": "eunuts3:DE929",
+  "coord": [
+    52.32125,
+    9.815191
+  ],
+  "founded": "1971",
+  "web": "https://www.hs-hannover.de/start/index.html",
+  "references": [
+    "eter:DE0299",
+    "ror:https://ror.org/03m2kj587",
+    "whed:IAU-004946"
+  ],
+  "approximatePopulation": 9578,
+  "shortName": "HsH"
+}

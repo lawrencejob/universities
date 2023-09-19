@@ -1,0 +1,22 @@
+{
+  "id": "pucoeotdol",
+  "name": "Private University College of Education of the Diocese of Linz",
+  "nameLocal": "Private Pädagogische Hochschule der Diözese Linz",
+  "countryIsoAlpha3": "AUT",
+  "address": "Linz\n4020",
+  "city": "Linz",
+  "region": "eunuts3:AT312",
+  "coord": [
+    48.297254,
+    14.273343
+  ],
+  "founded": "2007",
+  "web": "http://www.phdl.at/",
+  "references": [
+    "eter:AT0039",
+    "ror:https://ror.org/00wb8n271",
+    "whed:IAU-027026"
+  ],
+  "approximatePopulation": 1543,
+  "shortName": "PH-Linz"
+}

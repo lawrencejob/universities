@@ -1,0 +1,22 @@
+{
+  "id": "brunswick-university-of-technology",
+  "name": "Brunswick University of Technology",
+  "nameLocal": "Technische Universität Carolo-Wilhelmina zu Braunschweig",
+  "countryIsoAlpha3": "DEU",
+  "address": "Braunschweig\n38106",
+  "city": "Braunschweig",
+  "region": "eunuts3:DE911",
+  "coord": [
+    52.273524,
+    10.529673
+  ],
+  "founded": "1745",
+  "web": "http://www.tu-braunschweig.de",
+  "references": [
+    "eter:DE0058",
+    "ror:https://ror.org/010nsgg66",
+    "whed:IAU-016245"
+  ],
+  "approximatePopulation": 17232,
+  "shortName": "TU Braunschweig"
+}

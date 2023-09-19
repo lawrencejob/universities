@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-palermo-vincenzo-bellini",
+  "name": "Music Conservatory of PALERMO \"Vincenzo Bellini\"",
+  "nameLocal": "Conservatorio di PALERMO \"Vincenzo Bellini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Palermo\n90133",
+  "city": "Palermo",
+  "region": "eunuts3:ITG12",
+  "coord": [
+    38.121306,
+    13.364122
+  ],
+  "founded": "1889",
+  "web": "http://www.conservatoriobellini.it/",
+  "references": [
+    "eter:IT0175",
+    "ror:https://ror.org/0522bga53"
+  ],
+  "approximatePopulation": 701
+}

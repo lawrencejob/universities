@@ -1,0 +1,22 @@
+{
+  "id": "university-of-gaevle",
+  "name": "University of Gävle",
+  "nameLocal": "Högskolan i Gävle",
+  "countryIsoAlpha3": "SWE",
+  "address": "Gävle\n801 76",
+  "city": "Gävle",
+  "region": "eunuts3:SE313",
+  "coord": [
+    60.66858,
+    17.118791
+  ],
+  "founded": "1977",
+  "web": "http://www.hig.se/Ext/En/University-of-Gavle.html",
+  "references": [
+    "eter:SE0026",
+    "ror:https://ror.org/04esjnq02",
+    "whed:IAU-007495"
+  ],
+  "approximatePopulation": 11796,
+  "shortName": "HIG"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "isia-of-firenze",
+  "name": "ISIA of Firenze",
+  "nameLocal": "Istituto Superiore per le Industrie Artistiche (ISIA) di FIRENZE",
+  "countryIsoAlpha3": "ITA",
+  "address": "Firenze\n50121",
+  "city": "Firenze",
+  "region": "eunuts3:ITI14",
+  "coord": [
+    43.771059,
+    11.227341
+  ],
+  "founded": "1975",
+  "web": "http://www.isiadesign.fi.it",
+  "references": [
+    "eter:IT0218",
+    "ror:https://ror.org/01cb0p019"
+  ],
+  "approximatePopulation": 172
+}

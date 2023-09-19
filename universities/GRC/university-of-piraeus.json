@@ -1,0 +1,22 @@
+{
+  "id": "university-of-piraeus",
+  "name": "University of Piraeus",
+  "nameLocal": "Πανεπιστήμιο Πειραιώς",
+  "countryIsoAlpha3": "GRC",
+  "address": "Athens\n18534",
+  "city": "Athens",
+  "region": "eunuts3:EL641",
+  "coord": [
+    37.941624,
+    23.653011
+  ],
+  "founded": "1966",
+  "web": "http://www.unipi.gr/",
+  "references": [
+    "eter:GR0011",
+    "ror:https://ror.org/02qs84g94",
+    "whed:IAU-013322"
+  ],
+  "approximatePopulation": 31188,
+  "shortName": "UNIPI (ΠΑΠΕΙ)"
+}

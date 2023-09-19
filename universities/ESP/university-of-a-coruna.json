@@ -1,0 +1,22 @@
+{
+  "id": "university-of-a-coruna",
+  "name": "University of A Coruña",
+  "nameLocal": "Universidad de A Coruña",
+  "countryIsoAlpha3": "ESP",
+  "address": "A Coruña\n15001",
+  "city": "A Coruña",
+  "region": "eunuts3:ES113",
+  "coord": [
+    43.370956,
+    -8.390041
+  ],
+  "founded": "1989",
+  "web": "http://www.udc.es",
+  "references": [
+    "eter:ES0034",
+    "ror:https://ror.org/01qckj285",
+    "whed:IAU-018537"
+  ],
+  "approximatePopulation": 15894,
+  "shortName": "UDC"
+}

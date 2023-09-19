@@ -1,0 +1,23 @@
+{
+  "id": "darmstadt-university-of-applied-sciences",
+  "name": "Darmstadt University of Applied Sciences",
+  "nameLocal": "h_da - Hochschule Darmstadt (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Darmstadt\n64295",
+  "city": "Darmstadt",
+  "region": "eunuts3:DE711",
+  "coord": [
+    49.867315,
+    8.638178
+  ],
+  "founded": "1971",
+  "web": "http://www.h-da.de",
+  "references": [
+    "eter:DE0282",
+    "ror:https://ror.org/047wbd030",
+    "whed:IAU-007375",
+    "eualliance:INT6036"
+  ],
+  "approximatePopulation": 16748,
+  "shortName": "h_da"
+}

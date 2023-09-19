@@ -1,0 +1,136 @@
+{
+  "id": "ku-leuven",
+  "name": "KU Leuven",
+  "nameLocal": "Katholieke Universiteit Leuven",
+  "countryIsoAlpha3": "BEL",
+  "address": "Leuven\n3000",
+  "city": "Leuven",
+  "region": "eunuts3:BE242",
+  "coord": [
+    50.877954,
+    4.700295
+  ],
+  "founded": "1425",
+  "web": "http://www.kuleuven.be",
+  "references": [
+    "eter:BE0056",
+    "ror:https://ror.org/05f950310",
+    "whed:IAU-010178",
+    "eualliance:INT6013"
+  ],
+  "approximatePopulation": 49179,
+  "shortName": "KU Leuven",
+  "campuses": [
+    {
+      "id": "leuven",
+      "type": "primary",
+      "name": "Leuven",
+      "city": "Leuven",
+      "coord": [
+        50.877954,
+        4.700295
+      ],
+      "region": "eunuts3:BE242"
+    },
+    {
+      "id": "aalst",
+      "name": "Aalst",
+      "city": "Aalst",
+      "region": "eunuts3:BE231",
+      "coord": [
+        50.932221,
+        4.021693
+      ]
+    },
+    {
+      "id": "antwerp",
+      "name": "Antwerp",
+      "city": "Antwerp",
+      "region": "eunuts3:BE211",
+      "coord": [
+        51.216306,
+        4.397293
+      ]
+    },
+    {
+      "id": "brugge",
+      "name": "Brugge",
+      "city": "Brugge",
+      "region": "eunuts3:BE251",
+      "coord": [
+        51.193808,
+        3.218095
+      ]
+    },
+    {
+      "id": "brussels",
+      "name": "Brussels",
+      "city": "Brussels",
+      "region": "eunuts3:BE100",
+      "coord": [
+        50.848983,
+        4.356409
+      ]
+    },
+    {
+      "id": "diepenbeek",
+      "name": "Diepenbeek",
+      "city": "Diepenbeek",
+      "region": "eunuts3:BE224",
+      "coord": [
+        50.92864,
+        5.395375
+      ]
+    },
+    {
+      "id": "geel",
+      "name": "Geel",
+      "city": "Geel",
+      "region": "eunuts3:BE213",
+      "coord": [
+        51.160033,
+        4.960949
+      ]
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "city": "Gent",
+      "region": "eunuts3:BE234",
+      "coord": [
+        51.061099,
+        3.70855
+      ]
+    },
+    {
+      "id": "kortrijk",
+      "name": "Kortrijk",
+      "city": "Kortrijk",
+      "region": "eunuts3:BE254",
+      "coord": [
+        50.807073,
+        3.29283
+      ]
+    },
+    {
+      "id": "oostende",
+      "name": "Oostende",
+      "city": "Oostende",
+      "region": "eunuts3:BE255",
+      "coord": [
+        51.225961,
+        2.926183
+      ]
+    },
+    {
+      "id": "sint-katelijne-waver",
+      "name": "Sint-Katelijne-Waver",
+      "city": "Sint-Katelijne-Waver",
+      "region": "eunuts3:BE212",
+      "coord": [
+        51.068059,
+        4.499996
+      ]
+    }
+  ]
+}

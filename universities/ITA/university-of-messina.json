@@ -1,0 +1,22 @@
+{
+  "id": "university-of-messina",
+  "name": "University of Messina",
+  "nameLocal": "Università degli Studi di MESSINA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Messina\n98122",
+  "city": "Messina",
+  "region": "eunuts3:ITG13",
+  "coord": [
+    38.189173,
+    15.55271
+  ],
+  "founded": "1838",
+  "web": "http://www.unime.it",
+  "references": [
+    "eter:IT0033",
+    "ror:https://ror.org/05ctdxz19",
+    "whed:IAU-018781"
+  ],
+  "approximatePopulation": 25116,
+  "shortName": "UNIME"
+}

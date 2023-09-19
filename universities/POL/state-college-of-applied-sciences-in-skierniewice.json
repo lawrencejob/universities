@@ -1,0 +1,20 @@
+{
+  "id": "state-college-of-applied-sciences-in-skierniewice",
+  "name": "State College of Applied Sciences  in Skierniewice",
+  "nameLocal": "Państwowa Uczelnia im. Stefana Batorego",
+  "countryIsoAlpha3": "POL",
+  "address": "Skierniewice\n96-100",
+  "city": "Skierniewice",
+  "region": "eunuts3:PL715",
+  "coord": [
+    51.947742,
+    20.143928
+  ],
+  "founded": "2005",
+  "web": "http://www.pwsz.skierniewice.pl/",
+  "references": [
+    "eter:PL0118",
+    "ror:https://ror.org/02svk5a52"
+  ],
+  "approximatePopulation": 1011
+}

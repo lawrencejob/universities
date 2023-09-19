@@ -1,0 +1,75 @@
+{
+  "id": "sefuoas",
+  "name": "South-Eastern Finland University of Applied Sciences",
+  "nameLocal": "Kaakkois-Suomen ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Mikkeli\n50101",
+  "city": "Mikkeli",
+  "region": "eunuts3:FI1D1",
+  "coord": [
+    61.679964,
+    27.257074
+  ],
+  "founded": "2017",
+  "web": "https://www.xamk.fi/en/frontpage/",
+  "references": [
+    "eter:FI0803",
+    "ror:https://ror.org/051v6v138",
+    "whed:IAU-026166"
+  ],
+  "approximatePopulation": 9988,
+  "shortName": "Xamk",
+  "campuses": [
+    {
+      "id": "mikkeli",
+      "type": "primary",
+      "name": "Mikkeli",
+      "city": "Mikkeli",
+      "coord": [
+        61.679964,
+        27.257074
+      ],
+      "region": "eunuts3:FI1D1"
+    },
+    {
+      "id": "kouvola",
+      "name": "Kouvola",
+      "city": "Kouvola",
+      "region": "eunuts3:FI1C4",
+      "coord": [
+        60.872987,
+        26.680335
+      ]
+    },
+    {
+      "id": "mikkeli",
+      "name": "Mikkeli",
+      "city": "Mikkeli",
+      "region": "eunuts3:FI1D1",
+      "coord": [
+        61.7270531507761,
+        27.2703279897123
+      ]
+    },
+    {
+      "id": "kotka",
+      "name": "Kotka",
+      "city": "Kotka",
+      "region": "eunuts3:FI1C4",
+      "coord": [
+        60.4788483271287,
+        26.9418862228988
+      ]
+    },
+    {
+      "id": "savonlinna",
+      "name": "Savonlinna",
+      "city": "Savonlinna",
+      "region": "eunuts3:FI1D1",
+      "coord": [
+        61.8890988595443,
+        28.8793219820155
+      ]
+    }
+  ]
+}

@@ -1,23 +1,22 @@
 {
   "id": "umea-university",
-  "name": "Umea University",
-  "shortName": "UMU",
-  "web": "https://umu.se",
-  "founded": "1965",
-  "approximatePopulation": 17055,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    63.82058,
-    20.30366
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "Umeå university",
+  "nameLocal": "Umeå universitet",
   "countryIsoAlpha3": "SWE",
-  "nearestCity": "Umea",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Umeå\n901 87",
+  "city": "Umeå",
+  "region": "eunuts3:SE331",
+  "coord": [
+    63.820198,
+    20.305345
+  ],
+  "founded": "1965",
+  "web": "http://www.umu.se/english/?languageId=1",
+  "references": [
+    "eter:SE0005",
+    "ror:https://ror.org/05kb8h459",
+    "whed:IAU-017033"
+  ],
+  "approximatePopulation": 29604,
+  "shortName": "UMU"
 }

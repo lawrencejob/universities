@@ -1,0 +1,19 @@
+{
+  "id": "music-conservatory-of-genova-nicolo-paganini",
+  "name": "Music Conservatory of GENOVA \"Nicolò Paganini\"",
+  "nameLocal": "Conservatorio di GENOVA \"Nicolò Paganini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Genova\n16145",
+  "city": "Genova",
+  "region": "eunuts3:ITC33",
+  "coord": [
+    44.400011,
+    8.960481
+  ],
+  "founded": "1974",
+  "web": "http://www.conservatoriopaganini.org/",
+  "references": [
+    "eter:IT0162"
+  ],
+  "approximatePopulation": 275
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-music-freiburg",
+  "name": "University of Music Freiburg",
+  "nameLocal": "Staatliche Hochschule für Musik Freiburg i.Br.",
+  "countryIsoAlpha3": "DEU",
+  "address": "Freiburg im Breisgau\n79102",
+  "city": "Freiburg im Breisgau",
+  "region": "eunuts3:DE131",
+  "coord": [
+    47.988875,
+    7.872082
+  ],
+  "founded": "1946",
+  "web": "http://www.mh-freiburg.de",
+  "references": [
+    "eter:DE0133",
+    "whed:IAU-015807"
+  ],
+  "approximatePopulation": 591
+}

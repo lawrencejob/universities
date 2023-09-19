@@ -1,23 +1,22 @@
 {
   "id": "university-of-pisa",
   "name": "University of Pisa",
-  "shortName": "UNIPI",
-  "web": "https://unipi.it",
-  "founded": "1343",
-  "approximatePopulation": 32974,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    43.7167,
-    10.39887
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Università di PISA",
   "countryIsoAlpha3": "ITA",
-  "nearestCity": "Pisa",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Pisa\n56126",
+  "city": "Pisa",
+  "region": "eunuts3:ITI17",
+  "coord": [
+    43.716668,
+    10.398838
+  ],
+  "founded": "1343",
+  "web": "http://www.unipi.it",
+  "references": [
+    "eter:IT0059",
+    "ror:https://ror.org/03ad39j10",
+    "whed:IAU-018793"
+  ],
+  "approximatePopulation": 47221,
+  "shortName": "UNIPI"
 }

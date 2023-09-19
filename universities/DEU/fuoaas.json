@@ -1,0 +1,94 @@
+{
+  "id": "fuoaas",
+  "name": "Federal University of Applied Administrative Sciences",
+  "nameLocal": "Hochschule des Bundes für öffentliche Verwaltung",
+  "countryIsoAlpha3": "DEU",
+  "address": "Brühl\n50321",
+  "city": "Brühl",
+  "region": "eunuts3:DEA27",
+  "coord": [
+    50.83195,
+    6.880335
+  ],
+  "founded": "1978",
+  "web": "https://www.hsbund.de/DE/00_Home/home-node.html",
+  "references": [
+    "eter:DE0400",
+    "ror:https://ror.org/03t7d6q88"
+  ],
+  "approximatePopulation": 7102,
+  "shortName": "HS Bund",
+  "campuses": [
+    {
+      "id": "bruehl",
+      "type": "primary",
+      "name": "Brühl",
+      "city": "Brühl",
+      "coord": [
+        50.83195,
+        6.880335
+      ],
+      "region": "eunuts3:DEA27"
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "city": "Berlin",
+      "region": "eunuts3:DE300",
+      "coord": [
+        52.59068,
+        13.260778
+      ]
+    },
+    {
+      "id": "luebeck",
+      "name": "Lübeck",
+      "city": "Lübeck",
+      "region": "eunuts3:DEF03",
+      "coord": [
+        53.82504,
+        10.721848
+      ]
+    },
+    {
+      "id": "mannheim",
+      "name": "Mannheim",
+      "city": "Mannheim",
+      "region": "eunuts3:DE126",
+      "coord": [
+        49.477654,
+        8.511354
+      ]
+    },
+    {
+      "id": "muenster",
+      "name": "Münster",
+      "city": "Münster",
+      "region": "eunuts3:DEA33",
+      "coord": [
+        51.977383,
+        7.569619
+      ]
+    },
+    {
+      "id": "wiesbaden",
+      "name": "Wiesbaden",
+      "city": "Wiesbaden",
+      "region": "eunuts3:DE714",
+      "coord": [
+        50.096875,
+        8.24385
+      ]
+    },
+    {
+      "id": "haar",
+      "name": "Haar",
+      "city": "Haar",
+      "region": "eunuts3:DE21H",
+      "coord": [
+        48.105707,
+        11.740039
+      ]
+    }
+  ]
+}

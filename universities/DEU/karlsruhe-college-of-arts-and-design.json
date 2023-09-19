@@ -1,0 +1,22 @@
+{
+  "id": "karlsruhe-college-of-arts-and-design",
+  "name": "Karlsruhe College of Arts and Design",
+  "nameLocal": "Staatliche Hochschule für Gestaltung Karlsruhe",
+  "countryIsoAlpha3": "DEU",
+  "address": "Karlsruhe\n76135",
+  "city": "Karlsruhe",
+  "region": "eunuts3:DE122",
+  "coord": [
+    49.002389,
+    8.383702
+  ],
+  "founded": "1992",
+  "web": "http://www.hfg-karlsruhe.de",
+  "references": [
+    "eter:DE0135",
+    "ror:https://ror.org/04vq9c111",
+    "whed:IAU-015806"
+  ],
+  "approximatePopulation": 380,
+  "shortName": "HfG Karlsruhe"
+}

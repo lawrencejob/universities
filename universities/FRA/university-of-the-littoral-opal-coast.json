@@ -1,0 +1,45 @@
+{
+  "id": "university-of-the-littoral-opal-coast",
+  "name": "University of the Littoral Opal Coast",
+  "nameLocal": "Université du Littoral Côte d'Opale",
+  "countryIsoAlpha3": "FRA",
+  "address": "Dunkerque\n59375",
+  "city": "Dunkerque",
+  "region": "eunuts3:FRE11",
+  "coord": [
+    51.0390439594,
+    2.37213954487
+  ],
+  "founded": "1991",
+  "web": "http://www.univ-littoral.fr/",
+  "references": [
+    "eter:FR0127",
+    "ror:https://ror.org/02gdcg342",
+    "whed:IAU-019697"
+  ],
+  "approximatePopulation": 9620,
+  "shortName": "ULCO",
+  "campuses": [
+    {
+      "id": "dunkerque",
+      "type": "primary",
+      "name": "Dunkerque",
+      "city": "Dunkerque",
+      "coord": [
+        51.0390439594,
+        2.37213954487
+      ],
+      "region": "eunuts3:FRE11"
+    },
+    {
+      "id": "boulogne-sur-mer",
+      "name": "Boulogne-sur-Mer",
+      "city": "Boulogne-sur-Mer",
+      "region": "eunuts3:FRE12",
+      "coord": [
+        50.7241192045,
+        1.59669711398
+      ]
+    }
+  ]
+}

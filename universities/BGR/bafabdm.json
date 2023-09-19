@@ -1,0 +1,19 @@
+{
+  "id": "bafabdm",
+  "name": "Bulgarian Air Force Academy \"Georgi Benkovski\" - Dolna Mitropolia",
+  "nameLocal": "Висше военновъздушно училище „Георги Бенковски“ – Долна Митрополия",
+  "countryIsoAlpha3": "BGR",
+  "address": "Dolna Mitropolia\n5856",
+  "city": "Dolna Mitropolia",
+  "region": "eunuts3:BG314",
+  "coord": [
+    43.4647870403089,
+    24.5294355731343
+  ],
+  "founded": "2020",
+  "web": "m",
+  "references": [
+    "eter:BG0145"
+  ],
+  "approximatePopulation": 333
+}

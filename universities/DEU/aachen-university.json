@@ -1,0 +1,23 @@
+{
+  "id": "aachen-university",
+  "name": "Aachen University",
+  "nameLocal": "RWTH Aachen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Aachen\n52062",
+  "city": "Aachen",
+  "region": "eunuts3:DEA2D",
+  "coord": [
+    50.777725,
+    6.077751
+  ],
+  "founded": "1870",
+  "web": "http://www.rwth-aachen.de",
+  "references": [
+    "eter:DE0069",
+    "ror:https://ror.org/02gm5zw39",
+    "whed:IAU-013981",
+    "eualliance:INT6029"
+  ],
+  "approximatePopulation": 43832,
+  "shortName": "RWTH Aachen"
+}

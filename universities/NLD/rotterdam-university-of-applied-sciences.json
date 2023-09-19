@@ -1,0 +1,21 @@
+{
+  "id": "rotterdam-university-of-applied-sciences",
+  "name": "Rotterdam University of Applied Sciences",
+  "nameLocal": "Hogeschool Rotterdam",
+  "countryIsoAlpha3": "NLD",
+  "address": "Rotterdam\n3015 GG",
+  "city": "Rotterdam",
+  "region": "eunuts3:NL33C",
+  "coord": [
+    51.910245,
+    4.462788
+  ],
+  "founded": "1988",
+  "web": "http://www.hogeschoolrotterdam.nl/",
+  "references": [
+    "eter:NL0045",
+    "whed:IAU-007479"
+  ],
+  "approximatePopulation": 40715,
+  "shortName": "HR"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "demiroglu-bilim-university",
+  "name": "Demiroğlu Bilim University",
+  "nameLocal": "Demiroğlu Bilim Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34394",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.069102,
+    29.012365
+  ],
+  "founded": "2006",
+  "web": "https://demiroglu.bilim.edu.tr",
+  "references": [
+    "eter:TR0130",
+    "ror:https://ror.org/023m35461",
+    "whed:IAU-009654"
+  ],
+  "approximatePopulation": 2816
+}

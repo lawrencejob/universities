@@ -1,0 +1,22 @@
+{
+  "id": "global-college",
+  "name": "Global College",
+  "nameLocal": "Global College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n2048",
+  "city": "Nicosia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.130964,
+    33.325681
+  ],
+  "founded": "1972",
+  "web": "http://www.globalcollege.ac.cy",
+  "references": [
+    "eter:CY0024",
+    "ror:https://ror.org/00q24dt49",
+    "whed:IAU-006676"
+  ],
+  "approximatePopulation": 1214,
+  "shortName": "GLOBAL"
+}

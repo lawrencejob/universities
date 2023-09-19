@@ -1,0 +1,44 @@
+{
+  "id": "protestant-theological-university",
+  "name": "Protestant Theological University",
+  "nameLocal": "Protestantse Theologische Universiteit",
+  "countryIsoAlpha3": "NLD",
+  "address": "Amsterdam\n1081 HV",
+  "city": "Amsterdam",
+  "region": "eunuts3:NL329",
+  "coord": [
+    52.334212,
+    4.866791
+  ],
+  "founded": "2007",
+  "web": "http://www.pthu.nl/",
+  "references": [
+    "eter:NL0017",
+    "ror:https://ror.org/016w23120"
+  ],
+  "approximatePopulation": 206,
+  "shortName": "PThU",
+  "campuses": [
+    {
+      "id": "amsterdam",
+      "type": "primary",
+      "name": "Amsterdam",
+      "city": "Amsterdam",
+      "coord": [
+        52.334212,
+        4.866791
+      ],
+      "region": "eunuts3:NL329"
+    },
+    {
+      "id": "groningen",
+      "name": "Groningen",
+      "city": "Groningen",
+      "region": "eunuts3:NL113",
+      "coord": [
+        53.220185,
+        6.566802
+      ]
+    }
+  ]
+}

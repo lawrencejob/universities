@@ -1,0 +1,18 @@
+{
+  "id": "fudc",
+  "name": "Fundaţia \"Gaudeamus\" - Universitatea \"Tomis\" Din Constanţa",
+  "nameLocal": "Fundaţia \"Gaudeamus\" - Universitatea \"Tomis\" Din Constanţa",
+  "countryIsoAlpha3": "ROU",
+  "address": "Constanța\n900628",
+  "city": "Constanța",
+  "region": "eunuts3:RO223",
+  "coord": [
+    44.192547,
+    28.641072
+  ],
+  "founded": "2007",
+  "web": "http://www.univ-tomis.ro",
+  "references": [
+    "eter:RO0102"
+  ]
+}

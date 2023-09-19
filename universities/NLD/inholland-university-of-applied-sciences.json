@@ -1,0 +1,75 @@
+{
+  "id": "inholland-university-of-applied-sciences",
+  "name": "INHOLLAND University of Applied Sciences",
+  "nameLocal": "Hogeschool INHOLLAND",
+  "countryIsoAlpha3": "NLD",
+  "address": "Den Haag\n2593 AN",
+  "city": "Den Haag",
+  "region": "eunuts3:NL332",
+  "coord": [
+    52.083738,
+    4.329764
+  ],
+  "founded": "2002",
+  "web": "http://www.inholland.nl/",
+  "references": [
+    "eter:NL0041",
+    "ror:https://ror.org/03cfsyg37",
+    "whed:IAU-007476"
+  ],
+  "approximatePopulation": 28491,
+  "shortName": "Inholland",
+  "campuses": [
+    {
+      "id": "den-haag",
+      "type": "primary",
+      "name": "Den Haag",
+      "city": "Den Haag",
+      "coord": [
+        52.083738,
+        4.329764
+      ],
+      "region": "eunuts3:NL332"
+    },
+    {
+      "id": "haarlem",
+      "name": "Haarlem",
+      "city": "Haarlem",
+      "region": "eunuts3:NL324",
+      "coord": [
+        52.388991,
+        4.611661
+      ]
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "city": "Amsterdam",
+      "region": "eunuts3:NL329",
+      "coord": [
+        52.334531,
+        4.864742
+      ]
+    },
+    {
+      "id": "delft",
+      "name": "Delft",
+      "city": "Delft",
+      "region": "eunuts3:NL333",
+      "coord": [
+        52.0002,
+        4.368867
+      ]
+    },
+    {
+      "id": "rotterdam",
+      "name": "Rotterdam",
+      "city": "Rotterdam",
+      "region": "eunuts3:NL33C",
+      "coord": [
+        51.924204,
+        4.473537
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-sciences-utrecht",
+  "name": "University of Applied Sciences Utrecht",
+  "nameLocal": "Hogeschool Utrecht",
+  "countryIsoAlpha3": "NLD",
+  "address": "Utrecht\n3584 CH",
+  "city": "Utrecht",
+  "region": "eunuts3:NL310",
+  "coord": [
+    52.084451,
+    5.169803
+  ],
+  "founded": "1987",
+  "web": "http://www.hu.nl/",
+  "references": [
+    "eter:NL0049",
+    "whed:IAU-007481"
+  ],
+  "approximatePopulation": 35675,
+  "shortName": "HU"
+}

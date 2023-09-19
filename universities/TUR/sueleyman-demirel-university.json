@@ -1,0 +1,22 @@
+{
+  "id": "sueleyman-demirel-university",
+  "name": "Süleyman Demirel University",
+  "nameLocal": "Süleyman Demirel Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Isparta\n32260",
+  "city": "Isparta",
+  "region": "eunuts3:TR612",
+  "coord": [
+    37.829204,
+    30.526265
+  ],
+  "founded": "1992",
+  "web": "https://w3.sdu.edu.tr/international",
+  "references": [
+    "eter:TR0093",
+    "ror:https://ror.org/04fjtte88",
+    "whed:IAU-015933"
+  ],
+  "approximatePopulation": 40795,
+  "shortName": "SDU"
+}

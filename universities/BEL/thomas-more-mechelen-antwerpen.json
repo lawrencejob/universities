@@ -1,0 +1,54 @@
+{
+  "id": "thomas-more-mechelen-antwerpen",
+  "name": "Thomas More Mechelen-Antwerpen",
+  "nameLocal": "Thomas More Mechelen-Antwerpen",
+  "countryIsoAlpha3": "BEL",
+  "address": "Mechelen\n2800",
+  "city": "Mechelen",
+  "region": "eunuts3:BE212",
+  "coord": [
+    51.022585,
+    4.487467
+  ],
+  "founded": "2014",
+  "web": "http://www.thomasmore.be",
+  "references": [
+    "eter:BE0093",
+    "ror:https://ror.org/04e7kpf57"
+  ],
+  "approximatePopulation": 10266,
+  "shortName": "Thomas More",
+  "campuses": [
+    {
+      "id": "mechelen",
+      "type": "primary",
+      "name": "Mechelen",
+      "city": "Mechelen",
+      "coord": [
+        51.022585,
+        4.487467
+      ],
+      "region": "eunuts3:BE212"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "city": "Yellow",
+      "region": "eunuts3:BE213",
+      "coord": [
+        51.160122,
+        4.961453
+      ]
+    },
+    {
+      "id": "antwerp",
+      "name": "Antwerp",
+      "city": "Antwerp",
+      "region": "eunuts3:BE211",
+      "coord": [
+        51.207414,
+        4.405122
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "medical-university-of-innsbruck",
+  "name": "Medical University of Innsbruck",
+  "nameLocal": "Medizinische Universität Innsbruck",
+  "countryIsoAlpha3": "AUT",
+  "address": "Innsbruck\n6020",
+  "city": "Innsbruck",
+  "region": "eunuts3:AT332",
+  "coord": [
+    47.262948,
+    11.384298
+  ],
+  "founded": "2004",
+  "web": "http://www.i-med.ac.at/mypoint/",
+  "references": [
+    "eter:AT0016",
+    "ror:https://ror.org/03pt86f80",
+    "whed:IAU-011527"
+  ],
+  "approximatePopulation": 2912,
+  "shortName": "i-med"
+}

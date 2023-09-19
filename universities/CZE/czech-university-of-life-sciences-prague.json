@@ -1,0 +1,22 @@
+{
+  "id": "czech-university-of-life-sciences-prague",
+  "name": "Czech University of Life Sciences, Prague",
+  "nameLocal": "Česká zemědělská univerzita v Praze",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n165 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.0130008,
+    14.373428
+  ],
+  "founded": "1952",
+  "web": "http://www.czu.cz/cs/",
+  "references": [
+    "eter:CZ0003",
+    "ror:https://ror.org/0415vcw02",
+    "whed:IAU-004413"
+  ],
+  "approximatePopulation": 19872,
+  "shortName": "CZU"
+}

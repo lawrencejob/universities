@@ -1,0 +1,20 @@
+{
+  "id": "villanueva-international-university",
+  "name": "Villanueva International University",
+  "nameLocal": "Universidad Internacional Villanueva",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28034",
+  "city": "Madrid",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.487689,
+    -3.694563
+  ],
+  "founded": "1987",
+  "web": "https://www.villanueva.edu/",
+  "references": [
+    "eter:ES0090"
+  ],
+  "approximatePopulation": 509,
+  "shortName": "UV"
+}

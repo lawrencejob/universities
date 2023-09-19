@@ -1,0 +1,22 @@
+{
+  "id": "city-unity-college-nicosia",
+  "name": "City Unity College Nicosia",
+  "nameLocal": "City Unity College Nicosia",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n2107",
+  "city": "Nicosia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.162291,
+    33.345268
+  ],
+  "founded": "2014",
+  "web": "http://www.cityu.ac.cy/",
+  "references": [
+    "eter:CY0044",
+    "ror:https://ror.org/04v18t651",
+    "whed:IAU-022800"
+  ],
+  "approximatePopulation": 755,
+  "shortName": "CityU"
+}

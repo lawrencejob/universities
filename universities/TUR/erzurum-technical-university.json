@@ -1,0 +1,22 @@
+{
+  "id": "erzurum-technical-university",
+  "name": "Erzurum Technical University",
+  "nameLocal": "Erzurum Teknik Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Erzurum\n25050",
+  "city": "Erzurum",
+  "region": "eunuts3:TRA11",
+  "coord": [
+    39.916992,
+    41.240289
+  ],
+  "founded": "2010",
+  "web": "https://www.erzurum.edu.tr/",
+  "references": [
+    "eter:TR0040",
+    "ror:https://ror.org/038pb1155",
+    "whed:IAU-004523"
+  ],
+  "approximatePopulation": 4354,
+  "shortName": "ETU"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "university-of-passau",
+  "name": "University of Passau",
+  "nameLocal": "Universität Passau",
+  "countryIsoAlpha3": "DEU",
+  "address": "Passau\n94032",
+  "city": "Passau",
+  "region": "eunuts3:DE222",
+  "coord": [
+    48.56703,
+    13.451692
+  ],
+  "founded": "1978",
+  "web": "http://www.uni-passau.de",
+  "references": [
+    "eter:DE0025",
+    "ror:https://ror.org/05ydjnb78",
+    "whed:IAU-019358"
+  ],
+  "approximatePopulation": 12363
+}

@@ -1,0 +1,45 @@
+{
+  "id": "rheinmain-university-of-applied-sciences",
+  "name": "RheinMain University of Applied Sciences",
+  "nameLocal": "Hochschule RheinMain",
+  "countryIsoAlpha3": "DEU",
+  "address": "Wiesbaden\n65197",
+  "city": "Wiesbaden",
+  "region": "eunuts3:DE714",
+  "coord": [
+    50.080848,
+    8.217407
+  ],
+  "founded": "1971",
+  "web": "http://www.hs-rm.de",
+  "references": [
+    "eter:DE0286",
+    "ror:https://ror.org/0378gm372",
+    "whed:IAU-007459"
+  ],
+  "approximatePopulation": 13844,
+  "shortName": "HSRM",
+  "campuses": [
+    {
+      "id": "wiesbaden",
+      "type": "primary",
+      "name": "Wiesbaden",
+      "city": "Wiesbaden",
+      "coord": [
+        50.080848,
+        8.217407
+      ],
+      "region": "eunuts3:DE714"
+    },
+    {
+      "id": "ruesselsheim-am-main",
+      "name": "Rüsselsheim am Main",
+      "city": "Rüsselsheim am Main",
+      "region": "eunuts3:DE717",
+      "coord": [
+        49.985594,
+        8.423427
+      ]
+    }
+  ]
+}

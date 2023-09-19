@@ -1,0 +1,22 @@
+{
+  "id": "paris-8-university",
+  "name": "Paris 8 University",
+  "nameLocal": "Université Paris 8 - Vincennes - Saint-Denis",
+  "countryIsoAlpha3": "FRA",
+  "address": "Saint-Denis\n93526",
+  "city": "Saint-Denis",
+  "region": "eunuts3:FR106",
+  "coord": [
+    48.9459726438,
+    2.36213025784
+  ],
+  "founded": "1971",
+  "web": "http://www.univ-paris8.fr/",
+  "references": [
+    "eter:FR0263",
+    "ror:https://ror.org/04wez5e68",
+    "whed:IAU-019850",
+    "eualliance:INT6031"
+  ],
+  "approximatePopulation": 21472
+}

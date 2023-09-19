@@ -1,0 +1,21 @@
+{
+  "id": "university-of-bielsko-biala",
+  "name": "University of Bielsko-Biała",
+  "nameLocal": "Akademia Techniczno-Humanistyczna w Bielsku-Białej",
+  "countryIsoAlpha3": "POL",
+  "address": "Bielsko-Biała\n43-309",
+  "city": "Bielsko-Biała",
+  "region": "eunuts3:PL225",
+  "coord": [
+    49.784861,
+    19.05743
+  ],
+  "founded": "2001",
+  "web": "https://www.eng.ath.bielsko.pl/",
+  "references": [
+    "eter:PL0034",
+    "ror:https://ror.org/01ew38b77",
+    "whed:IAU-000665"
+  ],
+  "approximatePopulation": 4141
+}

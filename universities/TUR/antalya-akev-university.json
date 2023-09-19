@@ -1,0 +1,19 @@
+{
+  "id": "antalya-akev-university",
+  "name": "Antalya Akev University",
+  "nameLocal": "Antalya Akev Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Antalya\n07525",
+  "city": "Antalya",
+  "region": "eunuts3:TR611",
+  "coord": [
+    36.8859625,
+    30.99936554
+  ],
+  "founded": "2015",
+  "web": "https://www.akev.edu.tr/",
+  "references": [
+    "eter:TR0208"
+  ],
+  "approximatePopulation": 861
+}

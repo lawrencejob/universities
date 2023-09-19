@@ -1,0 +1,22 @@
+{
+  "id": "dalarna-university",
+  "name": "Dalarna University",
+  "nameLocal": "Högskolan Dalarna",
+  "countryIsoAlpha3": "SWE",
+  "address": "Falun\n791 88",
+  "city": "Falun",
+  "region": "eunuts3:SE312",
+  "coord": [
+    60.613768,
+    15.653605
+  ],
+  "founded": "1977",
+  "web": "http://www.du.se/en",
+  "references": [
+    "eter:SE0024",
+    "ror:https://ror.org/000hdh770",
+    "whed:IAU-007493"
+  ],
+  "approximatePopulation": 15255,
+  "shortName": "DU"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "zicuoasfsne",
+  "name": "Zurich inter-cantonal university of applied sciences for special needs education",
+  "nameLocal": "Interkantonale Hochschule für Heilpädagogik",
+  "countryIsoAlpha3": "CHE",
+  "address": "Zurich\n8050",
+  "city": "Zurich",
+  "region": "eunuts3:CH040",
+  "coord": [
+    47.403215,
+    8.547119
+  ],
+  "founded": "1924",
+  "web": "http://www.hfh.ch",
+  "references": [
+    "eter:CH0028",
+    "whed:IAU-009517"
+  ],
+  "approximatePopulation": 1303,
+  "shortName": "HfH"
+}

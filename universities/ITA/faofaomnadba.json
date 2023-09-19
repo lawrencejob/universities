@@ -1,0 +1,43 @@
+{
+  "id": "faofaomnadba",
+  "name": "Free Academy of fine arts of MILANO \"NABA\" - nuova accademia di belle arti",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di MILANO \"NABA\" - nuova accademia di belle arti",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20143",
+  "city": "Milano",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.445637,
+    9.174521
+  ],
+  "founded": "1981",
+  "web": "http://www.naba.it",
+  "references": [
+    "eter:IT0124"
+  ],
+  "approximatePopulation": 4046,
+  "shortName": "NABA",
+  "campuses": [
+    {
+      "id": "milano",
+      "type": "primary",
+      "name": "Milano",
+      "city": "Milano",
+      "coord": [
+        45.445637,
+        9.174521
+      ],
+      "region": "eunuts3:ITC4C"
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "city": "Rome",
+      "region": "eunuts3:ITI43",
+      "coord": [
+        41.867277,
+        12.493595
+      ]
+    }
+  ]
+}

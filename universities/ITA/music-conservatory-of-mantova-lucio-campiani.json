@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-mantova-lucio-campiani",
+  "name": "Music Conservatory of MANTOVA \"Lucio Campiani\"",
+  "nameLocal": "Conservatorio di MANTOVA \"Lucio Campiani\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Mantova\n46100",
+  "city": "Mantova",
+  "region": "eunuts3:ITC4B",
+  "coord": [
+    45.154464,
+    10.783936
+  ],
+  "founded": "1980",
+  "web": "http://www.conservatoriomantova.com",
+  "references": [
+    "eter:IT0167",
+    "ror:https://ror.org/03ax4bc53"
+  ],
+  "approximatePopulation": 219
+}

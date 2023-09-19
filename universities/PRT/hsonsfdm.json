@@ -1,0 +1,20 @@
+{
+  "id": "hsonsfdm",
+  "name": "Higher School of Nursing São Francisco das Misericórdias",
+  "nameLocal": "Escola Superior de Enfermagem S. Francisco das Misericórdias",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1169-023",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7244785,
+    -9.1460538
+  ],
+  "founded": "1950",
+  "web": "http://www.enfermagem.edu.pt",
+  "references": [
+    "eter:PT0103",
+    "ror:https://ror.org/01n85qf05"
+  ],
+  "approximatePopulation": 277
+}

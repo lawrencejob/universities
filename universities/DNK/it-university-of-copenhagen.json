@@ -1,0 +1,22 @@
+{
+  "id": "it-university-of-copenhagen",
+  "name": "IT University of Copenhagen",
+  "nameLocal": "IT-Universitetet i København",
+  "countryIsoAlpha3": "DNK",
+  "address": "Copenhagen\n2300",
+  "city": "Copenhagen",
+  "region": "eunuts3:DK011",
+  "coord": [
+    55.641795,
+    12.578021
+  ],
+  "founded": "2003",
+  "web": "http://en.itu.dk/",
+  "references": [
+    "eter:DK0008",
+    "ror:https://ror.org/02309jg23",
+    "whed:IAU-009666"
+  ],
+  "approximatePopulation": 2245,
+  "shortName": "ITU"
+}

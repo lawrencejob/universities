@@ -1,0 +1,55 @@
+{
+  "id": "pfh-private-university-of-applied-sciences",
+  "name": "PFH – Private University of Applied Sciences",
+  "nameLocal": "PFH - Private Hochschule Götingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Göttingen\n37073",
+  "city": "Göttingen",
+  "region": "eunuts3:DE91C",
+  "coord": [
+    51.539013,
+    9.933393
+  ],
+  "founded": "1994",
+  "web": "https://www.pfh-university.com/",
+  "references": [
+    "eter:DE0304",
+    "ror:https://ror.org/01we8bn75",
+    "whed:IAU-013749"
+  ],
+  "approximatePopulation": 4226,
+  "shortName": "PFH",
+  "campuses": [
+    {
+      "id": "goettingen",
+      "type": "primary",
+      "name": "Göttingen",
+      "city": "Göttingen",
+      "coord": [
+        51.539013,
+        9.933393
+      ],
+      "region": "eunuts3:DE91C"
+    },
+    {
+      "id": "stade",
+      "name": "Stade",
+      "city": "Stade",
+      "region": "eunuts3:DE939",
+      "coord": [
+        53.572731,
+        9.506949
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "city": "Berlin",
+      "region": "eunuts3:DE300",
+      "coord": [
+        52.489599,
+        13.321673
+      ]
+    }
+  ]
+}

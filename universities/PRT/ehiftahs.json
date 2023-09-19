@@ -1,0 +1,21 @@
+{
+  "id": "ehiftahs",
+  "name": "Estoril Higher Institute for Tourism and Hotel Studies",
+  "nameLocal": "Escola Superior de Hotelaria e Turismo do Estoril",
+  "countryIsoAlpha3": "PRT",
+  "address": "Cascais\n2769-510",
+  "city": "Cascais",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.716944,
+    -9.391947
+  ],
+  "founded": "1991",
+  "web": "http://www.eshte.pt",
+  "references": [
+    "eter:PT0035",
+    "ror:https://ror.org/02nr1jd69",
+    "whed:IAU-004588"
+  ],
+  "approximatePopulation": 1844
+}

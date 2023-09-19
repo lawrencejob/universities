@@ -1,0 +1,21 @@
+{
+  "id": "khfvin",
+  "name": "Kommunale Hochschule für Verwaltung in Niedersachsen",
+  "nameLocal": "Kommunale Hochschule für Verwaltung in Niedersachsen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hannover\n30169",
+  "city": "Hannover",
+  "region": "eunuts3:DE929",
+  "coord": [
+    52.370435,
+    9.721929
+  ],
+  "founded": "2007",
+  "web": "https://www.nsi-hsvn.de/index.php",
+  "references": [
+    "eter:DE0396",
+    "whed:IAU-025988"
+  ],
+  "approximatePopulation": 1501,
+  "shortName": "NSI"
+}

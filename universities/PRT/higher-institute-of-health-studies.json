@@ -1,0 +1,21 @@
+{
+  "id": "higher-institute-of-health-studies",
+  "name": "Higher Institute of Health Studies",
+  "nameLocal": "ISAVE - Instituto Superior de Saúde",
+  "countryIsoAlpha3": "PRT",
+  "address": "Amares\n4720-155",
+  "city": "Amares",
+  "region": "eunuts3:PT112",
+  "coord": [
+    41.634794,
+    -8.351275
+  ],
+  "founded": "1999",
+  "web": "http://www.isave.pt",
+  "references": [
+    "eter:PT0133",
+    "ror:https://ror.org/05pv4tx93"
+  ],
+  "approximatePopulation": 282,
+  "shortName": "ISAVE"
+}

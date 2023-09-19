@@ -1,0 +1,22 @@
+{
+  "id": "university-of-tras-os-montes-and-alto-douro",
+  "name": "University of Tras-os-Montes and Alto Douro",
+  "nameLocal": "Universidade de Trás-os-Montes e Alto Douro",
+  "countryIsoAlpha3": "PRT",
+  "address": "Vila Real\n5001-801",
+  "city": "Vila Real",
+  "region": "eunuts3:PT11D",
+  "coord": [
+    41.2861111111111,
+    -7.7386111111111
+  ],
+  "founded": "1979",
+  "web": "http://www.utad.pt/",
+  "references": [
+    "eter:PT0013",
+    "ror:https://ror.org/03qc8vh97",
+    "whed:IAU-018569"
+  ],
+  "approximatePopulation": 6868,
+  "shortName": "UTAD"
+}

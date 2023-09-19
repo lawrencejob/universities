@@ -1,0 +1,18 @@
+{
+  "id": "college-of-applied-technical-sciences-tempulli",
+  "name": "College of Applied Technical Sciences \"Tempulli\"",
+  "nameLocal": "Kolegji i shkencave te aplikuara teknike Tempulli",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "Prishtina",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.665565,
+    21.154041
+  ],
+  "founded": "2001",
+  "web": "http://www.tempulli.org/en-us/Home",
+  "references": [
+    "eter:XK0028"
+  ]
+}

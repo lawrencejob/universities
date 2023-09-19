@@ -1,0 +1,22 @@
+{
+  "id": "hafencity-university-hamburg",
+  "name": "HafenCity University Hamburg",
+  "nameLocal": "Hafencity Universität Hamburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n22297",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.540374,
+    10.004615
+  ],
+  "founded": "2006",
+  "web": "http://www.hcu-hamburg.de",
+  "references": [
+    "eter:DE0044",
+    "ror:https://ror.org/01fzsd381",
+    "whed:IAU-006934"
+  ],
+  "approximatePopulation": 2329,
+  "shortName": "HCU"
+}

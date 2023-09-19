@@ -1,0 +1,23 @@
+{
+  "id": "karolinska-institutet",
+  "name": "Karolinska Institutet",
+  "nameLocal": "Karolinska institutet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n171 77",
+  "city": "Stockholm",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.348096,
+    18.023675
+  ],
+  "founded": "1861",
+  "web": "http://ki.se/en/startpage",
+  "references": [
+    "eter:SE0007",
+    "ror:https://ror.org/056d84691",
+    "whed:IAU-010155",
+    "eualliance:INT6039"
+  ],
+  "approximatePopulation": 9537,
+  "shortName": "KI"
+}

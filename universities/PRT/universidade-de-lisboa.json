@@ -1,0 +1,23 @@
+{
+  "id": "universidade-de-lisboa",
+  "name": "Universidade de Lisboa",
+  "nameLocal": "Universidade de Lisboa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1649-004",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.752619,
+    -9.158519
+  ],
+  "founded": "2013",
+  "web": "http://www.ulisboa.pt",
+  "references": [
+    "eter:PT0140",
+    "ror:https://ror.org/01c27hj86",
+    "whed:IAU-018554",
+    "eualliance:INT6015"
+  ],
+  "approximatePopulation": 44457,
+  "shortName": "ULisboa"
+}

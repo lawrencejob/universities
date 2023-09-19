@@ -1,0 +1,55 @@
+{
+  "id": "western-norway-university-of-applied-sciences",
+  "name": "Western Norway University of Applied Sciences",
+  "nameLocal": "Høgskulen på Vestlandet",
+  "countryIsoAlpha3": "NOR",
+  "address": "Bergen\n5063",
+  "city": "Bergen",
+  "region": "eunuts3:NO0A2",
+  "coord": [
+    60.369136,
+    5.349631
+  ],
+  "founded": "2017",
+  "web": "http://www.hib.no/en/",
+  "references": [
+    "eter:NO0073",
+    "ror:https://ror.org/05phns765",
+    "whed:IAU-007674"
+  ],
+  "approximatePopulation": 16377,
+  "shortName": "HVL",
+  "campuses": [
+    {
+      "id": "bergen",
+      "type": "primary",
+      "name": "Bergen",
+      "city": "Bergen",
+      "coord": [
+        60.369136,
+        5.349631
+      ],
+      "region": "eunuts3:NO0A2"
+    },
+    {
+      "id": "haugesund",
+      "name": "Haugesund",
+      "city": "Haugesund",
+      "region": "eunuts3:NO0A1",
+      "coord": [
+        59.409128,
+        5.276118
+      ]
+    },
+    {
+      "id": "sogndal",
+      "name": "Sogndal",
+      "city": "Sogndal",
+      "region": "eunuts3:NO0A2",
+      "coord": [
+        61.23029,
+        7.08881
+      ]
+    }
+  ]
+}

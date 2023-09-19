@@ -1,23 +1,23 @@
 {
   "id": "university-of-freiburg",
   "name": "University of Freiburg",
-  "shortName": "Uni Freiburg",
-  "web": "https://uni-freiburg.de",
-  "founded": "1457",
-  "approximatePopulation": 14878,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    47.99352,
-    7.84591
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Albert-Ludwigs-Universität Freiburg",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Freiburg",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Freiburg im Breisgau\n79098",
+  "city": "Freiburg im Breisgau",
+  "region": "eunuts3:DE131",
+  "coord": [
+    47.993544,
+    7.84595
+  ],
+  "founded": "1457",
+  "web": "http://www.uni-freiburg.de/",
+  "references": [
+    "eter:DE0001",
+    "ror:https://ror.org/0245cg223",
+    "whed:IAU-000811",
+    "eualliance:INT6008"
+  ],
+  "approximatePopulation": 22075,
+  "shortName": "ALUF"
 }

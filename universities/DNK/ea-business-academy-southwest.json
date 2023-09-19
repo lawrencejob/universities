@@ -1,0 +1,44 @@
+{
+  "id": "ea-business-academy-southwest",
+  "name": "EA Business Academy SouthWest",
+  "nameLocal": "Erhvervsakademi SydVest",
+  "countryIsoAlpha3": "DNK",
+  "address": "Esbjerg\n6700",
+  "city": "Esbjerg",
+  "region": "eunuts3:DK032",
+  "coord": [
+    55.483477,
+    8.444612
+  ],
+  "founded": "2008",
+  "web": "https://www.easv.dk/en/",
+  "references": [
+    "eter:DK0029",
+    "ror:https://ror.org/05p5g9717"
+  ],
+  "approximatePopulation": 1243,
+  "shortName": "EASV",
+  "campuses": [
+    {
+      "id": "esbjerg",
+      "type": "primary",
+      "name": "Esbjerg",
+      "city": "Esbjerg",
+      "coord": [
+        55.483477,
+        8.444612
+      ],
+      "region": "eunuts3:DK032"
+    },
+    {
+      "id": "sonderborg",
+      "name": "Sønderborg",
+      "city": "Sønderborg",
+      "region": "eunuts3:DK032",
+      "coord": [
+        54.91304,
+        9.778962
+      ]
+    }
+  ]
+}

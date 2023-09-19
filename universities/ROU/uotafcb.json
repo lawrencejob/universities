@@ -1,0 +1,21 @@
+{
+  "id": "uotafcb",
+  "name": "University of Theatre and Film \"I.L. Caragiale\", Bucharest",
+  "nameLocal": "Universitatea Naţională de Artă Teatrală şi Cinematografică “I.L.Caragiale” din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n021452",
+  "city": "Bucharest",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.437654,
+    26.13
+  ],
+  "founded": "1954",
+  "web": "http://www.unatc.ro",
+  "references": [
+    "eter:RO0049",
+    "ror:https://ror.org/01pddqk16",
+    "whed:IAU-019401"
+  ],
+  "shortName": "UNATC"
+}

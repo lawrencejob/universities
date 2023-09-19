@@ -1,0 +1,20 @@
+{
+  "id": "national-defense-university",
+  "name": "National Defense University",
+  "nameLocal": "Milli Savunma Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34334",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.094637,
+    29.014296
+  ],
+  "founded": "2016",
+  "web": "https://msu.edu.tr/eng/default",
+  "references": [
+    "eter:TR0198",
+    "ror:https://ror.org/010t24d82"
+  ],
+  "shortName": "NDU"
+}

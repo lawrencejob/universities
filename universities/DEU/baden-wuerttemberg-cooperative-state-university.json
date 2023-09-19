@@ -1,0 +1,125 @@
+{
+  "id": "baden-wuerttemberg-cooperative-state-university",
+  "name": "Baden-Wuerttemberg Cooperative State University",
+  "nameLocal": "Duale Hochschule Baden Württemberg, Stuttgart (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70174",
+  "city": "Stuttgart",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.782332,
+    9.176193
+  ],
+  "founded": "1974",
+  "web": "http://www.dhbw.de/startseite.html",
+  "references": [
+    "eter:DE0198",
+    "ror:https://ror.org/02xdzy536",
+    "whed:IAU-003918"
+  ],
+  "approximatePopulation": 34193,
+  "shortName": "DHBW Stuttgart",
+  "campuses": [
+    {
+      "id": "stuttgart",
+      "type": "primary",
+      "name": "Stuttgart",
+      "city": "Stuttgart",
+      "coord": [
+        48.782332,
+        9.176193
+      ],
+      "region": "eunuts3:DE111"
+    },
+    {
+      "id": "heidenheim-an-der-brenz",
+      "name": "Heidenheim an der Brenz",
+      "city": "Heidenheim an der Brenz",
+      "region": "eunuts3:DE11C",
+      "coord": [
+        48.681886,
+        10.154575
+      ]
+    },
+    {
+      "id": "heilbronn",
+      "name": "Heilbronn",
+      "city": "Heilbronn",
+      "region": "eunuts3:DE117",
+      "coord": [
+        49.149176,
+        9.21548
+      ]
+    },
+    {
+      "id": "karlsruhe",
+      "name": "Karlsruhe",
+      "city": "Karlsruhe",
+      "region": "eunuts3:DE122",
+      "coord": [
+        49.026345,
+        8.385435
+      ]
+    },
+    {
+      "id": "loerrach",
+      "name": "Lörrach",
+      "city": "Lörrach",
+      "region": "eunuts3:DE139",
+      "coord": [
+        47.61715,
+        7.676265
+      ]
+    },
+    {
+      "id": "mannheim",
+      "name": "Mannheim",
+      "city": "Mannheim",
+      "region": "eunuts3:DE126",
+      "coord": [
+        49.473907,
+        8.534128
+      ]
+    },
+    {
+      "id": "mosbach",
+      "name": "Mosbach",
+      "city": "Mosbach",
+      "region": "eunuts3:DE127",
+      "coord": [
+        49.354359,
+        9.150132
+      ]
+    },
+    {
+      "id": "ravensburg",
+      "name": "Ravensburg",
+      "city": "Ravensburg",
+      "region": "eunuts3:DE148",
+      "coord": [
+        47.779758,
+        9.613577
+      ]
+    },
+    {
+      "id": "horb-am-neckar",
+      "name": "Horb am Neckar",
+      "city": "Horb am Neckar",
+      "region": "eunuts3:DE12C",
+      "coord": [
+        48.445051,
+        8.696504
+      ]
+    },
+    {
+      "id": "villingen-schwenningen",
+      "name": "Villingen-Schwenningen",
+      "city": "Villingen-Schwenningen",
+      "region": "eunuts3:DE136",
+      "coord": [
+        48.060333,
+        8.534812
+      ]
+    }
+  ]
+}

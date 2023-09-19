@@ -1,0 +1,21 @@
+{
+  "id": "stanislaw-moniuszko-academy-of-music-in-gdansk",
+  "name": "The Stanisław Moniuszko Academy of Music in Gdańsk",
+  "nameLocal": "Akademia Muzyczna im. Stanisława Moniuszki w Gdańsku",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdańsk\n88-743",
+  "city": "Gdańsk",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.346178,
+    18.663545
+  ],
+  "founded": "1947",
+  "web": "http://amuz.gda.pl",
+  "references": [
+    "eter:PL0018",
+    "ror:https://ror.org/05fet5287",
+    "whed:IAU-000651"
+  ],
+  "approximatePopulation": 625
+}

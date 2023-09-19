@@ -1,0 +1,20 @@
+{
+  "id": "art-and-design-institut-s-r-o",
+  "name": "ART & DESIGN INSTITUT, s.r.o.",
+  "nameLocal": "ART & DESIGN INSTITUT, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n130 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.076141,
+    14.449609
+  ],
+  "founded": "2013",
+  "web": "http://www.artdesigninstitut.cz/",
+  "references": [
+    "eter:CZ0076"
+  ],
+  "approximatePopulation": 188,
+  "shortName": "ADI"
+}

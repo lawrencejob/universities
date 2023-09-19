@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-sciences-schmalkalden",
+  "name": "University of Applied Sciences Schmalkalden",
+  "nameLocal": "Hochschule Schmmalkalden",
+  "countryIsoAlpha3": "DEU",
+  "address": "Schmalkalden\n98574",
+  "city": "Schmalkalden",
+  "region": "eunuts3:DEG0B",
+  "coord": [
+    50.717431,
+    10.463759
+  ],
+  "founded": "1991",
+  "web": "https://www.hs-schmalkalden.de/en.html",
+  "references": [
+    "eter:DE0373",
+    "ror:https://ror.org/02nq4wt82",
+    "whed:IAU-004965"
+  ],
+  "approximatePopulation": 2528
+}

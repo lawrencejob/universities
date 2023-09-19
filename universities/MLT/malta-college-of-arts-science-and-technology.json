@@ -1,0 +1,44 @@
+{
+  "id": "malta-college-of-arts-science-and-technology",
+  "name": "Malta College of Arts, Science & Technology",
+  "nameLocal": "Malta College of Arts, Science & Technology",
+  "countryIsoAlpha3": "MLT",
+  "address": "Paola\nPLA 9032",
+  "city": "Paola",
+  "region": "eunuts3:MT001",
+  "coord": [
+    35.882108,
+    14.510184
+  ],
+  "founded": "2001",
+  "web": "http://www.mcast.edu.mt/",
+  "references": [
+    "eter:MT0002",
+    "ror:https://ror.org/02z1kxt68"
+  ],
+  "approximatePopulation": 2585,
+  "shortName": "MCAST",
+  "campuses": [
+    {
+      "id": "paola",
+      "type": "primary",
+      "name": "Paola",
+      "city": "Paola",
+      "coord": [
+        35.882108,
+        14.510184
+      ],
+      "region": "eunuts3:MT001"
+    },
+    {
+      "id": "ghajnsielem",
+      "name": "Ghajnsielem",
+      "city": "Ghajnsielem",
+      "region": "eunuts3:MT002",
+      "coord": [
+        36.025966,
+        14.289949
+      ]
+    }
+  ]
+}

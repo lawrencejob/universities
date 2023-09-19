@@ -1,0 +1,54 @@
+{
+  "id": "novia-university-of-applied-sciences",
+  "name": "Novia University of Applied Sciences",
+  "nameLocal": "Yrkeshögskolan Novia",
+  "countryIsoAlpha3": "FIN",
+  "address": "Vaasa\n65201",
+  "city": "Vaasa",
+  "region": "eunuts3:FI195",
+  "coord": [
+    63.106368,
+    21.593607
+  ],
+  "founded": "2008",
+  "web": "http://www.novia.fi/novia-uas/",
+  "references": [
+    "eter:FI0066",
+    "ror:https://ror.org/05e08rb26",
+    "whed:IAU-021746"
+  ],
+  "approximatePopulation": 4221,
+  "campuses": [
+    {
+      "id": "vaasa",
+      "type": "primary",
+      "name": "Vaasa",
+      "city": "Vaasa",
+      "coord": [
+        63.106368,
+        21.593607
+      ],
+      "region": "eunuts3:FI195"
+    },
+    {
+      "id": "turku",
+      "name": "Turku",
+      "city": "Turku",
+      "region": "eunuts3:FI1C1",
+      "coord": [
+        60.453454,
+        22.280233
+      ]
+    },
+    {
+      "id": "ekenaes",
+      "name": "Ekenäs",
+      "city": "Ekenäs",
+      "region": "eunuts3:FI1B1",
+      "coord": [
+        59.975672,
+        23.451974
+      ]
+    }
+  ]
+}

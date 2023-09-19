@@ -1,0 +1,54 @@
+{
+  "id": "jade-university-of-applied-sciences",
+  "name": "Jade University of Applied Sciences",
+  "nameLocal": "Jade Hochschule",
+  "countryIsoAlpha3": "DEU",
+  "address": "Wilhelmshaven\n26389",
+  "city": "Wilhelmshaven",
+  "region": "eunuts3:DE945",
+  "coord": [
+    53.547878,
+    8.088276
+  ],
+  "founded": "2009",
+  "web": "http://www.jade-hs.de/",
+  "references": [
+    "eter:DE0448",
+    "ror:https://ror.org/02vvvm705",
+    "whed:IAU-009739"
+  ],
+  "approximatePopulation": 7043,
+  "campuses": [
+    {
+      "id": "wilhelmshaven",
+      "type": "primary",
+      "name": "Wilhelmshaven",
+      "city": "Wilhelmshaven",
+      "coord": [
+        53.547878,
+        8.088276
+      ],
+      "region": "eunuts3:DE945"
+    },
+    {
+      "id": "oldenburg",
+      "name": "Oldenburg",
+      "city": "Oldenburg",
+      "region": "eunuts3:DE943",
+      "coord": [
+        53.141803,
+        8.201949
+      ]
+    },
+    {
+      "id": "elsfleth",
+      "name": "Elsfleth",
+      "city": "Elsfleth",
+      "region": "eunuts3:DE94G",
+      "coord": [
+        53.242367,
+        8.466952
+      ]
+    }
+  ]
+}

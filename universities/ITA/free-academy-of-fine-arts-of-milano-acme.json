@@ -1,0 +1,20 @@
+{
+  "id": "free-academy-of-fine-arts-of-milano-acme",
+  "name": "Free Academy of fine arts of MILANO \"ACME\"",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di MILANO \"ACME\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20154",
+  "city": "Milano",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.479314,
+    9.172623
+  ],
+  "founded": "1996",
+  "web": "http://www.acmemilano.it",
+  "references": [
+    "eter:IT0125"
+  ],
+  "approximatePopulation": 347,
+  "shortName": "ACME"
+}

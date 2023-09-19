@@ -1,0 +1,22 @@
+{
+  "id": "universita-mediterranea-of-reggio-calabria",
+  "name": "Università Mediterranea of Reggio Calabria",
+  "nameLocal": "Università degli Studi \"Mediterranea\" di REGGIO CALABRIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Reggio Calabria\n89124",
+  "city": "Reggio Calabria",
+  "region": "eunuts3:ITF65",
+  "coord": [
+    38.121373,
+    15.661538
+  ],
+  "founded": "1982",
+  "web": "http://www.unirc.it",
+  "references": [
+    "eter:IT0061",
+    "ror:https://ror.org/041sz8d87",
+    "whed:IAU-018808"
+  ],
+  "approximatePopulation": 4885,
+  "shortName": "UNIRC"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "music-conservatory-of-verona-e-f-dallabaco",
+  "name": "Music Conservatory of VERONA \"E. F. dall’Abaco\"",
+  "nameLocal": "Conservatorio di VERONA \"E. F. dall’Abaco\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Verona\n37121",
+  "city": "Verona",
+  "region": "eunuts3:ITH31",
+  "coord": [
+    45.445354,
+    10.998977
+  ],
+  "founded": "1968",
+  "web": "http://www.conservatorioverona.it",
+  "references": [
+    "eter:IT0193"
+  ],
+  "approximatePopulation": 363
+}

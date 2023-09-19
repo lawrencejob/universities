@@ -1,0 +1,22 @@
+{
+  "id": "estonian-university-of-life-sciences",
+  "name": "Estonian University of Life Sciences",
+  "nameLocal": "Eesti Maaülikool",
+  "countryIsoAlpha3": "EST",
+  "address": "Tartu\n51014",
+  "city": "Tartu",
+  "region": "eunuts3:EE008",
+  "coord": [
+    58.387995,
+    26.696737
+  ],
+  "founded": "1951",
+  "web": "http://www.emu.ee",
+  "references": [
+    "eter:EE0004",
+    "ror:https://ror.org/00s67c790",
+    "whed:IAU-004421"
+  ],
+  "approximatePopulation": 2736,
+  "shortName": "EMÜ"
+}

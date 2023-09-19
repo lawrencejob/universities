@@ -1,0 +1,22 @@
+{
+  "id": "recep-tayyip-erdogan-university",
+  "name": "Recep Tayyip Erdoğan University",
+  "nameLocal": "Recep Tayyip Erdoğan Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Rize\n53100",
+  "city": "Rize",
+  "region": "eunuts3:TR904",
+  "coord": [
+    41.037609,
+    40.493203
+  ],
+  "founded": "2006",
+  "web": "https://www.erdogan.edu.tr/Website/Default.aspx?LangID=2",
+  "references": [
+    "eter:TR0088",
+    "ror:https://ror.org/0468j1635",
+    "whed:IAU-014027"
+  ],
+  "approximatePopulation": 17107,
+  "shortName": "RTEU"
+}

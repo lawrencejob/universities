@@ -1,0 +1,22 @@
+{
+  "id": "warsaw-school-of-economics",
+  "name": "Warsaw School of Economics",
+  "nameLocal": "Szkoła Główna Handlowa w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-554",
+  "city": "Warszawa",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.208881,
+    21.008648
+  ],
+  "founded": "1906",
+  "web": "http://www.sgh.waw.pl/",
+  "references": [
+    "eter:PL0170",
+    "ror:https://ror.org/032cph770",
+    "whed:IAU-016045"
+  ],
+  "approximatePopulation": 13774,
+  "shortName": "SGH"
+}

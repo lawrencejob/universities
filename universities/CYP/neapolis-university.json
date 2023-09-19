@@ -1,0 +1,22 @@
+{
+  "id": "neapolis-university",
+  "name": "Neapolis University",
+  "nameLocal": "Πανεπιστημιο Νεαπολης",
+  "countryIsoAlpha3": "CYP",
+  "address": "Paphos\n8042",
+  "city": "Paphos",
+  "region": "eunuts3:CY000",
+  "coord": [
+    34.74927,
+    32.427061
+  ],
+  "founded": "2007",
+  "web": "http://www.nup.ac.cy",
+  "references": [
+    "eter:CY0038",
+    "ror:https://ror.org/02kjms144",
+    "whed:IAU-012585"
+  ],
+  "approximatePopulation": 2498,
+  "shortName": "NEAPOL"
+}

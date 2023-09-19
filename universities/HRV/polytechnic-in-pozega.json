@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-in-pozega",
+  "name": "Polytechnic in Požega",
+  "nameLocal": "Veleučilište u Požegi",
+  "countryIsoAlpha3": "HRV",
+  "address": "Požega\n34000",
+  "city": "Požega",
+  "region": "eunuts3:HR023",
+  "coord": [
+    45.334835,
+    17.680353
+  ],
+  "founded": "1998",
+  "web": "http://www.vup.hr",
+  "references": [
+    "eter:HR0014",
+    "ror:https://ror.org/04kh7mx79",
+    "whed:IAU-020843"
+  ],
+  "approximatePopulation": 805
+}

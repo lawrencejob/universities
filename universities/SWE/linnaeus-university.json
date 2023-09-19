@@ -1,0 +1,46 @@
+{
+  "id": "linnaeus-university",
+  "name": "Linnaeus University",
+  "nameLocal": "Linnéuniversitetet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Växjö\n351 95",
+  "city": "Växjö",
+  "region": "eunuts3:SE212",
+  "coord": [
+    56.854485,
+    14.830026
+  ],
+  "founded": "2010",
+  "web": "http://lnu.se/en/",
+  "references": [
+    "eter:SE0050",
+    "ror:https://ror.org/00j9qag85",
+    "whed:IAU-010997",
+    "eualliance:INT6033"
+  ],
+  "approximatePopulation": 36654,
+  "shortName": "LNU",
+  "campuses": [
+    {
+      "id": "vaexjoe",
+      "type": "primary",
+      "name": "Växjö",
+      "city": "Växjö",
+      "coord": [
+        56.854485,
+        14.830026
+      ],
+      "region": "eunuts3:SE212"
+    },
+    {
+      "id": "kalmar",
+      "name": "Kalmar",
+      "city": "Kalmar",
+      "region": "eunuts3:SE213",
+      "coord": [
+        56.665916,
+        16.348676
+      ]
+    }
+  ]
+}

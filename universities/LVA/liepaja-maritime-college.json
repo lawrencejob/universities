@@ -1,0 +1,20 @@
+{
+  "id": "liepaja-maritime-college",
+  "name": "Liepaja Maritime College",
+  "nameLocal": "Liepajas Jurniecibas koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Liepaja\nLV-3401",
+  "city": "Liepaja",
+  "region": "eunuts3:LV003",
+  "coord": [
+    56.513794,
+    20.99834
+  ],
+  "founded": "1991",
+  "web": "http://www.ljk.lv",
+  "references": [
+    "eter:LV0040",
+    "ror:https://ror.org/01gzemj61"
+  ],
+  "approximatePopulation": 667
+}

@@ -1,0 +1,21 @@
+{
+  "id": "university-of-zielona-gora",
+  "name": "University of Zielona Góra",
+  "nameLocal": "Uniwersytet Zielonogórski",
+  "countryIsoAlpha3": "POL",
+  "address": "Zielona Góra\n65-417",
+  "city": "Zielona Góra",
+  "region": "eunuts3:PL432",
+  "coord": [
+    51.936337,
+    15.50714
+  ],
+  "founded": "2001",
+  "web": "http://www.uz.zgora.pl",
+  "references": [
+    "eter:PL0215",
+    "ror:https://ror.org/04fzm7v55",
+    "whed:IAU-020745"
+  ],
+  "approximatePopulation": 9691
+}

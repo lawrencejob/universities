@@ -1,0 +1,45 @@
+{
+  "id": "university-of-perugia",
+  "name": "University of Perugia",
+  "nameLocal": "Università degli Studi di PERUGIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Perugia\n06123",
+  "city": "Perugia",
+  "region": "eunuts3:ITI21",
+  "coord": [
+    43.116427,
+    12.386882
+  ],
+  "founded": "1308",
+  "web": "http://www.unipg.it",
+  "references": [
+    "eter:IT0055",
+    "ror:https://ror.org/00x27da85",
+    "whed:IAU-018792"
+  ],
+  "approximatePopulation": 26913,
+  "shortName": "UNIPG",
+  "campuses": [
+    {
+      "id": "perugia",
+      "type": "primary",
+      "name": "Perugia",
+      "city": "Perugia",
+      "coord": [
+        43.116427,
+        12.386882
+      ],
+      "region": "eunuts3:ITI21"
+    },
+    {
+      "id": "terni",
+      "name": "Terni",
+      "city": "Terni",
+      "region": "eunuts3:ITI22",
+      "coord": [
+        42.563919,
+        12.682401
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "aarhus-school-of-architecture",
+  "name": "Aarhus School of Architecture",
+  "nameLocal": "Arkitektskolen Aarhus",
+  "countryIsoAlpha3": "DNK",
+  "address": "Aarhus\n8000",
+  "city": "Aarhus",
+  "region": "eunuts3:DK042",
+  "coord": [
+    56.146047,
+    10.202726
+  ],
+  "founded": "1965",
+  "web": "http://aarch.dk/",
+  "references": [
+    "eter:DK0011",
+    "ror:https://ror.org/05gs3fb07",
+    "whed:IAU-001084"
+  ],
+  "approximatePopulation": 672,
+  "shortName": "AARCH"
+}

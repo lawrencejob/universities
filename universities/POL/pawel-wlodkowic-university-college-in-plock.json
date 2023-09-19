@@ -1,0 +1,54 @@
+{
+  "id": "pawel-wlodkowic-university-college-in-plock",
+  "name": "Pawel Wlodkowic University College in Płock",
+  "nameLocal": "Szkoła Wyższa im. Pawła Włodkowica w Płocku",
+  "countryIsoAlpha3": "POL",
+  "address": "Płock\n09-402",
+  "city": "Płock",
+  "region": "eunuts3:PL923",
+  "coord": [
+    52.544676,
+    19.707252
+  ],
+  "founded": "1993",
+  "web": "http://www.wlodkowic.pl/",
+  "references": [
+    "eter:PL0173",
+    "ror:https://ror.org/02z1v3h34",
+    "whed:IAU-016048"
+  ],
+  "approximatePopulation": 1910,
+  "campuses": [
+    {
+      "id": "plock",
+      "type": "primary",
+      "name": "Płock",
+      "city": "Płock",
+      "coord": [
+        52.544676,
+        19.707252
+      ],
+      "region": "eunuts3:PL923"
+    },
+    {
+      "id": "ilawa",
+      "name": "Iława",
+      "city": "Iława",
+      "region": "eunuts3:PL621",
+      "coord": [
+        53.59505,
+        19.571211
+      ]
+    },
+    {
+      "id": "wyszkow",
+      "name": "Wyszków",
+      "city": "Wyszków",
+      "region": "eunuts3:PL924",
+      "coord": [
+        52.59761,
+        21.435166
+      ]
+    }
+  ]
+}

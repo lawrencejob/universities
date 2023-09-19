@@ -1,0 +1,20 @@
+{
+  "id": "police-college-zagreb-croatia",
+  "name": "The Police College Zagreb, Croatia",
+  "nameLocal": "Policijska akademija Visoka policijska škola",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "Zagreb",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.838752,
+    16.031637
+  ],
+  "founded": "2005",
+  "web": "https://policijska-akademija.gov.hr",
+  "references": [
+    "eter:HR0022",
+    "ror:https://ror.org/00r9vb833"
+  ],
+  "approximatePopulation": 395
+}

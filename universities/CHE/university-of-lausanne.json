@@ -1,23 +1,22 @@
 {
   "id": "university-of-lausanne",
   "name": "University of Lausanne",
-  "shortName": "UNIL",
-  "web": "https://unil.ch",
-  "founded": "1537",
-  "approximatePopulation": 12685,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    46.5211,
-    6.58017
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Université de Lausanne",
   "countryIsoAlpha3": "CHE",
-  "nearestCity": "Lausanne",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Lausanne\n1015",
+  "city": "Lausanne",
+  "region": "eunuts3:CH011",
+  "coord": [
+    46.52109,
+    6.580161
+  ],
+  "founded": "1890",
+  "web": "http://www.unil.ch",
+  "references": [
+    "eter:CH0005",
+    "ror:https://ror.org/019whta54",
+    "whed:IAU-019606"
+  ],
+  "approximatePopulation": 14526,
+  "shortName": "UNIL"
 }

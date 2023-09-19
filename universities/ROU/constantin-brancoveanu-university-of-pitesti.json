@@ -1,0 +1,53 @@
+{
+  "id": "constantin-brancoveanu-university-of-pitesti",
+  "name": "\"Constantin Brancoveanu\" University of Pitesti",
+  "nameLocal": "Universitatea \"Constantin Brâncoveanu\" din Piteşti",
+  "countryIsoAlpha3": "ROU",
+  "address": "Pitesti\n110098",
+  "city": "Pitesti",
+  "region": "eunuts3:RO311",
+  "coord": [
+    44.869732,
+    24.859904
+  ],
+  "founded": "1991",
+  "web": "http://www.univcb.ro",
+  "references": [
+    "eter:RO0057",
+    "ror:https://ror.org/05g7nkm73",
+    "whed:IAU-019392"
+  ],
+  "campuses": [
+    {
+      "id": "pitesti",
+      "type": "primary",
+      "name": "Pitesti",
+      "city": "Pitesti",
+      "coord": [
+        44.869732,
+        24.859904
+      ],
+      "region": "eunuts3:RO311"
+    },
+    {
+      "id": "ramnicu-valcea",
+      "name": "Ramnicu Valcea",
+      "city": "Ramnicu Valcea",
+      "region": "eunuts3:RO415",
+      "coord": [
+        45.108573,
+        24.373268
+      ]
+    },
+    {
+      "id": "braila",
+      "name": "Braila",
+      "city": "Braila",
+      "region": "eunuts3:RO221",
+      "coord": [
+        45.270782,
+        27.975201
+      ]
+    }
+  ]
+}

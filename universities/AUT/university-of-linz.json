@@ -1,0 +1,22 @@
+{
+  "id": "university-of-linz",
+  "name": "University of Linz",
+  "nameLocal": "Universität Linz",
+  "countryIsoAlpha3": "AUT",
+  "address": "Linz\n4040",
+  "city": "Linz",
+  "region": "eunuts3:AT312",
+  "coord": [
+    48.336584,
+    14.319275
+  ],
+  "founded": "1966",
+  "web": "http://www.jku.at/en/",
+  "references": [
+    "eter:AT0011",
+    "ror:https://ror.org/052r2xn60",
+    "whed:IAU-009957"
+  ],
+  "approximatePopulation": 16715,
+  "shortName": "JKU"
+}

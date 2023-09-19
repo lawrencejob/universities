@@ -1,0 +1,54 @@
+{
+  "id": "salesian-pontifical-university",
+  "name": "Salesian Pontifical University",
+  "nameLocal": "Università Pontificia Salesiana",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00139",
+  "city": "Rome",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.959167,
+    12.521667
+  ],
+  "founded": "1940",
+  "web": "http://www.unisal.it",
+  "references": [
+    "eter:VA0011",
+    "ror:https://ror.org/00qpbmv96",
+    "whed:IAU-018822"
+  ],
+  "shortName": "UNISAL",
+  "campuses": [
+    {
+      "id": "rome",
+      "type": "primary",
+      "name": "Rome",
+      "city": "Rome",
+      "coord": [
+        41.959167,
+        12.521667
+      ],
+      "region": "eunuts3:ITI43"
+    },
+    {
+      "id": "torino",
+      "name": "Torino",
+      "city": "Torino",
+      "region": "eunuts3:ITC11",
+      "coord": [
+        45.0666667,
+        7.7
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "city": "Jerusalem",
+      "region": "eunuts3:a",
+      "coord": [
+        31.78333,
+        35.2166
+      ]
+    }
+  ]
+}

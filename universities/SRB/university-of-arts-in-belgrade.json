@@ -1,0 +1,21 @@
+{
+  "id": "university-of-arts-in-belgrade",
+  "name": "University of Arts in Belgrade",
+  "nameLocal": "Универзитет уметности у Београду",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "Belgrade",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.817943,
+    20.450735
+  ],
+  "founded": "1973",
+  "web": "http://www.arts.bg.ac.rs/en/",
+  "references": [
+    "eter:RS0006",
+    "ror:https://ror.org/03scay082",
+    "whed:IAU-020704"
+  ],
+  "approximatePopulation": 2265
+}

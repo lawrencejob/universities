@@ -1,0 +1,23 @@
+{
+  "id": "technical-university-of-crete",
+  "name": "Technical University of Crete",
+  "nameLocal": "Πολυτεχνείο Κρήτης",
+  "countryIsoAlpha3": "GRC",
+  "address": "Chania\n73132",
+  "city": "Chania",
+  "region": "eunuts3:EL434",
+  "coord": [
+    35.529893,
+    24.068491
+  ],
+  "founded": "1977",
+  "web": "http://www.tuc.gr/index.php?id=340",
+  "references": [
+    "eter:GR0014",
+    "ror:https://ror.org/03f8bz564",
+    "whed:IAU-013639",
+    "eualliance:INT6034"
+  ],
+  "approximatePopulation": 7170,
+  "shortName": "TUC"
+}

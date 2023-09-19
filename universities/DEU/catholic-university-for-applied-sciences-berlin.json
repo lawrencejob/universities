@@ -1,0 +1,22 @@
+{
+  "id": "catholic-university-for-applied-sciences-berlin",
+  "name": "Catholic University for Applied Sciences Berlin",
+  "nameLocal": "Katholische Hochschule für Sozialwesen Berlin (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10318",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.488281,
+    13.534073
+  ],
+  "founded": "1991",
+  "web": "http://www.khsb-berlin.de",
+  "references": [
+    "eter:DE0263",
+    "ror:https://ror.org/05m0ggf57",
+    "whed:IAU-010185"
+  ],
+  "approximatePopulation": 1265,
+  "shortName": "KHSB"
+}

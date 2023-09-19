@@ -1,0 +1,44 @@
+{
+  "id": "university-of-corsica-pascal-paoli",
+  "name": "University of Corsica Pascal Paoli",
+  "nameLocal": "Université de Corse Pasquale Paoli",
+  "countryIsoAlpha3": "FRA",
+  "address": "Corte\n20250",
+  "city": "Corte",
+  "region": "eunuts3:FRM02",
+  "coord": [
+    42.3065361305,
+    9.15213785086
+  ],
+  "founded": "1981",
+  "web": "http://www.univ-corse.fr/",
+  "references": [
+    "eter:FR0281",
+    "ror:https://ror.org/050ra0n32",
+    "whed:IAU-019575"
+  ],
+  "approximatePopulation": 4216,
+  "campuses": [
+    {
+      "id": "corte",
+      "type": "primary",
+      "name": "Corte",
+      "city": "Corte",
+      "coord": [
+        42.3065361305,
+        9.15213785086
+      ],
+      "region": "eunuts3:FRM02"
+    },
+    {
+      "id": "ajaccio",
+      "name": "Ajaccio",
+      "city": "Ajaccio",
+      "region": "eunuts3:FRM01",
+      "coord": [
+        41.9135404685,
+        8.72791322789
+      ]
+    }
+  ]
+}

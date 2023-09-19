@@ -1,0 +1,21 @@
+{
+  "id": "poznan-university-of-life-sciences",
+  "name": "Poznań University of Life Sciences",
+  "nameLocal": "Uniwersytet Przyrodniczy w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n60-637",
+  "city": "Poznań",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.426691,
+    16.904538
+  ],
+  "founded": "1951",
+  "web": "http://puls.edu.pl/",
+  "references": [
+    "eter:PL0204",
+    "ror:https://ror.org/03tth1e03",
+    "whed:IAU-020733"
+  ],
+  "approximatePopulation": 7921
+}

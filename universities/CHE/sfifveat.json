@@ -1,0 +1,75 @@
+{
+  "id": "sfifveat",
+  "name": "Swiss Federal Institute for Vocational Education and Training (SFIVET)",
+  "nameLocal": "Eidgenössisches Hochschulinstitut für Berufsbildung",
+  "countryIsoAlpha3": "CHE",
+  "address": "Zollikofen\n3052",
+  "city": "Zollikofen",
+  "region": "eunuts3:CH021",
+  "coord": [
+    46.995766,
+    7.460524
+  ],
+  "founded": "1972",
+  "web": "https://www.sfuvet.swiss",
+  "references": [
+    "eter:CH0033",
+    "ror:https://ror.org/00zg4za48",
+    "whed:IAU-004440"
+  ],
+  "approximatePopulation": 608,
+  "shortName": "EHB",
+  "campuses": [
+    {
+      "id": "zollikofen",
+      "type": "primary",
+      "name": "Zollikofen",
+      "city": "Zollikofen",
+      "coord": [
+        46.995766,
+        7.460524
+      ],
+      "region": "eunuts3:CH021"
+    },
+    {
+      "id": "olten",
+      "name": "Olten",
+      "city": "Olten",
+      "region": "eunuts3:CH023",
+      "coord": [
+        47.347831,
+        7.909359
+      ]
+    },
+    {
+      "id": "zurich",
+      "name": "Zurich",
+      "city": "Zurich",
+      "region": "eunuts3:CH040",
+      "coord": [
+        47.382006,
+        8.535454
+      ]
+    },
+    {
+      "id": "renens",
+      "name": "Renens",
+      "city": "Renens",
+      "region": "eunuts3:CH011",
+      "coord": [
+        46.528652,
+        6.591793
+      ]
+    },
+    {
+      "id": "lugano",
+      "name": "Lugano",
+      "city": "Lugano",
+      "region": "eunuts3:CH070",
+      "coord": [
+        46.010758,
+        8.936934
+      ]
+    }
+  ]
+}

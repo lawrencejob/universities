@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-institute-of-guarda",
+  "name": "Polytechnic Institute of Guarda",
+  "nameLocal": "Instituto Politécnico da Guarda",
+  "countryIsoAlpha3": "PRT",
+  "address": "Guarda\n6300-559",
+  "city": "Guarda",
+  "region": "eunuts3:PT16J",
+  "coord": [
+    40.5412166666667,
+    -7.28365
+  ],
+  "founded": "1980",
+  "web": "http://www.ipg.pt",
+  "references": [
+    "eter:PT0021",
+    "ror:https://ror.org/02463v873",
+    "whed:IAU-008806"
+  ],
+  "approximatePopulation": 3272
+}

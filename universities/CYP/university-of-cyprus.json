@@ -1,0 +1,23 @@
+{
+  "id": "university-of-cyprus",
+  "name": "University of Cyprus",
+  "nameLocal": "Πανεπιστήμιο Κύπρου",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n1678",
+  "city": "Nicosia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.148117,
+    33.413003
+  ],
+  "founded": "1989",
+  "web": "http://www.ucy.ac.cy",
+  "references": [
+    "eter:CY0001",
+    "ror:https://ror.org/02qjrjx09",
+    "whed:IAU-020126",
+    "eualliance:INT6016"
+  ],
+  "approximatePopulation": 6261,
+  "shortName": "UCY"
+}

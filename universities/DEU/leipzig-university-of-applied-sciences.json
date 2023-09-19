@@ -1,0 +1,22 @@
+{
+  "id": "leipzig-university-of-applied-sciences",
+  "name": "Leipzig University of Applied Sciences",
+  "nameLocal": "Hochschule für Technik, Wirtschaft und Kultur Leipzig",
+  "countryIsoAlpha3": "DEU",
+  "address": "Leipzig\n04277",
+  "city": "Leipzig",
+  "region": "eunuts3:DED51",
+  "coord": [
+    51.314107,
+    12.372896
+  ],
+  "founded": "1992",
+  "web": "http://www.htwk-leipzig.de",
+  "references": [
+    "eter:DE0348",
+    "ror:https://ror.org/03xgcq477",
+    "whed:IAU-007433"
+  ],
+  "approximatePopulation": 6316,
+  "shortName": "HTWK Leipzig"
+}

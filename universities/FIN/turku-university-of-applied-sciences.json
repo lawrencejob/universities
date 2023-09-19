@@ -1,0 +1,22 @@
+{
+  "id": "turku-university-of-applied-sciences",
+  "name": "Turku University of Applied Sciences",
+  "nameLocal": "Turun ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Turku\n20520",
+  "city": "Turku",
+  "region": "eunuts3:FI1C1",
+  "coord": [
+    60.449593,
+    22.294851
+  ],
+  "founded": "1992",
+  "web": "http://www.tuas.fi/en",
+  "references": [
+    "eter:FI0509",
+    "ror:https://ror.org/04s0yt949",
+    "whed:IAU-016955"
+  ],
+  "approximatePopulation": 10349,
+  "shortName": "TUAS"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "state-higher-vocational-school-in-koszalin",
+  "name": "State Higher Vocational School in Koszalin",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa w Koszalinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Koszalin\n75-582",
+  "city": "Koszalin",
+  "region": "eunuts3:PL426",
+  "coord": [
+    54.195917,
+    16.216653
+  ],
+  "founded": "2009",
+  "web": "http://www.pwsz-koszalin.pl/",
+  "references": [
+    "eter:PL0461",
+    "ror:https://ror.org/05t167j53",
+    "whed:IAU-013357"
+  ],
+  "approximatePopulation": 745
+}

@@ -1,0 +1,22 @@
+{
+  "id": "roma-tre-university",
+  "name": "Roma Tre University",
+  "nameLocal": "Università degli Studi ROMA TRE",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00154",
+  "city": "Rome",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.861991,
+    12.479601
+  ],
+  "founded": "1992",
+  "web": "http://www.uniroma3.it",
+  "references": [
+    "eter:IT0063",
+    "ror:https://ror.org/05vf0dg29",
+    "whed:IAU-018809"
+  ],
+  "approximatePopulation": 31832,
+  "shortName": "UNIROMA3"
+}

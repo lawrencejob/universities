@@ -1,0 +1,21 @@
+{
+  "id": "valahia-university-of-targoviste",
+  "name": "\"Valahia\" University of Targoviste",
+  "nameLocal": "Universitatea \"Valahia\" din Târgovişte",
+  "countryIsoAlpha3": "ROU",
+  "address": "Târgoviște\n130024",
+  "city": "Târgoviște",
+  "region": "eunuts3:RO313",
+  "coord": [
+    44.924079,
+    25.457677
+  ],
+  "founded": "1992",
+  "web": "http://www.valahia.ro",
+  "references": [
+    "eter:RO0018",
+    "ror:https://ror.org/00ywqar95",
+    "whed:IAU-019474"
+  ],
+  "shortName": "UVT"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "laurea-university-of-applied-sciences",
+  "name": "Laurea University of Applied Sciences",
+  "nameLocal": "Laurea ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Vantaa\n1300",
+  "city": "Vantaa",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.294987,
+    25.044058
+  ],
+  "founded": "2001",
+  "web": "http://www.laurea.fi/en",
+  "references": [
+    "eter:FI0629",
+    "ror:https://ror.org/05h664633",
+    "whed:IAU-010869"
+  ],
+  "approximatePopulation": 7775
+}

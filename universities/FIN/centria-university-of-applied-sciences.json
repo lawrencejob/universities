@@ -1,0 +1,54 @@
+{
+  "id": "centria-university-of-applied-sciences",
+  "name": "Centria University of Applied Sciences",
+  "nameLocal": "Centria ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Kokkola\n67100",
+  "city": "Kokkola",
+  "region": "eunuts3:FI1D5",
+  "coord": [
+    63.833892,
+    23.158892
+  ],
+  "founded": "1992",
+  "web": "http://web.centria.fi/",
+  "references": [
+    "eter:FI0536",
+    "ror:https://ror.org/02t9b8973",
+    "whed:IAU-010296"
+  ],
+  "approximatePopulation": 3405,
+  "campuses": [
+    {
+      "id": "kokkola",
+      "type": "primary",
+      "name": "Kokkola",
+      "city": "Kokkola",
+      "coord": [
+        63.833892,
+        23.158892
+      ],
+      "region": "eunuts3:FI1D5"
+    },
+    {
+      "id": "ylivieska",
+      "name": "Ylivieska",
+      "city": "Ylivieska",
+      "region": "eunuts3:FI1D9",
+      "coord": [
+        64.0736,
+        24.515413
+      ]
+    },
+    {
+      "id": "pietarsaari",
+      "name": "Pietarsaari",
+      "city": "Pietarsaari",
+      "region": "eunuts3:FI195",
+      "coord": [
+        63.673303,
+        22.705744
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-madeira",
+  "name": "University of Madeira",
+  "nameLocal": "Universidade da Madeira",
+  "countryIsoAlpha3": "PRT",
+  "address": "Funchal\n9000-082",
+  "city": "Funchal",
+  "region": "eunuts3:PT300",
+  "coord": [
+    32.650419,
+    -16.909351
+  ],
+  "founded": "1988",
+  "web": "http://www.uma.pt",
+  "references": [
+    "eter:PT0010",
+    "ror:https://ror.org/0442zbe52",
+    "whed:IAU-018538"
+  ],
+  "approximatePopulation": 3095,
+  "shortName": "U Ma"
+}

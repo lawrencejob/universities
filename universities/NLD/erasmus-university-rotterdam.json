@@ -1,23 +1,23 @@
 {
   "id": "erasmus-university-rotterdam",
   "name": "Erasmus University Rotterdam",
-  "shortName": "EUR",
-  "web": "https://eur.nl",
-  "founded": "1913",
-  "approximatePopulation": 23167,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    51.91756,
-    4.5255
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Erasmus Universiteit Rotterdam",
   "countryIsoAlpha3": "NLD",
-  "nearestCity": "Rotterdam",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Rotterdam\n3062 PA",
+  "city": "Rotterdam",
+  "region": "eunuts3:NL33C",
+  "coord": [
+    51.91752,
+    4.525585
+  ],
+  "founded": "1913",
+  "web": "http://www.eur.nl/",
+  "references": [
+    "eter:NL0010",
+    "ror:https://ror.org/057w15z03",
+    "whed:IAU-004508",
+    "eualliance:INT6043"
+  ],
+  "approximatePopulation": 30085,
+  "shortName": "EUR"
 }

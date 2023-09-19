@@ -1,0 +1,114 @@
+{
+  "id": "fontys-university-of-applied-sciences",
+  "name": "Fontys University of Applied Sciences",
+  "nameLocal": "Fontys Hogescholen",
+  "countryIsoAlpha3": "NLD",
+  "address": "Eindhoven\n5612 MA",
+  "city": "Eindhoven",
+  "region": "eunuts3:NL414",
+  "coord": [
+    51.452221,
+    5.482087
+  ],
+  "founded": "1996",
+  "web": "http://fontys.nl/",
+  "references": [
+    "eter:NL0030",
+    "whed:IAU-006385"
+  ],
+  "approximatePopulation": 45824,
+  "shortName": "Fontys",
+  "campuses": [
+    {
+      "id": "eindhoven",
+      "type": "primary",
+      "name": "Eindhoven",
+      "city": "Eindhoven",
+      "coord": [
+        51.452221,
+        5.482087
+      ],
+      "region": "eunuts3:NL414"
+    },
+    {
+      "id": "venlo",
+      "name": "Venlo",
+      "city": "Venlo",
+      "region": "eunuts3:NL421",
+      "coord": [
+        51.353412,
+        6.153388
+      ]
+    },
+    {
+      "id": "tilburg",
+      "name": "Tilburg",
+      "city": "Tilburg",
+      "region": "eunuts3:NL412",
+      "coord": [
+        51.553759,
+        5.084337
+      ]
+    },
+    {
+      "id": "bergen-op-zoom",
+      "name": "Bergen Op Zoom",
+      "city": "Bergen Op Zoom",
+      "region": "eunuts3:NL411",
+      "coord": [
+        51.494605,
+        4.287134
+      ]
+    },
+    {
+      "id": "maastricht",
+      "name": "Maastricht",
+      "city": "Maastricht",
+      "region": "eunuts3:NL423",
+      "coord": [
+        50.85138,
+        5.691006
+      ]
+    },
+    {
+      "id": "nijmegen",
+      "name": "Nijmegen",
+      "city": "Nijmegen",
+      "region": "eunuts3:NL226",
+      "coord": [
+        51.812753,
+        5.837205
+      ]
+    },
+    {
+      "id": "rotterdam",
+      "name": "Rotterdam",
+      "city": "Rotterdam",
+      "region": "eunuts3:NL33C",
+      "coord": [
+        51.924159,
+        4.477691
+      ]
+    },
+    {
+      "id": "s-hertogenbosch",
+      "name": "’s-Hertogenbosch",
+      "city": "’s-Hertogenbosch",
+      "region": "eunuts3:NL413",
+      "coord": [
+        51.69782,
+        5.303754
+      ]
+    },
+    {
+      "id": "utrecht",
+      "name": "Utrecht",
+      "city": "Utrecht",
+      "region": "eunuts3:NL310",
+      "coord": [
+        52.090664,
+        5.121474
+      ]
+    }
+  ]
+}

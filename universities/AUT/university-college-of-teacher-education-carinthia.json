@@ -1,0 +1,21 @@
+{
+  "id": "university-college-of-teacher-education-carinthia",
+  "name": "University College of Teacher Education, Carinthia",
+  "nameLocal": "Pädagogische Hochschule Kärnten",
+  "countryIsoAlpha3": "AUT",
+  "address": "Klagenfurt\n9020",
+  "city": "Klagenfurt",
+  "region": "eunuts3:AT211",
+  "coord": [
+    46.608199,
+    14.2893
+  ],
+  "founded": "2007",
+  "web": "http://www.ph-kaernten.ac.at/",
+  "references": [
+    "eter:AT0036",
+    "ror:https://ror.org/03cmq3458",
+    "whed:IAU-027035"
+  ],
+  "approximatePopulation": 790
+}

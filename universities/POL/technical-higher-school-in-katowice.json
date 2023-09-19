@@ -1,0 +1,22 @@
+{
+  "id": "technical-higher-school-in-katowice",
+  "name": "Technical Higher School in Katowice",
+  "nameLocal": "Wyższa Szkoła Techniczna w Katowicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Katowice\n40-555",
+  "city": "Katowice",
+  "region": "eunuts3:PL22A",
+  "coord": [
+    50.231284,
+    18.98525
+  ],
+  "founded": "2003",
+  "web": "http://www.wst.com.pl/",
+  "references": [
+    "eter:PL0407",
+    "ror:https://ror.org/03dvx1426",
+    "whed:IAU-021535"
+  ],
+  "approximatePopulation": 1767,
+  "shortName": "WST"
+}

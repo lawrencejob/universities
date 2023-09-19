@@ -1,23 +1,21 @@
 {
   "id": "university-of-dubrovnik",
   "name": "University of Dubrovnik",
-  "shortName": "UNIDU",
-  "web": "https://unidu.hr",
-  "founded": "2003",
-  "approximatePopulation": 1424,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.64437,
-    18.10208
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Sveučilište u Dubrovniku",
   "countryIsoAlpha3": "HRV",
-  "nearestCity": "Dubrovnik, Croatia",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Dubrovnik\n20000",
+  "city": "Dubrovnik",
+  "region": "eunuts3:HR037",
+  "coord": [
+    42.644079,
+    18.100319
+  ],
+  "founded": "2003",
+  "web": "http://www.unidu.hr",
+  "references": [
+    "eter:HR0001",
+    "ror:https://ror.org/05yptqp13",
+    "whed:IAU-016005"
+  ],
+  "approximatePopulation": 1445
 }

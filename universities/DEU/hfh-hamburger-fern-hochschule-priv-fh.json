@@ -1,0 +1,21 @@
+{
+  "id": "hfh-hamburger-fern-hochschule-priv-fh",
+  "name": "HFH Hamburger Fern-Hochschule (Priv. FH)",
+  "nameLocal": "HFH Hamburger Fern-Hochschule (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n22081",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.582456,
+    10.049949
+  ],
+  "founded": "1997",
+  "web": "https://www.hfh-fernstudium.de/",
+  "references": [
+    "eter:DE0277",
+    "ror:https://ror.org/04580fn28"
+  ],
+  "approximatePopulation": 12170,
+  "shortName": "HFH"
+}

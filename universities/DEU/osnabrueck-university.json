@@ -1,0 +1,22 @@
+{
+  "id": "osnabrueck-university",
+  "name": "Osnabrück University",
+  "nameLocal": "Universität Osnabrück",
+  "countryIsoAlpha3": "DEU",
+  "address": "Osnabrück\n49074",
+  "city": "Osnabrück",
+  "region": "eunuts3:DE944",
+  "coord": [
+    52.271397,
+    8.044173
+  ],
+  "founded": "1974",
+  "web": "http://www.uni-osnabrueck.de",
+  "references": [
+    "eter:DE0067",
+    "ror:https://ror.org/04qmmjx98",
+    "whed:IAU-019356"
+  ],
+  "approximatePopulation": 13228,
+  "shortName": "UOS"
+}

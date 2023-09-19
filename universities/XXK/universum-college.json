@@ -1,0 +1,53 @@
+{
+  "id": "universum-college",
+  "name": "Universum College",
+  "nameLocal": "Kolegji Universum",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "Prishtina",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.650868,
+    21.159758
+  ],
+  "founded": "2005",
+  "web": "https://universum-ks.org/en/",
+  "references": [
+    "eter:XK0027",
+    "whed:IAU-018753"
+  ],
+  "approximatePopulation": 1002,
+  "campuses": [
+    {
+      "id": "prishtina",
+      "type": "primary",
+      "name": "Prishtina",
+      "city": "Prishtina",
+      "coord": [
+        42.650868,
+        21.159758
+      ],
+      "region": "eunuts3:XK000"
+    },
+    {
+      "id": "ferizaj",
+      "name": "Ferizaj",
+      "city": "Ferizaj",
+      "region": "eunuts3:XK000",
+      "coord": [
+        42.365919,
+        21.164336
+      ]
+    },
+    {
+      "id": "gjakova",
+      "name": "Gjakova",
+      "city": "Gjakova",
+      "region": "eunuts3:XK000",
+      "coord": [
+        42.385413,
+        20.43012
+      ]
+    }
+  ]
+}

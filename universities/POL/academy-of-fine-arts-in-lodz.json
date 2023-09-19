@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-fine-arts-in-lodz",
+  "name": "Academy of Fine Arts in Łódź",
+  "nameLocal": "Akademia Sztuk Pięknych im. Władysława Strzemińskiego w Łodzi",
+  "countryIsoAlpha3": "POL",
+  "address": "Łódź\n91-726",
+  "city": "Łódź",
+  "region": "eunuts3:PL711",
+  "coord": [
+    51.788623,
+    19.482548
+  ],
+  "founded": "1945",
+  "web": "http://www.asp.lodz.pl",
+  "references": [
+    "eter:PL0027",
+    "ror:https://ror.org/05fvbwq75",
+    "whed:IAU-000660"
+  ],
+  "approximatePopulation": 1038
+}

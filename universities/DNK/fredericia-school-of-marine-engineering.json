@@ -1,0 +1,44 @@
+{
+  "id": "fredericia-school-of-marine-engineering",
+  "name": "Fredericia School of Marine Engineering",
+  "nameLocal": "Fredericia Maskinmesterskole",
+  "countryIsoAlpha3": "DNK",
+  "address": "Fredericia\n7000",
+  "city": "Fredericia",
+  "region": "eunuts3:DK031",
+  "coord": [
+    55.58,
+    9.77
+  ],
+  "founded": "m",
+  "web": "http://www.fms.dk/index.php/",
+  "references": [
+    "eter:DK0814",
+    "whed:IAU-024221"
+  ],
+  "approximatePopulation": 505,
+  "shortName": "FMS",
+  "campuses": [
+    {
+      "id": "fredericia",
+      "type": "primary",
+      "name": "Fredericia",
+      "city": "Fredericia",
+      "coord": [
+        55.58,
+        9.77
+      ],
+      "region": "eunuts3:DK031"
+    },
+    {
+      "id": "esbjerg",
+      "name": "Esbjerg",
+      "city": "Esbjerg",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.491332,
+        8.445765
+      ]
+    }
+  ]
+}

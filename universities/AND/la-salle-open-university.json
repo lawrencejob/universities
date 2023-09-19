@@ -1,0 +1,19 @@
+{
+  "id": "la-salle-open-university",
+  "name": "La Salle Open University",
+  "nameLocal": "Universitat Oberta La Salle",
+  "countryIsoAlpha3": "AND",
+  "address": "La Massana\nAD400",
+  "city": "La Massana",
+  "region": "eunuts3:AD000",
+  "coord": [
+    42.5454413,
+    1.5114333
+  ],
+  "founded": "2012",
+  "web": "https://www.uols.org/",
+  "references": [
+    "eter:AD0002",
+    "whed:IAU-019355"
+  ]
+}

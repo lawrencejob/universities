@@ -1,0 +1,45 @@
+{
+  "id": "university-of-defence",
+  "name": "University of Defence",
+  "nameLocal": "Univerzita obrany v Brně",
+  "countryIsoAlpha3": "CZE",
+  "address": "Brno\n662 10",
+  "city": "Brno",
+  "region": "eunuts3:CZ064",
+  "coord": [
+    49.207522,
+    16.594895
+  ],
+  "founded": "2004",
+  "web": "http://www.unob.cz/",
+  "references": [
+    "eter:CZ0073",
+    "ror:https://ror.org/04arkmn57",
+    "whed:IAU-022636"
+  ],
+  "approximatePopulation": 1407,
+  "shortName": "UNOB",
+  "campuses": [
+    {
+      "id": "brno",
+      "type": "primary",
+      "name": "Brno",
+      "city": "Brno",
+      "coord": [
+        49.207522,
+        16.594895
+      ],
+      "region": "eunuts3:CZ064"
+    },
+    {
+      "id": "hradec-kralove",
+      "name": "Hradec Králové",
+      "city": "Hradec Králové",
+      "region": "eunuts3:CZ052",
+      "coord": [
+        50.194299,
+        15.828979
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "kadir-has-university",
+  "name": "Kadir Has University",
+  "nameLocal": "Kadir Has Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34083",
+  "city": "İstanbul",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.024879,
+    28.958769
+  ],
+  "founded": "1997",
+  "web": "https://www.khas.edu.tr",
+  "references": [
+    "eter:TR0140",
+    "ror:https://ror.org/03zzckc47",
+    "whed:IAU-010039"
+  ],
+  "approximatePopulation": 5675,
+  "shortName": "KHU"
+}

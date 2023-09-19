@@ -1,0 +1,21 @@
+{
+  "id": "accadis-hochschule-bad-homburg-priv-fh",
+  "name": "accadis Hochschule Bad Homburg (Priv. FH)",
+  "nameLocal": "accadis Hochschule Bad Homburg (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bad Homburg\n61352",
+  "city": "Bad Homburg",
+  "region": "eunuts3:DE718",
+  "coord": [
+    50.212594,
+    8.650224
+  ],
+  "founded": "1990",
+  "web": "http://www.accadis.com",
+  "references": [
+    "eter:DE0288",
+    "ror:https://ror.org/015a98c38",
+    "whed:IAU-000078"
+  ],
+  "approximatePopulation": 491
+}

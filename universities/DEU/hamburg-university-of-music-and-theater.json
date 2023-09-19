@@ -1,0 +1,22 @@
+{
+  "id": "hamburg-university-of-music-and-theater",
+  "name": "Hamburg University of Music and Theater",
+  "nameLocal": "Hochschule für Musik und Theater Hamburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n20148",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.570677,
+    9.998588
+  ],
+  "founded": "1950",
+  "web": "https://www.hfmt-hamburg.de/start/",
+  "references": [
+    "eter:DE0156",
+    "ror:https://ror.org/00dfbms98",
+    "whed:IAU-007422"
+  ],
+  "approximatePopulation": 1320,
+  "shortName": "HFMT Hamburg"
+}

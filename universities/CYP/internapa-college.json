@@ -1,0 +1,21 @@
+{
+  "id": "internapa-college",
+  "name": "Internapa College",
+  "nameLocal": "Internapa College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Famagusta\n5390",
+  "city": "Famagusta",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.029123,
+    33.951757
+  ],
+  "founded": "2003",
+  "web": "http://www.internapa.ac.cy/",
+  "references": [
+    "eter:CY0032",
+    "whed:IAU-022782"
+  ],
+  "approximatePopulation": 239,
+  "shortName": "INTERNAPA"
+}

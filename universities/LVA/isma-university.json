@@ -1,0 +1,22 @@
+{
+  "id": "isma-university",
+  "name": "ISMA University",
+  "nameLocal": "Informacijas sistemu menedžmenta augstskola",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1019",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.939431,
+    24.155799
+  ],
+  "founded": "1994",
+  "web": "http://www.isma.lv",
+  "references": [
+    "eter:LV0028",
+    "ror:https://ror.org/03mhzg809",
+    "whed:IAU-007819"
+  ],
+  "approximatePopulation": 2202,
+  "shortName": "ISMA"
+}

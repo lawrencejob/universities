@@ -1,0 +1,45 @@
+{
+  "id": "hsotaeisb",
+  "name": "Higher School of Tourism and Ecology in Sucha Beskidzka",
+  "nameLocal": "Wyższa Szkoła Turystyki i Ekologii w Suchej Beskidzkiej",
+  "countryIsoAlpha3": "POL",
+  "address": "Sucha Beskidzka\n34-200",
+  "city": "Sucha Beskidzka",
+  "region": "eunuts3:PL219",
+  "coord": [
+    49.746427,
+    19.60139
+  ],
+  "founded": "2001",
+  "web": "http://www.wste.edu.pl/",
+  "references": [
+    "eter:PL0416",
+    "ror:https://ror.org/00gkm5b90",
+    "whed:IAU-021544"
+  ],
+  "approximatePopulation": 311,
+  "shortName": "WSTiE",
+  "campuses": [
+    {
+      "id": "sucha-beskidzka",
+      "type": "primary",
+      "name": "Sucha Beskidzka",
+      "city": "Sucha Beskidzka",
+      "coord": [
+        49.746427,
+        19.60139
+      ],
+      "region": "eunuts3:PL219"
+    },
+    {
+      "id": "krakow",
+      "name": "Kraków",
+      "city": "Kraków",
+      "region": "eunuts3:PL213",
+      "coord": [
+        50.058171,
+        19.937223
+      ]
+    }
+  ]
+}

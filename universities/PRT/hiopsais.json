@@ -1,0 +1,20 @@
+{
+  "id": "hiopsais",
+  "name": "Higher Institute of Police Sciences and Internal Security",
+  "nameLocal": "Instituto Superior de Ciências Policiais e Segurança Interna",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1349-040",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.704298,
+    -9.178399
+  ],
+  "founded": "1966",
+  "web": "http://www.iscpsi.pt",
+  "references": [
+    "eter:PT0039",
+    "ror:https://ror.org/0307h0f23"
+  ],
+  "approximatePopulation": 227
+}

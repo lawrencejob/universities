@@ -1,0 +1,55 @@
+{
+  "id": "thomas-more-kempen",
+  "name": "Thomas More Kempen",
+  "nameLocal": "Thomas More Kempen",
+  "countryIsoAlpha3": "BEL",
+  "address": "Geel\n2440",
+  "city": "Geel",
+  "region": "eunuts3:BE213",
+  "coord": [
+    51.177663,
+    4.995757
+  ],
+  "founded": "1995",
+  "web": "http://www.thomasmore.be",
+  "references": [
+    "eter:BE0075",
+    "ror:https://ror.org/04e7kpf57",
+    "whed:IAU-010171"
+  ],
+  "approximatePopulation": 8537,
+  "shortName": "Thomas More",
+  "campuses": [
+    {
+      "id": "geel",
+      "type": "primary",
+      "name": "Geel",
+      "city": "Geel",
+      "coord": [
+        51.177663,
+        4.995757
+      ],
+      "region": "eunuts3:BE213"
+    },
+    {
+      "id": "lier",
+      "name": "Lier",
+      "city": "Lier",
+      "region": "eunuts3:BE212",
+      "coord": [
+        51.134005,
+        4.566377
+      ]
+    },
+    {
+      "id": "turnhout",
+      "name": "Turnhout",
+      "city": "Turnhout",
+      "region": "eunuts3:BE213",
+      "coord": [
+        51.317199,
+        4.928572
+      ]
+    }
+  ]
+}

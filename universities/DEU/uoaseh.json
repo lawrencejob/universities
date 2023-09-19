@@ -1,0 +1,55 @@
+{
+  "id": "uoaseh",
+  "name": "University of Applied Sciences Europe (Campus Hamburg)",
+  "nameLocal": "EBC Hochschule Hamburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n20354",
+  "city": "Hamburg",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.557636,
+    9.991905
+  ],
+  "founded": "2009",
+  "web": "https://www.eso.de/marken/unsere-hochschulen/ebc-hochschule/",
+  "references": [
+    "eter:DE0280",
+    "ror:https://ror.org/04w49ae90",
+    "whed:IAU-004842"
+  ],
+  "approximatePopulation": 368,
+  "shortName": "EBC",
+  "campuses": [
+    {
+      "id": "hamburg",
+      "type": "primary",
+      "name": "Hamburg",
+      "city": "Hamburg",
+      "coord": [
+        53.557636,
+        9.991905
+      ],
+      "region": "eunuts3:DE600"
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "city": "Berlin",
+      "region": "eunuts3:DE300",
+      "coord": [
+        52.485648,
+        13.35447
+      ]
+    },
+    {
+      "id": "duesseldorf",
+      "name": "Düsseldorf",
+      "city": "Düsseldorf",
+      "region": "eunuts3:DEA11",
+      "coord": [
+        51.230478,
+        6.803266
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "erfurt-university-of-applied-sciences",
+  "name": "Erfurt University of Applied Sciences",
+  "nameLocal": "Fachhochschule Erfurt",
+  "countryIsoAlpha3": "DEU",
+  "address": "Erfurt\n99085",
+  "city": "Erfurt",
+  "region": "eunuts3:DEG01",
+  "coord": [
+    50.984846,
+    11.04151
+  ],
+  "founded": "1991",
+  "web": "https://www.fh-erfurt.de/en/",
+  "references": [
+    "eter:DE0370",
+    "ror:https://ror.org/01hkc4630",
+    "whed:IAU-004937"
+  ],
+  "approximatePopulation": 4052,
+  "shortName": "FHE"
+}

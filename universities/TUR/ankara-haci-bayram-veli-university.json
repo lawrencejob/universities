@@ -1,0 +1,20 @@
+{
+  "id": "ankara-haci-bayram-veli-university",
+  "name": "Ankara Haci Bayram Veli University",
+  "nameLocal": "Ankara Hacı Bayram Veli Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06570",
+  "city": "Ankara",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.91751846,
+    32.84260691
+  ],
+  "founded": "2018",
+  "web": "https://hacibayram.edu.tr",
+  "references": [
+    "eter:TR0205",
+    "ror:https://ror.org/05mskc574"
+  ],
+  "approximatePopulation": 25185
+}

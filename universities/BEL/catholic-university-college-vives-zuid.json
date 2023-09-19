@@ -1,0 +1,65 @@
+{
+  "id": "catholic-university-college-vives-zuid",
+  "name": "Catholic University College Vives Zuid",
+  "nameLocal": "Katholieke Hogeschool Vives Zuid",
+  "countryIsoAlpha3": "BEL",
+  "address": "Kortrijk\n8500",
+  "city": "Kortrijk",
+  "region": "eunuts3:BE254",
+  "coord": [
+    50.815474,
+    3.27184
+  ],
+  "founded": "1995",
+  "web": "http://www.vives.be",
+  "references": [
+    "eter:BE0080",
+    "ror:https://ror.org/02rnb8t27",
+    "whed:IAU-010170"
+  ],
+  "approximatePopulation": 10996,
+  "shortName": "K",
+  "campuses": [
+    {
+      "id": "kortrijk",
+      "type": "primary",
+      "name": "Kortrijk",
+      "city": "Kortrijk",
+      "coord": [
+        50.815474,
+        3.27184
+      ],
+      "region": "eunuts3:BE254"
+    },
+    {
+      "id": "roeselare",
+      "name": "Roeselare",
+      "city": "Roeselare",
+      "region": "eunuts3:BE256",
+      "coord": [
+        50.939208,
+        3.119447
+      ]
+    },
+    {
+      "id": "tielt",
+      "name": "Tielt",
+      "city": "Tielt",
+      "region": "eunuts3:BE257",
+      "coord": [
+        50.996868,
+        3.328529
+      ]
+    },
+    {
+      "id": "torhout",
+      "name": "Torhout",
+      "city": "Torhout",
+      "region": "eunuts3:BE251",
+      "coord": [
+        51.068535,
+        3.106745
+      ]
+    }
+  ]
+}

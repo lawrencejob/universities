@@ -1,0 +1,22 @@
+{
+  "id": "mus-alparslan-university",
+  "name": "Muş Alparslan University",
+  "nameLocal": "Muş Alparslan Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Muş\n49250",
+  "city": "Muş",
+  "region": "eunuts3:TRB22",
+  "coord": [
+    38.770243,
+    41.426741
+  ],
+  "founded": "2007",
+  "web": "http://www.alparslan.edu.tr/",
+  "references": [
+    "eter:TR0078",
+    "ror:https://ror.org/009axq942",
+    "whed:IAU-012252"
+  ],
+  "approximatePopulation": 9510,
+  "shortName": "MŞÜ"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "institute-for-education",
+  "name": "Institute for Education",
+  "nameLocal": "Institute for Education",
+  "countryIsoAlpha3": "MLT",
+  "address": "Pembroke\nPBK 1990",
+  "city": "Pembroke",
+  "region": "eunuts3:MT001",
+  "coord": [
+    35.9340835,
+    14.4711828
+  ],
+  "founded": "2015",
+  "web": "https://instituteforeducation.gov.mt/en/Pages/default.aspx",
+  "references": [
+    "eter:MT0004"
+  ],
+  "approximatePopulation": 316,
+  "shortName": "IfE"
+}

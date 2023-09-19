@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-palermo",
+  "name": "Academy of fine arts of Palermo",
+  "nameLocal": "Accademia delle Belle Arti di Palermo",
+  "countryIsoAlpha3": "ITA",
+  "address": "Palermo\n90134",
+  "city": "Palermo",
+  "region": "eunuts3:ITG12",
+  "coord": [
+    38.115586,
+    13.352799
+  ],
+  "founded": "1923",
+  "web": "http://www.accademiadipalermo.it",
+  "references": [
+    "eter:IT0109",
+    "ror:https://ror.org/03en4zh39"
+  ],
+  "approximatePopulation": 1531
+}

@@ -1,0 +1,21 @@
+{
+  "id": "nursing-school-of-coimbra",
+  "name": "Nursing School of Coimbra",
+  "nameLocal": "Escola Superior de Enfermagem de Coimbra",
+  "countryIsoAlpha3": "PRT",
+  "address": "Coimbra\n3046-851",
+  "city": "Coimbra",
+  "region": "eunuts3:PT16E",
+  "coord": [
+    40.197872,
+    -8.461715
+  ],
+  "founded": "2004",
+  "web": "http://www.esenfc.pt/",
+  "references": [
+    "eter:PT0032",
+    "ror:https://ror.org/05sbeh252",
+    "whed:IAU-004577"
+  ],
+  "approximatePopulation": 1809
+}

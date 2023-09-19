@@ -1,0 +1,76 @@
+{
+  "id": "politecnico-di-milano",
+  "name": "Politecnico di Milano",
+  "nameLocal": "Politecnico di MILANO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20133",
+  "city": "Milano",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.478467,
+    9.228464
+  ],
+  "founded": "1863",
+  "web": "http://www.polimi.it",
+  "references": [
+    "eter:IT0035",
+    "ror:https://ror.org/01nffqt88",
+    "whed:IAU-013581",
+    "eualliance:INT6029"
+  ],
+  "approximatePopulation": 49292,
+  "shortName": "POLIMI",
+  "campuses": [
+    {
+      "id": "milano",
+      "type": "primary",
+      "name": "Milano",
+      "city": "Milano",
+      "coord": [
+        45.478467,
+        9.228464
+      ],
+      "region": "eunuts3:ITC4C"
+    },
+    {
+      "id": "como",
+      "name": "Como",
+      "city": "Como",
+      "region": "eunuts3:ITC42",
+      "coord": [
+        45.801805,
+        9.095145
+      ]
+    },
+    {
+      "id": "lecco",
+      "name": "Lecco",
+      "city": "Lecco",
+      "region": "eunuts3:ITC43",
+      "coord": [
+        45.849094,
+        9.396294
+      ]
+    },
+    {
+      "id": "mantova",
+      "name": "Mantova",
+      "city": "Mantova",
+      "region": "eunuts3:ITC4B",
+      "coord": [
+        45.16068,
+        10.789307
+      ]
+    },
+    {
+      "id": "piacenza",
+      "name": "Piacenza",
+      "city": "Piacenza",
+      "region": "eunuts3:ITH51",
+      "coord": [
+        45.048109,
+        9.701566
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "paris-dauphine-university",
+  "name": "Paris Dauphine University",
+  "nameLocal": "Université Paris-Dauphine",
+  "countryIsoAlpha3": "FRA",
+  "address": "Paris\n75775",
+  "city": "Paris",
+  "region": "eunuts3:FR101",
+  "coord": [
+    48.8710687402,
+    2.27469249327
+  ],
+  "founded": "1968",
+  "web": "http://www.dauphine.fr/",
+  "references": [
+    "eter:FR0173",
+    "ror:https://ror.org/052bz7812",
+    "whed:IAU-026990-019797"
+  ],
+  "approximatePopulation": 9952,
+  "shortName": "Paris-Dauphine"
+}

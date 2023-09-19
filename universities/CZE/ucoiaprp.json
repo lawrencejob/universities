@@ -1,0 +1,22 @@
+{
+  "id": "ucoiaprp",
+  "name": "University College of International and Public Relations, Prague",
+  "nameLocal": "Vysoká škola mezinárodních a veřejných vztahů Praha, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n150 00",
+  "city": "Prague",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.071569,
+    14.370732
+  ],
+  "founded": "2002",
+  "web": "http://vsmvv.cz/en/",
+  "references": [
+    "eter:CZ0048",
+    "ror:https://ror.org/05jgjfc59",
+    "whed:IAU-021089"
+  ],
+  "approximatePopulation": 606,
+  "shortName": "VMVV"
+}

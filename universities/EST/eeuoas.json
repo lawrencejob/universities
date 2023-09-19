@@ -1,0 +1,45 @@
+{
+  "id": "eeuoas",
+  "name": "Estonian Entrepreneurship University of Applied Sciences",
+  "nameLocal": "Eesti Ettevõtluskõrgkool Mainor",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n11415",
+  "city": "Tallinn",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.422703,
+    24.800068
+  ],
+  "founded": "1992",
+  "web": "http://www.eek.ee",
+  "references": [
+    "eter:EE0005",
+    "ror:https://ror.org/02d12kw26",
+    "whed:IAU-004415"
+  ],
+  "approximatePopulation": 1636,
+  "shortName": "EEMK",
+  "campuses": [
+    {
+      "id": "tallinn",
+      "type": "primary",
+      "name": "Tallinn",
+      "city": "Tallinn",
+      "coord": [
+        59.422703,
+        24.800068
+      ],
+      "region": "eunuts3:EE001"
+    },
+    {
+      "id": "tartu",
+      "name": "Tartu",
+      "city": "Tartu",
+      "region": "eunuts3:EE008",
+      "coord": [
+        58.376805,
+        26.71675
+      ]
+    }
+  ]
+}

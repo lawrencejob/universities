@@ -1,0 +1,45 @@
+{
+  "id": "frederick-university",
+  "name": "Frederick University",
+  "nameLocal": "Πανεπιστήμιο Frederick",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n1036",
+  "city": "Nicosia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.179472,
+    33.380417
+  ],
+  "founded": "2007",
+  "web": "http://www.frederick.ac.cy",
+  "references": [
+    "eter:CY0005",
+    "ror:https://ror.org/05d8tf882",
+    "whed:IAU-006420"
+  ],
+  "approximatePopulation": 4774,
+  "shortName": "FRED UNIV.",
+  "campuses": [
+    {
+      "id": "nicosia",
+      "type": "primary",
+      "name": "Nicosia",
+      "city": "Nicosia",
+      "coord": [
+        35.179472,
+        33.380417
+      ],
+      "region": "eunuts3:CY000"
+    },
+    {
+      "id": "limassol",
+      "name": "Limassol",
+      "city": "Limassol",
+      "region": "eunuts3:CY000",
+      "coord": [
+        34.6961,
+        33.016532
+      ]
+    }
+  ]
+}

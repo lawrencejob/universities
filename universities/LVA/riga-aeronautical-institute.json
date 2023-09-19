@@ -1,0 +1,22 @@
+{
+  "id": "riga-aeronautical-institute",
+  "name": "Riga Aeronautical Institute",
+  "nameLocal": "Rigas Aeronavigacijas instituts",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1058",
+  "city": "Riga",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.895035,
+    24.084079
+  ],
+  "founded": "1992",
+  "web": "http://www.rai.lv",
+  "references": [
+    "eter:LV0027",
+    "ror:https://ror.org/03zjsm671",
+    "whed:IAU-013998"
+  ],
+  "approximatePopulation": 325,
+  "shortName": "RAI"
+}

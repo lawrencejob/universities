@@ -1,0 +1,21 @@
+{
+  "id": "george-enescu-national-university-of-arts",
+  "name": "\"George Enescu\" National University of Arts",
+  "nameLocal": "Universitatea Națională de Arte „George Enescu” din Iasi",
+  "countryIsoAlpha3": "ROU",
+  "address": "Iaşi\n700126",
+  "city": "Iaşi",
+  "region": "eunuts3:RO213",
+  "coord": [
+    47.164557,
+    27.578012
+  ],
+  "founded": "1860",
+  "web": "http://www.arteiasi.ro",
+  "references": [
+    "eter:RO0028",
+    "ror:https://ror.org/05nxbvr71",
+    "whed:IAU-019402"
+  ],
+  "shortName": "UNAGE"
+}

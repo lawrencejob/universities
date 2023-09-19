@@ -1,0 +1,46 @@
+{
+  "id": "new-bulgarian-university",
+  "name": "New Bulgarian University",
+  "nameLocal": "Нов Български Университет",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.677864,
+    23.252694
+  ],
+  "founded": "1991",
+  "web": "https://www.nbu.bg/en",
+  "references": [
+    "eter:BG0038",
+    "ror:https://ror.org/002qhr126",
+    "whed:IAU-012896",
+    "eualliance:INT6031"
+  ],
+  "approximatePopulation": 10895,
+  "shortName": "NBU",
+  "campuses": [
+    {
+      "id": "sofia",
+      "type": "primary",
+      "name": "Sofia",
+      "city": "Sofia",
+      "coord": [
+        42.677864,
+        23.252694
+      ],
+      "region": "eunuts3:BG411"
+    },
+    {
+      "id": "dobrich",
+      "name": "Dobrich",
+      "city": "Dobrich",
+      "region": "eunuts3:BG332",
+      "coord": [
+        43.57304,
+        27.825812
+      ]
+    }
+  ]
+}

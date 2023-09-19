@@ -1,0 +1,55 @@
+{
+  "id": "howest-university-college-west-vlaanderen",
+  "name": "Howest, University College West Vlaanderen",
+  "nameLocal": "Hogeschool West-Vlaanderen",
+  "countryIsoAlpha3": "BEL",
+  "address": "Kortrijk\n8500",
+  "city": "Kortrijk",
+  "region": "eunuts3:BE254",
+  "coord": [
+    50.821961,
+    3.250421
+  ],
+  "founded": "1995",
+  "web": "http://www.howest.be",
+  "references": [
+    "eter:BE0071",
+    "ror:https://ror.org/00fy5v859",
+    "whed:IAU-007487"
+  ],
+  "approximatePopulation": 7343,
+  "shortName": "Howest",
+  "campuses": [
+    {
+      "id": "kortrijk",
+      "type": "primary",
+      "name": "Kortrijk",
+      "city": "Kortrijk",
+      "coord": [
+        50.821961,
+        3.250421
+      ],
+      "region": "eunuts3:BE254"
+    },
+    {
+      "id": "brugge",
+      "name": "Brugge",
+      "city": "Brugge",
+      "region": "eunuts3:BE251",
+      "coord": [
+        51.19514,
+        3.214727
+      ]
+    },
+    {
+      "id": "oostende",
+      "name": "Oostende",
+      "city": "Oostende",
+      "region": "eunuts3:BE255",
+      "coord": [
+        51.220182,
+        2.924749
+      ]
+    }
+  ]
+}

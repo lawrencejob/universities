@@ -1,0 +1,44 @@
+{
+  "id": "hwtk-university-of-applied-sciences-in-berlin",
+  "name": "HWTK University of Applied Sciences in Berlin",
+  "nameLocal": "Hochschule für Wirtschaft, Technik und Kultur Berlin (HWTK)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10963",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.505033,
+    13.377842
+  ],
+  "founded": "2011",
+  "web": "https://www.hwtk.de/en/",
+  "references": [
+    "eter:DE0412",
+    "whed:IAU-023131"
+  ],
+  "approximatePopulation": 645,
+  "shortName": "HWTK",
+  "campuses": [
+    {
+      "id": "berlin",
+      "type": "primary",
+      "name": "Berlin",
+      "city": "Berlin",
+      "coord": [
+        52.505033,
+        13.377842
+      ],
+      "region": "eunuts3:DE300"
+    },
+    {
+      "id": "baden-baden",
+      "name": "Baden-Baden",
+      "city": "Baden-Baden",
+      "region": "eunuts3:DE121",
+      "coord": [
+        48.778962,
+        8.197697
+      ]
+    }
+  ]
+}

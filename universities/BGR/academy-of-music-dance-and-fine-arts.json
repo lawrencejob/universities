@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-music-dance-and-fine-arts",
+  "name": "Academy of Music, Dance and Fine Arts",
+  "nameLocal": "Академия за музикално, танцово и изобразително изкуство",
+  "countryIsoAlpha3": "BGR",
+  "address": "Plovdiv\n4000",
+  "city": "Plovdiv",
+  "region": "eunuts3:BG421",
+  "coord": [
+    42.147571,
+    24.751333
+  ],
+  "founded": "1972",
+  "web": "https://aec-music.eu/member/academy-of-music-dance-and-fine-arts-prof-asen-diamandiev",
+  "references": [
+    "eter:BG0021",
+    "ror:https://ror.org/05m7h6793",
+    "whed:IAU-000717"
+  ],
+  "approximatePopulation": 835
+}

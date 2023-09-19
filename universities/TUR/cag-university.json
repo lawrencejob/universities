@@ -1,0 +1,21 @@
+{
+  "id": "cag-university",
+  "name": "Çağ University",
+  "nameLocal": "Çağ Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Mersin\n33800",
+  "city": "Mersin",
+  "region": "eunuts3:TR622",
+  "coord": [
+    36.975726,
+    35.07697
+  ],
+  "founded": "1997",
+  "web": "https://www.cag.edu.tr/en",
+  "references": [
+    "eter:TR0115",
+    "ror:https://ror.org/00nt6ka44",
+    "whed:IAU-002030"
+  ],
+  "approximatePopulation": 4855
+}

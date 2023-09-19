@@ -1,0 +1,22 @@
+{
+  "id": "mannheim-university-of-music-and-performing-arts",
+  "name": "Mannheim University of Music and Performing Arts",
+  "nameLocal": "Staatliche Hochschule für Musik und Darstellende Kunst Mannheim",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mannheim\n68161",
+  "city": "Mannheim",
+  "region": "eunuts3:DE126",
+  "coord": [
+    49.483896,
+    8.470781
+  ],
+  "founded": "1971",
+  "web": "http://www.muho-mannheim.de",
+  "references": [
+    "eter:DE0137",
+    "ror:https://ror.org/01w09y597",
+    "whed:IAU-015809"
+  ],
+  "approximatePopulation": 603,
+  "shortName": "MUHO"
+}

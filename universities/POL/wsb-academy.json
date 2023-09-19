@@ -1,0 +1,21 @@
+{
+  "id": "wsb-academy",
+  "name": "WSB Academy",
+  "nameLocal": "Akademia WSB",
+  "countryIsoAlpha3": "POL",
+  "address": "Dąbrowa Górnicza\n41-300",
+  "city": "Dąbrowa Górnicza",
+  "region": "eunuts3:PL22B",
+  "coord": [
+    50.326409,
+    19.191704
+  ],
+  "founded": "1995",
+  "web": "http://www.wsb.edu.pl/",
+  "references": [
+    "eter:PL0261",
+    "whed:IAU-021396"
+  ],
+  "approximatePopulation": 10666,
+  "shortName": "WSB"
+}

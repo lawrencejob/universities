@@ -1,0 +1,44 @@
+{
+  "id": "iototeelc",
+  "name": "Institute of Theology of the Estonian Evangelical Lutheran Church",
+  "nameLocal": "EELK Usuteaduse Instituut",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n10123",
+  "city": "Tallinn",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.438315,
+    24.74665
+  ],
+  "founded": "1946",
+  "web": "http://ui.eelk.ee",
+  "references": [
+    "eter:EE0032",
+    "ror:https://ror.org/01k5wet88"
+  ],
+  "approximatePopulation": 127,
+  "shortName": "EELKUI",
+  "campuses": [
+    {
+      "id": "tallinn",
+      "type": "primary",
+      "name": "Tallinn",
+      "city": "Tallinn",
+      "coord": [
+        59.438315,
+        24.74665
+      ],
+      "region": "eunuts3:EE001"
+    },
+    {
+      "id": "tartu",
+      "name": "Tartu",
+      "city": "Tartu",
+      "region": "eunuts3:EE008",
+      "coord": [
+        58.388708,
+        26.723676
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "juraj-dobrila-university-of-pula",
+  "name": "Juraj Dobrila University of Pula",
+  "nameLocal": "Sveučilište Jurja Dobrile u Puli",
+  "countryIsoAlpha3": "HRV",
+  "address": "Pula\n52100",
+  "city": "Pula",
+  "region": "eunuts3:HR036",
+  "coord": [
+    44.867386,
+    13.854182
+  ],
+  "founded": "2006",
+  "web": "http://www.unipu.hr",
+  "references": [
+    "eter:HR0002",
+    "ror:https://ror.org/006ks2460",
+    "whed:IAU-016004"
+  ],
+  "approximatePopulation": 3285,
+  "shortName": "UNIPU"
+}

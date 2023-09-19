@@ -1,0 +1,21 @@
+{
+  "id": "hsoelamsik",
+  "name": "Higher School of Economics, Law and Medical Sciences in Kielce",
+  "nameLocal": "Wyższa Szkoła Ekonomii, Prawa i Nauk Medycznych im. prof. Edwarda Lipińskiego w Kielcach",
+  "countryIsoAlpha3": "POL",
+  "address": "Kielce\n25-734",
+  "city": "Kielce",
+  "region": "eunuts3:PL721",
+  "coord": [
+    50.866966,
+    20.602115
+  ],
+  "founded": "1997",
+  "web": "http://www.wseip.edu.pl/",
+  "references": [
+    "eter:PL0283",
+    "ror:https://ror.org/004cg6a95",
+    "whed:IAU-021418"
+  ],
+  "approximatePopulation": 2701
+}

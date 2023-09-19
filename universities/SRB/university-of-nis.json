@@ -1,0 +1,64 @@
+{
+  "id": "university-of-nis",
+  "name": "University of Niš",
+  "nameLocal": "Универзитет У Нишу",
+  "countryIsoAlpha3": "SRB",
+  "address": "Niš\n18106",
+  "city": "Niš",
+  "region": "eunuts3:RS225",
+  "coord": [
+    43.322752,
+    21.893364
+  ],
+  "founded": "1965",
+  "web": "https://www.ni.ac.rs/en/",
+  "references": [
+    "eter:RS0003",
+    "ror:https://ror.org/00965bg92",
+    "whed:IAU-020698"
+  ],
+  "approximatePopulation": 19412,
+  "campuses": [
+    {
+      "id": "nis",
+      "type": "primary",
+      "name": "Niš",
+      "city": "Niš",
+      "coord": [
+        43.322752,
+        21.893364
+      ],
+      "region": "eunuts3:RS225"
+    },
+    {
+      "id": "leskovac",
+      "name": "Leskovac",
+      "city": "Leskovac",
+      "region": "eunuts3:RS224",
+      "coord": [
+        42.996407,
+        21.952629
+      ]
+    },
+    {
+      "id": "vranje",
+      "name": "Vranje",
+      "city": "Vranje",
+      "region": "eunuts3:RS228",
+      "coord": [
+        42.552736,
+        21.89532
+      ]
+    },
+    {
+      "id": "krusevac",
+      "name": "Kruševac",
+      "city": "Kruševac",
+      "region": "eunuts3:RS216",
+      "coord": [
+        43.580889,
+        21.328101
+      ]
+    }
+  ]
+}

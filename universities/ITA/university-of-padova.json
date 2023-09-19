@@ -1,0 +1,96 @@
+{
+  "id": "university-of-padova",
+  "name": "University of Padova",
+  "nameLocal": "Università degli Studi di PADOVA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Padua\n35122",
+  "city": "Padua",
+  "region": "eunuts3:ITH36",
+  "coord": [
+    45.406774,
+    11.877274
+  ],
+  "founded": "1222",
+  "web": "http://www.unipd.it",
+  "references": [
+    "eter:IT0050",
+    "ror:https://ror.org/00240q980",
+    "whed:IAU-018788",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 67229,
+  "shortName": "UNIPD",
+  "campuses": [
+    {
+      "id": "padua",
+      "type": "primary",
+      "name": "Padua",
+      "city": "Padua",
+      "coord": [
+        45.406774,
+        11.877274
+      ],
+      "region": "eunuts3:ITH36"
+    },
+    {
+      "id": "venice",
+      "name": "Venice",
+      "city": "Venice",
+      "region": "eunuts3:ITH35",
+      "coord": [
+        45.437467,
+        12.337941
+      ]
+    },
+    {
+      "id": "rovigo",
+      "name": "Rovigo",
+      "city": "Rovigo",
+      "region": "eunuts3:ITH37",
+      "coord": [
+        45.084735,
+        11.783722
+      ]
+    },
+    {
+      "id": "vicenza",
+      "name": "Vicenza",
+      "city": "Vicenza",
+      "region": "eunuts3:ITH32",
+      "coord": [
+        45.545754,
+        11.548824
+      ]
+    },
+    {
+      "id": "bressanone",
+      "name": "Bressanone",
+      "city": "Bressanone",
+      "region": "eunuts3:ITH10",
+      "coord": [
+        46.719788,
+        11.652549
+      ]
+    },
+    {
+      "id": "san-vito-di-cadore",
+      "name": "San Vito Di Cadore",
+      "city": "San Vito Di Cadore",
+      "region": "eunuts3:ITH33",
+      "coord": [
+        46.454712,
+        12.213608
+      ]
+    },
+    {
+      "id": "treviso",
+      "name": "Treviso",
+      "city": "Treviso",
+      "region": "eunuts3:ITH34",
+      "coord": [
+        45.664222,
+        12.249101
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ccwpsuomio",
+  "name": "Cavalry Captain Witold Pilecki State University of Malopolska in Oświęcim",
+  "nameLocal": "Małopolska Uczelnia Państwowa im. rotmistrza Witolda Pileckiego w Oświęcimiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Oswiecim\n32-600",
+  "city": "Oswiecim",
+  "region": "eunuts3:PL21A",
+  "coord": [
+    50.025934,
+    19.198225
+  ],
+  "founded": "2005",
+  "web": "http://www.uczelnia.pwsz-oswiecim.edu.pl/",
+  "references": [
+    "eter:PL0114",
+    "ror:https://ror.org/01tq31x15",
+    "whed:IAU-013346"
+  ],
+  "approximatePopulation": 1994
+}

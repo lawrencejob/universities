@@ -1,0 +1,22 @@
+{
+  "id": "fliedner-fachhochschule-duesseldorf-priv",
+  "name": "Fliedner Fachhochschule Düsseldorf (Priv. )",
+  "nameLocal": "Fliedner Fachhochschule Düsseldorf (Priv. )",
+  "countryIsoAlpha3": "DEU",
+  "address": "Düsseldorf\n40489",
+  "city": "Düsseldorf",
+  "region": "eunuts3:DEA11",
+  "coord": [
+    51.299193,
+    6.748032
+  ],
+  "founded": "2011",
+  "web": "http://www.fliedner-fachhochschule.de/",
+  "references": [
+    "eter:DE0441",
+    "ror:https://ror.org/036f7qt17",
+    "whed:IAU-023117"
+  ],
+  "approximatePopulation": 1720,
+  "shortName": "FFH"
+}

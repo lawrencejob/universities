@@ -1,23 +1,22 @@
 {
   "id": "university-of-bern",
   "name": "University of Bern",
-  "shortName": "UniBE",
-  "web": "https://unibe.ch",
-  "founded": "1834",
-  "approximatePopulation": 11419,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    46.95049,
-    7.4381
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universität Bern",
   "countryIsoAlpha3": "CHE",
-  "nearestCity": "Bern",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Bern\n3012",
+  "city": "Bern",
+  "region": "eunuts3:CH021",
+  "coord": [
+    46.950184,
+    7.436951
+  ],
+  "founded": "1834",
+  "web": "http://www.unibe.ch",
+  "references": [
+    "eter:CH0002",
+    "ror:https://ror.org/02k7v4d05",
+    "whed:IAU-019316"
+  ],
+  "approximatePopulation": 14959,
+  "shortName": "UNIBE"
 }

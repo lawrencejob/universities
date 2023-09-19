@@ -1,0 +1,20 @@
+{
+  "id": "eesuc",
+  "name": "EFFECTUS - Entrepreneurial Studies - University College",
+  "nameLocal": "EFFECTUS poduzetnički studij - visoko učilište",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "Zagreb",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.815793,
+    16.009183
+  ],
+  "founded": "2010",
+  "web": "http://www.effectus-uciliste.eu",
+  "references": [
+    "eter:HR0036",
+    "whed:IAU-022652"
+  ],
+  "approximatePopulation": 437
+}

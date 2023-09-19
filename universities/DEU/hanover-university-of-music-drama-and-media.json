@@ -1,0 +1,22 @@
+{
+  "id": "hanover-university-of-music-drama-and-media",
+  "name": "Hanover University of Music, Drama and Media",
+  "nameLocal": "Hochschule für Musik, Theater und Medien Hannover",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hannover\n31001",
+  "city": "Hannover",
+  "region": "eunuts3:DE929",
+  "coord": [
+    52.377308,
+    9.754182
+  ],
+  "founded": "1897",
+  "web": "https://www.hmtm-hannover.de/de/start/",
+  "references": [
+    "eter:DE0162",
+    "ror:https://ror.org/00x67m532",
+    "whed:IAU-007426"
+  ],
+  "approximatePopulation": 1453,
+  "shortName": "Hmtm-Hannover"
+}

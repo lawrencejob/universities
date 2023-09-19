@@ -1,0 +1,19 @@
+{
+  "id": "portuguese-red-cross-alto-tamega-nursing-school",
+  "name": "Portuguese Red Cross Alto Tâmega Nursing School",
+  "nameLocal": "Escola Superior de Saúde Cruz Vermelha Portuguesa - Alto Tâmega",
+  "countryIsoAlpha3": "PRT",
+  "address": "Outeiro Seco\n5400-673",
+  "city": "Outeiro Seco",
+  "region": "eunuts3:PT11B",
+  "coord": [
+    41.781102,
+    -7.447958
+  ],
+  "founded": "2019",
+  "web": "https://esecvpaltotamega.pt/",
+  "references": [
+    "eter:PT0145"
+  ],
+  "approximatePopulation": 339
+}

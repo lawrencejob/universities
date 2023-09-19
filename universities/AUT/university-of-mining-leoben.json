@@ -1,0 +1,23 @@
+{
+  "id": "university-of-mining-leoben",
+  "name": "University of Mining Leoben",
+  "nameLocal": "Montanuniversität Leoben",
+  "countryIsoAlpha3": "AUT",
+  "address": "Leoben\n8700",
+  "city": "Leoben",
+  "region": "eunuts3:AT223",
+  "coord": [
+    47.384744,
+    15.093039
+  ],
+  "founded": "1904",
+  "web": "http://www.unileoben.ac.at",
+  "references": [
+    "eter:AT0007",
+    "ror:https://ror.org/02fhfw393",
+    "whed:IAU-012045",
+    "eualliance:INT6034"
+  ],
+  "approximatePopulation": 2877,
+  "shortName": "MU Leoben"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-sassari-luigi-canepa",
+  "name": "Music Conservatory of SASSARI \"Luigi Canepa\"",
+  "nameLocal": "Conservatorio di SASSARI \"Luigi Canepa\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Sassari\n07100",
+  "city": "Sassari",
+  "region": "eunuts3:ITG2D",
+  "coord": [
+    40.730462,
+    8.565386
+  ],
+  "founded": "1962",
+  "web": "http://www.conservatorio.sassari.it",
+  "references": [
+    "eter:IT0186",
+    "ror:https://ror.org/01etzjr60"
+  ],
+  "approximatePopulation": 286
+}

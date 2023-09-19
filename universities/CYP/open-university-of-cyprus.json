@@ -1,0 +1,22 @@
+{
+  "id": "open-university-of-cyprus",
+  "name": "Open University of Cyprus",
+  "nameLocal": "Ανοικτό Πανεπιστήμιο Κύπρου",
+  "countryIsoAlpha3": "CYP",
+  "address": "Latsia\n2252",
+  "city": "Latsia",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.113244,
+    33.377391
+  ],
+  "founded": "2002",
+  "web": "http://www.ouc.ac.cy",
+  "references": [
+    "eter:CY0002",
+    "ror:https://ror.org/033sm2k57",
+    "whed:IAU-013098"
+  ],
+  "approximatePopulation": 3718,
+  "shortName": "OUC"
+}

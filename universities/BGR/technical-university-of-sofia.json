@@ -1,0 +1,66 @@
+{
+  "id": "technical-university-of-sofia",
+  "name": "Technical University of Sofia",
+  "nameLocal": "Технически Университет - София",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "Sofia",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.657061,
+    23.355109
+  ],
+  "founded": "1945",
+  "web": "http://www.tu-sofia.bg/",
+  "references": [
+    "eter:BG0029",
+    "ror:https://ror.org/052prhs50",
+    "whed:IAU-016301-016302",
+    "eualliance:INT6036"
+  ],
+  "approximatePopulation": 12995,
+  "shortName": "TU - Sofia",
+  "campuses": [
+    {
+      "id": "sofia",
+      "type": "primary",
+      "name": "Sofia",
+      "city": "Sofia",
+      "coord": [
+        42.657061,
+        23.355109
+      ],
+      "region": "eunuts3:BG411"
+    },
+    {
+      "id": "plovdiv",
+      "name": "Plovdiv",
+      "city": "Plovdiv",
+      "region": "eunuts3:BG421",
+      "coord": [
+        42.1382,
+        24.749
+      ]
+    },
+    {
+      "id": "sliven",
+      "name": "Sliven",
+      "city": "Sliven",
+      "region": "eunuts3:BG342",
+      "coord": [
+        42.675614,
+        26.34085
+      ]
+    },
+    {
+      "id": "stara-zagora",
+      "name": "Stara Zagora",
+      "city": "Stara Zagora",
+      "region": "eunuts3:BG344",
+      "coord": [
+        42.422118,
+        25.632497
+      ]
+    }
+  ]
+}

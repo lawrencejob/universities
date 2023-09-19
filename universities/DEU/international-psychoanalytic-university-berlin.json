@@ -1,0 +1,22 @@
+{
+  "id": "international-psychoanalytic-university-berlin",
+  "name": "International Psychoanalytic University Berlin",
+  "nameLocal": "International Psychoanalytic University Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10555",
+  "city": "Berlin",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.523483,
+    13.342501
+  ],
+  "founded": "2009",
+  "web": "http://www.ipu-berlin.de/",
+  "references": [
+    "eter:DE0413",
+    "ror:https://ror.org/00b6j6x40",
+    "whed:IAU-009568"
+  ],
+  "approximatePopulation": 777,
+  "shortName": "IPU"
+}

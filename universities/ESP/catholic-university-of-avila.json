@@ -1,0 +1,55 @@
+{
+  "id": "catholic-university-of-avila",
+  "name": "Catholic University of Avila",
+  "nameLocal": "Universidad Católica Santa Teresa de Jesús de Ávila",
+  "countryIsoAlpha3": "ESP",
+  "address": "Ávila\n05005",
+  "city": "Ávila",
+  "region": "eunuts3:ES411",
+  "coord": [
+    40.665578,
+    -4.701209
+  ],
+  "founded": "1996",
+  "web": "http://www.ucavila.es",
+  "references": [
+    "eter:ES0054",
+    "ror:https://ror.org/05wa62164",
+    "whed:IAU-017285"
+  ],
+  "approximatePopulation": 4200,
+  "shortName": "UCAV",
+  "campuses": [
+    {
+      "id": "avila",
+      "type": "primary",
+      "name": "Ávila",
+      "city": "Ávila",
+      "coord": [
+        40.665578,
+        -4.701209
+      ],
+      "region": "eunuts3:ES411"
+    },
+    {
+      "id": "santa-cruz-de-bezana",
+      "name": "Santa Cruz de Bezana",
+      "city": "Santa Cruz de Bezana",
+      "region": "eunuts3:ES130",
+      "coord": [
+        43.442582,
+        -3.902432
+      ]
+    },
+    {
+      "id": "valladolid",
+      "name": "Valladolid",
+      "city": "Valladolid",
+      "region": "eunuts3:ES418",
+      "coord": [
+        41.652217,
+        -4.724513
+      ]
+    }
+  ]
+}
