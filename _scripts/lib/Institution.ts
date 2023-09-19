@@ -1,21 +1,24 @@
 import { HasPlace } from "./HasPlace.js";
 import { IsoAlpha3Country } from "./iso-alpha3-countries.js";
 
-type AllowableReferenceTypes = "ukprn" | "opeid" | "usunitid";
+type AllowableReferenceTypes = "ukprn" | "opeid" | "usunitid" | "eter" | "ror" | "whed" | "eualliance";
 
 export interface Institution extends HasPlace {
     id: string,
     name: string,
+    shortName?: string;
+    nameLocal?: string,
     alternativeNames: string[],
     references: `${AllowableReferenceTypes}:${string}`[],
+    region?: `eunuts3:${string}`,
     web: string,
     logo: null, // svg logo would be so nice to add
+    founded?: string;
     approximatePopulation: number,
     normalisedRanking: number,
     modesOfStudy: ("undergraduate" | "postgraduate-taught" | "postgraduate-research")[], // discriminate between postgrad-taught and postgrad-research?
     city: string;
     campusType: "city" | "campus", // city or campus
-    region: string[],
     nearestCity: string, 
     airports: ({
         iata: string, // 3digit
@@ -44,6 +47,7 @@ export interface Institution extends HasPlace {
         country?: IsoAlpha3Country,
         city?: string,
         type?: "primary" | "secondary" | "branch",
+        region?: `eunuts3:${string}`,
     } & HasPlace)[];
     system?: string;
 }

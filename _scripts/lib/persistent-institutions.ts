@@ -1,6 +1,6 @@
-import { readdir, readFile, writeFile } from "fs/promises";
-import { Institution } from "./Institution";
-import { IsoAlpha3Country } from "./iso-alpha3-countries";
+import { readdir, readFile, writeFile, exists, mkdir } from "fs/promises";
+import { Institution } from "./Institution.js";
+import { IsoAlpha3Country } from "./iso-alpha3-countries.js";
 
 /**
  * Get a country for editing/analysis
@@ -25,6 +25,11 @@ export async function load(country: IsoAlpha3Country, id: string): Promise<Parti
  */
 export async function save(country: IsoAlpha3Country, id: string, institution: Partial<Institution>){
     console.log(`Writing university: ${country}: ${id}`);
+    if(id == undefined) throw "no ID";
+    if(id == undefined) throw "no country";
+    if (!await exists(`../universities/${country}/`)) {
+        mkdir(`../universities/${country}/`)
+    }
     const json = JSON.stringify(institution, null, 2);
     await writeFile(path(country, id), json);
 }
