@@ -1,9 +1,9 @@
 {
   "id": "inter-american-university-of-puerto-rico-bayamon",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Inter American University of Puerto Rico-Bayamon",
   "address": "500 Carr. Dr. John Will Harris\nBayamon\nPR\n00957-6257",
-  "city": "Bayamon",
+  "city": "geon:4562831",
   "coord": [
     18.351631,
     -66.182473

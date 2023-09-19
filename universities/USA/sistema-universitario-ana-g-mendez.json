@@ -1,9 +1,9 @@
 {
   "id": "sistema-universitario-ana-g-mendez",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Sistema Universitario Ana G. Mendez",
   "address": "Universidad Ana G. Mendez, 1399 Ave Ana G. Mendez\nRio Piedras\nPR\n00928-1345",
-  "city": "Rio Piedras",
+  "city": "geon:4568127",
   "coord": [
     18.387204,
     -66.061653

@@ -1,9 +1,9 @@
 {
   "id": "university-of-puerto-rico-at-ponce",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "University of Puerto Rico at Ponce",
   "address": "2151 Santiago de los Caballeros Avenue\nPonce\nPR\n00716-9996",
-  "city": "Ponce",
+  "city": "geon:4566880",
   "coord": [
     17.993314,
     -66.606215

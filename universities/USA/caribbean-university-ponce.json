@@ -1,9 +1,9 @@
 {
   "id": "caribbean-university-ponce",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Caribbean University-Ponce",
   "address": "AVE. EDNITA NAZARIO #1015\nPonce\nPR\n00716-7733",
-  "city": "Ponce",
+  "city": "geon:4566880",
   "coord": [
     18.006633,
     -66.59425

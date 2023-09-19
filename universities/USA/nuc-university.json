@@ -1,9 +1,9 @@
 {
   "id": "nuc-university",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "NUC University",
   "address": "Carr. #2 Edificio National College Plaza\nBayamon\nPR\n00960",
-  "city": "Bayamon",
+  "city": "geon:4562831",
   "coord": [
     18.396872,
     -66.157027

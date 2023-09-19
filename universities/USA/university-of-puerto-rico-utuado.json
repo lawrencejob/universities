@@ -1,9 +1,9 @@
 {
   "id": "university-of-puerto-rico-utuado",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "University of Puerto Rico-Utuado",
   "address": "Carr. # 10 Km. 52.2\nUtuado\nPR\n00641",
-  "city": "Utuado",
+  "city": "geon:4568490",
   "coord": [
     18.254577,
     -66.721667

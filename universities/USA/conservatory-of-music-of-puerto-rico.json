@@ -1,9 +1,9 @@
 {
   "id": "conservatory-of-music-of-puerto-rico",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Conservatory of Music of Puerto Rico",
   "address": "951 Ponce de Leon Avenue\nSan Juan\nPR\n00907-3373",
-  "city": "San Juan",
+  "city": "geon:4568127",
   "coord": [
     18.454016,
     -66.078811

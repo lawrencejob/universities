@@ -1,9 +1,9 @@
 {
   "id": "inter-american-university-of-puerto-rico-aguadilla",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Inter American University of Puerto Rico-Aguadilla",
   "address": "Carr. 459 Int. 463, Barrio Corrales Sector Calero\nAguadilla\nPR\n00603",
-  "city": "Aguadilla",
+  "city": "geon:4562506",
   "coord": [
     18.467886,
     -67.121671

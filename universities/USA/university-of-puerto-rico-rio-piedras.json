@@ -1,9 +1,9 @@
 {
   "id": "university-of-puerto-rico-rio-piedras",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "University of Puerto Rico-Rio Piedras",
   "address": "39 Avenida Ponce de Leon\nSan Juan\nPR\n00931-0000",
-  "city": "San Juan",
+  "city": "geon:4568127",
   "coord": [
     18.402826,
     -66.050009

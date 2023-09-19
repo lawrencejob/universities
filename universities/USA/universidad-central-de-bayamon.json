@@ -1,9 +1,9 @@
 {
   "id": "universidad-central-de-bayamon",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Universidad Central de Bayamon",
   "address": "Avenida Zaya Verde La Milagrosa Barrio Hato Tejas\nBayam�n\nPR\n00960-1725",
-  "city": "Bayam�n",
+  "city": "geon:4562831",
   "coord": [
     18.398864,
     -66.180773

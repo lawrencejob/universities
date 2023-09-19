@@ -1,9 +1,9 @@
 {
   "id": "university-of-puerto-rico-humacao",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "University of Puerto Rico-Humacao",
   "address": "Call Box 860\nHumacao\nPR\n00792",
-  "city": "Humacao",
+  "city": "geon:4565564",
   "coord": [
     18.146589,
     -65.838602

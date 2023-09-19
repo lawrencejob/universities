@@ -1,9 +1,9 @@
 {
   "id": "universidad-pentecostal-mizpa",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Universidad Pentecostal Mizpa",
   "address": "Bo Caimito Rd 199 Km 0.3\nRio Piedras\nPR\n00928",
-  "city": "Rio Piedras",
+  "city": "geon:4562831",
   "coord": [
     18.358258,
     -66.085117

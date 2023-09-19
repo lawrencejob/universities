@@ -1,9 +1,9 @@
 {
   "id": "university-of-puerto-rico-bayamon",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "University of Puerto Rico-Bayamon",
   "address": "Road 174 #170 Minillas Industrial Park\nBayamon\nPR\n00959",
-  "city": "Bayamon",
+  "city": "geon:4562831",
   "coord": [
     18.371398,
     -66.143541

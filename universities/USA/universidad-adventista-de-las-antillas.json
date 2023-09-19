@@ -1,9 +1,9 @@
 {
   "id": "universidad-adventista-de-las-antillas",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Universidad Adventista de las Antillas",
   "address": "Carr 106 Km 2.2 Int\nMayaguez\nPR\n00680-0000",
-  "city": "Mayaguez",
+  "city": "geon:4566385",
   "coord": [
     18.205685,
     -67.111207

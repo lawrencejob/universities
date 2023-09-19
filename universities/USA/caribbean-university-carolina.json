@@ -1,9 +1,9 @@
 {
   "id": "caribbean-university-carolina",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Caribbean University-Carolina",
   "address": "Calle Ignacio Arzuaga #208\nCarolina\nPR\n00985",
-  "city": "Carolina",
+  "city": "geon:4563243",
   "coord": [
     18.380193,
     -65.960036

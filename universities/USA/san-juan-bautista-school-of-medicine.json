@@ -1,9 +1,9 @@
 {
   "id": "san-juan-bautista-school-of-medicine",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "San Juan Bautista School of Medicine",
   "address": "Carretera 172  Urb. Turabo Gardens\nCaguas\nPR\n00725-4968",
-  "city": "Caguas",
+  "city": "geon:4563008",
   "coord": [
     18.220528,
     -66.050389

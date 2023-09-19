@@ -1,9 +1,9 @@
 {
   "id": "albizu-university-san-juan",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Albizu University-San Juan",
   "address": "151 Tanca St, Corner San Francisco St, Old San Juan\nSan Juan\nPR\n00902-3711",
-  "city": "San Juan",
+  "city": "geon:4568127",
   "coord": [
     18.466573,
     -66.113908

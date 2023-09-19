@@ -1,9 +1,9 @@
 {
   "id": "cem-college-mayaguez",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "CEM College-Mayaguez",
   "address": "Calle Cristy #56\nMayaguez\nPR\n00680-0000",
-  "city": "Mayaguez",
+  "city": "geon:4566385",
   "coord": [
     18.199097,
     -67.146379

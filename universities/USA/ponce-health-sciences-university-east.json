@@ -1,9 +1,9 @@
 {
   "id": "ponce-health-sciences-university-east",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Ponce Health Sciences University-East",
   "address": "Urb Villa Flores Calle Acacia #1213\nPonce\nPR\n00731-0000",
-  "city": "Ponce",
+  "city": "geon:4566880",
   "coord": [
     18.0083,
     -66.589688

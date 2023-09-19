@@ -1,9 +1,9 @@
 {
   "id": "huertas-college",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Huertas College",
   "address": "#41 Hector R Bunker  St\nCaguas\nPR\n00725",
-  "city": "Caguas",
+  "city": "geon:4563008",
   "coord": [
     18.236147,
     -66.025572

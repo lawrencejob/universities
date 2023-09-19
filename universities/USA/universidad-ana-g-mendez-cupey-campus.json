@@ -1,9 +1,9 @@
 {
   "id": "universidad-ana-g-mendez-cupey-campus",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Universidad Ana G. Mendez-Cupey Campus",
   "address": "1399 Ave. Ana G. Mendez\nSan Juan\nPR\n00926-2602",
-  "city": "San Juan",
+  "city": "geon:4568127",
   "coord": [
     18.387183,
     -66.061647

@@ -1,9 +1,9 @@
 {
   "id": "seminario-evangelico-de-puerto-rico",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Seminario Evangelico de Puerto Rico",
   "address": "776 Ponce de Leon Avenue\nSan Juan\nPR\n00925",
-  "city": "San Juan",
+  "city": "geon:4568127",
   "coord": [
     18.407003,
     -66.052816

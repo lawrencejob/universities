@@ -1,9 +1,9 @@
 {
   "id": "university-of-puerto-rico-medical-sciences",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "University of Puerto Rico-Medical Sciences",
   "address": "Rio Piedras Medical Center, Americo Miranda Avenue\nSan Juan\nPR\n00936-5067",
-  "city": "San Juan",
+  "city": "geon:4568127",
   "coord": [
     18.396548,
     -66.074894

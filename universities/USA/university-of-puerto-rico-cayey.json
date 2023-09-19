@@ -1,9 +1,9 @@
 {
   "id": "university-of-puerto-rico-cayey",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "University of Puerto Rico-Cayey",
   "address": "205 Antonio R. Barcelo Ave.\nCayey\nPR\n00737-2230",
-  "city": "Cayey",
+  "city": "geon:4563308",
   "coord": [
     18.11882,
     -66.162066

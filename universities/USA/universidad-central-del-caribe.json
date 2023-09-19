@@ -1,9 +1,9 @@
 {
   "id": "universidad-central-del-caribe",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Universidad Central Del Caribe",
   "address": "Ramon Ruiz Arnau University Hospital Laurel Ave\nBayamon\nPR\n00960-6032",
-  "city": "Bayamon",
+  "city": "geon:4562831",
   "coord": [
     18.366171,
     -66.153758

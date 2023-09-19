@@ -1,9 +1,9 @@
 {
   "id": "universidad-ana-g-mendez-gurabo-campus",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Universidad Ana G. Mendez-Gurabo Campus",
   "address": "Carr. # 189 Km 3.3\nGurabo\nPR\n00778-3030",
-  "city": "Gurabo",
+  "city": "geon:4563008",
   "coord": [
     18.239647,
     -66.006259

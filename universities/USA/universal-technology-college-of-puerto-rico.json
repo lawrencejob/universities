@@ -1,9 +1,9 @@
 {
   "id": "universal-technology-college-of-puerto-rico",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Universal Technology College of Puerto Rico",
   "address": "111 Comercio St\nAguadilla\nPR\n00603",
-  "city": "Aguadilla",
+  "city": "geon:4562506",
   "coord": [
     18.42812,
     -67.155628

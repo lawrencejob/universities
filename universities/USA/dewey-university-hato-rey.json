@@ -1,9 +1,9 @@
 {
   "id": "dewey-university-hato-rey",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Dewey University-Hato Rey",
   "address": "Barbosa Ave #427 3rd Floor - Malco Bldg\nHato Rey\nPR\n00910",
-  "city": "Hato Rey",
+  "city": "geon:4568127",
   "coord": [
     18.417614,
     -66.043033

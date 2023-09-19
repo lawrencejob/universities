@@ -1,9 +1,9 @@
 {
   "id": "edp-university-of-puerto-rico-manati",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "EDP University of Puerto Rico-Manati",
   "address": "McKinley street #52\nManati\nPR\n00674-0000",
-  "city": "Manati",
+  "city": "geon:4566137",
   "coord": [
     18.429431,
     -66.490949

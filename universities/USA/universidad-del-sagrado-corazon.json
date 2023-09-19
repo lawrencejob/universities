@@ -1,9 +1,9 @@
 {
   "id": "universidad-del-sagrado-corazon",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Universidad del Sagrado Corazon",
   "address": "Calle Rosales Esq San Antonio Pda 26 1/2\nSanturce\nPR\n00907",
-  "city": "Santurce",
+  "city": "geon:4568127",
   "coord": [
     18.441166,
     -66.059617

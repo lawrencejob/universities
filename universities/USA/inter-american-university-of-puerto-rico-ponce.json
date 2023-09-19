@@ -1,9 +1,9 @@
 {
   "id": "inter-american-university-of-puerto-rico-ponce",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Inter American University of Puerto Rico-Ponce",
   "address": "104 Turpeaux Industrial Park Rd1\nMercedita\nPR\n00715-1602",
-  "city": "Mercedita",
+  "city": "geon:4566880",
   "coord": [
     18.007388,
     -66.578498

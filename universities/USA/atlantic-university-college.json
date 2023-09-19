@@ -1,9 +1,9 @@
 {
   "id": "atlantic-university-college",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Atlantic University College",
   "address": "Colton St. # 9\nGuaynabo\nPR\n00970",
-  "city": "Guaynabo",
+  "city": "geon:4562831",
   "coord": [
     18.357395,
     -66.111714

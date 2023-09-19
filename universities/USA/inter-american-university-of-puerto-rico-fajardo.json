@@ -1,9 +1,9 @@
 {
   "id": "inter-american-university-of-puerto-rico-fajardo",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Inter American University of Puerto Rico-Fajardo",
   "address": "Calle Union-Batey Central Highway 195\nFajardo\nPR\n00738-7003",
-  "city": "Fajardo",
+  "city": "geon:4564946",
   "coord": [
     18.329222,
     -65.648052

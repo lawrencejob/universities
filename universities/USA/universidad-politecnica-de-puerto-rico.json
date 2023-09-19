@@ -1,9 +1,9 @@
 {
   "id": "universidad-politecnica-de-puerto-rico",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Universidad Politecnica de Puerto Rico",
   "address": "377 Ponce de Leon Ave\nHato Rey\nPR\n00919",
-  "city": "Hato Rey",
+  "city": "geon:4568127",
   "coord": [
     18.422195,
     -66.056084

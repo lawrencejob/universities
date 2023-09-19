@@ -1,9 +1,9 @@
 {
   "id": "colegio-universitario-de-san-juan",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Colegio Universitario de San Juan",
   "address": "180 Jose Oliver St Tres Monjitas  Ind. Park\nSan Juan\nPR\n00918",
-  "city": "San Juan",
+  "city": "geon:4568127",
   "coord": [
     18.428528,
     -66.066529

@@ -1,9 +1,9 @@
 {
   "id": "dewey-university-carolina",
-  "countryIsoAlpha3": "USA",
+  "countryIsoAlpha3": "PRI",
   "name": "Dewey University-Carolina",
   "address": "Road 3 Compound 11 Lot 7 Carolina Industrial Park\nCarolina\nPR\n00986",
-  "city": "Carolina",
+  "city": "geon:4563243",
   "coord": [
     18.376596,
     -65.958397
