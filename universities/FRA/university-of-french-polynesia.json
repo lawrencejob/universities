@@ -2,9 +2,9 @@
   "id": "university-of-french-polynesia",
   "name": "University of French Polynesia",
   "nameLocal": "Université de la Polynésie Française",
-  "countryIsoAlpha3": "FRA",
+  "countryIsoAlpha3": "PYF",
   "address": "Punaauia\n98704",
-  "city": "Punaauia",
+  "city": "geon:4033936",
   "region": "eunuts3:FRZZZ",
   "coord": [
     -17.576947,

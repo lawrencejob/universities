@@ -2,9 +2,9 @@
   "id": "university-center-of-mayotte",
   "name": "University Center of Mayotte",
   "nameLocal": "Centre Universitaire de Mayotte",
-  "countryIsoAlpha3": "FRA",
+  "countryIsoAlpha3": "MYT",
   "address": "Dembéni\n97660",
-  "city": "Dembéni",
+  "city": "geon:921917",
   "region": "eunuts3:FRZZZ",
   "coord": [
     -12.84548,

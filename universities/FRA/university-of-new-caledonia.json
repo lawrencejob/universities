@@ -2,9 +2,9 @@
   "id": "university-of-new-caledonia",
   "name": "University of New Caledonia",
   "nameLocal": "Université de la Nouvelle-Calédonie",
-  "countryIsoAlpha3": "FRA",
+  "countryIsoAlpha3": "NCL",
   "address": "Nouméa\n98851",
-  "city": "Nouméa",
+  "city": "geon:2139521",
   "region": "eunuts3:FRZZZ",
   "coord": [
     -22.263126,

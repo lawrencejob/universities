@@ -2,9 +2,9 @@
   "id": "university-of-the-french-west-indies",
   "name": "University of the French West Indies",
   "nameLocal": "Université des Antilles",
-  "countryIsoAlpha3": "FRA",
+  "countryIsoAlpha3": "GLP",
   "address": "Pointe-à-Pitre\n97157",
-  "city": "Pointe-à-Pitre",
+  "city": "geon:3578599",
   "region": "eunuts3:FRY10",
   "coord": [
     16.2248509582,

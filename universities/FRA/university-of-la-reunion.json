@@ -2,9 +2,9 @@
   "id": "university-of-la-reunion",
   "name": "University of La Réunion",
   "nameLocal": "Université de La Réunion",
-  "countryIsoAlpha3": "FRA",
+  "countryIsoAlpha3": "REU",
   "address": "Saint-Clotilde\n97715",
-  "city": "Saint-Clotilde",
+  "city": "geon:935264",
   "region": "eunuts3:FRY40",
   "coord": [
     -20.902707,

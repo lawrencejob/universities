@@ -2,9 +2,9 @@
   "id": "university-of-french-guiana",
   "name": "University of French Guiana",
   "nameLocal": "Université de Guyane",
-  "countryIsoAlpha3": "FRA",
+  "countryIsoAlpha3": "GUF",
   "address": "Cayenne\n97337",
-  "city": "Cayenne",
+  "city": "geon:3382160",
   "region": "eunuts3:FRY30",
   "coord": [
     4.93175386061,
