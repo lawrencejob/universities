@@ -23,7 +23,7 @@
       "id": "copenhagen",
       "type": "primary",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "coord": [
         55.69151317,
         12.5551276
@@ -33,7 +33,7 @@
     {
       "id": "hellerup",
       "name": "Hellerup",
-      "city": "Hellerup",
+      "city": "geon:2618425",
       "region": "eunuts3:DK012",
       "coord": [
         55.73062,

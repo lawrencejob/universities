@@ -24,7 +24,7 @@
       "id": "sevenans",
       "type": "primary",
       "name": "Sevenans",
-      "city": "Sevenans",
+      "city": "geon:3033791",
       "coord": [
         47.588056,
         6.865797
@@ -34,7 +34,7 @@
     {
       "id": "montbeliard",
       "name": "Montbéliard",
-      "city": "Montbéliard",
+      "city": "geon:2992938",
       "region": "eunuts3:FRC21",
       "coord": [
         47.496311,

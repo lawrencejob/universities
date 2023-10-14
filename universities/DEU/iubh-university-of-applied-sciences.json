@@ -24,7 +24,7 @@
       "id": "bad-honnef",
       "type": "primary",
       "name": "Bad Honnef",
-      "city": "Bad Honnef",
+      "city": "geon:2953435",
       "coord": [
         50.641947,
         7.228796
@@ -34,7 +34,7 @@
     {
       "id": "berlin",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "region": "eunuts3:DE300",
       "coord": [
         52.51555,

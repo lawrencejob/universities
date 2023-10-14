@@ -23,7 +23,7 @@
       "id": "novi-beograd",
       "type": "primary",
       "name": "Novi Beograd",
-      "city": "Novi Beograd",
+      "city": "geon:792680",
       "coord": [
         44.83125,
         20.415591
@@ -33,7 +33,7 @@
     {
       "id": "zajecar",
       "name": "Zaječar",
-      "city": "Zaječar",
+      "city": "geon:784024",
       "region": "eunuts3:RS223",
       "coord": [
         43.889641,
@@ -43,7 +43,7 @@
     {
       "id": "pozarevac",
       "name": "Požarevac",
-      "city": "Požarevac",
+      "city": "geon:786827",
       "region": "eunuts3:RS222",
       "coord": [
         44.61964,
@@ -53,7 +53,7 @@
     {
       "id": "valjevo",
       "name": "Valjevo",
-      "city": "Valjevo",
+      "city": "geon:3188402",
       "region": "eunuts3:RS212",
       "coord": [
         44.271592,

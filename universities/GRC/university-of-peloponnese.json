@@ -24,7 +24,7 @@
       "id": "tripoli",
       "type": "primary",
       "name": "Tripoli",
-      "city": "Tripoli",
+      "city": "geon:252601",
       "coord": [
         37.512478,
         22.368195
@@ -34,7 +34,7 @@
     {
       "id": "kalamata",
       "name": "Kalamata",
-      "city": "Kalamata",
+      "city": "geon:261604",
       "region": "eunuts3:EL653",
       "coord": [
         37.041098,
@@ -44,7 +44,7 @@
     {
       "id": "korinthos",
       "name": "Korinthos",
-      "city": "Korinthos",
+      "city": "geon:259289",
       "region": "eunuts3:EL652",
       "coord": [
         37.941081,
@@ -54,7 +54,7 @@
     {
       "id": "nafplio",
       "name": "Nafplio",
-      "city": "Nafplio",
+      "city": "geon:256637",
       "region": "eunuts3:EL651",
       "coord": [
         37.565785,
@@ -62,9 +62,9 @@
       ]
     },
     {
-      "id": "kalamata",
+      "id": "kalamata2",
       "name": "Kalamata",
-      "city": "Kalamata",
+      "city": "geon:261604",
       "region": "eunuts3:EL653",
       "coord": [
         37.061766,

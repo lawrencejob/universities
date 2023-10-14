@@ -25,7 +25,7 @@
       "id": "trondheim",
       "type": "primary",
       "name": "Trondheim",
-      "city": "Trondheim",
+      "city": "geon:3133880",
       "coord": [
         63.419499,
         10.402077
@@ -35,7 +35,7 @@
     {
       "id": "gjovik",
       "name": "Gjøvik",
-      "city": "Gjøvik",
+      "city": "geon:3155573",
       "region": "eunuts3:NO020",
       "coord": [
         60.789732,
@@ -45,7 +45,7 @@
     {
       "id": "alesund",
       "name": "Ålesund",
-      "city": "Ålesund",
+      "city": "geon:3163392",
       "region": "eunuts3:NO0A3",
       "coord": [
         62.472173,

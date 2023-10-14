@@ -24,7 +24,7 @@
       "id": "ancona",
       "type": "primary",
       "name": "Ancona",
-      "city": "Ancona",
+      "city": "geon:3183089",
       "coord": [
         43.617252,
         13.513054
@@ -34,7 +34,7 @@
     {
       "id": "ascoli-piceno",
       "name": "Ascoli Piceno",
-      "city": "Ascoli Piceno",
+      "city": "geon:3182749",
       "region": "eunuts3:ITI34",
       "coord": [
         42.851065,
@@ -44,7 +44,7 @@
     {
       "id": "macerata",
       "name": "Macerata",
-      "city": "Macerata",
+      "city": "geon:3165595",
       "region": "eunuts3:ITI33",
       "coord": [
         43.204651,
@@ -54,7 +54,7 @@
     {
       "id": "pesaro",
       "name": "Pesaro",
-      "city": "Pesaro",
+      "city": "geon:3171173",
       "region": "eunuts3:ITI31",
       "coord": [
         43.917252,

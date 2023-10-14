@@ -24,7 +24,7 @@
       "id": "pessac",
       "type": "primary",
       "name": "Pessac",
-      "city": "Pessac",
+      "city": "geon:2987805",
       "coord": [
         44.801464485,
         -0.61505808481
@@ -34,7 +34,7 @@
     {
       "id": "agen",
       "name": "Agen",
-      "city": "Agen",
+      "city": "geon:3038634",
       "region": "eunuts3:FRI14",
       "coord": [
         44.2079646153,

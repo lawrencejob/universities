@@ -24,7 +24,7 @@
       "id": "dubrovnik",
       "type": "primary",
       "name": "Dubrovnik",
-      "city": "Dubrovnik",
+      "city": "geon:3201047",
       "coord": [
         42.642021,
         18.10301
@@ -34,7 +34,7 @@
     {
       "id": "zagreb",
       "name": "Zagreb",
-      "city": "Zagreb",
+      "city": "geon:3186886",
       "region": "eunuts3:HR050",
       "coord": [
         45.782527,

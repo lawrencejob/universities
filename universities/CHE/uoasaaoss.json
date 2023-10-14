@@ -24,7 +24,7 @@
       "id": "manno",
       "type": "primary",
       "name": "Manno",
-      "city": "Manno",
+      "city": "geon:2659836",
       "coord": [
         46.031166,
         8.924398
@@ -34,7 +34,7 @@
     {
       "id": "brig",
       "name": "Brig",
-      "city": "Brig",
+      "city": "geon:2659510",
       "region": "eunuts3:CH012",
       "coord": [
         46.317923,
@@ -44,7 +44,7 @@
     {
       "id": "landquart",
       "name": "Landquart",
-      "city": "Landquart",
+      "city": "geon:2660277",
       "region": "eunuts3:CH056",
       "coord": [
         46.954465,

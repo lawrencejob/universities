@@ -24,7 +24,7 @@
       "id": "antalya",
       "type": "primary",
       "name": "Antalya",
-      "city": "Antalya",
+      "city": "geon:323777",
       "coord": [
         36.894561,
         30.655352
@@ -34,7 +34,7 @@
     {
       "id": "burdur",
       "name": "Burdur",
-      "city": "Burdur",
+      "city": "geon:320392",
       "region": "eunuts3:TR613",
       "coord": [
         37.69413,
@@ -44,7 +44,7 @@
     {
       "id": "alanya",
       "name": "Alanya",
-      "city": "Alanya",
+      "city": "geon:324190",
       "region": "eunuts3:TR611",
       "coord": [
         36.528751,

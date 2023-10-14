@@ -23,7 +23,7 @@
       "id": "prerov",
       "type": "primary",
       "name": "Prerov",
-      "city": "Prerov",
+      "city": "geon:3067580",
       "coord": [
         49.452506,
         17.449342
@@ -33,7 +33,7 @@
     {
       "id": "prague",
       "name": "Prague",
-      "city": "Prague",
+      "city": "geon:3067696",
       "region": "eunuts3:CZ010",
       "coord": [
         50.118476,

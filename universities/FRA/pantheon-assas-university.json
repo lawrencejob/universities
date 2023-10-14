@@ -23,7 +23,7 @@
       "id": "paris",
       "type": "primary",
       "name": "Paris",
-      "city": "Paris",
+      "city": "geon:2988507",
       "coord": [
         48.8468015806,
         2.34487583162
@@ -33,7 +33,7 @@
     {
       "id": "melun",
       "name": "Melun",
-      "city": "Melun",
+      "city": "geon:2994651",
       "region": "eunuts3:FR102",
       "coord": [
         48.5375650695,

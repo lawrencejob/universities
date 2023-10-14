@@ -25,7 +25,7 @@
       "id": "msida",
       "type": "primary",
       "name": "Msida",
-      "city": "Msida",
+      "city": "geon:2562698",
       "coord": [
         35.901908,
         14.484705
@@ -35,7 +35,7 @@
     {
       "id": "ix-xewkija",
       "name": "Ix-Xewkija",
-      "city": "Ix-Xewkija",
+      "city": "geon:2562274",
       "region": "eunuts3:MT002",
       "coord": [
         36.034223,

@@ -24,7 +24,7 @@
       "id": "geislingen-an-der-steige",
       "type": "primary",
       "name": "Geislingen an der Steige",
-      "city": "Geislingen an der Steige",
+      "city": "geon:2921653",
       "coord": [
         48.621935,
         9.840483
@@ -34,7 +34,7 @@
     {
       "id": "nuertingen",
       "name": "Nürtingen",
-      "city": "Nürtingen",
+      "city": "geon:2861632",
       "region": "eunuts3:DE113",
       "coord": [
         48.627217,

@@ -23,7 +23,7 @@
       "id": "linz",
       "type": "primary",
       "name": "Linz",
-      "city": "Linz",
+      "city": "geon:2772400",
       "coord": [
         48.302102,
         14.310824
@@ -33,7 +33,7 @@
     {
       "id": "reid",
       "name": "Reid",
-      "city": "Reid",
+      "city": "geon:2767471",
       "region": "eunuts3:AT311",
       "coord": [
         48.210644,
@@ -43,7 +43,7 @@
     {
       "id": "steyr",
       "name": "Steyr",
-      "city": "Steyr",
+      "city": "geon:2764359",
       "region": "eunuts3:AT314",
       "coord": [
         48.044525,
@@ -53,7 +53,7 @@
     {
       "id": "voecklabruck",
       "name": "Vöcklabruck",
-      "city": "Vöcklabruck",
+      "city": "geon:3233832",
       "region": "eunuts3:AT315",
       "coord": [
         48.00276,

@@ -23,7 +23,7 @@
       "id": "bratislava",
       "type": "primary",
       "name": "Bratislava",
-      "city": "Bratislava",
+      "city": "geon:3060972",
       "coord": [
         48.141854,
         17.111244
@@ -33,7 +33,7 @@
     {
       "id": "kosice",
       "name": "Košice",
-      "city": "Košice",
+      "city": "geon:724443",
       "region": "eunuts3:SK042",
       "coord": [
         48.72423,
@@ -43,7 +43,7 @@
     {
       "id": "piestany",
       "name": "Piešťany",
-      "city": "Piešťany",
+      "city": "geon:3058202",
       "region": "eunuts3:SK021",
       "coord": [
         48.590443,
@@ -53,7 +53,7 @@
     {
       "id": "banska-bystrica",
       "name": "Banská Bystrica",
-      "city": "Banská Bystrica",
+      "city": "geon:3061186",
       "region": "eunuts3:SK032",
       "coord": [
         48.760737,
@@ -63,7 +63,7 @@
     {
       "id": "trstena",
       "name": "Trstená",
-      "city": "Trstená",
+      "city": "geon:3057108",
       "region": "eunuts3:SK031",
       "coord": [
         49.360133,

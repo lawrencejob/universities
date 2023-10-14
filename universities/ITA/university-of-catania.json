@@ -25,7 +25,7 @@
       "id": "catania",
       "type": "primary",
       "name": "Catania",
-      "city": "Catania",
+      "city": "geon:2525068",
       "coord": [
         37.503567,
         15.086498
@@ -35,7 +35,7 @@
     {
       "id": "siracusa",
       "name": "Siracusa",
-      "city": "Siracusa",
+      "city": "geon:2523083",
       "region": "eunuts3:ITG19",
       "coord": [
         37.055318,

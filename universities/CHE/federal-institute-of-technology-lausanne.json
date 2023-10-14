@@ -24,7 +24,7 @@
       "id": "lausanne",
       "type": "primary",
       "name": "Lausanne",
-      "city": "Lausanne",
+      "city": "geon:2659994",
       "coord": [
         46.519068,
         6.566756
@@ -34,7 +34,7 @@
     {
       "id": "sion",
       "name": "Sion",
-      "city": "Sion",
+      "city": "geon:2658576",
       "region": "eunuts3:CH012",
       "coord": [
         46.226805,
@@ -44,7 +44,7 @@
     {
       "id": "neuchatel",
       "name": "Neuchâtel",
-      "city": "Neuchâtel",
+      "city": "geon:2659496",
       "region": "eunuts3:CH024",
       "coord": [
         46.997811,
@@ -54,7 +54,7 @@
     {
       "id": "geneva",
       "name": "Geneva",
-      "city": "Geneva",
+      "city": "geon:2660646",
       "region": "eunuts3:CH013",
       "coord": [
         46.222172,
@@ -64,7 +64,7 @@
     {
       "id": "fribourg",
       "name": "Fribourg",
-      "city": "Fribourg",
+      "city": "geon:2660718",
       "region": "eunuts3:CH022",
       "coord": [
         46.797698,
@@ -74,7 +74,8 @@
     {
       "id": "ras-al-khaimah",
       "name": "Ras al-Khaimah",
-      "city": "Ras al-Khaimah",
+      "city": "geon:291074",
+      "country": "ARE",
       "region": "eunuts3:a",
       "coord": [
         25.674784,

@@ -26,7 +26,7 @@
       "id": "charing-cross",
       "name": "Charing Cross",
       "type": "hospital",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.4877427,
         -0.2190632
@@ -35,7 +35,7 @@
     {
       "id": "chelsea-and-westminster",
       "name": "Chelsea and Westminster",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "hospital",
       "coord": [
         51.4843947,
@@ -45,7 +45,7 @@
     {
       "id": "hammersmith",
       "name": "Hammersmith",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "hospital",
       "coord": [
         51.516972,
@@ -55,7 +55,7 @@
     {
       "id": "north-west-london-hospitals",
       "name": "North West London Hospitals",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "hospital",
       "coord": [
         51.5753934,
@@ -65,7 +65,7 @@
     {
       "id": "royal-brompton",
       "name": "Royal Brompton",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "hospital",
       "coord": [
         51.4892038,
@@ -76,7 +76,7 @@
       "id": "silwood-park",
       "name": "Silwood Park",
       "type": "secondary",
-      "city": "slough",
+      "city": "geon:2637627",
       "coord": [
         51.4091266,
         -0.6392096
@@ -85,7 +85,7 @@
     {
       "id": "south-kensington",
       "name": "South Kensington",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.4987112,
@@ -95,7 +95,7 @@
     {
       "id": "st-marys",
       "name": "St Mary's",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "hospital",
       "coord": [
         51.5177246,
@@ -105,7 +105,7 @@
     {
       "id": "white-city",
       "name": "White City",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.5164579,
         -0.2252575

@@ -25,7 +25,7 @@
       "id": "aalborg",
       "type": "primary",
       "name": "Aalborg",
-      "city": "Aalborg",
+      "city": "geon:2624886",
       "coord": [
         57.01396047,
         9.98446934
@@ -35,7 +35,7 @@
     {
       "id": "frederikshavn",
       "name": "Frederikshavn",
-      "city": "Frederikshavn",
+      "city": "geon:2621927",
       "region": "eunuts3:DK050",
       "coord": [
         57.42775099,
@@ -45,7 +45,7 @@
     {
       "id": "esbjerg",
       "name": "Esbjerg",
-      "city": "Esbjerg",
+      "city": "geon:2622447",
       "region": "eunuts3:DK032",
       "coord": [
         55.491332,
@@ -55,7 +55,7 @@
     {
       "id": "copenhagen",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.650369,

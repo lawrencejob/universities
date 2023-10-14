@@ -24,7 +24,7 @@
       "id": "uppsala",
       "type": "primary",
       "name": "Uppsala",
-      "city": "Uppsala",
+      "city": "geon:2666199",
       "coord": [
         59.900276,
         17.594444
@@ -34,7 +34,7 @@
     {
       "id": "alnarp",
       "name": "Alnarp",
-      "city": "Alnarp",
+      "city": "geon:2727320",
       "region": "eunuts3:SE224",
       "coord": [
         55.656106,
@@ -44,7 +44,7 @@
     {
       "id": "umea",
       "name": "Umeå",
-      "city": "Umeå",
+      "city": "geon:602150",
       "region": "eunuts3:SE331",
       "coord": [
         63.820736,
@@ -54,7 +54,7 @@
     {
       "id": "skara",
       "name": "Skara",
-      "city": "Skara",
+      "city": "geon:2678210",
       "region": "eunuts3:SE232",
       "coord": [
         58.389023,

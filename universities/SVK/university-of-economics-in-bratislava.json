@@ -24,7 +24,7 @@
       "id": "bratislava",
       "type": "primary",
       "name": "Bratislava",
-      "city": "Bratislava",
+      "city": "geon:3060972",
       "coord": [
         48.125825,
         17.133216
@@ -34,7 +34,7 @@
     {
       "id": "kosice",
       "name": "Košice",
-      "city": "Košice",
+      "city": "geon:724443",
       "region": "eunuts3:SK042",
       "coord": [
         48.717584,

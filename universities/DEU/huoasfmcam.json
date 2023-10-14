@@ -24,7 +24,7 @@
       "id": "berlin",
       "type": "primary",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "coord": [
         52.538513,
         13.384342
@@ -34,7 +34,7 @@
     {
       "id": "cologne",
       "name": "Cologne",
-      "city": "Cologne",
+      "city": "geon:2886242",
       "region": "eunuts3:DEA23",
       "coord": [
         50.913976,
@@ -44,7 +44,7 @@
     {
       "id": "frankfurt-am-main",
       "name": "Frankfurt am Main",
-      "city": "Frankfurt am Main",
+      "city": "geon:2925533",
       "region": "eunuts3:DE712",
       "coord": [
         50.116015,

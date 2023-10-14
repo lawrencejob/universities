@@ -24,7 +24,7 @@
       "id": "sucha-beskidzka",
       "type": "primary",
       "name": "Sucha Beskidzka",
-      "city": "Sucha Beskidzka",
+      "city": "geon:3084300",
       "coord": [
         49.746427,
         19.60139
@@ -34,7 +34,7 @@
     {
       "id": "krakow",
       "name": "Kraków",
-      "city": "Kraków",
+      "city": "geon:3094802",
       "region": "eunuts3:PL213",
       "coord": [
         50.058171,

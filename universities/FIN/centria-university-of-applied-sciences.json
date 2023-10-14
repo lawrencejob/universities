@@ -23,7 +23,7 @@
       "id": "kokkola",
       "type": "primary",
       "name": "Kokkola",
-      "city": "Kokkola",
+      "city": "geon:651943",
       "coord": [
         63.833892,
         23.158892
@@ -33,7 +33,7 @@
     {
       "id": "ylivieska",
       "name": "Ylivieska",
-      "city": "Ylivieska",
+      "city": "geon:630768",
       "region": "eunuts3:FI1D9",
       "coord": [
         64.0736,
@@ -43,7 +43,7 @@
     {
       "id": "pietarsaari",
       "name": "Pietarsaari",
-      "city": "Pietarsaari",
+      "city": "geon:656130",
       "region": "eunuts3:FI195",
       "coord": [
         63.673303,

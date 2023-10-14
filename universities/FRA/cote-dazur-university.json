@@ -24,7 +24,7 @@
       "id": "nice",
       "type": "primary",
       "name": "Nice",
-      "city": "Nice",
+      "city": "geon:2990440",
       "coord": [
         43.7034,
         7.2663
@@ -34,7 +34,7 @@
     {
       "id": "cannes",
       "name": "Cannes",
-      "city": "Cannes",
+      "city": "geon:3028808",
       "region": "eunuts3:FRL03",
       "coord": [
         43.5513,
@@ -44,7 +44,7 @@
     {
       "id": "menton",
       "name": "Menton",
-      "city": "Menton",
+      "city": "geon:2994497",
       "region": "eunuts3:FRL03",
       "coord": [
         43.775,

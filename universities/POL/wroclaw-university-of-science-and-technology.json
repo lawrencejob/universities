@@ -24,7 +24,7 @@
       "id": "wroclaw",
       "type": "primary",
       "name": "Wrocław",
-      "city": "Wrocław",
+      "city": "geon:3081368",
       "coord": [
         51.107899,
         17.061697
@@ -34,7 +34,7 @@
     {
       "id": "jelenia-gora",
       "name": "Jelenia Góra",
-      "city": "Jelenia Góra",
+      "city": "geon:3097257",
       "region": "eunuts3:PL515",
       "coord": [
         50.864972,
@@ -44,7 +44,7 @@
     {
       "id": "walbrzych",
       "name": "Wałbrzych",
-      "city": "Wałbrzych",
+      "city": "geon:3082707",
       "region": "eunuts3:PL517",
       "coord": [
         50.792761,
@@ -54,7 +54,7 @@
     {
       "id": "legnica",
       "name": "Legnica",
-      "city": "Legnica",
+      "city": "geon:3093692",
       "region": "eunuts3:PL516",
       "coord": [
         51.208178,

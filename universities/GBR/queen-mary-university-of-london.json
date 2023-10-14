@@ -25,7 +25,7 @@
     {
       "id": "mile-end",
       "name": "Mile End",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.524,
@@ -35,7 +35,7 @@
     {
       "id": "whitechapel",
       "name": "Whitechapel",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.518,
@@ -45,7 +45,7 @@
     {
       "id": "Charterhouse Square",
       "name": "Charterhouse Square",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.522,
@@ -55,7 +55,7 @@
     {
       "id": "west-smithfield",
       "name": "West Smithfield",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.5176,
@@ -65,7 +65,7 @@
     {
       "id": "lincolns-inn-fields",
       "name": "Lincoln's Inn Fields",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.517,

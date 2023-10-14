@@ -23,7 +23,7 @@
       "id": "bueckeburg",
       "type": "primary",
       "name": "Bückeburg",
-      "city": "Bückeburg",
+      "city": "geon:2942159",
       "coord": [
         52.256239,
         9.058067
@@ -33,7 +33,7 @@
     {
       "id": "bad-sooden-allendorf",
       "name": "Bad Sooden-Allendorf",
-      "city": "Bad Sooden-Allendorf",
+      "city": "geon:2953336",
       "region": "eunuts3:DE737",
       "coord": [
         51.266354,

@@ -23,7 +23,7 @@
       "id": "eisenstadt",
       "type": "primary",
       "name": "Eisenstadt",
-      "city": "Eisenstadt",
+      "city": "geon:2780190",
       "coord": [
         47.829455,
         16.535033
@@ -33,7 +33,7 @@
     {
       "id": "pinkafeld",
       "name": "Pinkafeld",
-      "city": "Pinkafeld",
+      "city": "geon:2768811",
       "region": "eunuts3:AT113",
       "coord": [
         47.36252,

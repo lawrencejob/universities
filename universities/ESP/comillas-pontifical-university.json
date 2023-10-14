@@ -24,7 +24,7 @@
       "id": "madrid",
       "type": "primary",
       "name": "Madrid",
-      "city": "Madrid",
+      "city": "geon:3117735",
       "coord": [
         40.429525,
         -3.711433
@@ -34,7 +34,7 @@
     {
       "id": "palma",
       "name": "Palma",
-      "city": "Palma",
+      "city": "geon:2512989",
       "region": "eunuts3:ES532",
       "coord": [
         39.591632,

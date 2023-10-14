@@ -24,7 +24,7 @@
       "id": "ruzomerok",
       "type": "primary",
       "name": "Ružomerok",
-      "city": "Ružomerok",
+      "city": "geon:3057789",
       "coord": [
         49.079376,
         19.299236
@@ -34,7 +34,7 @@
     {
       "id": "kosice",
       "name": "Košice",
-      "city": "Košice",
+      "city": "geon:724443",
       "region": "eunuts3:SK042",
       "coord": [
         48.724234,

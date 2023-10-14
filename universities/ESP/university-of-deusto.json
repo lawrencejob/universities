@@ -25,7 +25,7 @@
       "id": "bilbao",
       "type": "primary",
       "name": "Bilbao",
-      "city": "Bilbao",
+      "city": "geon:3128026",
       "coord": [
         43.271163,
         -2.938536
@@ -35,7 +35,7 @@
     {
       "id": "san-sebastian",
       "name": "San Sebastian",
-      "city": "San Sebastian",
+      "city": "geon:3110044",
       "region": "eunuts3:ES212",
       "coord": [
         43.310093,
@@ -45,7 +45,7 @@
     {
       "id": "vitoria-gasteiz",
       "name": "Vitoria-Gasteiz",
-      "city": "Vitoria-Gasteiz",
+      "city": "geon:3104499",
       "region": "eunuts3:ES211",
       "coord": [
         42.867541,

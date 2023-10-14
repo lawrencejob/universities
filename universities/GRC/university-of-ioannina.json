@@ -24,7 +24,7 @@
       "id": "ioannina",
       "type": "primary",
       "name": "Ioannina",
-      "city": "Ioannina",
+      "city": "geon:261779",
       "coord": [
         39.615859,
         20.84509
@@ -34,7 +34,7 @@
     {
       "id": "arta",
       "name": "Arta",
-      "city": "Arta",
+      "city": "geon:264559",
       "region": "eunuts3:EL541",
       "coord": [
         39.121454,
@@ -44,7 +44,7 @@
     {
       "id": "igoumenitsa",
       "name": "Igoumenitsa",
-      "city": "Igoumenitsa",
+      "city": "geon:261807",
       "region": "eunuts3:EL542",
       "coord": [
         39.510876,
@@ -52,9 +52,9 @@
       ]
     },
     {
-      "id": "ioannina",
+      "id": "ioannina2",
       "name": "Ioannina",
-      "city": "Ioannina",
+      "city": "geon:261779",
       "region": "eunuts3:EL543",
       "coord": [
         39.621675,

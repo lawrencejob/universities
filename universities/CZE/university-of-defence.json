@@ -24,7 +24,7 @@
       "id": "brno",
       "type": "primary",
       "name": "Brno",
-      "city": "Brno",
+      "city": "geon:3078610",
       "coord": [
         49.207522,
         16.594895
@@ -34,7 +34,7 @@
     {
       "id": "hradec-kralove",
       "name": "Hradec Králové",
-      "city": "Hradec Králové",
+      "city": "geon:3074967",
       "region": "eunuts3:CZ052",
       "coord": [
         50.194299,

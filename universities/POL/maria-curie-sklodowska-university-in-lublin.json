@@ -24,7 +24,7 @@
       "id": "lublin",
       "type": "primary",
       "name": "Lublin",
-      "city": "Lublin",
+      "city": "geon:765876",
       "coord": [
         51.245338,
         22.540431
@@ -34,7 +34,7 @@
     {
       "id": "pulawy",
       "name": "Puławy",
-      "city": "Puławy",
+      "city": "geon:760924",
       "region": "eunuts3:PL815",
       "coord": [
         51.412824,

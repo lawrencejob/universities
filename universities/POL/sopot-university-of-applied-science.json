@@ -24,7 +24,7 @@
       "id": "sopot",
       "type": "primary",
       "name": "Sopot",
-      "city": "Sopot",
+      "city": "geon:3085151",
       "coord": [
         54.429067,
         18.563837
@@ -34,7 +34,7 @@
     {
       "id": "chojnice",
       "name": "Chojnice",
-      "city": "Chojnice",
+      "city": "geon:3101672",
       "region": "eunuts3:PL637",
       "coord": [
         53.699754,

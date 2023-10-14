@@ -25,7 +25,7 @@
       "id": "aveiro",
       "type": "primary",
       "name": "Aveiro",
-      "city": "Aveiro",
+      "city": "geon:2742611",
       "coord": [
         40.6313888888889,
         -8.6575
@@ -35,7 +35,7 @@
     {
       "id": "agueda",
       "name": "Águeda",
-      "city": "Águeda",
+      "city": "geon:2743292",
       "region": "eunuts3:PT16D",
       "coord": [
         40.574441,
@@ -45,7 +45,7 @@
     {
       "id": "oliveira-de-azemeis",
       "name": "Oliveira de Azeméis",
-      "city": "Oliveira de Azeméis",
+      "city": "geon:2737046",
       "region": "eunuts3:PT11A",
       "coord": [
         40.839092,

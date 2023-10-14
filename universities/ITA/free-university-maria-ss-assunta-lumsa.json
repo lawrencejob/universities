@@ -24,7 +24,7 @@
       "id": "rome",
       "type": "primary",
       "name": "Rome",
-      "city": "Rome",
+      "city": "geon:3169070",
       "coord": [
         41.903117,
         12.462925
@@ -34,7 +34,7 @@
     {
       "id": "palermo",
       "name": "Palermo",
-      "city": "Palermo",
+      "city": "geon:2523920",
       "region": "eunuts3:ITG12",
       "coord": [
         38.124626,

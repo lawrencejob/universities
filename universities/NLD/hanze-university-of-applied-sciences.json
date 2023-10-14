@@ -23,7 +23,7 @@
       "id": "groningen",
       "type": "primary",
       "name": "Groningen",
-      "city": "Groningen",
+      "city": "geon:2755251",
       "coord": [
         53.241266,
         6.532617
@@ -33,7 +33,7 @@
     {
       "id": "assen",
       "name": "Assen",
-      "city": "Assen",
+      "city": "geon:2759633",
       "region": "eunuts3:NL131",
       "coord": [
         53.004668,
@@ -43,7 +43,7 @@
     {
       "id": "leeuwarden",
       "name": "Leeuwarden",
-      "city": "Leeuwarden",
+      "city": "geon:2751792",
       "region": "eunuts3:NL124",
       "coord": [
         53.198382,
@@ -53,7 +53,7 @@
     {
       "id": "amsterdam",
       "name": "Amsterdam",
-      "city": "Amsterdam",
+      "city": "geon:2759794",
       "region": "eunuts3:NL329",
       "coord": [
         52.351206,

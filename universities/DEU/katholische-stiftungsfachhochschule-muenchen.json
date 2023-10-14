@@ -23,7 +23,7 @@
       "id": "munich",
       "type": "primary",
       "name": "Munich",
-      "city": "Munich",
+      "city": "geon:2867714",
       "coord": [
         48.132446,
         11.601648
@@ -33,7 +33,7 @@
     {
       "id": "benediktbeuern",
       "name": "Benediktbeuern",
-      "city": "Benediktbeuern",
+      "city": "geon:2854923",
       "region": "eunuts3:DE216",
       "coord": [
         47.707401,

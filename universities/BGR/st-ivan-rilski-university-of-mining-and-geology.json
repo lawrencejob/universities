@@ -24,7 +24,7 @@
       "id": "sofia",
       "type": "primary",
       "name": "Sofia",
-      "city": "Sofia",
+      "city": "geon:727011",
       "coord": [
         42.660106,
         23.352877
@@ -34,7 +34,7 @@
     {
       "id": "kardzhali",
       "name": "Kardzhali",
-      "city": "Kardzhali",
+      "city": "geon:729794",
       "region": "eunuts3:BG425",
       "coord": [
         41.638966,

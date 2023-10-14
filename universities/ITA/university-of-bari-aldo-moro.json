@@ -24,7 +24,7 @@
       "id": "bari",
       "type": "primary",
       "name": "Bari",
-      "city": "Bari",
+      "city": "geon:3182351",
       "coord": [
         41.120639,
         16.868435
@@ -34,7 +34,7 @@
     {
       "id": "taranto",
       "name": "Taranto",
-      "city": "Taranto",
+      "city": "geon:3165926",
       "region": "eunuts3:ITF48",
       "coord": [
         40.474292,
@@ -44,7 +44,7 @@
     {
       "id": "brindisi",
       "name": "Brindisi",
-      "city": "Brindisi",
+      "city": "geon:3181528",
       "region": "eunuts3:ITF44",
       "coord": [
         40.644458,

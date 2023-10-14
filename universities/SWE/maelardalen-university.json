@@ -24,7 +24,7 @@
       "id": "vaesteras",
       "type": "primary",
       "name": "Västerås",
-      "city": "Västerås",
+      "city": "geon:2664454",
       "coord": [
         59.618665,
         16.540558
@@ -34,7 +34,7 @@
     {
       "id": "eskilstuna",
       "name": "Eskilstuna",
-      "city": "Eskilstuna",
+      "city": "geon:2715953",
       "region": "eunuts3:SE122",
       "coord": [
         59.3712,

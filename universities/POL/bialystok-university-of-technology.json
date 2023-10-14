@@ -23,7 +23,7 @@
       "id": "bialystok",
       "type": "primary",
       "name": "Białystok",
-      "city": "Białystok",
+      "city": "geon:776069",
       "coord": [
         53.116904,
         23.145995
@@ -33,7 +33,7 @@
     {
       "id": "hajnowka",
       "name": "Hajnówka",
-      "city": "Hajnówka",
+      "city": "geon:771158",
       "region": "eunuts3:PL842",
       "coord": [
         52.736143,

@@ -25,7 +25,7 @@
       "id": "granada",
       "type": "primary",
       "name": "Granada",
-      "city": "Granada",
+      "city": "geon:2517117",
       "coord": [
         37.183949,
         -3.601022
@@ -35,7 +35,7 @@
     {
       "id": "ceuta",
       "name": "Ceuta",
-      "city": "Ceuta",
+      "city": "geon:6362987",
       "region": "eunuts3:ES630",
       "coord": [
         35.89103,
@@ -45,7 +45,7 @@
     {
       "id": "melilla",
       "name": "Melilla",
-      "city": "Melilla",
+      "city": "geon:2513947",
       "region": "eunuts3:ES640",
       "coord": [
         35.289784,

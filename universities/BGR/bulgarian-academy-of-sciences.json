@@ -23,7 +23,7 @@
       "id": "sofia",
       "type": "primary",
       "name": "Sofia",
-      "city": "Sofia",
+      "city": "geon:727011",
       "coord": [
         42.694443,
         23.332013
@@ -31,9 +31,9 @@
       "region": "eunuts3:BG411"
     },
     {
-      "id": "plovdiv",
+      "id": "plovdiv1",
       "name": "Plovdiv",
-      "city": "Plovdiv",
+      "city": "geon:728193",
       "region": "eunuts3:BG421",
       "coord": [
         42.138498,
@@ -41,9 +41,9 @@
       ]
     },
     {
-      "id": "plovdiv",
+      "id": "plovdiv2",
       "name": "Plovdiv",
-      "city": "Plovdiv",
+      "city": "geon:728193",
       "region": "eunuts3:BG421",
       "coord": [
         42.138498,

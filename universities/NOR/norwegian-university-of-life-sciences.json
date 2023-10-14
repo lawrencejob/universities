@@ -23,7 +23,7 @@
       "id": "as",
       "type": "primary",
       "name": "Ås",
-      "city": "Ås",
+      "city": "geon:3162797",
       "coord": [
         59.666265,
         10.767884
@@ -33,7 +33,7 @@
     {
       "id": "oslo",
       "name": "Oslo",
-      "city": "Oslo",
+      "city": "geon:3143244",
       "region": "eunuts3:NO081",
       "coord": [
         59.9138688,

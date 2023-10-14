@@ -24,7 +24,7 @@
       "id": "zwickau",
       "type": "primary",
       "name": "Zwickau",
-      "city": "Zwickau",
+      "city": "geon:2803560",
       "coord": [
         50.715918,
         12.494517
@@ -34,7 +34,7 @@
     {
       "id": "schneeberg",
       "name": "Schneeberg",
-      "city": "Schneeberg",
+      "city": "geon:2837470",
       "region": "eunuts3:DED42",
       "coord": [
         50.602712,

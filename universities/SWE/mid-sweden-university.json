@@ -24,7 +24,7 @@
       "id": "oestersund",
       "type": "primary",
       "name": "Östersund",
-      "city": "Östersund",
+      "city": "geon:2685750",
       "coord": [
         63.177128,
         14.649071
@@ -34,7 +34,7 @@
     {
       "id": "sundsvall",
       "name": "Sundsvall",
-      "city": "Sundsvall",
+      "city": "geon:2670781",
       "region": "eunuts3:SE321",
       "coord": [
         62.394627,

@@ -25,7 +25,7 @@
       "id": "prague",
       "type": "primary",
       "name": "Prague",
-      "city": "Prague",
+      "city": "geon:3067696",
       "coord": [
         50.101761,
         14.390674
@@ -35,7 +35,7 @@
     {
       "id": "kladno",
       "name": "Kladno",
-      "city": "Kladno",
+      "city": "geon:3073699",
       "region": "eunuts3:CZ020",
       "coord": [
         50.135468,
@@ -45,7 +45,7 @@
     {
       "id": "decin",
       "name": "Děčín",
-      "city": "Děčín",
+      "city": "geon:3077244",
       "region": "eunuts3:CZ042",
       "coord": [
         50.779006,

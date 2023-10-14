@@ -23,7 +23,7 @@
       "id": "leeuwarden",
       "type": "primary",
       "name": "Leeuwarden",
-      "city": "Leeuwarden",
+      "city": "geon:2751792",
       "coord": [
         53.211227,
         5.79738
@@ -33,7 +33,7 @@
     {
       "id": "emmen",
       "name": "Emmen",
-      "city": "Emmen",
+      "city": "geon:2756136",
       "region": "eunuts3:NL132",
       "coord": [
         52.778219,
@@ -43,7 +43,7 @@
     {
       "id": "meppel",
       "name": "Meppel",
-      "city": "Meppel",
+      "city": "geon:2750947",
       "region": "eunuts3:NL133",
       "coord": [
         52.703334,
@@ -53,7 +53,7 @@
     {
       "id": "groningen",
       "name": "Groningen",
-      "city": "Groningen",
+      "city": "geon:2755251",
       "region": "eunuts3:NL113",
       "coord": [
         53.244679,

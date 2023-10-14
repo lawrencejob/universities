@@ -23,7 +23,7 @@
       "id": "gelsenkirchen",
       "type": "primary",
       "name": "Gelsenkirchen",
-      "city": "Gelsenkirchen",
+      "city": "geon:2921466",
       "coord": [
         51.501108,
         7.135021
@@ -33,7 +33,7 @@
     {
       "id": "cologne",
       "name": "Cologne",
-      "city": "Cologne",
+      "city": "geon:2886242",
       "region": "eunuts3:DEA23",
       "coord": [
         50.943835,
@@ -43,7 +43,7 @@
     {
       "id": "hagen",
       "name": "Hagen",
-      "city": "Hagen",
+      "city": "geon:2912621",
       "region": "eunuts3:DEA53",
       "coord": [
         51.348913,
@@ -53,7 +53,7 @@
     {
       "id": "bielefeld",
       "name": "Bielefeld",
-      "city": "Bielefeld",
+      "city": "geon:2949186",
       "region": "eunuts3:DEA41",
       "coord": [
         52.027643,
@@ -63,7 +63,7 @@
     {
       "id": "muenster",
       "name": "Münster",
-      "city": "Münster",
+      "city": "geon:2867543",
       "region": "eunuts3:DEA33",
       "coord": [
         51.983046,
@@ -73,7 +73,7 @@
     {
       "id": "duisburg",
       "name": "Duisburg",
-      "city": "Duisburg",
+      "city": "geon:2934691",
       "region": "eunuts3:DEA12",
       "coord": [
         51.363664,

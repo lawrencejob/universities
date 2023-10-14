@@ -23,7 +23,7 @@
       "id": "wels",
       "type": "primary",
       "name": "Wels",
-      "city": "Wels",
+      "city": "geon:2761524",
       "coord": [
         48.154925,
         14.01125
@@ -33,7 +33,7 @@
     {
       "id": "hagenberg-im-muehlkreis",
       "name": "Hagenberg im Mühlkreis",
-      "city": "Hagenberg im Mühlkreis",
+      "city": "geon:2778966",
       "region": "eunuts3:AT313",
       "coord": [
         48.368395,
@@ -43,7 +43,7 @@
     {
       "id": "steyr",
       "name": "Steyr",
-      "city": "Steyr",
+      "city": "geon:2764359",
       "region": "eunuts3:AT314",
       "coord": [
         48.043037,

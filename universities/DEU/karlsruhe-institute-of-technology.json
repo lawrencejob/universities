@@ -25,7 +25,7 @@
       "id": "karlsruhe",
       "type": "primary",
       "name": "Karlsruhe",
-      "city": "Karlsruhe",
+      "city": "geon:2892794",
       "coord": [
         49.011914,
         8.417002
@@ -35,7 +35,7 @@
     {
       "id": "dresden",
       "name": "Dresden",
-      "city": "Dresden",
+      "city": "geon:2935022",
       "region": "eunuts3:DED21",
       "coord": [
         51.026046,
@@ -45,7 +45,7 @@
     {
       "id": "garmisch-partenkirchen",
       "name": "Garmisch-Partenkirchen",
-      "city": "Garmisch-Partenkirchen",
+      "city": "geon:2922530",
       "region": "eunuts3:DE21D",
       "coord": [
         47.476491,
@@ -55,7 +55,7 @@
     {
       "id": "ulm",
       "name": "Ulm",
-      "city": "Ulm",
+      "city": "geon:2820256",
       "region": "eunuts3:DE144",
       "coord": [
         48.426402,

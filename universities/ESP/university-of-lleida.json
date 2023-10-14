@@ -24,7 +24,7 @@
       "id": "lleida",
       "type": "primary",
       "name": "Lleida",
-      "city": "Lleida",
+      "city": "geon:3118514",
       "coord": [
         41.614769,
         0.619622
@@ -34,7 +34,7 @@
     {
       "id": "igualada",
       "name": "Igualada",
-      "city": "Igualada",
+      "city": "geon:3120431",
       "region": "eunuts3:ES511",
       "coord": [
         41.585967,
@@ -44,7 +44,7 @@
     {
       "id": "madrid",
       "name": "Madrid",
-      "city": "Madrid",
+      "city": "geon:3117735",
       "region": "eunuts3:ES300",
       "coord": [
         40.431937,

@@ -25,7 +25,7 @@
       "id": "oslo",
       "type": "primary",
       "name": "Oslo",
-      "city": "Oslo",
+      "city": "geon:3143244",
       "coord": [
         59.939959,
         10.72175
@@ -35,7 +35,7 @@
     {
       "id": "kjeller",
       "name": "Kjeller",
-      "city": "Kjeller",
+      "city": "geon:3147465",
       "region": "eunuts3:NO082",
       "coord": [
         59.97437,

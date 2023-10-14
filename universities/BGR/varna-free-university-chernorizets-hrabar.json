@@ -24,7 +24,7 @@
       "id": "varna",
       "type": "primary",
       "name": "Varna",
-      "city": "Varna",
+      "city": "geon:726050",
       "coord": [
         43.257637,
         28.027783
@@ -34,7 +34,7 @@
     {
       "id": "smolyan",
       "name": "Smolyan",
-      "city": "Smolyan",
+      "city": "geon:727030",
       "region": "eunuts3:BG424",
       "coord": [
         41.575598,

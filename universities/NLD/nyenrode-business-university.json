@@ -21,7 +21,7 @@
       "id": "breukelen",
       "type": "primary",
       "name": "Breukelen",
-      "city": "Breukelen",
+      "city": "geon:2758333",
       "coord": [
         52.16165,
         5.004905
@@ -31,7 +31,7 @@
     {
       "id": "amsterdam",
       "name": "Amsterdam",
-      "city": "Amsterdam",
+      "city": "geon:2759794",
       "region": "eunuts3:NL329",
       "coord": [
         52.370681,

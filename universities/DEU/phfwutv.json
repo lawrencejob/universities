@@ -24,7 +24,7 @@
       "id": "vechta",
       "type": "primary",
       "name": "Vechta",
-      "city": "Vechta",
+      "city": "geon:2817812",
       "coord": [
         52.721298,
         8.278987
@@ -34,7 +34,7 @@
     {
       "id": "diepholz",
       "name": "Diepholz",
-      "city": "Diepholz",
+      "city": "geon:2937317",
       "region": "eunuts3:DE922",
       "coord": [
         52.612168,

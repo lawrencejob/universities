@@ -23,7 +23,7 @@
       "id": "nicosia",
       "type": "primary",
       "name": "Nicosia",
-      "city": "Nicosia",
+      "city": "geon:146268",
       "coord": [
         35.153328,
         33.383119
@@ -33,7 +33,7 @@
     {
       "id": "limassol",
       "name": "Limassol",
-      "city": "Limassol",
+      "city": "geon:146384",
       "region": "eunuts3:CY000",
       "coord": [
         34.68183,

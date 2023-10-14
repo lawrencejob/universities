@@ -22,7 +22,7 @@
       "id": "zwolle",
       "type": "primary",
       "name": "Zwolle",
-      "city": "Zwolle",
+      "city": "geon:2743477",
       "coord": [
         52.499547,
         6.079989
@@ -32,7 +32,7 @@
     {
       "id": "almere",
       "name": "Almere",
-      "city": "Almere",
+      "city": "geon:2759879",
       "region": "eunuts3:NL230",
       "coord": [
         52.370415,

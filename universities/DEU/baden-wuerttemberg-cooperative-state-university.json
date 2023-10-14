@@ -24,7 +24,7 @@
       "id": "stuttgart",
       "type": "primary",
       "name": "Stuttgart",
-      "city": "Stuttgart",
+      "city": "geon:2825297",
       "coord": [
         48.782332,
         9.176193
@@ -34,7 +34,7 @@
     {
       "id": "heidenheim-an-der-brenz",
       "name": "Heidenheim an der Brenz",
-      "city": "Heidenheim an der Brenz",
+      "city": "geon:2907851",
       "region": "eunuts3:DE11C",
       "coord": [
         48.681886,
@@ -44,7 +44,7 @@
     {
       "id": "heilbronn",
       "name": "Heilbronn",
-      "city": "Heilbronn",
+      "city": "geon:2907669",
       "region": "eunuts3:DE117",
       "coord": [
         49.149176,
@@ -54,7 +54,7 @@
     {
       "id": "karlsruhe",
       "name": "Karlsruhe",
-      "city": "Karlsruhe",
+      "city": "geon:2892794",
       "region": "eunuts3:DE122",
       "coord": [
         49.026345,
@@ -64,7 +64,7 @@
     {
       "id": "loerrach",
       "name": "Lörrach",
-      "city": "Lörrach",
+      "city": "geon:2875881",
       "region": "eunuts3:DE139",
       "coord": [
         47.61715,
@@ -74,7 +74,7 @@
     {
       "id": "mannheim",
       "name": "Mannheim",
-      "city": "Mannheim",
+      "city": "geon:2873891",
       "region": "eunuts3:DE126",
       "coord": [
         49.473907,
@@ -84,7 +84,7 @@
     {
       "id": "mosbach",
       "name": "Mosbach",
-      "city": "Mosbach",
+      "city": "geon:2869120",
       "region": "eunuts3:DE127",
       "coord": [
         49.354359,
@@ -94,7 +94,7 @@
     {
       "id": "ravensburg",
       "name": "Ravensburg",
-      "city": "Ravensburg",
+      "city": "geon:2849802",
       "region": "eunuts3:DE148",
       "coord": [
         47.779758,
@@ -104,7 +104,7 @@
     {
       "id": "horb-am-neckar",
       "name": "Horb am Neckar",
-      "city": "Horb am Neckar",
+      "city": "geon:2899101",
       "region": "eunuts3:DE12C",
       "coord": [
         48.445051,
@@ -114,7 +114,7 @@
     {
       "id": "villingen-schwenningen",
       "name": "Villingen-Schwenningen",
-      "city": "Villingen-Schwenningen",
+      "city": "geon:2817220",
       "region": "eunuts3:DE136",
       "coord": [
         48.060333,

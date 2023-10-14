@@ -24,7 +24,7 @@
       "id": "bordeaux",
       "type": "primary",
       "name": "Bordeaux",
-      "city": "Bordeaux",
+      "city": "geon:3031582",
       "coord": [
         44.8370716706,
         -0.578101465267
@@ -34,7 +34,7 @@
     {
       "id": "agen",
       "name": "Agen",
-      "city": "Agen",
+      "city": "geon:3038634",
       "region": "eunuts3:FRI14",
       "coord": [
         44.1837097871,
@@ -44,7 +44,7 @@
     {
       "id": "mont-de-marsan",
       "name": "Mont-de-Marsan",
-      "city": "Mont-de-Marsan",
+      "city": "geon:2992771",
       "region": "eunuts3:FRI13",
       "coord": [
         43.8854626659,
@@ -54,7 +54,7 @@
     {
       "id": "pau",
       "name": "Pau",
-      "city": "Pau",
+      "city": "geon:2988358",
       "region": "eunuts3:FRI15",
       "coord": [
         43.3097780993,
@@ -64,7 +64,7 @@
     {
       "id": "perigueux",
       "name": "Périgueux",
-      "city": "Périgueux",
+      "city": "geon:2987967",
       "region": "eunuts3:FRI11",
       "coord": [
         45.1840635331,

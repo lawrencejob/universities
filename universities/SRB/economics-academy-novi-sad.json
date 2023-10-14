@@ -22,7 +22,7 @@
       "id": "novi-sad",
       "type": "primary",
       "name": "Novi Sad",
-      "city": "Novi Sad",
+      "city": "geon:3194360",
       "coord": [
         45.244791,
         19.818001
@@ -32,7 +32,7 @@
     {
       "id": "pancevo",
       "name": "Pančevo",
-      "city": "Pančevo",
+      "city": "geon:787237",
       "region": "eunuts3:RS222",
       "coord": [
         44.8528,
@@ -42,7 +42,7 @@
     {
       "id": "belgrade",
       "name": "Belgrade",
-      "city": "Belgrade",
+      "city": "geon:792680",
       "region": "eunuts3:RS110",
       "coord": [
         44.827247,

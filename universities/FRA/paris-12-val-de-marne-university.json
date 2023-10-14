@@ -23,7 +23,7 @@
       "id": "creteil",
       "type": "primary",
       "name": "Créteil",
-      "city": "Créteil",
+      "city": "geon:2988507",
       "coord": [
         48.7884814573,
         2.44417825203
@@ -33,7 +33,7 @@
     {
       "id": "lieusaint",
       "name": "Lieusaint",
-      "city": "Lieusaint",
+      "city": "geon:2998439",
       "region": "eunuts3:FR102",
       "coord": [
         48.62684,
@@ -43,7 +43,7 @@
     {
       "id": "livry-gargan",
       "name": "Livry-Gargan",
-      "city": "Livry-Gargan",
+      "city": "geon:2988507",
       "region": "eunuts3:FR106",
       "coord": [
         48.915383,

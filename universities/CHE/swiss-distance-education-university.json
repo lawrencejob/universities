@@ -23,7 +23,7 @@
       "id": "brig",
       "type": "primary",
       "name": "Brig",
-      "city": "Brig",
+      "city": "geon:2659510",
       "coord": [
         46.317939,
         7.983149
@@ -33,7 +33,7 @@
     {
       "id": "pfaeffikon",
       "name": "Pfäffikon",
-      "city": "Pfäffikon",
+      "city": "geon:2659220",
       "region": "eunuts3:CH063",
       "coord": [
         47.202251,
@@ -43,7 +43,7 @@
     {
       "id": "sierre",
       "name": "Sierre",
-      "city": "Sierre",
+      "city": "geon:2658606",
       "region": "eunuts3:CH012",
       "coord": [
         46.282759,

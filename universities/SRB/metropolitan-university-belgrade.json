@@ -22,7 +22,7 @@
       "id": "belgrade",
       "type": "primary",
       "name": "Belgrade",
-      "city": "Belgrade",
+      "city": "geon:792680",
       "coord": [
         44.83056,
         20.454553
@@ -32,7 +32,7 @@
     {
       "id": "nis",
       "name": "Niš",
-      "city": "Niš",
+      "city": "geon:787657",
       "region": "eunuts3:RS225",
       "coord": [
         43.307079,

@@ -24,7 +24,7 @@
       "id": "helsinki",
       "type": "primary",
       "name": "Helsinki",
-      "city": "Helsinki",
+      "city": "geon:658225",
       "coord": [
         60.201373,
         24.934041
@@ -34,7 +34,7 @@
     {
       "id": "vierumaeki",
       "name": "Vierumäki",
-      "city": "Vierumäki",
+      "city": "geon:658288",
       "region": "eunuts3:FI1C3",
       "coord": [
         61.114068,

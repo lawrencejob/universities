@@ -25,7 +25,7 @@
       "id": "uppsala",
       "type": "primary",
       "name": "Uppsala",
-      "city": "Uppsala",
+      "city": "geon:2666199",
       "coord": [
         59.8509,
         17.630009
@@ -35,7 +35,7 @@
     {
       "id": "visby",
       "name": "Visby",
-      "city": "Visby",
+      "city": "geon:2662689",
       "region": "eunuts3:SE214",
       "coord": [
         57.639392,

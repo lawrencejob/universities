@@ -24,7 +24,7 @@
       "id": "porto",
       "type": "primary",
       "name": "Porto",
-      "city": "Porto",
+      "city": "geon:2735943",
       "coord": [
         41.172919,
         -8.611185
@@ -34,7 +34,7 @@
     {
       "id": "ponte-de-lima",
       "name": "Ponte de Lima",
-      "city": "Ponte de Lima",
+      "city": "geon:2736041",
       "region": "eunuts3:PT111",
       "coord": [
         41.770921,

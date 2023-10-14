@@ -16,7 +16,7 @@
     {
       "id": "city",
       "name": "City Campus",
-      "city": "nottingham",
+      "city": "geon:2641170",
       "type": "primary",
       "coord": [
         52.958,
@@ -27,7 +27,7 @@
       "id": "clifton",
       "name": "Clifton Campus",
       "type": "primary",
-      "city": "nottingham",
+      "city": "geon:2641170",
       "coord": [
         52.912,
         -1.182
@@ -36,7 +36,7 @@
     {
       "id": "brackenhurst",
       "name": "Brackenhurst Campus",
-      "city": "brackenhurst",
+      "city": "geon:2641731",
       "type": "secondary",
       "coord": [
         53.064,
@@ -46,7 +46,7 @@
     {
       "id": "creative-quarter",
       "name": "Creative Quarter Campus",
-      "city": "nottingham",
+      "city": "geon:2641170",
       "type": "primary",
       "coord": [
         52.9539,
@@ -56,7 +56,7 @@
     {
       "id": "ntu-mansfield",
       "name": "NTU in Mansfield",
-      "city": "mansfield",
+      "city": "geon:2643097",
       "type": "secondary",
       "coord": [
         53.1209,

@@ -23,7 +23,7 @@
       "id": "paola",
       "type": "primary",
       "name": "Paola",
-      "city": "Paola",
+      "city": "geon:2562617",
       "coord": [
         35.882108,
         14.510184
@@ -33,7 +33,7 @@
     {
       "id": "ghajnsielem",
       "name": "Ghajnsielem",
-      "city": "Ghajnsielem",
+      "city": "geon:2563081",
       "region": "eunuts3:MT002",
       "coord": [
         36.025966,

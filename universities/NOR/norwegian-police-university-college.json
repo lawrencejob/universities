@@ -24,7 +24,7 @@
       "id": "oslo",
       "type": "primary",
       "name": "Oslo",
-      "city": "Oslo",
+      "city": "geon:3143244",
       "coord": [
         59.931915,
         10.713946
@@ -34,7 +34,7 @@
     {
       "id": "bodo",
       "name": "Bodø",
-      "city": "Bodø",
+      "city": "geon:3160881",
       "region": "eunuts3:NO071",
       "coord": [
         67.287498,
@@ -44,7 +44,7 @@
     {
       "id": "stavern",
       "name": "Stavern",
-      "city": "Stavern",
+      "city": "geon:3137091",
       "region": "eunuts3:NO091",
       "coord": [
         58.992935,
@@ -54,7 +54,7 @@
     {
       "id": "kongsvinger",
       "name": "Kongsvinger",
-      "city": "Kongsvinger",
+      "city": "geon:3149533",
       "region": "eunuts3:NO020",
       "coord": [
         60.218826,

@@ -23,7 +23,7 @@
       "id": "perpignan",
       "type": "primary",
       "name": "Perpignan",
-      "city": "Perpignan",
+      "city": "geon:2987914",
       "coord": [
         42.6845512961,
         2.89904952649
@@ -33,7 +33,7 @@
     {
       "id": "mende",
       "name": "Mende",
-      "city": "Mende",
+      "city": "geon:2994617",
       "region": "eunuts3:FRJ14",
       "coord": [
         44.518046,
@@ -43,7 +43,7 @@
     {
       "id": "narbonne",
       "name": "Narbonne",
-      "city": "Narbonne",
+      "city": "geon:2990919",
       "region": "eunuts3:FRJ11",
       "coord": [
         43.183718,

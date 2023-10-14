@@ -24,7 +24,7 @@
       "id": "ingolstadt",
       "type": "primary",
       "name": "Ingolstadt",
-      "city": "Ingolstadt",
+      "city": "geon:2895992",
       "coord": [
         48.766924,
         11.432055
@@ -34,7 +34,7 @@
     {
       "id": "neuburg-an-der-donau",
       "name": "Neuburg an der Donau",
-      "city": "Neuburg an der Donau",
+      "city": "geon:2866070",
       "region": "eunuts3:DE21I",
       "coord": [
         48.736778,

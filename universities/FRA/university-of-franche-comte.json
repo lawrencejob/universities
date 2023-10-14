@@ -24,7 +24,7 @@
       "id": "besancon",
       "type": "primary",
       "name": "Besançon",
-      "city": "Besançon",
+      "city": "geon:3033123",
       "coord": [
         47.2405907374,
         6.02308808798
@@ -34,7 +34,7 @@
     {
       "id": "belfort",
       "name": "Belfort",
-      "city": "Belfort",
+      "city": "geon:3033791",
       "region": "eunuts3:FRC24",
       "coord": [
         47.64356,
@@ -44,7 +44,7 @@
     {
       "id": "lons-le-saunier",
       "name": "Lons-le-Saunier",
-      "city": "Lons-le-Saunier",
+      "city": "geon:2997626",
       "region": "eunuts3:FRC22",
       "coord": [
         46.672163,
@@ -54,7 +54,7 @@
     {
       "id": "vaivre-et-montoille",
       "name": "Vaivre-et-Montoille",
-      "city": "Vaivre-et-Montoille",
+      "city": "geon:2969562",
       "region": "eunuts3:FRC23",
       "coord": [
         47.6286838214,

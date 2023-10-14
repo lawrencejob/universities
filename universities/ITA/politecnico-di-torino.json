@@ -25,7 +25,7 @@
       "id": "torino",
       "type": "primary",
       "name": "Torino",
-      "city": "Torino",
+      "city": "geon:3165524",
       "coord": [
         45.062473,
         7.662171
@@ -35,7 +35,7 @@
     {
       "id": "mondovi",
       "name": "Mondovì",
-      "city": "Mondovì",
+      "city": "geon:3173162",
       "region": "eunuts3:ITC16",
       "coord": [
         44.391593,
@@ -45,7 +45,7 @@
     {
       "id": "alessandria",
       "name": "Alessandria",
-      "city": "Alessandria",
+      "city": "geon:3183299",
       "region": "eunuts3:ITC18",
       "coord": [
         44.923401,
@@ -55,7 +55,7 @@
     {
       "id": "biella",
       "name": "Biella",
-      "city": "Biella",
+      "city": "geon:3182043",
       "region": "eunuts3:ITC13",
       "coord": [
         45.556518,

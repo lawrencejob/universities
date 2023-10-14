@@ -24,7 +24,7 @@
       "id": "bari",
       "type": "primary",
       "name": "Bari",
-      "city": "Bari",
+      "city": "geon:3182351",
       "coord": [
         41.108943,
         16.878343
@@ -34,7 +34,7 @@
     {
       "id": "foggia",
       "name": "Foggia",
-      "city": "Foggia",
+      "city": "geon:3176885",
       "region": "eunuts3:ITF46",
       "coord": [
         41.458436,
@@ -44,7 +44,7 @@
     {
       "id": "taranto",
       "name": "Taranto",
-      "city": "Taranto",
+      "city": "geon:3165926",
       "region": "eunuts3:ITF48",
       "coord": [
         40.526842,

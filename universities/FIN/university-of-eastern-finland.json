@@ -25,7 +25,7 @@
       "id": "kuopio",
       "type": "primary",
       "name": "Kuopio",
-      "city": "Kuopio",
+      "city": "geon:650224",
       "coord": [
         62.895559,
         27.641009
@@ -35,7 +35,7 @@
     {
       "id": "savonlinna",
       "name": "Savonlinna",
-      "city": "Savonlinna",
+      "city": "geon:637292",
       "region": "eunuts3:FI1D1",
       "coord": [
         61.865283,
@@ -45,7 +45,7 @@
     {
       "id": "joensuu",
       "name": "Joensuu",
-      "city": "Joensuu",
+      "city": "geon:655808",
       "region": "eunuts3:FI1D3",
       "coord": [
         62.603598,

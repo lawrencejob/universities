@@ -24,7 +24,7 @@
       "id": "rome",
       "type": "primary",
       "name": "Rome",
-      "city": "Rome",
+      "city": "geon:3169070",
       "coord": [
         41.90729,
         12.46464
@@ -34,7 +34,7 @@
     {
       "id": "milano",
       "name": "Milano",
-      "city": "Milano",
+      "city": "geon:3173435",
       "region": "eunuts3:ITC4C",
       "coord": [
         45.492199,
@@ -44,7 +44,7 @@
     {
       "id": "sestri-levante",
       "name": "Sestri Levante",
-      "city": "Sestri Levante",
+      "city": "geon:3166595",
       "region": "eunuts3:ITC33",
       "coord": [
         44.270415,
@@ -54,7 +54,7 @@
     {
       "id": "cento",
       "name": "Cento",
-      "city": "Cento",
+      "city": "geon:3179162",
       "region": "eunuts3:ITH56",
       "coord": [
         44.730656,
@@ -64,7 +64,7 @@
     {
       "id": "capalbio",
       "name": "Capalbio",
-      "city": "Capalbio",
+      "city": "geon:3171985",
       "region": "eunuts3:ITI1A",
       "coord": [
         42.45443,
@@ -74,7 +74,7 @@
     {
       "id": "naples",
       "name": "Naples",
-      "city": "Naples",
+      "city": "geon:3172394",
       "region": "eunuts3:ITF33",
       "coord": [
         40.860391,
@@ -84,7 +84,7 @@
     {
       "id": "trani",
       "name": "Trani",
-      "city": "Trani",
+      "city": "geon:3165322",
       "region": "eunuts3:ITF47",
       "coord": [
         41.264032,
@@ -94,7 +94,7 @@
     {
       "id": "reggio-calabria",
       "name": "Reggio Calabria",
-      "city": "Reggio Calabria",
+      "city": "geon:2523630",
       "region": "eunuts3:ITF65",
       "coord": [
         38.10861,
@@ -104,7 +104,7 @@
     {
       "id": "palermo",
       "name": "Palermo",
-      "city": "Palermo",
+      "city": "geon:2523920",
       "region": "eunuts3:ITG12",
       "coord": [
         38.109558,
@@ -114,7 +114,7 @@
     {
       "id": "catania",
       "name": "Catania",
-      "city": "Catania",
+      "city": "geon:2525068",
       "region": "eunuts3:ITG17",
       "coord": [
         37.696228,
@@ -124,7 +124,7 @@
     {
       "id": "gela",
       "name": "Gela",
-      "city": "Gela",
+      "city": "geon:2524653",
       "region": "eunuts3:ITG15",
       "coord": [
         37.07899,
@@ -134,7 +134,7 @@
     {
       "id": "messina",
       "name": "Messina",
-      "city": "Messina",
+      "city": "geon:2524170",
       "region": "eunuts3:ITG13",
       "coord": [
         38.191947,
@@ -144,7 +144,7 @@
     {
       "id": "cagliari",
       "name": "Cagliari",
-      "city": "Cagliari",
+      "city": "geon:2525473",
       "region": "eunuts3:ITG2F",
       "coord": [
         39.448797,

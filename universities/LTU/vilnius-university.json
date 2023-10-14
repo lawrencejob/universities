@@ -25,7 +25,7 @@
       "id": "vilnius",
       "type": "primary",
       "name": "Vilnius",
-      "city": "Vilnius",
+      "city": "geon:593116",
       "coord": [
         54.682678,
         25.286769
@@ -35,7 +35,7 @@
     {
       "id": "kaunas",
       "name": "Kaunas",
-      "city": "Kaunas",
+      "city": "geon:598316",
       "region": "eunuts3:LT022",
       "coord": [
         54.895576,

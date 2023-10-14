@@ -24,7 +24,7 @@
       "id": "oslo",
       "type": "primary",
       "name": "Oslo",
-      "city": "Oslo",
+      "city": "geon:3143244",
       "coord": [
         59.948402,
         10.768556
@@ -34,7 +34,7 @@
     {
       "id": "bergen",
       "name": "Bergen",
-      "city": "Bergen",
+      "city": "geon:3161732",
       "region": "eunuts3:NO0A2",
       "coord": [
         60.382093,
@@ -44,7 +44,7 @@
     {
       "id": "trondheim",
       "name": "Trondheim",
-      "city": "Trondheim",
+      "city": "geon:3133880",
       "region": "eunuts3:NO060",
       "coord": [
         63.441249,
@@ -54,7 +54,7 @@
     {
       "id": "stavanger",
       "name": "Stavanger",
-      "city": "Stavanger",
+      "city": "geon:3137115",
       "region": "eunuts3:NO0A1",
       "coord": [
         58.9691,

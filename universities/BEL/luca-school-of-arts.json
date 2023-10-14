@@ -25,7 +25,7 @@
       "id": "schaarbeek",
       "type": "primary",
       "name": "Schaarbeek",
-      "city": "Schaarbeek",
+      "city": "geon:2800866",
       "coord": [
         50.857936,
         4.36792
@@ -35,7 +35,7 @@
     {
       "id": "gent",
       "name": "Gent",
-      "city": "Gent",
+      "city": "geon:2797656",
       "region": "eunuts3:BE234",
       "coord": [
         51.051857,
@@ -45,7 +45,7 @@
     {
       "id": "leuven",
       "name": "Leuven",
-      "city": "Leuven",
+      "city": "geon:2792482",
       "region": "eunuts3:BE242",
       "coord": [
         50.882219,
@@ -55,7 +55,7 @@
     {
       "id": "genk",
       "name": "Genk",
-      "city": "Genk",
+      "city": "geon:2797670",
       "region": "eunuts3:BE223",
       "coord": [
         50.981969,

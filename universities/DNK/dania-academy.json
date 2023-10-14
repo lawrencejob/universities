@@ -23,7 +23,7 @@
       "id": "randers",
       "type": "primary",
       "name": "Randers",
-      "city": "Randers",
+      "city": "geon:2615006",
       "coord": [
         56.436453,
         10.175311
@@ -33,7 +33,7 @@
     {
       "id": "hobro",
       "name": "Hobro",
-      "city": "Hobro",
+      "city": "geon:2620167",
       "region": "eunuts3:DK050",
       "coord": [
         56.632826,
@@ -43,7 +43,7 @@
     {
       "id": "skive",
       "name": "Skive",
-      "city": "Skive",
+      "city": "geon:2613731",
       "region": "eunuts3:DK041",
       "coord": [
         56.554084,
@@ -53,7 +53,7 @@
     {
       "id": "hedensted",
       "name": "Hedensted",
-      "city": "Hedensted",
+      "city": "geon:2620583",
       "region": "eunuts3:DK042",
       "coord": [
         55.78017,
@@ -63,7 +63,7 @@
     {
       "id": "hadsten",
       "name": "Hadsten",
-      "city": "Hadsten",
+      "city": "geon:2620956",
       "region": "eunuts3:DK042",
       "coord": [
         56.33138,
@@ -73,7 +73,7 @@
     {
       "id": "viborg",
       "name": "Viborg",
-      "city": "Viborg",
+      "city": "geon:2610319",
       "region": "eunuts3:DK041",
       "coord": [
         56.453569,
@@ -83,7 +83,7 @@
     {
       "id": "grenaa",
       "name": "Grenaa",
-      "city": "Grenaa",
+      "city": "geon:2621230",
       "region": "eunuts3:DK042",
       "coord": [
         56.41027,
@@ -93,7 +93,7 @@
     {
       "id": "silkeborg",
       "name": "Silkeborg",
-      "city": "Silkeborg",
+      "city": "geon:2614030",
       "region": "eunuts3:DK042",
       "coord": [
         56.18987,
@@ -103,7 +103,7 @@
     {
       "id": "horsens",
       "name": "Horsens",
-      "city": "Horsens",
+      "city": "geon:2619771",
       "region": "eunuts3:DK042",
       "coord": [
         55.85683,

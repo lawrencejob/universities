@@ -23,7 +23,7 @@
       "id": "limoges",
       "type": "primary",
       "name": "Limoges",
-      "city": "Limoges",
+      "city": "geon:2998286",
       "coord": [
         45.8262634293,
         1.25917089346
@@ -33,7 +33,7 @@
     {
       "id": "gueret",
       "name": "Guéret",
-      "city": "Guéret",
+      "city": "geon:3014383",
       "region": "eunuts3:FRI22",
       "coord": [
         46.1725008449,
@@ -43,7 +43,7 @@
     {
       "id": "tulle",
       "name": "Tulle",
-      "city": "Tulle",
+      "city": "geon:2971482",
       "region": "eunuts3:FRI21",
       "coord": [
         45.2640435982,

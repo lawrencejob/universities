@@ -24,7 +24,7 @@
       "id": "zurich",
       "type": "primary",
       "name": "Zurich",
-      "city": "Zurich",
+      "city": "geon:2657896",
       "coord": [
         47.376536,
         8.548093
@@ -34,7 +34,7 @@
     {
       "id": "basel",
       "name": "Basel",
-      "city": "Basel",
+      "city": "geon:2661604",
       "region": "eunuts3:CH031",
       "coord": [
         47.566553,
@@ -44,7 +44,8 @@
     {
       "id": "singapore",
       "name": "Singapore",
-      "city": "Singapore",
+      "city": "geon:1880252",
+      "country": "SGP",
       "region": "eunuts3:a",
       "coord": [
         1.303884,

@@ -25,7 +25,7 @@
       "id": "erlangen",
       "type": "primary",
       "name": "Erlangen",
-      "city": "Erlangen",
+      "city": "geon:2929567",
       "coord": [
         49.597925,
         11.004568
@@ -35,7 +35,7 @@
     {
       "id": "nuremberg",
       "name": "Nuremberg",
-      "city": "Nuremberg",
+      "city": "geon:2861650",
       "region": "eunuts3:DE254",
       "coord": [
         49.458598,

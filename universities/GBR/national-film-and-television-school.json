@@ -15,7 +15,7 @@
     {
       "id": "nfts-beaconsfield",
       "name": "Beaconsfield",
-      "city": "beaconsfield",
+      "city": "geon:2656120",
       "type": "primary",
       "coord": [
         51.605,
@@ -25,7 +25,7 @@
     {
       "id": "nfts-london",
       "name": "London",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.511,
@@ -35,7 +35,7 @@
     {
       "id": "nfts-leeds",
       "name": "NFTS Leeds",
-      "city": "leeds",
+      "city": "geon:2644688",
       "type": "primary",
       "coord": [
         53.802,
@@ -45,7 +45,7 @@
     {
       "id": "nfts-scotland",
       "name": "Scotland",
-      "city": "glasgow",
+      "city": "geon:2648579",
       "type": "primary",
       "coord": [
         55.858,
@@ -55,7 +55,7 @@
     {
       "id": "nfts-cymru-wales",
       "name": "Cymru Wales",
-      "city": "cardiff",
+      "city": "geon:2653822",
       "type": "primary",
       "coord": [
         51.477,

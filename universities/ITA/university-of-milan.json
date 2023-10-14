@@ -25,7 +25,7 @@
       "id": "milano",
       "type": "primary",
       "name": "Milano",
-      "city": "Milano",
+      "city": "geon:3173435",
       "coord": [
         45.460359,
         9.194141
@@ -35,7 +35,7 @@
     {
       "id": "crema",
       "name": "Crema",
-      "city": "Crema",
+      "city": "geon:3177841",
       "region": "eunuts3:ITC4A",
       "coord": [
         45.372335,
@@ -55,7 +55,7 @@
     {
       "id": "lodi",
       "name": "Lodi",
-      "city": "Lodi",
+      "city": "geon:3174638",
       "region": "eunuts3:ITC49",
       "coord": [
         45.305672,

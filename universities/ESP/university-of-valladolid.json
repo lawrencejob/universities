@@ -24,7 +24,7 @@
       "id": "valladolid",
       "type": "primary",
       "name": "Valladolid",
-      "city": "Valladolid",
+      "city": "geon:3106672",
       "coord": [
         41.651574,
         -4.720115
@@ -34,7 +34,7 @@
     {
       "id": "palencia",
       "name": "Palencia",
-      "city": "Palencia",
+      "city": "geon:3114531",
       "region": "eunuts3:ES414",
       "coord": [
         41.986578,
@@ -44,7 +44,7 @@
     {
       "id": "segovia",
       "name": "Segovia",
-      "city": "Segovia",
+      "city": "geon:3109256",
       "region": "eunuts3:ES416",
       "coord": [
         40.943082,
@@ -54,7 +54,7 @@
     {
       "id": "soria",
       "name": "Soria",
-      "city": "Soria",
+      "city": "geon:3108681",
       "region": "eunuts3:ES417",
       "coord": [
         41.753375,

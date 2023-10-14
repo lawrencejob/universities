@@ -23,7 +23,7 @@
       "id": "koprivnica",
       "type": "primary",
       "name": "Koprivnica",
-      "city": "Koprivnica",
+      "city": "geon:3197728",
       "coord": [
         46.174127,
         16.842374
@@ -33,7 +33,7 @@
     {
       "id": "varazdin",
       "name": "Varaždin",
-      "city": "Varaždin",
+      "city": "geon:3188383",
       "region": "eunuts3:HR062",
       "coord": [
         46.301452,

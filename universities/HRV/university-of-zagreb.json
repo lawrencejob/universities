@@ -24,7 +24,7 @@
       "id": "zagreb",
       "type": "primary",
       "name": "Zagreb",
-      "city": "Zagreb",
+      "city": "geon:3186886",
       "coord": [
         45.81057,
         15.969802
@@ -34,7 +34,7 @@
     {
       "id": "varazdin",
       "name": "Varaždin",
-      "city": "Varaždin",
+      "city": "geon:3188383",
       "region": "eunuts3:HR062",
       "coord": [
         46.307631,
@@ -44,7 +44,7 @@
     {
       "id": "sisak",
       "name": "Sisak",
-      "city": "Sisak",
+      "city": "geon:3190813",
       "region": "eunuts3:HR028",
       "coord": [
         45.471536,

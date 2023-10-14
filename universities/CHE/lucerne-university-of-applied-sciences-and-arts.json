@@ -23,7 +23,7 @@
       "id": "luzern",
       "type": "primary",
       "name": "Luzern",
-      "city": "Luzern",
+      "city": "geon:2659811",
       "coord": [
         47.046667,
         8.314852
@@ -33,7 +33,7 @@
     {
       "id": "zug",
       "name": "Zug",
-      "city": "Zug",
+      "city": "geon:2657908",
       "region": "eunuts3:CH066",
       "coord": [
         47.174472,

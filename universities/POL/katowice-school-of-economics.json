@@ -24,7 +24,7 @@
       "id": "katowice",
       "type": "primary",
       "name": "Katowice",
-      "city": "Katowice",
+      "city": "geon:3096472",
       "coord": [
         50.21225,
         18.976965
@@ -34,7 +34,7 @@
     {
       "id": "zory",
       "name": "Zory",
-      "city": "Zory",
+      "city": "geon:3080004",
       "region": "eunuts3:PL227",
       "coord": [
         50.041356,

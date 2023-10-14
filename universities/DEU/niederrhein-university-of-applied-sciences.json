@@ -24,7 +24,7 @@
       "id": "moenchengladbach",
       "type": "primary",
       "name": "Mönchengladbach",
-      "city": "Mönchengladbach",
+      "city": "geon:2869894",
       "coord": [
         51.180179,
         6.440079
@@ -34,7 +34,7 @@
     {
       "id": "krefeld",
       "name": "Krefeld",
-      "city": "Krefeld",
+      "city": "geon:2884509",
       "region": "eunuts3:DEA14",
       "coord": [
         51.316679,

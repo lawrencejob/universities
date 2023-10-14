@@ -23,7 +23,7 @@
       "id": "wilhelmshaven",
       "type": "primary",
       "name": "Wilhelmshaven",
-      "city": "Wilhelmshaven",
+      "city": "geon:2808720",
       "coord": [
         53.547878,
         8.088276
@@ -33,7 +33,7 @@
     {
       "id": "oldenburg",
       "name": "Oldenburg",
-      "city": "Oldenburg",
+      "city": "geon:2857458",
       "region": "eunuts3:DE943",
       "coord": [
         53.141803,
@@ -43,7 +43,7 @@
     {
       "id": "elsfleth",
       "name": "Elsfleth",
-      "city": "Elsfleth",
+      "city": "geon:2930726",
       "region": "eunuts3:DE94G",
       "coord": [
         53.242367,

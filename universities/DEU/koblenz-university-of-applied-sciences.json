@@ -23,7 +23,7 @@
       "id": "koblenz",
       "type": "primary",
       "name": "Koblenz",
-      "city": "Koblenz",
+      "city": "geon:2886946",
       "coord": [
         50.33605,
         7.569567
@@ -33,7 +33,7 @@
     {
       "id": "remagen",
       "name": "Remagen",
-      "city": "Remagen",
+      "city": "geon:2848335",
       "region": "eunuts3:DEB12",
       "coord": [
         50.572691,
@@ -43,7 +43,7 @@
     {
       "id": "hoehr-grenzhausen",
       "name": "Höhr-Grenzhausen",
-      "city": "Höhr-Grenzhausen",
+      "city": "geon:2900825",
       "region": "eunuts3:DEB1B",
       "coord": [
         50.432297,

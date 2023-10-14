@@ -24,7 +24,7 @@
       "id": "ciudad-real",
       "type": "primary",
       "name": "Ciudad Real",
-      "city": "Ciudad Real",
+      "city": "geon:2519402",
       "coord": [
         38.994004,
         -3.9205
@@ -34,7 +34,7 @@
     {
       "id": "albacete",
       "name": "Albacete",
-      "city": "Albacete",
+      "city": "geon:2522258",
       "region": "eunuts3:ES421",
       "coord": [
         38.977144,
@@ -44,7 +44,7 @@
     {
       "id": "cuenca",
       "name": "Cuenca",
-      "city": "Cuenca",
+      "city": "geon:3124132",
       "region": "eunuts3:ES423",
       "coord": [
         40.078513,
@@ -54,7 +54,7 @@
     {
       "id": "talavera-de-la-reina",
       "name": "Talavera de la Reina",
-      "city": "Talavera de la Reina",
+      "city": "geon:2510693",
       "region": "eunuts3:ES425",
       "coord": [
         39.952991,

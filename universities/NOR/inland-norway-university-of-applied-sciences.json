@@ -23,7 +23,7 @@
       "id": "elverum",
       "type": "primary",
       "name": "Elverum",
-      "city": "Elverum",
+      "city": "geon:3158300",
       "coord": [
         60.881183,
         11.536546
@@ -33,7 +33,7 @@
     {
       "id": "lillehammer",
       "name": "Lillehammer",
-      "city": "Lillehammer",
+      "city": "geon:3147474",
       "region": "eunuts3:NO020",
       "coord": [
         61.149994,

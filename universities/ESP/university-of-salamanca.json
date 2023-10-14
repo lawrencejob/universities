@@ -25,7 +25,7 @@
       "id": "salamanca",
       "type": "primary",
       "name": "Salamanca",
-      "city": "Salamanca",
+      "city": "geon:3111108",
       "coord": [
         40.961327,
         -5.66701
@@ -35,7 +35,7 @@
     {
       "id": "avila",
       "name": "Ávila",
-      "city": "Ávila",
+      "city": "geon:3129136",
       "region": "eunuts3:ES411",
       "coord": [
         40.652333,
@@ -45,7 +45,7 @@
     {
       "id": "zamora",
       "name": "Zamora",
-      "city": "Zamora",
+      "city": "geon:3104342",
       "region": "eunuts3:ES419",
       "coord": [
         41.511818,

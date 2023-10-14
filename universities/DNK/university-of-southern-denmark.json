@@ -24,7 +24,7 @@
       "id": "odense",
       "type": "primary",
       "name": "Odense",
-      "city": "Odense",
+      "city": "geon:2615876",
       "coord": [
         55.379062,
         10.40334
@@ -34,7 +34,7 @@
     {
       "id": "copenhagen",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.679758,
@@ -44,7 +44,7 @@
     {
       "id": "kolding",
       "name": "Kolding",
-      "city": "Kolding",
+      "city": "geon:2618528",
       "region": "eunuts3:DK032",
       "coord": [
         55.487143,
@@ -54,7 +54,7 @@
     {
       "id": "slagelse",
       "name": "Slagelse",
-      "city": "Slagelse",
+      "city": "geon:2613460",
       "region": "eunuts3:DK022",
       "coord": [
         55.407185,
@@ -64,7 +64,8 @@
     {
       "id": "flensburg",
       "name": "Flensburg",
-      "city": "Flensburg",
+      "city": "geon:2926271",
+      "country": "DEU",
       "region": "eunuts3:DE001",
       "coord": [
         54.77868,
@@ -74,7 +75,7 @@
     {
       "id": "sonderborg",
       "name": "Sønderborg",
-      "city": "Sønderborg",
+      "city": "geon:2622447",
       "region": "eunuts3:DE001",
       "coord": [
         55.49102556,
@@ -84,7 +85,7 @@
     {
       "id": "esbjerg",
       "name": "Esbjerg",
-      "city": "Esbjerg",
+      "city": "geon:2622447",
       "region": "eunuts3:DK032",
       "coord": [
         55.491332,

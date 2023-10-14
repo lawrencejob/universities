@@ -23,7 +23,7 @@
       "id": "kleve",
       "type": "primary",
       "name": "Kleve",
-      "city": "Kleve",
+      "city": "geon:2887835",
       "coord": [
         51.793383,
         6.142848
@@ -33,7 +33,7 @@
     {
       "id": "kamp-lintfort",
       "name": "Kamp-Lintfort",
-      "city": "Kamp-Lintfort",
+      "city": "geon:2893264",
       "region": "eunuts3:DEA1F",
       "coord": [
         51.500589,

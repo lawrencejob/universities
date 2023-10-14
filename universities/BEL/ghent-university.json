@@ -25,7 +25,7 @@
       "id": "gent",
       "type": "primary",
       "name": "Gent",
-      "city": "Gent",
+      "city": "geon:2797656",
       "coord": [
         51.046562,
         3.727918
@@ -35,7 +35,7 @@
     {
       "id": "kortrijk",
       "name": "Kortrijk",
-      "city": "Kortrijk",
+      "city": "geon:2794055",
       "region": "eunuts3:BE254",
       "coord": [
         50.8252,

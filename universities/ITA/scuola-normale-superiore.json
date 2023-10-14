@@ -25,7 +25,7 @@
       "id": "pisa",
       "type": "primary",
       "name": "Pisa",
-      "city": "Pisa",
+      "city": "geon:3170647",
       "coord": [
         43.719607,
         10.400331
@@ -35,7 +35,7 @@
     {
       "id": "firenze",
       "name": "Firenze",
-      "city": "Firenze",
+      "city": "geon:3176959",
       "region": "eunuts3:ITI14",
       "coord": [
         43.77126,

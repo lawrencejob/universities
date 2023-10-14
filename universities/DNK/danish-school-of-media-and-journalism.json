@@ -24,7 +24,7 @@
       "id": "aarhus",
       "type": "primary",
       "name": "Aarhus",
-      "city": "Aarhus",
+      "city": "geon:2624652",
       "coord": [
         56.186235,
         10.188174
@@ -34,7 +34,7 @@
     {
       "id": "copenhagen",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.722826,

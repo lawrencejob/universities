@@ -24,7 +24,7 @@
       "id": "dortmund",
       "type": "primary",
       "name": "Dortmund",
-      "city": "Dortmund",
+      "city": "geon:2935517",
       "coord": [
         51.48907,
         7.405666
@@ -34,7 +34,7 @@
     {
       "id": "frankfurt-am-main",
       "name": "Frankfurt am Main",
-      "city": "Frankfurt am Main",
+      "city": "geon:2925533",
       "region": "eunuts3:DE712",
       "coord": [
         50.098388,
@@ -44,7 +44,7 @@
     {
       "id": "munich",
       "name": "Munich",
-      "city": "Munich",
+      "city": "geon:2867714",
       "region": "eunuts3:DE212",
       "coord": [
         48.144095,
@@ -54,7 +54,7 @@
     {
       "id": "hamburg",
       "name": "Hamburg",
-      "city": "Hamburg",
+      "city": "geon:2911298",
       "region": "eunuts3:DE600",
       "coord": [
         53.545155,
@@ -64,7 +64,7 @@
     {
       "id": "cologne",
       "name": "Cologne",
-      "city": "Cologne",
+      "city": "geon:2886242",
       "region": "eunuts3:DEA23",
       "coord": [
         50.948625,
@@ -74,7 +74,7 @@
     {
       "id": "stuttgart",
       "name": "Stuttgart",
-      "city": "Stuttgart",
+      "city": "geon:2825297",
       "region": "eunuts3:DE111",
       "coord": [
         48.769836,

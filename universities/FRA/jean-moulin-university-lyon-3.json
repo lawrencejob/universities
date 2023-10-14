@@ -24,7 +24,7 @@
       "id": "lyon",
       "type": "primary",
       "name": "Lyon",
-      "city": "Lyon",
+      "city": "geon:2996944",
       "coord": [
         45.7518568143,
         4.83740345143
@@ -34,7 +34,7 @@
     {
       "id": "bourg-en-bresse",
       "name": "Bourg-en-Bresse",
-      "city": "Bourg-en-Bresse",
+      "city": "geon:3031009",
       "region": "eunuts3:FRK21",
       "coord": [
         46.2047921511,

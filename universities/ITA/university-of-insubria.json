@@ -24,7 +24,7 @@
       "id": "varese",
       "type": "primary",
       "name": "Varese",
-      "city": "Varese",
+      "city": "geon:3164699",
       "coord": [
         45.81303,
         8.828823
@@ -34,7 +34,7 @@
     {
       "id": "como",
       "name": "Como",
-      "city": "Como",
+      "city": "geon:3178229",
       "region": "eunuts3:ITC42",
       "coord": [
         45.802751,

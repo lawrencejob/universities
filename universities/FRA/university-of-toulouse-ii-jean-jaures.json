@@ -24,7 +24,7 @@
       "id": "toulouse",
       "type": "primary",
       "name": "Toulouse",
-      "city": "Toulouse",
+      "city": "geon:2972315",
       "coord": [
         43.5784328606,
         1.40265675189
@@ -34,7 +34,7 @@
     {
       "id": "albi",
       "name": "Albi",
-      "city": "Albi",
+      "city": "geon:3038261",
       "region": "eunuts3:FRJ27",
       "coord": [
         43.9256544287,
@@ -44,7 +44,7 @@
     {
       "id": "auch",
       "name": "Auch",
-      "city": "Auch",
+      "city": "geon:3036281",
       "region": "eunuts3:FRJ24",
       "coord": [
         43.6464705272,
@@ -54,7 +54,7 @@
     {
       "id": "cahors",
       "name": "Cahors",
-      "city": "Cahors",
+      "city": "geon:3029213",
       "region": "eunuts3:FRJ25",
       "coord": [
         44.4522005646,
@@ -64,7 +64,7 @@
     {
       "id": "foix",
       "name": "Foix",
-      "city": "Foix",
+      "city": "geon:3018174",
       "region": "eunuts3:FRJ21",
       "coord": [
         42.9550769274,
@@ -84,7 +84,7 @@
     {
       "id": "montauban",
       "name": "Montauban",
-      "city": "Montauban",
+      "city": "geon:2993002",
       "region": "eunuts3:FRJ28",
       "coord": [
         44.0096372504,
@@ -94,7 +94,7 @@
     {
       "id": "rodez",
       "name": "Rodez",
-      "city": "Rodez",
+      "city": "geon:2983154",
       "region": "eunuts3:FRJ22",
       "coord": [
         44.3458137738,
@@ -104,7 +104,7 @@
     {
       "id": "tarbes",
       "name": "Tarbes",
-      "city": "Tarbes",
+      "city": "geon:2973385",
       "region": "eunuts3:FRJ26",
       "coord": [
         43.2253076275,

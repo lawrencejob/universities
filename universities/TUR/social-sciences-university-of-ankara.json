@@ -24,7 +24,7 @@
       "id": "ankara",
       "type": "primary",
       "name": "Ankara",
-      "city": "Ankara",
+      "city": "geon:323786",
       "coord": [
         39.942763,
         32.856413
@@ -34,7 +34,8 @@
     {
       "id": "lefkosa",
       "name": "Lefkoşa",
-      "city": "Lefkoşa",
+      "city": "geon:146268",
+      "country": "CYP",
       "region": "eunuts3:CY000",
       "coord": [
         35.2197978878017,

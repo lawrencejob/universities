@@ -25,7 +25,7 @@
       "id": "prague",
       "type": "primary",
       "name": "Prague",
-      "city": "Prague",
+      "city": "geon:3067696",
       "coord": [
         50.08712,
         14.423489
@@ -35,7 +35,7 @@
     {
       "id": "plzen",
       "name": "Plzeň",
-      "city": "Plzeň",
+      "city": "geon:3068160",
       "region": "eunuts3:CZ032",
       "coord": [
         49.745122,

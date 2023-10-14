@@ -24,7 +24,7 @@
       "id": "vallendar",
       "type": "primary",
       "name": "Vallendar",
-      "city": "Vallendar",
+      "city": "geon:2817909",
       "coord": [
         50.40035,
         7.6135
@@ -34,7 +34,7 @@
     {
       "id": "duesseldorf",
       "name": "Düsseldorf",
-      "city": "Düsseldorf",
+      "city": "geon:2934246",
       "region": "eunuts3:DEA11",
       "coord": [
         51.219697,

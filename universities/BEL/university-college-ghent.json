@@ -24,7 +24,7 @@
       "id": "gent",
       "type": "primary",
       "name": "Gent",
-      "city": "Gent",
+      "city": "geon:2797656",
       "coord": [
         51.052531,
         3.728087
@@ -34,7 +34,7 @@
     {
       "id": "aalst",
       "name": "Aalst",
-      "city": "Aalst",
+      "city": "geon:2803448",
       "region": "eunuts3:BE231",
       "coord": [
         50.937339,

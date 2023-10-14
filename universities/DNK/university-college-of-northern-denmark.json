@@ -24,7 +24,7 @@
       "id": "hjorring",
       "type": "primary",
       "name": "Hjørring",
-      "city": "Hjørring",
+      "city": "geon:2624886",
       "coord": [
         57.01613825,
         9.99420607
@@ -34,7 +34,8 @@
     {
       "id": "ho-chi-minh-city",
       "name": "Ho Chi Minh City",
-      "city": "Ho Chi Minh City",
+      "city": "geon:1566083",
+      "country": "VNM",
       "region": "eunuts3:a",
       "coord": [
         10.77146,
@@ -44,7 +45,7 @@
     {
       "id": "aalborg",
       "name": "Aalborg",
-      "city": "Aalborg",
+      "city": "geon:2624886",
       "region": "eunuts3:DK050",
       "coord": [
         57.048216,
@@ -52,9 +53,9 @@
       ]
     },
     {
-      "id": "aalborg",
+      "id": "aalborg2",
       "name": "Aalborg",
-      "city": "Aalborg",
+      "city": "geon:2624886",
       "region": "eunuts3:DK050",
       "coord": [
         57.01614,
@@ -62,9 +63,9 @@
       ]
     },
     {
-      "id": "aalborg",
+      "id": "aalborg3",
       "name": "Aalborg",
-      "city": "Aalborg",
+      "city": "geon:2624886",
       "region": "eunuts3:DK050",
       "coord": [
         57.01844,
@@ -74,7 +75,7 @@
     {
       "id": "thisted",
       "name": "Thisted",
-      "city": "Thisted",
+      "city": "geon:2611755",
       "region": "eunuts3:DK050",
       "coord": [
         56.96777,
@@ -82,9 +83,9 @@
       ]
     },
     {
-      "id": "hjorring",
+      "id": "hjorring2",
       "name": "Hjørring",
-      "city": "Hjørring",
+      "city": "geon:2624886",
       "region": "eunuts3:DK050",
       "coord": [
         57.02105,

@@ -24,7 +24,7 @@
       "id": "hamm",
       "type": "primary",
       "name": "Hamm",
-      "city": "Hamm",
+      "city": "geon:2911240",
       "coord": [
         51.682426,
         7.840329
@@ -34,7 +34,7 @@
     {
       "id": "lippstadt",
       "name": "Lippstadt",
-      "city": "Lippstadt",
+      "city": "geon:2876865",
       "region": "eunuts3:DEA5B",
       "coord": [
         51.673584,

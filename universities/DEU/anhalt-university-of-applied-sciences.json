@@ -23,7 +23,7 @@
       "id": "koethen",
       "type": "primary",
       "name": "Köthen",
-      "city": "Köthen",
+      "city": "geon:2885237",
       "coord": [
         51.754758,
         11.968159
@@ -33,7 +33,7 @@
     {
       "id": "bernburg",
       "name": "Bernburg",
-      "city": "Bernburg",
+      "city": "geon:2950073",
       "region": "eunuts3:DEE0C",
       "coord": [
         51.8239,
@@ -43,7 +43,7 @@
     {
       "id": "dessau",
       "name": "Dessau",
-      "city": "Dessau",
+      "city": "geon:2937959",
       "region": "eunuts3:DEE01",
       "coord": [
         51.839704,

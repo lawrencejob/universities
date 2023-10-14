@@ -24,7 +24,7 @@
       "id": "namur",
       "type": "primary",
       "name": "Namur",
-      "city": "Namur",
+      "city": "geon:2790471",
       "coord": [
         50.4653515,
         4.8395318
@@ -34,7 +34,7 @@
     {
       "id": "ciney",
       "name": "Ciney",
-      "city": "Ciney",
+      "city": "geon:2800298",
       "region": "eunuts3:BE351",
       "coord": [
         50.3056773,

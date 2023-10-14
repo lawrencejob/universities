@@ -16,7 +16,7 @@
       "id": "cranfield",
       "type": "primary",
       "name": "Cranfield",
-      "city": "cranfield",
+      "city": "geon:2652087",
       "coord": [
         52.074,
         -0.628
@@ -25,7 +25,7 @@
     {
       "id": "shrivenham",
       "name": "Cranfield University at Shrivenham",
-      "city": "swindon",
+      "city": "geon:2636389",
       "coord": [
         51.603,
         -1.642

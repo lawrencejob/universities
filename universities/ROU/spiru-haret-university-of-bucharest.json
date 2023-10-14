@@ -23,7 +23,7 @@
       "id": "bucharest",
       "type": "primary",
       "name": "Bucharest",
-      "city": "Bucharest",
+      "city": "geon:683506",
       "coord": [
         44.433217,
         26.100972
@@ -33,7 +33,7 @@
     {
       "id": "brasov",
       "name": "Brașov",
-      "city": "Brașov",
+      "city": "geon:683844",
       "region": "eunuts3:RO122",
       "coord": [
         45.664674,
@@ -53,7 +53,7 @@
     {
       "id": "constanta",
       "name": "Constanța",
-      "city": "Constanța",
+      "city": "geon:680963",
       "region": "eunuts3:RO223",
       "coord": [
         44.19705,
@@ -63,7 +63,7 @@
     {
       "id": "craiova",
       "name": "Craiova",
-      "city": "Craiova",
+      "city": "geon:680332",
       "region": "eunuts3:RO411",
       "coord": [
         44.321082,

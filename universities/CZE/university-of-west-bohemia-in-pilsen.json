@@ -24,7 +24,7 @@
       "id": "plzen",
       "type": "primary",
       "name": "Plzeň",
-      "city": "Plzeň",
+      "city": "geon:3068160",
       "coord": [
         49.723687,
         13.351566
@@ -34,7 +34,7 @@
     {
       "id": "cheb",
       "name": "Cheb",
-      "city": "Cheb",
+      "city": "geon:3077835",
       "region": "eunuts3:CZ041",
       "coord": [
         50.076242,

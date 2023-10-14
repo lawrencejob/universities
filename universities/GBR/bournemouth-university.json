@@ -15,7 +15,7 @@
     {
       "id": "talbot",
       "name": "Talbot Campus",
-      "city": "bournemouth",
+      "city": "geon:2655095",
       "coord": [
         50.743,
         -1.894
@@ -24,7 +24,7 @@
     {
       "id": "lansdowne",
       "name": "Lansdowne Campus",
-      "city": "bournemouth",
+      "city": "geon:2655095",
       "coord": [
         50.7254,
         -1.8661

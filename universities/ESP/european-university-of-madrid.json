@@ -24,7 +24,7 @@
       "id": "madrid",
       "type": "primary",
       "name": "Madrid",
-      "city": "Madrid",
+      "city": "geon:3117735",
       "coord": [
         40.375093,
         -3.923644
@@ -34,7 +34,7 @@
     {
       "id": "valencia",
       "name": "València",
-      "city": "València",
+      "city": "geon:2509954",
       "region": "eunuts3:ES523",
       "coord": [
         39.477542,

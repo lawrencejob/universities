@@ -24,7 +24,7 @@
       "id": "poitiers",
       "type": "primary",
       "name": "Poitiers",
-      "city": "Poitiers",
+      "city": "geon:2986495",
       "coord": [
         46.586057225,
         0.346653589033
@@ -34,7 +34,7 @@
     {
       "id": "angouleme",
       "name": "Angoulême",
-      "city": "Angoulême",
+      "city": "geon:3037598",
       "region": "eunuts3:FRI31",
       "coord": [
         45.6480506879,
@@ -44,7 +44,7 @@
     {
       "id": "la-rochelle",
       "name": "La Rochelle",
-      "city": "La Rochelle",
+      "city": "geon:3006787",
       "region": "eunuts3:FRI32",
       "coord": [
         46.165841665,
@@ -54,7 +54,7 @@
     {
       "id": "niort",
       "name": "Niort",
-      "city": "Niort",
+      "city": "geon:2990355",
       "region": "eunuts3:FRI33",
       "coord": [
         46.3275816192,

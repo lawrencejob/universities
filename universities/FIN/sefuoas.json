@@ -24,7 +24,7 @@
       "id": "mikkeli",
       "type": "primary",
       "name": "Mikkeli",
-      "city": "Mikkeli",
+      "city": "geon:646005",
       "coord": [
         61.679964,
         27.257074
@@ -34,7 +34,7 @@
     {
       "id": "kouvola",
       "name": "Kouvola",
-      "city": "Kouvola",
+      "city": "geon:650859",
       "region": "eunuts3:FI1C4",
       "coord": [
         60.872987,
@@ -42,9 +42,9 @@
       ]
     },
     {
-      "id": "mikkeli",
+      "id": "mikkeli2",
       "name": "Mikkeli",
-      "city": "Mikkeli",
+      "city": "geon:646005",
       "region": "eunuts3:FI1D1",
       "coord": [
         61.7270531507761,
@@ -54,7 +54,7 @@
     {
       "id": "kotka",
       "name": "Kotka",
-      "city": "Kotka",
+      "city": "geon:650946",
       "region": "eunuts3:FI1C4",
       "coord": [
         60.4788483271287,
@@ -64,7 +64,7 @@
     {
       "id": "savonlinna",
       "name": "Savonlinna",
-      "city": "Savonlinna",
+      "city": "geon:637292",
       "region": "eunuts3:FI1D1",
       "coord": [
         61.8890988595443,

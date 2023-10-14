@@ -24,7 +24,7 @@
       "id": "santiago-de-compostela",
       "type": "primary",
       "name": "Santiago de Compostela",
-      "city": "Santiago de Compostela",
+      "city": "geon:3109642",
       "coord": [
         42.880941,
         -8.545443
@@ -34,7 +34,7 @@
     {
       "id": "lugo",
       "name": "Lugo",
-      "city": "Lugo",
+      "city": "geon:3117814",
       "region": "eunuts3:ES112",
       "coord": [
         43.009265,

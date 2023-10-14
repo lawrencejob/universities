@@ -23,7 +23,8 @@
       "id": "rome",
       "type": "primary",
       "name": "Rome",
-      "city": "Rome",
+      "city": "geon:3169070",
+      "country": "ITA",
       "coord": [
         41.959167,
         12.521667
@@ -33,7 +34,8 @@
     {
       "id": "torino",
       "name": "Torino",
-      "city": "Torino",
+      "city": "geon:3165524",
+      "country": "ITA",
       "region": "eunuts3:ITC11",
       "coord": [
         45.0666667,
@@ -43,7 +45,8 @@
     {
       "id": "jerusalem",
       "name": "Jerusalem",
-      "city": "Jerusalem",
+      "city": "geon:281184",
+      "country": "ISR",
       "region": "eunuts3:a",
       "coord": [
         31.78333,

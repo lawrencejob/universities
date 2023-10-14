@@ -24,7 +24,7 @@
       "id": "lecce",
       "type": "primary",
       "name": "Lecce",
-      "city": "Lecce",
+      "city": "geon:3174953",
       "coord": [
         40.349579,
         18.16723
@@ -34,7 +34,7 @@
     {
       "id": "salento",
       "name": "Salento",
-      "city": "Salento",
+      "city": "geon:3181528",
       "region": "eunuts3:ITF44",
       "coord": [
         40.587362,

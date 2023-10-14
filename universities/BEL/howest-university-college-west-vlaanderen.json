@@ -24,7 +24,7 @@
       "id": "kortrijk",
       "type": "primary",
       "name": "Kortrijk",
-      "city": "Kortrijk",
+      "city": "geon:2794055",
       "coord": [
         50.821961,
         3.250421
@@ -34,7 +34,7 @@
     {
       "id": "brugge",
       "name": "Brugge",
-      "city": "Brugge",
+      "city": "geon:2800931",
       "region": "eunuts3:BE251",
       "coord": [
         51.19514,
@@ -44,7 +44,7 @@
     {
       "id": "oostende",
       "name": "Oostende",
-      "city": "Oostende",
+      "city": "geon:2789786",
       "region": "eunuts3:BE255",
       "coord": [
         51.220182,

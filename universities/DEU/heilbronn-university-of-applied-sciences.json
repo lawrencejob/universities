@@ -24,7 +24,7 @@
       "id": "heilbronn",
       "type": "primary",
       "name": "Heilbronn",
-      "city": "Heilbronn",
+      "city": "geon:2907669",
       "coord": [
         49.122144,
         9.21121
@@ -34,7 +34,7 @@
     {
       "id": "kuenzelsau",
       "name": "Künzelsau",
-      "city": "Künzelsau",
+      "city": "geon:2882439",
       "region": "eunuts3:DE119",
       "coord": [
         49.275393,
@@ -44,7 +44,7 @@
     {
       "id": "schwaebisch-hall",
       "name": "Schwäbisch Hall",
-      "city": "Schwäbisch Hall",
+      "city": "geon:2835481",
       "region": "eunuts3:DE11A",
       "coord": [
         49.112674,

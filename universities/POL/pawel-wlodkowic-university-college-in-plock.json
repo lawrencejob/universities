@@ -23,7 +23,7 @@
       "id": "plock",
       "type": "primary",
       "name": "Płock",
-      "city": "Płock",
+      "city": "geon:3088825",
       "coord": [
         52.544676,
         19.707252
@@ -33,7 +33,7 @@
     {
       "id": "ilawa",
       "name": "Iława",
-      "city": "Iława",
+      "city": "geon:3097902",
       "region": "eunuts3:PL621",
       "coord": [
         53.59505,
@@ -43,7 +43,7 @@
     {
       "id": "wyszkow",
       "name": "Wyszków",
-      "city": "Wyszków",
+      "city": "geon:754454",
       "region": "eunuts3:PL924",
       "coord": [
         52.59761,

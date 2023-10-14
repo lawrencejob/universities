@@ -26,7 +26,7 @@
       "id": "all-saints",
       "type": "primary",
       "name": "All Saints",
-      "city": "manchester",
+      "city": "geon:2643123",
       "coord": [
         53.4701,
         -2.237
@@ -36,7 +36,7 @@
       "id": "birley",
       "name": "Birley",
       "type": "primary",
-      "city": "manchester",
+      "city": "geon:2643123",
       "coord": [
         53.468,
         -2.247

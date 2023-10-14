@@ -24,7 +24,7 @@
       "id": "firenze",
       "type": "primary",
       "name": "Firenze",
-      "city": "Firenze",
+      "city": "geon:3176959",
       "coord": [
         43.770633,
         11.264264
@@ -34,7 +34,7 @@
     {
       "id": "milano",
       "name": "Milano",
-      "city": "Milano",
+      "city": "geon:3173435",
       "region": "eunuts3:ITC4C",
       "coord": [
         45.457674,
@@ -44,7 +44,7 @@
     {
       "id": "venice",
       "name": "Venice",
-      "city": "Venice",
+      "city": "geon:3173529",
       "region": "eunuts3:ITH35",
       "coord": [
         45.510191,
@@ -54,7 +54,7 @@
     {
       "id": "santa-venerina",
       "name": "Santa Venerina",
-      "city": "Santa Venerina",
+      "city": "geon:2522696",
       "region": "eunuts3:ITG17",
       "coord": [
         37.685371,
@@ -64,7 +64,7 @@
     {
       "id": "palermo",
       "name": "Palermo",
-      "city": "Palermo",
+      "city": "geon:2523920",
       "region": "eunuts3:ITG12",
       "coord": [
         38.124958,
@@ -74,7 +74,7 @@
     {
       "id": "lecce",
       "name": "Lecce",
-      "city": "Lecce",
+      "city": "geon:3174953",
       "region": "eunuts3:ITF45",
       "coord": [
         40.359647,
@@ -84,7 +84,7 @@
     {
       "id": "genova",
       "name": "Genova",
-      "city": "Genova",
+      "city": "geon:3176219",
       "region": "eunuts3:ITC33",
       "coord": [
         44.410877,
@@ -94,7 +94,7 @@
     {
       "id": "avellino",
       "name": "Avellino",
-      "city": "Avellino",
+      "city": "geon:3182650",
       "region": "eunuts3:ITF34",
       "coord": [
         40.913731,
@@ -104,7 +104,8 @@
     {
       "id": "dubai",
       "name": "Dubai",
-      "city": "Dubai",
+      "city": "geon:292223",
+      "country": "ARE",
       "region": "eunuts3:a",
       "coord": [
         25.200724,

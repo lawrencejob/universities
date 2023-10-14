@@ -24,7 +24,7 @@
       "id": "komotini",
       "type": "primary",
       "name": "Komotini",
-      "city": "Komotini",
+      "city": "geon:735640",
       "coord": [
         41.143283,
         25.378558
@@ -34,7 +34,7 @@
     {
       "id": "nea-chili",
       "name": "Nea Chili",
-      "city": "Nea Chili",
+      "city": "geon:736928",
       "region": "eunuts3:EL511",
       "coord": [
         40.849252,
@@ -44,7 +44,7 @@
     {
       "id": "xanthi",
       "name": "Xanthi",
-      "city": "Xanthi",
+      "city": "geon:733840",
       "region": "eunuts3:EL512",
       "coord": [
         41.14211,

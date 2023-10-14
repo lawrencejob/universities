@@ -24,7 +24,7 @@
       "id": "brno",
       "type": "primary",
       "name": "Brno",
-      "city": "Brno",
+      "city": "geon:3078610",
       "coord": [
         49.209922,
         16.616183
@@ -34,7 +34,7 @@
     {
       "id": "lednice",
       "name": "Lednice",
-      "city": "Lednice",
+      "city": "geon:3078773",
       "region": "eunuts3:CZ064",
       "coord": [
         48.795521,

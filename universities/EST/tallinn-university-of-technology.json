@@ -25,7 +25,7 @@
       "id": "tallinn",
       "type": "primary",
       "name": "Tallinn",
-      "city": "Tallinn",
+      "city": "geon:588409",
       "coord": [
         59.394328,
         24.669469
@@ -35,7 +35,7 @@
     {
       "id": "kohtla-jaerve",
       "name": "Kohtla-Järve",
-      "city": "Kohtla-Järve",
+      "city": "geon:591260",
       "region": "eunuts3:EE00A",
       "coord": [
         59.401894,
@@ -45,7 +45,7 @@
     {
       "id": "tartu",
       "name": "Tartu",
-      "city": "Tartu",
+      "city": "geon:588335",
       "region": "eunuts3:EE008",
       "coord": [
         58.389282,

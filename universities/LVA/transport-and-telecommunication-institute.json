@@ -24,7 +24,7 @@
       "id": "riga",
       "type": "primary",
       "name": "Riga",
-      "city": "Riga",
+      "city": "geon:456172",
       "coord": [
         56.939487,
         24.155983
@@ -34,7 +34,7 @@
     {
       "id": "daugavpils",
       "name": "Daugavpils",
-      "city": "Daugavpils",
+      "city": "geon:460413",
       "region": "eunuts3:LV005",
       "coord": [
         55.87701,
@@ -44,7 +44,8 @@
     {
       "id": "gurgoan",
       "name": "Gurgoan",
-      "city": "Gurgoan",
+      "city": "geon:1270642",
+      "country": "IND",
       "region": "eunuts3:a",
       "coord": [
         28.413276,

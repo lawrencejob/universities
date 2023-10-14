@@ -24,7 +24,7 @@
       "id": "bruehl",
       "type": "primary",
       "name": "Brühl",
-      "city": "Brühl",
+      "city": "geon:2943320",
       "coord": [
         50.834082,
         6.905506
@@ -34,7 +34,7 @@
     {
       "id": "neuss",
       "name": "Neuss",
-      "city": "Neuss",
+      "city": "geon:2864118",
       "region": "eunuts3:DEA1D",
       "coord": [
         51.202958,
@@ -44,7 +44,7 @@
     {
       "id": "aachen",
       "name": "Aachen",
-      "city": "Aachen",
+      "city": "geon:3247449",
       "region": "eunuts3:DEA2D",
       "coord": [
         50.771382,

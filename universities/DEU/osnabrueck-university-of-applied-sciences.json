@@ -23,7 +23,7 @@
       "id": "osnabrueck",
       "type": "primary",
       "name": "Osnabrück",
-      "city": "Osnabrück",
+      "city": "geon:2856883",
       "coord": [
         52.282417,
         8.024931
@@ -33,7 +33,7 @@
     {
       "id": "lingen",
       "name": "Lingen",
-      "city": "Lingen",
+      "city": "geon:2877088",
       "region": "eunuts3:DE949",
       "coord": [
         52.519307,

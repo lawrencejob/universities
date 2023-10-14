@@ -25,7 +25,7 @@
       "id": "alicante",
       "type": "primary",
       "name": "Alicante",
-      "city": "Alicante",
+      "city": "geon:2521978",
       "coord": [
         38.276674,
         -0.689577
@@ -35,7 +35,7 @@
     {
       "id": "valencia",
       "name": "València",
-      "city": "València",
+      "city": "geon:2509954",
       "region": "eunuts3:ES523",
       "coord": [
         39.475604,

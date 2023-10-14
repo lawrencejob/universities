@@ -23,7 +23,7 @@
       "id": "riga",
       "type": "primary",
       "name": "Riga",
-      "city": "Riga",
+      "city": "geon:456172",
       "coord": [
         56.944309,
         24.079664
@@ -33,7 +33,7 @@
     {
       "id": "daugavpils",
       "name": "Daugavpils",
-      "city": "Daugavpils",
+      "city": "geon:460413",
       "region": "eunuts3:LV005",
       "coord": [
         55.871879,

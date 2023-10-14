@@ -24,7 +24,7 @@
       "id": "chieti",
       "type": "primary",
       "name": "Chieti",
-      "city": "Chieti",
+      "city": "geon:3178796",
       "coord": [
         42.369547,
         14.148256
@@ -34,7 +34,7 @@
     {
       "id": "pescara",
       "name": "Pescara",
-      "city": "Pescara",
+      "city": "geon:3171168",
       "region": "eunuts3:ITF13",
       "coord": [
         42.452037,

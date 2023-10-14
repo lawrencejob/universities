@@ -25,7 +25,7 @@
       "id": "vaexjoe",
       "type": "primary",
       "name": "Växjö",
-      "city": "Växjö",
+      "city": "geon:2663536",
       "coord": [
         56.854485,
         14.830026
@@ -35,7 +35,7 @@
     {
       "id": "kalmar",
       "name": "Kalmar",
-      "city": "Kalmar",
+      "city": "geon:2702261",
       "region": "eunuts3:SE213",
       "coord": [
         56.665916,

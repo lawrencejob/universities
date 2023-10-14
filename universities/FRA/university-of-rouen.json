@@ -23,7 +23,7 @@
       "id": "mont-saint-aignan",
       "type": "primary",
       "name": "Mont-Saint-Aignan",
-      "city": "Mont-Saint-Aignan",
+      "city": "geon:2982652",
       "coord": [
         49.4582526768,
         1.06894935874
@@ -33,7 +33,7 @@
     {
       "id": "evreux",
       "name": "Évreux",
-      "city": "Évreux",
+      "city": "geon:3019265",
       "region": "eunuts3:FRD21",
       "coord": [
         49.0312140908,

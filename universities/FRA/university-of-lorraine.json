@@ -23,7 +23,7 @@
       "id": "nancy",
       "type": "primary",
       "name": "Nancy",
-      "city": "Nancy",
+      "city": "geon:2990999",
       "coord": [
         48.6959023275,
         6.17666840401
@@ -33,7 +33,7 @@
     {
       "id": "bar-le-duc",
       "name": "Bar-le-Duc",
-      "city": "Bar-le-Duc",
+      "city": "geon:3034911",
       "region": "eunuts3:FRF32",
       "coord": [
         48.7626065782,
@@ -43,7 +43,7 @@
     {
       "id": "epinal",
       "name": "Épinal",
-      "city": "Épinal",
+      "city": "geon:3020035",
       "region": "eunuts3:FRF34",
       "coord": [
         48.184064,
@@ -53,7 +53,7 @@
     {
       "id": "metz",
       "name": "Metz",
-      "city": "Metz",
+      "city": "geon:2994160",
       "region": "eunuts3:FRF33",
       "coord": [
         49.103202,

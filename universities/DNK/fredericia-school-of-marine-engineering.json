@@ -23,7 +23,7 @@
       "id": "fredericia",
       "type": "primary",
       "name": "Fredericia",
-      "city": "Fredericia",
+      "city": "geon:2621951",
       "coord": [
         55.58,
         9.77
@@ -33,7 +33,7 @@
     {
       "id": "esbjerg",
       "name": "Esbjerg",
-      "city": "Esbjerg",
+      "city": "geon:2622447",
       "region": "eunuts3:DK032",
       "coord": [
         55.491332,

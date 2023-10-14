@@ -24,7 +24,7 @@
       "id": "helsinki",
       "type": "primary",
       "name": "Helsinki",
-      "city": "Helsinki",
+      "city": "geon:658225",
       "coord": [
         60.199024,
         24.969184
@@ -34,7 +34,7 @@
     {
       "id": "oulu",
       "name": "Oulu",
-      "city": "Oulu",
+      "city": "geon:643492",
       "region": "eunuts3:FI1D9",
       "coord": [
         65.00897,
@@ -44,7 +44,7 @@
     {
       "id": "pieksaemaeki",
       "name": "Pieksämäki",
-      "city": "Pieksämäki",
+      "city": "geon:641869",
       "region": "eunuts3:FI1D1",
       "coord": [
         62.303126,
@@ -54,7 +54,7 @@
     {
       "id": "pori",
       "name": "Pori",
-      "city": "Pori",
+      "city": "geon:640999",
       "region": "eunuts3:FI196",
       "coord": [
         61.475392,
@@ -64,7 +64,7 @@
     {
       "id": "turku",
       "name": "Turku",
-      "city": "Turku",
+      "city": "geon:633679",
       "region": "eunuts3:FI1C1",
       "coord": [
         60.452668,

@@ -14,7 +14,7 @@
   "campuses": [
     {
       "id": "falmouth",
-      "city": "falmouth",
+      "city": "geon:2649715",
       "name": "Falmouth Campus",
       "coord": [
         50.149,
@@ -23,7 +23,7 @@
     },
     {
       "id": "penryn",
-      "city": "falmouth",
+      "city": "geon:2649715",
       "name": "Penyrn Campus",
       "coord": [
         50.171,

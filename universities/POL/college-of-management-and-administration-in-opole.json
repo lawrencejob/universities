@@ -24,7 +24,7 @@
       "id": "opole",
       "type": "primary",
       "name": "Opole",
-      "city": "Opole",
+      "city": "geon:3090048",
       "coord": [
         50.663016,
         17.920737
@@ -34,7 +34,7 @@
     {
       "id": "tarnowskie-gory",
       "name": "Tarnowskie Góry",
-      "city": "Tarnowskie Góry",
+      "city": "geon:3083440",
       "region": "eunuts3:PL228",
       "coord": [
         50.447769,

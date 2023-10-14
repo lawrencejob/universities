@@ -23,7 +23,7 @@
       "id": "lodz",
       "type": "primary",
       "name": "Łódź",
-      "city": "Łódź",
+      "city": "geon:3093133",
       "coord": [
         51.764633,
         19.462276
@@ -33,7 +33,7 @@
     {
       "id": "warszawa",
       "name": "Warszawa",
-      "city": "Warszawa",
+      "city": "geon:756135",
       "region": "eunuts3:PL911",
       "coord": [
         52.232405,
@@ -43,7 +43,7 @@
     {
       "id": "krakow",
       "name": "Kraków",
-      "city": "Kraków",
+      "city": "geon:3094802",
       "region": "eunuts3:PL213",
       "coord": [
         50.078547,
@@ -53,7 +53,8 @@
     {
       "id": "fulham",
       "name": "Fulham",
-      "city": "Fulham",
+      "city": "geon:2643743",
+      "country": "GBR",
       "region": "eunuts3:UKI33",
       "coord": [
         51.468559,

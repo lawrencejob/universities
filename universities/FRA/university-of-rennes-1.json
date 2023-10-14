@@ -24,7 +24,7 @@
       "id": "rennes",
       "type": "primary",
       "name": "Rennes",
-      "city": "Rennes",
+      "city": "geon:2983990",
       "coord": [
         48.1159730993,
         -1.67302183427
@@ -34,7 +34,7 @@
     {
       "id": "lannion",
       "name": "Lannion",
-      "city": "Lannion",
+      "city": "geon:3007609",
       "region": "eunuts3:FRH01",
       "coord": [
         48.7583965973,

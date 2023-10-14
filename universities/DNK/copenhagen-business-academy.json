@@ -23,7 +23,7 @@
       "id": "copenhagen",
       "type": "primary",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "coord": [
         55.68164,
         12.576344
@@ -33,7 +33,7 @@
     {
       "id": "hillerod",
       "name": "Hillerød",
-      "city": "Hillerød",
+      "city": "geon:2620320",
       "region": "eunuts3:DK013",
       "coord": [
         55.919133,
@@ -43,7 +43,7 @@
     {
       "id": "lyngby",
       "name": "Lyngby",
-      "city": "Lyngby",
+      "city": "geon:2618468",
       "region": "eunuts3:DK012",
       "coord": [
         55.770182,
@@ -53,7 +53,7 @@
     {
       "id": "fredensborg",
       "name": "Fredensborg",
-      "city": "Fredensborg",
+      "city": "geon:2621956",
       "region": "eunuts3:DK013",
       "coord": [
         55.988743,
@@ -61,9 +61,9 @@
       ]
     },
     {
-      "id": "copenhagen",
+      "id": "copenhagen2",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.69151317,
@@ -71,9 +71,9 @@
       ]
     },
     {
-      "id": "copenhagen",
+      "id": "copenhagen3",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.68615,
@@ -83,7 +83,7 @@
     {
       "id": "ronne",
       "name": "Rønne",
-      "city": "Rønne",
+      "city": "geon:2614553",
       "region": "eunuts3:DK014",
       "coord": [
         55.10831,

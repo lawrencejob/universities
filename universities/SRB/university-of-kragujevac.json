@@ -23,7 +23,7 @@
       "id": "kragujevac",
       "type": "primary",
       "name": "Kragujevac",
-      "city": "Kragujevac",
+      "city": "geon:789128",
       "coord": [
         44.023382,
         20.921976
@@ -33,7 +33,7 @@
     {
       "id": "cacak",
       "name": "Čačak",
-      "city": "Čačak",
+      "city": "geon:792078",
       "region": "eunuts3:RS214",
       "coord": [
         43.8970317,
@@ -43,7 +43,7 @@
     {
       "id": "uzice",
       "name": "Užice",
-      "city": "Užice",
+      "city": "geon:3188434",
       "region": "eunuts3:RS211",
       "coord": [
         43.856053,
@@ -53,7 +53,7 @@
     {
       "id": "vrnjacka-banja",
       "name": "Vrnjačka Banja",
-      "city": "Vrnjačka Banja",
+      "city": "geon:784141",
       "region": "eunuts3:RS217",
       "coord": [
         43.62598,
@@ -63,7 +63,7 @@
     {
       "id": "jagodina",
       "name": "Jagodina",
-      "city": "Jagodina",
+      "city": "geon:789923",
       "region": "eunuts3:RS215",
       "coord": [
         43.977015,

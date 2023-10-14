@@ -24,7 +24,7 @@
       "id": "burgos",
       "type": "primary",
       "name": "Burgos",
-      "city": "Burgos",
+      "city": "geon:3127461",
       "coord": [
         42.341249,
         -3.710031
@@ -34,7 +34,7 @@
     {
       "id": "valladolid",
       "name": "Valladolid",
-      "city": "Valladolid",
+      "city": "geon:3106672",
       "region": "eunuts3:ES418",
       "coord": [
         41.644299,

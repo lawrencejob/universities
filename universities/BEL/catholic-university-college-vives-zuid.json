@@ -24,7 +24,7 @@
       "id": "kortrijk",
       "type": "primary",
       "name": "Kortrijk",
-      "city": "Kortrijk",
+      "city": "geon:2794055",
       "coord": [
         50.815474,
         3.27184
@@ -34,7 +34,7 @@
     {
       "id": "roeselare",
       "name": "Roeselare",
-      "city": "Roeselare",
+      "city": "geon:2787889",
       "region": "eunuts3:BE256",
       "coord": [
         50.939208,
@@ -44,7 +44,7 @@
     {
       "id": "tielt",
       "name": "Tielt",
-      "city": "Tielt",
+      "city": "geon:2785476",
       "region": "eunuts3:BE257",
       "coord": [
         50.996868,
@@ -54,7 +54,7 @@
     {
       "id": "torhout",
       "name": "Torhout",
-      "city": "Torhout",
+      "city": "geon:2785364",
       "region": "eunuts3:BE251",
       "coord": [
         51.068535,

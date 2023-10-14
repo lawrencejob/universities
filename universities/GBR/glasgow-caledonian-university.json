@@ -25,7 +25,7 @@
     {
       "id": "gcu",
       "name": "Glasgow",
-      "city": "glasgow",
+      "city": "geon:2648579",
       "coord": [
         55.867,
         -4.25
@@ -34,7 +34,7 @@
     {
       "id": "gcu-london",
       "name": "GCU London",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.518,
         -0.072
@@ -45,7 +45,7 @@
       "name": "GCNYC (Glasgow Caledonian New York College)",
       "type": "branch",
       "country": "USA",
-      "city": "new-york-city",
+      "city": "geon:5128581",
       "coord": [
         40.723,
         -74.002

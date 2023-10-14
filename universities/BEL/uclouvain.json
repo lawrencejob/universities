@@ -25,7 +25,7 @@
       "id": "louvain-la-neuve",
       "type": "primary",
       "name": "Louvain-La-Neuve",
-      "city": "Louvain-La-Neuve",
+      "city": "geon:2792073",
       "coord": [
         50.669698,
         4.61559
@@ -35,7 +35,7 @@
     {
       "id": "mons",
       "name": "Mons",
-      "city": "Mons",
+      "city": "geon:2790869",
       "region": "eunuts3:BE323",
       "coord": [
         50.452763,
@@ -45,7 +45,7 @@
     {
       "id": "brussels",
       "name": "Brussels",
-      "city": "Brussels",
+      "city": "geon:2800866",
       "region": "eunuts3:BE100",
       "coord": [
         50.8513627,
@@ -55,7 +55,7 @@
     {
       "id": "charleroi",
       "name": "Charleroi",
-      "city": "Charleroi",
+      "city": "geon:2800481",
       "region": "eunuts3:BE32B",
       "coord": [
         50.4081231,
@@ -65,7 +65,7 @@
     {
       "id": "tournai",
       "name": "Tournai",
-      "city": "Tournai",
+      "city": "geon:2785341",
       "region": "eunuts3:BE328",
       "coord": [
         50.606155,

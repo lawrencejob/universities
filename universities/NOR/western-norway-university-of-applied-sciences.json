@@ -24,7 +24,7 @@
       "id": "bergen",
       "type": "primary",
       "name": "Bergen",
-      "city": "Bergen",
+      "city": "geon:3161732",
       "coord": [
         60.369136,
         5.349631
@@ -34,7 +34,7 @@
     {
       "id": "haugesund",
       "name": "Haugesund",
-      "city": "Haugesund",
+      "city": "geon:3153623",
       "region": "eunuts3:NO0A1",
       "coord": [
         59.409128,
@@ -44,7 +44,7 @@
     {
       "id": "sogndal",
       "name": "Sogndal",
-      "city": "Sogndal",
+      "city": "geon:7288345",
       "region": "eunuts3:NO0A2",
       "coord": [
         61.23029,

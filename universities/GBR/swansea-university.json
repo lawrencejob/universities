@@ -26,7 +26,7 @@
       "id": "singleton-park",
       "name": "Singleton Park Campus",
       "type": "primary",
-      "city": "swansea",
+      "city": "geon:2636432",
       "coord": [
         51.609,
         -3.98
@@ -36,7 +36,7 @@
       "id": "bay",
       "name": "Bay Campus",
       "type": "primary",
-      "city": "swansea",
+      "city": "geon:2636432",
       "coord": [
         51.6191,
         -3.88
@@ -46,7 +46,7 @@
       "id": "st-davids-park",
       "name": "St David's Park Campus",
       "type": "secondary",
-      "city": "carmarthen",
+      "city": "geon:2653755",
       "coord": [
         51.8575,
         -4.3328

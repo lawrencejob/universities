@@ -22,7 +22,7 @@
       "id": "enschede",
       "type": "primary",
       "name": "Enschede",
-      "city": "Enschede",
+      "city": "geon:2756071",
       "coord": [
         52.220682,
         6.886494
@@ -32,7 +32,7 @@
     {
       "id": "denventer",
       "name": "Denventer",
-      "city": "Denventer",
+      "city": "geon:2756987",
       "region": "eunuts3:NL212",
       "coord": [
         52.254246,
@@ -42,7 +42,7 @@
     {
       "id": "apeldoorn",
       "name": "Apeldoorn",
-      "city": "Apeldoorn",
+      "city": "geon:2759706",
       "region": "eunuts3:NL221",
       "coord": [
         52.209501,

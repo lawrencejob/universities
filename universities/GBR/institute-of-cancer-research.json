@@ -15,7 +15,7 @@
     {
       "id": "chelsea",
       "name": "Chelsea",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.49,
         -0.175
@@ -24,7 +24,7 @@
     {
       "id": "sutton",
       "name": "Sutton",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.344,
         -0.189

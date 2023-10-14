@@ -24,7 +24,7 @@
       "id": "ostrava",
       "type": "primary",
       "name": "Ostrava",
-      "city": "Ostrava",
+      "city": "geon:3068799",
       "coord": [
         49.838256,
         18.290743
@@ -34,7 +34,7 @@
     {
       "id": "marianske-hory-a-hulvaky",
       "name": "Mariánské Hory a Hulváky",
-      "city": "Mariánské Hory a Hulváky",
+      "city": "geon:3068799",
       "region": "eunuts3:CZ051",
       "coord": [
         49.83263,

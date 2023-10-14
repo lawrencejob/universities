@@ -25,7 +25,7 @@
     {
       "id": "london",
       "name": "London",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.5897,
@@ -35,7 +35,7 @@
     {
       "id": "dubai",
       "name": "Dubai",
-      "city": "dubai",
+      "city": "geon:292223",
       "country": "ARE",
       "type": "branch",
       "coord": [
@@ -48,7 +48,7 @@
       "name": "Mauritius",
       "type": "branch",
       "country": "MUS",
-      "city": "port-louis",
+      "city": "geon:934154",
       "coord": [
         -20.2807,
         57.3953

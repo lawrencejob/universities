@@ -22,7 +22,7 @@
       "id": "kaiserslautern",
       "type": "primary",
       "name": "Kaiserslautern",
-      "city": "Kaiserslautern",
+      "city": "geon:2894003",
       "coord": [
         49.446915,
         7.75877
@@ -32,7 +32,7 @@
     {
       "id": "pirmasens",
       "name": "Pirmasens",
-      "city": "Pirmasens",
+      "city": "geon:2853574",
       "region": "eunuts3:DEB37",
       "coord": [
         49.211566,
@@ -42,7 +42,7 @@
     {
       "id": "zweibruecken",
       "name": "Zweibrücken",
-      "city": "Zweibrücken",
+      "city": "geon:2803620",
       "region": "eunuts3:DEB3A",
       "coord": [
         49.261933,

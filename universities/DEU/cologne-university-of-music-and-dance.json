@@ -24,7 +24,7 @@
       "id": "cologne",
       "type": "primary",
       "name": "Cologne",
-      "city": "Cologne",
+      "city": "geon:2886242",
       "coord": [
         50.947893,
         6.960949
@@ -34,7 +34,7 @@
     {
       "id": "wuppertal",
       "name": "Wuppertal",
-      "city": "Wuppertal",
+      "city": "geon:2805753",
       "region": "eunuts3:DEA1A",
       "coord": [
         51.27235,

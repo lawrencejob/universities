@@ -24,7 +24,7 @@
       "id": "freiburg-im-breisgau",
       "type": "primary",
       "name": "Freiburg im Breisgau",
-      "city": "Freiburg im Breisgau",
+      "city": "geon:2925177",
       "coord": [
         48.003872,
         7.857438
@@ -34,7 +34,7 @@
     {
       "id": "stuttgart",
       "name": "Stuttgart",
-      "city": "Stuttgart",
+      "city": "geon:2825297",
       "region": "eunuts3:DE111",
       "coord": [
         48.744984,

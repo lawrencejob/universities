@@ -23,7 +23,7 @@
       "id": "bialystok",
       "type": "primary",
       "name": "Białystok",
-      "city": "Białystok",
+      "city": "geon:776069",
       "coord": [
         53.141376,
         23.168135
@@ -33,7 +33,7 @@
     {
       "id": "elk",
       "name": "Ełk",
-      "city": "Ełk",
+      "city": "geon:772621",
       "region": "eunuts3:PL623",
       "coord": [
         53.827454,
@@ -43,7 +43,7 @@
     {
       "id": "ostrow-mazowiecka",
       "name": "Ostrów Mazowiecka",
-      "city": "Ostrów Mazowiecka",
+      "city": "geon:762850",
       "region": "eunuts3:PL924",
       "coord": [
         52.80333,

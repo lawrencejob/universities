@@ -24,7 +24,7 @@
       "id": "athens",
       "type": "primary",
       "name": "Athens",
-      "city": "Athens",
+      "city": "geon:264371",
       "coord": [
         38.043375,
         23.786056
@@ -34,7 +34,7 @@
     {
       "id": "thessaloniki",
       "name": "Thessaloniki",
-      "city": "Thessaloniki",
+      "city": "geon:734077",
       "region": "eunuts3:EL522",
       "coord": [
         40.617039,
@@ -44,7 +44,7 @@
     {
       "id": "patra",
       "name": "Patra",
-      "city": "Patra",
+      "city": "geon:255683",
       "region": "eunuts3:EL632",
       "coord": [
         38.255018,
@@ -54,7 +54,7 @@
     {
       "id": "nea-ionia",
       "name": "Nea Ionia",
-      "city": "Nea Ionia",
+      "city": "geon:9034728",
       "region": "eunuts3:EL613",
       "coord": [
         39.38269,
@@ -64,7 +64,7 @@
     {
       "id": "kozani",
       "name": "Kozani",
-      "city": "Kozani",
+      "city": "geon:735563",
       "region": "eunuts3:EL531",
       "coord": [
         40.30992,
@@ -74,7 +74,7 @@
     {
       "id": "mitilini",
       "name": "Mitilini",
-      "city": "Mitilini",
+      "city": "geon:256866",
       "region": "eunuts3:EL411",
       "coord": [
         39.100133,
@@ -84,7 +84,7 @@
     {
       "id": "argos",
       "name": "Argos",
-      "city": "Argos",
+      "city": "geon:264670",
       "region": "eunuts3:EL651",
       "coord": [
         37.632236,

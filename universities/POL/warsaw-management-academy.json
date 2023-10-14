@@ -24,7 +24,7 @@
       "id": "warszawa",
       "type": "primary",
       "name": "Warszawa",
-      "city": "Warszawa",
+      "city": "geon:756135",
       "coord": [
         52.257709,
         21.057991
@@ -34,7 +34,7 @@
     {
       "id": "belchatow",
       "name": "Bełchatów",
-      "city": "Bełchatów",
+      "city": "geon:3103709",
       "region": "eunuts3:PL713",
       "coord": [
         51.356489,
@@ -44,7 +44,7 @@
     {
       "id": "ciechanow",
       "name": "Ciechanów",
-      "city": "Ciechanów",
+      "city": "geon:774208",
       "region": "eunuts3:PL922",
       "coord": [
         52.871282,

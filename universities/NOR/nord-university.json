@@ -24,7 +24,7 @@
       "id": "bodo",
       "type": "primary",
       "name": "Bodø",
-      "city": "Bodø",
+      "city": "geon:3160881",
       "coord": [
         67.289222,
         14.560548
@@ -44,7 +44,7 @@
     {
       "id": "stjordal",
       "name": "Stjørdal",
-      "city": "Stjørdal",
+      "city": "geon:6951004",
       "region": "eunuts3:NO060",
       "coord": [
         63.47213,

@@ -13,7 +13,7 @@
       "id": "renfrew-street",
       "name": "Renfrew Street",
       "type": "primary",
-      "city": "glasgow",
+      "city": "geon:2648579",
       "coord": [
         55.8661,
         -4.2576
@@ -23,7 +23,7 @@
       "id": "wallace-studios",
       "name": "Wallace Studios",
       "type": "primary",
-      "city": "glasgow",
+      "city": "geon:2648579",
       "coord": [
         55.8715,
         -4.2604

@@ -24,7 +24,7 @@
       "id": "paderborn",
       "type": "primary",
       "name": "Paderborn",
-      "city": "Paderborn",
+      "city": "geon:2855745",
       "coord": [
         51.731008,
         8.736285
@@ -34,7 +34,7 @@
     {
       "id": "bielefeld",
       "name": "Bielefeld",
-      "city": "Bielefeld",
+      "city": "geon:2949186",
       "region": "eunuts3:DEA41",
       "coord": [
         52.013462,
@@ -44,7 +44,7 @@
     {
       "id": "marburg",
       "name": "Marburg",
-      "city": "Marburg",
+      "city": "geon:2873759",
       "region": "eunuts3:DE724",
       "coord": [
         50.818292,
@@ -54,7 +54,7 @@
     {
       "id": "bergisch-gladbach",
       "name": "Bergisch Gladbach",
-      "city": "Bergisch Gladbach",
+      "city": "geon:2950349",
       "region": "eunuts3:DEA2B",
       "coord": [
         50.983832,
@@ -64,7 +64,7 @@
     {
       "id": "mettmann",
       "name": "Mettmann",
-      "city": "Mettmann",
+      "city": "geon:2871535",
       "region": "eunuts3:DEA1C",
       "coord": [
         51.251608,

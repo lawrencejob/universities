@@ -24,7 +24,7 @@
       "id": "salamanca",
       "type": "primary",
       "name": "Salamanca",
-      "city": "Salamanca",
+      "city": "geon:3111108",
       "coord": [
         40.96318,
         -5.666934
@@ -34,7 +34,7 @@
     {
       "id": "madrid",
       "name": "Madrid",
-      "city": "Madrid",
+      "city": "geon:3117735",
       "region": "eunuts3:ES300",
       "coord": [
         40.445111,

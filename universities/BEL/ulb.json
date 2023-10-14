@@ -25,7 +25,7 @@
       "id": "brussels",
       "type": "primary",
       "name": "Brussels",
-      "city": "Brussels",
+      "city": "geon:2800866",
       "coord": [
         50.8119483,
         4.3826169
@@ -35,7 +35,7 @@
     {
       "id": "charleroi",
       "name": "Charleroi",
-      "city": "Charleroi",
+      "city": "geon:2800481",
       "region": "eunuts3:BE32B",
       "coord": [
         50.4717799,

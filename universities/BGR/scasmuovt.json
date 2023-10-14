@@ -24,7 +24,7 @@
       "id": "veliko-tarnovo",
       "type": "primary",
       "name": "Veliko Tarnovo",
-      "city": "Veliko Tarnovo",
+      "city": "geon:725993",
       "coord": [
         43.078432,
         25.649235
@@ -34,7 +34,7 @@
     {
       "id": "vratsa",
       "name": "Vratsa",
-      "city": "Vratsa",
+      "city": "geon:725712",
       "region": "eunuts3:BG313",
       "coord": [
         43.215027,
@@ -44,7 +44,7 @@
     {
       "id": "pleven",
       "name": "Pleven",
-      "city": "Pleven",
+      "city": "geon:728203",
       "region": "eunuts3:BG314",
       "coord": [
         43.408581,

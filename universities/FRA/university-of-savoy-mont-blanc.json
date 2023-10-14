@@ -24,7 +24,7 @@
       "id": "chambery",
       "type": "primary",
       "name": "Chambéry",
-      "city": "Chambéry",
+      "city": "geon:3027422",
       "coord": [
         45.5667752347,
         5.91763958607
@@ -34,7 +34,7 @@
     {
       "id": "annecy-le-vieux",
       "name": "Annecy-le-Vieux",
-      "city": "Annecy-le-Vieux",
+      "city": "geon:3037540",
       "region": "eunuts3:FRK28",
       "coord": [
         45.918796,

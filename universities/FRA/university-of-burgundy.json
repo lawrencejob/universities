@@ -23,7 +23,7 @@
       "id": "dijon",
       "type": "primary",
       "name": "Dijon",
-      "city": "Dijon",
+      "city": "geon:3021372",
       "coord": [
         47.3218079738,
         5.06303009583
@@ -33,7 +33,7 @@
     {
       "id": "auxerre",
       "name": "Auxerre",
-      "city": "Auxerre",
+      "city": "geon:3035843",
       "region": "eunuts3:FRC14",
       "coord": [
         47.788805,
@@ -43,7 +43,7 @@
     {
       "id": "le-creusot",
       "name": "Le Creusot",
-      "city": "Le Creusot",
+      "city": "geon:3004427",
       "region": "eunuts3:FRC13",
       "coord": [
         46.806396,
@@ -53,7 +53,7 @@
     {
       "id": "nevers",
       "name": "Nevers",
-      "city": "Nevers",
+      "city": "geon:2990474",
       "region": "eunuts3:FRC12",
       "coord": [
         46.997822,

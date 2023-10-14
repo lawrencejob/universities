@@ -24,7 +24,7 @@
       "id": "ostrowiec-swietokrzyski",
       "type": "primary",
       "name": "Ostrowiec Świętokrzyski",
-      "city": "Ostrowiec Świętokrzyski",
+      "city": "geon:762863",
       "coord": [
         50.951814,
         21.389464
@@ -34,7 +34,7 @@
     {
       "id": "limanowa",
       "name": "Limanowa",
-      "city": "Limanowa",
+      "city": "geon:766301",
       "region": "eunuts3:PL218",
       "coord": [
         49.69996,
@@ -44,7 +44,7 @@
     {
       "id": "tomaszow-mazowiecki",
       "name": "Tomaszów Mazowiecki",
-      "city": "Tomaszów Mazowiecki",
+      "city": "geon:756867",
       "region": "eunuts3:PL713",
       "coord": [
         51.528419,

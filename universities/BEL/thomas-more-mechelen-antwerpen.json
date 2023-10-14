@@ -23,7 +23,7 @@
       "id": "mechelen",
       "type": "primary",
       "name": "Mechelen",
-      "city": "Mechelen",
+      "city": "geon:2791537",
       "coord": [
         51.022585,
         4.487467
@@ -33,7 +33,7 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "city": "Yellow",
+      "city": "geon:2797779",
       "region": "eunuts3:BE213",
       "coord": [
         51.160122,
@@ -43,7 +43,7 @@
     {
       "id": "antwerp",
       "name": "Antwerp",
-      "city": "Antwerp",
+      "city": "geon:2803138",
       "region": "eunuts3:BE211",
       "coord": [
         51.207414,

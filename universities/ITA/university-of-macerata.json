@@ -24,7 +24,7 @@
       "id": "macerata",
       "type": "primary",
       "name": "Macerata",
-      "city": "Macerata",
+      "city": "geon:3174380",
       "coord": [
         43.299102,
         13.449853
@@ -34,7 +34,7 @@
     {
       "id": "jesi",
       "name": "Jesi",
-      "city": "Jesi",
+      "city": "geon:3175628",
       "region": "eunuts3:ITI32",
       "coord": [
         43.521895,

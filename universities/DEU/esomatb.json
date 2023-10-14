@@ -24,7 +24,7 @@
       "id": "berlin",
       "type": "primary",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "coord": [
         52.515716,
         13.40146
@@ -34,7 +34,7 @@
     {
       "id": "erftstadt",
       "name": "Erftstadt",
-      "city": "Erftstadt",
+      "city": "geon:2929671",
       "region": "eunuts3:DEA27",
       "coord": [
         50.812175,

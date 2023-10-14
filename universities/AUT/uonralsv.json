@@ -25,7 +25,7 @@
       "id": "vienna",
       "type": "primary",
       "name": "Vienna",
-      "city": "Vienna",
+      "city": "geon:2761369",
       "coord": [
         48.236531,
         16.337559
@@ -35,7 +35,7 @@
     {
       "id": "tulln-an-der-donau",
       "name": "Tulln an der Donau",
-      "city": "Tulln an der Donau",
+      "city": "geon:2763266",
       "region": "eunuts3:AT126",
       "coord": [
         48.32067,
@@ -45,7 +45,7 @@
     {
       "id": "gross-enzersdorf",
       "name": "Groß-Enzersdorf",
-      "city": "Groß-Enzersdorf",
+      "city": "geon:2777836",
       "region": "eunuts3:AT126",
       "coord": [
         48.199578,

@@ -24,7 +24,7 @@
       "id": "orleans",
       "type": "primary",
       "name": "Orléans",
-      "city": "Orléans",
+      "city": "geon:2989317",
       "coord": [
         47.8501963689,
         1.9335124446
@@ -34,7 +34,7 @@
     {
       "id": "blois",
       "name": "Blois",
-      "city": "Blois",
+      "city": "geon:3032213",
       "region": "eunuts3:FRB05",
       "coord": [
         47.592405281,
@@ -44,7 +44,7 @@
     {
       "id": "bourges",
       "name": "Bourges",
-      "city": "Bourges",
+      "city": "geon:3031005",
       "region": "eunuts3:FRB01",
       "coord": [
         47.0986116127,
@@ -54,7 +54,7 @@
     {
       "id": "chartres",
       "name": "Chartres",
-      "city": "Chartres",
+      "city": "geon:3026467",
       "region": "eunuts3:FRB02",
       "coord": [
         48.435559,
@@ -64,7 +64,7 @@
     {
       "id": "chateauroux",
       "name": "Châteauroux",
-      "city": "Châteauroux",
+      "city": "geon:3026204",
       "region": "eunuts3:FRB03",
       "coord": [
         46.8097507474,
@@ -74,7 +74,7 @@
     {
       "id": "fondettes",
       "name": "Fondettes",
-      "city": "Fondettes",
+      "city": "geon:2972191",
       "region": "eunuts3:FRB04",
       "coord": [
         47.3938812806,

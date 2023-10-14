@@ -22,7 +22,7 @@
       "id": "almere",
       "type": "primary",
       "name": "Almere",
-      "city": "Almere",
+      "city": "geon:2759879",
       "coord": [
         52.371451,
         5.219077
@@ -32,7 +32,7 @@
     {
       "id": "wageningen",
       "name": "Wageningen",
-      "city": "Wageningen",
+      "city": "geon:2745088",
       "region": "eunuts3:NL221",
       "coord": [
         51.986156,

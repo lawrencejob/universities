@@ -22,7 +22,7 @@
       "id": "toulouse",
       "type": "primary",
       "name": "Toulouse",
-      "city": "Toulouse",
+      "city": "geon:2972315",
       "coord": [
         43.565156,
         1.479281
@@ -32,7 +32,7 @@
     {
       "id": "biscarrosse",
       "name": "Biscarrosse",
-      "city": "Biscarrosse",
+      "city": "geon:3032556",
       "region": "eunuts3:FRI13",
       "coord": [
         44.3696,
@@ -42,7 +42,7 @@
     {
       "id": "carcassonne",
       "name": "Carcassonne",
-      "city": "Carcassonne",
+      "city": "geon:3028641",
       "region": "eunuts3:FRJ11",
       "coord": [
         43.213055,
@@ -52,7 +52,7 @@
     {
       "id": "mauguio",
       "name": "Mauguio",
-      "city": "Mauguio",
+      "city": "geon:2992166",
       "region": "eunuts3:FRJ13",
       "coord": [
         43.579024,
@@ -62,7 +62,7 @@
     {
       "id": "moissy-cramayel",
       "name": "Moissy-Cramayel",
-      "city": "Moissy-Cramayel",
+      "city": "geon:2993572",
       "region": "eunuts3:FR102",
       "coord": [
         48.614019,

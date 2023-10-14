@@ -22,7 +22,7 @@
       "id": "hamburg",
       "type": "primary",
       "name": "Hamburg",
-      "city": "Hamburg",
+      "city": "geon:2911298",
       "coord": [
         53.561183,
         10.056818
@@ -32,7 +32,7 @@
     {
       "id": "bremen",
       "name": "Bremen",
-      "city": "Bremen",
+      "city": "geon:2944388",
       "region": "eunuts3:DE501",
       "coord": [
         53.079175,
@@ -42,7 +42,7 @@
     {
       "id": "guestrow",
       "name": "Güstrow",
-      "city": "Güstrow",
+      "city": "geon:2913433",
       "region": "eunuts3:DE80K",
       "coord": [
         53.782936,

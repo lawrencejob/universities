@@ -24,7 +24,7 @@
       "id": "tallinn",
       "type": "primary",
       "name": "Tallinn",
-      "city": "Tallinn",
+      "city": "geon:588409",
       "coord": [
         59.438742,
         24.771645
@@ -34,7 +34,7 @@
     {
       "id": "rakvere",
       "name": "Rakvere",
-      "city": "Rakvere",
+      "city": "geon:589165",
       "region": "eunuts3:EE009",
       "coord": [
         59.346153,
@@ -44,7 +44,7 @@
     {
       "id": "haapsalu",
       "name": "Haapsalu",
-      "city": "Haapsalu",
+      "city": "geon:592225",
       "region": "eunuts3:EE004",
       "coord": [
         58.935441,

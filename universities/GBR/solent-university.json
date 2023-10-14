@@ -15,7 +15,7 @@
     {
       "id": "city",
       "type": "primary",
-      "city": "southampton",
+      "city": "geon:2637487",
       "name": "City Campus",
       "coord": [
         50.908,
@@ -25,7 +25,7 @@
     {
       "id": "warsash",
       "type": "primary",
-      "city": "southampton",
+      "city": "geon:2637487",
       "name": "Warsash Maritime",
       "coord": [
         50.9024,
@@ -36,7 +36,7 @@
       "id": "timsbury-lake",
       "name": "Timsbury Lake Ship Handling Centre",
       "type": "secondary",
-      "city": "southampton",
+      "city": "geon:2637487",
       "coord": [
         51.0152,
         -1.4957

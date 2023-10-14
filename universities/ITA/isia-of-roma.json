@@ -22,7 +22,7 @@
       "id": "rome",
       "type": "primary",
       "name": "Rome",
-      "city": "Rome",
+      "city": "geon:3169070",
       "coord": [
         41.900107,
         12.476282
@@ -32,7 +32,7 @@
     {
       "id": "pordenone",
       "name": "Pordenone",
-      "city": "Pordenone",
+      "city": "geon:3170147",
       "region": "eunuts3:ITH41",
       "coord": [
         45.951423,

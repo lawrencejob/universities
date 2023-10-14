@@ -24,7 +24,7 @@
       "id": "milano",
       "type": "primary",
       "name": "Milano",
-      "city": "Milano",
+      "city": "geon:3173435",
       "coord": [
         45.518428,
         9.213079
@@ -34,7 +34,7 @@
     {
       "id": "monza",
       "name": "Monza",
-      "city": "Monza",
+      "city": "geon:3172629",
       "region": "eunuts3:ITC4D",
       "coord": [
         45.602361,

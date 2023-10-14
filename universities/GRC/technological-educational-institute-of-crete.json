@@ -24,7 +24,7 @@
       "id": "heraklion",
       "type": "primary",
       "name": "Heraklion",
-      "city": "Heraklion",
+      "city": "geon:261745",
       "coord": [
         35.317628,
         25.102412
@@ -44,7 +44,7 @@
     {
       "id": "chania",
       "name": "Chania",
-      "city": "Chania",
+      "city": "geon:260114",
       "region": "eunuts3:EL434",
       "coord": [
         35.519053,
@@ -54,7 +54,7 @@
     {
       "id": "rethymno",
       "name": "Rethymno",
-      "city": "Rethymno",
+      "city": "geon:254352",
       "region": "eunuts3:EL433",
       "coord": [
         35.364875,

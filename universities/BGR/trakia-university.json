@@ -23,7 +23,7 @@
       "id": "stara-zagora",
       "type": "primary",
       "name": "Stara Zagora",
-      "city": "Stara Zagora",
+      "city": "geon:726848",
       "coord": [
         42.399734,
         25.571164
@@ -33,7 +33,7 @@
     {
       "id": "yambol",
       "name": "Yambol",
-      "city": "Yambol",
+      "city": "geon:725578",
       "region": "eunuts3:BG343",
       "coord": [
         42.475903,
@@ -43,7 +43,7 @@
     {
       "id": "haskovo",
       "name": "Haskovo",
-      "city": "Haskovo",
+      "city": "geon:730435",
       "region": "eunuts3:BG422",
       "coord": [
         41.93197,

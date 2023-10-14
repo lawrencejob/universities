@@ -23,7 +23,7 @@
       "id": "trencin",
       "type": "primary",
       "name": "Trenčín",
-      "city": "Trenčín",
+      "city": "geon:3057140",
       "coord": [
         48.887725,
         18.029527
@@ -33,7 +33,7 @@
     {
       "id": "bratislava",
       "name": "Bratislava",
-      "city": "Bratislava",
+      "city": "geon:3060972",
       "region": "eunuts3:SK010",
       "coord": [
         48.116926,

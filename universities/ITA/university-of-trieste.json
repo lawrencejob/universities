@@ -25,7 +25,7 @@
       "id": "trieste",
       "type": "primary",
       "name": "Trieste",
-      "city": "Trieste",
+      "city": "geon:3165185",
       "coord": [
         45.658011,
         13.793513
@@ -35,7 +35,7 @@
     {
       "id": "gorizia",
       "name": "Gorizia",
-      "city": "Gorizia",
+      "city": "geon:3175986",
       "region": "eunuts3:ITH43",
       "coord": [
         45.940771,
@@ -45,7 +45,7 @@
     {
       "id": "pordenone",
       "name": "Pordenone",
-      "city": "Pordenone",
+      "city": "geon:3170147",
       "region": "eunuts3:ITH41",
       "coord": [
         45.952278,
@@ -55,7 +55,7 @@
     {
       "id": "portogruaro",
       "name": "Portogruaro",
-      "city": "Portogruaro",
+      "city": "geon:3170086",
       "region": "eunuts3:ITH35",
       "coord": [
         45.774656,

@@ -25,7 +25,7 @@
       "id": "lesvos",
       "type": "primary",
       "name": "Lesvos",
-      "city": "Lesvos",
+      "city": "geon:256866",
       "coord": [
         39.085119,
         26.568989
@@ -35,7 +35,7 @@
     {
       "id": "chios",
       "name": "Chios",
-      "city": "Chios",
+      "city": "geon:259973",
       "region": "eunuts3:EL413",
       "coord": [
         38.366261,
@@ -45,7 +45,7 @@
     {
       "id": "neo-karlovasi",
       "name": "Neo Karlovasi",
-      "city": "Neo Karlovasi",
+      "city": "geon:256492",
       "region": "eunuts3:EL412",
       "coord": [
         37.79602,
@@ -55,7 +55,7 @@
     {
       "id": "rhodes",
       "name": "Rhodes",
-      "city": "Rhodes",
+      "city": "geon:400666",
       "region": "eunuts3:EL421",
       "coord": [
         36.438642,
@@ -65,7 +65,7 @@
     {
       "id": "syros",
       "name": "Syros",
-      "city": "Syros",
+      "city": "geon:262603",
       "region": "eunuts3:EL422",
       "coord": [
         37.445527,

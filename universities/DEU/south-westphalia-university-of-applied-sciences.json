@@ -23,7 +23,7 @@
       "id": "hagen",
       "type": "primary",
       "name": "Hagen",
-      "city": "Hagen",
+      "city": "geon:2912621",
       "coord": [
         51.366214,
         7.497817
@@ -33,7 +33,7 @@
     {
       "id": "meschede",
       "name": "Meschede",
-      "city": "Meschede",
+      "city": "geon:2871668",
       "region": "eunuts3:DEA57",
       "coord": [
         51.361859,
@@ -43,7 +43,7 @@
     {
       "id": "soest",
       "name": "Soest",
-      "city": "Soest",
+      "city": "geon:2831708",
       "region": "eunuts3:DEA5B",
       "coord": [
         51.562173,
@@ -53,7 +53,7 @@
     {
       "id": "iserlohn",
       "name": "Iserlohn",
-      "city": "Iserlohn",
+      "city": "geon:2895669",
       "region": "eunuts3:DEA58",
       "coord": [
         51.377488,

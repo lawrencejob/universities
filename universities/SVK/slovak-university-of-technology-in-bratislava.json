@@ -24,7 +24,7 @@
       "id": "bratislava",
       "type": "primary",
       "name": "Bratislava",
-      "city": "Bratislava",
+      "city": "geon:3060972",
       "coord": [
         48.154712,
         17.117203
@@ -34,7 +34,7 @@
     {
       "id": "trnava",
       "name": "Trnava",
-      "city": "Trnava",
+      "city": "geon:3057124",
       "region": "eunuts3:SK021",
       "coord": [
         48.375946,

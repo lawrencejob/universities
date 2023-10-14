@@ -24,7 +24,7 @@
       "id": "paris",
       "type": "primary",
       "name": "Paris",
-      "city": "Paris",
+      "city": "geon:2988507",
       "coord": [
         48.8468015806,
         2.34487583162
@@ -34,7 +34,7 @@
     {
       "id": "bourg-la-reine",
       "name": "Bourg-la-Reine",
-      "city": "Bourg-la-Reine",
+      "city": "geon:3030990",
       "region": "eunuts3:FR105",
       "coord": [
         48.7783359146,
@@ -44,7 +44,7 @@
     {
       "id": "nogent-sur-marne",
       "name": "Nogent-sur-Marne",
-      "city": "Nogent-sur-Marne",
+      "city": "geon:2988507",
       "region": "eunuts3:FR107",
       "coord": [
         48.8329945628,

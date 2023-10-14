@@ -23,7 +23,7 @@
       "id": "apeldoorn",
       "type": "primary",
       "name": "Apeldoorn",
-      "city": "Apeldoorn",
+      "city": "geon:2759706",
       "coord": [
         52.208837,
         5.967427
@@ -33,11 +33,11 @@
     {
       "id": "amsterdam",
       "name": "Amsterdam",
-      "city": "Amsterdam",
+      "city": "geon:2759794",
       "region": "eunuts3:NL329",
       "coord": [
-        52.30795,
-        49.4105
+        52.3079,
+        4.941
       ]
     }
   ]

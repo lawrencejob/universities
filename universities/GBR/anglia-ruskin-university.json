@@ -11,7 +11,7 @@
   "campuses": [
     {
       "id": "cambridge",
-      "city": "cambridge",
+      "city": "geon:2653941",
       "name": "Cambridge Campus",
       "type": "primary",
       "coord": [
@@ -22,7 +22,7 @@
     {
       "id": "chelmsford",
       "name": "Chelmsford Campus",
-      "city": "chelmsford",
+      "city": "geon:2653266",
       "coord": [
         51.7409,
         0.474
@@ -31,7 +31,7 @@
     {
       "id": "peterborough",
       "name": "ARU Peterborough",
-      "city": "peterborough",
+      "city": "geon:2640354",
       "coord": [
         52.5659,
         -0.2513
@@ -40,7 +40,7 @@
     {
       "id": "london",
       "name": "ARU London",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.518629,
         -0.1055174
@@ -50,7 +50,7 @@
     {
       "id": "ucwa",
       "name": "University Centre West Anglia (UcWA)",
-      "city": "kings-lynn",
+      "city": "geon:2645456",
       "coord": [
         52.7572,
         0.4082

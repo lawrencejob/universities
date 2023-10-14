@@ -23,7 +23,7 @@
       "id": "cologne",
       "type": "primary",
       "name": "Cologne",
-      "city": "Cologne",
+      "city": "geon:2886242",
       "coord": [
         50.919591,
         6.967701
@@ -33,7 +33,7 @@
     {
       "id": "gummersbach",
       "name": "Gummersbach",
-      "city": "Gummersbach",
+      "city": "geon:2913761",
       "region": "eunuts3:DEA2A",
       "coord": [
         51.023041,
@@ -43,7 +43,7 @@
     {
       "id": "leverkusen",
       "name": "Leverkusen",
-      "city": "Leverkusen",
+      "city": "geon:2878234",
       "region": "eunuts3:DEA24",
       "coord": [
         51.014353,

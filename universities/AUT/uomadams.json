@@ -23,7 +23,7 @@
       "id": "salzburg",
       "type": "primary",
       "name": "Salzburg",
-      "city": "Salzburg",
+      "city": "geon:2766824",
       "coord": [
         47.803875,
         13.043665
@@ -33,7 +33,7 @@
     {
       "id": "innsbruck",
       "name": "Innsbruck",
-      "city": "Innsbruck",
+      "city": "geon:2775220",
       "region": "eunuts3:AT332",
       "coord": [
         47.266545,

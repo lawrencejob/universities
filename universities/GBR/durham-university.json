@@ -25,7 +25,7 @@
     {
       "id": "queens-campus",
       "name": "Queen's Campus",
-      "city": "middlesborough",
+      "city": "geon:2642607",
       "coord": [
         54.562,
         -1.302
@@ -34,7 +34,7 @@
     {
       "id": "durham-city",
       "name": "Durham City",
-      "city": "durham",
+      "city": "geon:2650628",
       "type": "primary",
       "coord": [
         54.765,

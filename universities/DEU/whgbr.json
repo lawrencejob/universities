@@ -24,7 +24,7 @@
       "id": "gelsenkirchen",
       "type": "primary",
       "name": "Gelsenkirchen",
-      "city": "Gelsenkirchen",
+      "city": "geon:2921466",
       "coord": [
         51.574338,
         7.027662
@@ -34,7 +34,7 @@
     {
       "id": "recklinghausen",
       "name": "Recklinghausen",
-      "city": "Recklinghausen",
+      "city": "geon:2849647",
       "region": "eunuts3:DEA36",
       "coord": [
         51.61197,

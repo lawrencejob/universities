@@ -23,7 +23,7 @@
       "id": "znjmo",
       "type": "primary",
       "name": "Znjmo",
-      "city": "Znjmo",
+      "city": "geon:3061344",
       "coord": [
         48.843992,
         16.057762
@@ -33,7 +33,7 @@
     {
       "id": "prague",
       "name": "Prague",
-      "city": "Prague",
+      "city": "geon:3067696",
       "region": "eunuts3:CZ052",
       "coord": [
         50.087088,

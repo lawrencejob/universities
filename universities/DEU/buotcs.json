@@ -25,7 +25,7 @@
       "id": "cottbus",
       "type": "primary",
       "name": "Cottbus",
-      "city": "Cottbus",
+      "city": "geon:2939811",
       "coord": [
         51.76702,
         14.32707
@@ -35,7 +35,7 @@
     {
       "id": "senftenberg",
       "name": "Senftenberg",
-      "city": "Senftenberg",
+      "city": "geon:2833073",
       "region": "eunuts3:DE40B",
       "coord": [
         51.521244,

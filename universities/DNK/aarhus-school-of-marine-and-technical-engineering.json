@@ -24,7 +24,7 @@
       "id": "aarhus",
       "type": "primary",
       "name": "Aarhus",
-      "city": "Aarhus",
+      "city": "geon:2624652",
       "coord": [
         56.159024,
         10.21519867
@@ -34,7 +34,7 @@
     {
       "id": "viborg",
       "name": "Viborg",
-      "city": "Viborg",
+      "city": "geon:2610319",
       "region": "eunuts3:DK041",
       "coord": [
         56.453569,

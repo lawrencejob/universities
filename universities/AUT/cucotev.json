@@ -23,7 +23,7 @@
       "id": "vienna",
       "type": "primary",
       "name": "Vienna",
-      "city": "Vienna",
+      "city": "geon:2761369",
       "coord": [
         48.294276,
         16.380996
@@ -33,7 +33,7 @@
     {
       "id": "krems-an-der-donau",
       "name": "Krems an der Donau",
-      "city": "Krems an der Donau",
+      "city": "geon:2773549",
       "region": "eunuts3:AT124",
       "coord": [
         48.409598,

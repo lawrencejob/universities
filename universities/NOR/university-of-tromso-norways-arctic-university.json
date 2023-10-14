@@ -24,7 +24,7 @@
       "id": "tromso",
       "type": "primary",
       "name": "Tromsø",
-      "city": "Tromsø",
+      "city": "geon:3133895",
       "coord": [
         69.679788,
         18.971008
@@ -34,7 +34,7 @@
     {
       "id": "alta",
       "name": "Alta",
-      "city": "Alta",
+      "city": "geon:847633",
       "region": "eunuts3:NO074",
       "coord": [
         69.96926,
@@ -44,7 +44,7 @@
     {
       "id": "narvik",
       "name": "Narvik",
-      "city": "Narvik",
+      "city": "geon:3144987",
       "region": "eunuts3:NO071",
       "coord": [
         68.436098,

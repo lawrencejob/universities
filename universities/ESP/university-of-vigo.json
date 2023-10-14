@@ -24,7 +24,7 @@
       "id": "vigo",
       "type": "primary",
       "name": "Vigo",
-      "city": "Vigo",
+      "city": "geon:3105976",
       "coord": [
         42.227345,
         -8.734255
@@ -34,7 +34,7 @@
     {
       "id": "ourense",
       "name": "Ourense",
-      "city": "Ourense",
+      "city": "geon:3114965",
       "region": "eunuts3:ES113",
       "coord": [
         42.343562,

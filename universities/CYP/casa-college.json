@@ -24,7 +24,7 @@
       "id": "nicosia",
       "type": "primary",
       "name": "Nicosia",
-      "city": "Nicosia",
+      "city": "geon:146268",
       "coord": [
         35.196351,
         33.359827
@@ -32,9 +32,9 @@
       "region": "eunuts3:CY000"
     },
     {
-      "id": "nicosia",
+      "id": "nicosia2",
       "name": "Nicosia",
-      "city": "Nicosia",
+      "city": "geon:146268",
       "region": "eunuts3:CY000",
       "coord": [
         35.161554,

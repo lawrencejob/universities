@@ -24,7 +24,7 @@
       "id": "lublin",
       "type": "primary",
       "name": "Lublin",
-      "city": "Lublin",
+      "city": "geon:765876",
       "coord": [
         51.247678,
         22.54478
@@ -34,7 +34,7 @@
     {
       "id": "stalowa-wola",
       "name": "Stalowa Wola",
-      "city": "Stalowa Wola",
+      "city": "geon:758445",
       "region": "eunuts3:PL824",
       "coord": [
         50.562889,

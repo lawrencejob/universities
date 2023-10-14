@@ -23,7 +23,7 @@
       "id": "novi-sad",
       "type": "primary",
       "name": "Novi Sad",
-      "city": "Novi Sad",
+      "city": "geon:3194360",
       "coord": [
         45.247464,
         19.854042
@@ -33,7 +33,7 @@
     {
       "id": "subotica",
       "name": "Subotica",
-      "city": "Subotica",
+      "city": "geon:3189595",
       "region": "eunuts3:RS125",
       "coord": [
         46.111838,
@@ -43,7 +43,7 @@
     {
       "id": "zrenjanin",
       "name": "Zrenjanin",
-      "city": "Zrenjanin",
+      "city": "geon:783814",
       "region": "eunuts3:RS126",
       "coord": [
         45.379583,
@@ -53,7 +53,7 @@
     {
       "id": "sombor",
       "name": "Sombor",
-      "city": "Sombor",
+      "city": "geon:3190342",
       "region": "eunuts3:RS121",
       "coord": [
         45.76817,

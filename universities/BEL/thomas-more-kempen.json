@@ -24,7 +24,7 @@
       "id": "geel",
       "type": "primary",
       "name": "Geel",
-      "city": "Geel",
+      "city": "geon:2797779",
       "coord": [
         51.177663,
         4.995757
@@ -34,7 +34,7 @@
     {
       "id": "lier",
       "name": "Lier",
-      "city": "Lier",
+      "city": "geon:2792397",
       "region": "eunuts3:BE212",
       "coord": [
         51.134005,
@@ -44,7 +44,7 @@
     {
       "id": "turnhout",
       "name": "Turnhout",
-      "city": "Turnhout",
+      "city": "geon:2785141",
       "region": "eunuts3:BE213",
       "coord": [
         51.317199,

@@ -24,7 +24,7 @@
       "id": "arnhem",
       "type": "primary",
       "name": "Arnhem",
-      "city": "Arnhem",
+      "city": "geon:2759661",
       "coord": [
         51.983851,
         5.893887
@@ -34,7 +34,7 @@
     {
       "id": "enschede",
       "name": "Enschede",
-      "city": "Enschede",
+      "city": "geon:2756071",
       "region": "eunuts3:NL213",
       "coord": [
         52.238303,
@@ -44,7 +44,7 @@
     {
       "id": "zwolle",
       "name": "Zwolle",
-      "city": "Zwolle",
+      "city": "geon:2743477",
       "region": "eunuts3:NL211",
       "coord": [
         52.514106,

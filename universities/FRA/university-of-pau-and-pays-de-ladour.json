@@ -25,7 +25,7 @@
       "id": "pau",
       "type": "primary",
       "name": "Pau",
-      "city": "Pau",
+      "city": "geon:2988358",
       "coord": [
         43.3113515907,
         -0.364211051936
@@ -35,7 +35,7 @@
     {
       "id": "mont-de-marsan",
       "name": "Mont-de-Marsan",
-      "city": "Mont-de-Marsan",
+      "city": "geon:2992771",
       "region": "eunuts3:FRI13",
       "coord": [
         43.8855,
@@ -45,7 +45,7 @@
     {
       "id": "tarbes",
       "name": "Tarbes",
-      "city": "Tarbes",
+      "city": "geon:2973385",
       "region": "eunuts3:FRJ26",
       "coord": [
         43.2241182759,

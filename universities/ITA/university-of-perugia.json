@@ -24,7 +24,7 @@
       "id": "perugia",
       "type": "primary",
       "name": "Perugia",
-      "city": "Perugia",
+      "city": "geon:3171180",
       "coord": [
         43.116427,
         12.386882
@@ -34,7 +34,7 @@
     {
       "id": "terni",
       "name": "Terni",
-      "city": "Terni",
+      "city": "geon:3165771",
       "region": "eunuts3:ITI22",
       "coord": [
         42.563919,

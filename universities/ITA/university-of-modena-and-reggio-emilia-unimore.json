@@ -24,7 +24,7 @@
       "id": "modena",
       "type": "primary",
       "name": "Modena",
-      "city": "Modena",
+      "city": "geon:3173331",
       "coord": [
         44.645041,
         10.927861
@@ -34,7 +34,7 @@
     {
       "id": "reggio-emilia",
       "name": "Reggio Emilia",
-      "city": "Reggio Emilia",
+      "city": "geon:3169522",
       "region": "eunuts3:ITH53",
       "coord": [
         44.702303,

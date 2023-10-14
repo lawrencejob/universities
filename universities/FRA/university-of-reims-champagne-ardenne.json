@@ -24,7 +24,7 @@
       "id": "reims",
       "type": "primary",
       "name": "Reims",
-      "city": "Reims",
+      "city": "geon:2984114",
       "coord": [
         49.2558587737,
         4.04031636604
@@ -34,7 +34,7 @@
     {
       "id": "charleville-mezieres",
       "name": "Charleville-Mézières",
-      "city": "Charleville-Mézières",
+      "city": "geon:3026613",
       "region": "eunuts3:FRF21",
       "coord": [
         49.739308,
@@ -44,7 +44,7 @@
     {
       "id": "chaumont",
       "name": "Chaumont",
-      "city": "Chaumont",
+      "city": "geon:3025892",
       "region": "eunuts3:FRF24",
       "coord": [
         48.1128542744,
@@ -54,7 +54,7 @@
     {
       "id": "troyes",
       "name": "Troyes",
-      "city": "Troyes",
+      "city": "geon:2971549",
       "region": "eunuts3:FRF22",
       "coord": [
         48.26934,

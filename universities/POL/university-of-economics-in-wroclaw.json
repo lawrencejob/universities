@@ -24,7 +24,7 @@
       "id": "wroclaw",
       "type": "primary",
       "name": "Wrocław",
-      "city": "Wrocław",
+      "city": "geon:3081368",
       "coord": [
         51.091078,
         17.024756
@@ -34,7 +34,7 @@
     {
       "id": "jelenia-gora",
       "name": "Jelenia Góra",
-      "city": "Jelenia Góra",
+      "city": "geon:3097257",
       "region": "eunuts3:PL515",
       "coord": [
         50.901172,

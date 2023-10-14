@@ -24,7 +24,7 @@
       "id": "albstadt",
       "type": "primary",
       "name": "Albstadt",
-      "city": "Albstadt",
+      "city": "geon:2958595",
       "coord": [
         48.210429,
         9.032648
@@ -34,7 +34,7 @@
     {
       "id": "sigmaringen",
       "name": "Sigmaringen",
-      "city": "Sigmaringen",
+      "city": "geon:2832232",
       "region": "eunuts3:DE149",
       "coord": [
         48.088331,

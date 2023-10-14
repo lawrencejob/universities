@@ -22,7 +22,7 @@
       "id": "porto",
       "type": "primary",
       "name": "Porto",
-      "city": "Porto",
+      "city": "geon:2735943",
       "coord": [
         41.1679725,
         -8.6270628
@@ -32,7 +32,7 @@
     {
       "id": "vila-nova-de-famalicao",
       "name": "Vila Nova de Famalicão",
-      "city": "Vila Nova de Famalicão",
+      "city": "geon:2732547",
       "region": "eunuts3:PT119",
       "coord": [
         41.410061,

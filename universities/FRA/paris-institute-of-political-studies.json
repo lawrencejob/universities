@@ -25,7 +25,7 @@
       "id": "paris",
       "type": "primary",
       "name": "Paris",
-      "city": "Paris",
+      "city": "geon:2988507",
       "coord": [
         48.8541335036,
         2.32839514909
@@ -35,7 +35,7 @@
     {
       "id": "dijon",
       "name": "Dijon",
-      "city": "Dijon",
+      "city": "geon:3021372",
       "region": "eunuts3:FRC11",
       "coord": [
         47.3265432041,
@@ -45,7 +45,7 @@
     {
       "id": "nancy",
       "name": "Nancy",
-      "city": "Nancy",
+      "city": "geon:2990999",
       "region": "eunuts3:FRF31",
       "coord": [
         48.6827371418,
@@ -55,7 +55,7 @@
     {
       "id": "reims",
       "name": "Reims",
-      "city": "Reims",
+      "city": "geon:2984114",
       "region": "eunuts3:FRF23",
       "coord": [
         49.24652688,
@@ -65,7 +65,7 @@
     {
       "id": "le-havre",
       "name": "Le Havre",
-      "city": "Le Havre",
+      "city": "geon:3003796",
       "region": "eunuts3:FRD22",
       "coord": [
         49.489609915,

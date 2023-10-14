@@ -24,7 +24,7 @@
       "id": "segovia",
       "type": "primary",
       "name": "Segovia",
-      "city": "Segovia",
+      "city": "geon:3109256",
       "coord": [
         40.952804,
         -4.118812
@@ -34,7 +34,7 @@
     {
       "id": "madrid",
       "name": "Madrid",
-      "city": "Madrid",
+      "city": "geon:3117735",
       "region": "eunuts3:ES300",
       "coord": [
         40.438161,

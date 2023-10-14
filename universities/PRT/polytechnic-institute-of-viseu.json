@@ -24,7 +24,7 @@
       "id": "viseu",
       "type": "primary",
       "name": "Viseu",
-      "city": "Viseu",
+      "city": "geon:2732265",
       "coord": [
         40.6475333333333,
         -7.9200666666667
@@ -34,7 +34,7 @@
     {
       "id": "lamego",
       "name": "Lamego",
-      "city": "Lamego",
+      "city": "geon:2738459",
       "region": "eunuts3:PT11D",
       "coord": [
         41.096692,

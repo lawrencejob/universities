@@ -22,7 +22,7 @@
       "id": "ceske-budejovice",
       "type": "primary",
       "name": "České Budějovice",
-      "city": "České Budějovice",
+      "city": "geon:3077916",
       "coord": [
         48.972313,
         14.479641
@@ -32,7 +32,7 @@
     {
       "id": "pribram",
       "name": "Příbram",
-      "city": "Příbram",
+      "city": "geon:3067542",
       "region": "eunuts3:CZ020",
       "coord": [
         49.688079,

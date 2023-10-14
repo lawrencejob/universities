@@ -24,7 +24,7 @@
       "id": "lisboa",
       "type": "primary",
       "name": "Lisboa",
-      "city": "Lisboa",
+      "city": "geon:2267057",
       "coord": [
         38.7337916666667,
         -9.1603361111111
@@ -34,7 +34,7 @@
     {
       "id": "caparica",
       "name": "Caparica",
-      "city": "Caparica",
+      "city": "geon:2270229",
       "region": "eunuts3:PT170",
       "coord": [
         38.66099,

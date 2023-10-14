@@ -23,7 +23,7 @@
       "id": "tallinn",
       "type": "primary",
       "name": "Tallinn",
-      "city": "Tallinn",
+      "city": "geon:588409",
       "coord": [
         59.408931,
         24.709395
@@ -33,7 +33,7 @@
     {
       "id": "peeri",
       "name": "Peeri",
-      "city": "Peeri",
+      "city": "geon:591260",
       "region": "eunuts3:EE00A",
       "coord": [
         59.397482,

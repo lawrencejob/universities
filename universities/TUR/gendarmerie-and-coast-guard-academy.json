@@ -20,7 +20,7 @@
       "id": "ankara",
       "type": "primary",
       "name": "Ankara",
-      "city": "Ankara",
+      "city": "geon:323786",
       "coord": [
         39.8367725259036,
         32.7608985430338
@@ -30,7 +30,7 @@
     {
       "id": "kirsehir",
       "name": "Kırşehir",
-      "city": "Kırşehir",
+      "city": "geon:307515",
       "region": "eunuts3:TR715",
       "coord": [
         39.142957,
@@ -40,7 +40,7 @@
     {
       "id": "bursa",
       "name": "Bursa",
-      "city": "Bursa",
+      "city": "geon:750269",
       "region": "eunuts3:TR411",
       "coord": [
         40.22347,

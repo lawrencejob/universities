@@ -15,7 +15,7 @@
     {
       "id": "summer-row",
       "name": "Summer Row",
-      "city": "birmingham",
+      "city": "geon:2655603",
       "coord": [
         52.481,
         -1.906
@@ -24,7 +24,7 @@
     {
       "id": "moss-house",
       "name": "Moss House",
-      "city": "birmingham",
+      "city": "geon:2655603",
       "coord": [
         52.483,
         -1.909
@@ -33,7 +33,7 @@
     {
       "id": "mctntyre-house",
       "name": "McIntyre House",
-      "city": "birmingham",
+      "city": "geon:2655603",
       "coord": [
         52.482,
         -1.907
@@ -42,7 +42,7 @@
     {
       "id": "the-link",
       "name": "The Link",
-      "city": "birmingham",
+      "city": "geon:2655603",
       "coord": [
         52.481,
         -1.909
@@ -51,7 +51,7 @@
     {
       "id": "camden-house",
       "name": "Camden House",
-      "city": "birmingham",
+      "city": "geon:2655603",
       "coord": [
         52.482,
         -1.91

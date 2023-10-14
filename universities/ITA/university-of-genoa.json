@@ -25,7 +25,7 @@
       "id": "genova",
       "type": "primary",
       "name": "Genova",
-      "city": "Genova",
+      "city": "geon:3176219",
       "coord": [
         44.414684,
         8.926736
@@ -35,7 +35,7 @@
     {
       "id": "savona",
       "name": "Savona",
-      "city": "Savona",
+      "city": "geon:3167022",
       "region": "eunuts3:ITC32",
       "coord": [
         44.298839,
@@ -45,7 +45,7 @@
     {
       "id": "imperia",
       "name": "Imperia",
-      "city": "Imperia",
+      "city": "geon:3175532",
       "region": "eunuts3:ITC31",
       "coord": [
         43.872342,
@@ -55,7 +55,7 @@
     {
       "id": "la-spezia",
       "name": "La Spezia",
-      "city": "La Spezia",
+      "city": "geon:3175081",
       "region": "eunuts3:ITC34",
       "coord": [
         44.110026,

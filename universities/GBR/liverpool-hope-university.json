@@ -16,7 +16,7 @@
       "id": "hope-park",
       "name": "Hope Park",
       "type": "primary",
-      "city": "liverpool",
+      "city": "geon:2644210",
       "coord": [
         53.391,
         -2.892
@@ -25,7 +25,7 @@
     {
       "id": "creative-campus",
       "name": "Creative Campus",
-      "city": "liverpool",
+      "city": "geon:2644210",
       "coord": [
         53.414,
         -2.969
@@ -35,7 +35,7 @@
       "id": "aigburth-park",
       "name": "Aigburth Park",
       "type": "residential",
-      "city": "liverpool",
+      "city": "geon:2644210",
       "coord": [
         53.376,
         -2.951

@@ -25,7 +25,7 @@
       "id": "poznan",
       "type": "primary",
       "name": "Poznań",
-      "city": "Poznań",
+      "city": "geon:3088171",
       "coord": [
         52.408393,
         16.915401
@@ -35,7 +35,7 @@
     {
       "id": "kalisz",
       "name": "Kalisz",
-      "city": "Kalisz",
+      "city": "geon:3096880",
       "region": "eunuts3:PL416",
       "coord": [
         51.754091,

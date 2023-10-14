@@ -25,7 +25,7 @@
       "id": "bologna",
       "type": "primary",
       "name": "Bologna",
-      "city": "Bologna",
+      "city": "geon:3181928",
       "coord": [
         44.496894,
         11.352395
@@ -35,7 +35,7 @@
     {
       "id": "cesena",
       "name": "Cesena",
-      "city": "Cesena",
+      "city": "geon:3178957",
       "region": "eunuts3:ITH58",
       "coord": [
         44.141207,
@@ -45,7 +45,7 @@
     {
       "id": "ravenna",
       "name": "Ravenna",
-      "city": "Ravenna",
+      "city": "geon:3169561",
       "region": "eunuts3:ITH57",
       "coord": [
         44.412802,
@@ -55,7 +55,7 @@
     {
       "id": "rimini",
       "name": "Rimini",
-      "city": "Rimini",
+      "city": "geon:3169361",
       "region": "eunuts3:ITH59",
       "coord": [
         44.061509,
@@ -65,7 +65,8 @@
     {
       "id": "buenos-aires",
       "name": "Buenos Aires",
-      "city": "Buenos Aires",
+      "city": "geon:3435910",
+      "country": "ARG",
       "region": "eunuts3:a",
       "coord": [
         -34.596766,

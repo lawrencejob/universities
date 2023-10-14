@@ -24,7 +24,7 @@
       "id": "athens",
       "type": "primary",
       "name": "Athens",
-      "city": "Athens",
+      "city": "geon:264371",
       "coord": [
         37.993296,
         23.717552
@@ -34,7 +34,7 @@
     {
       "id": "agios-ioannis-rentis",
       "name": "Agios Ioannis Rentis",
-      "city": "Agios Ioannis Rentis",
+      "city": "geon:264371",
       "region": "eunuts3:EL307",
       "coord": [
         37.962469,

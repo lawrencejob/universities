@@ -23,7 +23,7 @@
       "id": "rennes",
       "type": "primary",
       "name": "Rennes",
-      "city": "Rennes",
+      "city": "geon:2983990",
       "coord": [
         48.1191077626,
         -1.64047456038
@@ -33,7 +33,7 @@
     {
       "id": "saint-brieuc",
       "name": "Saint-Brieuc",
-      "city": "Saint-Brieuc",
+      "city": "geon:2981280",
       "region": "eunuts3:FRH01",
       "coord": [
         48.5139102675,

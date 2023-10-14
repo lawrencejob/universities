@@ -24,7 +24,7 @@
       "id": "turku",
       "type": "primary",
       "name": "Turku",
-      "city": "Turku",
+      "city": "geon:633679",
       "coord": [
         60.450987,
         22.2776
@@ -34,7 +34,7 @@
     {
       "id": "vaasa",
       "name": "Vaasa",
-      "city": "Vaasa",
+      "city": "geon:632978",
       "region": "eunuts3:FI195",
       "coord": [
         63.098123,

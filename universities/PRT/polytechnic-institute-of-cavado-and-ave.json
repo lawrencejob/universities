@@ -25,7 +25,7 @@
       "id": "barcelos",
       "type": "primary",
       "name": "Barcelos",
-      "city": "Barcelos",
+      "city": "geon:2742416",
       "coord": [
         41.532196,
         -8.613461
@@ -35,7 +35,7 @@
     {
       "id": "braga",
       "name": "Braga",
-      "city": "Braga",
+      "city": "geon:2742032",
       "region": "eunuts3:PT112",
       "coord": [
         41.533971,

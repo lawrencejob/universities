@@ -23,7 +23,7 @@
       "id": "amsterdam",
       "type": "primary",
       "name": "Amsterdam",
-      "city": "Amsterdam",
+      "city": "geon:2759794",
       "coord": [
         52.367488,
         4.836886
@@ -33,7 +33,7 @@
     {
       "id": "alkmaar",
       "name": "Alkmaar",
-      "city": "Alkmaar",
+      "city": "geon:2759899",
       "region": "eunuts3:NL328",
       "coord": [
         52.634728,

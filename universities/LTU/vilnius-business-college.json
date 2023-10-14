@@ -23,7 +23,7 @@
       "id": "vilnius",
       "type": "primary",
       "name": "Vilnius",
-      "city": "Vilnius",
+      "city": "geon:593116",
       "coord": [
         54.712401,
         25.287021
@@ -33,7 +33,7 @@
     {
       "id": "kaunas",
       "name": "Kaunas",
-      "city": "Kaunas",
+      "city": "geon:598316",
       "region": "eunuts3:LT022",
       "coord": [
         54.898164,
@@ -43,7 +43,7 @@
     {
       "id": "klaipeda",
       "name": "Klaipeda",
-      "city": "Klaipeda",
+      "city": "geon:598098",
       "region": "eunuts3:LT023",
       "coord": [
         55.723669,

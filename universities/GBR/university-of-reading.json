@@ -24,7 +24,7 @@
     {
       "id": "whiteknights",
       "name": "Whiteknights",
-      "city": "reading",
+      "city": "geon:2639577",
       "coord": [
         51.44,
         -0.947
@@ -33,7 +33,7 @@
     {
       "id": "london-road",
       "name": "London Road",
-      "city": "reading",
+      "city": "geon:2639577",
       "coord": [
         51.449,
         -0.963
@@ -42,7 +42,7 @@
     {
       "id": "greenlands",
       "name": "Greenlands",
-      "city": "henley-on-thames",
+      "city": "geon:2647101",
       "coord": [
         51.563,
         -0.886

@@ -23,7 +23,7 @@
       "id": "vienna",
       "type": "primary",
       "name": "Vienna",
-      "city": "Vienna",
+      "city": "geon:2761369",
       "coord": [
         48.157933,
         16.381835
@@ -33,7 +33,7 @@
     {
       "id": "linz",
       "name": "Linz",
-      "city": "Linz",
+      "city": "geon:2772400",
       "region": "eunuts3:AT312",
       "coord": [
         48.298488,

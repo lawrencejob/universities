@@ -24,7 +24,7 @@
       "id": "barcelona",
       "type": "primary",
       "name": "Barcelona",
-      "city": "Barcelona",
+      "city": "geon:3128760",
       "coord": [
         41.411886,
         2.131169
@@ -34,7 +34,7 @@
     {
       "id": "tarragona",
       "name": "Tarragona",
-      "city": "Tarragona",
+      "city": "geon:3108288",
       "region": "eunuts3:ES514",
       "coord": [
         41.134729,

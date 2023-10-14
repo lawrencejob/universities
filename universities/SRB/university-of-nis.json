@@ -23,7 +23,7 @@
       "id": "nis",
       "type": "primary",
       "name": "Niš",
-      "city": "Niš",
+      "city": "geon:787657",
       "coord": [
         43.322752,
         21.893364
@@ -33,7 +33,7 @@
     {
       "id": "leskovac",
       "name": "Leskovac",
-      "city": "Leskovac",
+      "city": "geon:788709",
       "region": "eunuts3:RS224",
       "coord": [
         42.996407,
@@ -43,7 +43,7 @@
     {
       "id": "vranje",
       "name": "Vranje",
-      "city": "Vranje",
+      "city": "geon:784227",
       "region": "eunuts3:RS228",
       "coord": [
         42.552736,
@@ -53,7 +53,7 @@
     {
       "id": "krusevac",
       "name": "Kruševac",
-      "city": "Kruševac",
+      "city": "geon:788975",
       "region": "eunuts3:RS216",
       "coord": [
         43.580889,

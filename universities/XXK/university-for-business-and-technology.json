@@ -23,7 +23,7 @@
       "id": "prishtina",
       "type": "primary",
       "name": "Prishtina",
-      "city": "Prishtina",
+      "city": "geon:786714",
       "coord": [
         42.647165,
         21.153127
@@ -33,7 +33,7 @@
     {
       "id": "ferizaj",
       "name": "Ferizaj",
-      "city": "Ferizaj",
+      "city": "geon:784759",
       "region": "eunuts3:XK000",
       "coord": [
         42.368434,

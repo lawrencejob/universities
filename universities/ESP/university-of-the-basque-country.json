@@ -25,7 +25,7 @@
       "id": "lejoa",
       "type": "primary",
       "name": "Lejoa",
-      "city": "Lejoa",
+      "city": "geon:3118554",
       "coord": [
         43.33097,
         -2.967907
@@ -35,7 +35,7 @@
     {
       "id": "vitoria-gasteiz",
       "name": "Vitoria-Gasteiz",
-      "city": "Vitoria-Gasteiz",
+      "city": "geon:3104499",
       "region": "eunuts3:ES211",
       "coord": [
         42.839461,
@@ -45,7 +45,7 @@
     {
       "id": "donostia-san-sebastian",
       "name": "Donostia-San Sebastián",
-      "city": "Donostia-San Sebastián",
+      "city": "geon:3110044",
       "region": "eunuts3:ES212",
       "coord": [
         43.310465,

@@ -26,7 +26,7 @@
       "id": "keele-university",
       "name": "Keele University",
       "type": "primary",
-      "city": "stoke-on-trent",
+      "city": "geon:2636841",
       "coord": [
         53.003,
         -2.272
@@ -36,7 +36,7 @@
       "id": "royal-stoke-university-hospital",
       "name": "Royal Stoke University Hospital",
       "type": "hospital",
-      "city": "stoke-on-trent",
+      "city": "geon:2636841",
       "coord": [
         53.0039,
         -2.2145

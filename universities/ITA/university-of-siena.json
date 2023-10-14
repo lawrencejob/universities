@@ -24,7 +24,7 @@
       "id": "siena",
       "type": "primary",
       "name": "Siena",
-      "city": "Siena",
+      "city": "geon:3166548",
       "coord": [
         43.319128,
         11.332753
@@ -34,7 +34,7 @@
     {
       "id": "arezzo",
       "name": "Arezzo",
-      "city": "Arezzo",
+      "city": "geon:3182884",
       "region": "eunuts3:ITI18",
       "coord": [
         43.463356,
@@ -44,7 +44,7 @@
     {
       "id": "grosseto",
       "name": "Grosseto",
-      "city": "Grosseto",
+      "city": "geon:3175786",
       "region": "eunuts3:ITI1A",
       "coord": [
         42.762013,

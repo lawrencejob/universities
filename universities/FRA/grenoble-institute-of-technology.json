@@ -23,7 +23,7 @@
       "id": "grenoble",
       "type": "primary",
       "name": "Grenoble",
-      "city": "Grenoble",
+      "city": "geon:3014728",
       "coord": [
         45.191182,
         5.717299
@@ -33,7 +33,7 @@
     {
       "id": "valence",
       "name": "Valence",
-      "city": "Valence",
+      "city": "geon:2971053",
       "region": "eunuts3:FRK23",
       "coord": [
         44.9191742141,

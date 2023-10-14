@@ -22,7 +22,7 @@
       "id": "lecce",
       "type": "primary",
       "name": "Lecce",
-      "city": "Lecce",
+      "city": "geon:3174953",
       "coord": [
         40.348496,
         18.189757
@@ -32,7 +32,7 @@
     {
       "id": "messapica",
       "name": "Messapica",
-      "city": "Messapica",
+      "city": "geon:3179218",
       "region": "eunuts3:ITF44",
       "coord": [
         40.643322,

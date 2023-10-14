@@ -23,7 +23,7 @@
       "id": "le-mans",
       "type": "primary",
       "name": "Le Mans",
-      "city": "Le Mans",
+      "city": "geon:3003603",
       "coord": [
         48.0151995608,
         0.157486721257
@@ -33,7 +33,7 @@
     {
       "id": "laval",
       "name": "Laval",
-      "city": "Laval",
+      "city": "geon:3005866",
       "region": "eunuts3:FRG03",
       "coord": [
         48.086307,

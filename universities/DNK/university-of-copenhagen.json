@@ -25,7 +25,7 @@
       "id": "copenhagen",
       "type": "primary",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2621956",
       "coord": [
         55.680428,
         12.571031
@@ -35,7 +35,7 @@
     {
       "id": "tastrup",
       "name": "Tåstrup",
-      "city": "Tåstrup",
+      "city": "geon:2618425",
       "region": "eunuts3:DK012",
       "coord": [
         55.6796,
@@ -45,7 +45,7 @@
     {
       "id": "fredensborg",
       "name": "Fredensborg",
-      "city": "Fredensborg",
+      "city": "geon:2621956",
       "region": "eunuts3:DK013",
       "coord": [
         55.988743,
@@ -53,9 +53,9 @@
       ]
     },
     {
-      "id": "copenhagen",
+      "id": "copenhagen2",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.69479,
@@ -63,9 +63,9 @@
       ]
     },
     {
-      "id": "copenhagen",
+      "id": "copenhagen3",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.98869,
@@ -73,9 +73,9 @@
       ]
     },
     {
-      "id": "copenhagen",
+      "id": "copenhagen4",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.66267,
@@ -85,7 +85,7 @@
     {
       "id": "frederiksberg",
       "name": "Frederiksberg",
-      "city": "Frederiksberg",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.70256,

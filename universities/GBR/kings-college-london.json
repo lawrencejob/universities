@@ -26,7 +26,7 @@
       "id": "strand",
       "name": "Strand Campus",
       "type": "primary",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.512,
         -0.117
@@ -36,7 +36,7 @@
       "id": "guys",
       "name": "Guy's Campus",
       "type": "primary",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.503,
         -0.089
@@ -45,7 +45,7 @@
     {
       "id": "waterloo",
       "name": "Waterloo Campus",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.506,
         -0.114
@@ -54,7 +54,7 @@
     {
       "id": "st-thomas",
       "name": "St Thomas'",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "hospital",
       "coord": [
         51.496,
@@ -64,7 +64,7 @@
     {
       "id": "denmark-hill",
       "name": "Denmark Hill",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.468,
@@ -75,7 +75,7 @@
       "id": "shrivenham",
       "type": "secondary",
       "name": "King's College London at Shrivenham",
-      "city": "swindon",
+      "city": "geon:2636389",
       "coord": [
         51.614,
         -1.636

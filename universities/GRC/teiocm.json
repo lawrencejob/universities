@@ -22,7 +22,7 @@
       "id": "serres",
       "type": "primary",
       "name": "Serres",
-      "city": "Serres",
+      "city": "geon:734330",
       "coord": [
         41.074798,
         23.553702
@@ -32,7 +32,7 @@
     {
       "id": "katerini",
       "name": "Katerini",
-      "city": "Katerini",
+      "city": "geon:735914",
       "region": "eunuts3:EL525",
       "coord": [
         40.280559,
@@ -42,7 +42,7 @@
     {
       "id": "kilkis",
       "name": "Kilkis",
-      "city": "Kilkis",
+      "city": "geon:735736",
       "region": "eunuts3:EL523",
       "coord": [
         40.991163,

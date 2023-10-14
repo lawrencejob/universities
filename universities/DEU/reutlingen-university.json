@@ -23,7 +23,7 @@
       "id": "reutlingen",
       "type": "primary",
       "name": "Reutlingen",
-      "city": "Reutlingen",
+      "city": "geon:2847736",
       "coord": [
         48.482566,
         9.186065
@@ -33,7 +33,7 @@
     {
       "id": "boeblingen",
       "name": "Böblingen",
-      "city": "Böblingen",
+      "city": "geon:2947444",
       "region": "eunuts3:DE112",
       "coord": [
         48.679823,

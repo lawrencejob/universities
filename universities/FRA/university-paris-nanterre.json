@@ -23,7 +23,7 @@
       "id": "nanterre",
       "type": "primary",
       "name": "Nanterre",
-      "city": "Nanterre",
+      "city": "geon:2988507",
       "coord": [
         48.9035308824,
         2.21448515493
@@ -33,7 +33,7 @@
     {
       "id": "paris",
       "name": "Paris",
-      "city": "Paris",
+      "city": "geon:2988507",
       "region": "eunuts3:FR101",
       "coord": [
         48.8560179323,

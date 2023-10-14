@@ -24,7 +24,7 @@
       "id": "paredes",
       "type": "primary",
       "name": "Paredes",
-      "city": "Paredes",
+      "city": "geon:2736657",
       "coord": [
         41.183509,
         -8.445928
@@ -34,7 +34,7 @@
     {
       "id": "penafiel",
       "name": "Penafiel",
-      "city": "Penafiel",
+      "city": "geon:2736469",
       "region": "eunuts3:PT11C",
       "coord": [
         41.207107,
@@ -44,7 +44,7 @@
     {
       "id": "vila-nova-de-famalicao",
       "name": "Vila Nova de Famalicão",
-      "city": "Vila Nova de Famalicão",
+      "city": "geon:2732547",
       "region": "eunuts3:PT119",
       "coord": [
         41.40662,

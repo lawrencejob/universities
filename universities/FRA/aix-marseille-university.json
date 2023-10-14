@@ -25,7 +25,7 @@
       "id": "marseille",
       "type": "primary",
       "name": "Marseille",
-      "city": "Marseille",
+      "city": "geon:2995469",
       "coord": [
         43.2936444552,
         5.3587082935
@@ -35,7 +35,7 @@
     {
       "id": "avignon",
       "name": "Avignon",
-      "city": "Avignon",
+      "city": "geon:3035681",
       "region": "eunuts3:FRL06",
       "coord": [
         43.9259123272,
@@ -45,7 +45,7 @@
     {
       "id": "digne-les-bains",
       "name": "Digne-les-Bains",
-      "city": "Digne-les-Bains",
+      "city": "geon:3021382",
       "region": "eunuts3:FRL01",
       "coord": [
         44.0903234462,
@@ -55,7 +55,7 @@
     {
       "id": "gap",
       "name": "Gap",
-      "city": "Gap",
+      "city": "geon:3016702",
       "region": "eunuts3:FRL02",
       "coord": [
         44.5620636118,

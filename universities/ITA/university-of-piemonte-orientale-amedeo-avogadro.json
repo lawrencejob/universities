@@ -24,7 +24,7 @@
       "id": "vercelli",
       "type": "primary",
       "name": "Vercelli",
-      "city": "Vercelli",
+      "city": "geon:3164565",
       "coord": [
         45.327756,
         8.424691
@@ -34,7 +34,7 @@
     {
       "id": "alessandria",
       "name": "Alessandria",
-      "city": "Alessandria",
+      "city": "geon:3183299",
       "region": "eunuts3:ITC18",
       "coord": [
         44.908963,
@@ -44,7 +44,7 @@
     {
       "id": "novara",
       "name": "Novara",
-      "city": "Novara",
+      "city": "geon:3172189",
       "region": "eunuts3:ITC15",
       "coord": [
         45.449863,
@@ -54,7 +54,7 @@
     {
       "id": "asti",
       "name": "Asti",
-      "city": "Asti",
+      "city": "geon:3182714",
       "region": "eunuts3:ITC17",
       "coord": [
         44.902131,

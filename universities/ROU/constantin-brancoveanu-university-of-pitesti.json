@@ -22,7 +22,7 @@
       "id": "pitesti",
       "type": "primary",
       "name": "Pitesti",
-      "city": "Pitesti",
+      "city": "geon:670609",
       "coord": [
         44.869732,
         24.859904
@@ -32,7 +32,7 @@
     {
       "id": "ramnicu-valcea",
       "name": "Ramnicu Valcea",
-      "city": "Ramnicu Valcea",
+      "city": "geon:668872",
       "region": "eunuts3:RO415",
       "coord": [
         45.108573,
@@ -42,7 +42,7 @@
     {
       "id": "braila",
       "name": "Braila",
-      "city": "Braila",
+      "city": "geon:683902",
       "region": "eunuts3:RO221",
       "coord": [
         45.270782,

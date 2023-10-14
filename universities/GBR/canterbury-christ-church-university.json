@@ -15,7 +15,7 @@
     {
       "id": "canterbury",
       "name": "Canterbury",
-      "city": "canterbury",
+      "city": "geon:2653877",
       "type": "primary",
       "coord": [
         51.278,
@@ -25,7 +25,7 @@
     {
       "id": "medway",
       "name": "medway",
-      "city": "rochester",
+      "city": "geon:2648657",
       "coord": [
         51.3989,
         0.5391
@@ -34,7 +34,7 @@
     {
       "id": "salomons-institute",
       "name": "Salomons Institute",
-      "city": "royal-tunbridge-wells",
+      "city": "geon:2639022",
       "coord": [
         51.1361,
         0.2642

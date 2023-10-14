@@ -24,7 +24,7 @@
       "id": "thessaloniki",
       "type": "primary",
       "name": "Thessaloniki",
-      "city": "Thessaloniki",
+      "city": "geon:734077",
       "coord": [
         40.537339,
         23.008514
@@ -34,7 +34,7 @@
     {
       "id": "katerini",
       "name": "Katerini",
-      "city": "Katerini",
+      "city": "geon:735914",
       "region": "eunuts3:EL525",
       "coord": [
         40.280559,
@@ -44,7 +44,7 @@
     {
       "id": "kilkis",
       "name": "Kilkis",
-      "city": "Kilkis",
+      "city": "geon:735736",
       "region": "eunuts3:EL523",
       "coord": [
         40.991163,
@@ -54,7 +54,7 @@
     {
       "id": "serres",
       "name": "Serres",
-      "city": "Serres",
+      "city": "geon:734330",
       "region": "eunuts3:EL526",
       "coord": [
         41.074798,
@@ -64,7 +64,7 @@
     {
       "id": "didimoticho",
       "name": "Didimoticho",
-      "city": "Didimoticho",
+      "city": "geon:736447",
       "region": "eunuts3:EL511",
       "coord": [
         41.347829,
@@ -74,7 +74,7 @@
     {
       "id": "drama",
       "name": "Drama",
-      "city": "Drama",
+      "city": "geon:736364",
       "region": "eunuts3:EL514",
       "coord": [
         41.150105,
@@ -84,7 +84,7 @@
     {
       "id": "kavala",
       "name": "Kavala",
-      "city": "Kavala",
+      "city": "geon:735861",
       "region": "eunuts3:EL515",
       "coord": [
         40.929319,
@@ -94,7 +94,7 @@
     {
       "id": "sindos",
       "name": "Sindos",
-      "city": "Sindos",
+      "city": "geon:734284",
       "region": "eunuts3:EL522",
       "coord": [
         40.656953,

@@ -23,7 +23,7 @@
       "id": "bratislava",
       "type": "primary",
       "name": "Bratislava",
-      "city": "Bratislava",
+      "city": "geon:3060972",
       "coord": [
         48.168501,
         17.086746
@@ -33,7 +33,7 @@
     {
       "id": "banska-bystrica",
       "name": "Banská Bystrica",
-      "city": "Banská Bystrica",
+      "city": "geon:3061186",
       "region": "eunuts3:SK032",
       "coord": [
         48.714553,

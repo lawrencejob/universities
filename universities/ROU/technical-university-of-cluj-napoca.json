@@ -24,7 +24,7 @@
       "id": "cluj-napoca",
       "type": "primary",
       "name": "Cluj-Napoca",
-      "city": "Cluj-Napoca",
+      "city": "geon:681290",
       "coord": [
         46.769299,
         23.585613
@@ -34,7 +34,7 @@
     {
       "id": "baia-mare",
       "name": "Baia Mare",
-      "city": "Baia Mare",
+      "city": "geon:685826",
       "region": "eunuts3:RO114",
       "coord": [
         47.660789,

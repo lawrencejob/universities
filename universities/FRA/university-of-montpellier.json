@@ -24,7 +24,7 @@
       "id": "montpellier",
       "type": "primary",
       "name": "Montpellier",
-      "city": "Montpellier",
+      "city": "geon:2992166",
       "coord": [
         43.6158383948,
         3.872043286
@@ -44,7 +44,7 @@
     {
       "id": "carcassonne",
       "name": "Carcassonne",
-      "city": "Carcassonne",
+      "city": "geon:3028641",
       "region": "eunuts3:FRJ11",
       "coord": [
         43.2086335455,
@@ -54,7 +54,7 @@
     {
       "id": "nimes",
       "name": "Nîmes",
-      "city": "Nîmes",
+      "city": "geon:2990363",
       "region": "eunuts3:FRJ12",
       "coord": [
         43.8211568886,
@@ -64,7 +64,7 @@
     {
       "id": "perpignan",
       "name": "Perpignan",
-      "city": "Perpignan",
+      "city": "geon:2992166",
       "region": "eunuts3:FRJ15",
       "coord": [
         43.6043154415,

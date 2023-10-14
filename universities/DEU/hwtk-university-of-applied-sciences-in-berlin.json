@@ -23,7 +23,7 @@
       "id": "berlin",
       "type": "primary",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "coord": [
         52.505033,
         13.377842
@@ -33,7 +33,7 @@
     {
       "id": "baden-baden",
       "name": "Baden-Baden",
-      "city": "Baden-Baden",
+      "city": "geon:2953504",
       "region": "eunuts3:DE121",
       "coord": [
         48.778962,

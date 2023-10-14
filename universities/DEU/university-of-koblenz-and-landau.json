@@ -24,7 +24,7 @@
       "id": "koblenz",
       "type": "primary",
       "name": "Koblenz",
-      "city": "Koblenz",
+      "city": "geon:2886946",
       "coord": [
         50.363392,
         7.55837
@@ -34,7 +34,7 @@
     {
       "id": "mainz",
       "name": "Mainz",
-      "city": "Mainz",
+      "city": "geon:2874225",
       "region": "eunuts3:DEB35",
       "coord": [
         50.003137,
@@ -44,7 +44,7 @@
     {
       "id": "landau-in-der-pfalz",
       "name": "Landau in der Pfalz",
-      "city": "Landau in der Pfalz",
+      "city": "geon:2881646",
       "region": "eunuts3:DEB33",
       "coord": [
         49.204215,

@@ -24,7 +24,7 @@
       "id": "krakow",
       "type": "primary",
       "name": "Kraków",
-      "city": "Kraków",
+      "city": "geon:3094802",
       "coord": [
         50.051022,
         19.965134
@@ -34,7 +34,7 @@
     {
       "id": "tychy",
       "name": "Tychy",
-      "city": "Tychy",
+      "city": "geon:3082914",
       "region": "eunuts3:PL22C",
       "coord": [
         50.120075,

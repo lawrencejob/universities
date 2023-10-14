@@ -25,7 +25,7 @@
     {
       "id": "clifton",
       "name": "Clifton Campus",
-      "city": "bristol",
+      "city": "geon:2654675",
       "type": "primary",
       "coord": [
         51.4584,
@@ -36,7 +36,7 @@
       "id": "langford",
       "name": "Langford Campus",
       "type": "secondary",
-      "city": "bristol",
+      "city": "geon:2654675",
       "coord": [
         51.3434,
         -2.7796
@@ -46,7 +46,7 @@
       "id": "temple-quarter-enterprise",
       "name": "Temple Quarter Enterprise Campus",
       "type": "primary",
-      "city": "bristol",
+      "city": "geon:2654675",
       "coord": [
         51.4483,
         -2.5803

@@ -23,7 +23,7 @@
       "id": "ruse",
       "type": "primary",
       "name": "Ruse",
-      "city": "Ruse",
+      "city": "geon:727523",
       "coord": [
         43.854554,
         25.970175
@@ -33,7 +33,7 @@
     {
       "id": "silistra",
       "name": "Silistra",
-      "city": "Silistra",
+      "city": "geon:727221",
       "region": "eunuts3:BG325",
       "coord": [
         44.106444,
@@ -43,7 +43,7 @@
     {
       "id": "razgrad",
       "name": "Razgrad",
-      "city": "Razgrad",
+      "city": "geon:727696",
       "region": "eunuts3:BG324",
       "coord": [
         43.522094,

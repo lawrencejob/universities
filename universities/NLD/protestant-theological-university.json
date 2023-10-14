@@ -23,7 +23,7 @@
       "id": "amsterdam",
       "type": "primary",
       "name": "Amsterdam",
-      "city": "Amsterdam",
+      "city": "geon:2759794",
       "coord": [
         52.334212,
         4.866791
@@ -33,7 +33,7 @@
     {
       "id": "groningen",
       "name": "Groningen",
-      "city": "Groningen",
+      "city": "geon:2755251",
       "region": "eunuts3:NL113",
       "coord": [
         53.220185,

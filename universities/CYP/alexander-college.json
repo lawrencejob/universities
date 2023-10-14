@@ -24,7 +24,7 @@
       "id": "larnaca",
       "type": "primary",
       "name": "Larnaca",
-      "city": "Larnaca",
+      "city": "geon:146400",
       "coord": [
         34.932487,
         33.597768
@@ -34,7 +34,7 @@
     {
       "id": "paphos",
       "name": "Paphos",
-      "city": "Paphos",
+      "city": "geon:146214",
       "region": "eunuts3:CY000",
       "coord": [
         34.787066,

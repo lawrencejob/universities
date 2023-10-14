@@ -25,7 +25,7 @@
       "id": "kaunas",
       "type": "primary",
       "name": "Kaunas",
-      "city": "Kaunas",
+      "city": "geon:598316",
       "coord": [
         54.898991,
         23.912825
@@ -35,7 +35,7 @@
     {
       "id": "panevezys",
       "name": "Panevezys",
-      "city": "Panevezys",
+      "city": "geon:596128",
       "region": "eunuts3:LT025",
       "coord": [
         55.720599,

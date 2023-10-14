@@ -23,7 +23,7 @@
       "id": "den-haag",
       "type": "primary",
       "name": "Den Haag",
-      "city": "Den Haag",
+      "city": "geon:2747373",
       "coord": [
         52.067075,
         4.323974
@@ -33,7 +33,7 @@
     {
       "id": "delft",
       "name": "Delft",
-      "city": "Delft",
+      "city": "geon:2757345",
       "region": "eunuts3:NL333",
       "coord": [
         52.001911,

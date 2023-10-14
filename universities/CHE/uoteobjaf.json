@@ -23,7 +23,7 @@
       "id": "delemont",
       "type": "primary",
       "name": "Délémont",
-      "city": "Délémont",
+      "city": "geon:2661035",
       "coord": [
         47.362533,
         7.352284
@@ -33,7 +33,7 @@
     {
       "id": "la-chaux-de-fonds",
       "name": "La Chaux-de-Fonds",
-      "city": "La Chaux-de-Fonds",
+      "city": "geon:2660076",
       "region": "eunuts3:CH024",
       "coord": [
         47.107801,
@@ -43,7 +43,7 @@
     {
       "id": "biel",
       "name": "Biel",
-      "city": "Biel",
+      "city": "geon:2661513",
       "region": "eunuts3:CH021",
       "coord": [
         47.138294,

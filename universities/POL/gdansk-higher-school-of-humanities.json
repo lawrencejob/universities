@@ -24,7 +24,7 @@
       "id": "gdansk",
       "type": "primary",
       "name": "Gdańsk",
-      "city": "Gdańsk",
+      "city": "geon:3099434",
       "coord": [
         54.362638,
         18.635129
@@ -34,7 +34,7 @@
     {
       "id": "koszalin",
       "name": "Koszalin",
-      "city": "Koszalin",
+      "city": "geon:3095049",
       "region": "eunuts3:PL426",
       "coord": [
         54.190359,

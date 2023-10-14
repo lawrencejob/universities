@@ -23,7 +23,7 @@
       "id": "corte",
       "type": "primary",
       "name": "Corte",
-      "city": "Corte",
+      "city": "geon:3023506",
       "coord": [
         42.3065361305,
         9.15213785086
@@ -33,7 +33,7 @@
     {
       "id": "ajaccio",
       "name": "Ajaccio",
-      "city": "Ajaccio",
+      "city": "geon:3038334",
       "region": "eunuts3:FRM01",
       "coord": [
         41.9135404685,

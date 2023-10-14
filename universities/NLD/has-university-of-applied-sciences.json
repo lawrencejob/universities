@@ -23,7 +23,7 @@
       "id": "s-hertogenbosch",
       "type": "primary",
       "name": "’s-Hertogenbosch",
-      "city": "’s-Hertogenbosch",
+      "city": "geon:2747351",
       "coord": [
         51.686437,
         5.285946
@@ -33,7 +33,7 @@
     {
       "id": "venlo",
       "name": "Venlo",
-      "city": "Venlo",
+      "city": "geon:2745641",
       "region": "eunuts3:NL421",
       "coord": [
         51.366718,

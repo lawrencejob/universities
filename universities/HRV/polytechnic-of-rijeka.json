@@ -23,7 +23,7 @@
       "id": "rijeka",
       "type": "primary",
       "name": "Rijeka",
-      "city": "Rijeka",
+      "city": "geon:3191648",
       "coord": [
         45.32796,
         14.438264
@@ -33,7 +33,7 @@
     {
       "id": "pazin",
       "name": "Pazin",
-      "city": "Pazin",
+      "city": "geon:3193561",
       "region": "eunuts3:HR036",
       "coord": [
         45.237682,

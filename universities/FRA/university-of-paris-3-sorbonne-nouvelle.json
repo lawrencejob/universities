@@ -23,7 +23,7 @@
       "id": "paris",
       "type": "primary",
       "name": "Paris",
-      "city": "Paris",
+      "city": "geon:2988507",
       "coord": [
         48.8488956298,
         2.3431338279
@@ -33,7 +33,7 @@
     {
       "id": "asnieres-sur-seine",
       "name": "Asnières-sur-Seine",
-      "city": "Asnières-sur-Seine",
+      "city": "geon:2988507",
       "region": "eunuts3:FR105",
       "coord": [
         48.9155504266,

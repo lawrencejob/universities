@@ -24,7 +24,7 @@
       "id": "warszawa",
       "type": "primary",
       "name": "Warszawa",
-      "city": "Warszawa",
+      "city": "geon:756135",
       "coord": [
         52.243605,
         21.038213
@@ -34,7 +34,7 @@
     {
       "id": "plonsk",
       "name": "Płońsk",
-      "city": "Płońsk",
+      "city": "geon:762021",
       "region": "eunuts3:PL922",
       "coord": [
         52.629328,

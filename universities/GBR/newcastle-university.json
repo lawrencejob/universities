@@ -25,7 +25,7 @@
     {
       "id": "newcastle",
       "type": "primary",
-      "city": "newcastle",
+      "city": "geon:2641673",
       "name": "Newcastle",
       "coord": [
         54.979,
@@ -37,7 +37,7 @@
       "name": "Newcastle University in Singapore",
       "type": "partnership",
       "country": "SGP",
-      "city": "singapore",
+      "city": "geon:1880252",
       "coord": [
         1.3774,
         103.849

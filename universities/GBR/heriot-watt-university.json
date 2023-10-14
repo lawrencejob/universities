@@ -26,7 +26,7 @@
       "id": "edinburgh",
       "type": "primary",
       "name": "Edinburgh",
-      "city": "edinburgh",
+      "city": "geon:2650225",
       "coord": [
         55.911,
         -3.322
@@ -36,7 +36,7 @@
       "id": "scottish-borders",
       "type": "secondary",
       "name": "Scottish Borders",
-      "city": "galashiels",
+      "city": "geon:2648928",
       "coord": [
         55.608,
         -2.784
@@ -56,7 +56,7 @@
       "id": "dubai",
       "type": "branch",
       "name": "Heriot Watt University Dubai",
-      "city": "dubai",
+      "city": "geon:292223",
       "country": "ARE",
       "coord": [
         25.102,
@@ -67,7 +67,7 @@
       "id": "malaysia",
       "type": "branch",
       "name": "Heriot Watt University Malaysia",
-      "city": "putrajaya",
+      "city": "geon:6697380",
       "country": "MYS",
       "coord": [
         2.899,

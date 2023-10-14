@@ -25,7 +25,7 @@
       "id": "leuven",
       "type": "primary",
       "name": "Leuven",
-      "city": "Leuven",
+      "city": "geon:2792482",
       "coord": [
         50.877954,
         4.700295
@@ -35,7 +35,7 @@
     {
       "id": "aalst",
       "name": "Aalst",
-      "city": "Aalst",
+      "city": "geon:2803448",
       "region": "eunuts3:BE231",
       "coord": [
         50.932221,
@@ -45,7 +45,7 @@
     {
       "id": "antwerp",
       "name": "Antwerp",
-      "city": "Antwerp",
+      "city": "geon:2803138",
       "region": "eunuts3:BE211",
       "coord": [
         51.216306,
@@ -55,7 +55,7 @@
     {
       "id": "brugge",
       "name": "Brugge",
-      "city": "Brugge",
+      "city": "geon:2800931",
       "region": "eunuts3:BE251",
       "coord": [
         51.193808,
@@ -65,7 +65,7 @@
     {
       "id": "brussels",
       "name": "Brussels",
-      "city": "Brussels",
+      "city": "geon:2800866",
       "region": "eunuts3:BE100",
       "coord": [
         50.848983,
@@ -75,7 +75,7 @@
     {
       "id": "diepenbeek",
       "name": "Diepenbeek",
-      "city": "Diepenbeek",
+      "city": "geon:2799412",
       "region": "eunuts3:BE224",
       "coord": [
         50.92864,
@@ -85,7 +85,7 @@
     {
       "id": "geel",
       "name": "Geel",
-      "city": "Geel",
+      "city": "geon:2797779",
       "region": "eunuts3:BE213",
       "coord": [
         51.160033,
@@ -95,7 +95,7 @@
     {
       "id": "gent",
       "name": "Gent",
-      "city": "Gent",
+      "city": "geon:2797656",
       "region": "eunuts3:BE234",
       "coord": [
         51.061099,
@@ -105,7 +105,7 @@
     {
       "id": "kortrijk",
       "name": "Kortrijk",
-      "city": "Kortrijk",
+      "city": "geon:2794055",
       "region": "eunuts3:BE254",
       "coord": [
         50.807073,
@@ -115,7 +115,7 @@
     {
       "id": "oostende",
       "name": "Oostende",
-      "city": "Oostende",
+      "city": "geon:2789786",
       "region": "eunuts3:BE255",
       "coord": [
         51.225961,
@@ -125,7 +125,7 @@
     {
       "id": "sint-katelijne-waver",
       "name": "Sint-Katelijne-Waver",
-      "city": "Sint-Katelijne-Waver",
+      "city": "geon:2786641",
       "region": "eunuts3:BE212",
       "coord": [
         51.068059,

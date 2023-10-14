@@ -23,7 +23,7 @@
       "id": "bruehl",
       "type": "primary",
       "name": "Brühl",
-      "city": "Brühl",
+      "city": "geon:2943320",
       "coord": [
         50.83195,
         6.880335
@@ -33,7 +33,7 @@
     {
       "id": "berlin",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "region": "eunuts3:DE300",
       "coord": [
         52.59068,
@@ -43,7 +43,7 @@
     {
       "id": "luebeck",
       "name": "Lübeck",
-      "city": "Lübeck",
+      "city": "geon:2875601",
       "region": "eunuts3:DEF03",
       "coord": [
         53.82504,
@@ -53,7 +53,7 @@
     {
       "id": "mannheim",
       "name": "Mannheim",
-      "city": "Mannheim",
+      "city": "geon:2873891",
       "region": "eunuts3:DE126",
       "coord": [
         49.477654,
@@ -63,7 +63,7 @@
     {
       "id": "muenster",
       "name": "Münster",
-      "city": "Münster",
+      "city": "geon:2867543",
       "region": "eunuts3:DEA33",
       "coord": [
         51.977383,
@@ -73,7 +73,7 @@
     {
       "id": "wiesbaden",
       "name": "Wiesbaden",
-      "city": "Wiesbaden",
+      "city": "geon:2809346",
       "region": "eunuts3:DE714",
       "coord": [
         50.096875,
@@ -83,7 +83,7 @@
     {
       "id": "haar",
       "name": "Haar",
-      "city": "Haar",
+      "city": "geon:2913192",
       "region": "eunuts3:DE21H",
       "coord": [
         48.105707,

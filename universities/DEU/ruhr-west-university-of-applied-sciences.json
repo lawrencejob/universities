@@ -24,7 +24,7 @@
       "id": "muelheim-an-der-ruhr",
       "type": "primary",
       "name": "Mülheim an der Ruhr",
-      "city": "Mülheim an der Ruhr",
+      "city": "geon:2867838",
       "coord": [
         51.427149,
         6.860292
@@ -34,7 +34,7 @@
     {
       "id": "bottrop",
       "name": "Bottrop",
-      "city": "Bottrop",
+      "city": "geon:2945756",
       "region": "eunuts3:DEA31",
       "coord": [
         51.528034,

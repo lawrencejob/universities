@@ -24,7 +24,7 @@
       "id": "radom",
       "type": "primary",
       "name": "Radom",
-      "city": "Radom",
+      "city": "geon:760778",
       "coord": [
         51.421022,
         21.199935
@@ -34,7 +34,7 @@
     {
       "id": "miechow",
       "name": "Miechów",
-      "city": "Miechów",
+      "city": "geon:764917",
       "region": "eunuts3:PL214",
       "coord": [
         50.361012,
@@ -44,7 +44,7 @@
     {
       "id": "zakopane",
       "name": "Zakopane",
-      "city": "Zakopane",
+      "city": "geon:3080866",
       "region": "eunuts3:PL219",
       "coord": [
         49.286999,

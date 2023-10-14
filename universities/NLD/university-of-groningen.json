@@ -25,7 +25,7 @@
       "id": "groningen",
       "type": "primary",
       "name": "Groningen",
-      "city": "Groningen",
+      "city": "geon:2755251",
       "coord": [
         53.219263,
         6.562987
@@ -35,7 +35,7 @@
     {
       "id": "leeuwarden",
       "name": "Leeuwarden",
-      "city": "Leeuwarden",
+      "city": "geon:2751792",
       "region": "eunuts3:NL124",
       "coord": [
         53.197868,

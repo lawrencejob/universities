@@ -25,7 +25,7 @@
     {
       "id": "city",
       "name": "City Campus",
-      "city": "sheffield",
+      "city": "geon:2638077",
       "type": "primary",
       "coord": [
         53.3785,
@@ -35,7 +35,7 @@
     {
       "id": "collegiate-crescent",
       "name": "Collegiate Crescent",
-      "city": "sheffield",
+      "city": "geon:2638077",
       "type": "primary",
       "coord": [
         53.374,

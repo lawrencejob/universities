@@ -25,7 +25,7 @@
       "id": "munich",
       "type": "primary",
       "name": "Munich",
-      "city": "Munich",
+      "city": "geon:2867714",
       "coord": [
         48.148677,
         11.568449
@@ -35,7 +35,7 @@
     {
       "id": "garching-bei-muenchen",
       "name": "Garching bei München",
-      "city": "Garching bei München",
+      "city": "geon:2922582",
       "region": "eunuts3:DE21H",
       "coord": [
         48.264859,
@@ -45,7 +45,7 @@
     {
       "id": "freising",
       "name": "Freising",
-      "city": "Freising",
+      "city": "geon:2925034",
       "region": "eunuts3:DE21B",
       "coord": [
         48.395103,
@@ -55,8 +55,9 @@
     {
       "id": "singapore",
       "name": "Singapore",
-      "city": "Singapore",
+      "city": "geon:1880252",
       "region": "eunuts3:a",
+      "country": "SGP",
       "coord": [
         1.307827,
         103.777893
@@ -65,7 +66,8 @@
     {
       "id": "beijing",
       "name": "Beijing",
-      "city": "Beijing",
+      "city": "geon:1816670",
+      "country": "CHN",
       "region": "eunuts3:a",
       "coord": [
         39.982339,
@@ -75,7 +77,8 @@
     {
       "id": "mumbai",
       "name": "Mumbai",
-      "city": "Mumbai",
+      "city": "geon:1275339",
+      "country": "IND",
       "region": "eunuts3:a",
       "coord": [
         18.916435,
@@ -85,7 +88,8 @@
     {
       "id": "cairo",
       "name": "Cairo",
-      "city": "Cairo",
+      "city": "geon:360630",
+      "country": "EGY",
       "region": "eunuts3:a",
       "coord": [
         30.060906,
@@ -95,7 +99,8 @@
     {
       "id": "sao-paulo",
       "name": "São Paulo",
-      "city": "São Paulo",
+      "city": "geon:3448439",
+      "country": "BRA",
       "region": "eunuts3:a",
       "coord": [
         -23.631418,
@@ -105,7 +110,8 @@
     {
       "id": "san-francisco",
       "name": "San Francisco",
-      "city": "San Francisco",
+      "city": "geon:5391959",
+      "country": "USA",
       "region": "eunuts3:a",
       "coord": [
         37.790421,
@@ -115,7 +121,7 @@
     {
       "id": "straubing",
       "name": "Straubing",
-      "city": "Straubing",
+      "city": "geon:2826099",
       "region": "eunuts3:DE223",
       "coord": [
         48.884425,

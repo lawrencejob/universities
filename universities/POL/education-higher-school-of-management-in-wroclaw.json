@@ -23,7 +23,7 @@
       "id": "wroclaw",
       "type": "primary",
       "name": "Wrocław",
-      "city": "Wrocław",
+      "city": "geon:3081368",
       "coord": [
         51.09401,
         17.061909
@@ -33,7 +33,7 @@
     {
       "id": "klodzko",
       "name": "Kłodzko",
-      "city": "Kłodzko",
+      "city": "geon:3096053",
       "region": "eunuts3:PL517",
       "coord": [
         50.431984,

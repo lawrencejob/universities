@@ -24,7 +24,7 @@
       "id": "kongsberg",
       "type": "primary",
       "name": "Kongsberg",
-      "city": "Kongsberg",
+      "city": "geon:3149563",
       "coord": [
         59.664459,
         9.644243
@@ -44,7 +44,7 @@
     {
       "id": "borre",
       "name": "Borre",
-      "city": "Borre",
+      "city": "geon:3151770",
       "region": "eunuts3:NO091",
       "coord": [
         59.36832,

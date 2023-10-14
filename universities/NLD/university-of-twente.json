@@ -25,7 +25,7 @@
       "id": "enschede",
       "type": "primary",
       "name": "Enschede",
-      "city": "Enschede",
+      "city": "geon:2756071",
       "coord": [
         52.239397,
         6.850871
@@ -35,7 +35,7 @@
     {
       "id": "amsterdam",
       "name": "Amsterdam",
-      "city": "Amsterdam",
+      "city": "geon:2759794",
       "region": "eunuts3:NL329",
       "coord": [
         52.365929,

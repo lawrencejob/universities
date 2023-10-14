@@ -23,7 +23,7 @@
       "id": "esbjerg",
       "type": "primary",
       "name": "Esbjerg",
-      "city": "Esbjerg",
+      "city": "geon:2622447",
       "coord": [
         55.483477,
         8.444612
@@ -33,7 +33,7 @@
     {
       "id": "sonderborg",
       "name": "Sønderborg",
-      "city": "Sønderborg",
+      "city": "geon:2613102",
       "region": "eunuts3:DK032",
       "coord": [
         54.91304,

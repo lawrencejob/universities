@@ -23,7 +23,7 @@
       "id": "kassel",
       "type": "primary",
       "name": "Kassel",
-      "city": "Kassel",
+      "city": "geon:2892518",
       "coord": [
         51.322809,
         9.507348
@@ -33,7 +33,7 @@
     {
       "id": "witzenhausen",
       "name": "Witzenhausen",
-      "city": "Witzenhausen",
+      "city": "geon:2807184",
       "region": "eunuts3:DE737",
       "coord": [
         51.344273,

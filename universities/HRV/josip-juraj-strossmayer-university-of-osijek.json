@@ -23,7 +23,7 @@
       "id": "osijek",
       "type": "primary",
       "name": "Osijek",
-      "city": "Osijek",
+      "city": "geon:3193935",
       "coord": [
         45.56096,
         18.695932
@@ -33,7 +33,7 @@
     {
       "id": "slavonski-brod",
       "name": "Slavonski Brod",
-      "city": "Slavonski Brod",
+      "city": "geon:3190586",
       "region": "eunuts3:HR024",
       "coord": [
         45.154601,

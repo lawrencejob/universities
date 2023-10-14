@@ -25,7 +25,7 @@
       "id": "milano",
       "type": "primary",
       "name": "Milano",
-      "city": "Milano",
+      "city": "geon:3173435",
       "coord": [
         45.478467,
         9.228464
@@ -35,7 +35,7 @@
     {
       "id": "como",
       "name": "Como",
-      "city": "Como",
+      "city": "geon:3178229",
       "region": "eunuts3:ITC42",
       "coord": [
         45.801805,
@@ -45,7 +45,7 @@
     {
       "id": "lecco",
       "name": "Lecco",
-      "city": "Lecco",
+      "city": "geon:3174945",
       "region": "eunuts3:ITC43",
       "coord": [
         45.849094,
@@ -55,7 +55,7 @@
     {
       "id": "mantova",
       "name": "Mantova",
-      "city": "Mantova",
+      "city": "geon:3174051",
       "region": "eunuts3:ITC4B",
       "coord": [
         45.16068,
@@ -65,7 +65,7 @@
     {
       "id": "piacenza",
       "name": "Piacenza",
-      "city": "Piacenza",
+      "city": "geon:3171058",
       "region": "eunuts3:ITH51",
       "coord": [
         45.048109,

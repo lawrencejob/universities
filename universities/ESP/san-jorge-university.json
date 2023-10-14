@@ -24,7 +24,7 @@
       "id": "zaragoza",
       "type": "primary",
       "name": "Zaragoza",
-      "city": "Zaragoza",
+      "city": "geon:3104324",
       "coord": [
         41.756273,
         -0.834215
@@ -34,7 +34,7 @@
     {
       "id": "huesca",
       "name": "Huesca",
-      "city": "Huesca",
+      "city": "geon:3120514",
       "region": "eunuts3:ES241",
       "coord": [
         42.119142,
@@ -44,7 +44,7 @@
     {
       "id": "a-coruna",
       "name": "A Coruña",
-      "city": "A Coruña",
+      "city": "geon:3119841",
       "region": "eunuts3:ES113",
       "coord": [
         43.319179,

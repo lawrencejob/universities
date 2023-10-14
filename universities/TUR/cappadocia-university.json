@@ -24,7 +24,7 @@
       "id": "nevsehir",
       "type": "primary",
       "name": "Nevşehir",
-      "city": "Nevşehir",
+      "city": "geon:298326",
       "coord": [
         38.58507,
         34.901457
@@ -34,7 +34,7 @@
     {
       "id": "istanbul",
       "name": "İstanbul",
-      "city": "İstanbul",
+      "city": "geon:7628419",
       "region": "eunuts3:TR100",
       "coord": [
         40.905437,

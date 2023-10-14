@@ -24,7 +24,7 @@
       "id": "dunkerque",
       "type": "primary",
       "name": "Dunkerque",
-      "city": "Dunkerque",
+      "city": "geon:3020686",
       "coord": [
         51.0390439594,
         2.37213954487
@@ -34,7 +34,7 @@
     {
       "id": "boulogne-sur-mer",
       "name": "Boulogne-sur-Mer",
-      "city": "Boulogne-sur-Mer",
+      "city": "geon:3031133",
       "region": "eunuts3:FRE12",
       "coord": [
         50.7241192045,

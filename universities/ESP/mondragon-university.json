@@ -24,7 +24,7 @@
       "id": "arrasate",
       "type": "primary",
       "name": "Arrasate",
-      "city": "Arrasate",
+      "city": "geon:3116503",
       "coord": [
         43.062172,
         -2.496897
@@ -34,7 +34,7 @@
     {
       "id": "bilbao",
       "name": "Bilbao",
-      "city": "Bilbao",
+      "city": "geon:3128026",
       "region": "eunuts3:ES213",
       "coord": [
         43.264166,

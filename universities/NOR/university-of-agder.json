@@ -24,7 +24,7 @@
       "id": "kristiansand",
       "type": "primary",
       "name": "Kristiansand",
-      "city": "Kristiansand",
+      "city": "geon:3149318",
       "coord": [
         58.163832,
         8.002964
@@ -34,7 +34,7 @@
     {
       "id": "grimstad",
       "name": "Grimstad",
-      "city": "Grimstad",
+      "city": "geon:3155041",
       "region": "eunuts3:NO092",
       "coord": [
         58.334223,

@@ -25,7 +25,7 @@
       "id": "istanbul",
       "type": "primary",
       "name": "İstanbul",
-      "city": "İstanbul",
+      "city": "geon:745044",
       "coord": [
         41.105702,
         29.025317
@@ -35,7 +35,8 @@
     {
       "id": "gazimagusa",
       "name": "Gazimağusa",
-      "city": "Gazimağusa",
+      "city": "geon:146617",
+      "country": "CYP",
       "region": "eunuts3:CY000",
       "coord": [
         35.1198725038709,

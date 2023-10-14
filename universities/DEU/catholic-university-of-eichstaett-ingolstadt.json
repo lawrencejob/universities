@@ -24,7 +24,7 @@
       "id": "eichstaett",
       "type": "primary",
       "name": "Eichstätt",
-      "city": "Eichstätt",
+      "city": "geon:2932069",
       "coord": [
         48.888851,
         11.189692
@@ -34,7 +34,7 @@
     {
       "id": "ingolstadt",
       "name": "Ingolstadt",
-      "city": "Ingolstadt",
+      "city": "geon:2895992",
       "region": "eunuts3:DE211",
       "coord": [
         48.765333,

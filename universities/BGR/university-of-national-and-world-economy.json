@@ -25,7 +25,7 @@
       "id": "sofia",
       "type": "primary",
       "name": "Sofia",
-      "city": "Sofia",
+      "city": "geon:727011",
       "coord": [
         42.651266,
         23.348848
@@ -35,7 +35,7 @@
     {
       "id": "plovdiv",
       "name": "Plovdiv",
-      "city": "Plovdiv",
+      "city": "geon:728193",
       "region": "eunuts3:BG421",
       "coord": [
         42.121253,
@@ -45,7 +45,7 @@
     {
       "id": "haskovo",
       "name": "Haskovo",
-      "city": "Haskovo",
+      "city": "geon:730435",
       "region": "eunuts3:BG422",
       "coord": [
         41.928873,

@@ -24,7 +24,7 @@
       "id": "furtwangen-im-schwarzwald",
       "type": "primary",
       "name": "Furtwangen im Schwarzwald",
-      "city": "Furtwangen im Schwarzwald",
+      "city": "geon:2923521",
       "coord": [
         48.051348,
         8.207777
@@ -34,7 +34,7 @@
     {
       "id": "tuttlingen",
       "name": "Tuttlingen",
-      "city": "Tuttlingen",
+      "city": "geon:2820693",
       "region": "eunuts3:DE137",
       "coord": [
         47.983133,

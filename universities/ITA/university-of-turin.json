@@ -25,7 +25,7 @@
       "id": "torino",
       "type": "primary",
       "name": "Torino",
-      "city": "Torino",
+      "city": "geon:3165524",
       "coord": [
         45.069494,
         7.689368
@@ -35,7 +35,7 @@
     {
       "id": "alba",
       "name": "Alba",
-      "city": "Alba",
+      "city": "geon:3183364",
       "region": "eunuts3:ITC16",
       "coord": [
         44.682964,
@@ -45,7 +45,7 @@
     {
       "id": "aosta",
       "name": "Aosta",
-      "city": "Aosta",
+      "city": "geon:3182997",
       "region": "eunuts3:ITC20",
       "coord": [
         45.739651,
@@ -55,7 +55,7 @@
     {
       "id": "asti",
       "name": "Asti",
-      "city": "Asti",
+      "city": "geon:3182714",
       "region": "eunuts3:ITC17",
       "coord": [
         44.879314,
@@ -65,7 +65,7 @@
     {
       "id": "biella",
       "name": "Biella",
-      "city": "Biella",
+      "city": "geon:3182043",
       "region": "eunuts3:ITC13",
       "coord": [
         45.563427,

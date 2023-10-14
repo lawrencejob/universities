@@ -24,7 +24,7 @@
       "id": "warszawa",
       "type": "primary",
       "name": "Warszawa",
-      "city": "Warszawa",
+      "city": "geon:756135",
       "coord": [
         52.248463,
         21.065973
@@ -34,7 +34,7 @@
     {
       "id": "poznan",
       "name": "Poznań",
-      "city": "Poznań",
+      "city": "geon:3088171",
       "region": "eunuts3:PL415",
       "coord": [
         52.401,
@@ -44,7 +44,7 @@
     {
       "id": "wroclaw",
       "name": "Wrocław",
-      "city": "Wrocław",
+      "city": "geon:3081368",
       "region": "eunuts3:PL514",
       "coord": [
         51.094909,
@@ -54,7 +54,7 @@
     {
       "id": "katowice",
       "name": "Katowice",
-      "city": "Katowice",
+      "city": "geon:3096472",
       "region": "eunuts3:PL22A",
       "coord": [
         50.273471,
@@ -64,7 +64,7 @@
     {
       "id": "sopot",
       "name": "Sopot",
-      "city": "Sopot",
+      "city": "geon:3085151",
       "region": "eunuts3:PL633",
       "coord": [
         54.431221,

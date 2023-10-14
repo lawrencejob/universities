@@ -24,7 +24,7 @@
       "id": "bochum",
       "type": "primary",
       "name": "Bochum",
-      "city": "Bochum",
+      "city": "geon:2947416",
       "coord": [
         51.447564,
         7.270782
@@ -34,7 +34,7 @@
     {
       "id": "heiligenhaus",
       "name": "Heiligenhaus",
-      "city": "Heiligenhaus",
+      "city": "geon:2907585",
       "region": "eunuts3:DEA1C",
       "coord": [
         51.327332,

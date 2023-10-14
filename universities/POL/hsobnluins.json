@@ -24,7 +24,7 @@
       "id": "nowy-sacz",
       "type": "primary",
       "name": "Nowy Sącz",
-      "city": "Nowy Sącz",
+      "city": "geon:763534",
       "coord": [
         49.600448,
         20.689282
@@ -34,7 +34,7 @@
     {
       "id": "tarnow",
       "name": "Tarnów",
-      "city": "Tarnów",
+      "city": "geon:757026",
       "region": "eunuts3:PL217",
       "coord": [
         50.005325,

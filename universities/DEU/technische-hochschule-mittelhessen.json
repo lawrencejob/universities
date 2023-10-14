@@ -24,7 +24,7 @@
       "id": "giessen",
       "type": "primary",
       "name": "Gießen",
-      "city": "Gießen",
+      "city": "geon:2920512",
       "coord": [
         50.587009,
         8.68348
@@ -34,7 +34,7 @@
     {
       "id": "wetzlar",
       "name": "Wetzlar",
-      "city": "Wetzlar",
+      "city": "geon:2809889",
       "region": "eunuts3:DE722",
       "coord": [
         50.550624,
@@ -44,7 +44,7 @@
     {
       "id": "friedberg",
       "name": "Friedberg",
-      "city": "Friedberg",
+      "city": "geon:2924802",
       "region": "eunuts3:DE71E",
       "coord": [
         50.330373,

@@ -24,7 +24,7 @@
       "id": "bydgoszcz",
       "type": "primary",
       "name": "Bydgoszcz",
-      "city": "Bydgoszcz",
+      "city": "geon:3102014",
       "coord": [
         53.127188,
         17.993756
@@ -34,7 +34,7 @@
     {
       "id": "pila",
       "name": "Piła",
-      "city": "Piła",
+      "city": "geon:3089033",
       "region": "eunuts3:PL411",
       "coord": [
         53.153368,
@@ -44,7 +44,7 @@
     {
       "id": "inowroclaw",
       "name": "Inowrocław",
-      "city": "Inowrocław",
+      "city": "geon:3097872",
       "region": "eunuts3:PL617",
       "coord": [
         52.790427,
@@ -54,7 +54,7 @@
     {
       "id": "malbork",
       "name": "Malbork",
-      "city": "Malbork",
+      "city": "geon:3092472",
       "region": "eunuts3:PL638",
       "coord": [
         54.031457,
@@ -64,7 +64,7 @@
     {
       "id": "elk",
       "name": "Ełk",
-      "city": "Ełk",
+      "city": "geon:772621",
       "region": "eunuts3:PL623",
       "coord": [
         53.831706,
@@ -74,7 +74,7 @@
     {
       "id": "slupsk",
       "name": "Słupsk",
-      "city": "Słupsk",
+      "city": "geon:3085450",
       "region": "eunuts3:PL636",
       "coord": [
         54.472141,
@@ -84,7 +84,7 @@
     {
       "id": "chojnice",
       "name": "Chojnice",
-      "city": "Chojnice",
+      "city": "geon:3101672",
       "region": "eunuts3:PL637",
       "coord": [
         53.692975,

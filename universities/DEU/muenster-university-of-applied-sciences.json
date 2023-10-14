@@ -24,7 +24,7 @@
       "id": "muenster",
       "type": "primary",
       "name": "Münster",
-      "city": "Münster",
+      "city": "geon:2867543",
       "coord": [
         51.960242,
         7.608045
@@ -34,7 +34,7 @@
     {
       "id": "steinfurt",
       "name": "Steinfurt",
-      "city": "Steinfurt",
+      "city": "geon:2828105",
       "region": "eunuts3:DEA37",
       "coord": [
         52.143237,

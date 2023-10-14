@@ -24,7 +24,7 @@
       "id": "casamassima",
       "type": "primary",
       "name": "Casamassima",
-      "city": "Casamassima",
+      "city": "geon:3180133",
       "coord": [
         40.975836,
         16.918723
@@ -34,7 +34,7 @@
     {
       "id": "trani",
       "name": "Trani",
-      "city": "Trani",
+      "city": "geon:3165322",
       "region": "eunuts3:ITF48",
       "coord": [
         41.279547,

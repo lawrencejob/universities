@@ -23,7 +23,7 @@
       "id": "frederikshavn",
       "type": "primary",
       "name": "Frederikshavn",
-      "city": "Frederikshavn",
+      "city": "geon:2621927",
       "coord": [
         57.4427,
         10.521
@@ -33,7 +33,7 @@
     {
       "id": "skagen",
       "name": "Skagen",
-      "city": "Skagen",
+      "city": "geon:2613939",
       "region": "eunuts3:DK050",
       "coord": [
         57.71381789,

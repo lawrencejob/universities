@@ -15,7 +15,7 @@
     {
       "id": "bovts",
       "name": "Bristol Old Vic Theatre School",
-      "city": "bristol",
+      "city": "geon:2654675",
       "coord": [
         51.466,
         -2.619
@@ -25,7 +25,7 @@
     {
       "id": "central-school-of-ballet",
       "name": "Central School of Ballet",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.506,
         -0.106
@@ -34,7 +34,7 @@
     {
       "id": "national-centre-for-circus-arts",
       "name": "National Centre for Circus Arts",
-      "city": "bristol",
+      "city": "geon:2643743",
       "coord": [
         51.528,
         -0.082
@@ -43,7 +43,7 @@
     {
       "id": "northern-school-of-contemporary-dance",
       "name": "Northern School of Contemporary Dance",
-      "city": "leeds",
+      "city": "geon:2644688",
       "coord": [
         53.8132,
         -1.533
@@ -52,7 +52,7 @@
     {
       "id": "rambert-school",
       "name": "Rambert School",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.462,
         -0.322

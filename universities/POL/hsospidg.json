@@ -24,7 +24,7 @@
       "id": "dabrowa-gornicza",
       "type": "primary",
       "name": "Dąbrowa Górnicza",
-      "city": "Dąbrowa Górnicza",
+      "city": "geon:3100796",
       "coord": [
         50.336181,
         19.230405
@@ -34,7 +34,7 @@
     {
       "id": "piotrkow-trybunalski",
       "name": "Piotrków Trybunalski",
-      "city": "Piotrków Trybunalski",
+      "city": "geon:3088972",
       "region": "eunuts3:PL713",
       "coord": [
         51.4089,
@@ -44,7 +44,7 @@
     {
       "id": "jarocin",
       "name": "Jarocin",
-      "city": "Jarocin",
+      "city": "geon:3097528",
       "region": "eunuts3:PL416",
       "coord": [
         51.969395,

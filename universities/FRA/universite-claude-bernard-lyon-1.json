@@ -24,7 +24,7 @@
       "id": "villeurbanne",
       "type": "primary",
       "name": "Villeurbanne",
-      "city": "Villeurbanne",
+      "city": "geon:2996944",
       "coord": [
         45.7818389635,
         4.86820956981
@@ -34,7 +34,7 @@
     {
       "id": "bourg-en-bresse",
       "name": "Bourg-en-Bresse",
-      "city": "Bourg-en-Bresse",
+      "city": "geon:3031009",
       "region": "eunuts3:FRK21",
       "coord": [
         46.1947021697,
@@ -44,7 +44,7 @@
     {
       "id": "saint-etienne",
       "name": "Saint-Étienne",
-      "city": "Saint-Étienne",
+      "city": "geon:2980291",
       "region": "eunuts3:FRK25",
       "coord": [
         45.4367883842,

@@ -24,7 +24,7 @@
       "id": "leiden",
       "type": "primary",
       "name": "Leiden",
-      "city": "Leiden",
+      "city": "geon:2751773",
       "coord": [
         52.157149,
         4.485209
@@ -34,7 +34,7 @@
     {
       "id": "den-haag",
       "name": "Den Haag",
-      "city": "Den Haag",
+      "city": "geon:2747373",
       "region": "eunuts3:NL332",
       "coord": [
         52.078737,

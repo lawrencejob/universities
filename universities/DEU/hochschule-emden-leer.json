@@ -23,7 +23,7 @@
       "id": "emden",
       "type": "primary",
       "name": "Emden",
-      "city": "Emden",
+      "city": "geon:2930596",
       "coord": [
         53.367806,
         7.182373
@@ -33,7 +33,7 @@
     {
       "id": "leer",
       "name": "Leer",
-      "city": "Leer",
+      "city": "geon:2879697",
       "region": "eunuts3:DE94C",
       "coord": [
         53.232643,

@@ -24,7 +24,7 @@
       "id": "risskov",
       "type": "primary",
       "name": "Risskov",
-      "city": "Risskov",
+      "city": "geon:2624652",
       "coord": [
         56.19294039,
         10.18116742
@@ -34,7 +34,7 @@
     {
       "id": "herning",
       "name": "Herning",
-      "city": "Herning",
+      "city": "geon:2620425",
       "region": "eunuts3:DK041",
       "coord": [
         56.131957,
@@ -44,7 +44,7 @@
     {
       "id": "randers",
       "name": "Randers",
-      "city": "Randers",
+      "city": "geon:2615006",
       "region": "eunuts3:DK042",
       "coord": [
         56.461389,
@@ -54,7 +54,7 @@
     {
       "id": "ikast",
       "name": "Ikast",
-      "city": "Ikast",
+      "city": "geon:2624652",
       "region": "eunuts3:DK042",
       "coord": [
         56.15608,
@@ -64,7 +64,7 @@
     {
       "id": "holstebro",
       "name": "Holstebro",
-      "city": "Holstebro",
+      "city": "geon:2620046",
       "region": "eunuts3:DK041",
       "coord": [
         56.3758,
@@ -74,7 +74,7 @@
     {
       "id": "norre-nissum",
       "name": "Nørre Nissum",
-      "city": "Nørre Nissum",
+      "city": "geon:2620425",
       "region": "eunuts3:DK042",
       "coord": [
         56.13184,
@@ -84,7 +84,7 @@
     {
       "id": "skive",
       "name": "Skive",
-      "city": "Skive",
+      "city": "geon:2613731",
       "region": "eunuts3:DK041",
       "coord": [
         56.554084,
@@ -94,7 +94,7 @@
     {
       "id": "hojbjerg",
       "name": "Højbjerg",
-      "city": "Højbjerg",
+      "city": "geon:2619426",
       "region": "eunuts3:DK042",
       "coord": [
         56.13384,
@@ -104,7 +104,7 @@
     {
       "id": "grenaa",
       "name": "Grenaa",
-      "city": "Grenaa",
+      "city": "geon:2621230",
       "region": "eunuts3:DK042",
       "coord": [
         56.41027,
@@ -114,7 +114,7 @@
     {
       "id": "silkeborg",
       "name": "Silkeborg",
-      "city": "Silkeborg",
+      "city": "geon:2614030",
       "region": "eunuts3:DK042",
       "coord": [
         56.18987,
@@ -124,7 +124,7 @@
     {
       "id": "horsens",
       "name": "Horsens",
-      "city": "Horsens",
+      "city": "geon:2619771",
       "region": "eunuts3:DK042",
       "coord": [
         55.85683,

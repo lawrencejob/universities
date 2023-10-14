@@ -24,7 +24,7 @@
       "id": "gabrovo",
       "type": "primary",
       "name": "Gabrovo",
-      "city": "Gabrovo",
+      "city": "geon:731549",
       "coord": [
         42.875467,
         25.316204
@@ -34,7 +34,7 @@
     {
       "id": "lovech",
       "name": "Lovech",
-      "city": "Lovech",
+      "city": "geon:729559",
       "region": "eunuts3:BG315",
       "coord": [
         43.13147,

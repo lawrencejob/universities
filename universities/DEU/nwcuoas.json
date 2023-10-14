@@ -24,7 +24,7 @@
       "id": "muenster",
       "type": "primary",
       "name": "Münster",
-      "city": "Münster",
+      "city": "geon:2867543",
       "coord": [
         51.968553,
         7.639676
@@ -34,7 +34,7 @@
     {
       "id": "aachen",
       "name": "Aachen",
-      "city": "Aachen",
+      "city": "geon:3247449",
       "region": "eunuts3:DEA2D",
       "coord": [
         50.756994,
@@ -44,7 +44,7 @@
     {
       "id": "paderborn",
       "name": "Paderborn",
-      "city": "Paderborn",
+      "city": "geon:2855745",
       "region": "eunuts3:DEA47",
       "coord": [
         51.714082,
@@ -54,7 +54,7 @@
     {
       "id": "cologne",
       "name": "Cologne",
-      "city": "Cologne",
+      "city": "geon:2886242",
       "region": "eunuts3:DEA23",
       "coord": [
         50.953148,

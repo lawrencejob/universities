@@ -24,7 +24,7 @@
       "id": "klagenfurt",
       "type": "primary",
       "name": "Klagenfurt",
-      "city": "Klagenfurt",
+      "city": "geon:2774326",
       "coord": [
         46.616655,
         14.264863
@@ -34,7 +34,7 @@
     {
       "id": "vienna",
       "name": "Vienna",
-      "city": "Vienna",
+      "city": "geon:2761369",
       "region": "eunuts3:AT130",
       "coord": [
         48.199823,

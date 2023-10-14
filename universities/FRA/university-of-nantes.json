@@ -24,7 +24,7 @@
       "id": "nantes",
       "type": "primary",
       "name": "Nantes",
-      "city": "Nantes",
+      "city": "geon:2990969",
       "coord": [
         47.2097222391,
         -1.55586883614
@@ -34,7 +34,7 @@
     {
       "id": "angers",
       "name": "Angers",
-      "city": "Angers",
+      "city": "geon:3037656",
       "region": "eunuts3:FRG02",
       "coord": [
         47.4790595454,
@@ -44,7 +44,7 @@
     {
       "id": "la-roche-sur-yon",
       "name": "La Roche-sur-Yon",
-      "city": "La Roche-sur-Yon",
+      "city": "geon:3006767",
       "region": "eunuts3:FRG05",
       "coord": [
         46.677079,
@@ -54,7 +54,7 @@
     {
       "id": "laval",
       "name": "Laval",
-      "city": "Laval",
+      "city": "geon:3005866",
       "region": "eunuts3:FRG03",
       "coord": [
         48.0683186722,
@@ -64,7 +64,7 @@
     {
       "id": "le-mans",
       "name": "Le Mans",
-      "city": "Le Mans",
+      "city": "geon:3003603",
       "region": "eunuts3:FRG04",
       "coord": [
         48.0176511866,

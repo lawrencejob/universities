@@ -24,7 +24,7 @@
       "id": "schweinfurt",
       "type": "primary",
       "name": "Schweinfurt",
-      "city": "Schweinfurt",
+      "city": "geon:2834498",
       "coord": [
         50.045512,
         10.220729
@@ -34,7 +34,7 @@
     {
       "id": "wuerzburg",
       "name": "Würzburg",
-      "city": "Würzburg",
+      "city": "geon:2805615",
       "region": "eunuts3:DE263",
       "coord": [
         49.787599,

@@ -23,7 +23,7 @@
       "id": "katowice",
       "type": "primary",
       "name": "Katowice",
-      "city": "Katowice",
+      "city": "geon:3096472",
       "coord": [
         50.258437,
         19.04473
@@ -33,7 +33,7 @@
     {
       "id": "rybnik",
       "name": "Rybnik",
-      "city": "Rybnik",
+      "city": "geon:3086586",
       "region": "eunuts3:PL227",
       "coord": [
         50.09888,

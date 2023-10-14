@@ -25,7 +25,7 @@
       "id": "bratislava",
       "type": "primary",
       "name": "Bratislava",
-      "city": "Bratislava",
+      "city": "geon:3060972",
       "coord": [
         48.141157,
         17.115457
@@ -35,7 +35,7 @@
     {
       "id": "martin",
       "name": "Martin",
-      "city": "Martin",
+      "city": "geon:3058780",
       "region": "eunuts3:SK031",
       "coord": [
         49.066072,

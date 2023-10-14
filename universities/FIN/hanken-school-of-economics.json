@@ -24,7 +24,7 @@
       "id": "helsinki",
       "type": "primary",
       "name": "Helsinki",
-      "city": "Helsinki",
+      "city": "geon:658225",
       "coord": [
         60.170742,
         24.924435
@@ -34,7 +34,7 @@
     {
       "id": "vaasa",
       "name": "Vaasa",
-      "city": "Vaasa",
+      "city": "geon:632978",
       "region": "eunuts3:FI195",
       "coord": [
         63.099185,

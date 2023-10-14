@@ -23,7 +23,7 @@
       "id": "altenholz",
       "type": "primary",
       "name": "Altenholz",
-      "city": "Altenholz",
+      "city": "geon:2957588",
       "coord": [
         54.402051,
         10.132964
@@ -33,7 +33,7 @@
     {
       "id": "rheinfeld",
       "name": "Rheinfeld",
-      "city": "Rheinfeld",
+      "city": "geon:2848811",
       "region": "eunuts3:DEF0F",
       "coord": [
         53.834796,

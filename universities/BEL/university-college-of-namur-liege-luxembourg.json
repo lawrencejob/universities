@@ -24,7 +24,7 @@
       "id": "namur",
       "type": "primary",
       "name": "Namur",
-      "city": "Namur",
+      "city": "geon:2790471",
       "coord": [
         50.4733734,
         4.854954
@@ -34,7 +34,7 @@
     {
       "id": "arlon",
       "name": "Arlon",
-      "city": "Arlon",
+      "city": "geon:2803073",
       "region": "eunuts3:BE341",
       "coord": [
         49.6891565,
@@ -44,7 +44,7 @@
     {
       "id": "bastogne",
       "name": "Bastogne",
-      "city": "Bastogne",
+      "city": "geon:2802583",
       "region": "eunuts3:BE342",
       "coord": [
         50.0019472,
@@ -54,7 +54,7 @@
     {
       "id": "marche-en-famenne",
       "name": "Marche-en-Famenne",
-      "city": "Marche-en-Famenne",
+      "city": "geon:2791744",
       "region": "eunuts3:BE343",
       "coord": [
         50.2287805,
@@ -64,7 +64,7 @@
     {
       "id": "liege",
       "name": "Liège",
-      "city": "Liège",
+      "city": "geon:2792413",
       "region": "eunuts3:BE332",
       "coord": [
         50.6083372,
@@ -74,7 +74,7 @@
     {
       "id": "la-tour",
       "name": "La Tour",
-      "city": "La Tour",
+      "city": "geon:2784555",
       "region": "eunuts3:BE345",
       "coord": [
         49.5742179,

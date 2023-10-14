@@ -24,7 +24,7 @@
       "id": "caserta",
       "type": "primary",
       "name": "Caserta",
-      "city": "Caserta",
+      "city": "geon:3179866",
       "coord": [
         41.066549,
         14.330518
@@ -34,7 +34,7 @@
     {
       "id": "naples",
       "name": "Naples",
-      "city": "Naples",
+      "city": "geon:3172394",
       "region": "eunuts3:ITF33",
       "coord": [
         40.852403,

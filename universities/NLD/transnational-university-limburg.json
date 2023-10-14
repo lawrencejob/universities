@@ -22,7 +22,7 @@
       "id": "maastricht",
       "type": "primary",
       "name": "Maastricht",
-      "city": "Maastricht",
+      "city": "geon:2751283",
       "coord": [
         50.847142,
         5.686402
@@ -32,7 +32,8 @@
     {
       "id": "diepenbeek",
       "name": "Diepenbeek",
-      "city": "Diepenbeek",
+      "city": "geon:2799412",
+      "country": "BEL",
       "region": "eunuts3:BE224",
       "coord": [
         50.908246,
@@ -42,11 +43,12 @@
     {
       "id": "hasselt",
       "name": "Hasselt",
-      "city": "Hasselt",
+      "city": "geon:2796491",
+      "country": "BEL",
       "region": "eunuts3:BE224",
       "coord": [
-        50.847082,
-        5.686455
+        50.93346,
+        5.3419586
       ]
     }
   ]

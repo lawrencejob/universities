@@ -25,7 +25,7 @@
       "id": "essen",
       "type": "primary",
       "name": "Essen",
-      "city": "Essen",
+      "city": "geon:2928810",
       "coord": [
         51.464204,
         7.004998
@@ -35,7 +35,7 @@
     {
       "id": "duisburg",
       "name": "Duisburg",
-      "city": "Duisburg",
+      "city": "geon:2934691",
       "region": "eunuts3:DEA12",
       "coord": [
         51.428657,

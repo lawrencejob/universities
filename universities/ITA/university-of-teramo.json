@@ -24,7 +24,7 @@
       "id": "teramo",
       "type": "primary",
       "name": "Teramo",
-      "city": "Teramo",
+      "city": "geon:3165803",
       "coord": [
         42.670308,
         13.70119
@@ -34,7 +34,7 @@
     {
       "id": "avezzano",
       "name": "Avezzano",
-      "city": "Avezzano",
+      "city": "geon:3182636",
       "region": "eunuts3:ITF11",
       "coord": [
         42.030786,

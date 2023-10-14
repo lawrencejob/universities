@@ -24,7 +24,7 @@
       "id": "palma",
       "type": "primary",
       "name": "Palma",
-      "city": "Palma",
+      "city": "geon:2512989",
       "coord": [
         39.641265,
         2.645484
@@ -34,7 +34,7 @@
     {
       "id": "alaior",
       "name": "Alaior",
-      "city": "Alaior",
+      "city": "geon:2522259",
       "region": "eunuts3:ES533",
       "coord": [
         39.934143,

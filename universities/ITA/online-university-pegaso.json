@@ -24,7 +24,7 @@
       "id": "naples",
       "type": "primary",
       "name": "Naples",
-      "city": "Naples",
+      "city": "geon:3172394",
       "coord": [
         40.858254,
         14.283597
@@ -34,7 +34,7 @@
     {
       "id": "rome",
       "name": "Rome",
-      "city": "Rome",
+      "city": "geon:3169070",
       "region": "eunuts3:ITI43",
       "coord": [
         41.897522,

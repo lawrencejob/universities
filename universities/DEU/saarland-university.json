@@ -25,7 +25,7 @@
       "id": "saarbruecken",
       "type": "primary",
       "name": "Saarbrücken",
-      "city": "Saarbrücken",
+      "city": "geon:2842647",
       "coord": [
         49.25492,
         7.040773
@@ -35,7 +35,7 @@
     {
       "id": "homburg",
       "name": "Homburg",
-      "city": "Homburg",
+      "city": "geon:2899449",
       "region": "eunuts3:DEC05",
       "coord": [
         49.304477,

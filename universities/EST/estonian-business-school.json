@@ -24,7 +24,7 @@
       "id": "tallinn",
       "type": "primary",
       "name": "Tallinn",
-      "city": "Tallinn",
+      "city": "geon:588409",
       "coord": [
         59.432164,
         24.756638
@@ -34,7 +34,8 @@
     {
       "id": "helsinki",
       "name": "Helsinki",
-      "city": "Helsinki",
+      "city": "geon:658225",
+      "country": "FIN",
       "region": "eunuts3:FI1B1",
       "coord": [
         60.166042,

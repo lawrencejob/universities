@@ -24,7 +24,7 @@
       "id": "varna",
       "type": "primary",
       "name": "Varna",
-      "city": "Varna",
+      "city": "geon:726050",
       "coord": [
         43.212159,
         27.92123
@@ -34,7 +34,7 @@
     {
       "id": "veliko-tarnovo",
       "name": "Veliko Tarnovo",
-      "city": "Veliko Tarnovo",
+      "city": "geon:725993",
       "region": "eunuts3:BG321",
       "coord": [
         43.081456,
@@ -44,7 +44,7 @@
     {
       "id": "sliven",
       "name": "Sliven",
-      "city": "Sliven",
+      "city": "geon:727079",
       "region": "eunuts3:BG342",
       "coord": [
         42.676052,
@@ -54,7 +54,7 @@
     {
       "id": "shumen",
       "name": "Shumen",
-      "city": "Shumen",
+      "city": "geon:727233",
       "region": "eunuts3:BG333",
       "coord": [
         43.272489,

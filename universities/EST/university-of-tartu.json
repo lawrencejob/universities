@@ -25,7 +25,7 @@
       "id": "tartu",
       "type": "primary",
       "name": "Tartu",
-      "city": "Tartu",
+      "city": "geon:588335",
       "coord": [
         58.381084,
         26.719866
@@ -35,7 +35,7 @@
     {
       "id": "tallinn",
       "name": "Tallinn",
-      "city": "Tallinn",
+      "city": "geon:588409",
       "region": "eunuts3:EE001",
       "coord": [
         59.432291,
@@ -45,7 +45,7 @@
     {
       "id": "paernu",
       "name": "Pärnu",
-      "city": "Pärnu",
+      "city": "geon:589580",
       "region": "eunuts3:EE004",
       "coord": [
         58.385018,
@@ -55,7 +55,7 @@
     {
       "id": "narva",
       "name": "Narva",
-      "city": "Narva",
+      "city": "geon:590031",
       "region": "eunuts3:EE00A",
       "coord": [
         59.379129,

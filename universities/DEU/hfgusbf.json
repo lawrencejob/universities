@@ -23,7 +23,7 @@
       "id": "berlin",
       "type": "primary",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "coord": [
         52.523696,
         13.486371
@@ -33,7 +33,7 @@
     {
       "id": "ismaning",
       "name": "Ismaning",
-      "city": "Ismaning",
+      "city": "geon:2895643",
       "region": "eunuts3:DE21H",
       "coord": [
         48.229238,
@@ -43,7 +43,7 @@
     {
       "id": "unna",
       "name": "Unna",
-      "city": "Unna",
+      "city": "geon:2820087",
       "region": "eunuts3:DEA5C",
       "coord": [
         51.552312,

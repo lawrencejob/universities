@@ -23,7 +23,7 @@
       "id": "arras",
       "type": "primary",
       "name": "Arras",
-      "city": "Arras",
+      "city": "geon:3036784",
       "coord": [
         50.2836392467,
         2.79224969876
@@ -33,7 +33,7 @@
     {
       "id": "douai",
       "name": "Douai",
-      "city": "Douai",
+      "city": "geon:3021000",
       "region": "eunuts3:FRE11",
       "coord": [
         50.370535,

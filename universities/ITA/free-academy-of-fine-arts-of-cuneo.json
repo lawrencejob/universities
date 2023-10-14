@@ -21,7 +21,7 @@
       "id": "cuneo",
       "type": "primary",
       "name": "Cuneo",
-      "city": "Cuneo",
+      "city": "geon:3177700",
       "coord": [
         44.392554,
         7.551506
@@ -31,7 +31,7 @@
     {
       "id": "milano",
       "name": "Milano",
-      "city": "Milano",
+      "city": "geon:3173435",
       "region": "eunuts3:ITC4C",
       "coord": [
         45.524811,
@@ -41,7 +41,7 @@
     {
       "id": "asti",
       "name": "Asti",
-      "city": "Asti",
+      "city": "geon:3182714",
       "region": "eunuts3:ITC17",
       "coord": [
         44.903107,

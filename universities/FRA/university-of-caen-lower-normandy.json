@@ -23,7 +23,7 @@
       "id": "caen",
       "type": "primary",
       "name": "Caen",
-      "city": "Caen",
+      "city": "geon:3029241",
       "coord": [
         49.1752693168,
         -0.341863497472
@@ -33,7 +33,7 @@
     {
       "id": "damigny",
       "name": "Damigny",
-      "city": "Damigny",
+      "city": "geon:3038230",
       "region": "eunuts3:FRD13",
       "coord": [
         48.4447169163,

@@ -24,7 +24,7 @@
       "id": "madrid",
       "type": "primary",
       "name": "Madrid",
-      "city": "Madrid",
+      "city": "geon:3117735",
       "coord": [
         40.443032,
         -3.720191
@@ -34,7 +34,7 @@
     {
       "id": "la-linea-de-la-concepcion",
       "name": "La Línea de la Concepción",
-      "city": "La Línea de la Concepción",
+      "city": "geon:2515812",
       "region": "eunuts3:ES612",
       "coord": [
         36.166729,
@@ -44,7 +44,7 @@
     {
       "id": "santander",
       "name": "Santander",
-      "city": "Santander",
+      "city": "geon:3109718",
       "region": "eunuts3:ES130",
       "coord": [
         43.472102,
@@ -54,7 +54,7 @@
     {
       "id": "barcelona",
       "name": "Barcelona",
-      "city": "Barcelona",
+      "city": "geon:3128760",
       "region": "eunuts3:ES511",
       "coord": [
         41.383899,
@@ -64,7 +64,7 @@
     {
       "id": "cartagena",
       "name": "Cartagena",
-      "city": "Cartagena",
+      "city": "geon:2520058",
       "region": "eunuts3:ES620",
       "coord": [
         37.59761,
@@ -74,7 +74,7 @@
     {
       "id": "huesca",
       "name": "Huesca",
-      "city": "Huesca",
+      "city": "geon:3120514",
       "region": "eunuts3:ES241",
       "coord": [
         42.117368,
@@ -84,7 +84,7 @@
     {
       "id": "cuenca",
       "name": "Cuenca",
-      "city": "Cuenca",
+      "city": "geon:3124132",
       "region": "eunuts3:ES423",
       "coord": [
         40.076096,
@@ -94,7 +94,7 @@
     {
       "id": "santa-cruz-de-tenerife",
       "name": "Santa Cruz de Tenerife",
-      "city": "Santa Cruz de Tenerife",
+      "city": "geon:2511174",
       "region": "eunuts3:ES709",
       "coord": [
         28.469652,
@@ -104,7 +104,7 @@
     {
       "id": "a-coruna",
       "name": "A Coruña",
-      "city": "A Coruña",
+      "city": "geon:3119841",
       "region": "eunuts3:ES113",
       "coord": [
         43.369215,
@@ -114,7 +114,7 @@
     {
       "id": "seville",
       "name": "Seville",
-      "city": "Seville",
+      "city": "geon:2510911",
       "region": "eunuts3:ES618",
       "coord": [
         37.384871,
@@ -124,7 +124,7 @@
     {
       "id": "granada",
       "name": "Granada",
-      "city": "Granada",
+      "city": "geon:2517117",
       "region": "eunuts3:ES614",
       "coord": [
         37.172083,
@@ -134,7 +134,7 @@
     {
       "id": "valencia",
       "name": "València",
-      "city": "València",
+      "city": "geon:2509954",
       "region": "eunuts3:ES523",
       "coord": [
         39.478974,

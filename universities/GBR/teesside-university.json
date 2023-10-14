@@ -16,7 +16,7 @@
       "id": "middlesborough",
       "name": "Middlesborough",
       "type": "primary",
-      "city": "middlesborough",
+      "city": "geon:2642607",
       "coord": [
         54.571,
         -1.235
@@ -26,7 +26,7 @@
       "id": "darlington",
       "name": "Darlington",
       "type": "primary",
-      "city": "darlington",
+      "city": "geon:2651513",
       "coord": [
         54.528,
         -1.543
@@ -35,7 +35,7 @@
     {
       "id": "nhc",
       "name": "National Horizons Centre",
-      "city": "darlington",
+      "city": "geon:2651513",
       "type": "secondary",
       "coord": [
         54.527,

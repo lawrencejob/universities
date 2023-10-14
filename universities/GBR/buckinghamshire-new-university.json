@@ -15,7 +15,7 @@
     {
       "id": "high-wycombe",
       "name": "High Wycombe Campus",
-      "city": "high-wycombe",
+      "city": "geon:2646914",
       "coord": [
         51.6278,
         -0.7532
@@ -25,7 +25,7 @@
     {
       "id": "uxbridge",
       "name": "Uxbridge Campus",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.55,
         -0.4831
@@ -34,7 +34,7 @@
     {
       "id": "aylesbury",
       "name": "Aylesbury Campus",
-      "city": "aylesbury",
+      "city": "geon:2656719",
       "coord": [
         51.814,
         -0.809

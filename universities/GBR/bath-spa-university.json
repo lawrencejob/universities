@@ -15,7 +15,7 @@
     {
       "id": "newton-park",
       "name": "newton-park",
-      "city": "bath",
+      "city": "geon:2656173",
       "coord": [
         51.3749,
         -2.4393
@@ -24,7 +24,7 @@
     {
       "id": "sion-hill",
       "name": "sion-hill",
-      "city": "bath",
+      "city": "geon:2656173",
       "coord": [
         51.393,
         -2.37119
@@ -33,7 +33,7 @@
     {
       "id": "corsham-court",
       "name": "corsham-court",
-      "city": "bath",
+      "city": "geon:2652318",
       "coord": [
         51.435,
         -2.1823
@@ -42,7 +42,7 @@
     {
       "id": "locksbrook",
       "name": "locksbrook",
-      "city": "bath",
+      "city": "geon:2656173",
       "coord": [
         51.3822,
         -2.3879

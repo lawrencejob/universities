@@ -24,7 +24,7 @@
       "id": "seville",
       "type": "primary",
       "name": "Seville",
-      "city": "Seville",
+      "city": "geon:2510911",
       "coord": [
         37.338927,
         -5.977729
@@ -34,7 +34,7 @@
     {
       "id": "cordoba",
       "name": "Córdoba",
-      "city": "Córdoba",
+      "city": "geon:2519240",
       "region": "eunuts3:ES613",
       "coord": [
         37.868546,

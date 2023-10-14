@@ -24,7 +24,7 @@
       "id": "aachen",
       "type": "primary",
       "name": "Aachen",
-      "city": "Aachen",
+      "city": "geon:3247449",
       "coord": [
         50.75486,
         6.096808
@@ -34,7 +34,7 @@
     {
       "id": "juelich",
       "name": "Jülich",
-      "city": "Jülich",
+      "city": "geon:2894553",
       "region": "eunuts3:DEA26",
       "coord": [
         50.93682,

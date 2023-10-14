@@ -23,7 +23,7 @@
       "id": "gdansk",
       "type": "primary",
       "name": "Gdańsk",
-      "city": "Gdańsk",
+      "city": "geon:3099434",
       "coord": [
         54.38902,
         18.584447
@@ -33,7 +33,7 @@
     {
       "id": "bydgoszcz",
       "name": "Bydgoszcz",
-      "city": "Bydgoszcz",
+      "city": "geon:3102014",
       "region": "eunuts3:PL613",
       "coord": [
         53.120047,
@@ -43,7 +43,7 @@
     {
       "id": "chorzow",
       "name": "Chorzów",
-      "city": "Chorzów",
+      "city": "geon:3101619",
       "region": "eunuts3:PL22A",
       "coord": [
         50.278359,
@@ -53,7 +53,7 @@
     {
       "id": "opole",
       "name": "Opole",
-      "city": "Opole",
+      "city": "geon:3090048",
       "region": "eunuts3:PL524",
       "coord": [
         50.670119,
@@ -63,7 +63,7 @@
     {
       "id": "szczecin",
       "name": "Szczecin",
-      "city": "Szczecin",
+      "city": "geon:3083829",
       "region": "eunuts3:PL424",
       "coord": [
         53.441714,
@@ -73,7 +73,7 @@
     {
       "id": "warszawa",
       "name": "Warszawa",
-      "city": "Warszawa",
+      "city": "geon:756135",
       "region": "eunuts3:PL911",
       "coord": [
         52.297768,

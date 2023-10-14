@@ -24,7 +24,7 @@
       "id": "palermo",
       "type": "primary",
       "name": "Palermo",
-      "city": "Palermo",
+      "city": "geon:2523920",
       "coord": [
         38.118352,
         13.368983
@@ -34,7 +34,7 @@
     {
       "id": "agrigento",
       "name": "Agrigento",
-      "city": "Agrigento",
+      "city": "geon:2525764",
       "region": "eunuts3:ITG14",
       "coord": [
         37.303958,
@@ -44,7 +44,7 @@
     {
       "id": "caltanissetta",
       "name": "Caltanissetta",
-      "city": "Caltanissetta",
+      "city": "geon:2525448",
       "region": "eunuts3:ITG16",
       "coord": [
         37.484663,
@@ -54,7 +54,7 @@
     {
       "id": "erice",
       "name": "Erice",
-      "city": "Erice",
+      "city": "geon:2522876",
       "region": "eunuts3:ITG11",
       "coord": [
         38.033632,

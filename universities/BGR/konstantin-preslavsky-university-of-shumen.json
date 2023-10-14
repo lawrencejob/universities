@@ -24,7 +24,7 @@
       "id": "shumen",
       "type": "primary",
       "name": "Shumen",
-      "city": "Shumen",
+      "city": "geon:727233",
       "coord": [
         43.27966,
         26.947925
@@ -34,7 +34,7 @@
     {
       "id": "dobrich",
       "name": "Dobrich",
-      "city": "Dobrich",
+      "city": "geon:726418",
       "region": "eunuts3:BG332",
       "coord": [
         43.553453,

@@ -23,7 +23,7 @@
       "id": "trier",
       "type": "primary",
       "name": "Trier",
-      "city": "Trier",
+      "city": "geon:2821164",
       "coord": [
         49.767695,
         6.628654
@@ -33,7 +33,7 @@
     {
       "id": "idar-oberstein",
       "name": "Idar-Oberstein",
-      "city": "Idar-Oberstein",
+      "city": "geon:2896753",
       "region": "eunuts3:DEB15",
       "coord": [
         49.719155,

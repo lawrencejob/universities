@@ -24,7 +24,7 @@
       "id": "lahti",
       "type": "primary",
       "name": "Lahti",
-      "city": "Lahti",
+      "city": "geon:649360",
       "coord": [
         60.989444,
         25.683611
@@ -34,7 +34,7 @@
     {
       "id": "lappeenranta",
       "name": "Lappeenranta",
-      "city": "Lappeenranta",
+      "city": "geon:648900",
       "region": "eunuts3:FI1C5",
       "coord": [
         61.055,

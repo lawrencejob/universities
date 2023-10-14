@@ -24,7 +24,7 @@
       "id": "arnhem",
       "type": "primary",
       "name": "Arnhem",
-      "city": "Arnhem",
+      "city": "geon:2759661",
       "coord": [
         51.989034,
         5.949413
@@ -34,7 +34,7 @@
     {
       "id": "nijmegen",
       "name": "Nijmegen",
-      "city": "Nijmegen",
+      "city": "geon:2750053",
       "region": "eunuts3:NL226",
       "coord": [
         51.826786,

@@ -24,7 +24,7 @@
       "id": "avila",
       "type": "primary",
       "name": "Ávila",
-      "city": "Ávila",
+      "city": "geon:3129136",
       "coord": [
         40.665578,
         -4.701209
@@ -34,7 +34,7 @@
     {
       "id": "santa-cruz-de-bezana",
       "name": "Santa Cruz de Bezana",
-      "city": "Santa Cruz de Bezana",
+      "city": "geon:3109718",
       "region": "eunuts3:ES130",
       "coord": [
         43.442582,
@@ -44,7 +44,7 @@
     {
       "id": "valladolid",
       "name": "Valladolid",
-      "city": "Valladolid",
+      "city": "geon:3106672",
       "region": "eunuts3:ES418",
       "coord": [
         41.652217,

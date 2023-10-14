@@ -23,7 +23,7 @@
       "id": "herning",
       "type": "primary",
       "name": "Herning",
-      "city": "Herning",
+      "city": "geon:2620425",
       "coord": [
         56.138557,
         8.967322
@@ -33,7 +33,7 @@
     {
       "id": "holstebro",
       "name": "Holstebro",
-      "city": "Holstebro",
+      "city": "geon:2620046",
       "region": "eunuts3:DK041",
       "coord": [
         56.3758,

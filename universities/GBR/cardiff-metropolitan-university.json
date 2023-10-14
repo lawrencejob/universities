@@ -12,7 +12,7 @@
     {
       "id": "llandaff",
       "name": "Llandaff Campus",
-      "city": "cardiff",
+      "city": "geon:2653822",
       "coord": [
         51.4964,
         -3.2187
@@ -27,7 +27,7 @@
     {
       "id": "cyncoed",
       "name": "Cyncoed Campus",
-      "city": "cardiff",
+      "city": "geon:2653822",
       "coord": [
         51.5109,
         -3.1683
@@ -41,7 +41,7 @@
       "id": "plas-gwyn",
       "name": "Plas Gwyn",
       "type": "residential",
-      "city": "cardiff",
+      "city": "geon:2653822",
       "coord": [
         51.4972,
         -3.2324

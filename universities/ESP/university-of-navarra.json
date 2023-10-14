@@ -24,7 +24,7 @@
       "id": "pamplona",
       "type": "primary",
       "name": "Pamplona",
-      "city": "Pamplona",
+      "city": "geon:3114472",
       "coord": [
         42.801812,
         -1.657811
@@ -34,7 +34,7 @@
     {
       "id": "san-sebastian",
       "name": "San Sebastian",
-      "city": "San Sebastian",
+      "city": "geon:3110044",
       "region": "eunuts3:ES212",
       "coord": [
         43.320786,
@@ -44,7 +44,7 @@
     {
       "id": "madrid",
       "name": "Madrid",
-      "city": "Madrid",
+      "city": "geon:3117735",
       "region": "eunuts3:ES300",
       "coord": [
         40.416643,
@@ -54,7 +54,7 @@
     {
       "id": "barcelona",
       "name": "Barcelona",
-      "city": "Barcelona",
+      "city": "geon:3128760",
       "region": "eunuts3:ES511",
       "coord": [
         41.387921,

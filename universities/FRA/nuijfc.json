@@ -24,7 +24,7 @@
       "id": "albi",
       "type": "primary",
       "name": "Albi",
-      "city": "Albi",
+      "city": "geon:3038261",
       "coord": [
         43.919655,
         2.139412
@@ -34,7 +34,7 @@
     {
       "id": "rodez",
       "name": "Rodez",
-      "city": "Rodez",
+      "city": "geon:2983154",
       "region": "eunuts3:FRJ22",
       "coord": [
         44.354189,

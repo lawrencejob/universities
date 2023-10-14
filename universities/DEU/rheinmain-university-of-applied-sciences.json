@@ -24,7 +24,7 @@
       "id": "wiesbaden",
       "type": "primary",
       "name": "Wiesbaden",
-      "city": "Wiesbaden",
+      "city": "geon:2809346",
       "coord": [
         50.080848,
         8.217407
@@ -34,7 +34,7 @@
     {
       "id": "ruesselsheim-am-main",
       "name": "Rüsselsheim am Main",
-      "city": "Rüsselsheim am Main",
+      "city": "geon:2842884",
       "region": "eunuts3:DE717",
       "coord": [
         49.985594,

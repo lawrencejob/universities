@@ -25,7 +25,7 @@
       "id": "mons",
       "type": "primary",
       "name": "Mons",
-      "city": "Mons",
+      "city": "geon:2790869",
       "coord": [
         50.4586454,
         3.9521766
@@ -35,7 +35,7 @@
     {
       "id": "charleroi",
       "name": "Charleroi",
-      "city": "Charleroi",
+      "city": "geon:2800481",
       "region": "eunuts3:BE32B",
       "coord": [
         50.4147175,

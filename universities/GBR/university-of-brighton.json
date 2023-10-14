@@ -15,7 +15,7 @@
     {
       "id": "moulsecoombe",
       "type": "primary",
-      "city": "brighton",
+      "city": "geon:2654710",
       "name": "Moulescoombe",
       "coord": [
         50.84592,
@@ -25,7 +25,7 @@
     {
       "id": "city",
       "name": "City Campus",
-      "city": "brighton",
+      "city": "geon:2654710",
       "type": "secondary",
       "coord": [
         50.82432,
@@ -34,7 +34,7 @@
     },
     {
       "id": "falmer",
-      "city": "brighton",
+      "city": "geon:2654710",
       "name": "Falmer",
       "type": "primary",
       "coord": [
@@ -44,7 +44,7 @@
     },
     {
       "id": "eastbourne",
-      "city": "brighton",
+      "city": "geon:2654710",
       "name": "Eastbourne",
       "type": "secondary",
       "coord": [

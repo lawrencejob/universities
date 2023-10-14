@@ -23,7 +23,7 @@
       "id": "headington",
       "name": "Headington Campus",
       "type": "primary",
-      "city": "oxford",
+      "city": "geon:2640729",
       "coord": [
         51.756,
         -1.2283
@@ -33,7 +33,7 @@
       "id": "harcourt-hill",
       "name": "Harcourt Hill Campus",
       "type": "primary",
-      "city": "oxford",
+      "city": "geon:2640729",
       "coord": [
         51.7398,
         -1.2942
@@ -42,7 +42,7 @@
     {
       "id": "swindon",
       "name": "Swindon Campus",
-      "city": "swindon",
+      "city": "geon:2636389",
       "type": "secondary",
       "coord": [
         51.56,
@@ -52,7 +52,7 @@
     {
       "id": "wheatley",
       "name": "Wheatley Campus",
-      "city": "oxford",
+      "city": "geon:2640729",
       "type": "primary",
       "coord": [
         51.7493,

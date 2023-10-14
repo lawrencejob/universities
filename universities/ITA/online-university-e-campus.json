@@ -23,7 +23,7 @@
       "id": "novedrate",
       "type": "primary",
       "name": "Novedrate",
-      "city": "Novedrate",
+      "city": "geon:3174888",
       "coord": [
         45.698237,
         9.120381
@@ -33,7 +33,7 @@
     {
       "id": "rome",
       "name": "Rome",
-      "city": "Rome",
+      "city": "geon:3169070",
       "region": "eunuts3:ITI43",
       "coord": [
         41.882053,
@@ -43,7 +43,7 @@
     {
       "id": "firenze",
       "name": "Firenze",
-      "city": "Firenze",
+      "city": "geon:3176959",
       "region": "eunuts3:ITI14",
       "coord": [
         43.782471,
@@ -53,7 +53,7 @@
     {
       "id": "torino",
       "name": "Torino",
-      "city": "Torino",
+      "city": "geon:3165524",
       "region": "eunuts3:ITC11",
       "coord": [
         45.060213,
@@ -63,7 +63,7 @@
     {
       "id": "padua",
       "name": "Padua",
-      "city": "Padua",
+      "city": "geon:3171728",
       "region": "eunuts3:ITH36",
       "coord": [
         45.412237,
@@ -73,7 +73,7 @@
     {
       "id": "naples",
       "name": "Naples",
-      "city": "Naples",
+      "city": "geon:3172394",
       "region": "eunuts3:ITF33",
       "coord": [
         40.843094,
@@ -83,7 +83,7 @@
     {
       "id": "bari",
       "name": "Bari",
-      "city": "Bari",
+      "city": "geon:3182351",
       "region": "eunuts3:ITF47",
       "coord": [
         41.111339,
@@ -93,7 +93,7 @@
     {
       "id": "reggio-calabria",
       "name": "Reggio Calabria",
-      "city": "Reggio Calabria",
+      "city": "geon:2523630",
       "region": "eunuts3:ITF65",
       "coord": [
         38.106687,
@@ -103,7 +103,7 @@
     {
       "id": "palermo",
       "name": "Palermo",
-      "city": "Palermo",
+      "city": "geon:2523920",
       "region": "eunuts3:ITG12",
       "coord": [
         38.123958,
@@ -113,7 +113,7 @@
     {
       "id": "catania",
       "name": "Catania",
-      "city": "Catania",
+      "city": "geon:2525068",
       "region": "eunuts3:ITG17",
       "coord": [
         37.517631,
@@ -123,7 +123,7 @@
     {
       "id": "cagliari",
       "name": "Cagliari",
-      "city": "Cagliari",
+      "city": "geon:2525473",
       "region": "eunuts3:ITG2F",
       "coord": [
         39.213585,
@@ -133,7 +133,7 @@
     {
       "id": "milano",
       "name": "Milano",
-      "city": "Milano",
+      "city": "geon:3173435",
       "region": "eunuts3:ITC4C",
       "coord": [
         45.499943,

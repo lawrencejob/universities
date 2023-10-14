@@ -24,7 +24,7 @@
       "id": "sofia",
       "type": "primary",
       "name": "Sofia",
-      "city": "Sofia",
+      "city": "geon:727011",
       "coord": [
         42.683857,
         23.307348
@@ -34,7 +34,7 @@
     {
       "id": "vratsa",
       "name": "Vratsa",
-      "city": "Vratsa",
+      "city": "geon:725712",
       "region": "eunuts3:BG313",
       "coord": [
         43.194067,

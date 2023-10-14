@@ -23,7 +23,7 @@
       "id": "tallinn",
       "type": "primary",
       "name": "Tallinn",
-      "city": "Tallinn",
+      "city": "geon:588409",
       "coord": [
         59.426348,
         24.741397
@@ -33,7 +33,7 @@
     {
       "id": "modriku",
       "name": "Mõdriku",
-      "city": "Mõdriku",
+      "city": "geon:589165",
       "region": "eunuts3:EE009",
       "coord": [
         59.304752,

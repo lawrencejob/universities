@@ -23,7 +23,7 @@
       "id": "odense",
       "type": "primary",
       "name": "Odense",
-      "city": "Odense",
+      "city": "geon:2615876",
       "coord": [
         55.37292096,
         10.3995923
@@ -33,7 +33,7 @@
     {
       "id": "vejle",
       "name": "Vejle",
-      "city": "Vejle",
+      "city": "geon:2610613",
       "region": "eunuts3:DK032",
       "coord": [
         55.707609,
@@ -41,9 +41,9 @@
       ]
     },
     {
-      "id": "odense",
+      "id": "odense2",
       "name": "Odense",
-      "city": "Odense",
+      "city": "geon:2615876",
       "region": "eunuts3:DK031",
       "coord": [
         55.394786,
@@ -53,7 +53,7 @@
     {
       "id": "svendborg",
       "name": "Svendborg",
-      "city": "Svendborg",
+      "city": "geon:2612045",
       "region": "eunuts3:DK031",
       "coord": [
         55.067434,
@@ -63,7 +63,7 @@
     {
       "id": "jellng",
       "name": "Jellng",
-      "city": "Jellng",
+      "city": "geon:2610613",
       "region": "eunuts3:DK031",
       "coord": [
         55.70678,

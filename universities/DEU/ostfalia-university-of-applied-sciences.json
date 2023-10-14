@@ -23,7 +23,7 @@
       "id": "wolfenbuettel",
       "type": "primary",
       "name": "Wolfenbüttel",
-      "city": "Wolfenbüttel",
+      "city": "geon:2806914",
       "coord": [
         52.176431,
         10.54877
@@ -33,7 +33,7 @@
     {
       "id": "wolfsburg",
       "name": "Wolfsburg",
-      "city": "Wolfsburg",
+      "city": "geon:2806654",
       "region": "eunuts3:DE913",
       "coord": [
         52.427655,

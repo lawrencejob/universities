@@ -24,7 +24,7 @@
       "id": "esbjerg",
       "type": "primary",
       "name": "Esbjerg",
-      "city": "Esbjerg",
+      "city": "geon:2622447",
       "coord": [
         55.483417,
         8.48606
@@ -34,7 +34,7 @@
     {
       "id": "kolding",
       "name": "Kolding",
-      "city": "Kolding",
+      "city": "geon:2618528",
       "region": "eunuts3:DK032",
       "coord": [
         55.487143,
@@ -44,7 +44,7 @@
     {
       "id": "aabenraa",
       "name": "Aabenraa",
-      "city": "Aabenraa",
+      "city": "geon:2625070",
       "region": "eunuts3:DK032",
       "coord": [
         55.04365,
@@ -52,9 +52,9 @@
       ]
     },
     {
-      "id": "kolding",
+      "id": "kolding2",
       "name": "Kolding",
-      "city": "Kolding",
+      "city": "geon:2618528",
       "region": "eunuts3:DK032",
       "coord": [
         55.49874,

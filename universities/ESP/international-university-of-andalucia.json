@@ -24,7 +24,7 @@
       "id": "seville",
       "type": "primary",
       "name": "Seville",
-      "city": "Seville",
+      "city": "geon:2510911",
       "coord": [
         37.398496,
         -6.008911
@@ -34,7 +34,7 @@
     {
       "id": "malaga",
       "name": "Málaga",
-      "city": "Málaga",
+      "city": "geon:2514256",
       "region": "eunuts3:ES617",
       "coord": [
         36.720896,
@@ -44,7 +44,7 @@
     {
       "id": "huelva",
       "name": "Huelva",
-      "city": "Huelva",
+      "city": "geon:2516548",
       "region": "eunuts3:ES615",
       "coord": [
         37.209537,
@@ -54,7 +54,7 @@
     {
       "id": "jaen",
       "name": "Jaén",
-      "city": "Jaén",
+      "city": "geon:2521413",
       "region": "eunuts3:ES616",
       "coord": [
         37.991177,

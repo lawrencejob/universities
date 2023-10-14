@@ -23,7 +23,8 @@
       "id": "rome",
       "type": "primary",
       "name": "Rome",
-      "city": "Rome",
+      "city": "geon:3169070",
+      "country": "ITA",
       "coord": [
         41.898785,
         12.483665
@@ -33,7 +34,8 @@
     {
       "id": "jerusalem",
       "name": "Jerusalem",
-      "city": "Jerusalem",
+      "city": "geon:281184",
+      "country": "ISR",
       "region": "eunuts3:a",
       "coord": [
         31.783333,

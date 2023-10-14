@@ -23,7 +23,7 @@
       "id": "brugge",
       "type": "primary",
       "name": "Brugge",
-      "city": "Brugge",
+      "city": "geon:2800931",
       "coord": [
         51.187424,
         3.203423
@@ -33,7 +33,7 @@
     {
       "id": "oostende",
       "name": "Oostende",
-      "city": "Oostende",
+      "city": "geon:2789786",
       "region": "eunuts3:BE255",
       "coord": [
         51.225691,

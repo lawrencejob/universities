@@ -23,7 +23,7 @@
       "id": "woluwe-saint-lambert",
       "type": "primary",
       "name": "Woluwe-Saint-Lambert",
-      "city": "Woluwe-Saint-Lambert",
+      "city": "geon:2783476",
       "coord": [
         50.8501243,
         4.4487108
@@ -33,7 +33,7 @@
     {
       "id": "louvain-la-neuve",
       "name": "Louvain-La-Neuve",
-      "city": "Louvain-La-Neuve",
+      "city": "geon:2792073",
       "region": "eunuts3:BE310",
       "coord": [
         50.6652318,

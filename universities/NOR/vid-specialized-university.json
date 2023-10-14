@@ -24,7 +24,7 @@
       "id": "oslo",
       "type": "primary",
       "name": "Oslo",
-      "city": "Oslo",
+      "city": "geon:3143244",
       "coord": [
         59.936609,
         10.70565
@@ -34,7 +34,7 @@
     {
       "id": "fyllinsdalen",
       "name": "Fyllinsdalen",
-      "city": "Fyllinsdalen",
+      "city": "geon:3161732",
       "region": "eunuts3:NO0A2",
       "coord": [
         60.361704,
@@ -44,7 +44,7 @@
     {
       "id": "sandnes",
       "name": "Sandnes",
-      "city": "Sandnes",
+      "city": "geon:3140321",
       "region": "eunuts3:NO0A1",
       "coord": [
         58.853396,

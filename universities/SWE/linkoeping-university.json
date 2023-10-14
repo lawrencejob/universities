@@ -25,7 +25,7 @@
       "id": "linkoeping",
       "type": "primary",
       "name": "Linköping",
-      "city": "Linköping",
+      "city": "geon:2694762",
       "coord": [
         58.397836,
         15.576007
@@ -35,7 +35,7 @@
     {
       "id": "lidingoe",
       "name": "Lidingö",
-      "city": "Lidingö",
+      "city": "geon:2696334",
       "region": "eunuts3:SE110",
       "coord": [
         59.351079,

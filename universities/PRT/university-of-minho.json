@@ -23,7 +23,7 @@
       "id": "braga",
       "type": "primary",
       "name": "Braga",
-      "city": "Braga",
+      "city": "geon:2742032",
       "coord": [
         41.5507888888889,
         -8.4263361111111
@@ -33,7 +33,7 @@
     {
       "id": "guimaraes",
       "name": "Guimarães",
-      "city": "Guimarães",
+      "city": "geon:2738752",
       "region": "eunuts3:PT119",
       "coord": [
         41.450671,

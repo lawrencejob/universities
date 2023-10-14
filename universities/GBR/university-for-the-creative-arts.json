@@ -15,7 +15,7 @@
     {
       "id": "canterbury",
       "name": "Canterbury",
-      "city": "canterbury",
+      "city": "geon:2653877",
       "coord": [
         51.275,
         1.091
@@ -24,7 +24,7 @@
     {
       "id": "Epsom",
       "name": "Epsom",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.33,
         -0.263
@@ -33,7 +33,7 @@
     {
       "id": "farnham",
       "name": "Farnham",
-      "city": "farnham",
+      "city": "geon:2649660",
       "coord": [
         51.215,
         -0.805
@@ -42,7 +42,7 @@
     {
       "id": "rochester",
       "name": "Rochester",
-      "city": "rochester",
+      "city": "geon:2639268",
       "coord": [
         51.382,
         0.5144
@@ -51,7 +51,7 @@
     {
       "id": "maidstone-tv-studios",
       "name": "Maidstone TV Studios",
-      "city": "maidstone",
+      "city": "geon:2643179",
       "type": "secondary",
       "coord": [
         51.279,
@@ -61,7 +61,7 @@
     {
       "id": "royal-school-of-needlework",
       "name": "Royal School of Needlework",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.404,
@@ -71,7 +71,7 @@
     {
       "id": "ici",
       "name": "ICI (The Institute for Creativity and Innovation",
-      "city": "xiamen",
+      "city": "geon:1790645",
       "type": "partnership",
       "country": "CHN",
       "coord": [

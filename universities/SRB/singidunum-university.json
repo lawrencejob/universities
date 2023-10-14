@@ -23,7 +23,7 @@
       "id": "belgrade",
       "type": "primary",
       "name": "Belgrade",
-      "city": "Belgrade",
+      "city": "geon:792680",
       "coord": [
         44.782186,
         20.479084
@@ -33,7 +33,7 @@
     {
       "id": "novi-sad",
       "name": "Novi Sad",
-      "city": "Novi Sad",
+      "city": "geon:3194360",
       "region": "eunuts3:RS123",
       "coord": [
         45.253101,
@@ -43,7 +43,7 @@
     {
       "id": "valjevo",
       "name": "Valjevo",
-      "city": "Valjevo",
+      "city": "geon:3188402",
       "region": "eunuts3:RS212",
       "coord": [
         44.273959,
@@ -53,7 +53,7 @@
     {
       "id": "nis",
       "name": "Niš",
-      "city": "Niš",
+      "city": "geon:787657",
       "region": "eunuts3:RS225",
       "coord": [
         43.318756,

@@ -24,7 +24,7 @@
       "id": "naples",
       "type": "primary",
       "name": "Naples",
-      "city": "Naples",
+      "city": "geon:3172394",
       "coord": [
         40.840952,
         14.242676
@@ -34,7 +34,7 @@
     {
       "id": "salerno",
       "name": "Salerno",
-      "city": "Salerno",
+      "city": "geon:3168673",
       "region": "eunuts3:ITF35",
       "coord": [
         40.6812,

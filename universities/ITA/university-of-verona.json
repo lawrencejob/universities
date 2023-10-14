@@ -24,7 +24,7 @@
       "id": "verona",
       "type": "primary",
       "name": "Verona",
-      "city": "Verona",
+      "city": "geon:3164527",
       "coord": [
         45.437443,
         11.004408
@@ -34,7 +34,7 @@
     {
       "id": "vicenza",
       "name": "Vicenza",
-      "city": "Vicenza",
+      "city": "geon:3164419",
       "region": "eunuts3:ITH32",
       "coord": [
         45.543726,

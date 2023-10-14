@@ -23,7 +23,7 @@
       "id": "villetaneuse",
       "type": "primary",
       "name": "Villetaneuse",
-      "city": "Villetaneuse",
+      "city": "geon:2968275",
       "coord": [
         48.9571228123,
         2.33972109511
@@ -33,7 +33,7 @@
     {
       "id": "argenteuil",
       "name": "Argenteuil",
-      "city": "Argenteuil",
+      "city": "geon:2988507",
       "region": "eunuts3:FR108",
       "coord": [
         48.945799,

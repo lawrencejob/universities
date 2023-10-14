@@ -24,7 +24,7 @@
       "id": "odense",
       "type": "primary",
       "name": "Odense",
-      "city": "Odense",
+      "city": "geon:2615876",
       "coord": [
         55.39976801,
         10.39145119
@@ -34,7 +34,7 @@
     {
       "id": "esbjerg",
       "name": "Esbjerg",
-      "city": "Esbjerg",
+      "city": "geon:2622447",
       "region": "eunuts3:DK032",
       "coord": [
         55.491332,

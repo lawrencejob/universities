@@ -24,7 +24,7 @@
       "id": "toulouse",
       "type": "primary",
       "name": "Toulouse",
-      "city": "Toulouse",
+      "city": "geon:2972315",
       "coord": [
         43.6062729734,
         1.4355249307
@@ -34,7 +34,7 @@
     {
       "id": "rodez",
       "name": "Rodez",
-      "city": "Rodez",
+      "city": "geon:2983154",
       "region": "eunuts3:FRJ22",
       "coord": [
         44.3599173256,

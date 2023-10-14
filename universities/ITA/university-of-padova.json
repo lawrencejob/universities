@@ -25,7 +25,7 @@
       "id": "padua",
       "type": "primary",
       "name": "Padua",
-      "city": "Padua",
+      "city": "geon:3171728",
       "coord": [
         45.406774,
         11.877274
@@ -35,7 +35,7 @@
     {
       "id": "venice",
       "name": "Venice",
-      "city": "Venice",
+      "city": "geon:3164603",
       "region": "eunuts3:ITH35",
       "coord": [
         45.437467,
@@ -45,7 +45,7 @@
     {
       "id": "rovigo",
       "name": "Rovigo",
-      "city": "Rovigo",
+      "city": "geon:3168843",
       "region": "eunuts3:ITH37",
       "coord": [
         45.084735,
@@ -55,7 +55,7 @@
     {
       "id": "vicenza",
       "name": "Vicenza",
-      "city": "Vicenza",
+      "city": "geon:3164419",
       "region": "eunuts3:ITH32",
       "coord": [
         45.545754,
@@ -65,7 +65,7 @@
     {
       "id": "bressanone",
       "name": "Bressanone",
-      "city": "Bressanone",
+      "city": "geon:3181550",
       "region": "eunuts3:ITH10",
       "coord": [
         46.719788,
@@ -75,7 +75,7 @@
     {
       "id": "san-vito-di-cadore",
       "name": "San Vito Di Cadore",
-      "city": "San Vito Di Cadore",
+      "city": "geon:3177952",
       "region": "eunuts3:ITH33",
       "coord": [
         46.454712,
@@ -85,7 +85,7 @@
     {
       "id": "treviso",
       "name": "Treviso",
-      "city": "Treviso",
+      "city": "geon:3165201",
       "region": "eunuts3:ITH34",
       "coord": [
         45.664222,

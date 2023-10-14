@@ -23,7 +23,7 @@
       "id": "wiener-neustadt",
       "type": "primary",
       "name": "Wiener Neustadt",
-      "city": "Wiener Neustadt",
+      "city": "geon:2761353",
       "coord": [
         47.812814,
         16.23836
@@ -33,7 +33,7 @@
     {
       "id": "vienna",
       "name": "Vienna",
-      "city": "Vienna",
+      "city": "geon:2761369",
       "region": "eunuts3:AT130",
       "coord": [
         48.196792,

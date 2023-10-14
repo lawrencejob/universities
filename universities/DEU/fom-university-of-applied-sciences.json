@@ -24,7 +24,7 @@
       "id": "essen",
       "type": "primary",
       "name": "Essen",
-      "city": "Essen",
+      "city": "geon:2928810",
       "coord": [
         51.457002,
         7.023428
@@ -34,7 +34,7 @@
     {
       "id": "aachen",
       "name": "Aachen",
-      "city": "Aachen",
+      "city": "geon:3247449",
       "region": "eunuts3:DEA2D",
       "coord": [
         50.780311,
@@ -44,7 +44,7 @@
     {
       "id": "augsburg",
       "name": "Augsburg",
-      "city": "Augsburg",
+      "city": "geon:2954172",
       "region": "eunuts3:DE271",
       "coord": [
         48.353197,
@@ -54,7 +54,7 @@
     {
       "id": "berlin",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "region": "eunuts3:DE300",
       "coord": [
         52.511963,
@@ -64,7 +64,7 @@
     {
       "id": "bochum",
       "name": "Bochum",
-      "city": "Bochum",
+      "city": "geon:2947416",
       "region": "eunuts3:DEA51",
       "coord": [
         51.444635,
@@ -74,7 +74,7 @@
     {
       "id": "bonn",
       "name": "Bonn",
-      "city": "Bonn",
+      "city": "geon:2946447",
       "region": "eunuts3:DEA22",
       "coord": [
         50.718628,
@@ -84,7 +84,7 @@
     {
       "id": "bremen",
       "name": "Bremen",
-      "city": "Bremen",
+      "city": "geon:2944388",
       "region": "eunuts3:DE501",
       "coord": [
         53.541226,
@@ -94,7 +94,7 @@
     {
       "id": "cologne",
       "name": "Cologne",
-      "city": "Cologne",
+      "city": "geon:2886242",
       "region": "eunuts3:DEA23",
       "coord": [
         50.921897,
@@ -104,7 +104,7 @@
     {
       "id": "dortmund",
       "name": "Dortmund",
-      "city": "Dortmund",
+      "city": "geon:2935517",
       "region": "eunuts3:DEA52",
       "coord": [
         51.499727,
@@ -114,7 +114,7 @@
     {
       "id": "duisburg",
       "name": "Duisburg",
-      "city": "Duisburg",
+      "city": "geon:2934691",
       "region": "eunuts3:DEA12",
       "coord": [
         51.429986,
@@ -124,7 +124,7 @@
     {
       "id": "duesseldorf",
       "name": "Düsseldorf",
-      "city": "Düsseldorf",
+      "city": "geon:2934246",
       "region": "eunuts3:DEA11",
       "coord": [
         51.246469,
@@ -134,7 +134,7 @@
     {
       "id": "frankfurt-am-main",
       "name": "Frankfurt am Main",
-      "city": "Frankfurt am Main",
+      "city": "geon:2925533",
       "region": "eunuts3:DE712",
       "coord": [
         50.116324,
@@ -144,7 +144,7 @@
     {
       "id": "guetersloh",
       "name": "Gütersloh",
-      "city": "Gütersloh",
+      "city": "geon:2913366",
       "region": "eunuts3:DEA42",
       "coord": [
         51.897874,
@@ -154,7 +154,7 @@
     {
       "id": "hagen",
       "name": "Hagen",
-      "city": "Hagen",
+      "city": "geon:2912621",
       "region": "eunuts3:DEA53",
       "coord": [
         51.364357,
@@ -164,7 +164,7 @@
     {
       "id": "hamburg",
       "name": "Hamburg",
-      "city": "Hamburg",
+      "city": "geon:2911298",
       "region": "eunuts3:DE600",
       "coord": [
         53.568342,
@@ -174,7 +174,7 @@
     {
       "id": "hannover",
       "name": "Hannover",
-      "city": "Hannover",
+      "city": "geon:2910831",
       "region": "eunuts3:DE929",
       "coord": [
         52.378785,
@@ -184,7 +184,7 @@
     {
       "id": "karlsruhe",
       "name": "Karlsruhe",
-      "city": "Karlsruhe",
+      "city": "geon:2892794",
       "region": "eunuts3:DE122",
       "coord": [
         49.001958,
@@ -194,7 +194,7 @@
     {
       "id": "kassel",
       "name": "Kassel",
-      "city": "Kassel",
+      "city": "geon:2892518",
       "region": "eunuts3:DE731",
       "coord": [
         51.316766,
@@ -204,7 +204,7 @@
     {
       "id": "leipzig",
       "name": "Leipzig",
-      "city": "Leipzig",
+      "city": "geon:2879139",
       "region": "eunuts3:DED51",
       "coord": [
         51.342596,
@@ -214,7 +214,7 @@
     {
       "id": "mannheim",
       "name": "Mannheim",
-      "city": "Mannheim",
+      "city": "geon:2873891",
       "region": "eunuts3:DE126",
       "coord": [
         49.461264,
@@ -224,7 +224,7 @@
     {
       "id": "marl",
       "name": "Marl",
-      "city": "Marl",
+      "city": "geon:2873263",
       "region": "eunuts3:DEA36",
       "coord": [
         51.660897,
@@ -234,7 +234,7 @@
     {
       "id": "munich",
       "name": "Munich",
-      "city": "Munich",
+      "city": "geon:2867714",
       "region": "eunuts3:DE212",
       "coord": [
         48.142396,
@@ -244,7 +244,7 @@
     {
       "id": "muenster",
       "name": "Münster",
-      "city": "Münster",
+      "city": "geon:2867543",
       "region": "eunuts3:DEA33",
       "coord": [
         51.934121,
@@ -254,7 +254,7 @@
     {
       "id": "neuss",
       "name": "Neuss",
-      "city": "Neuss",
+      "city": "geon:2864118",
       "region": "eunuts3:DEA1D",
       "coord": [
         51.19128,
@@ -264,7 +264,7 @@
     {
       "id": "nuremberg",
       "name": "Nuremberg",
-      "city": "Nuremberg",
+      "city": "geon:2861650",
       "region": "eunuts3:DE254",
       "coord": [
         49.445553,
@@ -274,7 +274,7 @@
     {
       "id": "siegen",
       "name": "Siegen",
-      "city": "Siegen",
+      "city": "geon:2832495",
       "region": "eunuts3:DEA5A",
       "coord": [
         50.908562,
@@ -284,7 +284,7 @@
     {
       "id": "stuttgart",
       "name": "Stuttgart",
-      "city": "Stuttgart",
+      "city": "geon:2825297",
       "region": "eunuts3:DE111",
       "coord": [
         48.770684,
@@ -294,7 +294,7 @@
     {
       "id": "wesel",
       "name": "Wesel",
-      "city": "Wesel",
+      "city": "geon:2810678",
       "region": "eunuts3:DEA1F",
       "coord": [
         51.6566,
@@ -304,7 +304,7 @@
     {
       "id": "wuppertal",
       "name": "Wuppertal",
-      "city": "Wuppertal",
+      "city": "geon:2805753",
       "region": "eunuts3:DEA1A",
       "coord": [
         51.259042,

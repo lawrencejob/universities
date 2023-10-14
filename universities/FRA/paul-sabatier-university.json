@@ -23,7 +23,7 @@
       "id": "toulouse",
       "type": "primary",
       "name": "Toulouse",
-      "city": "Toulouse",
+      "city": "geon:2972315",
       "coord": [
         43.5608264691,
         1.46936246291
@@ -33,7 +33,7 @@
     {
       "id": "auch",
       "name": "Auch",
-      "city": "Auch",
+      "city": "geon:3036281",
       "region": "eunuts3:FRJ24",
       "coord": [
         43.6469269053,
@@ -43,7 +43,7 @@
     {
       "id": "castres",
       "name": "Castres",
-      "city": "Castres",
+      "city": "geon:3028263",
       "region": "eunuts3:FRJ27",
       "coord": [
         43.621097947,
@@ -53,7 +53,7 @@
     {
       "id": "tarbes",
       "name": "Tarbes",
-      "city": "Tarbes",
+      "city": "geon:2973385",
       "region": "eunuts3:FRJ26",
       "coord": [
         43.227483705,

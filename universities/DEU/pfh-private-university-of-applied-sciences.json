@@ -24,7 +24,7 @@
       "id": "goettingen",
       "type": "primary",
       "name": "Göttingen",
-      "city": "Göttingen",
+      "city": "geon:2918632",
       "coord": [
         51.539013,
         9.933393
@@ -34,7 +34,7 @@
     {
       "id": "stade",
       "name": "Stade",
-      "city": "Stade",
+      "city": "geon:2829901",
       "region": "eunuts3:DE939",
       "coord": [
         53.572731,
@@ -44,7 +44,7 @@
     {
       "id": "berlin",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "region": "eunuts3:DE300",
       "coord": [
         52.489599,

@@ -24,7 +24,7 @@
       "id": "hildesheim",
       "type": "primary",
       "name": "Hildesheim",
-      "city": "Hildesheim",
+      "city": "geon:2904789",
       "coord": [
         52.142389,
         9.958007
@@ -34,7 +34,7 @@
     {
       "id": "holzminden",
       "name": "Holzminden",
-      "city": "Holzminden",
+      "city": "geon:2899601",
       "region": "eunuts3:DE926",
       "coord": [
         51.81202,

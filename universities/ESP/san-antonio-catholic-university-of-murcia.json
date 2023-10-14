@@ -24,7 +24,7 @@
       "id": "guadalupe",
       "type": "primary",
       "name": "Guadalupe",
-      "city": "Guadalupe",
+      "city": "geon:2513416",
       "coord": [
         37.991486,
         -1.18548
@@ -34,7 +34,8 @@
     {
       "id": "jakarta",
       "name": "Jakarta",
-      "city": "Jakarta",
+      "city": "geon:1642911",
+      "country": "IDN",
       "region": "eunuts3:a",
       "coord": [
         -6.243973,
@@ -44,7 +45,8 @@
     {
       "id": "dubai",
       "name": "Dubai",
-      "city": "Dubai",
+      "city": "geon:292223",
+      "country": "ARE",
       "region": "eunuts3:a",
       "coord": [
         25.069208,

@@ -24,7 +24,7 @@
       "id": "veliko-tarnovo",
       "type": "primary",
       "name": "Veliko Tarnovo",
-      "city": "Veliko Tarnovo",
+      "city": "geon:725993",
       "coord": [
         43.08223,
         25.60191
@@ -34,7 +34,7 @@
     {
       "id": "pleven",
       "name": "Pleven",
-      "city": "Pleven",
+      "city": "geon:728203",
       "region": "eunuts3:BG314",
       "coord": [
         43.396273,
@@ -44,7 +44,7 @@
     {
       "id": "shumen",
       "name": "Shumen",
-      "city": "Shumen",
+      "city": "geon:727233",
       "region": "eunuts3:BG333",
       "coord": [
         43.27006,

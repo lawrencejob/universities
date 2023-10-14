@@ -24,7 +24,7 @@
       "id": "hamburg",
       "type": "primary",
       "name": "Hamburg",
-      "city": "Hamburg",
+      "city": "geon:2911298",
       "coord": [
         53.557636,
         9.991905
@@ -34,7 +34,7 @@
     {
       "id": "berlin",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "region": "eunuts3:DE300",
       "coord": [
         52.485648,
@@ -44,7 +44,7 @@
     {
       "id": "duesseldorf",
       "name": "Düsseldorf",
-      "city": "Düsseldorf",
+      "city": "geon:2934246",
       "region": "eunuts3:DEA11",
       "coord": [
         51.230478,

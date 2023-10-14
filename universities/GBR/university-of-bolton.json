@@ -15,7 +15,7 @@
     {
       "id": "main",
       "name": "Main",
-      "city": "bolton",
+      "city": "geon:2655237",
       "type": "primary",
       "coord": [
         53.5742,
@@ -25,7 +25,7 @@
     {
       "id": "rak",
       "name": "Ras Al Khaimah",
-      "city": "ras-al-khaimah",
+      "city": "geon:291074",
       "type": "branch",
       "country": "ARE",
       "coord": [

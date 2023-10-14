@@ -24,7 +24,7 @@
       "id": "milano",
       "type": "primary",
       "name": "Milano",
-      "city": "Milano",
+      "city": "geon:3173435",
       "coord": [
         45.462805,
         9.176897
@@ -34,7 +34,7 @@
     {
       "id": "piacenza",
       "name": "Piacenza",
-      "city": "Piacenza",
+      "city": "geon:3171058",
       "region": "eunuts3:ITH51",
       "coord": [
         45.035926,
@@ -44,7 +44,7 @@
     {
       "id": "cremona",
       "name": "Cremona",
-      "city": "Cremona",
+      "city": "geon:3177838",
       "region": "eunuts3:ITC4A",
       "coord": [
         45.143607,
@@ -54,7 +54,7 @@
     {
       "id": "brescia",
       "name": "Brescia",
-      "city": "Brescia",
+      "city": "geon:3181554",
       "region": "eunuts3:ITC47",
       "coord": [
         45.537406,
@@ -64,7 +64,7 @@
     {
       "id": "rome",
       "name": "Rome",
-      "city": "Rome",
+      "city": "geon:3169070",
       "region": "eunuts3:ITI43",
       "coord": [
         41.933258,

@@ -24,7 +24,7 @@
       "id": "lyngby",
       "type": "primary",
       "name": "Lyngby",
-      "city": "Lyngby",
+      "city": "geon:2618468",
       "coord": [
         55.7842,
         12.5114
@@ -34,7 +34,7 @@
     {
       "id": "ronne",
       "name": "Rønne",
-      "city": "Rønne",
+      "city": "geon:2614553",
       "region": "eunuts3:DK014",
       "coord": [
         55.10831,

@@ -23,7 +23,7 @@
       "id": "lodz",
       "type": "primary",
       "name": "Łódź",
-      "city": "Łódź",
+      "city": "geon:3093133",
       "coord": [
         51.77501,
         19.469679
@@ -33,7 +33,7 @@
     {
       "id": "grudziadz",
       "name": "Grudziądz",
-      "city": "Grudziądz",
+      "city": "geon:3098218",
       "region": "eunuts3:PL638",
       "coord": [
         53.452863,
@@ -43,7 +43,7 @@
     {
       "id": "wielun",
       "name": "Wieluń",
-      "city": "Wieluń",
+      "city": "geon:3082197",
       "region": "eunuts3:PL714",
       "coord": [
         51.217479,
@@ -53,7 +53,7 @@
     {
       "id": "warszawa",
       "name": "Warszawa",
-      "city": "Warszawa",
+      "city": "geon:756135",
       "region": "eunuts3:PL911",
       "coord": [
         52.2628,
@@ -63,7 +63,7 @@
     {
       "id": "wodzislaw-slaski",
       "name": "Wodzisław Śląski",
-      "city": "Wodzisław Śląski",
+      "city": "geon:3081677",
       "region": "eunuts3:PL227",
       "coord": [
         49.977556,
@@ -73,7 +73,7 @@
     {
       "id": "zabkowice-slaskie",
       "name": "Ząbkowice Śląskie",
-      "city": "Ząbkowice Śląskie",
+      "city": "geon:3081046",
       "region": "eunuts3:PL517",
       "coord": [
         50.590975,
@@ -83,7 +83,7 @@
     {
       "id": "jaslo",
       "name": "Jasło",
-      "city": "Jasło",
+      "city": "geon:770293",
       "region": "eunuts3:PL821",
       "coord": [
         49.74716,

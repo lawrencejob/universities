@@ -24,7 +24,7 @@
       "id": "plovdiv",
       "type": "primary",
       "name": "Plovdiv",
-      "city": "Plovdiv",
+      "city": "geon:728193",
       "coord": [
         42.13825,
         24.751393
@@ -34,7 +34,7 @@
     {
       "id": "kardzhali",
       "name": "Kardzhali",
-      "city": "Kardzhali",
+      "city": "geon:729794",
       "region": "eunuts3:BG425",
       "coord": [
         41.643413,
@@ -44,7 +44,7 @@
     {
       "id": "smolyan",
       "name": "Smolyan",
-      "city": "Smolyan",
+      "city": "geon:727030",
       "region": "eunuts3:BG424",
       "coord": [
         41.577023,

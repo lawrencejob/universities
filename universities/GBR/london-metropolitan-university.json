@@ -25,7 +25,7 @@
     {
       "id": "holloway",
       "name": "Holloway",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.5526,
@@ -36,7 +36,7 @@
       "id": "aldgate",
       "name": "Aldgate",
       "type": "primary",
-      "city": "london",
+      "city": "geon:2643743",
       "coord": [
         51.5153,
         -0.0733

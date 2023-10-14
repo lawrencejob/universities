@@ -23,7 +23,7 @@
       "id": "poznan",
       "type": "primary",
       "name": "Poznań",
-      "city": "Poznań",
+      "city": "geon:3088171",
       "coord": [
         52.400473,
         16.863226
@@ -33,7 +33,7 @@
     {
       "id": "wagrowiec",
       "name": "Wągrowiec",
-      "city": "Wągrowiec",
+      "city": "geon:3082712",
       "region": "eunuts3:PL411",
       "coord": [
         52.817257,
@@ -43,7 +43,7 @@
     {
       "id": "warszawa",
       "name": "Warszawa",
-      "city": "Warszawa",
+      "city": "geon:756135",
       "region": "eunuts3:PL911",
       "coord": [
         52.22383,

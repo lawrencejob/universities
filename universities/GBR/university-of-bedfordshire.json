@@ -15,7 +15,7 @@
     {
       "id": "luton",
       "name": "Luton Campus",
-      "city": "luton",
+      "city": "geon:2643339",
       "type": "primary",
       "coord": [
         51.8778,
@@ -25,7 +25,7 @@
     {
       "id": "bedford",
       "name": "Bedford Campus",
-      "city": "bedford",
+      "city": "geon:2656046",
       "type": "primary",
       "coord": [
         52.1414,
@@ -35,7 +35,7 @@
     {
       "id": "milton-keynes",
       "name": "Milton Keynes Campus",
-      "city": "milton-keynes",
+      "city": "geon:2642465",
       "type": "primary",
       "coord": [
         52.0394,
@@ -45,7 +45,7 @@
     {
       "id": "aylesbury",
       "name": "Aylesbury Campus",
-      "city": "aylesbury",
+      "city": "geon:2656719",
       "type": "primary",
       "coord": [
         51.7987,
@@ -55,7 +55,7 @@
     {
       "id": "putteridge-bury",
       "name": "Putteridge Bury",
-      "city": "luton",
+      "city": "geon:2643339",
       "type": "secondary",
       "coord": [
         51.9103,

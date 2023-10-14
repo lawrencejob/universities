@@ -24,7 +24,7 @@
       "id": "den-haag",
       "type": "primary",
       "name": "Den Haag",
-      "city": "Den Haag",
+      "city": "geon:2747373",
       "coord": [
         52.083738,
         4.329764
@@ -34,7 +34,7 @@
     {
       "id": "haarlem",
       "name": "Haarlem",
-      "city": "Haarlem",
+      "city": "geon:2755003",
       "region": "eunuts3:NL324",
       "coord": [
         52.388991,
@@ -44,7 +44,7 @@
     {
       "id": "amsterdam",
       "name": "Amsterdam",
-      "city": "Amsterdam",
+      "city": "geon:2759794",
       "region": "eunuts3:NL329",
       "coord": [
         52.334531,
@@ -54,7 +54,7 @@
     {
       "id": "delft",
       "name": "Delft",
-      "city": "Delft",
+      "city": "geon:2757345",
       "region": "eunuts3:NL333",
       "coord": [
         52.0002,
@@ -64,7 +64,7 @@
     {
       "id": "rotterdam",
       "name": "Rotterdam",
-      "city": "Rotterdam",
+      "city": "geon:2747891",
       "region": "eunuts3:NL33C",
       "coord": [
         51.924204,

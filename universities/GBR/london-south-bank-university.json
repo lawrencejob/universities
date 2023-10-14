@@ -15,7 +15,7 @@
     {
       "id": "southark",
       "name": "Southark",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "primary",
       "coord": [
         51.4981,
@@ -26,7 +26,7 @@
       "id": "croydon",
       "name": "Croydon",
       "type": "primary",
-      "city": "croydon",
+      "city": "geon:2643743",
       "coord": [
         51.3747,
         -0.0977
@@ -35,7 +35,7 @@
     {
       "id": "havering",
       "name": "LSBU at Havering",
-      "city": "london",
+      "city": "geon:2643743",
       "type": "secondary",
       "coord": [
         51.5923,

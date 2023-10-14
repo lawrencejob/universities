@@ -24,7 +24,7 @@
       "id": "delemont",
       "type": "primary",
       "name": "Délémont",
-      "city": "Délémont",
+      "city": "geon:2661035",
       "coord": [
         47.362533,
         7.352284
@@ -34,7 +34,7 @@
     {
       "id": "neuchatel",
       "name": "Neuchâtel",
-      "city": "Neuchâtel",
+      "city": "geon:2659496",
       "region": "eunuts3:CH024",
       "coord": [
         46.997606,
@@ -44,7 +44,7 @@
     {
       "id": "fribourg",
       "name": "Fribourg",
-      "city": "Fribourg",
+      "city": "geon:2660718",
       "region": "eunuts3:CH022",
       "coord": [
         46.793393,
@@ -54,7 +54,7 @@
     {
       "id": "geneva",
       "name": "Geneva",
-      "city": "Geneva",
+      "city": "geon:2660646",
       "region": "eunuts3:CH013",
       "coord": [
         46.174563,
@@ -64,7 +64,7 @@
     {
       "id": "sion",
       "name": "Sion",
-      "city": "Sion",
+      "city": "geon:2658576",
       "region": "eunuts3:CH012",
       "coord": [
         46.241094,
@@ -74,7 +74,7 @@
     {
       "id": "lausanne",
       "name": "Lausanne",
-      "city": "Lausanne",
+      "city": "geon:2659994",
       "region": "eunuts3:CH011",
       "coord": [
         46.523103,

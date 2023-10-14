@@ -23,7 +23,7 @@
       "id": "kavala",
       "type": "primary",
       "name": "Kavala",
-      "city": "Kavala",
+      "city": "geon:735861",
       "coord": [
         40.929319,
         24.379031
@@ -33,7 +33,7 @@
     {
       "id": "didimoticho",
       "name": "Didimoticho",
-      "city": "Didimoticho",
+      "city": "geon:736447",
       "region": "eunuts3:EL511",
       "coord": [
         41.347829,
@@ -43,7 +43,7 @@
     {
       "id": "drama",
       "name": "Drama",
-      "city": "Drama",
+      "city": "geon:736364",
       "region": "eunuts3:EL514",
       "coord": [
         41.150105,

@@ -24,7 +24,7 @@
       "id": "zollikofen",
       "type": "primary",
       "name": "Zollikofen",
-      "city": "Zollikofen",
+      "city": "geon:2661552",
       "coord": [
         46.995766,
         7.460524
@@ -34,7 +34,7 @@
     {
       "id": "olten",
       "name": "Olten",
-      "city": "Olten",
+      "city": "geon:2659297",
       "region": "eunuts3:CH023",
       "coord": [
         47.347831,
@@ -44,7 +44,7 @@
     {
       "id": "zurich",
       "name": "Zurich",
-      "city": "Zurich",
+      "city": "geon:2657896",
       "region": "eunuts3:CH040",
       "coord": [
         47.382006,
@@ -54,7 +54,7 @@
     {
       "id": "renens",
       "name": "Renens",
-      "city": "Renens",
+      "city": "geon:2659994",
       "region": "eunuts3:CH011",
       "coord": [
         46.528652,
@@ -64,7 +64,7 @@
     {
       "id": "lugano",
       "name": "Lugano",
-      "city": "Lugano",
+      "city": "geon:2659836",
       "region": "eunuts3:CH070",
       "coord": [
         46.010758,

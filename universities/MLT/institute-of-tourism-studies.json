@@ -23,7 +23,7 @@
       "id": "luqa",
       "type": "primary",
       "name": "Luqa",
-      "city": "Luqa",
+      "city": "geon:2562788",
       "coord": [
         35.8516923,
         14.4221483
@@ -33,7 +33,7 @@
     {
       "id": "qala",
       "name": "Qala",
-      "city": "Qala",
+      "city": "geon:8337342",
       "region": "eunuts3:MT002",
       "coord": [
         36.0353275,

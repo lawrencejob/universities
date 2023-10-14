@@ -23,7 +23,7 @@
       "id": "warszawa",
       "type": "primary",
       "name": "Warszawa",
-      "city": "Warszawa",
+      "city": "geon:756135",
       "coord": [
         52.284415,
         20.958164
@@ -33,7 +33,7 @@
     {
       "id": "biala-podlaska",
       "name": "Biała Podlaska",
-      "city": "Biała Podlaska",
+      "city": "geon:776175",
       "region": "eunuts3:PL811",
       "coord": [
         52.03594,

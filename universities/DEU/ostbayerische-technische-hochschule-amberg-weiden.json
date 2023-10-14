@@ -24,7 +24,7 @@
       "id": "amberg",
       "type": "primary",
       "name": "Amberg",
-      "city": "Amberg",
+      "city": "geon:2956656",
       "coord": [
         49.443865,
         11.848048
@@ -34,7 +34,7 @@
     {
       "id": "weiden-in-der-oberpfalz",
       "name": "Weiden in der Oberpfalz",
-      "city": "Weiden in der Oberpfalz",
+      "city": "geon:2813040",
       "region": "eunuts3:DE237",
       "coord": [
         49.670559,

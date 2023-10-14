@@ -24,7 +24,7 @@
       "id": "liege",
       "type": "primary",
       "name": "Liège",
-      "city": "Liège",
+      "city": "geon:2792413",
       "coord": [
         50.6445277,
         5.565953
@@ -34,7 +34,7 @@
     {
       "id": "huy",
       "name": "Huy",
-      "city": "Huy",
+      "city": "geon:2795113",
       "region": "eunuts3:BE331",
       "coord": [
         50.519097,
@@ -44,7 +44,7 @@
     {
       "id": "verviers",
       "name": "Verviers",
-      "city": "Verviers",
+      "city": "geon:2784821",
       "region": "eunuts3:BE335",
       "coord": [
         50.591792,

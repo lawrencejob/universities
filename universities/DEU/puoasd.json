@@ -23,7 +23,7 @@
       "id": "darmstadt",
       "type": "primary",
       "name": "Darmstadt",
-      "city": "Darmstadt",
+      "city": "geon:2938913",
       "coord": [
         49.873905,
         8.627557
@@ -33,7 +33,7 @@
     {
       "id": "schwalmstadt",
       "name": "Schwalmstadt",
-      "city": "Schwalmstadt",
+      "city": "geon:2835345",
       "region": "eunuts3:DE735",
       "coord": [
         50.912384,

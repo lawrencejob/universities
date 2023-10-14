@@ -25,7 +25,7 @@
       "id": "haemeenlinna",
       "type": "primary",
       "name": "Hämeenlinna",
-      "city": "Hämeenlinna",
+      "city": "geon:659180",
       "coord": [
         60.97649,
         24.47633
@@ -35,7 +35,7 @@
     {
       "id": "valkeakoski",
       "name": "Valkeakoski",
-      "city": "Valkeakoski",
+      "city": "geon:632672",
       "region": "eunuts3:FI197",
       "coord": [
         61.280014,

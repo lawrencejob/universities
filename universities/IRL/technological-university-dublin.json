@@ -25,7 +25,7 @@
       "id": "dublin",
       "type": "primary",
       "name": "Dublin",
-      "city": "Dublin",
+      "city": "geon:2964574",
       "coord": [
         53.337144,
         -6.268237
@@ -33,9 +33,9 @@
       "region": "eunuts3:IE061"
     },
     {
-      "id": "dublin",
+      "id": "dublin2",
       "name": "Dublin",
-      "city": "Dublin",
+      "city": "geon:2964574",
       "region": "eunuts3:IE061",
       "coord": [
         53.291058,

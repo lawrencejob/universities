@@ -23,7 +23,7 @@
       "id": "helsinki",
       "type": "primary",
       "name": "Helsinki",
-      "city": "Helsinki",
+      "city": "geon:658225",
       "coord": [
         60.17386,
         24.931296
@@ -33,7 +33,7 @@
     {
       "id": "kuopio",
       "name": "Kuopio",
-      "city": "Kuopio",
+      "city": "geon:650224",
       "region": "eunuts3:FI1D2",
       "coord": [
         62.888289,

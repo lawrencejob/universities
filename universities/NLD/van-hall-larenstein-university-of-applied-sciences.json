@@ -25,7 +25,7 @@
       "id": "velp",
       "type": "primary",
       "name": "Velp",
-      "city": "Velp",
+      "city": "geon:2759661",
       "coord": [
         51.99141,
         5.961417
@@ -35,7 +35,7 @@
     {
       "id": "leeuwarden",
       "name": "Leeuwarden",
-      "city": "Leeuwarden",
+      "city": "geon:2751792",
       "region": "eunuts3:NL124",
       "coord": [
         53.194094,

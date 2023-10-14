@@ -24,7 +24,7 @@
       "id": "paris",
       "type": "primary",
       "name": "Paris",
-      "city": "Paris",
+      "city": "geon:2988507",
       "coord": [
         48.850185,
         2.326931
@@ -34,7 +34,7 @@
     {
       "id": "lyon",
       "name": "Lyon",
-      "city": "Lyon",
+      "city": "geon:2996944",
       "region": "eunuts3:FRK26",
       "coord": [
         45.7507835216,
@@ -44,7 +44,7 @@
     {
       "id": "marseille",
       "name": "Marseille",
-      "city": "Marseille",
+      "city": "geon:2995469",
       "region": "eunuts3:FRL04",
       "coord": [
         43.275469,
@@ -54,7 +54,7 @@
     {
       "id": "toulouse",
       "name": "Toulouse",
-      "city": "Toulouse",
+      "city": "geon:2972315",
       "region": "eunuts3:FRJ23",
       "coord": [
         43.5781929807,

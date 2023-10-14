@@ -27,7 +27,7 @@
   "campuses": [
     {
       "id": "penglais",
-      "city": "aberystwyth",
+      "city": "geon:2657782",
       "type": "primary",
       "name": "Penglais Campus",
       "coord": [
@@ -37,7 +37,7 @@
     },
     {
       "id": "llanbadarn",
-      "city": "aberystwyth",
+      "city": "geon:2657782",
       "name": "Llanbadarn Campus",
       "coord": [
         52.411,
@@ -46,7 +46,7 @@
     },
     {
       "id": "gogerddan",
-      "city": "aberystwyth",
+      "city": "geon:2657782",
       "name": "Gogerddan Campus",
       "coord": [
         52.4328,
@@ -55,7 +55,7 @@
     },
     {
       "id": "old-college",
-      "city": "aberystwyth",
+      "city": "geon:2657782",
       "name": "Old College",
       "coord": [
         52.4146,

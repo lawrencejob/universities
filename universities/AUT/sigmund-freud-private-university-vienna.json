@@ -24,7 +24,7 @@
       "id": "vienna",
       "type": "primary",
       "name": "Vienna",
-      "city": "Vienna",
+      "city": "geon:2761369",
       "coord": [
         48.215287,
         16.40512
@@ -34,7 +34,7 @@
     {
       "id": "linz",
       "name": "Linz",
-      "city": "Linz",
+      "city": "geon:2772400",
       "region": "eunuts3:AT312",
       "coord": [
         48.307327,
@@ -44,7 +44,8 @@
     {
       "id": "berlin",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
+      "country": "DEU",
       "region": "eunuts3:DE300",
       "coord": [
         52.483121,
@@ -54,7 +55,8 @@
     {
       "id": "paris",
       "name": "Paris",
-      "city": "Paris",
+      "city": "geon:2988507",
+      "country": "FRA",
       "region": "eunuts3:FR101",
       "coord": [
         48.886429,
@@ -64,7 +66,8 @@
     {
       "id": "ljubljana",
       "name": "Ljubljana",
-      "city": "Ljubljana",
+      "city": "geon:3196359",
+      "country": "SVN",
       "region": "eunuts3:SI041",
       "coord": [
         46.099791,
@@ -74,7 +77,8 @@
     {
       "id": "milano",
       "name": "Milano",
-      "city": "Milano",
+      "city": "geon:3173435",
+      "country": "ITA",
       "region": "eunuts3:ITC4C",
       "coord": [
         45.449857,

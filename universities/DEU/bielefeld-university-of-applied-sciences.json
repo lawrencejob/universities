@@ -24,7 +24,7 @@
       "id": "bielefeld",
       "type": "primary",
       "name": "Bielefeld",
-      "city": "Bielefeld",
+      "city": "geon:2949186",
       "coord": [
         52.034699,
         8.502966
@@ -34,7 +34,7 @@
     {
       "id": "minden",
       "name": "Minden",
-      "city": "Minden",
+      "city": "geon:2871039",
       "region": "eunuts3:DEA46",
       "coord": [
         52.296043,

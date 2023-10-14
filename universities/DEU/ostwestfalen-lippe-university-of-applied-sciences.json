@@ -23,7 +23,7 @@
       "id": "lemgo",
       "type": "primary",
       "name": "Lemgo",
-      "city": "Lemgo",
+      "city": "geon:2878943",
       "coord": [
         52.016405,
         8.906161
@@ -33,7 +33,7 @@
     {
       "id": "hoexter",
       "name": "Höxter",
-      "city": "Höxter",
+      "city": "geon:2898321",
       "region": "eunuts3:DEA44",
       "coord": [
         51.766532,

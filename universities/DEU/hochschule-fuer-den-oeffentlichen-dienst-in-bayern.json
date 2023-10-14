@@ -22,7 +22,7 @@
       "id": "fuerstenfeldbruck",
       "type": "primary",
       "name": "Fürstenfeldbruck",
-      "city": "Fürstenfeldbruck",
+      "city": "geon:2923625",
       "coord": [
         48.17127,
         11.251419
@@ -32,7 +32,7 @@
     {
       "id": "munich",
       "name": "Munich",
-      "city": "Munich",
+      "city": "geon:2867714",
       "region": "eunuts3:DE212",
       "coord": [
         48.142436,
@@ -42,7 +42,7 @@
     {
       "id": "hof",
       "name": "Hof",
-      "city": "Hof",
+      "city": "geon:2902768",
       "region": "eunuts3:DE244",
       "coord": [
         50.324717,
@@ -52,7 +52,7 @@
     {
       "id": "starnberg",
       "name": "Starnberg",
-      "city": "Starnberg",
+      "city": "geon:2829457",
       "region": "eunuts3:DE21L",
       "coord": [
         48.010582,

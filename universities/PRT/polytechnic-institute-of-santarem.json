@@ -23,7 +23,7 @@
       "id": "santarem",
       "type": "primary",
       "name": "Santarém",
-      "city": "Santarém",
+      "city": "geon:2263480",
       "coord": [
         39.2214027777778,
         -8.6874305555556
@@ -33,7 +33,7 @@
     {
       "id": "rio-maior",
       "name": "Rio Maior",
-      "city": "Rio Maior",
+      "city": "geon:2263823",
       "region": "eunuts3:PT185",
       "coord": [
         39.327079,

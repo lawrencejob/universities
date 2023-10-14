@@ -24,7 +24,7 @@
       "id": "zurich",
       "type": "primary",
       "name": "Zurich",
-      "city": "Zurich",
+      "city": "geon:2657896",
       "coord": [
         47.415475,
         8.543575
@@ -34,7 +34,7 @@
     {
       "id": "aarau",
       "name": "Aarau",
-      "city": "Aarau",
+      "city": "geon:2661881",
       "region": "eunuts3:CH033",
       "coord": [
         47.394922,

@@ -24,7 +24,7 @@
       "id": "mainz",
       "type": "primary",
       "name": "Mainz",
-      "city": "Mainz",
+      "city": "geon:2874225",
       "coord": [
         49.992626,
         8.241534
@@ -34,7 +34,7 @@
     {
       "id": "germersheim",
       "name": "Germersheim",
-      "city": "Germersheim",
+      "city": "geon:2921034",
       "region": "eunuts3:DEB3E",
       "coord": [
         49.216579,

@@ -13,7 +13,7 @@
       "id": "garnethill",
       "name": "Garnethill Campus",
       "type": "primary",
-      "city": "glasgow",
+      "city": "geon:2648579",
       "coord": [
         55.866,
         -4.264
@@ -23,7 +23,7 @@
       "id": "highlands-and-islands",
       "name": "Highlands and Islands Campus",
       "type": "primary",
-      "city": "iverness",
+      "city": "geon:2649192",
       "coord": [
         57.576,
         -3.627

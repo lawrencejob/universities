@@ -25,7 +25,7 @@
     {
       "id": "cathays-park",
       "name": "Cathays Park",
-      "city": "cardiff",
+      "city": "geon:2653822",
       "coord": [
         51.489,
         -3.18
@@ -34,7 +34,7 @@
     {
       "id": "heath-park",
       "name": "Heath Park",
-      "city": "cardiff",
+      "city": "geon:2653822",
       "coord": [
         51.5066,
         -3.1851

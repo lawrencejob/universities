@@ -24,7 +24,7 @@
       "id": "rethymno",
       "type": "primary",
       "name": "Rethymno",
-      "city": "Rethymno",
+      "city": "geon:254352",
       "coord": [
         35.354319,
         24.450288
@@ -34,7 +34,7 @@
     {
       "id": "heraklion",
       "name": "Heraklion",
-      "city": "Heraklion",
+      "city": "geon:261745",
       "region": "eunuts3:EL431",
       "coord": [
         35.307315,

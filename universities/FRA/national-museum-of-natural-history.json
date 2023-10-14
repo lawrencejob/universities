@@ -24,7 +24,7 @@
       "id": "paris",
       "type": "primary",
       "name": "Paris",
-      "city": "Paris",
+      "city": "geon:2988507",
       "coord": [
         48.844344,
         2.356206
@@ -34,7 +34,7 @@
     {
       "id": "biarritz",
       "name": "Biarritz",
-      "city": "Biarritz",
+      "city": "geon:3032797",
       "region": "eunuts3:FRI15",
       "coord": [
         43.4837254674,
@@ -54,7 +54,7 @@
     {
       "id": "concarneau",
       "name": "Concarneau",
-      "city": "Concarneau",
+      "city": "geon:3024035",
       "region": "eunuts3:FRH02",
       "coord": [
         47.8689216513,
@@ -64,7 +64,7 @@
     {
       "id": "dinard",
       "name": "Dinard",
-      "city": "Dinard",
+      "city": "geon:3021351",
       "region": "eunuts3:FRH03",
       "coord": [
         48.6349424431,
@@ -84,7 +84,7 @@
     {
       "id": "menton",
       "name": "Menton",
-      "city": "Menton",
+      "city": "geon:2994497",
       "region": "eunuts3:FRL03",
       "coord": [
         43.7833616576,

@@ -23,7 +23,7 @@
       "id": "tallinn",
       "type": "primary",
       "name": "Tallinn",
-      "city": "Tallinn",
+      "city": "geon:588409",
       "coord": [
         59.438315,
         24.74665
@@ -33,7 +33,7 @@
     {
       "id": "tartu",
       "name": "Tartu",
-      "city": "Tartu",
+      "city": "geon:588335",
       "region": "eunuts3:EE008",
       "coord": [
         58.388708,

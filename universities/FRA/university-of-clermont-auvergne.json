@@ -23,7 +23,7 @@
       "id": "clermont-ferrand",
       "type": "primary",
       "name": "Clermont-Ferrand",
-      "city": "Clermont-Ferrand",
+      "city": "geon:3024635",
       "coord": [
         45.7756518261,
         3.09242367122
@@ -33,7 +33,7 @@
     {
       "id": "le-puy-en-velay",
       "name": "Le Puy-en-Velay",
-      "city": "Le Puy-en-Velay",
+      "city": "geon:3002465",
       "region": "eunuts3:FRK13",
       "coord": [
         45.0398240116,
@@ -43,7 +43,7 @@
     {
       "id": "vichy",
       "name": "Vichy",
-      "city": "Vichy",
+      "city": "geon:2969392",
       "region": "eunuts3:FRK11",
       "coord": [
         46.1193067394,
@@ -53,7 +53,7 @@
     {
       "id": "aurillac",
       "name": "Aurillac",
-      "city": "Aurillac",
+      "city": "geon:3036016",
       "region": "eunuts3:FRK12",
       "coord": [
         44.9332216021,

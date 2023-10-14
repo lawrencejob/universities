@@ -23,7 +23,7 @@
       "id": "tours",
       "type": "primary",
       "name": "Tours",
-      "city": "Tours",
+      "city": "geon:2972191",
       "coord": [
         47.3837342062,
         0.672511331156
@@ -33,7 +33,7 @@
     {
       "id": "blois",
       "name": "Blois",
-      "city": "Blois",
+      "city": "geon:3032213",
       "region": "eunuts3:FRB05",
       "coord": [
         47.5899700378,

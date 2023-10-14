@@ -23,7 +23,7 @@
       "id": "esslingen-am-neckar",
       "type": "primary",
       "name": "Esslingen am Neckar",
-      "city": "Esslingen am Neckar",
+      "city": "geon:2928751",
       "coord": [
         48.738116,
         9.31089
@@ -33,7 +33,7 @@
     {
       "id": "goeppingen",
       "name": "Göppingen",
-      "city": "Göppingen",
+      "city": "geon:2919054",
       "region": "eunuts3:DE114",
       "coord": [
         48.697938,

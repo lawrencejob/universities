@@ -24,7 +24,7 @@
       "id": "windisch",
       "type": "primary",
       "name": "Windisch",
-      "city": "Windisch",
+      "city": "geon:2657976",
       "coord": [
         47.476722,
         8.217699
@@ -32,9 +32,9 @@
       "region": "eunuts3:CH033"
     },
     {
-      "id": "windisch",
+      "id": "windisch2",
       "name": "Windisch",
-      "city": "Windisch",
+      "city": "geon:2657976",
       "region": "eunuts3:CH033",
       "coord": [
         47.481407,
@@ -44,7 +44,7 @@
     {
       "id": "muttenz",
       "name": "Muttenz",
-      "city": "Muttenz",
+      "city": "geon:2659522",
       "region": "eunuts3:CH032",
       "coord": [
         47.533921,
@@ -54,7 +54,7 @@
     {
       "id": "basel",
       "name": "Basel",
-      "city": "Basel",
+      "city": "geon:2661604",
       "region": "eunuts3:CH031",
       "coord": [
         47.546013,
@@ -64,7 +64,7 @@
     {
       "id": "olten",
       "name": "Olten",
-      "city": "Olten",
+      "city": "geon:2659297",
       "region": "eunuts3:CH023",
       "coord": [
         47.347922,

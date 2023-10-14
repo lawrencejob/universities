@@ -23,7 +23,7 @@
       "id": "eindhoven",
       "type": "primary",
       "name": "Eindhoven",
-      "city": "Eindhoven",
+      "city": "geon:2756253",
       "coord": [
         51.452221,
         5.482087
@@ -33,7 +33,7 @@
     {
       "id": "venlo",
       "name": "Venlo",
-      "city": "Venlo",
+      "city": "geon:2745641",
       "region": "eunuts3:NL421",
       "coord": [
         51.353412,
@@ -43,7 +43,7 @@
     {
       "id": "tilburg",
       "name": "Tilburg",
-      "city": "Tilburg",
+      "city": "geon:2746301",
       "region": "eunuts3:NL412",
       "coord": [
         51.553759,
@@ -53,7 +53,7 @@
     {
       "id": "bergen-op-zoom",
       "name": "Bergen Op Zoom",
-      "city": "Bergen Op Zoom",
+      "city": "geon:2759145",
       "region": "eunuts3:NL411",
       "coord": [
         51.494605,
@@ -63,7 +63,7 @@
     {
       "id": "maastricht",
       "name": "Maastricht",
-      "city": "Maastricht",
+      "city": "geon:2751283",
       "region": "eunuts3:NL423",
       "coord": [
         50.85138,
@@ -73,7 +73,7 @@
     {
       "id": "nijmegen",
       "name": "Nijmegen",
-      "city": "Nijmegen",
+      "city": "geon:2750053",
       "region": "eunuts3:NL226",
       "coord": [
         51.812753,
@@ -83,7 +83,7 @@
     {
       "id": "rotterdam",
       "name": "Rotterdam",
-      "city": "Rotterdam",
+      "city": "geon:2747891",
       "region": "eunuts3:NL33C",
       "coord": [
         51.924159,
@@ -93,7 +93,7 @@
     {
       "id": "s-hertogenbosch",
       "name": "’s-Hertogenbosch",
-      "city": "’s-Hertogenbosch",
+      "city": "geon:2747351",
       "region": "eunuts3:NL413",
       "coord": [
         51.69782,
@@ -103,7 +103,7 @@
     {
       "id": "utrecht",
       "name": "Utrecht",
-      "city": "Utrecht",
+      "city": "geon:2745912",
       "region": "eunuts3:NL310",
       "coord": [
         52.090664,

@@ -23,7 +23,7 @@
       "id": "ludwigsburg",
       "type": "primary",
       "name": "Ludwigsburg",
-      "city": "Ludwigsburg",
+      "city": "geon:2875392",
       "coord": [
         48.909873,
         9.18311
@@ -33,7 +33,7 @@
     {
       "id": "reutlingen",
       "name": "Reutlingen",
-      "city": "Reutlingen",
+      "city": "geon:2847736",
       "region": "eunuts3:DE141",
       "coord": [
         48.48186,

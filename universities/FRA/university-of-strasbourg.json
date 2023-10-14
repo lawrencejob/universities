@@ -24,7 +24,7 @@
       "id": "strasbourg",
       "type": "primary",
       "name": "Strasbourg",
-      "city": "Strasbourg",
+      "city": "geon:2973783",
       "coord": [
         48.5790481998,
         7.7662988517
@@ -34,7 +34,7 @@
     {
       "id": "colmar",
       "name": "Colmar",
-      "city": "Colmar",
+      "city": "geon:3024297",
       "region": "eunuts3:FRF12",
       "coord": [
         48.0720507251,

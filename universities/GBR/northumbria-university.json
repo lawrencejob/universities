@@ -24,7 +24,7 @@
   "campuses": [
     {
       "id": "city-campus",
-      "city": "newcastle",
+      "city": "geon:2641673",
       "type": "primary",
       "name": "City Campus",
       "coord": [
@@ -34,7 +34,7 @@
     },
     {
       "id": "coach-lane",
-      "city": "newcastle",
+      "city": "geon:2641673",
       "type": "primary",
       "name": "Coach Lane",
       "coord": [
@@ -45,7 +45,7 @@
     {
       "id": "london",
       "type": "secondary",
-      "city": "london",
+      "city": "geon:2643743",
       "name": "Northumbria University London",
       "coord": [
         51.5178,
@@ -54,7 +54,7 @@
     },
     {
       "id": "amsterdam",
-      "city": "amsterdam",
+      "city": "geon:2759794",
       "type": "partnership",
       "name": "Amsterdam Campus (AUAS)",
       "country": "NLD",

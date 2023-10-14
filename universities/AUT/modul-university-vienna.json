@@ -24,7 +24,7 @@
       "id": "vienna",
       "type": "primary",
       "name": "Vienna",
-      "city": "Vienna",
+      "city": "geon:2761369",
       "coord": [
         48.274919,
         16.336149
@@ -34,7 +34,8 @@
     {
       "id": "dubai",
       "name": "Dubai",
-      "city": "Dubai",
+      "city": "geon:292223",
+      "country": "ARE",
       "region": "eunuts3:a",
       "coord": [
         25.071947,

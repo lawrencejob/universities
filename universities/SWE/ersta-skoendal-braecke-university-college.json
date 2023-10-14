@@ -24,7 +24,7 @@
       "id": "stockholm",
       "type": "primary",
       "name": "Stockholm",
-      "city": "Stockholm",
+      "city": "geon:2673730",
       "coord": [
         59.316704,
         18.086087
@@ -34,7 +34,7 @@
     {
       "id": "goeteborg",
       "name": "Göteborg",
-      "city": "Göteborg",
+      "city": "geon:2711537",
       "region": "eunuts3:SE232",
       "coord": [
         57.706724,

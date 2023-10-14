@@ -15,7 +15,7 @@
     {
       "id": "birmingham-city-centre",
       "name": "City Centre Campus",
-      "city": "birmingham",
+      "city": "geon:2655603",
       "coord": [
         52.484,
         -1.887
@@ -24,7 +24,7 @@
     {
       "id": "birmingham-south",
       "name": "City South Campus",
-      "city": "birmingham",
+      "city": "geon:2655603",
       "coord": [
         52.469,
         -1.925
@@ -33,7 +33,7 @@
     {
       "id": "bifca",
       "name": "Birmingham Institute of Fashion and Creative Art (BIFCA)",
-      "city": "wuhan",
+      "city": "geon:1791247",
       "country": "CHN",
       "type": "partnership",
       "coord": [

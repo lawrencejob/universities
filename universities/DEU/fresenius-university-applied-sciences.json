@@ -23,7 +23,7 @@
       "id": "idstein",
       "type": "primary",
       "name": "Idstein",
-      "city": "Idstein",
+      "city": "geon:2896736",
       "coord": [
         50.221402,
         8.266728
@@ -33,7 +33,7 @@
     {
       "id": "cologne",
       "name": "Cologne",
-      "city": "Cologne",
+      "city": "geon:2886242",
       "region": "eunuts3:DEA23",
       "coord": [
         50.94886,
@@ -43,7 +43,7 @@
     {
       "id": "hamburg",
       "name": "Hamburg",
-      "city": "Hamburg",
+      "city": "geon:2911298",
       "region": "eunuts3:DE600",
       "coord": [
         53.567034,
@@ -53,7 +53,7 @@
     {
       "id": "munich",
       "name": "Munich",
-      "city": "Munich",
+      "city": "geon:2867714",
       "region": "eunuts3:DE212",
       "coord": [
         48.159135,
@@ -63,7 +63,7 @@
     {
       "id": "duesseldorf",
       "name": "Düsseldorf",
-      "city": "Düsseldorf",
+      "city": "geon:2934246",
       "region": "eunuts3:DEA11",
       "coord": [
         51.251649,
@@ -73,7 +73,7 @@
     {
       "id": "frankfurt-am-main",
       "name": "Frankfurt am Main",
-      "city": "Frankfurt am Main",
+      "city": "geon:2925533",
       "region": "eunuts3:DE712",
       "coord": [
         50.092153,
@@ -83,7 +83,7 @@
     {
       "id": "berlin",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "region": "eunuts3:DE300",
       "coord": [
         52.514124,
@@ -93,8 +93,9 @@
     {
       "id": "new-york",
       "name": "New York",
-      "city": "New York",
+      "city": "geon:5128581",
       "region": "eunuts3:a",
+      "country": "USA",
       "coord": [
         40.752336,
         -73.980731
@@ -103,7 +104,7 @@
     {
       "id": "heidelberg",
       "name": "Heidelberg",
-      "city": "Heidelberg",
+      "city": "geon:2907911",
       "region": "eunuts3:DE125",
       "coord": [
         49.384042,
@@ -113,7 +114,7 @@
     {
       "id": "wiesbaden",
       "name": "Wiesbaden",
-      "city": "Wiesbaden",
+      "city": "geon:2809346",
       "region": "eunuts3:DE714",
       "coord": [
         50.07553,

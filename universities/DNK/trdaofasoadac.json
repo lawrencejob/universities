@@ -24,7 +24,7 @@
       "id": "copenhagen",
       "type": "primary",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "coord": [
         55.680737,
         12.605372
@@ -42,9 +42,9 @@
       ]
     },
     {
-      "id": "copenhagen",
+      "id": "copenhagen2",
       "name": "Copenhagen",
-      "city": "Copenhagen",
+      "city": "geon:2618425",
       "region": "eunuts3:DK011",
       "coord": [
         55.6876549,

@@ -24,7 +24,7 @@
       "id": "poznan",
       "type": "primary",
       "name": "Poznań",
-      "city": "Poznań",
+      "city": "geon:3088171",
       "coord": [
         52.398956,
         16.933146
@@ -34,7 +34,7 @@
     {
       "id": "gorzow",
       "name": "Gorzów",
-      "city": "Gorzów",
+      "city": "geon:3098722",
       "region": "eunuts3:PL431",
       "coord": [
         52.731957,

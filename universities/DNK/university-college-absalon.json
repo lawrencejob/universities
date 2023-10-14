@@ -23,7 +23,7 @@
       "id": "soro",
       "type": "primary",
       "name": "Sorø",
-      "city": "Sorø",
+      "city": "geon:2612862",
       "coord": [
         55.439785,
         11.557509
@@ -33,7 +33,7 @@
     {
       "id": "roskilde",
       "name": "Roskilde",
-      "city": "Roskilde",
+      "city": "geon:2614481",
       "region": "eunuts3:DK021",
       "coord": [
         55.65078,
@@ -43,7 +43,7 @@
     {
       "id": "slagelse",
       "name": "Slagelse",
-      "city": "Slagelse",
+      "city": "geon:2613460",
       "region": "eunuts3:DK022",
       "coord": [
         55.402798,
@@ -53,7 +53,7 @@
     {
       "id": "holbaek",
       "name": "Holbæk",
-      "city": "Holbæk",
+      "city": "geon:2620147",
       "region": "eunuts3:DK022",
       "coord": [
         55.711412,
@@ -63,7 +63,7 @@
     {
       "id": "kalundborg",
       "name": "Kalundborg",
-      "city": "Kalundborg",
+      "city": "geon:2612862",
       "region": "eunuts3:DK021",
       "coord": [
         55.4446,
@@ -73,7 +73,7 @@
     {
       "id": "naestved",
       "name": "Næstved",
-      "city": "Næstved",
+      "city": "geon:2616038",
       "region": "eunuts3:DK022",
       "coord": [
         55.236403,
@@ -83,7 +83,7 @@
     {
       "id": "vordingborg",
       "name": "Vordingborg",
-      "city": "Vordingborg",
+      "city": "geon:2616038",
       "region": "eunuts3:DK021",
       "coord": [
         55.20545,
@@ -93,7 +93,7 @@
     {
       "id": "nykobing-falste",
       "name": "Nykøbing Falste",
-      "city": "Nykøbing Falste",
+      "city": "geon:2615961",
       "region": "eunuts3:DK022",
       "coord": [
         54.764648,

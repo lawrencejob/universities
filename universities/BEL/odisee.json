@@ -23,7 +23,7 @@
       "id": "brussels",
       "type": "primary",
       "name": "Brussels",
-      "city": "Brussels",
+      "city": "geon:2800866",
       "coord": [
         50.84895,
         4.356442
@@ -33,7 +33,7 @@
     {
       "id": "gent",
       "name": "Gent",
-      "city": "Gent",
+      "city": "geon:2797656",
       "region": "eunuts3:BE234",
       "coord": [
         51.061153,
@@ -43,7 +43,7 @@
     {
       "id": "dilbeek",
       "name": "Dilbeek",
-      "city": "Dilbeek",
+      "city": "geon:2800866",
       "region": "eunuts3:BE241",
       "coord": [
         50.866839,
@@ -53,7 +53,7 @@
     {
       "id": "aalst",
       "name": "Aalst",
-      "city": "Aalst",
+      "city": "geon:2803448",
       "region": "eunuts3:BE231",
       "coord": [
         50.932478,
@@ -63,7 +63,7 @@
     {
       "id": "sint-niklaas",
       "name": "Sint-Niklaas",
-      "city": "Sint-Niklaas",
+      "city": "geon:2786578",
       "region": "eunuts3:BE236",
       "coord": [
         51.161398,

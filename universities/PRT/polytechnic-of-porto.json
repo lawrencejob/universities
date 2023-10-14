@@ -24,7 +24,7 @@
       "id": "porto",
       "type": "primary",
       "name": "Porto",
-      "city": "Porto",
+      "city": "geon:2735943",
       "coord": [
         41.18097,
         -8.597604
@@ -34,7 +34,7 @@
     {
       "id": "margaride",
       "name": "Margaride",
-      "city": "Margaride",
+      "city": "geon:2737914",
       "region": "eunuts3:PT11C",
       "coord": [
         41.36685,

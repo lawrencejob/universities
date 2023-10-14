@@ -25,7 +25,7 @@
       "id": "sofia",
       "type": "primary",
       "name": "Sofia",
-      "city": "Sofia",
+      "city": "geon:727011",
       "coord": [
         42.657061,
         23.355109
@@ -35,7 +35,7 @@
     {
       "id": "plovdiv",
       "name": "Plovdiv",
-      "city": "Plovdiv",
+      "city": "geon:728193",
       "region": "eunuts3:BG421",
       "coord": [
         42.1382,
@@ -45,7 +45,7 @@
     {
       "id": "sliven",
       "name": "Sliven",
-      "city": "Sliven",
+      "city": "geon:727079",
       "region": "eunuts3:BG342",
       "coord": [
         42.675614,
@@ -55,7 +55,7 @@
     {
       "id": "stara-zagora",
       "name": "Stara Zagora",
-      "city": "Stara Zagora",
+      "city": "geon:726848",
       "region": "eunuts3:BG344",
       "coord": [
         42.422118,

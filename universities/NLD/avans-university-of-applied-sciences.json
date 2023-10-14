@@ -23,7 +23,7 @@
       "id": "breda",
       "type": "primary",
       "name": "Breda",
-      "city": "Breda",
+      "city": "geon:2758401",
       "coord": [
         51.584534,
         4.794808
@@ -33,7 +33,7 @@
     {
       "id": "tilburg",
       "name": "Tilburg",
-      "city": "Tilburg",
+      "city": "geon:2746301",
       "region": "eunuts3:NL412",
       "coord": [
         51.561882,
@@ -43,7 +43,7 @@
     {
       "id": "s-hertogenbosch",
       "name": "’s-Hertogenbosch",
-      "city": "’s-Hertogenbosch",
+      "city": "geon:2747351",
       "region": "eunuts3:NL413",
       "coord": [
         51.702151,

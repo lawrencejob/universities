@@ -23,7 +23,7 @@
       "id": "krakow",
       "type": "primary",
       "name": "Kraków",
-      "city": "Kraków",
+      "city": "geon:3094802",
       "coord": [
         50.060166,
         19.93214
@@ -33,7 +33,7 @@
     {
       "id": "wroclaw",
       "name": "Wrocław",
-      "city": "Wrocław",
+      "city": "geon:3081368",
       "region": "eunuts3:PL514",
       "coord": [
         51.112028,
@@ -43,7 +43,7 @@
     {
       "id": "bytom",
       "name": "Bytom",
-      "city": "Bytom",
+      "city": "geon:3101950",
       "region": "eunuts3:PL228",
       "coord": [
         50.350041,

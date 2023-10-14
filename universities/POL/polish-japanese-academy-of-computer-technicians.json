@@ -24,7 +24,7 @@
       "id": "warszawa",
       "type": "primary",
       "name": "Warszawa",
-      "city": "Warszawa",
+      "city": "geon:756135",
       "coord": [
         52.223913,
         20.993951
@@ -34,7 +34,7 @@
     {
       "id": "gdansk",
       "name": "Gdańsk",
-      "city": "Gdańsk",
+      "city": "geon:3099434",
       "region": "eunuts3:PL633",
       "coord": [
         54.331743,
@@ -44,7 +44,7 @@
     {
       "id": "bytom",
       "name": "Bytom",
-      "city": "Bytom",
+      "city": "geon:3101950",
       "region": "eunuts3:PL228",
       "coord": [
         50.353485,

@@ -23,7 +23,7 @@
       "id": "magdeburg",
       "type": "primary",
       "name": "Magdeburg",
-      "city": "Magdeburg",
+      "city": "geon:2874545",
       "coord": [
         52.141692,
         11.67544
@@ -33,7 +33,7 @@
     {
       "id": "stendal",
       "name": "Stendal",
-      "city": "Stendal",
+      "city": "geon:2827479",
       "region": "eunuts3:DEE0D",
       "coord": [
         52.614466,

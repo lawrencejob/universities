@@ -24,7 +24,7 @@
       "id": "bergen",
       "type": "primary",
       "name": "Bergen",
-      "city": "Bergen",
+      "city": "geon:3161732",
       "coord": [
         60.408412,
         5.325719
@@ -34,7 +34,7 @@
     {
       "id": "kristiansand",
       "name": "Kristiansand",
-      "city": "Kristiansand",
+      "city": "geon:3149318",
       "region": "eunuts3:NO092",
       "coord": [
         58.174396,
@@ -44,7 +44,7 @@
     {
       "id": "oslo",
       "name": "Oslo",
-      "city": "Oslo",
+      "city": "geon:3143244",
       "region": "eunuts3:NO081",
       "coord": [
         59.919361,

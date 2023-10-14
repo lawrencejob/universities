@@ -23,7 +23,7 @@
       "id": "lamia",
       "type": "primary",
       "name": "Lamia",
-      "city": "Lamia",
+      "city": "geon:258620",
       "coord": [
         38.875416,
         22.437498
@@ -33,7 +33,7 @@
     {
       "id": "chalkida",
       "name": "Chalkida",
-      "city": "Chalkida",
+      "city": "geon:260133",
       "region": "eunuts3:EL642",
       "coord": [
         38.570243,

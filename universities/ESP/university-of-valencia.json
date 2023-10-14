@@ -24,7 +24,7 @@
       "id": "valencia",
       "type": "primary",
       "name": "València",
-      "city": "València",
+      "city": "geon:2509954",
       "coord": [
         39.479612,
         -0.364345
@@ -34,7 +34,7 @@
     {
       "id": "castello-de-la-plana",
       "name": "Castelló de la Plana",
-      "city": "Castelló de la Plana",
+      "city": "geon:2519752",
       "region": "eunuts3:ES522",
       "coord": [
         39.999864,

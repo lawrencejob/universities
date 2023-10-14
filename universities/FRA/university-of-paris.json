@@ -24,7 +24,7 @@
       "id": "paris",
       "type": "primary",
       "name": "Paris",
-      "city": "Paris",
+      "city": "geon:2988507",
       "coord": [
         48.853969,
         2.332715
@@ -34,7 +34,7 @@
     {
       "id": "boulogne-billancourt",
       "name": "Boulogne-Billancourt",
-      "city": "Boulogne-Billancourt",
+      "city": "geon:2988507",
       "region": "eunuts3:FR105",
       "coord": [
         48.83333331,
@@ -44,7 +44,7 @@
     {
       "id": "chambon-la-foret",
       "name": "Chambon-la-Forêt",
-      "city": "Chambon-la-Forêt",
+      "city": "geon:2980291",
       "region": "eunuts3:FRB06",
       "coord": [
         45.392213,
@@ -54,7 +54,7 @@
     {
       "id": "champs-sur-marne",
       "name": "Champs-sur-Marne",
-      "city": "Champs-sur-Marne",
+      "city": "geon:3027014",
       "region": "eunuts3:FR102",
       "coord": [
         48.852163,
@@ -64,7 +64,7 @@
     {
       "id": "fontainebleau",
       "name": "Fontainebleau",
-      "city": "Fontainebleau",
+      "city": "geon:3018074",
       "region": "eunuts3:FR102",
       "coord": [
         48.377183,
@@ -74,7 +74,7 @@
     {
       "id": "malakoff",
       "name": "Malakoff",
-      "city": "Malakoff",
+      "city": "geon:2990969",
       "region": "eunuts3:FR105",
       "coord": [
         47.213971,
@@ -84,7 +84,7 @@
     {
       "id": "montrouge",
       "name": "Montrouge",
-      "city": "Montrouge",
+      "city": "geon:2988507",
       "region": "eunuts3:FR105",
       "coord": [
         48.819581,
@@ -94,7 +94,7 @@
     {
       "id": "saint-maur-des-fosses",
       "name": "Saint-Maur-des-Fossés",
-      "city": "Saint-Maur-des-Fossés",
+      "city": "geon:2988507",
       "region": "eunuts3:FR101",
       "coord": [
         48.804122,

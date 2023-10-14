@@ -24,7 +24,7 @@
       "id": "mons",
       "type": "primary",
       "name": "Mons",
-      "city": "Mons",
+      "city": "geon:2790869",
       "coord": [
         50.46385,
         3.9527548
@@ -34,7 +34,7 @@
     {
       "id": "ath",
       "name": "Ath",
-      "city": "Ath",
+      "city": "geon:2803010",
       "region": "eunuts3:BE32A",
       "coord": [
         50.6227956,
@@ -44,7 +44,7 @@
     {
       "id": "charleroi",
       "name": "Charleroi",
-      "city": "Charleroi",
+      "city": "geon:2800481",
       "region": "eunuts3:BE32B",
       "coord": [
         50.4172111,
@@ -54,7 +54,7 @@
     {
       "id": "mouscron",
       "name": "Mouscron",
-      "city": "Mouscron",
+      "city": "geon:2790595",
       "region": "eunuts3:BE328",
       "coord": [
         50.7395958,
@@ -64,7 +64,7 @@
     {
       "id": "tournai",
       "name": "Tournai",
-      "city": "Tournai",
+      "city": "geon:2785341",
       "region": "eunuts3:BE328",
       "coord": [
         50.6093297,
@@ -74,7 +74,7 @@
     {
       "id": "morlanwelz",
       "name": "Morlanwelz",
-      "city": "Morlanwelz",
+      "city": "geon:2790697",
       "region": "eunuts3:BE32D",
       "coord": [
         50.4589675,

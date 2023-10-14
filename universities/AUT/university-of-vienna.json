@@ -24,7 +24,7 @@
       "id": "vienna",
       "type": "primary",
       "name": "Vienna",
-      "city": "Vienna",
+      "city": "geon:2761369",
       "coord": [
         48.213008,
         16.360939
@@ -74,7 +74,7 @@
     {
       "id": "baden-bei-wien",
       "name": "Baden bei Wien",
-      "city": "Baden bei Wien",
+      "city": "geon:2782067",
       "region": "eunuts3:AT127",
       "coord": [
         48.008343,

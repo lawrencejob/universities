@@ -25,7 +25,7 @@
       "id": "liege",
       "type": "primary",
       "name": "Liège",
-      "city": "Liège",
+      "city": "geon:2792413",
       "coord": [
         50.583055,
         5.559106
@@ -35,7 +35,7 @@
     {
       "id": "gembloux",
       "name": "Gembloux",
-      "city": "Gembloux",
+      "city": "geon:2797713",
       "region": "eunuts3:BE352",
       "coord": [
         50.5614718,
@@ -45,7 +45,7 @@
     {
       "id": "arlon",
       "name": "Arlon",
-      "city": "Arlon",
+      "city": "geon:2803073",
       "region": "eunuts3:BE341",
       "coord": [
         49.6795531,

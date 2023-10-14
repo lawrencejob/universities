@@ -25,7 +25,7 @@
       "id": "gliwice",
       "type": "primary",
       "name": "Gliwice",
-      "city": "Gliwice",
+      "city": "geon:3099230",
       "coord": [
         50.29081,
         18.674783
@@ -35,7 +35,7 @@
     {
       "id": "katowice",
       "name": "Katowice",
-      "city": "Katowice",
+      "city": "geon:3096472",
       "region": "eunuts3:PL22A",
       "coord": [
         50.25564,
@@ -45,7 +45,7 @@
     {
       "id": "zabrze",
       "name": "Zabrze",
-      "city": "Zabrze",
+      "city": "geon:3080985",
       "region": "eunuts3:PL229",
       "coord": [
         50.297155,

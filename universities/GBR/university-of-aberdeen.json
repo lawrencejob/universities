@@ -25,7 +25,7 @@
     {
       "id": "old-aberdeen",
       "name": "Old Aberdeen",
-      "city": "aberdeen",
+      "city": "geon:2657832",
       "type": "primary",
       "coord": [
         57.165,
@@ -35,7 +35,7 @@
     {
       "id": "foresterhill",
       "name": "Foresterhill",
-      "city": "aberdeen",
+      "city": "geon:2657832",
       "type": "primary",
       "coord": [
         57.156,
@@ -55,7 +55,7 @@
     {
       "id": "oceanlab",
       "name": "Oceanlab",
-      "city": "aberdeen",
+      "city": "geon:2650086",
       "type": "secondary",
       "coord": [
         57.325129,
@@ -65,7 +65,7 @@
     {
       "id": "qatar",
       "name": "Qatar",
-      "city": "doha",
+      "city": "geon:290030",
       "country": "QAT",
       "type": "partnership",
       "coord": [

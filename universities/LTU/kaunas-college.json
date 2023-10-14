@@ -23,7 +23,7 @@
       "id": "kaunas",
       "type": "primary",
       "name": "Kaunas",
-      "city": "Kaunas",
+      "city": "geon:598316",
       "coord": [
         54.920044,
         23.984164
@@ -33,7 +33,7 @@
     {
       "id": "druskininkai",
       "name": "Druskininkai",
-      "city": "Druskininkai",
+      "city": "geon:599757",
       "region": "eunuts3:LT021",
       "coord": [
         54.004943,
@@ -43,7 +43,7 @@
     {
       "id": "taurage",
       "name": "Taurage",
-      "city": "Taurage",
+      "city": "geon:593959",
       "region": "eunuts3:LT027",
       "coord": [
         55.250333,

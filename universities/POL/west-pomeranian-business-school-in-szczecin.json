@@ -24,7 +24,7 @@
       "id": "szczecin",
       "type": "primary",
       "name": "Szczecin",
-      "city": "Szczecin",
+      "city": "geon:3083829",
       "coord": [
         53.449065,
         14.492058
@@ -34,7 +34,7 @@
     {
       "id": "stargard",
       "name": "Stargard",
-      "city": "Stargard",
+      "city": "geon:3083829",
       "region": "eunuts3:PL428",
       "coord": [
         53.334775,

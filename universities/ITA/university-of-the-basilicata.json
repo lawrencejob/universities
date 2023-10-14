@@ -24,7 +24,7 @@
       "id": "potenza",
       "type": "primary",
       "name": "Potenza",
-      "city": "Potenza",
+      "city": "geon:3170027",
       "coord": [
         40.633633,
         15.807199
@@ -34,7 +34,7 @@
     {
       "id": "matera",
       "name": "Matera",
-      "city": "Matera",
+      "city": "geon:3173721",
       "region": "eunuts3:ITF52",
       "coord": [
         40.667934,

@@ -24,7 +24,7 @@
       "id": "ankara",
       "type": "primary",
       "name": "Ankara",
-      "city": "Ankara",
+      "city": "geon:323786",
       "coord": [
         39.894903,
         32.783803
@@ -34,7 +34,7 @@
     {
       "id": "guezelyurt",
       "name": "Güzelyurt",
-      "city": "Güzelyurt",
+      "city": "geon:146286",
       "region": "eunuts3:CY000",
       "coord": [
         35.2497003175105,

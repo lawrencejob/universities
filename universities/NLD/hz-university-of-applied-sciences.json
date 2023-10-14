@@ -24,7 +24,7 @@
       "id": "vlissingen",
       "type": "primary",
       "name": "Vlissingen",
-      "city": "Vlissingen",
+      "city": "geon:2745392",
       "coord": [
         51.449772,
         3.589565
@@ -34,7 +34,7 @@
     {
       "id": "roosendaal",
       "name": "Roosendaal",
-      "city": "Roosendaal",
+      "city": "geon:2747930",
       "region": "eunuts3:NL411",
       "coord": [
         51.528872,

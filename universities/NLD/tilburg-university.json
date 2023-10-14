@@ -25,7 +25,7 @@
       "id": "tilburg",
       "type": "primary",
       "name": "Tilburg",
-      "city": "Tilburg",
+      "city": "geon:2746301",
       "coord": [
         51.563141,
         5.041974
@@ -35,7 +35,7 @@
     {
       "id": "utrecht",
       "name": "Utrecht",
-      "city": "Utrecht",
+      "city": "geon:2745912",
       "region": "eunuts3:NL310",
       "coord": [
         52.087651,

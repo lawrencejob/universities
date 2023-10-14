@@ -24,7 +24,7 @@
       "id": "krakow",
       "type": "primary",
       "name": "Kraków",
-      "city": "Kraków",
+      "city": "geon:3094802",
       "coord": [
         50.055578,
         19.936675
@@ -34,7 +34,7 @@
     {
       "id": "tarnow",
       "name": "Tarnów",
-      "city": "Tarnów",
+      "city": "geon:757026",
       "region": "eunuts3:PL217",
       "coord": [
         50.014545,

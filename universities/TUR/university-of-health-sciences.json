@@ -23,7 +23,7 @@
       "id": "istanbul",
       "type": "primary",
       "name": "İstanbul",
-      "city": "İstanbul",
+      "city": "geon:745044",
       "coord": [
         41.004959,
         29.020546
@@ -33,7 +33,7 @@
     {
       "id": "ankara",
       "name": "Ankara",
-      "city": "Ankara",
+      "city": "geon:323786",
       "region": "eunuts3:TR510",
       "coord": [
         39.968486512995,
@@ -43,7 +43,7 @@
     {
       "id": "trabzon",
       "name": "Trabzon",
-      "city": "Trabzon",
+      "city": "geon:738648",
       "region": "eunuts3:TR901",
       "coord": [
         41.0059915939806,
@@ -53,7 +53,7 @@
     {
       "id": "adana",
       "name": "Adana",
-      "city": "Adana",
+      "city": "geon:325363",
       "region": "eunuts3:TR621",
       "coord": [
         37.0293360467677,
@@ -63,7 +63,7 @@
     {
       "id": "bursa",
       "name": "Bursa",
-      "city": "Bursa",
+      "city": "geon:750269",
       "region": "eunuts3:TR411",
       "coord": [
         40.269447710156,
@@ -73,7 +73,7 @@
     {
       "id": "erzurum",
       "name": "Erzurum",
-      "city": "Erzurum",
+      "city": "geon:315368",
       "region": "eunuts3:TRA11",
       "coord": [
         39.8875676153402,
@@ -83,7 +83,7 @@
     {
       "id": "izmir",
       "name": "İzmir",
-      "city": "İzmir",
+      "city": "geon:311046",
       "region": "eunuts3:TR310",
       "coord": [
         38.4547678386148,
@@ -93,7 +93,7 @@
     {
       "id": "kayseri",
       "name": "Kayseri",
-      "city": "Kayseri",
+      "city": "geon:308464",
       "region": "eunuts3:TR721",
       "coord": [
         38.7673581489707,

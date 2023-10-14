@@ -24,7 +24,7 @@
       "id": "kozani",
       "type": "primary",
       "name": "Kozani",
-      "city": "Kozani",
+      "city": "geon:735563",
       "coord": [
         40.302807,
         21.793186
@@ -34,7 +34,7 @@
     {
       "id": "florina",
       "name": "Florina",
-      "city": "Florina",
+      "city": "geon:736229",
       "region": "eunuts3:EL533",
       "coord": [
         40.801318,
@@ -42,9 +42,9 @@
       ]
     },
     {
-      "id": "florina",
+      "id": "florina2",
       "name": "Florina",
-      "city": "Florina",
+      "city": "geon:736229",
       "region": "eunuts3:EL533",
       "coord": [
         40.778539,
@@ -54,7 +54,7 @@
     {
       "id": "kastoria",
       "name": "Kastoria",
-      "city": "Kastoria",
+      "city": "geon:735927",
       "region": "eunuts3:EL532",
       "coord": [
         40.504761,
@@ -62,9 +62,9 @@
       ]
     },
     {
-      "id": "kozani",
+      "id": "kozani2",
       "name": "Kozani",
-      "city": "Kozani",
+      "city": "geon:735563",
       "region": "eunuts3:EL531",
       "coord": [
         40.322009,

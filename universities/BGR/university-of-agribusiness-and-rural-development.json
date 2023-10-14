@@ -25,7 +25,7 @@
       "id": "plovdiv",
       "type": "primary",
       "name": "Plovdiv",
-      "city": "Plovdiv",
+      "city": "geon:728193",
       "coord": [
         42.162524,
         24.744902
@@ -35,7 +35,7 @@
     {
       "id": "veliko-tarnovo",
       "name": "Veliko Tarnovo",
-      "city": "Veliko Tarnovo",
+      "city": "geon:725993",
       "region": "eunuts3:BG321",
       "coord": [
         43.074298,
@@ -45,7 +45,7 @@
     {
       "id": "ruse",
       "name": "Ruse",
-      "city": "Ruse",
+      "city": "geon:727523",
       "region": "eunuts3:BG323",
       "coord": [
         43.842829,

@@ -24,7 +24,7 @@
       "id": "erding",
       "type": "primary",
       "name": "Erding",
-      "city": "Erding",
+      "city": "geon:2929715",
       "coord": [
         48.310253,
         11.925775
@@ -34,7 +34,7 @@
     {
       "id": "ismaning",
       "name": "Ismaning",
-      "city": "Ismaning",
+      "city": "geon:2895643",
       "region": "eunuts3:DE21H",
       "coord": [
         48.229247,
@@ -44,7 +44,7 @@
     {
       "id": "berlin",
       "name": "Berlin",
-      "city": "Berlin",
+      "city": "geon:2950159",
       "region": "eunuts3:DE300",
       "coord": [
         52.523696,
@@ -54,7 +54,7 @@
     {
       "id": "treuchtlingen",
       "name": "Treuchtlingen",
-      "city": "Treuchtlingen",
+      "city": "geon:2821254",
       "region": "eunuts3:DE25C",
       "coord": [
         48.961442,
@@ -64,7 +64,7 @@
     {
       "id": "unna",
       "name": "Unna",
-      "city": "Unna",
+      "city": "geon:2820087",
       "region": "eunuts3:DEA5C",
       "coord": [
         51.552327,
@@ -74,7 +74,7 @@
     {
       "id": "neumarkt-in-der-oberpfalz",
       "name": "Neumarkt in der Oberpfalz",
-      "city": "Neumarkt in der Oberpfalz",
+      "city": "geon:2864549",
       "region": "eunuts3:DE236",
       "coord": [
         49.288512,

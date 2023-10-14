@@ -25,7 +25,7 @@
       "id": "turku",
       "type": "primary",
       "name": "Turku",
-      "city": "Turku",
+      "city": "geon:633679",
       "coord": [
         60.456297,
         22.285114
@@ -35,7 +35,7 @@
     {
       "id": "rauma",
       "name": "Rauma",
-      "city": "Rauma",
+      "city": "geon:639734",
       "region": "eunuts3:FI196",
       "coord": [
         61.131218,

@@ -24,7 +24,7 @@
       "id": "spittal-an-der-drau",
       "type": "primary",
       "name": "Spittal an der Drau",
-      "city": "Spittal an der Drau",
+      "city": "geon:2764786",
       "coord": [
         46.797385,
         13.501077
@@ -44,7 +44,7 @@
     {
       "id": "klagenfurt",
       "name": "Klagenfurt",
-      "city": "Klagenfurt",
+      "city": "geon:2774326",
       "region": "eunuts3:AT211",
       "coord": [
         46.610412,

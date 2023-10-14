@@ -24,7 +24,7 @@
       "id": "prague",
       "type": "primary",
       "name": "Prague",
-      "city": "Prague",
+      "city": "geon:3067696",
       "coord": [
         50.070055,
         14.408147
@@ -34,7 +34,7 @@
     {
       "id": "brno",
       "name": "Brno",
-      "city": "Brno",
+      "city": "geon:3078610",
       "region": "eunuts3:CZ063",
       "coord": [
         49.210241,
@@ -44,7 +44,7 @@
     {
       "id": "slezska-ostrava",
       "name": "Slezská Ostrava",
-      "city": "Slezská Ostrava",
+      "city": "geon:3068799",
       "region": "eunuts3:CZ080",
       "coord": [
         49.84406,

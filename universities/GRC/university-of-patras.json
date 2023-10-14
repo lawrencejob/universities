@@ -24,7 +24,7 @@
       "id": "patra",
       "type": "primary",
       "name": "Patra",
-      "city": "Patra",
+      "city": "geon:255683",
       "coord": [
         38.28923,
         21.785369
@@ -34,7 +34,7 @@
     {
       "id": "agrinio",
       "name": "Agrinio",
-      "city": "Agrinio",
+      "city": "geon:265560",
       "region": "eunuts3:EL631",
       "coord": [
         38.61236,

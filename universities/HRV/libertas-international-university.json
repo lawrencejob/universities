@@ -23,7 +23,7 @@
       "id": "zagreb",
       "type": "primary",
       "name": "Zagreb",
-      "city": "Zagreb",
+      "city": "geon:3186886",
       "coord": [
         45.815161,
         16.012595
@@ -33,7 +33,7 @@
     {
       "id": "kutina",
       "name": "Kutina",
-      "city": "Kutina",
+      "city": "geon:3196864",
       "region": "eunuts3:HR028",
       "coord": [
         45.486083,
@@ -43,7 +43,7 @@
     {
       "id": "dubrovnik",
       "name": "Dubrovnik",
-      "city": "Dubrovnik",
+      "city": "geon:3201047",
       "region": "eunuts3:HR037",
       "coord": [
         42.641665,

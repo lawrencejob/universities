@@ -24,7 +24,7 @@
       "id": "patra",
       "type": "primary",
       "name": "Patra",
-      "city": "Patra",
+      "city": "geon:255683",
       "coord": [
         38.220232,
         21.747341
@@ -34,7 +34,7 @@
     {
       "id": "pirgos",
       "name": "Pirgos",
-      "city": "Pirgos",
+      "city": "geon:255229",
       "region": "eunuts3:EL633",
       "coord": [
         37.669912,
