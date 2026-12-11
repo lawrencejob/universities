@@ -1,0 +1,45 @@
+{
+  "id": "lum-jean-monnet-university",
+  "name": "LUM Jean Monnet University",
+  "nameLocal": "Libera Università Mediterranea \"Jean Monnet\" – LUM",
+  "countryIsoAlpha3": "ITA",
+  "address": "Casamassima\n70010",
+  "city": "geon:3180133",
+  "region": "eunuts3:ITF47",
+  "coord": [
+    40.975836,
+    16.918723
+  ],
+  "founded": "1995",
+  "web": "http://www.lum.it",
+  "references": [
+    "eter:IT0016",
+    "ror:https://ror.org/03gskda23",
+    "whed:IAU-010946"
+  ],
+  "approximatePopulation": 3297,
+  "shortName": "LUM",
+  "campuses": [
+    {
+      "id": "casamassima",
+      "type": "primary",
+      "name": "Casamassima",
+      "city": "geon:3180133",
+      "coord": [
+        40.975836,
+        16.918723
+      ],
+      "region": "eunuts3:ITF47"
+    },
+    {
+      "id": "trani",
+      "name": "Trani",
+      "city": "geon:3165322",
+      "region": "eunuts3:ITF48",
+      "coord": [
+        41.279547,
+        16.407579
+      ]
+    }
+  ]
+}

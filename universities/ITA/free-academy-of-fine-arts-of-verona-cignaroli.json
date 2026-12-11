@@ -1,0 +1,19 @@
+{
+  "id": "free-academy-of-fine-arts-of-verona-cignaroli",
+  "name": "Free Academy of fine arts of VERONA \"Cignaroli\"",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di VERONA \"Cignaroli\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Verona\n37122",
+  "city": "geon:3164527",
+  "region": "eunuts3:ITH31",
+  "coord": [
+    45.434798,
+    10.992934
+  ],
+  "founded": "1764",
+  "web": "http://www.accademiacignaroli.it",
+  "references": [
+    "eter:IT0138"
+  ],
+  "approximatePopulation": 740
+}

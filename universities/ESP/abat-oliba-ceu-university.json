@@ -1,0 +1,22 @@
+{
+  "id": "abat-oliba-ceu-university",
+  "name": "Abat Oliba-CEU University",
+  "nameLocal": "Universitat Abat Oliba CEU",
+  "countryIsoAlpha3": "ESP",
+  "address": "Barcelona\n08022",
+  "city": "geon:3128760",
+  "region": "eunuts3:ES511",
+  "coord": [
+    41.409649,
+    2.126294
+  ],
+  "founded": "1973",
+  "web": "https://www.uaoceu.es/",
+  "references": [
+    "eter:ES0072",
+    "ror:https://ror.org/00vkhbp60",
+    "whed:IAU-019311"
+  ],
+  "approximatePopulation": 1944,
+  "shortName": "UAO"
+}

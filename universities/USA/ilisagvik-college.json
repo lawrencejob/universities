@@ -1,0 +1,16 @@
+{
+  "id": "ilisagvik-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ilisagvik College",
+  "address": "100 Stevenson Street\nBarrow\nAK\n99723",
+  "city": "Barrow",
+  "coord": [
+    71.324702,
+    -156.679486
+  ],
+  "web": "www.ilisagvik.edu/",
+  "references": [
+    "usunitid:434584",
+    "opeid:03461300"
+  ]
+}

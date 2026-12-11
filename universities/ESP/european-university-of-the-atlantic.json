@@ -1,0 +1,22 @@
+{
+  "id": "european-university-of-the-atlantic",
+  "name": "European University of the Atlantic",
+  "nameLocal": "Universidad Europea del Atlántico",
+  "countryIsoAlpha3": "ESP",
+  "address": "Santander\n39011",
+  "city": "geon:3109718",
+  "region": "eunuts3:ES130",
+  "coord": [
+    43.451792,
+    -3.875909
+  ],
+  "founded": "2013",
+  "web": "https://www.uneatlantico.es/",
+  "references": [
+    "eter:ES0081",
+    "ror:https://ror.org/048tesw25",
+    "whed:IAU-023452"
+  ],
+  "approximatePopulation": 4657,
+  "shortName": "UNEATLANTICO"
+}

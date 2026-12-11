@@ -1,0 +1,22 @@
+{
+  "id": "riga-graduate-school-of-law",
+  "name": "Riga Graduate School of Law",
+  "nameLocal": "Rigas Juridiska augstskola",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1010",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.959168,
+    24.10758
+  ],
+  "founded": "1998",
+  "web": "http://www.rgsl.edu.lv",
+  "references": [
+    "eter:LV0034",
+    "ror:https://ror.org/05wh3xd46",
+    "whed:IAU-014000"
+  ],
+  "approximatePopulation": 330,
+  "shortName": "RGSL"
+}

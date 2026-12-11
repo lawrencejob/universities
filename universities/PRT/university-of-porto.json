@@ -1,23 +1,22 @@
 {
   "id": "university-of-porto",
   "name": "University of Porto",
-  "shortName": "UP",
-  "web": "https://up.pt",
-  "founded": "1911",
-  "approximatePopulaton": 32586,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.14653,
-    -8.61572
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidade do Porto",
   "countryIsoAlpha3": "PRT",
-  "nearestCity": "Porto",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Porto\n4099-002",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.146882,
+    -8.615605
+  ],
+  "founded": "1911",
+  "web": "http://www.up.pt/",
+  "references": [
+    "eter:PT0012",
+    "ror:https://ror.org/05xxfer42",
+    "whed:IAU-018591",
+    "eualliance:INT6010"
+  ],
+  "approximatePopulation": 27203
 }

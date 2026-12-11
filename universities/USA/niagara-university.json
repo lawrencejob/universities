@@ -1,0 +1,16 @@
+{
+  "id": "niagara-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Niagara University",
+  "address": "Lewiston Road\nNiagara University\nNY\n14109",
+  "city": "geon:5128723",
+  "coord": [
+    43.137279,
+    -79.036689
+  ],
+  "web": "www.niagara.edu/",
+  "references": [
+    "usunitid:193973",
+    "opeid:00278800"
+  ]
+}

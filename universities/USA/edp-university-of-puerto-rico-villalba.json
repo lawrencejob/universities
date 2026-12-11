@@ -1,0 +1,17 @@
+{
+  "id": "edp-university-of-puerto-rico-villalba",
+  "countryIsoAlpha3": "PRI",
+  "name": "EDP University of Puerto Rico-Villalba",
+  "address": "Road #149, Km. 54.2 Barrio Villalba Arriba\nVillalba\nPR\n00766-2353",
+  "city": "geon:4568683",
+  "coord": [
+    18.109811,
+    -66.505648
+  ],
+  "web": "www.edpuniversity.edu/",
+  "system": "euopri-200530",
+  "references": [
+    "usunitid:492476",
+    "opeid:02165102"
+  ]
+}

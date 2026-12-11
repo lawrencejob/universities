@@ -1,0 +1,21 @@
+{
+  "id": "offenburg-university",
+  "name": "Offenburg University",
+  "nameLocal": "Hochschule Offenburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Offenburg\n77652",
+  "city": "geon:2857798",
+  "region": "eunuts3:DE134",
+  "coord": [
+    48.45886,
+    7.942086
+  ],
+  "founded": "1964",
+  "web": "http://www.fh-offenburg.de",
+  "references": [
+    "eter:DE0196",
+    "ror:https://ror.org/03zh5eq96",
+    "whed:IAU-007452"
+  ],
+  "approximatePopulation": 4346
+}

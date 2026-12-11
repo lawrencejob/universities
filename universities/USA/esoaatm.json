@@ -1,0 +1,19 @@
+{
+  "id": "esoaatm",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern School of Acupuncture and Traditional Medicine",
+  "address": "440 Franklin Street, Suite 500\nBloomfield\nNJ\n07003-3551",
+  "city": "geon:5101798",
+  "coord": [
+    40.79361,
+    -74.19716
+  ],
+  "alternativeNames": [
+    "ESATM"
+  ],
+  "web": "www.esatm.edu/",
+  "references": [
+    "usunitid:446224",
+    "opeid:03811300"
+  ]
+}

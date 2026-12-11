@@ -1,0 +1,16 @@
+{
+  "id": "summit-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Summit Christian College",
+  "address": "2025 21st Street\nGering\nNE\n69341",
+  "city": "geon:5695604",
+  "coord": [
+    41.829274,
+    -103.675715
+  ],
+  "web": "https://www.summitcc.edu/",
+  "references": [
+    "usunitid:181543",
+    "opeid:04240800"
+  ]
+}

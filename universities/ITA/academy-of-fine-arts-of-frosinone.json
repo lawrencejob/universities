@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-frosinone",
+  "name": "Academy of fine arts of Frosinone",
+  "nameLocal": "Accademia delle Belle Arti di Frosinone",
+  "countryIsoAlpha3": "ITA",
+  "address": "Frosinone\n03100",
+  "city": "geon:3176515",
+  "region": "eunuts3:ITI45",
+  "coord": [
+    41.640184,
+    13.349061
+  ],
+  "founded": "1973",
+  "web": "http://www.accademiabellearti.fr.it",
+  "references": [
+    "eter:IT0103",
+    "ror:https://ror.org/03ekjqb98"
+  ],
+  "approximatePopulation": 748
+}

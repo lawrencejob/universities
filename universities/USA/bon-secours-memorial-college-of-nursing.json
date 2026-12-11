@@ -1,0 +1,17 @@
+{
+  "id": "bon-secours-memorial-college-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Bon Secours Memorial College of Nursing",
+  "address": "8550 Magellan Parkway Suite 1100\nRichmond\nVA\n23227-1149",
+  "city": "geon:4781708",
+  "coord": [
+    37.646698,
+    -77.433569
+  ],
+  "web": "www.bsmcon.edu/",
+  "system": "bon-secours-mercy-health-200230",
+  "references": [
+    "usunitid:233356",
+    "opeid:01004300"
+  ]
+}

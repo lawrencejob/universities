@@ -1,0 +1,19 @@
+{
+  "id": "athenaeum-of-ohio",
+  "countryIsoAlpha3": "USA",
+  "name": "Athenaeum of Ohio",
+  "address": "6616 Beechmont Ave\nCincinnati\nOH\n45230-2091",
+  "city": "geon:4508722",
+  "coord": [
+    39.082926,
+    -84.371927
+  ],
+  "alternativeNames": [
+    "Mount St. Mary's Seminary & School of Theology"
+  ],
+  "web": "www.athenaeum.edu/",
+  "references": [
+    "usunitid:201140",
+    "opeid:00301300"
+  ]
+}

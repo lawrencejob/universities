@@ -1,23 +1,17 @@
 {
   "id": "cornell-university",
-  "name": "Cornell University",
-  "shortName": "Cornell",
-  "web": "https://cornell.edu",
-  "founded": "1865",
-  "approximatePopulaton": 23016,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.45355,
-    -76.47349
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Ithaca, NY",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Cornell University",
+  "address": "300 Day Hall\nIthaca\nNY\n14853",
+  "city": "geon:5122432",
+  "coord": [
+    42.4472,
+    -76.483084
+  ],
+  "web": "www.cornell.edu/",
+  "system": "cornell-university-200475",
+  "references": [
+    "usunitid:190415",
+    "opeid:00271100"
+  ]
 }

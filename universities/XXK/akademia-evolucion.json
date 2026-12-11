@@ -1,0 +1,19 @@
+{
+  "id": "akademia-evolucion",
+  "name": "Akademia Evolucion",
+  "nameLocal": "Akademia Evolucion",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "geon:786714",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.644175,
+    21.147107
+  ],
+  "founded": "2006",
+  "web": "http://www.akademiaevolucion.com/?fbclid=IwAR19zleJaR3HO_kUcysslKQ2ls_K8nA1hMBEVr7sSrErCpf5Kl58FmF17es",
+  "references": [
+    "eter:XK0015"
+  ],
+  "approximatePopulation": 216
+}

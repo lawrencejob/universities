@@ -1,0 +1,22 @@
+{
+  "id": "osmaniye-korkut-ata-university",
+  "name": "Osmaniye Korkut Ata University",
+  "nameLocal": "Osmaniye Korkut Ata Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Osmaniye\n88000",
+  "city": "geon:303195",
+  "region": "eunuts3:TR633",
+  "coord": [
+    37.039943,
+    36.222596
+  ],
+  "founded": "2007",
+  "web": "http://osmaniye.edu.tr/EN/",
+  "references": [
+    "eter:TR0086",
+    "ror:https://ror.org/03h8sa373",
+    "whed:IAU-013173"
+  ],
+  "approximatePopulation": 12041,
+  "shortName": "OKÜ"
+}

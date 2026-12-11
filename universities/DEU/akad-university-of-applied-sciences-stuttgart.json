@@ -1,0 +1,22 @@
+{
+  "id": "akad-university-of-applied-sciences-stuttgart",
+  "name": "AKAD University of Applied Sciences Stuttgart",
+  "nameLocal": "AKAD, Fachhochschule Stuttgart (Priv. Fern-FH für Berufstätige)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70469",
+  "city": "geon:2825297",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.792699,
+    9.182136
+  ],
+  "founded": "1959",
+  "web": "http://www.akad.de",
+  "references": [
+    "eter:DE0215",
+    "ror:https://ror.org/02a8wk986",
+    "whed:IAU-000226"
+  ],
+  "approximatePopulation": 5532,
+  "shortName": "AKAD"
+}

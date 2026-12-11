@@ -1,0 +1,16 @@
+{
+  "id": "united-international-college",
+  "countryIsoAlpha3": "USA",
+  "name": "United International College",
+  "address": "3130 Commerce Parkway\nMiramar\nFL\n33025-3943",
+  "city": "geon:4168139",
+  "coord": [
+    25.97989,
+    -80.283123
+  ],
+  "web": "www.uinternational.edu/",
+  "references": [
+    "usunitid:486354",
+    "opeid:04233200"
+  ]
+}

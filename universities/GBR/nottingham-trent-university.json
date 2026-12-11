@@ -1,14 +1,70 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "nottingham-trent-university",
+  "approximatePopulation": 35000,
   "countryIsoAlpha3": "GBR",
   "name": "Nottingham Trent University",
   "coord": [
-    52.956436,
-    -1.152077
+    52.95643,
+    -1.15207
   ],
-  "city": "nottingham",
+  "city": "geon:2641170",
   "address": "50 Shakespeare Street\nNottingham\nNG1 4FQ\nUnited Kingdom",
   "email": "vice-chancellors.office@ntu.ac.uk",
-  "UKPRN": "10004797",
-  "web": "https://www.ntu.ac.uk"
+  "web": "https://www.ntu.ac.uk",
+  "campuses": [
+    {
+      "id": "city",
+      "name": "City Campus",
+      "city": "geon:2641170",
+      "type": "primary",
+      "coord": [
+        52.958,
+        -1.154
+      ]
+    },
+    {
+      "id": "clifton",
+      "name": "Clifton Campus",
+      "type": "primary",
+      "city": "geon:2641170",
+      "coord": [
+        52.912,
+        -1.182
+      ]
+    },
+    {
+      "id": "brackenhurst",
+      "name": "Brackenhurst Campus",
+      "city": "geon:2641731",
+      "type": "secondary",
+      "coord": [
+        53.064,
+        -0.9613
+      ]
+    },
+    {
+      "id": "creative-quarter",
+      "name": "Creative Quarter Campus",
+      "city": "geon:2641170",
+      "type": "primary",
+      "coord": [
+        52.9539,
+        -1.138
+      ]
+    },
+    {
+      "id": "ntu-mansfield",
+      "name": "NTU in Mansfield",
+      "city": "geon:2643097",
+      "type": "secondary",
+      "coord": [
+        53.1209,
+        -1.19
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10004797"
+  ]
 }

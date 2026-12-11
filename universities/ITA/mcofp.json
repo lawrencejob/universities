@@ -1,0 +1,20 @@
+{
+  "id": "mcofp",
+  "name": "Music Conservatory of FERMO \"Giovambattista Pergolesi\"",
+  "nameLocal": "Conservatorio di FERMO \"Giovambattista Pergolesi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Fermo\n63900",
+  "city": "geon:3177099",
+  "region": "eunuts3:ITI35",
+  "coord": [
+    43.161772,
+    13.717096
+  ],
+  "founded": "1988",
+  "web": "http://www.conservatorio.net",
+  "references": [
+    "eter:IT0157",
+    "ror:https://ror.org/0022sh211"
+  ],
+  "approximatePopulation": 312
+}

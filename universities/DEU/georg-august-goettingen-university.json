@@ -1,0 +1,23 @@
+{
+  "id": "georg-august-goettingen-university",
+  "name": "Georg August Göttingen University",
+  "nameLocal": "Georg-August-Universität Göttingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Göttingen\n37073",
+  "city": "geon:2918632",
+  "region": "eunuts3:DE91C",
+  "coord": [
+    51.540688,
+    9.93719
+  ],
+  "founded": "1734",
+  "web": "http://www.uni-goettingen.de",
+  "references": [
+    "eter:DE0060",
+    "ror:https://ror.org/01y9bpm73",
+    "whed:IAU-006613",
+    "eualliance:INT6030"
+  ],
+  "approximatePopulation": 26189,
+  "shortName": "GAUG"
+}

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "bath-spa-university",
   "countryIsoAlpha3": "GBR",
   "name": "Bath Spa University",
@@ -6,9 +7,49 @@
     51.373209,
     -2.440912
   ],
-  "city": "bath",
+  "city": "geon:2656173",
   "address": "Newton Park\nNewton St Loe\nBath\nBA2 9BN\nUnited Kingdom",
   "email": "enquiries@bathspa.ac.uk",
-  "UKPRN": "10000571",
-  "web": "https://www.bathspa.ac.uk"
+  "web": "https://www.bathspa.ac.uk",
+  "campuses": [
+    {
+      "id": "newton-park",
+      "name": "newton-park",
+      "city": "geon:2656173",
+      "coord": [
+        51.3749,
+        -2.4393
+      ]
+    },
+    {
+      "id": "sion-hill",
+      "name": "sion-hill",
+      "city": "geon:2656173",
+      "coord": [
+        51.393,
+        -2.37119
+      ]
+    },
+    {
+      "id": "corsham-court",
+      "name": "corsham-court",
+      "city": "geon:2652318",
+      "coord": [
+        51.435,
+        -2.1823
+      ]
+    },
+    {
+      "id": "locksbrook",
+      "name": "locksbrook",
+      "city": "geon:2656173",
+      "coord": [
+        51.3822,
+        -2.3879
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10000571"
+  ]
 }

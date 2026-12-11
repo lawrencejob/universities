@@ -1,0 +1,17 @@
+{
+  "id": "provo-college-idaho-falls-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Provo College-Idaho Falls Campus",
+  "address": "1592 East 17th Street\nIdaho Falls\nID\n83404-3538",
+  "city": "geon:5596475",
+  "coord": [
+    43.481,
+    -112.00228
+  ],
+  "web": "https://www.eaglegatecollege.edu/locations/idaho-falls/",
+  "system": "unitek-information-systems-304780",
+  "references": [
+    "usunitid:496283",
+    "opeid:02360803"
+  ]
+}

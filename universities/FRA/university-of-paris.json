@@ -1,0 +1,105 @@
+{
+  "id": "university-of-paris",
+  "name": "University of Paris",
+  "nameLocal": "Université Paris Cité",
+  "countryIsoAlpha3": "FRA",
+  "address": "Paris\n75006",
+  "city": "geon:2988507",
+  "region": "eunuts3:FR101",
+  "coord": [
+    48.853969,
+    2.332715
+  ],
+  "founded": "2019",
+  "web": "http://u-paris.fr",
+  "references": [
+    "eter:FR0365",
+    "ror:https://ror.org/05f82e368",
+    "whed:IAU-026919",
+    "eualliance:INT6024"
+  ],
+  "approximatePopulation": 58272,
+  "campuses": [
+    {
+      "id": "paris",
+      "type": "primary",
+      "name": "Paris",
+      "city": "geon:2988507",
+      "coord": [
+        48.853969,
+        2.332715
+      ],
+      "region": "eunuts3:FR101"
+    },
+    {
+      "id": "boulogne-billancourt",
+      "name": "Boulogne-Billancourt",
+      "city": "geon:2988507",
+      "region": "eunuts3:FR105",
+      "coord": [
+        48.83333331,
+        2.258138
+      ]
+    },
+    {
+      "id": "chambon-la-foret",
+      "name": "Chambon-la-Forêt",
+      "city": "geon:2980291",
+      "region": "eunuts3:FRB06",
+      "coord": [
+        45.392213,
+        4.323314
+      ]
+    },
+    {
+      "id": "champs-sur-marne",
+      "name": "Champs-sur-Marne",
+      "city": "geon:3027014",
+      "region": "eunuts3:FR102",
+      "coord": [
+        48.852163,
+        2.605679
+      ]
+    },
+    {
+      "id": "fontainebleau",
+      "name": "Fontainebleau",
+      "city": "geon:3018074",
+      "region": "eunuts3:FR102",
+      "coord": [
+        48.377183,
+        2.79181
+      ]
+    },
+    {
+      "id": "malakoff",
+      "name": "Malakoff",
+      "city": "geon:2990969",
+      "region": "eunuts3:FR105",
+      "coord": [
+        47.213971,
+        -1.527771
+      ]
+    },
+    {
+      "id": "montrouge",
+      "name": "Montrouge",
+      "city": "geon:2988507",
+      "region": "eunuts3:FR105",
+      "coord": [
+        48.819581,
+        2.325501
+      ]
+    },
+    {
+      "id": "saint-maur-des-fosses",
+      "name": "Saint-Maur-des-Fossés",
+      "city": "geon:2988507",
+      "region": "eunuts3:FR101",
+      "coord": [
+        48.804122,
+        2.486212
+      ]
+    }
+  ]
+}

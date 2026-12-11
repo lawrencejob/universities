@@ -1,0 +1,16 @@
+{
+  "id": "talmudical-academy-new-jersey",
+  "countryIsoAlpha3": "USA",
+  "name": "Talmudical Academy-New Jersey",
+  "address": "868 Route 524\nAdelphia\nNJ\n07710",
+  "city": "geon:5098278",
+  "coord": [
+    40.217456,
+    -74.250167
+  ],
+  "web": "https://talmudicalacademynj.com/",
+  "references": [
+    "usunitid:186900",
+    "opeid:01198900"
+  ]
+}

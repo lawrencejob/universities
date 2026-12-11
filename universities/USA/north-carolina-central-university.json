@@ -1,0 +1,17 @@
+{
+  "id": "north-carolina-central-university",
+  "countryIsoAlpha3": "USA",
+  "name": "North Carolina Central University",
+  "address": "1801 Fayetteville Street\nDurham\nNC\n27707",
+  "city": "geon:4464368",
+  "coord": [
+    35.974237,
+    -78.898602
+  ],
+  "web": "https://www.nccu.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199157",
+    "opeid:00295000"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "leiden-university",
+  "name": "Leiden University",
+  "nameLocal": "Universiteit Leiden",
+  "countryIsoAlpha3": "NLD",
+  "address": "Leiden\n2311 EZ",
+  "city": "geon:2751773",
+  "region": "eunuts3:NL337",
+  "coord": [
+    52.157149,
+    4.485209
+  ],
+  "founded": "1575",
+  "web": "http://www.leidenuniv.nl/",
+  "references": [
+    "eter:NL0007",
+    "ror:https://ror.org/027bh9e22",
+    "whed:IAU-019859",
+    "eualliance:INT6033"
+  ],
+  "approximatePopulation": 32448,
+  "campuses": [
+    {
+      "id": "leiden",
+      "type": "primary",
+      "name": "Leiden",
+      "city": "geon:2751773",
+      "coord": [
+        52.157149,
+        4.485209
+      ],
+      "region": "eunuts3:NL337"
+    },
+    {
+      "id": "den-haag",
+      "name": "Den Haag",
+      "city": "geon:2747373",
+      "region": "eunuts3:NL332",
+      "coord": [
+        52.078737,
+        4.320055
+      ]
+    }
+  ]
+}

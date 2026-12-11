@@ -1,0 +1,19 @@
+{
+  "id": "united-states-military-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "United States Military Academy",
+  "address": "646 Swift Rd (ATTN: MASG)\nWest  Point\nNY\n10996-1905",
+  "city": "geon:5143966",
+  "coord": [
+    41.390479,
+    -73.956603
+  ],
+  "alternativeNames": [
+    "West Point"
+  ],
+  "web": "www.westpoint.edu/",
+  "references": [
+    "usunitid:197036",
+    "opeid:00289300"
+  ]
+}

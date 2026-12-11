@@ -1,0 +1,16 @@
+{
+  "id": "academy-for-jewish-religion-california",
+  "countryIsoAlpha3": "USA",
+  "name": "Academy for Jewish Religion-California",
+  "address": "574 Hilgard Avenue\nLos Angeles\nCA\n90024",
+  "city": "geon:5368361",
+  "coord": [
+    34.070281,
+    -118.438495
+  ],
+  "web": "www.ajrca.edu/",
+  "references": [
+    "usunitid:457271",
+    "opeid:04155500"
+  ]
+}

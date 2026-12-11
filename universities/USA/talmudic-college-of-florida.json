@@ -1,0 +1,19 @@
+{
+  "id": "talmudic-college-of-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "Talmudic College of Florida",
+  "address": "4000 Alton Rd\nMiami Beach\nFL\n33140-3854",
+  "city": "geon:4164138",
+  "coord": [
+    25.811996,
+    -80.136293
+  ],
+  "alternativeNames": [
+    "Talmudic University of Florida"
+  ],
+  "web": "www.talmudicu.edu/",
+  "references": [
+    "usunitid:137777",
+    "opeid:02508900"
+  ]
+}

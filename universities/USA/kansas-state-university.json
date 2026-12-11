@@ -1,0 +1,20 @@
+{
+  "id": "kansas-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Kansas State University",
+  "address": "919 Mid-Campus Drive, Anderson Hall\nManhattan\nKS\n66506",
+  "city": "geon:4274994",
+  "coord": [
+    39.188648,
+    -96.581077
+  ],
+  "alternativeNames": [
+    "K-State"
+  ],
+  "web": "www.k-state.edu/",
+  "system": "kansas-state-university-system-120010",
+  "references": [
+    "usunitid:155399",
+    "opeid:00192800"
+  ]
+}

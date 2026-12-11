@@ -1,0 +1,16 @@
+{
+  "id": "university-of-dallas",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Dallas",
+  "address": "1845 E Northgate Drive\nIrving\nTX\n75062-4736",
+  "city": "geon:4700168",
+  "coord": [
+    32.846221,
+    -96.919512
+  ],
+  "web": "www.udallas.edu/",
+  "references": [
+    "usunitid:224323",
+    "opeid:00365100"
+  ]
+}

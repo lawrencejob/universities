@@ -1,0 +1,114 @@
+{
+  "id": "dania-academy",
+  "name": "Dania Academy",
+  "nameLocal": "Erhvervsakademi Dania",
+  "countryIsoAlpha3": "DNK",
+  "address": "Randers\n8960",
+  "city": "geon:2615006",
+  "region": "eunuts3:DK042",
+  "coord": [
+    56.436453,
+    10.175311
+  ],
+  "founded": "2009",
+  "web": "https://eadania.com/",
+  "references": [
+    "eter:DK0025",
+    "ror:https://ror.org/03xj8qc33"
+  ],
+  "approximatePopulation": 2208,
+  "shortName": "EADANIA",
+  "campuses": [
+    {
+      "id": "randers",
+      "type": "primary",
+      "name": "Randers",
+      "city": "geon:2615006",
+      "coord": [
+        56.436453,
+        10.175311
+      ],
+      "region": "eunuts3:DK042"
+    },
+    {
+      "id": "hobro",
+      "name": "Hobro",
+      "city": "geon:2620167",
+      "region": "eunuts3:DK050",
+      "coord": [
+        56.632826,
+        9.8282
+      ]
+    },
+    {
+      "id": "skive",
+      "name": "Skive",
+      "city": "geon:2613731",
+      "region": "eunuts3:DK041",
+      "coord": [
+        56.554084,
+        9.022374
+      ]
+    },
+    {
+      "id": "hedensted",
+      "name": "Hedensted",
+      "city": "geon:2620583",
+      "region": "eunuts3:DK042",
+      "coord": [
+        55.78017,
+        9.723275
+      ]
+    },
+    {
+      "id": "hadsten",
+      "name": "Hadsten",
+      "city": "geon:2620956",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.33138,
+        10.05435
+      ]
+    },
+    {
+      "id": "viborg",
+      "name": "Viborg",
+      "city": "geon:2610319",
+      "region": "eunuts3:DK041",
+      "coord": [
+        56.453569,
+        9.401235
+      ]
+    },
+    {
+      "id": "grenaa",
+      "name": "Grenaa",
+      "city": "geon:2621230",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.41027,
+        10.88615
+      ]
+    },
+    {
+      "id": "silkeborg",
+      "name": "Silkeborg",
+      "city": "geon:2614030",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.18987,
+        9.552448
+      ]
+    },
+    {
+      "id": "horsens",
+      "name": "Horsens",
+      "city": "geon:2619771",
+      "region": "eunuts3:DK042",
+      "coord": [
+        55.85683,
+        9.847821
+      ]
+    }
+  ]
+}

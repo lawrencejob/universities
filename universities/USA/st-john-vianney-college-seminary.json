@@ -1,0 +1,19 @@
+{
+  "id": "st-john-vianney-college-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "St. John Vianney College Seminary",
+  "address": "2900 SW 87th Ave\nMiami\nFL\n33165-3244",
+  "city": "geon:4164138",
+  "coord": [
+    25.742579,
+    -80.337411
+  ],
+  "alternativeNames": [
+    "St. John Vianney College Seminary   St John Vianney College Seminary"
+  ],
+  "web": "www.sjvcs.edu/",
+  "references": [
+    "usunitid:137272",
+    "opeid:00807500"
+  ]
+}

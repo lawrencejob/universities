@@ -1,0 +1,16 @@
+{
+  "id": "wheaton-college-massachusetts",
+  "countryIsoAlpha3": "USA",
+  "name": "Wheaton College (Massachusetts)",
+  "address": "26 E Main St\nNorton\nMA\n02766-2322",
+  "city": "geon:4945911",
+  "coord": [
+    41.966637,
+    -71.183979
+  ],
+  "web": "www.wheatoncollege.edu/",
+  "references": [
+    "usunitid:168281",
+    "opeid:00222700"
+  ]
+}

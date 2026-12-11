@@ -1,0 +1,16 @@
+{
+  "id": "union-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Union College",
+  "address": "807 Union Street\nSchenectady\nNY\n12308-2311",
+  "city": "geon:5136454",
+  "coord": [
+    42.818097,
+    -73.928788
+  ],
+  "web": "www.union.edu/",
+  "references": [
+    "usunitid:196866",
+    "opeid:00288900"
+  ]
+}

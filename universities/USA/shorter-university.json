@@ -1,0 +1,19 @@
+{
+  "id": "shorter-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Shorter University",
+  "address": "315 Shorter Ave\nRome\nGA\n30165",
+  "city": "geon:4219762",
+  "coord": [
+    34.257543,
+    -85.196529
+  ],
+  "alternativeNames": [
+    "Shorter"
+  ],
+  "web": "https://www.shorter.edu/",
+  "references": [
+    "usunitid:140988",
+    "opeid:00159100"
+  ]
+}

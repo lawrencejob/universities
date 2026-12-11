@@ -1,0 +1,20 @@
+{
+  "id": "mircea-cel-batran-naval-academy",
+  "name": "\"Mircea Cel Batran\" Naval Academy",
+  "nameLocal": "Academia Navală \"Mircea cel Bătrân\" Constanța",
+  "countryIsoAlpha3": "ROU",
+  "address": "Constanța\n900218",
+  "city": "geon:680963",
+  "region": "eunuts3:RO223",
+  "coord": [
+    44.183062,
+    28.616453
+  ],
+  "founded": "1973",
+  "web": "http://www.anmb.ro",
+  "references": [
+    "eter:RO0017",
+    "ror:https://ror.org/00pzf4g66"
+  ],
+  "shortName": "ANMB"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "university-of-udine",
+  "name": "University of Udine",
+  "nameLocal": "Università degli Studi di UDINE",
+  "countryIsoAlpha3": "ITA",
+  "address": "Udine\n33100",
+  "city": "geon:3165072",
+  "region": "eunuts3:ITH42",
+  "coord": [
+    46.06599,
+    13.232478
+  ],
+  "founded": "1978",
+  "web": "http://www.uniud.it",
+  "references": [
+    "eter:IT0088",
+    "ror:https://ror.org/05ht0mh31",
+    "whed:IAU-018803"
+  ],
+  "approximatePopulation": 15870,
+  "shortName": "UNIUD",
+  "campuses": [
+    {
+      "id": "udine",
+      "type": "primary",
+      "name": "Udine",
+      "city": "geon:3165072",
+      "coord": [
+        46.06599,
+        13.232478
+      ],
+      "region": "eunuts3:ITH42"
+    },
+    {
+      "id": "pordenone",
+      "name": "Pordenone",
+      "city": "geon:3170147",
+      "region": "eunuts3:ITH41",
+      "coord": [
+        45.952278,
+        12.681078
+      ]
+    },
+    {
+      "id": "medea",
+      "name": "Medea",
+      "city": "Medea",
+      "region": "eunuts3:ITH43",
+      "coord": [
+        45.917028,
+        13.421903
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "university-of-findlay",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Findlay",
+  "address": "1000 North Main Street\nFindlay\nOH\n45840-3653",
+  "city": "geon:5153924",
+  "coord": [
+    41.053344,
+    -83.652313
+  ],
+  "web": "www.findlay.edu/",
+  "references": [
+    "usunitid:202763",
+    "opeid:00304500"
+  ]
+}

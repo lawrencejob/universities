@@ -1,0 +1,22 @@
+{
+  "id": "film-academy-of-miroslav-ondricek-in-pisek",
+  "name": "Film Academy of Miroslav Ondříček in Písek",
+  "nameLocal": "Filmová akademi Miroslava Ondříčka v Písku, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Písek\n397 01",
+  "city": "geon:3068293",
+  "region": "eunuts3:CZ031",
+  "coord": [
+    49.300452,
+    14.143919
+  ],
+  "founded": "2004",
+  "web": "http://www.filmovka.cz/",
+  "references": [
+    "eter:CZ0056",
+    "ror:https://ror.org/00jdhb158",
+    "whed:IAU-006342"
+  ],
+  "approximatePopulation": 170,
+  "shortName": "FAMO"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-rhode-island",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Rhode Island",
+  "address": "Green Hall, 35 Campus Avenue\nKingston\nRI\n02881",
+  "city": "geon:5223006",
+  "coord": [
+    41.484691,
+    -71.527356
+  ],
+  "alternativeNames": [
+    "URI"
+  ],
+  "web": "https://web.uri.edu/",
+  "system": "riboe-144010",
+  "references": [
+    "usunitid:217484",
+    "opeid:00341400"
+  ]
+}

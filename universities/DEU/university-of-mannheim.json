@@ -1,0 +1,23 @@
+{
+  "id": "university-of-mannheim",
+  "name": "University of Mannheim",
+  "nameLocal": "Universität Mannheim",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mannheim\n68131",
+  "city": "geon:2873891",
+  "region": "eunuts3:DE126",
+  "coord": [
+    49.483728,
+    8.46222
+  ],
+  "founded": "1946",
+  "web": "https://www.uni-mannheim.de/en/",
+  "references": [
+    "eter:DE0006",
+    "ror:https://ror.org/031bsb921",
+    "whed:IAU-019352",
+    "eualliance:INT6028"
+  ],
+  "approximatePopulation": 10905,
+  "shortName": "UMA"
+}

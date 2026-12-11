@@ -1,0 +1,16 @@
+{
+  "id": "calvary-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Calvary University",
+  "address": "15800 Calvary Road\nKansas City\nMO\n64147-1341",
+  "city": "geon:4393217",
+  "coord": [
+    38.839578,
+    -94.547927
+  ],
+  "web": "www.calvary.edu/",
+  "references": [
+    "usunitid:176789",
+    "opeid:00245000"
+  ]
+}

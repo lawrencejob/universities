@@ -1,0 +1,16 @@
+{
+  "id": "stonehill-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Stonehill College",
+  "address": "320 Washington Street\nEaston\nMA\n02357-6110",
+  "city": "geon:4931429",
+  "coord": [
+    42.05905,
+    -71.080632
+  ],
+  "web": "https://www.stonehill.edu/",
+  "references": [
+    "usunitid:167996",
+    "opeid:00221700"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "western-michigan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Michigan University",
+  "address": "1903 W Michigan Ave\nKalamazoo\nMI\n49008-5200",
+  "city": "geon:4997787",
+  "coord": [
+    42.282194,
+    -85.613759
+  ],
+  "alternativeNames": [
+    "WMU"
+  ],
+  "web": "https://wmich.edu/",
+  "references": [
+    "usunitid:172699",
+    "opeid:00233000"
+  ]
+}

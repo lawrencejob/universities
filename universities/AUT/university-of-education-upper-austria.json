@@ -1,0 +1,22 @@
+{
+  "id": "university-of-education-upper-austria",
+  "name": "University of Education, Upper Austria",
+  "nameLocal": "Pädagogische Hochschule Oberösterreich",
+  "countryIsoAlpha3": "AUT",
+  "address": "Linz\n4040",
+  "city": "geon:2772400",
+  "region": "eunuts3:AT312",
+  "coord": [
+    48.307679,
+    14.304722
+  ],
+  "founded": "2007",
+  "web": "http://www.ph-ooe.at/",
+  "references": [
+    "eter:AT0038",
+    "ror:https://ror.org/00jsec129",
+    "whed:IAU-027029"
+  ],
+  "approximatePopulation": 2055,
+  "shortName": "PH OÖ"
+}

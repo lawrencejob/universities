@@ -1,0 +1,16 @@
+{
+  "id": "columbia-central-university-yauco",
+  "countryIsoAlpha3": "PRI",
+  "name": "Columbia Central University-Yauco",
+  "address": "3 Betances St\nYauco\nPR\n00698",
+  "city": "geon:4568917",
+  "coord": [
+    18.037737,
+    -66.849127
+  ],
+  "web": "www.columbiacentral.edu/",
+  "references": [
+    "usunitid:404806",
+    "opeid:00890201"
+  ]
+}

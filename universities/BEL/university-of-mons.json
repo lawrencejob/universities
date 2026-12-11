@@ -1,0 +1,46 @@
+{
+  "id": "university-of-mons",
+  "name": "University of Mons",
+  "nameLocal": "Université de Mons",
+  "countryIsoAlpha3": "BEL",
+  "address": "Mons\n7000",
+  "city": "geon:2790869",
+  "region": "eunuts3:BE323",
+  "coord": [
+    50.4586454,
+    3.9521766
+  ],
+  "founded": "2009",
+  "web": "http://web.umons.ac.be/en/",
+  "references": [
+    "eter:BE0009",
+    "ror:https://ror.org/02qnnz951",
+    "whed:IAU-019622",
+    "eualliance:INT6032"
+  ],
+  "approximatePopulation": 8359,
+  "shortName": "UMONS",
+  "campuses": [
+    {
+      "id": "mons",
+      "type": "primary",
+      "name": "Mons",
+      "city": "geon:2790869",
+      "coord": [
+        50.4586454,
+        3.9521766
+      ],
+      "region": "eunuts3:BE323"
+    },
+    {
+      "id": "charleroi",
+      "name": "Charleroi",
+      "city": "geon:2800481",
+      "region": "eunuts3:BE32B",
+      "coord": [
+        50.4147175,
+        4.4508741
+      ]
+    }
+  ]
+}

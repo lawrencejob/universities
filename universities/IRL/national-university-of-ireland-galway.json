@@ -1,0 +1,23 @@
+{
+  "id": "national-university-of-ireland-galway",
+  "name": "National University of Ireland, Galway",
+  "nameLocal": "National University of Ireland, Galway",
+  "countryIsoAlpha3": "IRL",
+  "address": "Galway\nH91 TK33",
+  "city": "geon:2964180",
+  "region": "eunuts3:IE042",
+  "coord": [
+    53.277024,
+    -9.061486
+  ],
+  "founded": "1845",
+  "web": "http://www.nuigalway.ie",
+  "references": [
+    "eter:IE0003",
+    "ror:https://ror.org/03bea9k73",
+    "whed:IAU-013067",
+    "eualliance:INT6030"
+  ],
+  "approximatePopulation": 17500,
+  "shortName": "NUIG"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "universitat-politecnica-de-catalunya-barcelonatech",
+  "name": "Universitat Politècnica de Catalunya · BarcelonaTech",
+  "nameLocal": "Universitat Politècnica de Catalunya · BarcelonaTech",
+  "countryIsoAlpha3": "ESP",
+  "address": "Barcelona\n08000",
+  "city": "geon:3128760",
+  "region": "eunuts3:ES511",
+  "coord": [
+    41.387824,
+    2.169928
+  ],
+  "founded": "1971",
+  "web": "http://www.upc.edu",
+  "references": [
+    "eter:ES0020",
+    "ror:https://ror.org/03mb6wj31",
+    "whed:IAU-019359",
+    "eualliance:INT6015"
+  ],
+  "approximatePopulation": 28344,
+  "shortName": "UPC"
+}

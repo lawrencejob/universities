@@ -1,0 +1,19 @@
+{
+  "id": "howard-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Howard University",
+  "address": "2400 Sixth St NW\nWashington\nDC\n20059",
+  "city": "geon:4140963",
+  "coord": [
+    38.922392,
+    -77.018966
+  ],
+  "alternativeNames": [
+    "HU"
+  ],
+  "web": "www.howard.edu/",
+  "references": [
+    "usunitid:131520",
+    "opeid:00144800"
+  ]
+}

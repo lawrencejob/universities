@@ -1,0 +1,22 @@
+{
+  "id": "constantine-the-philosopher-university-in-nitra",
+  "name": "Constantine the Philosopher University in Nitra",
+  "nameLocal": "Univerzita Konštantína Filozofa v Nitre",
+  "countryIsoAlpha3": "SVK",
+  "address": "Nitra\n949 74",
+  "city": "geon:3058531",
+  "region": "eunuts3:SK023",
+  "coord": [
+    48.308405,
+    18.09142
+  ],
+  "founded": "1992",
+  "web": "http://www.ukf.sk/en/",
+  "references": [
+    "eter:SK0013",
+    "ror:https://ror.org/038dnay05",
+    "whed:IAU-020673"
+  ],
+  "approximatePopulation": 6715,
+  "shortName": "UKF"
+}

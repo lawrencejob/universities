@@ -1,0 +1,20 @@
+{
+  "id": "military-technical-academy-ferdinand-i",
+  "name": "Military Technical Academy \"Ferdinand I\"",
+  "nameLocal": "Academia Tehnică Militară din Bucureşti",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n050141",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.418187,
+    26.086409
+  ],
+  "founded": "1949",
+  "web": "http://www.mta.ro",
+  "references": [
+    "eter:RO0054",
+    "ror:https://ror.org/01tqmsq19"
+  ],
+  "shortName": "ATM"
+}

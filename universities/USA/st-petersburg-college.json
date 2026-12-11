@@ -1,0 +1,19 @@
+{
+  "id": "st-petersburg-college",
+  "countryIsoAlpha3": "USA",
+  "name": "St Petersburg College",
+  "address": "244 Second Ave. N\nSt. Petersburg\nFL\n33701",
+  "city": "geon:4171563",
+  "coord": [
+    27.773264,
+    -82.636587
+  ],
+  "alternativeNames": [
+    "SPC, Saint Petersburg College, St. Petersburg College"
+  ],
+  "web": "www.spcollege.edu/",
+  "references": [
+    "usunitid:137078",
+    "opeid:00152800"
+  ]
+}

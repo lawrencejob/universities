@@ -1,0 +1,16 @@
+{
+  "id": "mid-south-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Mid-South Christian College",
+  "address": "3097 Knight Road\nMemphis\nTN\n38118-3151",
+  "city": "geon:4641239",
+  "coord": [
+    35.064172,
+    -89.911799
+  ],
+  "web": "https://www.midsouthchristian.edu/",
+  "references": [
+    "usunitid:481225",
+    "opeid:04210200"
+  ]
+}

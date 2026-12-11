@@ -1,0 +1,55 @@
+{
+  "id": "vid-specialized-university",
+  "name": "VID Specialized University",
+  "nameLocal": "VID vitenskapelige høgskole",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n370",
+  "city": "geon:3143244",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.936609,
+    10.70565
+  ],
+  "founded": "2016",
+  "web": "https://www.vid.no/",
+  "references": [
+    "eter:NO0072",
+    "ror:https://ror.org/0191b3351",
+    "whed:IAU-024226"
+  ],
+  "approximatePopulation": 5292,
+  "shortName": "VID",
+  "campuses": [
+    {
+      "id": "oslo",
+      "type": "primary",
+      "name": "Oslo",
+      "city": "geon:3143244",
+      "coord": [
+        59.936609,
+        10.70565
+      ],
+      "region": "eunuts3:NO081"
+    },
+    {
+      "id": "fyllinsdalen",
+      "name": "Fyllinsdalen",
+      "city": "geon:3161732",
+      "region": "eunuts3:NO0A2",
+      "coord": [
+        60.361704,
+        5.292858
+      ]
+    },
+    {
+      "id": "sandnes",
+      "name": "Sandnes",
+      "city": "geon:3140321",
+      "region": "eunuts3:NO0A1",
+      "coord": [
+        58.853396,
+        5.738937
+      ]
+    }
+  ]
+}

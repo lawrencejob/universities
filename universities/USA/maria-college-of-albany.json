@@ -1,0 +1,16 @@
+{
+  "id": "maria-college-of-albany",
+  "countryIsoAlpha3": "USA",
+  "name": "Maria College of Albany",
+  "address": "700 New Scotland Ave\nAlbany\nNY\n12208",
+  "city": "geon:5106834",
+  "coord": [
+    42.657789,
+    -73.806287
+  ],
+  "web": "www.mariacollege.edu/",
+  "references": [
+    "usunitid:192785",
+    "opeid:00276300"
+  ]
+}

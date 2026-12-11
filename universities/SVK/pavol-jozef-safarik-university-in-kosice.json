@@ -1,0 +1,22 @@
+{
+  "id": "pavol-jozef-safarik-university-in-kosice",
+  "name": "Pavol Jozef Šafárik University in Košice",
+  "nameLocal": "Univerzita Pavla Jozefa Šafárika v Košiciach",
+  "countryIsoAlpha3": "SVK",
+  "address": "Košice\n041 80",
+  "city": "geon:724443",
+  "region": "eunuts3:SK042",
+  "coord": [
+    48.719015,
+    21.251462
+  ],
+  "founded": "1959",
+  "web": "http://www.upjs.sk",
+  "references": [
+    "eter:SK0002",
+    "ror:https://ror.org/039965637",
+    "whed:IAU-020677"
+  ],
+  "approximatePopulation": 6735,
+  "shortName": "UPJS"
+}

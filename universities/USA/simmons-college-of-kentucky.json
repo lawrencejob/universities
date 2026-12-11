@@ -1,0 +1,19 @@
+{
+  "id": "simmons-college-of-kentucky",
+  "countryIsoAlpha3": "USA",
+  "name": "Simmons College of Kentucky",
+  "address": "1018 South 7th Street\nLouisville\nKY\n40203-3322",
+  "city": "geon:4299276",
+  "coord": [
+    38.239519,
+    -85.764811
+  ],
+  "alternativeNames": [
+    "Simmons Bible College"
+  ],
+  "web": "https://www.simmonscollegeky.edu/",
+  "references": [
+    "usunitid:461759",
+    "opeid:04178000"
+  ]
+}

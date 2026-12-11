@@ -1,0 +1,19 @@
+{
+  "id": "clarks-summit-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Clarks Summit University",
+  "address": "538 Venard Rd\nClarks Summit\nPA\n18411-1250",
+  "city": "Clarks Summit",
+  "coord": [
+    41.495062,
+    -75.685472
+  ],
+  "alternativeNames": [
+    "BBC  BBC&S  Summit U  Summit University  BBC & S  BBS  Baptist Bible College of PA  Baptist Bible College  Baptist Bible Seminary  Baptist Bible College & Seminary  Baptist Bible College of Pennsylvania  Summit University of Pennsylvania  SU of Pennsylvania  Summit U  Summit U of Pennsylvania"
+  ],
+  "web": "https://www.clarkssummitu.edu/",
+  "references": [
+    "usunitid:211024",
+    "opeid:00267000"
+  ]
+}

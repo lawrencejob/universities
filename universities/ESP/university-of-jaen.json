@@ -1,0 +1,22 @@
+{
+  "id": "university-of-jaen",
+  "name": "University of Jaén",
+  "nameLocal": "Universidad de Jaén",
+  "countryIsoAlpha3": "ESP",
+  "address": "Jaén\n23000",
+  "city": "geon:2516395",
+  "region": "eunuts3:ES616",
+  "coord": [
+    37.788358,
+    -3.777176
+  ],
+  "founded": "1993",
+  "web": "http://www.ujaen.es",
+  "references": [
+    "eter:ES0006",
+    "ror:https://ror.org/0122p5f64",
+    "whed:IAU-017472"
+  ],
+  "approximatePopulation": 13797,
+  "shortName": "UJA"
+}

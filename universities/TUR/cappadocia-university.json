@@ -1,0 +1,45 @@
+{
+  "id": "cappadocia-university",
+  "name": "Cappadocia University",
+  "nameLocal": "Kapadokya Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Nevşehir\n50420",
+  "city": "geon:298326",
+  "region": "eunuts3:TR714",
+  "coord": [
+    38.58507,
+    34.901457
+  ],
+  "founded": "2005",
+  "web": "https://kapadokya.edu.tr",
+  "references": [
+    "eter:TR0170",
+    "ror:https://ror.org/01zx17h33",
+    "whed:IAU-026683"
+  ],
+  "approximatePopulation": 6426,
+  "shortName": "KÜN",
+  "campuses": [
+    {
+      "id": "nevsehir",
+      "type": "primary",
+      "name": "Nevşehir",
+      "city": "geon:298326",
+      "coord": [
+        38.58507,
+        34.901457
+      ],
+      "region": "eunuts3:TR714"
+    },
+    {
+      "id": "istanbul",
+      "name": "İstanbul",
+      "city": "geon:7628419",
+      "region": "eunuts3:TR100",
+      "coord": [
+        40.905437,
+        29.316845
+      ]
+    }
+  ]
+}

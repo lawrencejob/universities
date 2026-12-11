@@ -4,7 +4,7 @@
   "shortName": "TU",
   "web": "https://tottori-u.ac.jp",
   "founded": "1949",
-  "approximatePopulaton": 6040,
+  "approximatePopulation": 6040,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1849892"
 }

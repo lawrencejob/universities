@@ -1,0 +1,20 @@
+{
+  "id": "rio-hondo-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Rio Hondo College",
+  "address": "3600 Workman Mill Rd\nWhittier\nCA\n90601-1616",
+  "city": "geon:5409059",
+  "coord": [
+    34.019821,
+    -118.033506
+  ],
+  "alternativeNames": [
+    "RHCCD",
+    "RHC"
+  ],
+  "web": "www.riohondo.edu/",
+  "references": [
+    "usunitid:121886",
+    "opeid:00126900"
+  ]
+}

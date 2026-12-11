@@ -4,7 +4,7 @@
   "shortName": "OMSU",
   "web": "https://omsu.ru",
   "founded": "1974",
-  "approximatePopulaton": 7074,
+  "approximatePopulation": 7074,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1496153"
 }

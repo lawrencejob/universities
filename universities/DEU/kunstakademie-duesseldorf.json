@@ -1,0 +1,21 @@
+{
+  "id": "kunstakademie-duesseldorf",
+  "name": "Kunstakademie Düsseldorf",
+  "nameLocal": "Kunstakademie Düsseldorf",
+  "countryIsoAlpha3": "DEU",
+  "address": "Düsseldorf\n40213",
+  "city": "geon:2934246",
+  "region": "eunuts3:DEA11",
+  "coord": [
+    51.230426,
+    6.774895
+  ],
+  "founded": "1773",
+  "web": "http://www.kunstakademie-duesseldorf.de",
+  "references": [
+    "eter:DE0164",
+    "ror:https://ror.org/040d40q10",
+    "whed:IAU-010615"
+  ],
+  "approximatePopulation": 559
+}

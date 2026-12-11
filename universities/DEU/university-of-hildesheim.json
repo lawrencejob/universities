@@ -1,0 +1,21 @@
+{
+  "id": "university-of-hildesheim",
+  "name": "University of Hildesheim",
+  "nameLocal": "Stiftung Universität Hildesheim",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hildesheim\n31141",
+  "city": "geon:2904789",
+  "region": "eunuts3:DE925",
+  "coord": [
+    52.133454,
+    9.975549
+  ],
+  "founded": "1978",
+  "web": "http://www.uni-hildesheim.de",
+  "references": [
+    "eter:DE0064",
+    "ror:https://ror.org/02f9det96",
+    "whed:IAU-019341"
+  ],
+  "approximatePopulation": 8181
+}

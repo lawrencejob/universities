@@ -1,0 +1,20 @@
+{
+  "id": "regis-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Regis University",
+  "address": "3333 Regis Blvd\nDenver\nCO\n80221-1099",
+  "city": "geon:5419384",
+  "coord": [
+    39.788175,
+    -105.030756
+  ],
+  "alternativeNames": [
+    "Regis/Regis College/RU/Jesuit/Jesuit Denver Colorado/Regis Nursing/College of Computer & Information Science/College of Business & Economics/College of Contemporary Liberal Studies/RHCHP/Rangers/Regis U/Regis in Colorado/Rueckert-Hartman College for Health Professions/College of Computer & Information Sciences/College of Business & Economics/Anderson College of Business"
+  ],
+  "web": "https://www.regis.edu/",
+  "system": "regis-corporation-201160",
+  "references": [
+    "usunitid:127918",
+    "opeid:00136300"
+  ]
+}

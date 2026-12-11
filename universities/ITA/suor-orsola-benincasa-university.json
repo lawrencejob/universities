@@ -1,0 +1,45 @@
+{
+  "id": "suor-orsola-benincasa-university",
+  "name": "Suor Orsola Benincasa University",
+  "nameLocal": "Università degli Studi Suor Orsola Benincasa - NAPOLI",
+  "countryIsoAlpha3": "ITA",
+  "address": "Naples\n80135",
+  "city": "geon:3172394",
+  "region": "eunuts3:ITF33",
+  "coord": [
+    40.840952,
+    14.242676
+  ],
+  "founded": "1901",
+  "web": "http://www.unisob.na.it",
+  "references": [
+    "eter:IT0043",
+    "ror:https://ror.org/021k2cy37",
+    "whed:IAU-018810"
+  ],
+  "approximatePopulation": 9575,
+  "shortName": "UNISOB",
+  "campuses": [
+    {
+      "id": "naples",
+      "type": "primary",
+      "name": "Naples",
+      "city": "geon:3172394",
+      "coord": [
+        40.840952,
+        14.242676
+      ],
+      "region": "eunuts3:ITF33"
+    },
+    {
+      "id": "salerno",
+      "name": "Salerno",
+      "city": "geon:3168673",
+      "region": "eunuts3:ITF35",
+      "coord": [
+        40.6812,
+        14.759601
+      ]
+    }
+  ]
+}

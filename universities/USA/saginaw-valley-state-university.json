@@ -1,0 +1,16 @@
+{
+  "id": "saginaw-valley-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saginaw Valley State University",
+  "address": "7400 Bay Rd\nUniversity Center\nMI\n48710",
+  "city": "University Center",
+  "coord": [
+    43.51176,
+    -83.964273
+  ],
+  "web": "www.svsu.edu/",
+  "references": [
+    "usunitid:172051",
+    "opeid:00231400"
+  ]
+}

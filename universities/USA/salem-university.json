@@ -1,0 +1,16 @@
+{
+  "id": "salem-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Salem University",
+  "address": "223 W Main St\nSalem\nWV\n26426",
+  "city": "Salem",
+  "coord": [
+    39.288632,
+    -80.571767
+  ],
+  "web": "https://www.salemu.edu/",
+  "references": [
+    "usunitid:237783",
+    "opeid:00382000"
+  ]
+}

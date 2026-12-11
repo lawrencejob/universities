@@ -1,0 +1,20 @@
+{
+  "id": "apollonia-university-of-iasi",
+  "name": "\"Apollonia\" University of Iasi",
+  "nameLocal": "Universitatea Apollonia din Iași",
+  "countryIsoAlpha3": "ROU",
+  "address": "Iaşi\n700399",
+  "city": "geon:675810",
+  "region": "eunuts3:RO213",
+  "coord": [
+    47.157454,
+    27.59817
+  ],
+  "founded": "2002",
+  "web": "http://www.univapollonia.ro",
+  "references": [
+    "eter:RO0083",
+    "ror:https://ror.org/026mhap18",
+    "whed:IAU-019384"
+  ]
+}

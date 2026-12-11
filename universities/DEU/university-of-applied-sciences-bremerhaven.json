@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-sciences-bremerhaven",
+  "name": "University of Applied Sciences Bremerhaven",
+  "nameLocal": "Hochschule Bremerhaven",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bremerhaven\n27568",
+  "city": "geon:2944368",
+  "region": "eunuts3:DE502",
+  "coord": [
+    53.539781,
+    8.582038
+  ],
+  "founded": "1975",
+  "web": "http://www.hs-bremerhaven.de",
+  "references": [
+    "eter:DE0272",
+    "ror:https://ror.org/001yqrb02",
+    "whed:IAU-007373"
+  ],
+  "approximatePopulation": 2840
+}

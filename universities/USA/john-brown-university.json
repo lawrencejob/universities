@@ -1,0 +1,16 @@
+{
+  "id": "john-brown-university",
+  "countryIsoAlpha3": "USA",
+  "name": "John Brown University",
+  "address": "2000 W University St\nSiloam Springs\nAR\n72761",
+  "city": "geon:4131116",
+  "coord": [
+    36.189812,
+    -94.560283
+  ],
+  "web": "www.jbu.edu/",
+  "references": [
+    "usunitid:107141",
+    "opeid:00110000"
+  ]
+}

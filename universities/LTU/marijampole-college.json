@@ -1,0 +1,21 @@
+{
+  "id": "marijampole-college",
+  "name": "Marijampole College",
+  "nameLocal": "Marijampoles kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Marijampole\n68125",
+  "city": "geon:597231",
+  "region": "eunuts3:LT024",
+  "coord": [
+    54.53288,
+    23.350828
+  ],
+  "founded": "2001",
+  "web": "http://www.marko.lt",
+  "references": [
+    "eter:LT0030",
+    "ror:https://ror.org/050khj261"
+  ],
+  "approximatePopulation": null,
+  "shortName": "MK"
+}

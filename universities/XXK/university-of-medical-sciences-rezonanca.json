@@ -1,0 +1,20 @@
+{
+  "id": "university-of-medical-sciences-rezonanca",
+  "name": "University of Medical Sciences “Rezonanca”",
+  "nameLocal": "Universiteti i Shkencave Mjekësore “Rezonanca”",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "geon:786714",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.630892,
+    21.146278
+  ],
+  "founded": "2003",
+  "web": "https://rezonanca-rks.com/en/",
+  "references": [
+    "eter:XK0026"
+  ],
+  "approximatePopulation": 694,
+  "shortName": "USHMR"
+}

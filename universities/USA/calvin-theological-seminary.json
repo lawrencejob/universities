@@ -1,0 +1,16 @@
+{
+  "id": "calvin-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Calvin Theological Seminary",
+  "address": "3233 Burton St SE\nGrand Rapids\nMI\n49546-4387",
+  "city": "geon:4994358",
+  "coord": [
+    42.927951,
+    -85.586439
+  ],
+  "web": "www.calvinseminary.edu/",
+  "references": [
+    "usunitid:169099",
+    "opeid:00224200"
+  ]
+}

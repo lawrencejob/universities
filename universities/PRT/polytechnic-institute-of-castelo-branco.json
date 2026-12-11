@@ -1,0 +1,44 @@
+{
+  "id": "polytechnic-institute-of-castelo-branco",
+  "name": "Polytechnic Institute of Castelo Branco",
+  "nameLocal": "Instituto Politécnico de Castelo Branco",
+  "countryIsoAlpha3": "PRT",
+  "address": "Castelo Branco\n6000-084",
+  "city": "geon:2269514",
+  "region": "eunuts3:PT16H",
+  "coord": [
+    39.821424,
+    -7.498327
+  ],
+  "founded": "1979",
+  "web": "http://www.ipcb.pt",
+  "references": [
+    "eter:PT0018",
+    "ror:https://ror.org/004s18446",
+    "whed:IAU-008809"
+  ],
+  "approximatePopulation": 4417,
+  "campuses": [
+    {
+      "id": "castelo-branco",
+      "type": "primary",
+      "name": "Castelo Branco",
+      "city": "geon:2269514",
+      "coord": [
+        39.821424,
+        -7.498327
+      ],
+      "region": "eunuts3:PT16H"
+    },
+    {
+      "id": "idanha-a-nova",
+      "name": "Idanha-a-Nova",
+      "city": "Idanha-a-Nova",
+      "region": "eunuts3:PT16H",
+      "coord": [
+        39.922621,
+        -7.242362
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "tcsoppasd",
+  "countryIsoAlpha3": "USA",
+  "name": "The Chicago School of Professional Psychology at San Diego",
+  "address": "401 W. A Street at 1 Columbia Place\nSan Diego\nCA\n92101-7903",
+  "city": "geon:5391811",
+  "coord": [
+    32.718575,
+    -117.167054
+  ],
+  "web": "https://www.thechicagoschool.edu/san-diego/",
+  "system": "tcsopp-201460",
+  "references": [
+    "usunitid:491190",
+    "opeid:02155309"
+  ]
+}

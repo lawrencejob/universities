@@ -1,0 +1,16 @@
+{
+  "id": "buena-vista-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Buena Vista University",
+  "address": "610 W 4th St\nStorm Lake\nIA\n50588",
+  "city": "geon:4877655",
+  "coord": [
+    42.642255,
+    -95.208529
+  ],
+  "web": "https://www.bvu.edu/",
+  "references": [
+    "usunitid:153001",
+    "opeid:00184700"
+  ]
+}

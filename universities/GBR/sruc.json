@@ -1,10 +1,76 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "sruc",
   "countryIsoAlpha3": "GBR",
-  "name": "SRUC",
+  "name": "Scotland's Rural College (SRUC)",
   "coord": [
-    55.921623,
-    -3.176228
+    55.921,
+    -3.176
   ],
-  "city": "aberdeen"
+  "city": "geon:2650225",
+  "campuses": [
+    {
+      "id": "sruc-kings-buildings",
+      "name": "SRUC King's Buildings, Edinburgh",
+      "city": "geon:2650225",
+      "coord": [
+        55.9217,
+        -3.1772
+      ]
+    },
+    {
+      "id": "sruc-riverside",
+      "name": "SRUC Riverside, Ayr",
+      "city": "geon:2656708",
+      "coord": [
+        55.4581,
+        -4.6146
+      ]
+    },
+    {
+      "id": "sruc-barony",
+      "name": "SRUC Barony, Dumfries",
+      "city": "geon:2650798",
+      "coord": [
+        55.168,
+        -3.536
+      ]
+    },
+    {
+      "id": "sruc-craibstone",
+      "name": "SRUC Craibstone Estate, Aberdeen",
+      "city": "geon:2657832",
+      "coord": [
+        57.1851,
+        -2.2125
+      ]
+    },
+    {
+      "id": "sruc-elmwood",
+      "name": "SRUC Elmwood, Fife",
+      "city": "geon:2651698",
+      "coord": [
+        56.3194,
+        -3.031
+      ]
+    },
+    {
+      "id": "sruc-oatridge",
+      "name": "SRUC Oatridge, West Lothian",
+      "city": "geon:2650225",
+      "coord": [
+        55.9471,
+        -3.5145
+      ]
+    },
+    {
+      "id": "sruc-glasgow-queens-park",
+      "name": "Glasgow Queen's Park",
+      "city": "geon:2648579",
+      "coord": [
+        55.8303,
+        -4.2727
+      ]
+    }
+  ]
 }

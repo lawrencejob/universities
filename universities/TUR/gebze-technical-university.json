@@ -1,23 +1,22 @@
 {
   "id": "gebze-technical-university",
   "name": "Gebze Technical University",
-  "shortName": "GTU",
-  "web": "https://gtu.edu.tr",
-  "founded": "1992",
-  "approximatePopulaton": 7492,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.80913,
-    29.36498
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Gebze Teknik Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Gebze",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Gebze\n41400",
+  "city": "geon:747014",
+  "region": "eunuts3:TR421",
+  "coord": [
+    40.811602,
+    29.357952
+  ],
+  "founded": "1992",
+  "web": "http://www.gtu.edu.tr/",
+  "references": [
+    "eter:TR0047",
+    "ror:https://ror.org/01sdnnq10",
+    "whed:IAU-006601"
+  ],
+  "approximatePopulation": 7515,
+  "shortName": "GTU"
 }

@@ -1,0 +1,19 @@
+{
+  "id": "southern-california-university-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern California University of Health Sciences",
+  "address": "16200 East Amber Valley Drive\nWhittier\nCA\n90604",
+  "city": "geon:5409059",
+  "coord": [
+    33.922966,
+    -117.983401
+  ],
+  "alternativeNames": [
+    "Los Angeles College of Chiropractic"
+  ],
+  "web": "www.scuhs.edu/",
+  "references": [
+    "usunitid:117672",
+    "opeid:00122900"
+  ]
+}

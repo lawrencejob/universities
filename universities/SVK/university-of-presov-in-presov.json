@@ -1,0 +1,22 @@
+{
+  "id": "university-of-presov-in-presov",
+  "name": "University of Prešov in Prešov",
+  "nameLocal": "Prešovska Univerzita v Prešove",
+  "countryIsoAlpha3": "SVK",
+  "address": "Prešov\n080 01",
+  "city": "geon:723819",
+  "region": "eunuts3:SK041",
+  "coord": [
+    48.991279,
+    21.232846
+  ],
+  "founded": "1997",
+  "web": "http://www.unipo.sk",
+  "references": [
+    "eter:SK0003",
+    "ror:https://ror.org/02ndfsn03",
+    "whed:IAU-013727"
+  ],
+  "approximatePopulation": 8255,
+  "shortName": "PU"
+}

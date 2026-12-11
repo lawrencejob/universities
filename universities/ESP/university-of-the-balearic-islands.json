@@ -1,0 +1,45 @@
+{
+  "id": "university-of-the-balearic-islands",
+  "name": "University of the Balearic Islands",
+  "nameLocal": "Universitat de les Illes Balears",
+  "countryIsoAlpha3": "ESP",
+  "address": "Palma\n7000",
+  "city": "geon:2512989",
+  "region": "eunuts3:ES532",
+  "coord": [
+    39.641265,
+    2.645484
+  ],
+  "founded": "1978",
+  "web": "http://www.uib.cat",
+  "references": [
+    "eter:ES0012",
+    "ror:https://ror.org/03e10x626",
+    "whed:IAU-019322"
+  ],
+  "approximatePopulation": 13471,
+  "shortName": "UIB",
+  "campuses": [
+    {
+      "id": "palma",
+      "type": "primary",
+      "name": "Palma",
+      "city": "geon:2512989",
+      "coord": [
+        39.641265,
+        2.645484
+      ],
+      "region": "eunuts3:ES532"
+    },
+    {
+      "id": "alaior",
+      "name": "Alaior",
+      "city": "geon:2522259",
+      "region": "eunuts3:ES533",
+      "coord": [
+        39.934143,
+        4.140612
+      ]
+    }
+  ]
+}

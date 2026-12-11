@@ -1,0 +1,22 @@
+{
+  "id": "orientale-university-of-naples",
+  "name": "\"Orientale\" University of Naples",
+  "nameLocal": "Università degli Studi di NAPOLI \"L'Orientale\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Naples\n80121",
+  "city": "geon:3172394",
+  "region": "eunuts3:ITF33",
+  "coord": [
+    40.83723,
+    14.253126
+  ],
+  "founded": "1888",
+  "web": "http://www.unior.it/",
+  "references": [
+    "eter:IT0046",
+    "ror:https://ror.org/01q9h8k89",
+    "whed:IAU-018786"
+  ],
+  "approximatePopulation": 11496,
+  "shortName": "IUO"
+}

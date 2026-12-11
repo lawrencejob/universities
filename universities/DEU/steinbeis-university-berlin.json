@@ -1,0 +1,22 @@
+{
+  "id": "steinbeis-university-berlin",
+  "name": "Steinbeis University Berlin",
+  "nameLocal": "Steinbeis-Hochschule Berlin (Priv. H)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10247",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.509499,
+    13.473771
+  ],
+  "founded": "1998",
+  "web": "https://www.steinbeis-iec.de/en/steinbeis/steinbeis-university-berlin/",
+  "references": [
+    "eter:DE0035",
+    "ror:https://ror.org/03efsge90",
+    "whed:IAU-015858"
+  ],
+  "approximatePopulation": 7026,
+  "shortName": "SHB"
+}

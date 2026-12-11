@@ -1,0 +1,22 @@
+{
+  "id": "cyprus-institute",
+  "name": "The Cyprus Institute",
+  "nameLocal": "The Cyprus Institute",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n2121",
+  "city": "geon:146268",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.140909,
+    33.381263
+  ],
+  "founded": "2005",
+  "web": "http://www.cyi.ac.cy",
+  "references": [
+    "eter:CY0039",
+    "ror:https://ror.org/01q8k8p90",
+    "whed:IAU-016448"
+  ],
+  "approximatePopulation": 17,
+  "shortName": "CI."
+}

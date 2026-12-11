@@ -4,7 +4,7 @@
   "shortName": "UdeM",
   "web": "https://umontreal.ca",
   "founded": "1878",
-  "approximatePopulaton": 36774,
+  "approximatePopulation": 36774,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:6077243"
 }

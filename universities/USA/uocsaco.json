@@ -1,0 +1,20 @@
+{
+  "id": "uocsaco",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-System Administration Central Office",
+  "address": "1111 Franklin St\nOakland\nCA\n94607-5200",
+  "city": "geon:5378538",
+  "coord": [
+    37.802222,
+    -122.27134
+  ],
+  "alternativeNames": [
+    "UCOP"
+  ],
+  "web": "www.ucop.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:124557",
+    "opeid:00131100"
+  ]
+}

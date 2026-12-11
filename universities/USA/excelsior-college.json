@@ -1,0 +1,16 @@
+{
+  "id": "excelsior-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Excelsior College",
+  "address": "7 Columbia Cir\nAlbany\nNY\n12203-5159",
+  "city": "geon:5106834",
+  "coord": [
+    42.705487,
+    -73.862981
+  ],
+  "web": "www.excelsior.edu/",
+  "references": [
+    "usunitid:196680",
+    "opeid:00283400"
+  ]
+}

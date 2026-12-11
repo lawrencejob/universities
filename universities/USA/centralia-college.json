@@ -1,0 +1,17 @@
+{
+  "id": "centralia-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Centralia College",
+  "address": "600 Centralia College Blvd.\nCentralia\nWA\n98531-4099",
+  "city": "geon:5789683",
+  "coord": [
+    46.715017,
+    -122.960591
+  ],
+  "web": "www.centralia.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:234845",
+    "opeid:00377200"
+  ]
+}

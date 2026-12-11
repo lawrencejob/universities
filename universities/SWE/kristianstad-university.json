@@ -1,0 +1,22 @@
+{
+  "id": "kristianstad-university",
+  "name": "Kristianstad University",
+  "nameLocal": "Högskolan Kristianstad",
+  "countryIsoAlpha3": "SWE",
+  "address": "Kristianstad\n291 88",
+  "city": "geon:2699310",
+  "region": "eunuts3:SE224",
+  "coord": [
+    56.048501,
+    14.146265
+  ],
+  "founded": "1977",
+  "web": "http://www.hkr.se/en/",
+  "references": [
+    "eter:SE0028",
+    "ror:https://ror.org/00tkrft03",
+    "whed:IAU-007498"
+  ],
+  "approximatePopulation": 11398,
+  "shortName": "HKR"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "university-of-arizona-sierra-vista",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Arizona-Sierra Vista",
+  "address": "1140 North Colombo Avenue\nSierra Vista\nAZ\n85635",
+  "city": "geon:5314328",
+  "coord": [
+    31.567832,
+    -110.245117
+  ],
+  "references": [
+    "usunitid:487296",
+    "opeid:00108302"
+  ]
+}

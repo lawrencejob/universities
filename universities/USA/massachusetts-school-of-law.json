@@ -1,0 +1,16 @@
+{
+  "id": "massachusetts-school-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "Massachusetts School of Law",
+  "address": "500 Federal St Woodland Park\nAndover\nMA\n01810",
+  "city": "geon:4941720",
+  "coord": [
+    42.682106,
+    -71.19954
+  ],
+  "web": "www.mslaw.edu/",
+  "references": [
+    "usunitid:369002",
+    "opeid:03235300"
+  ]
+}

@@ -4,14 +4,14 @@
   "shortName": "Exon",
   "web": "https://www.exeter.ac.uk/",
   "founded": "1955",
-  "approximatePopulaton": 22435,
+  "approximatePopulation": 22435,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     50.73716,
     -3.53517
   ],
-  "city": "exeter",
+  "city": "geon:2649808",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Mail Room, The Old Library\nPrince of Wales Road\nExeter\nDevon\nEX4 4SB\nUnited Kingdom",
   "email": "sid@exeter.ac.uk",
-  "UKPRN": "10007792"
+  "references": [
+    "ukprn:10007792"
+  ]
 }

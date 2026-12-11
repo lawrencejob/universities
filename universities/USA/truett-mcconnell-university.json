@@ -1,0 +1,16 @@
+{
+  "id": "truett-mcconnell-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Truett McConnell University",
+  "address": "100 Alumni Dr\nCleveland\nGA\n30528",
+  "city": "Cleveland",
+  "coord": [
+    34.596306,
+    -83.748911
+  ],
+  "web": "https://truett.edu/",
+  "references": [
+    "usunitid:141237",
+    "opeid:00159700"
+  ]
+}

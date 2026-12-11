@@ -1,0 +1,44 @@
+{
+  "id": "rhine-waal-university-of-applied-sciences",
+  "name": "Rhine-Waal University of Applied Sciences",
+  "nameLocal": "Hochschule Rhein-Waal",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kleve\n47533",
+  "city": "geon:2887835",
+  "region": "eunuts3:DEA1B",
+  "coord": [
+    51.793383,
+    6.142848
+  ],
+  "founded": "2009",
+  "web": "http://www.hochschule-rhein-waal.de/en/",
+  "references": [
+    "eter:DE0419",
+    "ror:https://ror.org/04wdt0z89",
+    "whed:IAU-007460"
+  ],
+  "approximatePopulation": 6989,
+  "campuses": [
+    {
+      "id": "kleve",
+      "type": "primary",
+      "name": "Kleve",
+      "city": "geon:2887835",
+      "coord": [
+        51.793383,
+        6.142848
+      ],
+      "region": "eunuts3:DEA1B"
+    },
+    {
+      "id": "kamp-lintfort",
+      "name": "Kamp-Lintfort",
+      "city": "geon:2893264",
+      "region": "eunuts3:DEA1F",
+      "coord": [
+        51.500589,
+        6.545767
+      ]
+    }
+  ]
+}

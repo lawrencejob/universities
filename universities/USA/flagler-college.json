@@ -1,0 +1,19 @@
+{
+  "id": "flagler-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Flagler College",
+  "address": "74 King Street\nSaint Augustine\nFL\n32084",
+  "city": "geon:4170894",
+  "coord": [
+    29.892733,
+    -81.314887
+  ],
+  "alternativeNames": [
+    "Flagler"
+  ],
+  "web": "https://www.flagler.edu/",
+  "references": [
+    "usunitid:133711",
+    "opeid:00789300"
+  ]
+}

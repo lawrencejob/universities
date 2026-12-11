@@ -1,0 +1,22 @@
+{
+  "id": "university-of-foggia",
+  "name": "University of Foggia",
+  "nameLocal": "Università degli Studi di FOGGIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Foggia\n71100",
+  "city": "geon:3176885",
+  "region": "eunuts3:ITF46",
+  "coord": [
+    41.449875,
+    15.566522
+  ],
+  "founded": "1999",
+  "web": "http://www.unifg.it",
+  "references": [
+    "eter:IT0027",
+    "ror:https://ror.org/01xtv3204",
+    "whed:IAU-018778"
+  ],
+  "approximatePopulation": 12056,
+  "shortName": "UNIFG"
+}

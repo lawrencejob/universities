@@ -1,0 +1,16 @@
+{
+  "id": "appalachian-college-of-pharmacy",
+  "countryIsoAlpha3": "USA",
+  "name": "Appalachian College of Pharmacy",
+  "address": "1060 Dragon Road\nOakwood\nVA\n24631",
+  "city": "Oakwood",
+  "coord": [
+    37.211629,
+    -82.006195
+  ],
+  "web": "www.acp.edu/",
+  "references": [
+    "usunitid:449922",
+    "opeid:04180600"
+  ]
+}

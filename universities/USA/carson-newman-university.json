@@ -1,0 +1,16 @@
+{
+  "id": "carson-newman-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Carson-Newman University",
+  "address": "1646 S Russell Ave\nJefferson City\nTN\n37760",
+  "city": "geon:4632959",
+  "coord": [
+    36.122934,
+    -83.491709
+  ],
+  "web": "www.cn.edu/",
+  "references": [
+    "usunitid:219806",
+    "opeid:00348100"
+  ]
+}

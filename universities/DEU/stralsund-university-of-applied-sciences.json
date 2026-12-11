@@ -1,0 +1,22 @@
+{
+  "id": "stralsund-university-of-applied-sciences",
+  "name": "Stralsund University of Applied Sciences",
+  "nameLocal": "Hochschule Stralsund",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stralsund\n18435",
+  "city": "geon:2826287",
+  "region": "eunuts3:DE80L",
+  "coord": [
+    54.338933,
+    13.074133
+  ],
+  "founded": "1991",
+  "web": "https://www.hochschule-stralsund.de/",
+  "references": [
+    "eter:DE0295",
+    "ror:https://ror.org/04g99jx54",
+    "whed:IAU-004968"
+  ],
+  "approximatePopulation": 2422,
+  "shortName": "FH Stralsund"
+}

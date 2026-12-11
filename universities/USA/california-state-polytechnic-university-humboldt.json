@@ -1,0 +1,17 @@
+{
+  "id": "california-state-polytechnic-university-humboldt",
+  "countryIsoAlpha3": "USA",
+  "name": "California State Polytechnic University-Humboldt",
+  "address": "1 Harpst Street\nArcata\nCA\n95521-8299",
+  "city": "geon:5558953",
+  "coord": [
+    40.877481,
+    -124.078293
+  ],
+  "web": "www.humboldt.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:115755",
+    "opeid:00114900"
+  ]
+}

@@ -1,17 +1,16 @@
 {
   "id": "university-of-sheffield",
   "name": "The University of Sheffield",
-  "shortName": "N/A",
   "web": "https://www.sheffield.ac.uk/",
   "founded": "1905",
-  "approximatePopulaton": 27065,
+  "approximatePopulation": 27065,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     53.38094,
     -1.48794
   ],
-  "city": "sheffield",
+  "city": "geon:2638077",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +22,7 @@
   "campuses": [],
   "address": "Western Bank\nSheffield\nSouth Yorkshire\nS10 2TN\nUnited Kingdom",
   "email": "uso-admin@sheffield.ac.uk",
-  "UKPRN": "10007157"
+  "references": [
+    "ukprn:10007157"
+  ]
 }

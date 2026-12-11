@@ -1,0 +1,17 @@
+{
+  "id": "los-angeles-community-college-district-office",
+  "countryIsoAlpha3": "USA",
+  "name": "Los Angeles Community College District Office",
+  "address": "770 Wilshire Blvd\nLos Angeles\nCA\n90017",
+  "city": "geon:5368361",
+  "coord": [
+    34.048969,
+    -118.258047
+  ],
+  "web": "www.laccd.edu/",
+  "system": "laccd-106050",
+  "references": [
+    "usunitid:117681",
+    "opeid:00122100"
+  ]
+}

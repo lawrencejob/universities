@@ -1,0 +1,55 @@
+{
+  "id": "helmo-university-college",
+  "name": "HELMo University College",
+  "nameLocal": "Haute Ecole Libre Mosane",
+  "countryIsoAlpha3": "BEL",
+  "address": "Liège\n4101",
+  "city": "geon:2792413",
+  "region": "eunuts3:BE332",
+  "coord": [
+    50.6445277,
+    5.565953
+  ],
+  "founded": "2008",
+  "web": "http://www.helmo.be",
+  "references": [
+    "eter:BE0028",
+    "ror:https://ror.org/052x1x555",
+    "whed:IAU-007085"
+  ],
+  "approximatePopulation": 8826,
+  "shortName": "HELMo",
+  "campuses": [
+    {
+      "id": "liege",
+      "type": "primary",
+      "name": "Liège",
+      "city": "geon:2792413",
+      "coord": [
+        50.6445277,
+        5.565953
+      ],
+      "region": "eunuts3:BE332"
+    },
+    {
+      "id": "huy",
+      "name": "Huy",
+      "city": "geon:2795113",
+      "region": "eunuts3:BE331",
+      "coord": [
+        50.519097,
+        5.2422778
+      ]
+    },
+    {
+      "id": "verviers",
+      "name": "Verviers",
+      "city": "geon:2784821",
+      "region": "eunuts3:BE335",
+      "coord": [
+        50.591792,
+        5.8705103
+      ]
+    }
+  ]
+}

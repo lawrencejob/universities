@@ -1,0 +1,16 @@
+{
+  "id": "illinois-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Illinois College",
+  "address": "1101 West College Ave\nJacksonville\nIL\n62650-2299",
+  "city": "geon:4241704",
+  "coord": [
+    39.7313,
+    -90.246171
+  ],
+  "web": "www.ic.edu/",
+  "references": [
+    "usunitid:145691",
+    "opeid:00168800"
+  ]
+}

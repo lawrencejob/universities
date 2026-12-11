@@ -1,0 +1,19 @@
+{
+  "id": "istanbul-atlas-university",
+  "name": "İstanbul Atlas University",
+  "nameLocal": "Istanbul Atlas Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34408",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.09849086,
+    28.97995521
+  ],
+  "founded": "2018",
+  "web": "https://www.atlas.edu.tr/tr/",
+  "references": [
+    "eter:TR0214"
+  ],
+  "approximatePopulation": 904
+}

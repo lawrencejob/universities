@@ -1,0 +1,19 @@
+{
+  "id": "htsovss",
+  "name": "Higher Technical School of Vocational Studies - Subotica",
+  "nameLocal": "Visoka tehnička škola strukovnih studija Subotica",
+  "countryIsoAlpha3": "SRB",
+  "address": "Subotica\n24000",
+  "city": "geon:3189595",
+  "region": "eunuts3:RS125",
+  "coord": [
+    46.094508,
+    19.662099
+  ],
+  "founded": "m",
+  "web": "https://www.vts.su.ac.rs/en",
+  "references": [
+    "eter:RS0019"
+  ],
+  "approximatePopulation": 610
+}

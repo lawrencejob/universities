@@ -1,0 +1,22 @@
+{
+  "id": "karlsruhe-university-of-applied-sciences",
+  "name": "Karlsruhe University of Applied Sciences",
+  "nameLocal": "Hochschule Karsruhe - Technik und Wirtschaft",
+  "countryIsoAlpha3": "DEU",
+  "address": "Karlsruhe\n76133",
+  "city": "geon:2892794",
+  "region": "eunuts3:DE122",
+  "coord": [
+    49.015687,
+    8.391801
+  ],
+  "founded": "1878",
+  "web": "http://www.hs-karlsruhe.de",
+  "references": [
+    "eter:DE0191",
+    "ror:https://ror.org/01c0m1t63",
+    "whed:IAU-007440"
+  ],
+  "approximatePopulation": 7563,
+  "shortName": "HsKA"
+}

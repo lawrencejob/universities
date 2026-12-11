@@ -1,0 +1,20 @@
+{
+  "id": "university-of-puerto-rico-central-administration",
+  "countryIsoAlpha3": "PRI",
+  "name": "University of Puerto Rico-Central Administration",
+  "address": "Carr #1, Km 12.9 Terrenos Estacion Exp.  Agricola\nSan Juan\nPR\n00936-4984",
+  "city": "geon:4568127",
+  "coord": [
+    18.38959,
+    -66.056329
+  ],
+  "alternativeNames": [
+    "UPR-AC"
+  ],
+  "web": "www.upr.edu/",
+  "system": "university-of-puerto-rico-172020",
+  "references": [
+    "usunitid:243160",
+    "opeid:00394200"
+  ]
+}

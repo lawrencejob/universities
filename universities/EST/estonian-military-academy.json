@@ -1,0 +1,21 @@
+{
+  "id": "estonian-military-academy",
+  "name": "Estonian Military Academy",
+  "nameLocal": "Kaitseväe Akadeemia",
+  "countryIsoAlpha3": "EST",
+  "address": "Tartu\n51013",
+  "city": "geon:588335",
+  "region": "eunuts3:EE008",
+  "coord": [
+    58.373496,
+    26.722344
+  ],
+  "founded": "1998",
+  "web": "http://www.ksk.edu.ee",
+  "references": [
+    "eter:EE0031",
+    "ror:https://ror.org/04fj67t72"
+  ],
+  "approximatePopulation": 234,
+  "shortName": "KVA"
+}

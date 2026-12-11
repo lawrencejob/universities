@@ -1,0 +1,19 @@
+{
+  "id": "upper-valley-educators-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Upper Valley Educators Institute",
+  "address": "194 Dartmouth College Highway\nLebanon\nNH\n03766-1358",
+  "city": "geon:5088597",
+  "coord": [
+    43.637595,
+    -72.230822
+  ],
+  "alternativeNames": [
+    "UVEI, UVTI, UVTTP"
+  ],
+  "web": "www.uvei.edu/",
+  "references": [
+    "usunitid:440004",
+    "opeid:03437300"
+  ]
+}

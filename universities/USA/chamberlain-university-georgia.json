@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-georgia",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Georgia",
+  "address": "5775 Peachtree-Dunwoody Road, NE, Suite A100\nAtlanta\nGA\n30342",
+  "city": "geon:4180439",
+  "coord": [
+    33.911943,
+    -84.351949
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Atlanta"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:475732",
+    "opeid:00638511"
+  ]
+}

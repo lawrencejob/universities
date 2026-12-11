@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-st-poelten",
+  "name": "University of Applied Sciences St. Pölten",
+  "nameLocal": "Fachhochschule St. Pölten GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "St. Pölten\n3100",
+  "city": "geon:2766429",
+  "region": "eunuts3:AT123",
+  "coord": [
+    48.214041,
+    15.631899
+  ],
+  "founded": "1993",
+  "web": "https://www.fhstp.ac.at/",
+  "references": [
+    "eter:AT0051",
+    "ror:https://ror.org/039a2re55",
+    "whed:IAU-004967",
+    "eualliance:INT6025"
+  ],
+  "approximatePopulation": 3167
+}

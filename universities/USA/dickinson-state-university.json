@@ -1,0 +1,20 @@
+{
+  "id": "dickinson-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Dickinson State University",
+  "address": "291 Campus Drive\nDickinson\nND\n58601-4896",
+  "city": "geon:5688789",
+  "coord": [
+    46.882917,
+    -102.799679
+  ],
+  "alternativeNames": [
+    "DSU"
+  ],
+  "web": "www.dickinsonstate.edu/",
+  "system": "north-dakota-university-system-138010",
+  "references": [
+    "usunitid:200059",
+    "opeid:00298900"
+  ]
+}

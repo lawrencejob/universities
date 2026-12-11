@@ -1,0 +1,20 @@
+{
+  "id": "antioch-university-santa-barbara",
+  "countryIsoAlpha3": "USA",
+  "name": "Antioch University-Santa Barbara",
+  "address": "602 Anacapa Street\nSanta Barbara\nCA\n93101",
+  "city": "geon:5392952",
+  "coord": [
+    34.419203,
+    -119.6958
+  ],
+  "alternativeNames": [
+    "AUSB"
+  ],
+  "web": "www.antiochsb.edu/",
+  "system": "antioch-university-200080",
+  "references": [
+    "usunitid:245847",
+    "opeid:00301003"
+  ]
+}

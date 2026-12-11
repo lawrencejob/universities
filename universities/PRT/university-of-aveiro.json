@@ -1,0 +1,56 @@
+{
+  "id": "university-of-aveiro",
+  "name": "University of Aveiro",
+  "nameLocal": "Universidade de Aveiro",
+  "countryIsoAlpha3": "PRT",
+  "address": "Aveiro\n3810-193",
+  "city": "geon:2742611",
+  "region": "eunuts3:PT16D",
+  "coord": [
+    40.6313888888889,
+    -8.6575
+  ],
+  "founded": "1973",
+  "web": "http://www.ua.pt",
+  "references": [
+    "eter:PT0003",
+    "ror:https://ror.org/00nt41z93",
+    "whed:IAU-018541",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 12747,
+  "shortName": "UA",
+  "campuses": [
+    {
+      "id": "aveiro",
+      "type": "primary",
+      "name": "Aveiro",
+      "city": "geon:2742611",
+      "coord": [
+        40.6313888888889,
+        -8.6575
+      ],
+      "region": "eunuts3:PT16D"
+    },
+    {
+      "id": "agueda",
+      "name": "Águeda",
+      "city": "geon:2743292",
+      "region": "eunuts3:PT16D",
+      "coord": [
+        40.574441,
+        -8.444112
+      ]
+    },
+    {
+      "id": "oliveira-de-azemeis",
+      "name": "Oliveira de Azeméis",
+      "city": "geon:2737046",
+      "region": "eunuts3:PT11A",
+      "coord": [
+        40.839092,
+        -8.476979
+      ]
+    }
+  ]
+}

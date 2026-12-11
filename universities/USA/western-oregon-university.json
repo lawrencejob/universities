@@ -1,0 +1,19 @@
+{
+  "id": "western-oregon-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Oregon University",
+  "address": "345 Monmouth Ave N\nMonmouth\nOR\n97361-1394",
+  "city": "geon:5741227",
+  "coord": [
+    44.852235,
+    -123.238309
+  ],
+  "alternativeNames": [
+    "Western Oregon State College"
+  ],
+  "web": "https://wou.edu/",
+  "references": [
+    "usunitid:210429",
+    "opeid:00320900"
+  ]
+}

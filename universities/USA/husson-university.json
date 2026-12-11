@@ -1,0 +1,19 @@
+{
+  "id": "husson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Husson University",
+  "address": "1 College Circle\nBangor\nME\n04401-2929",
+  "city": "geon:4957280",
+  "coord": [
+    44.829002,
+    -68.791476
+  ],
+  "alternativeNames": [
+    "Husson"
+  ],
+  "web": "www.husson.edu/",
+  "references": [
+    "usunitid:487524",
+    "opeid:00204300"
+  ]
+}

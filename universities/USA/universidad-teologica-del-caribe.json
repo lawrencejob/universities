@@ -1,0 +1,19 @@
+{
+  "id": "universidad-teologica-del-caribe",
+  "countryIsoAlpha3": "PRI",
+  "name": "Universidad Teologica del Caribe",
+  "address": "Road 848 Km. 0.5 Callejon Marquez, Bo. Saint Just\nTrujillo Alto\nPR\n00978-0901",
+  "city": "geon:4563243",
+  "coord": [
+    18.373928,
+    -66.010617
+  ],
+  "alternativeNames": [
+    "UTC"
+  ],
+  "web": "www.utcpr.edu/",
+  "references": [
+    "usunitid:241614",
+    "opeid:02335500"
+  ]
+}

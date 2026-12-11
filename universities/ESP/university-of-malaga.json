@@ -1,0 +1,22 @@
+{
+  "id": "university-of-malaga",
+  "name": "University of Málaga",
+  "nameLocal": "Universidad de Málaga",
+  "countryIsoAlpha3": "ESP",
+  "address": "Málaga\n29000",
+  "city": "geon:2514256",
+  "region": "eunuts3:ES617",
+  "coord": [
+    36.720004,
+    -4.416086
+  ],
+  "founded": "1972",
+  "web": "http://www.uma.es",
+  "references": [
+    "eter:ES0007",
+    "ror:https://ror.org/036b2ww28",
+    "whed:IAU-017529"
+  ],
+  "approximatePopulation": 34924,
+  "shortName": "UMA"
+}

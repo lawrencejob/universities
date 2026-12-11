@@ -1,23 +1,19 @@
 {
   "id": "university-of-idaho",
-  "name": "University of Idaho",
-  "shortName": "UI / U of I",
-  "web": "https://uidaho.edu",
-  "founded": "1889",
-  "approximatePopulaton": 9778,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    46.72877,
-    -117.01265
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Moscow, Idaho",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Idaho",
+  "address": "875 Perimeter Drive MS 2282\nMoscow\nID\n83844-2282",
+  "city": "geon:5601538",
+  "coord": [
+    46.727406,
+    -117.014167
+  ],
+  "alternativeNames": [
+    "UIdaho"
+  ],
+  "web": "www.uidaho.edu/",
+  "references": [
+    "usunitid:142285",
+    "opeid:00162600"
+  ]
 }

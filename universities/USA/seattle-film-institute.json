@@ -1,0 +1,16 @@
+{
+  "id": "seattle-film-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Seattle Film Institute",
+  "address": "3210 16th Avenue W\nSeattle\nWA\n98119-1707",
+  "city": "geon:5809844",
+  "coord": [
+    47.64894,
+    -122.377121
+  ],
+  "web": "https://www.sfi.edu/#fronttable",
+  "references": [
+    "usunitid:488448",
+    "opeid:04258000"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "torun-school-of-banking",
+  "name": "Toruń School of Banking",
+  "nameLocal": "Wyższa Szkoła Bankowa w Toruniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Toruń\n87-100",
+  "city": "geon:3083271",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.019881,
+    18.607005
+  ],
+  "founded": "1998",
+  "web": "https://www.wsb.pl/torun/",
+  "references": [
+    "eter:PL0249",
+    "ror:https://ror.org/03sxjf271",
+    "whed:IAU-021384"
+  ],
+  "approximatePopulation": 12005,
+  "shortName": "WSB Toruń"
+}

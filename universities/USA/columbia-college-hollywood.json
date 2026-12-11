@@ -1,0 +1,16 @@
+{
+  "id": "columbia-college-hollywood",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbia College Hollywood",
+  "address": "18618 Oxnard St\nTarzana\nCA\n91356-1411",
+  "city": "geon:5405693",
+  "coord": [
+    34.17972,
+    -118.538793
+  ],
+  "web": "https://www.columbiacollege.edu/",
+  "references": [
+    "usunitid:112570",
+    "opeid:02110200"
+  ]
+}

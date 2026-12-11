@@ -1,0 +1,21 @@
+{
+  "id": "arkansas-tech-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Arkansas Tech University",
+  "address": "Administration Bldg 200, 1509 N Boulder Ave\nRussellville\nAR\n72801-2222",
+  "city": "geon:4129397",
+  "coord": [
+    35.293237,
+    -93.13562
+  ],
+  "alternativeNames": [
+    "ATU",
+    "Tech",
+    "Arkansas Tech"
+  ],
+  "web": "www.atu.edu/",
+  "references": [
+    "usunitid:106467",
+    "opeid:00108900"
+  ]
+}

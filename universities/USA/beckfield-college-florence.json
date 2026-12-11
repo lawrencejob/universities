@@ -1,0 +1,16 @@
+{
+  "id": "beckfield-college-florence",
+  "countryIsoAlpha3": "USA",
+  "name": "Beckfield College-Florence",
+  "address": "16 Spiral Drive\nFlorence\nKY\n41042",
+  "city": "geon:4291945",
+  "coord": [
+    39.017166,
+    -84.641475
+  ],
+  "web": "www.beckfield.edu/",
+  "references": [
+    "usunitid:247065",
+    "opeid:02491100"
+  ]
+}

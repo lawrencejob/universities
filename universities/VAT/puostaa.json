@@ -1,0 +1,20 @@
+{
+  "id": "puostaa",
+  "name": "Pontifical University of St. Thomas Aquinas - Angelicum",
+  "nameLocal": "Pontificia Università S. Tommaso d'Aquino Angelicum",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00184",
+  "city": "geon:6691831",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.895833,
+    12.4875
+  ],
+  "founded": "1222",
+  "web": "https://angelicum.it",
+  "references": [
+    "eter:VA0005",
+    "ror:https://ror.org/03wbwwy70",
+    "whed:IAU-013677"
+  ]
+}

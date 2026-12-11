@@ -4,7 +4,7 @@
   "shortName": "RUDN University",
   "web": "https://rudn.ru",
   "founded": "1960",
-  "approximatePopulaton": 20455,
+  "approximatePopulation": 20455,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

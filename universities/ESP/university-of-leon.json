@@ -1,0 +1,23 @@
+{
+  "id": "university-of-leon",
+  "name": "University of León",
+  "nameLocal": "Universidad de León",
+  "countryIsoAlpha3": "ESP",
+  "address": "León\n24071",
+  "city": "geon:3118532",
+  "region": "eunuts3:ES413",
+  "coord": [
+    42.612247,
+    -5.560375
+  ],
+  "founded": "1979",
+  "web": "http://www.unileon.es",
+  "references": [
+    "eter:ES0030",
+    "ror:https://ror.org/02tzt0b78",
+    "whed:IAU-017514",
+    "eualliance:INT6034"
+  ],
+  "approximatePopulation": 9876,
+  "shortName": "ULE"
+}

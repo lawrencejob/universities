@@ -1,0 +1,45 @@
+{
+  "id": "kazimiero-simonaviciaus-university",
+  "name": "Kazimiero Simonaviciaus University",
+  "nameLocal": "Kazimieras Simonavicius University, UAB",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n02189",
+  "city": "geon:593116",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.6505,
+    25.271374
+  ],
+  "founded": "2003",
+  "web": "http://www.ksu.lt",
+  "references": [
+    "eter:LT0017",
+    "ror:https://ror.org/056ad8q42",
+    "whed:IAU-022872"
+  ],
+  "approximatePopulation": 467,
+  "shortName": "KSU",
+  "campuses": [
+    {
+      "id": "vilnius",
+      "type": "primary",
+      "name": "Vilnius",
+      "city": "geon:593116",
+      "coord": [
+        54.6505,
+        25.271374
+      ],
+      "region": "eunuts3:LT011"
+    },
+    {
+      "id": "klaipeda",
+      "name": "Klaipeda",
+      "city": "geon:598098",
+      "region": "eunuts3:LT023",
+      "coord": [
+        55.70108,
+        21.143442
+      ]
+    }
+  ]
+}

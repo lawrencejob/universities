@@ -4,7 +4,7 @@
   "shortName": "MU",
   "web": "https://mahidol.ac.th",
   "founded": "1943",
-  "approximatePopulaton": 29296,
+  "approximatePopulation": 29296,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1609350"
 }

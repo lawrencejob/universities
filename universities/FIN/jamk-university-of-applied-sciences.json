@@ -1,0 +1,22 @@
+{
+  "id": "jamk-university-of-applied-sciences",
+  "name": "JAMK University of Applied Sciences",
+  "nameLocal": "Jyväskylän ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Jyväskylä\n40101",
+  "city": "geon:655194",
+  "region": "eunuts3:FI193",
+  "coord": [
+    62.251346,
+    25.743309
+  ],
+  "founded": "1994",
+  "web": "http://www.jamk.fi/en/Home/",
+  "references": [
+    "eter:FI0504",
+    "ror:https://ror.org/01dn2ng71",
+    "whed:IAU-010027"
+  ],
+  "approximatePopulation": 7530,
+  "shortName": "JAMK"
+}

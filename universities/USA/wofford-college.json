@@ -1,0 +1,16 @@
+{
+  "id": "wofford-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wofford College",
+  "address": "429 N Church St\nSpartanburg\nSC\n29303-3663",
+  "city": "geon:4597200",
+  "coord": [
+    34.959411,
+    -81.933568
+  ],
+  "web": "www.wofford.edu/",
+  "references": [
+    "usunitid:218973",
+    "opeid:00345700"
+  ]
+}

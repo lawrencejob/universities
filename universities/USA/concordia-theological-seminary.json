@@ -1,0 +1,16 @@
+{
+  "id": "concordia-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia Theological Seminary",
+  "address": "6600 N Clinton St\nFort Wayne\nIN\n46825-4996",
+  "city": "geon:4920423",
+  "coord": [
+    41.139321,
+    -85.10994
+  ],
+  "web": "www.ctsfw.edu/",
+  "references": [
+    "usunitid:150288",
+    "opeid:02087600"
+  ]
+}

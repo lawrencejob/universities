@@ -1,8 +1,8 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "city-university",
   "countryIsoAlpha3": "GBR",
   "name": "City, University of London",
-  "UKPRN": "10001478",
   "address": "Northampton Square\nLondon\nEC1V 0HB\nUnited Kingdom",
   "email": "enquiries@city.ac.uk",
   "web": "https://www.city.ac.uk",
@@ -10,5 +10,29 @@
     51.527704,
     -0.102614
   ],
-  "city": "london"
+  "city": "geon:2643743",
+  "campuses": [
+    {
+      "id": "northampton-square",
+      "name": "Northampton Square",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.527,
+        -0.103
+      ]
+    },
+    {
+      "id": "the-business-school",
+      "name": "Bayes Business School",
+      "city": "geon:2643743",
+      "coord": [
+        51.5221,
+        -0.09
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10001478"
+  ]
 }

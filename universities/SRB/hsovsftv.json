@@ -1,0 +1,19 @@
+{
+  "id": "hsovsftv",
+  "name": "Higher school of Vocational Studies for Teachers - Vrsac",
+  "nameLocal": "Visoka škola strukovnih studija za obrazovanje vaspitača “Mihailo Pavlov”",
+  "countryIsoAlpha3": "SRB",
+  "address": "Vršac\n26300",
+  "city": "geon:784136",
+  "region": "eunuts3:RS122",
+  "coord": [
+    45.117372,
+    21.306223
+  ],
+  "founded": "1973",
+  "web": "https://www.uskolavrsac.edu.rs/",
+  "references": [
+    "eter:RS0047"
+  ],
+  "approximatePopulation": 260
+}

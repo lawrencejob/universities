@@ -1,0 +1,21 @@
+{
+  "id": "igdir-university",
+  "name": "Iğdır University",
+  "nameLocal": "Iğdır Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Iğdır\n76000",
+  "city": "geon:311665",
+  "region": "eunuts3:TRA23",
+  "coord": [
+    39.814917,
+    44.076237
+  ],
+  "founded": "2008",
+  "web": "http://www.igdir.edu.tr/home",
+  "references": [
+    "eter:TR0054",
+    "ror:https://ror.org/05jstgx72",
+    "whed:IAU-009726"
+  ],
+  "approximatePopulation": 9881
+}

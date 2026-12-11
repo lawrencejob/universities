@@ -1,0 +1,19 @@
+{
+  "id": "union-presbyterian-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Union Presbyterian Seminary",
+  "address": "3401 Brook Rd\nRichmond\nVA\n23227",
+  "city": "geon:4781708",
+  "coord": [
+    37.578928,
+    -77.449314
+  ],
+  "alternativeNames": [
+    "Union Presbyterian"
+  ],
+  "web": "www.upsem.edu/",
+  "references": [
+    "usunitid:233842",
+    "opeid:00374300"
+  ]
+}

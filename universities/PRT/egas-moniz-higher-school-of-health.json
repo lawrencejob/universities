@@ -1,0 +1,22 @@
+{
+  "id": "egas-moniz-higher-school-of-health",
+  "name": "Egas Moniz Higher School of Health",
+  "nameLocal": "Escola Superior de Saúde Egas Moniz",
+  "countryIsoAlpha3": "PRT",
+  "address": "Almada\n2829-511",
+  "city": "geon:2271961",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.6673666666667,
+    -9.1992388888889
+  ],
+  "founded": "1999",
+  "web": "http://www.egasmoniz.com.pt",
+  "references": [
+    "eter:PT0106",
+    "ror:https://ror.org/012habm93",
+    "whed:IAU-008897"
+  ],
+  "approximatePopulation": 731,
+  "shortName": "ESSEM"
+}

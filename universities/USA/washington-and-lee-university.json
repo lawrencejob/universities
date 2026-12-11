@@ -1,0 +1,19 @@
+{
+  "id": "washington-and-lee-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Washington and Lee University",
+  "address": "204 West Washington Street\nLexington\nVA\n24450-2116",
+  "city": "geon:4769339",
+  "coord": [
+    37.788939,
+    -79.443018
+  ],
+  "alternativeNames": [
+    "Washington and Lee, W&L, WLU"
+  ],
+  "web": "www.wlu.edu/",
+  "references": [
+    "usunitid:234207",
+    "opeid:00376800"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "university-of-extremadura",
+  "name": "University of Extremadura",
+  "nameLocal": "Universidad de Extremadura",
+  "countryIsoAlpha3": "ESP",
+  "address": "Badajoz\n06071",
+  "city": "geon:2521420",
+  "region": "eunuts3:ES431",
+  "coord": [
+    38.883135,
+    -7.00534
+  ],
+  "founded": "1973",
+  "web": "http://www.unex.es",
+  "references": [
+    "eter:ES0033",
+    "ror:https://ror.org/0174shg90",
+    "whed:IAU-017458"
+  ],
+  "approximatePopulation": 18745,
+  "shortName": "UEX",
+  "campuses": [
+    {
+      "id": "badajoz",
+      "type": "primary",
+      "name": "Badajoz",
+      "city": "geon:2521420",
+      "coord": [
+        38.883135,
+        -7.00534
+      ],
+      "region": "eunuts3:ES431"
+    },
+    {
+      "id": "caceres",
+      "name": "Cáceres",
+      "city": "geon:2520611",
+      "region": "eunuts3:ES432",
+      "coord": [
+        39.47421,
+        -6.371545
+      ]
+    }
+  ]
+}

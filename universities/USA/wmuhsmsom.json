@@ -1,0 +1,19 @@
+{
+  "id": "wmuhsmsom",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Michigan University Homer Stryker M.D. School of Medicine",
+  "address": "300 Portage Street\nKalamazoo\nMI\n49007",
+  "city": "geon:4997787",
+  "coord": [
+    42.289571,
+    -85.57943
+  ],
+  "alternativeNames": [
+    "Western Michigan University School of Medicine"
+  ],
+  "web": "med.wmich.edu/",
+  "references": [
+    "usunitid:490373",
+    "opeid:04262900"
+  ]
+}

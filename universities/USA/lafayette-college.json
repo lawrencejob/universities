@@ -1,0 +1,16 @@
+{
+  "id": "lafayette-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lafayette College",
+  "address": "High St\nEaston\nPA\n18042-1768",
+  "city": "geon:5188140",
+  "coord": [
+    40.69956,
+    -75.209786
+  ],
+  "web": "https://www.lafayette.edu/",
+  "references": [
+    "usunitid:213385",
+    "opeid:00328400"
+  ]
+}

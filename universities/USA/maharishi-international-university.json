@@ -1,0 +1,16 @@
+{
+  "id": "maharishi-international-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Maharishi International University",
+  "address": "1000 North 4th Street\nFairfield\nIA\n52557",
+  "city": "geon:4855967",
+  "coord": [
+    41.017781,
+    -91.967306
+  ],
+  "web": "https://www.mum.edu/",
+  "references": [
+    "usunitid:153861",
+    "opeid:01111300"
+  ]
+}

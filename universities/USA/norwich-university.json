@@ -1,0 +1,16 @@
+{
+  "id": "norwich-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Norwich University",
+  "address": "158 Harmon Drive\nNorthfield\nVT\n05663-1035",
+  "city": "Northfield",
+  "coord": [
+    44.140237,
+    -72.659783
+  ],
+  "web": "www.norwich.edu/",
+  "references": [
+    "usunitid:230995",
+    "opeid:00369200"
+  ]
+}

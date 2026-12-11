@@ -1,0 +1,22 @@
+{
+  "id": "sophiahemmet-university",
+  "name": "Sophiahemmet University",
+  "nameLocal": "Sophiahemmet högskola",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n114 28",
+  "city": "geon:2673730",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.346328,
+    18.076891
+  ],
+  "founded": "1884",
+  "web": "http://www.shh.se/visa_2013.asp?l3=623&sida=623",
+  "references": [
+    "eter:SE0047",
+    "ror:https://ror.org/01aem0w72",
+    "whed:IAU-015545"
+  ],
+  "approximatePopulation": 1269,
+  "shortName": "SHH"
+}

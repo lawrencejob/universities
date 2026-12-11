@@ -1,0 +1,21 @@
+{
+  "id": "koszalin-university-of-technology",
+  "name": "Koszalin University of Technology",
+  "nameLocal": "Politechnika Koszalińska",
+  "countryIsoAlpha3": "POL",
+  "address": "Koszalin\n75-453",
+  "city": "geon:3095049",
+  "region": "eunuts3:PL426",
+  "coord": [
+    54.203611,
+    16.197213
+  ],
+  "founded": "1968",
+  "web": "http://www.tu.koszalin.pl",
+  "references": [
+    "eter:PL0136",
+    "ror:https://ror.org/00x6dk626",
+    "whed:IAU-013563"
+  ],
+  "approximatePopulation": 3709
+}

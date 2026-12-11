@@ -4,14 +4,14 @@
   "shortName": "Dund.",
   "web": "https://dundee.ac.uk",
   "founded": "1967",
-  "approximatePopulaton": 12060,
+  "approximatePopulation": 12060,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     56.45826,
     -2.98216
   ],
-  "city": "dundee",
+  "city": "geon:2650752",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",

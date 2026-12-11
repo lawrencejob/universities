@@ -1,0 +1,20 @@
+{
+  "id": "cyprus-police-academy",
+  "name": "The Cyprus Police Academy",
+  "nameLocal": "Αστυνομική Ακαδημία Κύπρου",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n1685",
+  "city": "geon:146268",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.145602,
+    33.377007
+  ],
+  "founded": "1990",
+  "web": "https://www.police.gov.cy/police/police.nsf/policeacademy_en/policeacademy_en?opendocument",
+  "references": [
+    "eter:CY0010"
+  ],
+  "approximatePopulation": 254,
+  "shortName": "POLICE"
+}

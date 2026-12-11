@@ -1,0 +1,23 @@
+{
+  "id": "dresden-academy-of-fine-arts",
+  "name": "Dresden Academy of Fine Arts",
+  "nameLocal": "Hochschule für Bildende Künste Dresden",
+  "countryIsoAlpha3": "DEU",
+  "address": "Dresden\n01067",
+  "city": "geon:2935022",
+  "region": "eunuts3:DED21",
+  "coord": [
+    51.053045,
+    13.742465
+  ],
+  "founded": "1950",
+  "web": "http://www.hfbk-dresden.de",
+  "references": [
+    "eter:DE0173",
+    "ror:https://ror.org/04wqsqf86",
+    "whed:IAU-007392",
+    "eualliance:INT6021"
+  ],
+  "approximatePopulation": 545,
+  "shortName": "HFBK Dresden"
+}

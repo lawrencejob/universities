@@ -1,0 +1,23 @@
+{
+  "id": "american-university-of-ras-al-khaimah",
+  "name": "American University of Ras Al Khaimah",
+  "shortName": "AURAK",
+  "web": "https://aurak.ac.ae",
+  "founded": "2009",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.6868,
+    55.7797
+  ],
+  "city": "geon:291074",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Ras Al Khaimah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "university-of-thessaly",
+  "name": "University Of Thessaly",
+  "nameLocal": "Πανεπιστήμιο Θεσσαλίας",
+  "countryIsoAlpha3": "GRC",
+  "address": "Volos\n38221",
+  "city": "geon:251833",
+  "region": "eunuts3:EL613",
+  "coord": [
+    39.357675,
+    22.950621
+  ],
+  "founded": "1984",
+  "web": "http://www.uth.gr/",
+  "references": [
+    "eter:GR0023",
+    "ror:https://ror.org/04v4g9h31",
+    "whed:IAU-013317",
+    "eualliance:INT6038"
+  ],
+  "approximatePopulation": 26457,
+  "shortName": "UTH",
+  "campuses": [
+    {
+      "id": "volos",
+      "type": "primary",
+      "name": "Volos",
+      "city": "geon:251833",
+      "coord": [
+        39.357675,
+        22.950621
+      ],
+      "region": "eunuts3:EL613"
+    },
+    {
+      "id": "larisa",
+      "name": "Larisa",
+      "city": "geon:258576",
+      "region": "eunuts3:EL612",
+      "coord": [
+        39.634068,
+        22.426619
+      ]
+    },
+    {
+      "id": "karditsa",
+      "name": "Karditsa",
+      "city": "geon:260989",
+      "region": "eunuts3:EL611",
+      "coord": [
+        39.378108,
+        21.912319
+      ]
+    },
+    {
+      "id": "karditsa2",
+      "name": "Karditsa",
+      "city": "geon:260989",
+      "region": "eunuts3:EL611",
+      "coord": [
+        39.374031,
+        21.907749
+      ]
+    },
+    {
+      "id": "larisa2",
+      "name": "Larisa",
+      "city": "geon:258576",
+      "region": "eunuts3:EL612",
+      "coord": [
+        39.626249,
+        22.380061
+      ]
+    }
+  ]
+}

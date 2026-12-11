@@ -4,7 +4,7 @@
   "shortName": "UBC",
   "web": "https://ubc.ca",
   "founded": "1908",
-  "approximatePopulaton": 55359,
+  "approximatePopulation": 55359,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:6173331"
 }

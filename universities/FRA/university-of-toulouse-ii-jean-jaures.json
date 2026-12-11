@@ -1,0 +1,115 @@
+{
+  "id": "university-of-toulouse-ii-jean-jaures",
+  "name": "University of Toulouse II - Jean Jaurès",
+  "nameLocal": "Université Toulouse - Jean Jaurès",
+  "countryIsoAlpha3": "FRA",
+  "address": "Toulouse\n31058",
+  "city": "geon:2972315",
+  "region": "eunuts3:FRJ23",
+  "coord": [
+    43.5784328606,
+    1.40265675189
+  ],
+  "founded": "1974",
+  "web": "http://www.univ-tlse2.fr/",
+  "references": [
+    "eter:FR0039",
+    "ror:https://ror.org/04ezk3x31",
+    "whed:IAU-019660",
+    "eualliance:INT6045"
+  ],
+  "approximatePopulation": 28510,
+  "campuses": [
+    {
+      "id": "toulouse",
+      "type": "primary",
+      "name": "Toulouse",
+      "city": "geon:2972315",
+      "coord": [
+        43.5784328606,
+        1.40265675189
+      ],
+      "region": "eunuts3:FRJ23"
+    },
+    {
+      "id": "albi",
+      "name": "Albi",
+      "city": "geon:3038261",
+      "region": "eunuts3:FRJ27",
+      "coord": [
+        43.9256544287,
+        2.13813752421
+      ]
+    },
+    {
+      "id": "auch",
+      "name": "Auch",
+      "city": "geon:3036281",
+      "region": "eunuts3:FRJ24",
+      "coord": [
+        43.6464705272,
+        0.577094448902
+      ]
+    },
+    {
+      "id": "cahors",
+      "name": "Cahors",
+      "city": "geon:3029213",
+      "region": "eunuts3:FRJ25",
+      "coord": [
+        44.4522005646,
+        1.44629447259
+      ]
+    },
+    {
+      "id": "foix",
+      "name": "Foix",
+      "city": "geon:3018174",
+      "region": "eunuts3:FRJ21",
+      "coord": [
+        42.9550769274,
+        1.60684530299
+      ]
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "city": "Madrid",
+      "region": "eunuts3:ES300",
+      "coord": [
+        40.424798,
+        -3.692223
+      ]
+    },
+    {
+      "id": "montauban",
+      "name": "Montauban",
+      "city": "geon:2993002",
+      "region": "eunuts3:FRJ28",
+      "coord": [
+        44.0096372504,
+        1.36015293386
+      ]
+    },
+    {
+      "id": "rodez",
+      "name": "Rodez",
+      "city": "geon:2983154",
+      "region": "eunuts3:FRJ22",
+      "coord": [
+        44.3458137738,
+        2.57239931439
+      ]
+    },
+    {
+      "id": "tarbes",
+      "name": "Tarbes",
+      "city": "geon:2973385",
+      "region": "eunuts3:FRJ26",
+      "coord": [
+        43.2253076275,
+        0.0492062679362
+      ]
+    }
+  ]
+}

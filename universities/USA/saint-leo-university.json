@@ -1,0 +1,19 @@
+{
+  "id": "saint-leo-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Leo University",
+  "address": "33701 State Road 52\nSaint Leo\nFL\n33574-6665",
+  "city": "Saint Leo",
+  "coord": [
+    28.336776,
+    -82.257801
+  ],
+  "alternativeNames": [
+    "St. Leo University   St Leo University"
+  ],
+  "web": "www.saintleo.edu/",
+  "references": [
+    "usunitid:137032",
+    "opeid:00152600"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "university-of-evora",
+  "name": "University of Évora",
+  "nameLocal": "Universidade de Évora",
+  "countryIsoAlpha3": "PRT",
+  "address": "Évora\n7004-516",
+  "city": "geon:2268406",
+  "region": "eunuts3:PT187",
+  "coord": [
+    38.5733104,
+    -7.9039188
+  ],
+  "founded": "1973",
+  "web": "http://www.uevora.pt/",
+  "references": [
+    "eter:PT0006",
+    "ror:https://ror.org/02gyps716",
+    "whed:IAU-018550"
+  ],
+  "approximatePopulation": 6631
+}

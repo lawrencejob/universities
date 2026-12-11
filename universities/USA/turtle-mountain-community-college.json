@@ -1,0 +1,19 @@
+{
+  "id": "turtle-mountain-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Turtle Mountain Community College",
+  "address": "10145 BIA #7\nBelcourt\nND\n58316",
+  "city": "Belcourt",
+  "coord": [
+    48.883758,
+    -99.750836
+  ],
+  "alternativeNames": [
+    "TMCC"
+  ],
+  "web": "www.tm.edu/",
+  "references": [
+    "usunitid:200527",
+    "opeid:02301100"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "taylor-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Taylor University",
+  "address": "236 W Reade Ave\nUpland\nIN\n46989-1001",
+  "city": "Upland",
+  "coord": [
+    40.456246,
+    -85.497034
+  ],
+  "web": "https://www.taylor.edu/",
+  "references": [
+    "usunitid:152530",
+    "opeid:00183800"
+  ]
+}

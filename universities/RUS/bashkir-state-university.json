@@ -4,7 +4,7 @@
   "shortName": "BSU",
   "web": "https://bashedu.ru",
   "founded": "1909",
-  "approximatePopulaton": 9111,
+  "approximatePopulation": 9111,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:479561"
 }

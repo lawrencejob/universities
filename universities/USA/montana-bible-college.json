@@ -1,0 +1,16 @@
+{
+  "id": "montana-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Montana Bible College",
+  "address": "20 Cornerstone Way\nBozeman\nMT\n59718",
+  "city": "geon:5641727",
+  "coord": [
+    45.65472,
+    -111.066301
+  ],
+  "web": "https://montanabiblecollege.edu/",
+  "references": [
+    "usunitid:262165",
+    "opeid:04140300"
+  ]
+}

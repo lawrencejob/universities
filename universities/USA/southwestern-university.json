@@ -1,0 +1,19 @@
+{
+  "id": "southwestern-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwestern University",
+  "address": "1001 E. University Avenue\nGeorgetown\nTX\n78626",
+  "city": "geon:4693342",
+  "coord": [
+    30.634341,
+    -97.665738
+  ],
+  "alternativeNames": [
+    "SU"
+  ],
+  "web": "www.southwestern.edu/",
+  "references": [
+    "usunitid:228343",
+    "opeid:00362000"
+  ]
+}

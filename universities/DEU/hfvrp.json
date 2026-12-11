@@ -1,0 +1,21 @@
+{
+  "id": "hfvrp",
+  "name": "Hochschule für öffentliche Verwaltung Rheinland-Pfalz",
+  "nameLocal": "Hochschule für öffentliche Verwaltung Rheinland-Pfalz",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mayen\n56727",
+  "city": "geon:2872649",
+  "region": "eunuts3:DEB17",
+  "coord": [
+    50.328135,
+    7.229613
+  ],
+  "founded": "1981",
+  "web": "https://hoev-rlp.de/de/startseite/",
+  "references": [
+    "eter:DE0403",
+    "ror:https://ror.org/02nzadc54"
+  ],
+  "approximatePopulation": 897,
+  "shortName": "HöV"
+}

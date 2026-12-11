@@ -1,0 +1,21 @@
+{
+  "id": "baker-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Baker University",
+  "address": "615 Dearborn Street\nBaldwin City\nKS\n66006-0065",
+  "city": "geon:4274277",
+  "coord": [
+    38.778712,
+    -95.187346
+  ],
+  "alternativeNames": [
+    "Baker",
+    "BU",
+    "Baker U"
+  ],
+  "web": "https://www.bakeru.edu/",
+  "references": [
+    "usunitid:154688",
+    "opeid:00190300"
+  ]
+}

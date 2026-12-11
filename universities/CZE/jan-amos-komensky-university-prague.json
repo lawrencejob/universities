@@ -1,0 +1,22 @@
+{
+  "id": "jan-amos-komensky-university-prague",
+  "name": "Jan Amos Komensky University, Prague",
+  "nameLocal": "Univerzita Jana Amose Komenského Praha, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n130 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.087746,
+    14.470872
+  ],
+  "founded": "2001",
+  "web": "http://www.ujak.cz/",
+  "references": [
+    "eter:CZ0040",
+    "ror:https://ror.org/00ecy3w15",
+    "whed:IAU-020668"
+  ],
+  "approximatePopulation": 1192,
+  "shortName": "UJAK"
+}

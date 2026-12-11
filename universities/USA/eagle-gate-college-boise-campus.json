@@ -1,0 +1,17 @@
+{
+  "id": "eagle-gate-college-boise-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Eagle Gate College-Boise Campus",
+  "address": "9300 West Overland Road\nBoise\nID\n83709-2505",
+  "city": "geon:5586437",
+  "coord": [
+    43.59091,
+    -116.298572
+  ],
+  "web": "https://www.eaglegatecollege.edu/locations/boise",
+  "system": "unitek-information-systems-304780",
+  "references": [
+    "usunitid:496326",
+    "opeid:02178504"
+  ]
+}

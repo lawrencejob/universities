@@ -1,0 +1,16 @@
+{
+  "id": "barton-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Barton College",
+  "address": "200 E. ACC Drive\nWilson\nNC\n27893-7000",
+  "city": "geon:4499389",
+  "coord": [
+    35.734376,
+    -77.913867
+  ],
+  "web": "https://www.barton.edu/",
+  "references": [
+    "usunitid:197911",
+    "opeid:00290800"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mid-atlantic-university",
+  "name": "Mid Atlantic University",
+  "nameLocal": "Universidad del Atlántico Medio",
+  "countryIsoAlpha3": "ESP",
+  "address": "Las Palmas de Gran Canaria\n35017",
+  "city": "geon:2515270",
+  "region": "eunuts3:ES705",
+  "coord": [
+    28.0698086359475,
+    -15.451658573609
+  ],
+  "founded": "2015",
+  "web": "https://www.universidadatlanticomedio.es/",
+  "references": [
+    "eter:ES0089"
+  ],
+  "approximatePopulation": 2623,
+  "shortName": "UNIATLANTICO",
+  "campuses": [
+    {
+      "id": "las-palmas-de-gran-canaria",
+      "type": "primary",
+      "name": "Las Palmas de Gran Canaria",
+      "city": "geon:2515270",
+      "coord": [
+        28.0698086359475,
+        -15.451658573609
+      ],
+      "region": "eunuts3:ES705"
+    },
+    {
+      "id": "santa-cruz-de-tenerife",
+      "name": "Santa Cruz de Tenerife",
+      "city": "geon:2511174",
+      "region": "eunuts3:ES709",
+      "coord": [
+        28.455698,
+        -16.256806
+      ]
+    }
+  ]
+}

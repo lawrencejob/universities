@@ -1,0 +1,22 @@
+{
+  "id": "iuiopsals",
+  "name": "ISPA - University Institute of Psychological, Social and Life Sciences",
+  "nameLocal": "ISPA-Instituto Universitário de Ciências Psicológicas, Sociais e da Vida",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1149-041",
+  "city": "geon:2267057",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7121611111111,
+    -9.1259416666667
+  ],
+  "founded": "1962",
+  "web": "http://www.ispa.pt",
+  "references": [
+    "eter:PT0067",
+    "ror:https://ror.org/019yg0716",
+    "whed:IAU-009327"
+  ],
+  "approximatePopulation": 1884,
+  "shortName": "ISPA"
+}

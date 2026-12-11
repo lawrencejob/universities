@@ -1,0 +1,20 @@
+{
+  "id": "university-of-tennessee-chattanooga",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Tennessee-Chattanooga",
+  "address": "615 McCallie Ave\nChattanooga\nTN\n37403-2598",
+  "city": "geon:4612862",
+  "coord": [
+    35.047519,
+    -85.300247
+  ],
+  "alternativeNames": [
+    "UTC"
+  ],
+  "web": "www.utc.edu/",
+  "system": "university-of-tennessee-system-147020",
+  "references": [
+    "usunitid:221740",
+    "opeid:00352900"
+  ]
+}

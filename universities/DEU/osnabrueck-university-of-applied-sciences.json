@@ -1,0 +1,44 @@
+{
+  "id": "osnabrueck-university-of-applied-sciences",
+  "name": "Osnabrück University of Applied Sciences",
+  "nameLocal": "Hochschule Osnabrück (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Osnabrück\n49076",
+  "city": "geon:2856883",
+  "region": "eunuts3:DE944",
+  "coord": [
+    52.282417,
+    8.024931
+  ],
+  "founded": "1971",
+  "web": "https://www.hs-osnabrueck.de/",
+  "references": [
+    "eter:DE0302",
+    "ror:https://ror.org/059vymd37",
+    "whed:IAU-007453"
+  ],
+  "approximatePopulation": 14300,
+  "campuses": [
+    {
+      "id": "osnabrueck",
+      "type": "primary",
+      "name": "Osnabrück",
+      "city": "geon:2856883",
+      "coord": [
+        52.282417,
+        8.024931
+      ],
+      "region": "eunuts3:DE944"
+    },
+    {
+      "id": "lingen",
+      "name": "Lingen",
+      "city": "geon:2877088",
+      "region": "eunuts3:DE949",
+      "coord": [
+        52.519307,
+        7.322677
+      ]
+    }
+  ]
+}

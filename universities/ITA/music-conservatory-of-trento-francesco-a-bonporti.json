@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-trento-francesco-a-bonporti",
+  "name": "Music Conservatory of TRENTO \"Francesco A. Bonporti\"",
+  "nameLocal": "Conservatorio di TRENTO \"Francesco A. Bonporti\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Trento\n38122",
+  "city": "geon:3165243",
+  "region": "eunuts3:ITH20",
+  "coord": [
+    46.064659,
+    11.125245
+  ],
+  "founded": "1980",
+  "web": "http://www.conservatorio.tn.it",
+  "references": [
+    "eter:IT0189",
+    "ror:https://ror.org/02bxn5a88"
+  ],
+  "approximatePopulation": 291
+}

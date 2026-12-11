@@ -1,0 +1,17 @@
+{
+  "id": "south-university-columbia",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-Columbia",
+  "address": "9 Science Court\nColumbia\nSC\n29203",
+  "city": "geon:4575352",
+  "coord": [
+    34.098042,
+    -80.961839
+  ],
+  "web": "www.southuniversity.edu/columbia#location=Columbia, SC",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:251312",
+    "opeid:01303907"
+  ]
+}

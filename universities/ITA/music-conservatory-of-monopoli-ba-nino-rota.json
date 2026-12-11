@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-monopoli-ba-nino-rota",
+  "name": "Music Conservatory of MONOPOLI (BA) \"Nino Rota\"",
+  "nameLocal": "Conservatorio di MONOPOLI (BA) \"Nino Rota\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Monopoli\n70043",
+  "city": "geon:3173131",
+  "region": "eunuts3:ITF47",
+  "coord": [
+    40.952962,
+    17.295028
+  ],
+  "founded": "1999",
+  "web": "http://www.conservatoriodimonopoli.org",
+  "references": [
+    "eter:IT0171",
+    "ror:https://ror.org/019yfxm71"
+  ],
+  "approximatePopulation": 317
+}

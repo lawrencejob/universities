@@ -1,0 +1,21 @@
+{
+  "id": "code-university-of-applied-sciences",
+  "name": "CODE University of Applied Sciences",
+  "nameLocal": "CODE University of Applied Sciences",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n12435",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.493891,
+    13.446395
+  ],
+  "founded": "2017",
+  "web": "https://code.berlin/",
+  "references": [
+    "eter:DE0841",
+    "ror:https://ror.org/045tmdc16"
+  ],
+  "approximatePopulation": 509,
+  "shortName": "CODE"
+}

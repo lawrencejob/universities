@@ -1,0 +1,22 @@
+{
+  "id": "technische-hochschule-nuernberg-georg-simon-ohm",
+  "name": "Technische Hochschule Nürnberg Georg Simon Ohm",
+  "nameLocal": "Technische Hochschule Nürnberg Georg Simon Ohm",
+  "countryIsoAlpha3": "DEU",
+  "address": "Nuremberg\n90489",
+  "city": "geon:2861650",
+  "region": "eunuts3:DE254",
+  "coord": [
+    49.45288,
+    11.093177
+  ],
+  "founded": "1971",
+  "web": "https://www.th-nuernberg.de/",
+  "references": [
+    "eter:DE0233",
+    "ror:https://ror.org/00nggaz43",
+    "whed:IAU-006614"
+  ],
+  "approximatePopulation": 12821,
+  "shortName": "TH Nürnberg"
+}

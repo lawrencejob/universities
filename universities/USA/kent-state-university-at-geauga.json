@@ -1,0 +1,17 @@
+{
+  "id": "kent-state-university-at-geauga",
+  "countryIsoAlpha3": "USA",
+  "name": "Kent State University at Geauga",
+  "address": "14111 Claridon-Troy Rd\nBurton\nOH\n44021",
+  "city": "Burton",
+  "coord": [
+    41.483727,
+    -81.143085
+  ],
+  "web": "www.kent.edu/geauga",
+  "system": "university-system-of-ohio-139090",
+  "references": [
+    "usunitid:203526",
+    "opeid:00305101"
+  ]
+}

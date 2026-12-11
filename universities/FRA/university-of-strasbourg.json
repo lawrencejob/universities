@@ -1,0 +1,45 @@
+{
+  "id": "university-of-strasbourg",
+  "name": "University of Strasbourg",
+  "nameLocal": "Université de Strasbourg",
+  "countryIsoAlpha3": "FRA",
+  "address": "Strasbourg\n67081",
+  "city": "geon:2973783",
+  "region": "eunuts3:FRF11",
+  "coord": [
+    48.5790481998,
+    7.7662988517
+  ],
+  "founded": "2009",
+  "web": "http://www.unistra.fr/",
+  "references": [
+    "eter:FR0149",
+    "ror:https://ror.org/00pg6eq24",
+    "whed:IAU-019650",
+    "eualliance:INT6008"
+  ],
+  "approximatePopulation": 56214,
+  "campuses": [
+    {
+      "id": "strasbourg",
+      "type": "primary",
+      "name": "Strasbourg",
+      "city": "geon:2973783",
+      "coord": [
+        48.5790481998,
+        7.7662988517
+      ],
+      "region": "eunuts3:FRF11"
+    },
+    {
+      "id": "colmar",
+      "name": "Colmar",
+      "city": "geon:3024297",
+      "region": "eunuts3:FRF12",
+      "coord": [
+        48.0720507251,
+        7.35207375746
+      ]
+    }
+  ]
+}

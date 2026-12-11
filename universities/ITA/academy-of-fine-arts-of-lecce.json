@@ -1,0 +1,19 @@
+{
+  "id": "academy-of-fine-arts-of-lecce",
+  "name": "Academy of fine arts of Lecce",
+  "nameLocal": "Accademia delle Belle Arti di Lecce",
+  "countryIsoAlpha3": "ITA",
+  "address": "Lecce\n73100",
+  "city": "geon:3174953",
+  "region": "eunuts3:ITF45",
+  "coord": [
+    40.351063,
+    18.164757
+  ],
+  "founded": "1960",
+  "web": "http://www.accademiabelleartilecce.com",
+  "references": [
+    "eter:IT0105"
+  ],
+  "approximatePopulation": 557
+}

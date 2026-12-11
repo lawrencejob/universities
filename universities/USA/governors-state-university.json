@@ -1,0 +1,19 @@
+{
+  "id": "governors-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Governors State University",
+  "address": "1 University Pky\nUniversity Park\nIL\n60484",
+  "city": "geon:7535510",
+  "coord": [
+    41.449103,
+    -87.716441
+  ],
+  "alternativeNames": [
+    "GSU"
+  ],
+  "web": "www.govst.edu/",
+  "references": [
+    "usunitid:145336",
+    "opeid:00914500"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "erskine-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Erskine College",
+  "address": "2 Washington St\nDue West\nSC\n29639",
+  "city": "Due West",
+  "coord": [
+    34.332087,
+    -82.39095
+  ],
+  "alternativeNames": [
+    "Erskine College and Seminary"
+  ],
+  "web": "www.erskine.edu/",
+  "references": [
+    "usunitid:217998",
+    "opeid:00343200"
+  ]
+}

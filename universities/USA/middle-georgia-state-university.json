@@ -1,0 +1,17 @@
+{
+  "id": "middle-georgia-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Middle Georgia State University",
+  "address": "100 University Parkway\nMacon\nGA\n31206",
+  "city": "geon:4207400",
+  "coord": [
+    32.808092,
+    -83.732058
+  ],
+  "web": "https://www.mga.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:482158",
+    "opeid:00158100"
+  ]
+}

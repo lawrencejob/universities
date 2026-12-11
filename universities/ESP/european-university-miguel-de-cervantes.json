@@ -1,0 +1,22 @@
+{
+  "id": "european-university-miguel-de-cervantes",
+  "name": "European University Miguel de Cervantes",
+  "nameLocal": "Universidad Europea Miguel de Cervantes",
+  "countryIsoAlpha3": "ESP",
+  "address": "Valladolid\n47012",
+  "city": "geon:3106672",
+  "region": "eunuts3:ES418",
+  "coord": [
+    41.626006,
+    -4.71554
+  ],
+  "founded": "2002",
+  "web": "http://www.uemc.edu",
+  "references": [
+    "eter:ES0060",
+    "ror:https://ror.org/02p350r61",
+    "whed:IAU-017759"
+  ],
+  "approximatePopulation": 4714,
+  "shortName": "UEMC"
+}

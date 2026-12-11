@@ -1,0 +1,26 @@
+{
+  "id": "new-school",
+  "countryIsoAlpha3": "USA",
+  "name": "The New School",
+  "address": " \nNew York\nNY\n10011",
+  "city": "geon:5128581",
+  "coord": [
+    40.735508,
+    -73.997114
+  ],
+  "alternativeNames": [
+    "New School University",
+    "Parsons The New School for Design",
+    "New School for Social Research",
+    "Eugene Lang College",
+    "Mannes College",
+    "The New School for Drama",
+    "The New School for Jazz and Contemporary Music",
+    "The New School for Public Engagement"
+  ],
+  "web": "https://www.newschool.edu/",
+  "references": [
+    "usunitid:193654",
+    "opeid:02066200"
+  ]
+}

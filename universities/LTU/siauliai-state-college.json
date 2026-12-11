@@ -1,0 +1,21 @@
+{
+  "id": "siauliai-state-college",
+  "name": "Siauliai State College",
+  "nameLocal": "Šiauliu valstybine kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Siauliai\n76241",
+  "city": "geon:594739",
+  "region": "eunuts3:LT026",
+  "coord": [
+    55.933529,
+    23.317794
+  ],
+  "founded": "2002",
+  "web": "http://www.svako.lt",
+  "references": [
+    "eter:LT0029",
+    "ror:https://ror.org/01w69qj84"
+  ],
+  "approximatePopulation": 1436,
+  "shortName": "ŠVK"
+}

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "bangor-university",
   "countryIsoAlpha3": "GBR",
   "name": "Bangor University",
@@ -6,5 +7,5 @@
     53.229193,
     -4.129437
   ],
-  "city": "bangor"
+  "city": "geon:2656397"
 }

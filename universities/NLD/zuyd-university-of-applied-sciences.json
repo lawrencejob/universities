@@ -1,0 +1,21 @@
+{
+  "id": "zuyd-university-of-applied-sciences",
+  "name": "Zuyd University of Applied Sciences",
+  "nameLocal": "Zuyd Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "Heerlen\n6419 DJ",
+  "city": "geon:2754652",
+  "region": "eunuts3:NL423",
+  "coord": [
+    50.881242,
+    5.959234
+  ],
+  "founded": "2001",
+  "web": "http://www.zuyd.nl/",
+  "references": [
+    "eter:NL0052",
+    "whed:IAU-007491"
+  ],
+  "approximatePopulation": 14615,
+  "shortName": "Zuyd"
+}

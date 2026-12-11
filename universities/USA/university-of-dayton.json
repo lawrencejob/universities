@@ -1,0 +1,16 @@
+{
+  "id": "university-of-dayton",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Dayton",
+  "address": "300 College Park\nDayton\nOH\n45469",
+  "city": "geon:4509884",
+  "coord": [
+    39.739547,
+    -84.176113
+  ],
+  "web": "https://udayton.edu/",
+  "references": [
+    "usunitid:202480",
+    "opeid:00312700"
+  ]
+}

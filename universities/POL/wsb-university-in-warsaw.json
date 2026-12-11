@@ -1,0 +1,20 @@
+{
+  "id": "wsb-university-in-warsaw",
+  "name": "WSB University in Warsaw",
+  "nameLocal": "Wyższa Szkoła Bankowa w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n05-077",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.297767,
+    21.032551
+  ],
+  "founded": "2004",
+  "web": "http://www.dobrauczelnia.pl",
+  "references": [
+    "eter:PL0334",
+    "whed:IAU-021385"
+  ],
+  "approximatePopulation": 5640
+}

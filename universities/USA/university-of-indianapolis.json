@@ -1,0 +1,19 @@
+{
+  "id": "university-of-indianapolis",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Indianapolis",
+  "address": "1400 E Hanna Ave\nIndianapolis\nIN\n46227-3697",
+  "city": "geon:4259418",
+  "coord": [
+    39.709571,
+    -86.133969
+  ],
+  "alternativeNames": [
+    "UIndy"
+  ],
+  "web": "uindy.edu/",
+  "references": [
+    "usunitid:151263",
+    "opeid:00180400"
+  ]
+}

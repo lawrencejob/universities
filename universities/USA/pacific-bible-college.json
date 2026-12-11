@@ -1,0 +1,16 @@
+{
+  "id": "pacific-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific Bible College",
+  "address": "28 S Fir Street STE 212\nMedford\nOR\n97501",
+  "city": "geon:5740099",
+  "coord": [
+    42.324959,
+    -122.874107
+  ],
+  "web": "pacificbible.edu/",
+  "references": [
+    "usunitid:407610",
+    "opeid:04251300"
+  ]
+}

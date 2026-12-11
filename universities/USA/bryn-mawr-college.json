@@ -1,0 +1,16 @@
+{
+  "id": "bryn-mawr-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryn Mawr College",
+  "address": "101 N Merion Avenue\nBryn Mawr\nPA\n19010",
+  "city": "geon:4560349",
+  "coord": [
+    40.02736,
+    -75.313223
+  ],
+  "web": "www.brynmawr.edu/",
+  "references": [
+    "usunitid:211273",
+    "opeid:00323700"
+  ]
+}

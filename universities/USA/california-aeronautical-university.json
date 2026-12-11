@@ -1,0 +1,20 @@
+{
+  "id": "california-aeronautical-university",
+  "countryIsoAlpha3": "USA",
+  "name": "California Aeronautical University",
+  "address": "1450 Boughton Drive\nBakersfield\nCA\n93308",
+  "city": "geon:5325738",
+  "coord": [
+    35.434905,
+    -119.049264
+  ],
+  "alternativeNames": [
+    "California Aeronautical University"
+  ],
+  "web": "www.calaero.edu/",
+  "system": "sanbarcollbuscom-inc-304190",
+  "references": [
+    "usunitid:433420",
+    "opeid:00998900"
+  ]
+}

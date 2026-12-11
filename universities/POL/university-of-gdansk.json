@@ -1,0 +1,23 @@
+{
+  "id": "university-of-gdansk",
+  "name": "University of Gdańsk",
+  "nameLocal": "Uniwersytet Gdański",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdańsk\n80-952",
+  "city": "geon:3099434",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.396117,
+    18.574275
+  ],
+  "founded": "1970",
+  "web": "http://ug.edu.pl",
+  "references": [
+    "eter:PL0188",
+    "ror:https://ror.org/011dv8m48",
+    "whed:IAU-020715",
+    "eualliance:INT6013"
+  ],
+  "approximatePopulation": 22520,
+  "shortName": "UG"
+}

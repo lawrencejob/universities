@@ -1,0 +1,16 @@
+{
+  "id": "newschool-of-architecture-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Newschool of Architecture and Design",
+  "address": "1249 F St\nSan Diego\nCA\n92101",
+  "city": "geon:5391811",
+  "coord": [
+    32.71331,
+    -117.153305
+  ],
+  "web": "www.newschoolarch.edu/",
+  "references": [
+    "usunitid:119775",
+    "opeid:03043900"
+  ]
+}

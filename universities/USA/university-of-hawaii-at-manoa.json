@@ -1,0 +1,20 @@
+{
+  "id": "university-of-hawaii-at-manoa",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Hawaii at Manoa",
+  "address": "2500 Campus Road\nHonolulu\nHI\n96822-2217",
+  "city": "geon:5856195",
+  "coord": [
+    21.298598,
+    -157.818979
+  ],
+  "alternativeNames": [
+    "UH Manoa / UHM"
+  ],
+  "web": "https://manoa.hawaii.edu/",
+  "system": "uohbor-115010",
+  "references": [
+    "usunitid:141574",
+    "opeid:00161000"
+  ]
+}

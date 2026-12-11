@@ -1,0 +1,16 @@
+{
+  "id": "emory-and-henry-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Emory & Henry College",
+  "address": "30461 Garnand Drive\nEmory\nVA\n24327-0947",
+  "city": "Emory",
+  "coord": [
+    36.772857,
+    -81.829142
+  ],
+  "web": "www.ehc.edu/",
+  "references": [
+    "usunitid:232025",
+    "opeid:00370900"
+  ]
+}

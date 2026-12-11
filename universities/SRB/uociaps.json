@@ -1,0 +1,20 @@
+{
+  "id": "uociaps",
+  "name": "University of Criminal Investigation and Police Studies",
+  "nameLocal": "Криминалистичко-полицијски универзитет",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11080",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.85568,
+    20.38692
+  ],
+  "founded": "2014",
+  "web": "https://www.kpu.edu.rs/",
+  "references": [
+    "eter:RS0048"
+  ],
+  "approximatePopulation": 1038,
+  "shortName": "КПУ"
+}

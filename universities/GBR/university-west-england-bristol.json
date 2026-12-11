@@ -1,0 +1,29 @@
+{
+  "id": "university-west-england-bristol",
+  "name": "University of the West of England, Bristol",
+  "shortName": "UWE Bristol",
+  "web": "https://www.uwe.ac.uk",
+  "founded": "1992",
+  "approximatePopulation": 22415,
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    51.501079,
+    -2.547458
+  ],
+  "city": "geon:2654675",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "GBR",
+  "nearestCity": "Bristol",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [],
+  "address": "Coldharbour Lane\nBristol\nBS16 1QY\nUnited Kingdom",
+  "email": "infopoint@uwe.ac.uk",
+  "references": [
+    "ukprn:10007164"
+  ]
+}

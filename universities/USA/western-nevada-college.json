@@ -1,0 +1,20 @@
+{
+  "id": "western-nevada-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Nevada College",
+  "address": "2201 West College Parkway\nCarson City\nNV\n89703-7399",
+  "city": "geon:5511077",
+  "coord": [
+    39.186158,
+    -119.79036
+  ],
+  "alternativeNames": [
+    "WNC"
+  ],
+  "web": "www.wnc.edu/",
+  "system": "nsohe-132010",
+  "references": [
+    "usunitid:182564",
+    "opeid:01036300"
+  ]
+}

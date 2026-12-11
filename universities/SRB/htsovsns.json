@@ -1,0 +1,20 @@
+{
+  "id": "htsovsns",
+  "name": "Higher Technical School of Vocational  Studies - Novi Sad",
+  "nameLocal": "Висока техничка школа струковних студија из Новог Сада",
+  "countryIsoAlpha3": "SRB",
+  "address": "Novi Sad\n21000",
+  "city": "geon:3194360",
+  "region": "eunuts3:RS123",
+  "coord": [
+    45.250159,
+    19.835133
+  ],
+  "founded": "1959",
+  "web": "http://vtsns.edu.rs/about-the-school/",
+  "references": [
+    "eter:RS0025"
+  ],
+  "approximatePopulation": 1426,
+  "shortName": "VTSNS"
+}

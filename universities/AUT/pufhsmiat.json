@@ -1,0 +1,22 @@
+{
+  "id": "pufhsmiat",
+  "name": "Private University for Health Sciences, Medical Informatics and Technology",
+  "nameLocal": "Private Universität für Gesundheitswissenschaften, Medizinische Informatik und Technik",
+  "countryIsoAlpha3": "AUT",
+  "address": "Hall in Tirol\n6060",
+  "city": "geon:2764958",
+  "region": "eunuts3:AT332",
+  "coord": [
+    47.283685,
+    11.517236
+  ],
+  "founded": "2001",
+  "web": "https://www.umit-tirol.at/page.cfm?vpath=index",
+  "references": [
+    "eter:AT0025",
+    "ror:https://ror.org/02d0kps43",
+    "whed:IAU-013753"
+  ],
+  "approximatePopulation": 940,
+  "shortName": "UMIT"
+}

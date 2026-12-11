@@ -1,0 +1,20 @@
+{
+  "id": "university-of-texas-at-austin",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas at Austin",
+  "address": "110 Inner Campus Drive\nAustin\nTX\n78705",
+  "city": "geon:4671654",
+  "coord": [
+    30.282825,
+    -97.738273
+  ],
+  "alternativeNames": [
+    "UT Austin"
+  ],
+  "web": "https://www.utexas.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:228778",
+    "opeid:00365800"
+  ]
+}

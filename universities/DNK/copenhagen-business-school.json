@@ -1,0 +1,23 @@
+{
+  "id": "copenhagen-business-school",
+  "name": "Copenhagen Business School",
+  "nameLocal": "Handelshøjskolen i Kobenhavn",
+  "countryIsoAlpha3": "DNK",
+  "address": "Frederiksberg\n2000",
+  "city": "geon:2621942",
+  "region": "eunuts3:DK011",
+  "coord": [
+    55.682349,
+    12.513336
+  ],
+  "founded": "1965",
+  "web": "http://www.cbs.dk/en/",
+  "references": [
+    "eter:DK0007",
+    "ror:https://ror.org/04sppb023",
+    "whed:IAU-006978",
+    "eualliance:INT6023"
+  ],
+  "approximatePopulation": 15147,
+  "shortName": "CBS"
+}

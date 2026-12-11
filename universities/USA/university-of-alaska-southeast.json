@@ -1,0 +1,17 @@
+{
+  "id": "university-of-alaska-southeast",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Alaska Southeast",
+  "address": "11066 Auke Lake Way\nJuneau\nAK\n99801-8697",
+  "city": "Juneau",
+  "coord": [
+    58.384846,
+    -134.638255
+  ],
+  "web": "www.uas.alaska.edu/",
+  "system": "uoasohe-102010",
+  "references": [
+    "usunitid:102632",
+    "opeid:00106500"
+  ]
+}

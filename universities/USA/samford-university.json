@@ -1,0 +1,16 @@
+{
+  "id": "samford-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Samford University",
+  "address": "800 Lakeshore Drive\nBirmingham\nAL\n35229-2240",
+  "city": "geon:4049979",
+  "coord": [
+    33.464128,
+    -86.791799
+  ],
+  "web": "www.samford.edu/",
+  "references": [
+    "usunitid:102049",
+    "opeid:00103600"
+  ]
+}

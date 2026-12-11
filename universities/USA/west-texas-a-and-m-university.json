@@ -1,0 +1,20 @@
+{
+  "id": "west-texas-a-and-m-university",
+  "countryIsoAlpha3": "USA",
+  "name": "West Texas A & M University",
+  "address": "2501 4th Ave\nCanyon\nTX\n79016-0001",
+  "city": "geon:5516233",
+  "coord": [
+    34.982789,
+    -101.914736
+  ],
+  "alternativeNames": [
+    "WTAMU"
+  ],
+  "web": "https://www.wtamu.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:229814",
+    "opeid:00366500"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "university-centre-in-svalbard",
+  "name": "University Centre in Svalbard",
+  "nameLocal": "Universitetssenteret på Svalbard",
+  "countryIsoAlpha3": "NOR",
+  "address": "Longyearbyen\n9171",
+  "city": "Longyearbyen",
+  "region": "eunuts3:NO074",
+  "coord": [
+    78.222706,
+    15.651864
+  ],
+  "founded": "1993",
+  "web": "https://www.unis.no",
+  "references": [
+    "eter:NO0800"
+  ],
+  "shortName": "UNIS"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-prishtina-hasan-prishtina",
+  "name": "University of Prishtina \"Hasan Prishtina\"",
+  "nameLocal": "Universiteti i Prishtinës",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "geon:786714",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.65879,
+    21.161019
+  ],
+  "founded": "1969",
+  "web": "https://www.uni-pr.edu/page.aspx?id=2,1",
+  "references": [
+    "eter:XK0001",
+    "ror:https://ror.org/05t3p2g92"
+  ],
+  "approximatePopulation": 7317
+}

@@ -1,0 +1,16 @@
+{
+  "id": "reformed-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Reformed University",
+  "address": "1724 Atkinson Road\nLawrenceville\nGA\n30043-5604",
+  "city": "geon:4205196",
+  "coord": [
+    33.971966,
+    -84.07814
+  ],
+  "web": "runiv.edu/",
+  "references": [
+    "usunitid:490230",
+    "opeid:04256700"
+  ]
+}

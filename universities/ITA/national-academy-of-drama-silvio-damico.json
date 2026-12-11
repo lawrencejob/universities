@@ -1,0 +1,20 @@
+{
+  "id": "national-academy-of-drama-silvio-damico",
+  "name": "National Academy of Drama \"Silvio D'Amico\"",
+  "nameLocal": "Accademia Nazionale di Arte Drammatica di ROMA \"Silvio d'Amico\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00198",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.920386,
+    12.494888
+  ],
+  "founded": "1936",
+  "web": "http://www.silviodamico.it",
+  "references": [
+    "eter:IT0140",
+    "ror:https://ror.org/03q8zdw85"
+  ],
+  "approximatePopulation": 136
+}

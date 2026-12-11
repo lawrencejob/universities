@@ -1,0 +1,19 @@
+{
+  "id": "western-university-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Western University of Health Sciences",
+  "address": "309 E 2nd St\nPomona\nCA\n91766-1854",
+  "city": "geon:5384170",
+  "coord": [
+    34.058092,
+    -117.747732
+  ],
+  "alternativeNames": [
+    "WesternU"
+  ],
+  "web": "www.westernu.edu/",
+  "references": [
+    "usunitid:112525",
+    "opeid:02482700"
+  ]
+}

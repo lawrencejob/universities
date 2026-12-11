@@ -1,0 +1,16 @@
+{
+  "id": "eastwick-college-ramsey",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastwick College-Ramsey",
+  "address": "10 South Franklin Turnpike\nRamsey\nNJ\n07446-2551",
+  "city": "geon:5103086",
+  "coord": [
+    41.057866,
+    -74.131486
+  ],
+  "web": "www.eastwickcollege.edu/",
+  "references": [
+    "usunitid:184959",
+    "opeid:02053700"
+  ]
+}

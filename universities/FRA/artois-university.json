@@ -1,0 +1,44 @@
+{
+  "id": "artois-university",
+  "name": "Artois University",
+  "nameLocal": "Université d'Artois",
+  "countryIsoAlpha3": "FRA",
+  "address": "Arras\n62030",
+  "city": "geon:3036784",
+  "region": "eunuts3:FRE12",
+  "coord": [
+    50.2836392467,
+    2.79224969876
+  ],
+  "founded": "1992",
+  "web": "http://www.univ-artois.fr/",
+  "references": [
+    "eter:FR0132",
+    "ror:https://ror.org/053x9s498",
+    "whed:IAU-019554"
+  ],
+  "approximatePopulation": 11536,
+  "campuses": [
+    {
+      "id": "arras",
+      "type": "primary",
+      "name": "Arras",
+      "city": "geon:3036784",
+      "coord": [
+        50.2836392467,
+        2.79224969876
+      ],
+      "region": "eunuts3:FRE12"
+    },
+    {
+      "id": "douai",
+      "name": "Douai",
+      "city": "geon:3021000",
+      "region": "eunuts3:FRE11",
+      "coord": [
+        50.370535,
+        3.072137
+      ]
+    }
+  ]
+}

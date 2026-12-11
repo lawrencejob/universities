@@ -1,0 +1,16 @@
+{
+  "id": "university-of-phoenix-new-jersey",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Phoenix-New Jersey",
+  "address": "88 Town Square Place\nJersey City\nNJ\n07310-2772",
+  "city": "geon:5128581",
+  "coord": [
+    40.726763,
+    -74.033131
+  ],
+  "web": "https://www.phoenix.edu/",
+  "references": [
+    "usunitid:445300",
+    "opeid:82098880"
+  ]
+}

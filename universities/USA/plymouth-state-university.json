@@ -1,0 +1,28 @@
+{
+  "id": "plymouth-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Plymouth State University",
+  "address": "17 High Street\nPlymouth\nNH\n03264-1595",
+  "city": "Plymouth",
+  "coord": [
+    43.759573,
+    -71.690164
+  ],
+  "alternativeNames": [
+    "Plymouth",
+    "Plymouth State",
+    "PSU",
+    "Plymout",
+    "Plimout",
+    "Plymoth",
+    "Plimoth",
+    "Plymot",
+    "Plimot"
+  ],
+  "web": "www.plymouth.edu/",
+  "system": "usonh-133020",
+  "references": [
+    "usunitid:183080",
+    "opeid:00259100"
+  ]
+}

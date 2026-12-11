@@ -1,0 +1,22 @@
+{
+  "id": "national-college-of-art-and-design-dublin",
+  "name": "National College of Art & Design, Dublin",
+  "nameLocal": "National College of Art & Design, Dublin",
+  "countryIsoAlpha3": "IRL",
+  "address": "Dublin\nD08 K521",
+  "city": "geon:2964574",
+  "region": "eunuts3:IE061",
+  "coord": [
+    53.34292,
+    -6.278675
+  ],
+  "founded": "1971",
+  "web": "http://www.ncad.ie",
+  "references": [
+    "eter:IE0024",
+    "ror:https://ror.org/02qzs9336",
+    "whed:IAU-013067-013064"
+  ],
+  "approximatePopulation": 1285,
+  "shortName": "NCAD"
+}

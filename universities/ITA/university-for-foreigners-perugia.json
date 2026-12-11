@@ -1,0 +1,22 @@
+{
+  "id": "university-for-foreigners-perugia",
+  "name": "University for Foreigners Perugia",
+  "nameLocal": "Università per Stranieri di PERUGIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Perugia\n06123",
+  "city": "geon:3171180",
+  "region": "eunuts3:ITI21",
+  "coord": [
+    43.114839,
+    12.389341
+  ],
+  "founded": "1921",
+  "web": "http://www.unistrapg.it/",
+  "references": [
+    "eter:IT0056",
+    "ror:https://ror.org/047302w76",
+    "whed:IAU-018819"
+  ],
+  "approximatePopulation": 1150,
+  "shortName": "UNISTRAPG"
+}

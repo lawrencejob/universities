@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-reggio-calabria",
+  "name": "Academy of fine arts of Reggio Calabria",
+  "nameLocal": "Accademia delle Belle Arti di Reggio Calabria",
+  "countryIsoAlpha3": "ITA",
+  "address": "Reggio Calabria\n89121",
+  "city": "geon:2523630",
+  "region": "eunuts3:ITF65",
+  "coord": [
+    38.118086,
+    15.651147
+  ],
+  "founded": "1967",
+  "web": "http://www.accademiabelleartirc.it",
+  "references": [
+    "eter:IT0110",
+    "ror:https://ror.org/0282ezj14"
+  ],
+  "approximatePopulation": 409
+}

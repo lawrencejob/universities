@@ -1,0 +1,16 @@
+{
+  "id": "corban-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Corban University",
+  "address": "5000 Deer Park Dr SE\nSalem\nOR\n97317-9392",
+  "city": "geon:5750162",
+  "coord": [
+    44.882399,
+    -122.961129
+  ],
+  "web": "www.corban.edu/",
+  "references": [
+    "usunitid:210331",
+    "opeid:00133900"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "union-university-belgrade",
+  "name": "Union University Belgrade",
+  "nameLocal": "Универзитет УНИОН – Београд",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11050",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.816498,
+    20.452726
+  ],
+  "founded": "2005",
+  "web": "http://www.union.edu.rs",
+  "references": [
+    "eter:RS0041",
+    "ror:https://ror.org/01p8d4t94",
+    "whed:IAU-023188"
+  ],
+  "approximatePopulation": 3171
+}

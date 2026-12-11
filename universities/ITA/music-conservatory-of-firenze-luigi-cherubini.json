@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-firenze-luigi-cherubini",
+  "name": "Music Conservatory of FIRENZE \"Luigi Cherubini\"",
+  "nameLocal": "Conservatorio di FIRENZE \"Luigi Cherubini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Firenze\n50122",
+  "city": "geon:3176959",
+  "region": "eunuts3:ITI14",
+  "coord": [
+    43.776416,
+    11.258445
+  ],
+  "founded": "1849",
+  "web": "http://www.conservatorio.firenze.it",
+  "references": [
+    "eter:IT0159",
+    "ror:https://ror.org/02zkr7r20"
+  ],
+  "approximatePopulation": 552
+}

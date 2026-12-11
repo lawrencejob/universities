@@ -1,0 +1,25 @@
+{
+  "id": "university-of-houston-clear-lake",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Houston-Clear Lake",
+  "address": "2700 Bay Area Blvd\nHouston\nTX\n77058-1002",
+  "city": "geon:4699066",
+  "coord": [
+    29.582523,
+    -95.098129
+  ],
+  "alternativeNames": [
+    "UHCL",
+    "University of Houston - Clear Lake",
+    "University of Houston, Clear Lake",
+    "UH-CL",
+    "University of Houston - ClearLake",
+    "University of Houston-ClearLake"
+  ],
+  "web": "www.uhcl.edu/",
+  "system": "university-of-houston-system-148070",
+  "references": [
+    "usunitid:225414",
+    "opeid:01171100"
+  ]
+}

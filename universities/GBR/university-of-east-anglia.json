@@ -4,14 +4,14 @@
   "shortName": "UEA",
   "web": "https://www.uea.ac.uk",
   "founded": "1963",
-  "approximatePopulaton": 16190,
+  "approximatePopulation": 16190,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     52.62192,
     1.23916
   ],
-  "city": "norwich",
+  "city": "geon:2641181",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Norwich Research Park\nNorwich\nNR4 7TJ\nUnited Kingdom",
   "email": "communications@uea.ac.uk",
-  "UKPRN": "10007789"
+  "references": [
+    "ukprn:10007789"
+  ]
 }

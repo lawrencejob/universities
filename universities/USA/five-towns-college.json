@@ -1,0 +1,16 @@
+{
+  "id": "five-towns-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Five Towns College",
+  "address": "305 North Service Road\nDix Hills\nNY\n11746-5871",
+  "city": "Dix Hills",
+  "coord": [
+    40.794506,
+    -73.369348
+  ],
+  "web": "www.ftc.edu/",
+  "references": [
+    "usunitid:191205",
+    "opeid:01256100"
+  ]
+}

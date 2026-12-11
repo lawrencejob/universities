@@ -1,0 +1,21 @@
+{
+  "id": "karlovac-university-of-applied-sciences",
+  "name": "Karlovac University of Applied Sciences",
+  "nameLocal": "Veleučilište u Karlovcu",
+  "countryIsoAlpha3": "HRV",
+  "address": "Karlovac\n47000",
+  "city": "geon:3345300",
+  "region": "eunuts3:HR027",
+  "coord": [
+    45.49415,
+    15.555189
+  ],
+  "founded": "1997",
+  "web": "http://www.vuka.hr",
+  "references": [
+    "eter:HR0010",
+    "ror:https://ror.org/04y50an90",
+    "whed:IAU-020842"
+  ],
+  "approximatePopulation": 2013
+}

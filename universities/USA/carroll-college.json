@@ -1,0 +1,19 @@
+{
+  "id": "carroll-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Carroll College",
+  "address": "1601 N Benton Ave\nHelena\nMT\n59625-0002",
+  "city": "geon:5656882",
+  "coord": [
+    46.600771,
+    -112.040285
+  ],
+  "alternativeNames": [
+    "Carroll Montana  CC"
+  ],
+  "web": "www.carroll.edu/",
+  "references": [
+    "usunitid:180106",
+    "opeid:00252600"
+  ]
+}

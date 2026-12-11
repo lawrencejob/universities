@@ -1,0 +1,16 @@
+{
+  "id": "neumont-college-of-computer-science",
+  "countryIsoAlpha3": "USA",
+  "name": "Neumont College of Computer Science",
+  "address": "143 South Main Street\nSalt Lake City\nUT\n84111-1917",
+  "city": "geon:5780993",
+  "coord": [
+    40.766096,
+    -111.890573
+  ],
+  "web": "https://www.neumont.edu/",
+  "references": [
+    "usunitid:445692",
+    "opeid:01009800"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "princeton-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Princeton Theological Seminary",
+  "address": "64 Mercer St\nPrinceton\nNJ\n08542-0803",
+  "city": "geon:5102922",
+  "coord": [
+    40.345849,
+    -74.66645
+  ],
+  "alternativeNames": [
+    "Princeton Seminary, PTS"
+  ],
+  "web": "www.ptsem.edu/",
+  "references": [
+    "usunitid:186122",
+    "opeid:00262600"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "galveston-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Galveston College",
+  "address": "4015 Ave Q\nGalveston\nTX\n77550-7496",
+  "city": "geon:4692883",
+  "coord": [
+    29.284735,
+    -94.807686
+  ],
+  "web": "www.gc.edu/",
+  "references": [
+    "usunitid:224961",
+    "opeid:00497200"
+  ]
+}

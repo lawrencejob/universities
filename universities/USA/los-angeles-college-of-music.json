@@ -1,0 +1,17 @@
+{
+  "id": "los-angeles-college-of-music",
+  "countryIsoAlpha3": "USA",
+  "name": "Los Angeles College of Music",
+  "address": "300 S Fair Oaks Ave\nPasadena\nCA\n91105",
+  "city": "geon:5381396",
+  "coord": [
+    34.139293,
+    -118.150113
+  ],
+  "web": "www.lacm.edu/",
+  "system": "campus-hollywood-300760",
+  "references": [
+    "usunitid:446385",
+    "opeid:03868400"
+  ]
+}

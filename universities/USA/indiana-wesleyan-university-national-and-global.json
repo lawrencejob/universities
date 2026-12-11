@@ -1,0 +1,19 @@
+{
+  "id": "indiana-wesleyan-university-national-and-global",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana Wesleyan University-National & Global",
+  "address": "1900 West 50th Street\nMarion\nIN\n46953",
+  "city": "Marion",
+  "coord": [
+    40.510655,
+    -85.677641
+  ],
+  "alternativeNames": [
+    "IWU"
+  ],
+  "web": "https://www.indwes.edu/",
+  "references": [
+    "usunitid:488679",
+    "opeid:30182251"
+  ]
+}

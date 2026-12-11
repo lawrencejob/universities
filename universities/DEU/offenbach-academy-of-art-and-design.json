@@ -1,0 +1,22 @@
+{
+  "id": "offenbach-academy-of-art-and-design",
+  "name": "Offenbach Academy of Art and Design",
+  "nameLocal": "Hochschule für Gestaltung Offenbach",
+  "countryIsoAlpha3": "DEU",
+  "address": "Offenbach am Main\n63065",
+  "city": "geon:2925533",
+  "region": "eunuts3:DE713",
+  "coord": [
+    50.107117,
+    8.764895
+  ],
+  "founded": "1832",
+  "web": "http://www.hfg-offenbach.de",
+  "references": [
+    "eter:DE0159",
+    "ror:https://ror.org/030sdwr92",
+    "whed:IAU-007398"
+  ],
+  "approximatePopulation": 785,
+  "shortName": "HfG Karlsruhe"
+}

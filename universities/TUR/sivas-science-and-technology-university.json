@@ -1,0 +1,19 @@
+{
+  "id": "sivas-science-and-technology-university",
+  "name": "Sivas Science and Technology University",
+  "nameLocal": "Sivas Bilim ve Teknoloji Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Sivas\n58000",
+  "city": "geon:300619",
+  "region": "eunuts3:TR722",
+  "coord": [
+    39.70750791,
+    37.04190428
+  ],
+  "founded": "2018",
+  "web": "http://www.sivas.edu.tr/",
+  "references": [
+    "eter:TR0228"
+  ],
+  "approximatePopulation": 83
+}

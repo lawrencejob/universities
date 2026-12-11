@@ -1,0 +1,16 @@
+{
+  "id": "sae-expression-college",
+  "countryIsoAlpha3": "USA",
+  "name": "SAE Expression College",
+  "address": "6601 Shellmond St\nEmeryville\nCA\n94608",
+  "city": "geon:5327684",
+  "coord": [
+    37.847631,
+    -122.2954
+  ],
+  "web": "usa.sae.edu/campuses/emeryville/",
+  "references": [
+    "usunitid:447458",
+    "opeid:03973300"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "arizona-state-university-campus-immersion",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona State University Campus Immersion",
+  "address": "University Drive and Mill Avenue\nTempe\nAZ\n85287",
+  "city": "geon:5317058",
+  "coord": [
+    33.417721,
+    -111.934383
+  ],
+  "alternativeNames": [
+    "ASU Tempe"
+  ],
+  "web": "www.asu.edu/",
+  "system": "arizona-board-of-regents-104010",
+  "references": [
+    "usunitid:104151",
+    "opeid:00108100"
+  ]
+}

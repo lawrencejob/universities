@@ -1,0 +1,22 @@
+{
+  "id": "university-of-arts-crafts-and-design",
+  "name": "University of Arts, Crafts and Design",
+  "nameLocal": "Konstfack",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n126 37",
+  "city": "geon:2673730",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.299678,
+    17.993031
+  ],
+  "founded": "1978",
+  "web": "http://www.konstfack.se/en/",
+  "references": [
+    "eter:SE0035",
+    "ror:https://ror.org/00pbfkr44",
+    "whed:IAU-010520"
+  ],
+  "approximatePopulation": 811,
+  "shortName": "Konstfack"
+}

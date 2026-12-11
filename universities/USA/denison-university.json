@@ -1,0 +1,26 @@
+{
+  "id": "denison-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Denison University",
+  "address": "100 West College Street\nGranville\nOH\n43023",
+  "city": "geon:5156270",
+  "coord": [
+    40.071505,
+    -82.523272
+  ],
+  "alternativeNames": [
+    "Denison",
+    "DU",
+    "Dennison University",
+    "Denison U",
+    "Dennison U",
+    "Camp Denidoo",
+    "Denidoo",
+    "Big Red"
+  ],
+  "web": "https://www.denison.edu/",
+  "references": [
+    "usunitid:202523",
+    "opeid:00304200"
+  ]
+}

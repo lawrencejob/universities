@@ -1,0 +1,16 @@
+{
+  "id": "colgate-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Colgate University",
+  "address": "13 Oak Drive\nHamilton\nNY\n13346-1398",
+  "city": "Hamilton",
+  "coord": [
+    42.819475,
+    -75.536346
+  ],
+  "web": "https://www.colgate.edu/",
+  "references": [
+    "usunitid:190099",
+    "opeid:00270100"
+  ]
+}

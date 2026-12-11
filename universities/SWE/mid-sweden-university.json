@@ -1,0 +1,45 @@
+{
+  "id": "mid-sweden-university",
+  "name": "Mid-Sweden University",
+  "nameLocal": "Mittuniversitetet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Östersund\n831 25",
+  "city": "geon:2685750",
+  "region": "eunuts3:SE322",
+  "coord": [
+    63.177128,
+    14.649071
+  ],
+  "founded": "1993",
+  "web": "http://www.miun.se/en/",
+  "references": [
+    "eter:SE0016",
+    "ror:https://ror.org/019k1pd13",
+    "whed:IAU-011967"
+  ],
+  "approximatePopulation": 20254,
+  "shortName": "MIUN",
+  "campuses": [
+    {
+      "id": "oestersund",
+      "type": "primary",
+      "name": "Östersund",
+      "city": "geon:2685750",
+      "coord": [
+        63.177128,
+        14.649071
+      ],
+      "region": "eunuts3:SE322"
+    },
+    {
+      "id": "sundsvall",
+      "name": "Sundsvall",
+      "city": "geon:2670781",
+      "region": "eunuts3:SE321",
+      "coord": [
+        62.394627,
+        17.284216
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "hfgusbf",
+  "name": "Hochschule für Gesundheit und Sport Berlin (Priv. FH)",
+  "nameLocal": "Hochschule für Gesundheit und Sport Berlin (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10367",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.523696,
+    13.486371
+  ],
+  "founded": "2007",
+  "web": "https://www.dhgs-hochschule.de/",
+  "references": [
+    "eter:DE0254",
+    "whed:IAU-025945"
+  ],
+  "approximatePopulation": 1486,
+  "shortName": "DHGS",
+  "campuses": [
+    {
+      "id": "berlin",
+      "type": "primary",
+      "name": "Berlin",
+      "city": "geon:2950159",
+      "coord": [
+        52.523696,
+        13.486371
+      ],
+      "region": "eunuts3:DE300"
+    },
+    {
+      "id": "ismaning",
+      "name": "Ismaning",
+      "city": "geon:2895643",
+      "region": "eunuts3:DE21H",
+      "coord": [
+        48.229238,
+        11.681487
+      ]
+    },
+    {
+      "id": "unna",
+      "name": "Unna",
+      "city": "geon:2820087",
+      "region": "eunuts3:DEA5C",
+      "coord": [
+        51.552312,
+        7.636966
+      ]
+    }
+  ]
+}

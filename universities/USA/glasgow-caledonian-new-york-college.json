@@ -1,0 +1,16 @@
+{
+  "id": "glasgow-caledonian-new-york-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Glasgow Caledonian New York College",
+  "address": "64 Wooster Street\nNew York\nNY\n10012",
+  "city": "geon:5128581",
+  "coord": [
+    40.723346,
+    -74.001699
+  ],
+  "web": "www.gcnyc.com/",
+  "references": [
+    "usunitid:494551",
+    "opeid:04282800"
+  ]
+}

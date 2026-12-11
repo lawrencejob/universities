@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-delaware",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Delaware",
+  "address": "800 North King Street Suite 101\nWilmington\nDE\n19801",
+  "city": "geon:4145381",
+  "coord": [
+    39.743357,
+    -75.547914
+  ],
+  "web": "www.strayer.edu/campus-locations/delaware/wilmington",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:450298",
+    "opeid:00145948"
+  ]
+}

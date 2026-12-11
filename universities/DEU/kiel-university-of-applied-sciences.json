@@ -1,0 +1,21 @@
+{
+  "id": "kiel-university-of-applied-sciences",
+  "name": "Kiel University of Applied Sciences",
+  "nameLocal": "Fachhochschule Kiel",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kiel\n24149",
+  "city": "geon:2891122",
+  "region": "eunuts3:DEF02",
+  "coord": [
+    54.332549,
+    10.180988
+  ],
+  "founded": "1969",
+  "web": "http://www.fh-kiel.de",
+  "references": [
+    "eter:DE0365",
+    "ror:https://ror.org/03q0ab227",
+    "whed:IAU-004950"
+  ],
+  "approximatePopulation": 7917
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bryan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryan University",
+  "address": "4255 Nature Center Way\nSpringfield\nMO\n65804",
+  "city": "geon:4409896",
+  "coord": [
+    37.135397,
+    -93.248107
+  ],
+  "web": "www.bryanu.edu/",
+  "system": "bryan-career-college-inc-300630",
+  "references": [
+    "usunitid:369516",
+    "opeid:03066300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "wellesley-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wellesley College",
+  "address": "106 Central St\nWellesley\nMA\n02481-8203",
+  "city": "geon:4954738",
+  "coord": [
+    42.291554,
+    -71.306605
+  ],
+  "web": "www.wellesley.edu/",
+  "references": [
+    "usunitid:168218",
+    "opeid:00222400"
+  ]
+}

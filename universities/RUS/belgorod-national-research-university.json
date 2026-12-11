@@ -4,7 +4,7 @@
   "shortName": "BelSU",
   "web": "https://bsu.edu.ru/en",
   "founded": "1876",
-  "approximatePopulaton": 12994,
+  "approximatePopulation": 12994,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:578072"
 }

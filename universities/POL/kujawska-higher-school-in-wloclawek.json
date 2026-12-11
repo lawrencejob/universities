@@ -1,0 +1,22 @@
+{
+  "id": "kujawska-higher-school-in-wloclawek",
+  "name": "Kujawska Higher School in Włocławek",
+  "nameLocal": "Kujawska Szkoła Wyższa we Włocławku",
+  "countryIsoAlpha3": "POL",
+  "address": "Włocławek\n87-800",
+  "city": "geon:3081741",
+  "region": "eunuts3:PL619",
+  "coord": [
+    52.655395,
+    19.068343
+  ],
+  "founded": "1995",
+  "web": "http://www.ksw.wloclawek.pl/pl/",
+  "references": [
+    "eter:PL0323",
+    "ror:https://ror.org/00rmfhk22",
+    "whed:IAU-021453"
+  ],
+  "approximatePopulation": 1497,
+  "shortName": "WSHE"
+}

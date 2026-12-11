@@ -1,23 +1,56 @@
 {
   "id": "university-of-eastern-finland",
   "name": "University of Eastern Finland",
-  "shortName": "UEF",
-  "web": "https://uef.fi",
-  "founded": "2010",
-  "approximatePopulaton": 11742,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    62.60347,
-    29.74412
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Itä-Suomen yliopisto",
   "countryIsoAlpha3": "FIN",
-  "nearestCity": "Joensuu, Kuopio and Savonlinna",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Kuopio\n70211",
+  "city": "geon:650224",
+  "region": "eunuts3:FI1D2",
+  "coord": [
+    62.895559,
+    27.641009
+  ],
+  "founded": "2010",
+  "web": "http://www.uef.fi/en/uef",
+  "references": [
+    "eter:FI0026",
+    "ror:https://ror.org/00cyydd11",
+    "whed:IAU-009667",
+    "eualliance:INT6016"
+  ],
+  "approximatePopulation": 14181,
+  "shortName": "ISY",
+  "campuses": [
+    {
+      "id": "kuopio",
+      "type": "primary",
+      "name": "Kuopio",
+      "city": "geon:650224",
+      "coord": [
+        62.895559,
+        27.641009
+      ],
+      "region": "eunuts3:FI1D2"
+    },
+    {
+      "id": "savonlinna",
+      "name": "Savonlinna",
+      "city": "geon:637292",
+      "region": "eunuts3:FI1D1",
+      "coord": [
+        61.865283,
+        28.862191
+      ]
+    },
+    {
+      "id": "joensuu",
+      "name": "Joensuu",
+      "city": "geon:655808",
+      "region": "eunuts3:FI1D3",
+      "coord": [
+        62.603598,
+        29.744203
+      ]
+    }
+  ]
 }

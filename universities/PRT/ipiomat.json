@@ -1,0 +1,21 @@
+{
+  "id": "ipiomat",
+  "name": "ISLA – Polytechnic Institute of Management and Technology",
+  "nameLocal": "ISLA - Instituto Politécnico de Gestão e Tecnologia",
+  "countryIsoAlpha3": "PRT",
+  "address": "Vila Nova de Gaia\n4430-646",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.1357777777778,
+    -8.6072694444444
+  ],
+  "founded": "2013",
+  "web": "http://www.islagaia.pt",
+  "references": [
+    "eter:PT0141",
+    "whed:IAU-009010"
+  ],
+  "approximatePopulation": 723,
+  "shortName": "ISLA"
+}

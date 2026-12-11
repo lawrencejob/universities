@@ -1,0 +1,20 @@
+{
+  "id": "suny-college-at-oswego",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY College at Oswego",
+  "address": "7060 State Route 104\nOswego\nNY\n13126",
+  "city": "geon:5130081",
+  "coord": [
+    43.454287,
+    -76.540798
+  ],
+  "alternativeNames": [
+    "SUNY Oswego"
+  ],
+  "web": "https://www.oswego.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196194",
+    "opeid:00284800"
+  ]
+}

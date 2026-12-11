@@ -1,0 +1,22 @@
+{
+  "id": "volda-university-college",
+  "name": "Volda University College",
+  "nameLocal": "Høgskulen i Volda",
+  "countryIsoAlpha3": "NOR",
+  "address": "Volda\n6103",
+  "city": "geon:3131449",
+  "region": "eunuts3:NO0A3",
+  "coord": [
+    62.147909,
+    6.082571
+  ],
+  "founded": "1994",
+  "web": "http://www.hivolda.no/english",
+  "references": [
+    "eter:NO0035",
+    "ror:https://ror.org/01eeqzy24",
+    "whed:IAU-007690"
+  ],
+  "approximatePopulation": 4763,
+  "shortName": "HVO"
+}

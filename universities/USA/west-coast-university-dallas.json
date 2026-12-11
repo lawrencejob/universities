@@ -1,0 +1,17 @@
+{
+  "id": "west-coast-university-dallas",
+  "countryIsoAlpha3": "USA",
+  "name": "West Coast University-Dallas",
+  "address": "8435 North Stemmons Freeway\nDallas\nTX\n75247-3900",
+  "city": "geon:4684888",
+  "coord": [
+    32.82746,
+    -96.873805
+  ],
+  "web": "westcoastuniversity.edu/",
+  "system": "west-coast-university-inc-304950",
+  "references": [
+    "usunitid:477039",
+    "opeid:03698304"
+  ]
+}

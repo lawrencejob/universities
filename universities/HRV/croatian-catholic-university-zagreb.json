@@ -1,0 +1,21 @@
+{
+  "id": "croatian-catholic-university-zagreb",
+  "name": "Croatian Catholic University, Zagreb",
+  "nameLocal": "Hrvatsko katoličko sveučilište, Zagreb",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "geon:3186886",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.813976,
+    15.944284
+  ],
+  "founded": "2006",
+  "web": "http://www.unicath.hr/",
+  "references": [
+    "eter:HR0039",
+    "ror:https://ror.org/00mv6sv71",
+    "whed:IAU-007585"
+  ],
+  "approximatePopulation": 1253
+}

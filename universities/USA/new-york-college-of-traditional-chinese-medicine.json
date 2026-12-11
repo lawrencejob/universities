@@ -1,0 +1,19 @@
+{
+  "id": "new-york-college-of-traditional-chinese-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "New York College of Traditional Chinese Medicine",
+  "address": "200 Old Country Road, Suite 500\nMineola\nNY\n11501",
+  "city": "Mineola",
+  "coord": [
+    40.73945,
+    -73.638911
+  ],
+  "alternativeNames": [
+    "New York Institute of Chinese Medicine"
+  ],
+  "web": "www.nyctcm.edu/",
+  "references": [
+    "usunitid:439783",
+    "opeid:03443300"
+  ]
+}

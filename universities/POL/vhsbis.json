@@ -1,0 +1,44 @@
+{
+  "id": "vhsbis",
+  "name": "Vocational Higher School \"Collegium Balticum\" in Szczecin",
+  "nameLocal": "Szczecińska Szkoła Wyższa Collegium Balticum",
+  "countryIsoAlpha3": "POL",
+  "address": "Szczecin\n71-011",
+  "city": "geon:3083829",
+  "region": "eunuts3:PL424",
+  "coord": [
+    53.409503,
+    14.516458
+  ],
+  "founded": "2000",
+  "web": "http://www.cb.szczecin.pl/",
+  "references": [
+    "eter:PL0168",
+    "whed:IAU-016039"
+  ],
+  "approximatePopulation": 3185,
+  "shortName": "SSW CB",
+  "campuses": [
+    {
+      "id": "szczecin",
+      "type": "primary",
+      "name": "Szczecin",
+      "city": "geon:3083829",
+      "coord": [
+        53.409503,
+        14.516458
+      ],
+      "region": "eunuts3:PL424"
+    },
+    {
+      "id": "stargard",
+      "name": "Stargard",
+      "city": "geon:3084840",
+      "region": "eunuts3:PL428",
+      "coord": [
+        53.336733,
+        15.048354
+      ]
+    }
+  ]
+}

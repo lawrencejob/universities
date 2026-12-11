@@ -1,0 +1,74 @@
+{
+  "id": "odisee",
+  "name": "ODISEE",
+  "nameLocal": "ODISEE",
+  "countryIsoAlpha3": "BEL",
+  "address": "Brussels\n1000",
+  "city": "geon:2800866",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.84895,
+    4.356442
+  ],
+  "founded": "2014",
+  "web": "http://www.odisee.be/en",
+  "references": [
+    "eter:BE0090",
+    "ror:https://ror.org/02c89h825",
+    "whed:IAU-007492"
+  ],
+  "approximatePopulation": 10928,
+  "campuses": [
+    {
+      "id": "brussels",
+      "type": "primary",
+      "name": "Brussels",
+      "city": "geon:2800866",
+      "coord": [
+        50.84895,
+        4.356442
+      ],
+      "region": "eunuts3:BE100"
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "city": "geon:2797656",
+      "region": "eunuts3:BE234",
+      "coord": [
+        51.061153,
+        3.708705
+      ]
+    },
+    {
+      "id": "dilbeek",
+      "name": "Dilbeek",
+      "city": "geon:2800866",
+      "region": "eunuts3:BE241",
+      "coord": [
+        50.866839,
+        4.244992
+      ]
+    },
+    {
+      "id": "aalst",
+      "name": "Aalst",
+      "city": "geon:2803448",
+      "region": "eunuts3:BE231",
+      "coord": [
+        50.932478,
+        4.021306
+      ]
+    },
+    {
+      "id": "sint-niklaas",
+      "name": "Sint-Niklaas",
+      "city": "geon:2786578",
+      "region": "eunuts3:BE236",
+      "coord": [
+        51.161398,
+        4.151249
+      ]
+    }
+  ]
+}

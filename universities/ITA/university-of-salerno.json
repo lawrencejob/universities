@@ -1,0 +1,22 @@
+{
+  "id": "university-of-salerno",
+  "name": "University of Salerno",
+  "nameLocal": "Università degli Studi di SALERNO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Fisciano\n84084",
+  "city": "geon:3168673",
+  "region": "eunuts3:ITF35",
+  "coord": [
+    40.774462,
+    14.789685
+  ],
+  "founded": "1968",
+  "web": "http://www.unisa.it",
+  "references": [
+    "eter:IT0077",
+    "ror:https://ror.org/0192m2k53",
+    "whed:IAU-018796"
+  ],
+  "approximatePopulation": 35217,
+  "shortName": "UNISA"
+}

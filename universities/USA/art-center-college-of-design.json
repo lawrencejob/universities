@@ -1,0 +1,16 @@
+{
+  "id": "art-center-college-of-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Art Center College of Design",
+  "address": "1700 Lida St\nPasadena\nCA\n91103",
+  "city": "geon:5381396",
+  "coord": [
+    34.169031,
+    -118.185102
+  ],
+  "web": "www.artcenter.edu/",
+  "references": [
+    "usunitid:109651",
+    "opeid:00111600"
+  ]
+}

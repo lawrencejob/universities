@@ -1,0 +1,16 @@
+{
+  "id": "florida-institute-of-technology-online",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida Institute of Technology-Online",
+  "address": "150 West University Blvd\nMelbourne\nFL\n32901-6975",
+  "city": "geon:4163971",
+  "coord": [
+    28.065754,
+    -80.624378
+  ],
+  "web": "https://www.fit.edu/",
+  "references": [
+    "usunitid:480569",
+    "opeid:00146900"
+  ]
+}

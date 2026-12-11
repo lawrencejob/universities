@@ -1,0 +1,22 @@
+{
+  "id": "paul-valery-university-montpellier-3",
+  "name": "Paul Valéry University, Montpellier 3",
+  "nameLocal": "Université Montpellier 3 - Paul-Valéry",
+  "countryIsoAlpha3": "FRA",
+  "address": "Montpellier\n34199",
+  "city": "geon:2992166",
+  "region": "eunuts3:FRJ13",
+  "coord": [
+    43.6325624277,
+    3.86938127095
+  ],
+  "founded": "1970",
+  "web": "http://www.univ-montp3.fr/",
+  "references": [
+    "eter:FR0055",
+    "ror:https://ror.org/00qhdy563",
+    "whed:IAU-019805"
+  ],
+  "approximatePopulation": 20323,
+  "shortName": "UPV"
+}

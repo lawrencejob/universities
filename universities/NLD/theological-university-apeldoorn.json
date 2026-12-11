@@ -1,0 +1,21 @@
+{
+  "id": "theological-university-apeldoorn",
+  "name": "Theological University Apeldoorn",
+  "nameLocal": "Theologische Universiteit Apeldoorn",
+  "countryIsoAlpha3": "NLD",
+  "address": "Apeldoorn\n7316 BT",
+  "city": "geon:2759706",
+  "region": "eunuts3:NL221",
+  "coord": [
+    52.221182,
+    5.964048
+  ],
+  "founded": "1894",
+  "web": "http://www.tua.nl/",
+  "references": [
+    "eter:NL0019",
+    "ror:https://ror.org/03s2fjy85"
+  ],
+  "approximatePopulation": 77,
+  "shortName": "TUA"
+}

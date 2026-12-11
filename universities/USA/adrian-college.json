@@ -1,0 +1,16 @@
+{
+  "id": "adrian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Adrian College",
+  "address": "110 S Madison St\nAdrian\nMI\n49221-2575",
+  "city": "geon:4983811",
+  "coord": [
+    41.898591,
+    -84.061481
+  ],
+  "web": "www.adrian.edu/",
+  "references": [
+    "usunitid:168528",
+    "opeid:00223400"
+  ]
+}

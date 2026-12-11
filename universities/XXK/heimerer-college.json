@@ -1,0 +1,19 @@
+{
+  "id": "heimerer-college",
+  "name": "Heimerer College",
+  "nameLocal": "Kolegji Heimerer",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10060",
+  "city": "geon:786714",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.635276,
+    21.150527
+  ],
+  "founded": "2010",
+  "web": "https://www.kolegji-heimerer.eu/en/home-page-heimerer/",
+  "references": [
+    "eter:XK0020"
+  ],
+  "approximatePopulation": 405
+}

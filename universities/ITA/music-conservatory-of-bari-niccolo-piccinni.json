@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-bari-niccolo-piccinni",
+  "name": "Music Conservatory of BARI \"Niccolò Piccinni\"",
+  "nameLocal": "Conservatorio di BARI \"Niccolò Piccinni\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bari\n70124",
+  "city": "geon:3182351",
+  "region": "eunuts3:ITF47",
+  "coord": [
+    41.116249,
+    16.857048
+  ],
+  "founded": "1937",
+  "web": "http://www.conservatoriopiccinni.it",
+  "references": [
+    "eter:IT0145",
+    "ror:https://ror.org/059gb4y29"
+  ],
+  "approximatePopulation": 657
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chadron-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Chadron State College",
+  "address": "1000 Main St\nChadron\nNE\n69337-2690",
+  "city": "geon:5694163",
+  "coord": [
+    42.8199,
+    -103.001615
+  ],
+  "web": "www.csc.edu/",
+  "system": "nebraska-state-college-system-131010",
+  "references": [
+    "usunitid:180948",
+    "opeid:00253900"
+  ]
+}

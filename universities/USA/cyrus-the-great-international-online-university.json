@@ -1,0 +1,15 @@
+{
+  "id": "cyrus-the-great-international-online-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Cyrus the Great International Online University",
+  "address": "25 Central Park West, 1M, New York, NY 10023, USA\nNew York\nNY\n10023-3724",
+  "city": "geon:5128581",
+  "coord": [
+    40.770405,
+    -73.9807
+  ],
+  "web": "https://cgiou.com/",
+  "references": [
+    "usunitid:496070"
+  ]
+}

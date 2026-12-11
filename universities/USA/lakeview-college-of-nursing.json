@@ -1,0 +1,16 @@
+{
+  "id": "lakeview-college-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Lakeview College of Nursing",
+  "address": "903 N Logan Ave\nDanville\nIL\n61832",
+  "city": "geon:4889426",
+  "coord": [
+    40.13855,
+    -87.644379
+  ],
+  "web": "www.lakeviewcol.edu/",
+  "references": [
+    "usunitid:146533",
+    "opeid:01050100"
+  ]
+}

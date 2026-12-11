@@ -1,0 +1,20 @@
+{
+  "id": "sakarya-university-of-applied-sciences",
+  "name": "Sakarya University of Applied Sciences",
+  "nameLocal": "Sakarya Uygulamalı Bilimler Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Sakarya\n54050",
+  "city": "geon:752850",
+  "region": "eunuts3:TR422",
+  "coord": [
+    40.73964152,
+    30.3333237
+  ],
+  "founded": "2018",
+  "web": "https://www.subu.edu.tr/tr",
+  "references": [
+    "eter:TR0226",
+    "ror:https://ror.org/04ttnw109"
+  ],
+  "approximatePopulation": 22774
+}

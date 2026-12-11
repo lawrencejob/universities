@@ -1,0 +1,16 @@
+{
+  "id": "skidmore-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Skidmore College",
+  "address": "815 N Broadway\nSaratoga Springs\nNY\n12866",
+  "city": "geon:5136334",
+  "coord": [
+    43.097035,
+    -73.785335
+  ],
+  "web": "www.skidmore.edu/",
+  "references": [
+    "usunitid:195526",
+    "opeid:00281400"
+  ]
+}

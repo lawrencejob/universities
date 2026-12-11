@@ -1,0 +1,19 @@
+{
+  "id": "military-university-of-aviation-in-deblin",
+  "name": "Military University of Aviation in Dęblin",
+  "nameLocal": "Lotnicza Akademia Wojskowa",
+  "countryIsoAlpha3": "POL",
+  "address": "Dęblin\n08-521",
+  "city": "geon:773357",
+  "region": "eunuts3:PL815",
+  "coord": [
+    51.550592,
+    21.874611
+  ],
+  "founded": "1925",
+  "web": "https://www.wojsko-polskie.pl/law/",
+  "references": [
+    "eter:PL0375"
+  ],
+  "approximatePopulation": 948
+}

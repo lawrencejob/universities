@@ -1,0 +1,19 @@
+{
+  "id": "tsotrec",
+  "countryIsoAlpha3": "USA",
+  "name": "Theological Seminary of the Reformed Episcopal Church",
+  "address": "826 Second Avenue\nBlue Bell\nPA\n19422-1257",
+  "city": "geon:4560349",
+  "coord": [
+    40.168935,
+    -75.290124
+  ],
+  "alternativeNames": [
+    "Reformed Episcopal Seminary"
+  ],
+  "web": "reseminary.edu/",
+  "references": [
+    "usunitid:216348",
+    "opeid:00337500"
+  ]
+}

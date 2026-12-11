@@ -1,0 +1,16 @@
+{
+  "id": "elon-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Elon University",
+  "address": "100 Campus Drive\nElon\nNC\n27244-2010",
+  "city": "geon:4458228",
+  "coord": [
+    36.104148,
+    -79.50344
+  ],
+  "web": "www.elon.edu/",
+  "references": [
+    "usunitid:198516",
+    "opeid:00292700"
+  ]
+}

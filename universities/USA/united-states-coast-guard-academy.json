@@ -1,0 +1,16 @@
+{
+  "id": "united-states-coast-guard-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "United States Coast Guard Academy",
+  "address": "15 Mohegan Avenue\nNew London\nCT\n06320-4195",
+  "city": "geon:4839416",
+  "coord": [
+    41.375823,
+    -72.101583
+  ],
+  "web": "https://www.uscga.edu/",
+  "references": [
+    "usunitid:130624",
+    "opeid:00141500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "college-of-saint-scholastica",
+  "countryIsoAlpha3": "USA",
+  "name": "The College of Saint Scholastica",
+  "address": "1200 Kenwood Ave\nDuluth\nMN\n55811-4199",
+  "city": "geon:5024719",
+  "coord": [
+    46.816082,
+    -92.106134
+  ],
+  "web": "www.css.edu/",
+  "references": [
+    "usunitid:174899",
+    "opeid:00234300"
+  ]
+}

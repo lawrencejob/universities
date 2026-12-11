@@ -1,0 +1,22 @@
+{
+  "id": "queen-maud-university-college",
+  "name": "Queen Maud University College",
+  "nameLocal": "Dronning Mauds minne",
+  "countryIsoAlpha3": "NOR",
+  "address": "Trondheim\n7044",
+  "city": "geon:3133880",
+  "region": "eunuts3:NO060",
+  "coord": [
+    63.438867,
+    10.447679
+  ],
+  "founded": "1947",
+  "web": "http://www.dmmh.no/en",
+  "references": [
+    "eter:NO0040",
+    "ror:https://ror.org/043zemc40",
+    "whed:IAU-003913"
+  ],
+  "approximatePopulation": 1441,
+  "shortName": "DMMH"
+}

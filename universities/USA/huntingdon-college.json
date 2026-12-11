@@ -1,0 +1,16 @@
+{
+  "id": "huntingdon-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Huntingdon College",
+  "address": "1500 East Fairview Avenue\nMontgomery\nAL\n36106-2148",
+  "city": "geon:4076784",
+  "coord": [
+    32.351034,
+    -86.284366
+  ],
+  "web": "www.huntingdon.edu/",
+  "references": [
+    "usunitid:101435",
+    "opeid:00101900"
+  ]
+}

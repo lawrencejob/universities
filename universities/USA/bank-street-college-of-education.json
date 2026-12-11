@@ -1,0 +1,16 @@
+{
+  "id": "bank-street-college-of-education",
+  "countryIsoAlpha3": "USA",
+  "name": "Bank Street College of Education",
+  "address": "610 W 112 St\nNew York\nNY\n10025",
+  "city": "geon:5128581",
+  "coord": [
+    40.805604,
+    -73.966643
+  ],
+  "web": "www.bankstreet.edu/",
+  "references": [
+    "usunitid:189015",
+    "opeid:00266900"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "university-of-amsterdam",
+  "name": "University of Amsterdam",
+  "nameLocal": "Universiteit van Amsterdam",
+  "countryIsoAlpha3": "NLD",
+  "address": "Amsterdam\n1012 WX",
+  "city": "geon:2759794",
+  "region": "eunuts3:NL329",
+  "coord": [
+    52.368941,
+    4.89127
+  ],
+  "founded": "1632",
+  "web": "http://www.uva.nl/",
+  "references": [
+    "eter:NL0001",
+    "ror:https://ror.org/04dkp9463",
+    "whed:IAU-019863",
+    "eualliance:INT6008"
+  ],
+  "approximatePopulation": 38940,
+  "shortName": "UvA"
+}

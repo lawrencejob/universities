@@ -1,0 +1,17 @@
+{
+  "id": "bryant-and-stratton-college-buffalo",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryant & Stratton College-Buffalo",
+  "address": "110 Broadway, 2nd Floor\nBuffalo\nNY\n14203",
+  "city": "geon:5110629",
+  "coord": [
+    42.887197,
+    -78.869108
+  ],
+  "web": "https://www.bryantstratton.edu/",
+  "system": "bryant-and-stratton-college-300650",
+  "references": [
+    "usunitid:189583",
+    "opeid:00267800"
+  ]
+}

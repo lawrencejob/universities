@@ -1,0 +1,22 @@
+{
+  "id": "hasselt-university",
+  "name": "Hasselt University",
+  "nameLocal": "Universiteit Hasselt",
+  "countryIsoAlpha3": "BEL",
+  "address": "Diepenbeek\n3590",
+  "city": "geon:2799412",
+  "region": "eunuts3:BE224",
+  "coord": [
+    50.908246,
+    5.406091
+  ],
+  "founded": "1973",
+  "web": "http://www.uhasselt.be",
+  "references": [
+    "eter:BE0058",
+    "ror:https://ror.org/04nbhqj75",
+    "whed:IAU-019858"
+  ],
+  "approximatePopulation": 4416,
+  "shortName": "UHasselt"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "indiana-wesleyan-university-marion",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana Wesleyan University-Marion",
+  "address": "4201 South Washington Street\nMarion\nIN\n46953-4974",
+  "city": "geon:4923210",
+  "coord": [
+    40.517937,
+    -85.667503
+  ],
+  "alternativeNames": [
+    "IWU"
+  ],
+  "web": "https://www.indwes.edu/",
+  "references": [
+    "usunitid:151801",
+    "opeid:00182200"
+  ]
+}

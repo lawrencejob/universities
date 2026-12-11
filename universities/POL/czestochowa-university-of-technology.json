@@ -1,0 +1,22 @@
+{
+  "id": "czestochowa-university-of-technology",
+  "name": "Czestochowa University of Technology",
+  "nameLocal": "Politechnika Częstochowska",
+  "countryIsoAlpha3": "POL",
+  "address": "Częstochowa\n42-201",
+  "city": "geon:3100946",
+  "region": "eunuts3:PL224",
+  "coord": [
+    50.821086,
+    19.11155
+  ],
+  "founded": "1949",
+  "web": "http://www.pcz.pl",
+  "references": [
+    "eter:PL0134",
+    "ror:https://ror.org/046awyn59",
+    "whed:IAU-013561"
+  ],
+  "approximatePopulation": 5677,
+  "shortName": "CUT"
+}

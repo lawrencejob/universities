@@ -1,0 +1,17 @@
+{
+  "id": "university-of-southern-maine",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Southern Maine",
+  "address": "96 Falmouth St\nPortland\nME\n04103",
+  "city": "geon:4975802",
+  "coord": [
+    43.662863,
+    -70.274247
+  ],
+  "web": "www.usm.maine.edu/",
+  "system": "university-of-maine-system-123020",
+  "references": [
+    "usunitid:161554",
+    "opeid:00205400"
+  ]
+}

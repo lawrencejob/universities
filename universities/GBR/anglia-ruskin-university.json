@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "anglia-ruskin-university",
   "countryIsoAlpha3": "GBR",
   "name": "Anglia Ruskin University",
@@ -6,5 +7,54 @@
     51.741381,
     0.474495
   ],
-  "city": "cambridge"
+  "city": "geon:2653266",
+  "campuses": [
+    {
+      "id": "cambridge",
+      "city": "geon:2653941",
+      "name": "Cambridge Campus",
+      "type": "primary",
+      "coord": [
+        52.2033,
+        0.1344
+      ]
+    },
+    {
+      "id": "chelmsford",
+      "name": "Chelmsford Campus",
+      "city": "geon:2653266",
+      "coord": [
+        51.7409,
+        0.474
+      ]
+    },
+    {
+      "id": "peterborough",
+      "name": "ARU Peterborough",
+      "city": "geon:2640354",
+      "coord": [
+        52.5659,
+        -0.2513
+      ]
+    },
+    {
+      "id": "london",
+      "name": "ARU London",
+      "city": "geon:2643743",
+      "coord": [
+        51.518629,
+        -0.1055174
+      ],
+      "notes": "Multi-building campus. Spread across London. Second building [51.510038,-0.0048359] -- cannot model at this time."
+    },
+    {
+      "id": "ucwa",
+      "name": "University Centre West Anglia (UcWA)",
+      "city": "geon:2645456",
+      "coord": [
+        52.7572,
+        0.4082
+      ]
+    }
+  ]
 }

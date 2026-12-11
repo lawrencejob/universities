@@ -1,0 +1,19 @@
+{
+  "id": "laguna-college-of-art-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Laguna College of Art and Design",
+  "address": "2222 Laguna Canyon Rd\nLaguna Beach\nCA\n92651",
+  "city": "geon:5364275",
+  "coord": [
+    33.561448,
+    -117.772564
+  ],
+  "alternativeNames": [
+    "LCAD"
+  ],
+  "web": "www.lcad.edu/",
+  "references": [
+    "usunitid:117168",
+    "opeid:02330500"
+  ]
+}

@@ -4,14 +4,14 @@
   "shortName": "UoM",
   "web": "https://www.manchester.ac.uk",
   "founded": "1824",
-  "approximatePopulaton": 37575,
+  "approximatePopulation": 37575,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     53.46688,
     -2.23386
   ],
-  "city": "manchester",
+  "city": "geon:2643123",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -22,6 +22,7 @@
   "facts": [],
   "campuses": [],
   "address": "Oxford Road\nManchester\nM13 9PL\nUnited Kingdom",
-  "email": "https://www.manchester.ac.uk/connect/contact-us",
-  "UKPRN": "10007798"
+  "references": [
+    "ukprn:10007798"
+  ]
 }

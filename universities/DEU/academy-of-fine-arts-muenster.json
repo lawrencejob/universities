@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-fine-arts-muenster",
+  "name": "Academy of Fine Arts Münster",
+  "nameLocal": "Kunstakademie Münster",
+  "countryIsoAlpha3": "DEU",
+  "address": "Münster\n48149",
+  "city": "geon:2867543",
+  "region": "eunuts3:DEA33",
+  "coord": [
+    51.974257,
+    7.601755
+  ],
+  "founded": "1987",
+  "web": "http://www.kunstakademie-muenster.de",
+  "references": [
+    "eter:DE0169",
+    "ror:https://ror.org/00ztzxf77",
+    "whed:IAU-010616"
+  ],
+  "approximatePopulation": 341
+}

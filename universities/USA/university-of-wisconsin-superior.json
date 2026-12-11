@@ -1,0 +1,17 @@
+{
+  "id": "university-of-wisconsin-superior",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-Superior",
+  "address": "1605 Catlin Ave\nSuperior\nWI\n54880-4500",
+  "city": "geon:5275191",
+  "coord": [
+    46.717629,
+    -92.091007
+  ],
+  "web": "https://www.uwsuper.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:240426",
+    "opeid:00392500"
+  ]
+}

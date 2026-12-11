@@ -1,0 +1,21 @@
+{
+  "id": "hakkari-university",
+  "name": "Hakkari University",
+  "nameLocal": "Hakkari Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Hakkari\n30000",
+  "city": "geon:318137",
+  "region": "eunuts3:TRB24",
+  "coord": [
+    37.561146,
+    43.723202
+  ],
+  "founded": "2008",
+  "web": "https://www.hakkari.edu.tr/",
+  "references": [
+    "eter:TR0051",
+    "ror:https://ror.org/00nddb461",
+    "whed:IAU-006943"
+  ],
+  "approximatePopulation": 2701
+}

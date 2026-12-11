@@ -1,0 +1,19 @@
+{
+  "id": "indiana-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana Institute of Technology",
+  "address": "1600 E Washington Blvd\nFort Wayne\nIN\n46803-1228",
+  "city": "geon:4920423",
+  "coord": [
+    41.078365,
+    -85.116479
+  ],
+  "alternativeNames": [
+    "Indiana Tech, IIT"
+  ],
+  "web": "www.indianatech.edu/",
+  "references": [
+    "usunitid:151290",
+    "opeid:00180500"
+  ]
+}

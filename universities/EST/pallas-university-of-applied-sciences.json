@@ -1,0 +1,21 @@
+{
+  "id": "pallas-university-of-applied-sciences",
+  "name": "Pallas University of Applied Sciences",
+  "nameLocal": "Kõrgem Kunstikool Pallas",
+  "countryIsoAlpha3": "EST",
+  "address": "Tartu\n50103",
+  "city": "geon:588335",
+  "region": "eunuts3:EE008",
+  "coord": [
+    58.370063,
+    26.730358
+  ],
+  "founded": "2000",
+  "web": "https://pallasart.ee/",
+  "references": [
+    "eter:EE0026",
+    "ror:https://ror.org/03sx66s94"
+  ],
+  "approximatePopulation": 330,
+  "shortName": "KKP"
+}

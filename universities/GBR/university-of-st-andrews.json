@@ -4,14 +4,14 @@
   "shortName": "St. Andrews",
   "web": "https://st-andrews.ac.uk/",
   "founded": "1413",
-  "approximatePopulaton": 9605,
+  "approximatePopulation": 9605,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     56.34169,
     -2.79279
   ],
-  "city": "fife",
+  "city": "geon:2638864",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",

@@ -1,0 +1,20 @@
+{
+  "id": "sdccddo",
+  "countryIsoAlpha3": "USA",
+  "name": "San Diego Community College District-District Office",
+  "address": "3375 Camino del Rio South\nSan Diego\nCA\n92108",
+  "city": "geon:5391811",
+  "coord": [
+    32.776275,
+    -117.120504
+  ],
+  "alternativeNames": [
+    "San Diego Community College District - District Office"
+  ],
+  "web": "www.sdccd.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:122320",
+    "opeid:00889500"
+  ]
+}

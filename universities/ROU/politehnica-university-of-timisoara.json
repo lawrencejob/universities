@@ -1,0 +1,22 @@
+{
+  "id": "politehnica-university-of-timisoara",
+  "name": "\"Politehnica\" University of Timisoara",
+  "nameLocal": "Universitatea \"Politehnica\" Timișoara",
+  "countryIsoAlpha3": "ROU",
+  "address": "Timișoara\n300006",
+  "city": "geon:665087",
+  "region": "eunuts3:RO424",
+  "coord": [
+    45.753954,
+    21.225356
+  ],
+  "founded": "1920",
+  "web": "http://www.upt.ro",
+  "references": [
+    "eter:RO0037",
+    "ror:https://ror.org/02v91gy68",
+    "whed:IAU-019458",
+    "eualliance:INT6025"
+  ],
+  "shortName": "UPT"
+}

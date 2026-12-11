@@ -4,7 +4,7 @@
   "shortName": "Sechenov University",
   "web": "https://sechenov.ru",
   "founded": "1758",
-  "approximatePopulaton": 15840,
+  "approximatePopulation": 15840,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-boras",
+  "name": "University of Borås",
+  "nameLocal": "Högskolan i Borås",
+  "countryIsoAlpha3": "SWE",
+  "address": "Borås\n501 90",
+  "city": "geon:2720501",
+  "region": "eunuts3:SE232",
+  "coord": [
+    57.724665,
+    12.939993
+  ],
+  "founded": "1977",
+  "web": "http://www.hb.se/en/",
+  "references": [
+    "eter:SE0023",
+    "ror:https://ror.org/01fdxwh83",
+    "whed:IAU-007494"
+  ],
+  "approximatePopulation": 16015,
+  "shortName": "HB"
+}

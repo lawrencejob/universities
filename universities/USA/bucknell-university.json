@@ -1,0 +1,16 @@
+{
+  "id": "bucknell-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bucknell University",
+  "address": "One Dent Drive\nLewisburg\nPA\n17837",
+  "city": "geon:5197842",
+  "coord": [
+    40.954317,
+    -76.882616
+  ],
+  "web": "www.bucknell.edu/",
+  "references": [
+    "usunitid:211291",
+    "opeid:00323800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bethany-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Bethany Theological Seminary",
+  "address": "615 National Rd W\nRichmond\nIN\n47374-4019",
+  "city": "Richmond",
+  "coord": [
+    39.826244,
+    -84.910689
+  ],
+  "web": "www.bethanyseminary.edu/",
+  "references": [
+    "usunitid:143233",
+    "opeid:00163700"
+  ]
+}

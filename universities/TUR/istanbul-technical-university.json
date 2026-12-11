@@ -1,23 +1,47 @@
 {
   "id": "istanbul-technical-university",
-  "name": "Istanbul Technical University",
-  "shortName": "ITU",
-  "web": "https://itu.edu.tr",
-  "founded": "1773",
-  "approximatePopulaton": 37861,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.10559,
-    29.02535
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "İstanbul Technical University",
+  "nameLocal": "İstanbul Teknik Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Istanbul",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "İstanbul\n34000",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.105702,
+    29.025317
+  ],
+  "founded": "1773",
+  "web": "http://global.itu.edu.tr/",
+  "references": [
+    "eter:TR0058",
+    "ror:https://ror.org/059636586",
+    "whed:IAU-009661",
+    "eualliance:INT6027"
+  ],
+  "approximatePopulation": 33727,
+  "shortName": "İTÜ",
+  "campuses": [
+    {
+      "id": "istanbul",
+      "type": "primary",
+      "name": "İstanbul",
+      "city": "geon:745044",
+      "coord": [
+        41.105702,
+        29.025317
+      ],
+      "region": "eunuts3:TR100"
+    },
+    {
+      "id": "gazimagusa",
+      "name": "Gazimağusa",
+      "city": "geon:146617",
+      "country": "CYP",
+      "region": "eunuts3:CY000",
+      "coord": [
+        35.1198725038709,
+        33.9427719999999
+      ]
+    }
+  ]
 }

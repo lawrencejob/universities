@@ -1,0 +1,17 @@
+{
+  "id": "kent-state-university-at-salem",
+  "countryIsoAlpha3": "USA",
+  "name": "Kent State University at Salem",
+  "address": "2491 State Route 45 South\nSalem\nOH\n44460",
+  "city": "geon:5170511",
+  "coord": [
+    40.86408,
+    -80.835458
+  ],
+  "web": "www.kent.edu/columbiana",
+  "system": "university-system-of-ohio-139090",
+  "references": [
+    "usunitid:203492",
+    "opeid:00305107"
+  ]
+}

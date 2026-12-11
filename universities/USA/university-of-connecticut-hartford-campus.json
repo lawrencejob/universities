@@ -1,0 +1,16 @@
+{
+  "id": "university-of-connecticut-hartford-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Connecticut-Hartford Campus",
+  "address": "10 Prospect Street\nHartford\nCT\n06103",
+  "city": "geon:4835797",
+  "coord": [
+    41.762673,
+    -72.672175
+  ],
+  "web": "hartford.uconn.edu/",
+  "references": [
+    "usunitid:463056",
+    "opeid:00141701"
+  ]
+}

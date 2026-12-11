@@ -1,0 +1,19 @@
+{
+  "id": "college-of-our-lady-of-the-elms",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Our Lady of the Elms",
+  "address": "291 Springfield St\nChicopee\nMA\n01013",
+  "city": "geon:4951788",
+  "coord": [
+    42.141781,
+    -72.60154
+  ],
+  "alternativeNames": [
+    "Elms College"
+  ],
+  "web": "https://www.elms.edu/",
+  "references": [
+    "usunitid:167394",
+    "opeid:00214000"
+  ]
+}

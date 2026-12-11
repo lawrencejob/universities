@@ -1,0 +1,22 @@
+{
+  "id": "lithuanian-academy-of-music-and-theatre",
+  "name": "Lithuanian Academy of Music and Theatre",
+  "nameLocal": "Lietuvos muzikos ir teatro akademija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n1110",
+  "city": "geon:593116",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.688643,
+    25.269615
+  ],
+  "founded": "1992",
+  "web": "http://www.lmta.lt",
+  "references": [
+    "eter:LT0005",
+    "ror:https://ror.org/02qr8jq33",
+    "whed:IAU-010963"
+  ],
+  "approximatePopulation": 1009,
+  "shortName": "LMTA"
+}

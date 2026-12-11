@@ -1,0 +1,20 @@
+{
+  "id": "university-of-nebraska-at-omaha",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Nebraska at Omaha",
+  "address": "6001 Dodge St\nOmaha\nNE\n68182-0225",
+  "city": "geon:5074472",
+  "coord": [
+    41.258769,
+    -96.008516
+  ],
+  "alternativeNames": [
+    "UNOMAHA"
+  ],
+  "web": "https://www.unomaha.edu/",
+  "system": "university-of-nebraska-131020",
+  "references": [
+    "usunitid:181394",
+    "opeid:00255400"
+  ]
+}

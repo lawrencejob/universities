@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-bedfordshire",
   "countryIsoAlpha3": "GBR",
   "name": "University of Bedfordshire",
@@ -6,9 +7,63 @@
     51.87825,
     -0.411539
   ],
-  "city": "luton",
+  "city": "geon:2643339",
   "address": "University Square\nLuton\nLU1 3JU\nUnited Kingdom",
   "email": "study@beds.ac.uk",
-  "UKPRN": "10007152",
-  "web": "https://www.beds.ac.uk"
+  "web": "https://www.beds.ac.uk",
+  "campuses": [
+    {
+      "id": "luton",
+      "name": "Luton Campus",
+      "city": "geon:2643339",
+      "type": "primary",
+      "coord": [
+        51.8778,
+        -0.4092
+      ]
+    },
+    {
+      "id": "bedford",
+      "name": "Bedford Campus",
+      "city": "geon:2656046",
+      "type": "primary",
+      "coord": [
+        52.1414,
+        -0.443
+      ]
+    },
+    {
+      "id": "milton-keynes",
+      "name": "Milton Keynes Campus",
+      "city": "geon:2642465",
+      "type": "primary",
+      "coord": [
+        52.0394,
+        -0.76
+      ]
+    },
+    {
+      "id": "aylesbury",
+      "name": "Aylesbury Campus",
+      "city": "geon:2656719",
+      "type": "primary",
+      "coord": [
+        51.7987,
+        -0.7994
+      ]
+    },
+    {
+      "id": "putteridge-bury",
+      "name": "Putteridge Bury",
+      "city": "geon:2643339",
+      "type": "secondary",
+      "coord": [
+        51.9103,
+        -0.3736
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10007152"
+  ]
 }

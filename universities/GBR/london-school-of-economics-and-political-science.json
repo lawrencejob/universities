@@ -1,27 +1,24 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "london-school-of-economics-and-political-science",
   "name": "The London School of Economics and Political Science",
   "shortName": "LSE",
   "web": "https://www.lse.ac.uk",
   "founded": "1895",
-  "approximatePopulaton": 10750,
+  "approximatePopulation": 10750,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.51442,
     -0.11736
   ],
-  "city": "london",
-  "campusType": null,
-  "region": null,
+  "city": "geon:2643743",
+  "campusType": "city",
   "countryIsoAlpha3": "GBR",
-  "nearestCity": "London",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": [],
   "address": "Houghton Street\nLondon\nWC2A 2AE\nUnited Kingdom",
   "email": "",
-  "UKPRN": "10004063"
+  "notes": "LSE GO is a big list of partnerships and exchange programs with other universities not reflected in the campuses list",
+  "references": [
+    "ukprn:10004063"
+  ]
 }

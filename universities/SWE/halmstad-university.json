@@ -1,0 +1,22 @@
+{
+  "id": "halmstad-university",
+  "name": "Halmstad University",
+  "nameLocal": "Högskolan i Halmstad",
+  "countryIsoAlpha3": "SWE",
+  "address": "Halmstad\n301 18",
+  "city": "geon:2708365",
+  "region": "eunuts3:SE231",
+  "coord": [
+    56.664906,
+    12.877853
+  ],
+  "founded": "1983",
+  "web": "http://www.hh.se/english.5_en.html",
+  "references": [
+    "eter:SE0027",
+    "ror:https://ror.org/03h0qfp10",
+    "whed:IAU-007496"
+  ],
+  "approximatePopulation": 10473,
+  "shortName": "HHS"
+}

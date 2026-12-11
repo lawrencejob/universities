@@ -1,0 +1,22 @@
+{
+  "id": "wspia-university-of-rzeszow",
+  "name": "WSPIA University of Rzeszow",
+  "nameLocal": "Wyższa Szkoła Prawa i Administracji Rzeszowska Szkoła Wyższa z siedzibą w Rzeszowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Przemyśl\n35-310",
+  "city": "geon:759734",
+  "region": "eunuts3:PL822",
+  "coord": [
+    50.031463,
+    22.01236
+  ],
+  "founded": "1995",
+  "web": "http://www.wspia.eu/",
+  "references": [
+    "eter:PL0385",
+    "ror:https://ror.org/03hbved79",
+    "whed:IAU-021513"
+  ],
+  "approximatePopulation": 3408,
+  "shortName": "WSPiA"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "whgbr",
+  "name": "Westfälische Hochschule Gelsenkirchen Bocholt Recklinghausen",
+  "nameLocal": "Westfälische Hochschule Gelsenkirchen Bocholt Recklinghausen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Gelsenkirchen\n45897",
+  "city": "geon:2921466",
+  "region": "eunuts3:DEA32",
+  "coord": [
+    51.574338,
+    7.027662
+  ],
+  "founded": "1992",
+  "web": "https://www.w-hs.de/",
+  "references": [
+    "eter:DE0314",
+    "ror:https://ror.org/04p7ekn23",
+    "whed:IAU-004945"
+  ],
+  "approximatePopulation": 8690,
+  "shortName": "WH",
+  "campuses": [
+    {
+      "id": "gelsenkirchen",
+      "type": "primary",
+      "name": "Gelsenkirchen",
+      "city": "geon:2921466",
+      "coord": [
+        51.574338,
+        7.027662
+      ],
+      "region": "eunuts3:DEA32"
+    },
+    {
+      "id": "recklinghausen",
+      "name": "Recklinghausen",
+      "city": "geon:2849647",
+      "region": "eunuts3:DEA36",
+      "coord": [
+        51.61197,
+        7.212355
+      ]
+    }
+  ]
+}

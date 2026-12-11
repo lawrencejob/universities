@@ -1,0 +1,20 @@
+{
+  "id": "winston-salem-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Winston-Salem State University",
+  "address": "601 Martin Luther King Jr Dr\nWinston-Salem\nNC\n27110-0001",
+  "city": "geon:4499612",
+  "coord": [
+    36.089554,
+    -80.225033
+  ],
+  "alternativeNames": [
+    "WSSU"
+  ],
+  "web": "www.wssu.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199999",
+    "opeid:00298600"
+  ]
+}

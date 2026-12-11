@@ -1,0 +1,16 @@
+{
+  "id": "northeastern-illinois-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northeastern Illinois University",
+  "address": "5500 N Saint Louis Ave\nChicago\nIL\n60625-4699",
+  "city": "geon:4887398",
+  "coord": [
+    41.980399,
+    -87.718983
+  ],
+  "web": "www.neiu.edu/",
+  "references": [
+    "usunitid:147776",
+    "opeid:00169300"
+  ]
+}

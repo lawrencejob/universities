@@ -1,0 +1,19 @@
+{
+  "id": "saint-mary-of-the-woods-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Mary-of-the-Woods College",
+  "address": "1 St Mary of Woods Coll\nSaint Mary of the Woods\nIN\n47876-1099",
+  "city": "Saint Mary of the Woods",
+  "coord": [
+    39.508546,
+    -87.463791
+  ],
+  "alternativeNames": [
+    "St. Mary-of-the-Woods College   St Mary-of-the-Woods College"
+  ],
+  "web": "www.smwc.edu/",
+  "references": [
+    "usunitid:152381",
+    "opeid:00183500"
+  ]
+}

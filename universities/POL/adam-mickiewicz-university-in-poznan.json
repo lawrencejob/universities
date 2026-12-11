@@ -1,0 +1,46 @@
+{
+  "id": "adam-mickiewicz-university-in-poznan",
+  "name": "Adam Mickiewicz University in Poznań",
+  "nameLocal": "Uniwersytet im. Adama Mickiewicza w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n61-712",
+  "city": "geon:3088171",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.408393,
+    16.915401
+  ],
+  "founded": "1919",
+  "web": "http://www.amu.edu.pl",
+  "references": [
+    "eter:PL0190",
+    "ror:https://ror.org/04g6bbq64",
+    "whed:IAU-020717",
+    "eualliance:INT6008"
+  ],
+  "approximatePopulation": 34516,
+  "shortName": "UAM",
+  "campuses": [
+    {
+      "id": "poznan",
+      "type": "primary",
+      "name": "Poznań",
+      "city": "geon:3088171",
+      "coord": [
+        52.408393,
+        16.915401
+      ],
+      "region": "eunuts3:PL415"
+    },
+    {
+      "id": "kalisz",
+      "name": "Kalisz",
+      "city": "geon:3096880",
+      "region": "eunuts3:PL416",
+      "coord": [
+        51.754091,
+        18.088752
+      ]
+    }
+  ]
+}

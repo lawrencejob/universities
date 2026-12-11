@@ -1,0 +1,20 @@
+{
+  "id": "angelo-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Angelo State University",
+  "address": "2601 W. Avenue N\nSan Angelo\nTX\n76909",
+  "city": "geon:5530022",
+  "coord": [
+    31.440914,
+    -100.465051
+  ],
+  "alternativeNames": [
+    "Angelo State"
+  ],
+  "web": "www.angelo.edu/",
+  "system": "texas-tech-university-system-148050",
+  "references": [
+    "usunitid:222831",
+    "opeid:00354100"
+  ]
+}

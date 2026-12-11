@@ -1,0 +1,45 @@
+{
+  "id": "haaga-helia-university-of-applied-sciences",
+  "name": "HAAGA-HELIA University of Applied Sciences",
+  "nameLocal": "HAAGA-HELIA ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Helsinki\n520",
+  "city": "geon:658225",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.201373,
+    24.934041
+  ],
+  "founded": "2007",
+  "web": "http://www.haaga-helia.fi/en/frontpage",
+  "references": [
+    "eter:FI0056",
+    "ror:https://ror.org/05cqf4668",
+    "whed:IAU-006922",
+    "eualliance:INT6042"
+  ],
+  "approximatePopulation": 10193,
+  "campuses": [
+    {
+      "id": "helsinki",
+      "type": "primary",
+      "name": "Helsinki",
+      "city": "geon:658225",
+      "coord": [
+        60.201373,
+        24.934041
+      ],
+      "region": "eunuts3:FI1B1"
+    },
+    {
+      "id": "vierumaeki",
+      "name": "Vierumäki",
+      "city": "geon:658288",
+      "region": "eunuts3:FI1C3",
+      "coord": [
+        61.114068,
+        26.007939
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "pilbuoas",
+  "name": "Public Institution Lithuania Business University of Applied Sciences",
+  "nameLocal": "Viešoji istaiga Lietuvos verslo kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Klaipeda\n91249",
+  "city": "geon:598098",
+  "region": "eunuts3:LT023",
+  "coord": [
+    55.709297,
+    21.135371
+  ],
+  "founded": "1994",
+  "web": "http://www.ltvk.lt",
+  "references": [
+    "eter:LT0046",
+    "ror:https://ror.org/05yamzm60"
+  ],
+  "approximatePopulation": 1017,
+  "shortName": "LTVK",
+  "campuses": [
+    {
+      "id": "klaipeda",
+      "type": "primary",
+      "name": "Klaipeda",
+      "city": "geon:598098",
+      "coord": [
+        55.709297,
+        21.135371
+      ],
+      "region": "eunuts3:LT023"
+    },
+    {
+      "id": "vilnius",
+      "name": "Vilnius",
+      "city": "geon:593116",
+      "region": "eunuts3:LT011",
+      "coord": [
+        54.724967,
+        25.336301
+      ]
+    },
+    {
+      "id": "siauliai",
+      "name": "Siauliai",
+      "city": "geon:594739",
+      "region": "eunuts3:LT026",
+      "coord": [
+        55.934807,
+        23.31548
+      ]
+    }
+  ]
+}

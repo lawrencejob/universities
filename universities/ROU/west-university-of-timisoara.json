@@ -1,23 +1,22 @@
 {
   "id": "west-university-of-timisoara",
-  "name": "West University of Timisoara",
-  "shortName": "WUT",
-  "web": "https://uvt.ro",
-  "founded": "1944",
-  "approximatePopulaton": 14027,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    45.74806,
-    21.23149
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "West University of Timişoara",
+  "nameLocal": "Universitatea de Vest din Timișoara",
   "countryIsoAlpha3": "ROU",
-  "nearestCity": "Timisoara",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Timișoara\n300223",
+  "city": "geon:665087",
+  "region": "eunuts3:RO424",
+  "coord": [
+    45.747119,
+    21.231615
+  ],
+  "founded": "1962",
+  "web": "http://www.uvt.ro",
+  "references": [
+    "eter:RO0038",
+    "ror:https://ror.org/0583a0t97",
+    "whed:IAU-019421",
+    "eualliance:INT6044"
+  ],
+  "shortName": "UVT"
 }

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-washington-tacoma-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Washington-Tacoma Campus",
+  "address": "1900 Commerce St\nTacoma\nWA\n98402-3100",
+  "city": "geon:5812944",
+  "coord": [
+    47.244594,
+    -122.438541
+  ],
+  "alternativeNames": [
+    "UWT, UW-T, UW-Tacoma"
+  ],
+  "web": "www.tacoma.uw.edu/",
+  "system": "university-of-washington-153010",
+  "references": [
+    "usunitid:377564",
+    "opeid:00379801"
+  ]
+}

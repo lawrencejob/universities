@@ -1,0 +1,20 @@
+{
+  "id": "colorado-state-university-pueblo",
+  "countryIsoAlpha3": "USA",
+  "name": "Colorado State University Pueblo",
+  "address": "2200 Bonforte Blvd\nPueblo\nCO\n81001-4901",
+  "city": "geon:5435464",
+  "coord": [
+    38.30859,
+    -104.579033
+  ],
+  "alternativeNames": [
+    "CSU Pueblo"
+  ],
+  "web": "https://www.csupueblo.edu/",
+  "system": "csus-108020",
+  "references": [
+    "usunitid:128106",
+    "opeid:00136500"
+  ]
+}

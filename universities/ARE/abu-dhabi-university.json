@@ -1,0 +1,23 @@
+{
+  "id": "abu-dhabi-university",
+  "name": "Abu Dhabi University",
+  "shortName": "ADU",
+  "web": "https://www.adu.ac.ae",
+  "founded": "2003",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.4122,
+    54.5755
+  ],
+  "city": "geon:292968",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Abu Dhabi",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

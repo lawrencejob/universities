@@ -1,0 +1,19 @@
+{
+  "id": "harris-stowe-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Harris-Stowe State University",
+  "address": "3026 Laclede Ave\nSaint Louis\nMO\n63103-2136",
+  "city": "geon:4407066",
+  "coord": [
+    38.631744,
+    -90.224288
+  ],
+  "alternativeNames": [
+    "Harris-Stowe State College"
+  ],
+  "web": "www.hssu.edu/",
+  "references": [
+    "usunitid:177551",
+    "opeid:00246600"
+  ]
+}

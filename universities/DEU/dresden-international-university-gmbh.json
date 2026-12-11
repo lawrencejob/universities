@@ -1,0 +1,22 @@
+{
+  "id": "dresden-international-university-gmbh",
+  "name": "Dresden International University GmbH",
+  "nameLocal": "DIU-Dresden Intern. University GmbH Dresden (Priv. H)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Dresden\n01067",
+  "city": "geon:2935022",
+  "region": "eunuts3:DED21",
+  "coord": [
+    51.049461,
+    13.722167
+  ],
+  "founded": "2003",
+  "web": "http://www.di-uni.de",
+  "references": [
+    "eter:DE0100",
+    "ror:https://ror.org/01t4pxy10",
+    "whed:IAU-003759"
+  ],
+  "approximatePopulation": 1631,
+  "shortName": "DIU"
+}

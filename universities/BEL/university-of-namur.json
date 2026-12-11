@@ -1,0 +1,22 @@
+{
+  "id": "university-of-namur",
+  "name": "University of Namur",
+  "nameLocal": "Université de Namur",
+  "countryIsoAlpha3": "BEL",
+  "address": "Namur\n5000",
+  "city": "geon:2790471",
+  "region": "eunuts3:BE352",
+  "coord": [
+    50.4662458,
+    4.8605017
+  ],
+  "founded": "1849",
+  "web": "http://www.unamur.be",
+  "references": [
+    "eter:BE0005",
+    "ror:https://ror.org/03d1maw17",
+    "whed:IAU-019626"
+  ],
+  "approximatePopulation": 6794,
+  "shortName": "UNamur"
+}

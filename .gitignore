@@ -1,4 +1,5 @@
-scripts/node_modules
-scripts/importers/rr*/
+_scripts/node_modules
+_scripts/importers/rr*/
 .DS_Store
-scripts/*.export.json
+_scripts/*.export.json
+_scripts/*.export.csv

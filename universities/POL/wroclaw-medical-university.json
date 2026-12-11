@@ -1,0 +1,21 @@
+{
+  "id": "wroclaw-medical-university",
+  "name": "Wrocław Medical University",
+  "nameLocal": "Uniwersytet Medyczny im. Piastów Śląskich we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n50-367",
+  "city": "geon:3081368",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.108902,
+    17.068864
+  ],
+  "founded": "1950",
+  "web": "https://www.en.umed.wroc.pl/",
+  "references": [
+    "eter:PL0008",
+    "ror:https://ror.org/01qpw1b93",
+    "whed:IAU-000643"
+  ],
+  "approximatePopulation": 6740
+}

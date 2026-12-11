@@ -1,23 +1,20 @@
 {
   "id": "george-washington-university",
-  "name": "George Washington University",
-  "shortName": "GW/ GWU",
-  "web": "https://gwu.edu",
-  "founded": "1821",
-  "approximatePopulaton": 23788,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    38.89971,
-    -77.04858
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Washington, DC",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "George Washington University",
+  "address": "1918 F Street, NW\nWashington\nDC\n20052",
+  "city": "geon:4140963",
+  "coord": [
+    38.89923,
+    -77.048363
+  ],
+  "alternativeNames": [
+    "GWU",
+    "GW"
+  ],
+  "web": "https://www.gwu.edu/",
+  "references": [
+    "usunitid:131469",
+    "opeid:00144400"
+  ]
 }

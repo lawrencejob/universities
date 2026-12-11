@@ -1,0 +1,22 @@
+{
+  "id": "university-of-veterinary-medicine-hannover",
+  "name": "University of Veterinary Medicine Hannover",
+  "nameLocal": "Tierärztliche Hochschule Hannover",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hannover\n30559",
+  "city": "geon:2910831",
+  "region": "eunuts3:DE929",
+  "coord": [
+    52.355203,
+    9.801407
+  ],
+  "founded": "1778",
+  "web": "http://www.tiho-hannover.de",
+  "references": [
+    "eter:DE0063",
+    "ror:https://ror.org/015qjqf64",
+    "whed:IAU-015876"
+  ],
+  "approximatePopulation": 1667,
+  "shortName": "TIHO"
+}

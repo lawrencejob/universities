@@ -1,0 +1,21 @@
+{
+  "id": "higher-school-of-engineering-and-health-in-warsaw",
+  "name": "Higher School of Engineering and Health in Warsaw",
+  "nameLocal": "Wyższa Szkoła Inżynierii i Zdrowia w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-366",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.215098,
+    20.967026
+  ],
+  "founded": "2003",
+  "web": "http://wsiiz.pl/",
+  "references": [
+    "eter:PL0467",
+    "whed:IAU-021464"
+  ],
+  "approximatePopulation": 2658,
+  "shortName": "WSIiZ Warszawa"
+}

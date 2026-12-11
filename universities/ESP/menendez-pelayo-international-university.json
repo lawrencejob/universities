@@ -1,0 +1,145 @@
+{
+  "id": "menendez-pelayo-international-university",
+  "name": "Menéndez Pelayo International University",
+  "nameLocal": "Universidad Internacional Menéndez Pelayo",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28040",
+  "city": "geon:3117735",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.443032,
+    -3.720191
+  ],
+  "founded": "1945",
+  "web": "http://www.uimp.es",
+  "references": [
+    "eter:ES0065",
+    "ror:https://ror.org/02zngfv65",
+    "whed:IAU-017869"
+  ],
+  "approximatePopulation": 1507,
+  "shortName": "UIMP",
+  "campuses": [
+    {
+      "id": "madrid",
+      "type": "primary",
+      "name": "Madrid",
+      "city": "geon:3117735",
+      "coord": [
+        40.443032,
+        -3.720191
+      ],
+      "region": "eunuts3:ES300"
+    },
+    {
+      "id": "la-linea-de-la-concepcion",
+      "name": "La Línea de la Concepción",
+      "city": "geon:2515812",
+      "region": "eunuts3:ES612",
+      "coord": [
+        36.166729,
+        -5.347307
+      ]
+    },
+    {
+      "id": "santander",
+      "name": "Santander",
+      "city": "geon:3109718",
+      "region": "eunuts3:ES130",
+      "coord": [
+        43.472102,
+        -3.795032
+      ]
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "city": "geon:3128760",
+      "region": "eunuts3:ES511",
+      "coord": [
+        41.383899,
+        2.166781
+      ]
+    },
+    {
+      "id": "cartagena",
+      "name": "Cartagena",
+      "city": "geon:2520058",
+      "region": "eunuts3:ES620",
+      "coord": [
+        37.59761,
+        -0.984505
+      ]
+    },
+    {
+      "id": "huesca",
+      "name": "Huesca",
+      "city": "geon:3120514",
+      "region": "eunuts3:ES241",
+      "coord": [
+        42.117368,
+        -0.446542
+      ]
+    },
+    {
+      "id": "cuenca",
+      "name": "Cuenca",
+      "city": "geon:3124132",
+      "region": "eunuts3:ES423",
+      "coord": [
+        40.076096,
+        -2.133896
+      ]
+    },
+    {
+      "id": "santa-cruz-de-tenerife",
+      "name": "Santa Cruz de Tenerife",
+      "city": "geon:2511174",
+      "region": "eunuts3:ES709",
+      "coord": [
+        28.469652,
+        -16.256122
+      ]
+    },
+    {
+      "id": "a-coruna",
+      "name": "A Coruña",
+      "city": "geon:3119841",
+      "region": "eunuts3:ES113",
+      "coord": [
+        43.369215,
+        -8.390598
+      ]
+    },
+    {
+      "id": "seville",
+      "name": "Seville",
+      "city": "geon:2510911",
+      "region": "eunuts3:ES618",
+      "coord": [
+        37.384871,
+        -5.991444
+      ]
+    },
+    {
+      "id": "granada",
+      "name": "Granada",
+      "city": "geon:2517117",
+      "region": "eunuts3:ES614",
+      "coord": [
+        37.172083,
+        -3.597335
+      ]
+    },
+    {
+      "id": "valencia",
+      "name": "València",
+      "city": "geon:2509954",
+      "region": "eunuts3:ES523",
+      "coord": [
+        39.478974,
+        -0.378623
+      ]
+    }
+  ]
+}

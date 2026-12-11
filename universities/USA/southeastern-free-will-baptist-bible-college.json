@@ -1,0 +1,19 @@
+{
+  "id": "southeastern-free-will-baptist-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Southeastern Free Will Baptist Bible College",
+  "address": "532 Eagle Rock Road\nWendell\nNC\n27591-9072",
+  "city": "geon:4498084",
+  "coord": [
+    35.80023,
+    -78.4164
+  ],
+  "alternativeNames": [
+    "Southeastern Free Will Baptist College"
+  ],
+  "web": "www.sfwbc.edu/",
+  "references": [
+    "usunitid:233602",
+    "opeid:04274000"
+  ]
+}

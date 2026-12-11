@@ -1,0 +1,16 @@
+{
+  "id": "cabarrus-college-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Cabarrus College of Health Sciences",
+  "address": "401 Medical Park Drive\nConcord\nNC\n28025-3959",
+  "city": "geon:4461574",
+  "coord": [
+    35.440038,
+    -80.600824
+  ],
+  "web": "www.atriumhealth.org/education/cabarrus-college-of-health-sciences",
+  "references": [
+    "usunitid:198109",
+    "opeid:00647700"
+  ]
+}

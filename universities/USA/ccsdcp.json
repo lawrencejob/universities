@@ -1,0 +1,15 @@
+{
+  "id": "ccsdcp",
+  "countryIsoAlpha3": "USA",
+  "name": "California College San Diego-CollegeAmerica-Phoenix",
+  "address": "9801 N. Metro Parkway East\nPhoenix\nAZ\n85051",
+  "city": "geon:5308655",
+  "coord": [
+    33.574685,
+    -112.117971
+  ],
+  "references": [
+    "usunitid:474890",
+    "opeid:02110803"
+  ]
+}

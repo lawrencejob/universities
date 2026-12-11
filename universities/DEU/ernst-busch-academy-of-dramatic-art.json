@@ -1,0 +1,22 @@
+{
+  "id": "ernst-busch-academy-of-dramatic-art",
+  "name": "Ernst Busch Academy of Dramatic Art",
+  "nameLocal": "Hochschule für Schauspielkunst \"Ernst Busch\" Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10115",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.532515,
+    13.383194
+  ],
+  "founded": "1951",
+  "web": "http://www.hfs-berlin.de",
+  "references": [
+    "eter:DE0152",
+    "ror:https://ror.org/03py54049",
+    "whed:IAU-007429"
+  ],
+  "approximatePopulation": 272,
+  "shortName": "HFS Berlin"
+}

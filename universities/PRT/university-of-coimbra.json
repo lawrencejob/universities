@@ -1,23 +1,23 @@
 {
   "id": "university-of-coimbra",
   "name": "University of Coimbra",
-  "shortName": "UC",
-  "web": "https://uc.pt",
-  "founded": "1290",
-  "approximatePopulaton": 21332,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.20897,
-    -8.42419
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidade de Coimbra",
   "countryIsoAlpha3": "PRT",
-  "nearestCity": "Coimbra",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Coimbra\n3004-531",
+  "city": "geon:2740637",
+  "region": "eunuts3:PT16E",
+  "coord": [
+    40.207555,
+    -8.425599
+  ],
+  "founded": "1290",
+  "web": "http://www.uc.pt",
+  "references": [
+    "eter:PT0005",
+    "ror:https://ror.org/04z8k9a98",
+    "whed:IAU-018547",
+    "eualliance:INT6026"
+  ],
+  "approximatePopulation": 19045,
+  "shortName": "UC"
 }

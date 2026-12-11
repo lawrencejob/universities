@@ -1,23 +1,20 @@
 {
   "id": "university-of-california-santa-cruz",
-  "name": "University of California, Santa Cruz",
-  "shortName": "UC Santa Cruz",
-  "web": "https://ucsc.edu",
-  "founded": "1965",
-  "approximatePopulaton": 19457,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    36.99142,
-    -122.06087
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Santa Cruz, CA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of California-Santa Cruz",
+  "address": "1156 High St\nSanta Cruz\nCA\n95064-1011",
+  "city": "geon:5393052",
+  "coord": [
+    36.995584,
+    -122.058801
+  ],
+  "alternativeNames": [
+    "UC Santa Cruz"
+  ],
+  "web": "www.ucsc.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110714",
+    "opeid:00132100"
+  ]
 }

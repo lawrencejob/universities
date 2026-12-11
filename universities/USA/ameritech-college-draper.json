@@ -1,0 +1,19 @@
+{
+  "id": "ameritech-college-draper",
+  "countryIsoAlpha3": "USA",
+  "name": "AmeriTech College-Draper",
+  "address": "12257 South Business Park Drive-Ste 100\nDraper\nUT\n84020-6545",
+  "city": "geon:5774001",
+  "coord": [
+    40.527932,
+    -111.892792
+  ],
+  "alternativeNames": [
+    "Ameritech College of Healthcare"
+  ],
+  "web": "www.ameritech.edu/",
+  "references": [
+    "usunitid:447263",
+    "opeid:02270800"
+  ]
+}

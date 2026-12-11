@@ -4,7 +4,7 @@
   "shortName": "KU",
   "web": "https://ku.ac.th",
   "founded": "1943",
-  "approximatePopulaton": 67668,
+  "approximatePopulation": 67668,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1609350"
 }

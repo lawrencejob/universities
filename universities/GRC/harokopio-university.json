@@ -1,0 +1,22 @@
+{
+  "id": "harokopio-university",
+  "name": "Harokopio University",
+  "nameLocal": "Χαροκόπειο Πανεπιστήμιο",
+  "countryIsoAlpha3": "GRC",
+  "address": "Athens\n17671",
+  "city": "geon:264371",
+  "region": "eunuts3:EL304",
+  "coord": [
+    37.961092,
+    23.708382
+  ],
+  "founded": "1990",
+  "web": "http://www.hua.gr/",
+  "references": [
+    "eter:GR0007",
+    "ror:https://ror.org/02k5gp281",
+    "whed:IAU-007029"
+  ],
+  "approximatePopulation": 4160,
+  "shortName": "HUA"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "cote-dazur-university",
+  "name": "Côte d'Azur University",
+  "nameLocal": "Université Côte d'Azur",
+  "countryIsoAlpha3": "FRA",
+  "address": "Nice\n06103",
+  "city": "geon:2990440",
+  "region": "eunuts3:FRL03",
+  "coord": [
+    43.7034,
+    7.2663
+  ],
+  "founded": "2019",
+  "web": "http://www.univ-cotedazur.fr",
+  "references": [
+    "eter:FR0364",
+    "ror:https://ror.org/019tgvf94",
+    "whed:IAU-026993",
+    "eualliance:INT6042"
+  ],
+  "approximatePopulation": 31776,
+  "campuses": [
+    {
+      "id": "nice",
+      "type": "primary",
+      "name": "Nice",
+      "city": "geon:2990440",
+      "coord": [
+        43.7034,
+        7.2663
+      ],
+      "region": "eunuts3:FRL03"
+    },
+    {
+      "id": "cannes",
+      "name": "Cannes",
+      "city": "geon:3028808",
+      "region": "eunuts3:FRL03",
+      "coord": [
+        43.5513,
+        7.0128
+      ]
+    },
+    {
+      "id": "menton",
+      "name": "Menton",
+      "city": "geon:2994497",
+      "region": "eunuts3:FRL03",
+      "coord": [
+        43.775,
+        7.55
+      ]
+    }
+  ]
+}

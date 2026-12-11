@@ -1,0 +1,16 @@
+{
+  "id": "mckendree-university",
+  "countryIsoAlpha3": "USA",
+  "name": "McKendree University",
+  "address": "701 College Rd\nLebanon\nIL\n62254-1291",
+  "city": "geon:4245926",
+  "coord": [
+    38.608154,
+    -89.816822
+  ],
+  "web": "https://www.mckendree.edu/",
+  "references": [
+    "usunitid:147013",
+    "opeid:00172200"
+  ]
+}

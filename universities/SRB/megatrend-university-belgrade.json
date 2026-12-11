@@ -1,0 +1,64 @@
+{
+  "id": "megatrend-university-belgrade",
+  "name": "Megatrend University Belgrade",
+  "nameLocal": "Универзитет Мегатренд",
+  "countryIsoAlpha3": "SRB",
+  "address": "Novi Beograd\n11070",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.83125,
+    20.415591
+  ],
+  "founded": "2003",
+  "web": "http://en.megatrend.edu.rs/",
+  "references": [
+    "eter:RS0010",
+    "ror:https://ror.org/02ffca462",
+    "whed:IAU-011534"
+  ],
+  "approximatePopulation": 2244,
+  "campuses": [
+    {
+      "id": "novi-beograd",
+      "type": "primary",
+      "name": "Novi Beograd",
+      "city": "geon:792680",
+      "coord": [
+        44.83125,
+        20.415591
+      ],
+      "region": "eunuts3:RS110"
+    },
+    {
+      "id": "zajecar",
+      "name": "Zaječar",
+      "city": "geon:784024",
+      "region": "eunuts3:RS223",
+      "coord": [
+        43.889641,
+        22.278263
+      ]
+    },
+    {
+      "id": "pozarevac",
+      "name": "Požarevac",
+      "city": "geon:786827",
+      "region": "eunuts3:RS222",
+      "coord": [
+        44.61964,
+        21.17957
+      ]
+    },
+    {
+      "id": "valjevo",
+      "name": "Valjevo",
+      "city": "geon:3188402",
+      "region": "eunuts3:RS212",
+      "coord": [
+        44.271592,
+        19.882288
+      ]
+    }
+  ]
+}

@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "northumbria-university",
   "name": "University of Northumbria at Newcastle",
   "shortName": "NU",
   "web": "https://www.northumbria.ac.uk",
   "founded": "1992",
-  "approximatePopulaton": 22515,
+  "approximatePopulation": 22515,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     54.97676,
     -1.6077
   ],
-  "city": "newcastle",
+  "city": "geon:2641673",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,52 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "city-campus",
+      "city": "geon:2641673",
+      "type": "primary",
+      "name": "City Campus",
+      "coord": [
+        54.977,
+        -1.607
+      ]
+    },
+    {
+      "id": "coach-lane",
+      "city": "geon:2641673",
+      "type": "primary",
+      "name": "Coach Lane",
+      "coord": [
+        55.0031,
+        -1.574
+      ]
+    },
+    {
+      "id": "london",
+      "type": "secondary",
+      "city": "geon:2643743",
+      "name": "Northumbria University London",
+      "coord": [
+        51.5178,
+        -0.0779
+      ]
+    },
+    {
+      "id": "amsterdam",
+      "city": "geon:2759794",
+      "type": "partnership",
+      "name": "Amsterdam Campus (AUAS)",
+      "country": "NLD",
+      "coord": [
+        52.3605,
+        4.8876
+      ]
+    }
+  ],
   "address": "Sutherland Building\nNewcastle-upon-Tyne\nNE1 8ST\nUnited Kingdom",
   "email": "ask4help@northumbria.ac.uk",
-  "UKPRN": "10001282"
+  "references": [
+    "ukprn:10001282"
+  ]
 }

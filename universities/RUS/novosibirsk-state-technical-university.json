@@ -4,7 +4,7 @@
   "shortName": "NSTU",
   "web": "https://nstu.ru",
   "founded": "1950",
-  "approximatePopulaton": 11589,
+  "approximatePopulation": 11589,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1496747"
 }

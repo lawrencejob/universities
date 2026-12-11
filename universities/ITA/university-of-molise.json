@@ -1,0 +1,45 @@
+{
+  "id": "university-of-molise",
+  "name": "University of Molise",
+  "nameLocal": "Università degli Studi del MOLISE",
+  "countryIsoAlpha3": "ITA",
+  "address": "Campobasso\n86100",
+  "city": "geon:3180991",
+  "region": "eunuts3:ITF22",
+  "coord": [
+    41.553893,
+    14.666356
+  ],
+  "founded": "1982",
+  "web": "http://www.unimol.it",
+  "references": [
+    "eter:IT0015",
+    "ror:https://ror.org/04z08z627",
+    "whed:IAU-018759"
+  ],
+  "approximatePopulation": 6894,
+  "shortName": "UNIMOL",
+  "campuses": [
+    {
+      "id": "campobasso",
+      "type": "primary",
+      "name": "Campobasso",
+      "city": "geon:3180991",
+      "coord": [
+        41.553893,
+        14.666356
+      ],
+      "region": "eunuts3:ITF22"
+    },
+    {
+      "id": "pesche",
+      "name": "Pesche",
+      "city": "geon:3175445",
+      "region": "eunuts3:IFT21",
+      "coord": [
+        41.612444,
+        14.280301
+      ]
+    }
+  ]
+}

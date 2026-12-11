@@ -1,23 +1,23 @@
 {
   "id": "university-of-antwerp",
   "name": "University of Antwerp",
-  "shortName": "UA",
-  "web": "https://uantwerp.be",
-  "founded": "1852",
-  "approximatePopulaton": 15272,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
+  "nameLocal": "Universiteit Antwerpen",
+  "countryIsoAlpha3": "BEL",
+  "address": "Antwerp\n2000",
+  "city": "geon:2803138",
+  "region": "eunuts3:BE211",
   "coord": [
     51.22281,
-    4.41019
+    4.410232
   ],
-  "campusType": null,
-  "region": null,
-  "countryIsoAlpha3": "BEL",
-  "nearestCity": "Antwerpen",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "founded": "2003",
+  "web": "http://www.uantwerpen.be",
+  "references": [
+    "eter:BE0059",
+    "ror:https://ror.org/008x57b05",
+    "whed:IAU-019856",
+    "eualliance:INT6016"
+  ],
+  "approximatePopulation": 17099,
+  "shortName": "UAntwerpen"
 }

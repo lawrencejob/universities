@@ -1,0 +1,22 @@
+{
+  "id": "phiommol",
+  "name": "Portuguese Higher Institute of Marketing Management of Lisbon",
+  "nameLocal": "Instituto Português de Administração de Marketing de Lisboa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1500-210",
+  "city": "geon:2267057",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.76001667,
+    -9.193758333
+  ],
+  "founded": "1987",
+  "web": "https://www.ipam.pt/lisboa",
+  "references": [
+    "eter:PT0116",
+    "ror:https://ror.org/039efr729",
+    "whed:IAU-008825"
+  ],
+  "approximatePopulation": 665,
+  "shortName": "IPAM"
+}

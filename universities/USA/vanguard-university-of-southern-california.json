@@ -1,0 +1,19 @@
+{
+  "id": "vanguard-university-of-southern-california",
+  "countryIsoAlpha3": "USA",
+  "name": "Vanguard University of Southern California",
+  "address": "55 Fair Dr\nCosta Mesa\nCA\n92626",
+  "city": "geon:5339840",
+  "coord": [
+    33.662686,
+    -117.900911
+  ],
+  "alternativeNames": [
+    "Vanguard University"
+  ],
+  "web": "https://www.vanguard.edu/",
+  "references": [
+    "usunitid:123651",
+    "opeid:00129300"
+  ]
+}

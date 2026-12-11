@@ -1,0 +1,65 @@
+{
+  "id": "bi-norwegian-business-school",
+  "name": "BI Norwegian Business School",
+  "nameLocal": "Handelshøyskolen BI",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n484",
+  "city": "geon:3143244",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.948402,
+    10.768556
+  ],
+  "founded": "1943",
+  "web": "http://www.bi.edu/",
+  "references": [
+    "eter:NO0009",
+    "ror:https://ror.org/03ez40v33",
+    "whed:IAU-006979"
+  ],
+  "approximatePopulation": 21287,
+  "shortName": "BI",
+  "campuses": [
+    {
+      "id": "oslo",
+      "type": "primary",
+      "name": "Oslo",
+      "city": "geon:3143244",
+      "coord": [
+        59.948402,
+        10.768556
+      ],
+      "region": "eunuts3:NO081"
+    },
+    {
+      "id": "bergen",
+      "name": "Bergen",
+      "city": "geon:3161732",
+      "region": "eunuts3:NO0A2",
+      "coord": [
+        60.382093,
+        5.324445
+      ]
+    },
+    {
+      "id": "trondheim",
+      "name": "Trondheim",
+      "city": "geon:3133880",
+      "region": "eunuts3:NO060",
+      "coord": [
+        63.441249,
+        10.402787
+      ]
+    },
+    {
+      "id": "stavanger",
+      "name": "Stavanger",
+      "city": "geon:3137115",
+      "region": "eunuts3:NO0A1",
+      "coord": [
+        58.9691,
+        5.751707
+      ]
+    }
+  ]
+}

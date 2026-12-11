@@ -1,0 +1,21 @@
+{
+  "id": "cuny-york-college",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY York College",
+  "address": "94-20 Guy R. Brewer Blvd\nJamaica\nNY\n11451",
+  "city": "geon:5128581",
+  "coord": [
+    40.701576,
+    -73.796313
+  ],
+  "alternativeNames": [
+    "York",
+    "York College"
+  ],
+  "web": "www.york.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190691",
+    "opeid:00475900"
+  ]
+}

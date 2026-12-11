@@ -1,0 +1,19 @@
+{
+  "id": "galen-health-institutes-austin-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Galen Health Institutes-Austin Campus",
+  "address": "1201 W. Louis Henna Boulevard\nAustin\nTX\n78781-2301",
+  "city": "geon:4671654",
+  "coord": [
+    30.476575,
+    -97.690907
+  ],
+  "alternativeNames": [
+    "Galen College of Nursing"
+  ],
+  "web": "https://galencollege.edu/campuses/austin",
+  "references": [
+    "usunitid:497116",
+    "opeid:03083706"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "midwestern-university-downers-grove",
+  "countryIsoAlpha3": "USA",
+  "name": "Midwestern University-Downers Grove",
+  "address": "555 31st Street\nDowners Grove\nIL\n60515-5514",
+  "city": "geon:4890119",
+  "coord": [
+    41.828115,
+    -87.998342
+  ],
+  "web": "https://www.midwestern.edu/",
+  "references": [
+    "usunitid:143853",
+    "opeid:00165700"
+  ]
+}

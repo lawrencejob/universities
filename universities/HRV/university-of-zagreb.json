@@ -1,23 +1,55 @@
 {
   "id": "university-of-zagreb",
   "name": "University of Zagreb",
-  "shortName": "UZ",
-  "web": "https://unizg.hr",
-  "founded": "1669",
-  "approximatePopulaton": 59336,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    45.81047,
-    15.96981
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Sveučilište u Zagrebu",
   "countryIsoAlpha3": "HRV",
-  "nearestCity": "Zagreb, Croatia",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Zagreb\n10000",
+  "city": "geon:3186886",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.81057,
+    15.969802
+  ],
+  "founded": "1874",
+  "web": "http://www.unizg.hr",
+  "references": [
+    "eter:HR0007",
+    "ror:https://ror.org/00mv6sv71",
+    "whed:IAU-016010",
+    "eualliance:INT6043"
+  ],
+  "approximatePopulation": 61854,
+  "campuses": [
+    {
+      "id": "zagreb",
+      "type": "primary",
+      "name": "Zagreb",
+      "city": "geon:3186886",
+      "coord": [
+        45.81057,
+        15.969802
+      ],
+      "region": "eunuts3:HR050"
+    },
+    {
+      "id": "varazdin",
+      "name": "Varaždin",
+      "city": "geon:3188383",
+      "region": "eunuts3:HR062",
+      "coord": [
+        46.307631,
+        16.338252
+      ]
+    },
+    {
+      "id": "sisak",
+      "name": "Sisak",
+      "city": "geon:3190813",
+      "region": "eunuts3:HR028",
+      "coord": [
+        45.471536,
+        16.371681
+      ]
+    }
+  ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "fhssfwp",
+  "name": "Freie Hochschule Stuttgart - Seminar for Waldorf Pedagogy",
+  "nameLocal": "Freie Hochschule Stuttgart, Seminar für Waldorfpädagogik",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70188",
+  "city": "geon:2825297",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.782366,
+    9.192917
+  ],
+  "founded": "1928",
+  "web": "http://www.freie-hochschule-stuttgart.de",
+  "references": [
+    "eter:DE0014",
+    "whed:IAU-023118"
+  ],
+  "approximatePopulation": 296
+}

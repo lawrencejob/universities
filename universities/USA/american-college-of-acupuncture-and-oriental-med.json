@@ -1,0 +1,16 @@
+{
+  "id": "american-college-of-acupuncture-and-oriental-med",
+  "countryIsoAlpha3": "USA",
+  "name": "American College of Acupuncture and Oriental Med",
+  "address": "9100 Park  West Drive\nHouston\nTX\n77063-4104",
+  "city": "geon:4699066",
+  "coord": [
+    29.735747,
+    -95.524765
+  ],
+  "web": "www.acaom.edu/",
+  "references": [
+    "usunitid:429085",
+    "opeid:03153300"
+  ]
+}

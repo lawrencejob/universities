@@ -1,0 +1,17 @@
+{
+  "id": "art-institute-of-san-antonio",
+  "countryIsoAlpha3": "USA",
+  "name": "The Art Institute of San Antonio",
+  "address": "10000 IH-10 W Ste 200\nSan Antonio\nTX\n78230",
+  "city": "geon:4726206",
+  "coord": [
+    29.532925,
+    -98.56556
+  ],
+  "web": "www.artinstitutes.edu/san-antonio",
+  "system": "education-principle-foundation-301825",
+  "references": [
+    "usunitid:458982",
+    "opeid:02117104"
+  ]
+}

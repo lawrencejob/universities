@@ -1,0 +1,16 @@
+{
+  "id": "dillard-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Dillard University",
+  "address": "2601 Gentilly Blvd\nNew Orleans\nLA\n70122",
+  "city": "geon:4335045",
+  "coord": [
+    29.996587,
+    -90.06464
+  ],
+  "web": "www.dillard.edu/",
+  "references": [
+    "usunitid:158802",
+    "opeid:00200400"
+  ]
+}

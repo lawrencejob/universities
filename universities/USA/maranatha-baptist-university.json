@@ -1,0 +1,19 @@
+{
+  "id": "maranatha-baptist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Maranatha Baptist University",
+  "address": "745 West Main Street\nWatertown\nWI\n53094",
+  "city": "geon:5278005",
+  "coord": [
+    43.195013,
+    -88.737016
+  ],
+  "alternativeNames": [
+    "MBBC, Maranatha College, Maranatha, Maranatha Baptist College, Maranatha Bible College, Maranatha Baptist Bible College, Marantha, Maranatha University, Maranatha Baptist University, MBU, Maranatha Bible University"
+  ],
+  "web": "www.mbu.edu/",
+  "references": [
+    "usunitid:239071",
+    "opeid:02317200"
+  ]
+}

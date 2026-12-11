@@ -1,0 +1,17 @@
+{
+  "id": "columbia-central-university-caguas",
+  "countryIsoAlpha3": "PRI",
+  "name": "Columbia Central University-Caguas",
+  "address": "Carr 183 Km 1.7\nCaguas\nPR\n00726",
+  "city": "geon:4563008",
+  "coord": [
+    18.22329,
+    -66.022543
+  ],
+  "web": "www.columbiacentral.edu/",
+  "system": "columbia-college-corporation-301080",
+  "references": [
+    "usunitid:241304",
+    "opeid:00890200"
+  ]
+}

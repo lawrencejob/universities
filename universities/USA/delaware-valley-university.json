@@ -1,0 +1,16 @@
+{
+  "id": "delaware-valley-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Delaware Valley University",
+  "address": "700 E Butler Ave\nDoylestown\nPA\n18901-2697",
+  "city": "geon:4560349",
+  "coord": [
+    40.298659,
+    -75.158452
+  ],
+  "web": "www.delval.edu/",
+  "references": [
+    "usunitid:211981",
+    "opeid:00325200"
+  ]
+}

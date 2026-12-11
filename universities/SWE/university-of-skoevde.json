@@ -1,0 +1,22 @@
+{
+  "id": "university-of-skoevde",
+  "name": "University of Skövde",
+  "nameLocal": "Högskolan i Skövde",
+  "countryIsoAlpha3": "SWE",
+  "address": "Skövde\n541 28",
+  "city": "geon:2677234",
+  "region": "eunuts3:SE232",
+  "coord": [
+    58.394125,
+    13.853491
+  ],
+  "founded": "1977",
+  "web": "http://www.his.se/en/",
+  "references": [
+    "eter:SE0029",
+    "ror:https://ror.org/051mrsz47",
+    "whed:IAU-007499"
+  ],
+  "approximatePopulation": 8688,
+  "shortName": "HIS"
+}

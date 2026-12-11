@@ -1,0 +1,16 @@
+{
+  "id": "campbellsville-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Campbellsville University",
+  "address": "1 University Dr\nCampbellsville\nKY\n42718-2799",
+  "city": "geon:4286717",
+  "coord": [
+    37.343342,
+    -85.348943
+  ],
+  "web": "https://www.campbellsville.edu/",
+  "references": [
+    "usunitid:156365",
+    "opeid:00195900"
+  ]
+}

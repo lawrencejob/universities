@@ -1,0 +1,16 @@
+{
+  "id": "mercyhurst-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mercyhurst University",
+  "address": "501 E 38th St\nErie\nPA\n16546",
+  "city": "geon:5188843",
+  "coord": [
+    42.10578,
+    -80.053412
+  ],
+  "web": "www.mercyhurst.edu/",
+  "references": [
+    "usunitid:213987",
+    "opeid:00329700"
+  ]
+}

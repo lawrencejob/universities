@@ -1,0 +1,17 @@
+{
+  "id": "georgia-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Georgia State University",
+  "address": "33 gilmer st\nAtlanta\nGA\n30303-3083",
+  "city": "geon:4180439",
+  "coord": [
+    33.7527,
+    -84.38667
+  ],
+  "web": "www.gsu.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139940",
+    "opeid:00157400"
+  ]
+}

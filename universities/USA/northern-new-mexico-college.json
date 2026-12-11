@@ -1,0 +1,16 @@
+{
+  "id": "northern-new-mexico-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Northern New Mexico College",
+  "address": "921 Paseo de Onate\nEspanola\nNM\n87532",
+  "city": "geon:5467024",
+  "coord": [
+    36.004073,
+    -106.084395
+  ],
+  "web": "https://nnmc.edu/",
+  "references": [
+    "usunitid:188058",
+    "opeid:02083900"
+  ]
+}

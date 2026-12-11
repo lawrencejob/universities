@@ -1,0 +1,44 @@
+{
+  "id": "polytechnic-of-rijeka",
+  "name": "Polytechnic of Rijeka",
+  "nameLocal": "Veleučilište u Rijeci",
+  "countryIsoAlpha3": "HRV",
+  "address": "Rijeka\n51000",
+  "city": "geon:3191648",
+  "region": "eunuts3:HR031",
+  "coord": [
+    45.32796,
+    14.438264
+  ],
+  "founded": "1998",
+  "web": "http://www.veleri.hr",
+  "references": [
+    "eter:HR0015",
+    "ror:https://ror.org/013zrke44",
+    "whed:IAU-020844"
+  ],
+  "approximatePopulation": 1628,
+  "campuses": [
+    {
+      "id": "rijeka",
+      "type": "primary",
+      "name": "Rijeka",
+      "city": "geon:3191648",
+      "coord": [
+        45.32796,
+        14.438264
+      ],
+      "region": "eunuts3:HR031"
+    },
+    {
+      "id": "pazin",
+      "name": "Pazin",
+      "city": "geon:3193561",
+      "region": "eunuts3:HR036",
+      "coord": [
+        45.237682,
+        13.943603
+      ]
+    }
+  ]
+}

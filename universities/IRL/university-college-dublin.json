@@ -1,23 +1,21 @@
 {
   "id": "university-college-dublin",
   "name": "University College Dublin",
-  "shortName": "UCD",
-  "web": "https://ucd.ie",
-  "founded": "1854",
-  "approximatePopulaton": 22541,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    53.30532,
-    -6.22067
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "University College Dublin",
   "countryIsoAlpha3": "IRL",
-  "nearestCity": "Dublin, Co. Dublin",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Dublin\nD04 V2N9",
+  "city": "geon:2964574",
+  "region": "eunuts3:IE061",
+  "coord": [
+    53.308265,
+    -6.223639
+  ],
+  "founded": "1854",
+  "web": "http://www.ucd.ie",
+  "references": [
+    "eter:IE0001",
+    "whed:IAU-013067-013069"
+  ],
+  "approximatePopulation": 25845,
+  "shortName": "UCD"
 }

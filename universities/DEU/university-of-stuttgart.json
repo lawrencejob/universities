@@ -1,0 +1,21 @@
+{
+  "id": "university-of-stuttgart",
+  "name": "University of Stuttgart",
+  "nameLocal": "Universität Stuttgart",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70174",
+  "city": "geon:2825297",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.781887,
+    9.175586
+  ],
+  "founded": "1829",
+  "web": "http://www.uni-stuttgart.de",
+  "references": [
+    "eter:DE0007",
+    "ror:https://ror.org/04vnq7t77",
+    "whed:IAU-019369"
+  ],
+  "approximatePopulation": 21866
+}

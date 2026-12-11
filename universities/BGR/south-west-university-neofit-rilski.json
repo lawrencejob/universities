@@ -1,0 +1,22 @@
+{
+  "id": "south-west-university-neofit-rilski",
+  "name": "South-West University \"Neofit Rilski\"",
+  "nameLocal": "Югозападен университет \"Неофит Рилски\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Blagoevgrad\n2700",
+  "city": "geon:733191",
+  "region": "eunuts3:BG413",
+  "coord": [
+    42.018538,
+    23.07745
+  ],
+  "founded": "1976",
+  "web": "http://www.swu.bg/?lang=en",
+  "references": [
+    "eter:BG0001",
+    "ror:https://ror.org/002wcjr61",
+    "whed:IAU-021750"
+  ],
+  "approximatePopulation": 7344,
+  "shortName": "UZU"
+}

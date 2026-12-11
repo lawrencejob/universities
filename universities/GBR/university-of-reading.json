@@ -1,17 +1,17 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-reading",
   "name": "The University of Reading",
-  "shortName": "N/A",
   "web": "https://www.reading.ac.uk",
   "founded": "1926",
-  "approximatePopulaton": 14520,
+  "approximatePopulation": 14520,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.44139,
     -0.94179
   ],
-  "city": "reading",
+  "city": "geon:2639577",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +20,50 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "whiteknights",
+      "name": "Whiteknights",
+      "city": "geon:2639577",
+      "coord": [
+        51.44,
+        -0.947
+      ]
+    },
+    {
+      "id": "london-road",
+      "name": "London Road",
+      "city": "geon:2639577",
+      "coord": [
+        51.449,
+        -0.963
+      ]
+    },
+    {
+      "id": "greenlands",
+      "name": "Greenlands",
+      "city": "geon:2647101",
+      "coord": [
+        51.563,
+        -0.886
+      ]
+    },
+    {
+      "id": "uorm",
+      "name": "University of Reading Malaysia (UoRM)",
+      "country": "MYS",
+      "city": "iskandar-puteri",
+      "type": "branch",
+      "development": "educity",
+      "coord": [
+        1.4301,
+        103.6154
+      ]
+    }
+  ],
   "address": "Whiteknights House\nWhiteknights\nPO Box 217\nReading\nRG6 6AH\nUnited Kingdom",
   "email": "communications@reading.ac.uk",
-  "UKPRN": "10007802"
+  "references": [
+    "ukprn:10007802"
+  ]
 }

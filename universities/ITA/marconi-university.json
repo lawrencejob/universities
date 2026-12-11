@@ -1,0 +1,155 @@
+{
+  "id": "marconi-university",
+  "name": "Marconi University",
+  "nameLocal": "Università Telematica GUGLIELMO MARCONI",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00193",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.90729,
+    12.46464
+  ],
+  "founded": "2004",
+  "web": "http://www.unimarconi.it",
+  "references": [
+    "eter:IT0072",
+    "ror:https://ror.org/00j0rk173",
+    "whed:IAU-018806"
+  ],
+  "approximatePopulation": 11970,
+  "shortName": "UNIMARCONI",
+  "campuses": [
+    {
+      "id": "rome",
+      "type": "primary",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "coord": [
+        41.90729,
+        12.46464
+      ],
+      "region": "eunuts3:ITI43"
+    },
+    {
+      "id": "milano",
+      "name": "Milano",
+      "city": "geon:3173435",
+      "region": "eunuts3:ITC4C",
+      "coord": [
+        45.492199,
+        9.213035
+      ]
+    },
+    {
+      "id": "sestri-levante",
+      "name": "Sestri Levante",
+      "city": "geon:3166595",
+      "region": "eunuts3:ITC33",
+      "coord": [
+        44.270415,
+        9.416139
+      ]
+    },
+    {
+      "id": "cento",
+      "name": "Cento",
+      "city": "geon:3179162",
+      "region": "eunuts3:ITH56",
+      "coord": [
+        44.730656,
+        11.292068
+      ]
+    },
+    {
+      "id": "capalbio",
+      "name": "Capalbio",
+      "city": "geon:3171985",
+      "region": "eunuts3:ITI1A",
+      "coord": [
+        42.45443,
+        11.419811
+      ]
+    },
+    {
+      "id": "naples",
+      "name": "Naples",
+      "city": "geon:3172394",
+      "region": "eunuts3:ITF33",
+      "coord": [
+        40.860391,
+        14.272161
+      ]
+    },
+    {
+      "id": "trani",
+      "name": "Trani",
+      "city": "geon:3165322",
+      "region": "eunuts3:ITF47",
+      "coord": [
+        41.264032,
+        16.439805
+      ]
+    },
+    {
+      "id": "reggio-calabria",
+      "name": "Reggio Calabria",
+      "city": "geon:2523630",
+      "region": "eunuts3:ITF65",
+      "coord": [
+        38.10861,
+        15.64758
+      ]
+    },
+    {
+      "id": "palermo",
+      "name": "Palermo",
+      "city": "geon:2523920",
+      "region": "eunuts3:ITG12",
+      "coord": [
+        38.109558,
+        13.371968
+      ]
+    },
+    {
+      "id": "catania",
+      "name": "Catania",
+      "city": "geon:2525068",
+      "region": "eunuts3:ITG17",
+      "coord": [
+        37.696228,
+        15.010977
+      ]
+    },
+    {
+      "id": "gela",
+      "name": "Gela",
+      "city": "geon:2524653",
+      "region": "eunuts3:ITG15",
+      "coord": [
+        37.07899,
+        14.235634
+      ]
+    },
+    {
+      "id": "messina",
+      "name": "Messina",
+      "city": "geon:2524170",
+      "region": "eunuts3:ITG13",
+      "coord": [
+        38.191947,
+        15.548906
+      ]
+    },
+    {
+      "id": "cagliari",
+      "name": "Cagliari",
+      "city": "geon:2525473",
+      "region": "eunuts3:ITG2F",
+      "coord": [
+        39.448797,
+        9.244645
+      ]
+    }
+  ]
+}

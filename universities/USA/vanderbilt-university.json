@@ -1,23 +1,16 @@
 {
   "id": "vanderbilt-university",
-  "name": "Vanderbilt University",
-  "shortName": "Vandy",
-  "web": "https://vanderbilt.edu",
-  "founded": "1873",
-  "approximatePopulaton": 12139,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    36.1447,
-    -86.80264
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Nashville, TN",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Vanderbilt University",
+  "address": "2101 West End Avenue\nNashville\nTN\n37240",
+  "city": "geon:4644585",
+  "coord": [
+    36.14659,
+    -86.803369
+  ],
+  "web": "www.vanderbilt.edu/",
+  "references": [
+    "usunitid:221999",
+    "opeid:00353500"
+  ]
 }

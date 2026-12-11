@@ -1,0 +1,16 @@
+{
+  "id": "eastern-michigan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Michigan University",
+  "address": "900 Oakwood St.\nYpsilanti\nMI\n48197",
+  "city": "geon:5015688",
+  "coord": [
+    42.251675,
+    -83.627443
+  ],
+  "web": "www.emich.edu/",
+  "references": [
+    "usunitid:169798",
+    "opeid:00225900"
+  ]
+}

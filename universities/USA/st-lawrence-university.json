@@ -1,0 +1,16 @@
+{
+  "id": "st-lawrence-university",
+  "countryIsoAlpha3": "USA",
+  "name": "St Lawrence University",
+  "address": "23 Romoda Drive\nCanton\nNY\n13617",
+  "city": "geon:5111484",
+  "coord": [
+    44.589879,
+    -75.161343
+  ],
+  "web": "www.stlawu.edu/",
+  "references": [
+    "usunitid:195216",
+    "opeid:00282900"
+  ]
+}

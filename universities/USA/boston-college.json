@@ -1,23 +1,16 @@
 {
   "id": "boston-college",
-  "name": "Boston College",
-  "shortName": "BC",
-  "web": "https://bc.edu",
-  "founded": "1863",
-  "approximatePopulaton": 12921,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.33552,
-    -71.16857
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Chestnut Hill, MA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Boston College",
+  "address": "140 Commonwealth Avenue\nChestnut Hill\nMA\n02467",
+  "city": "geon:4930956",
+  "coord": [
+    42.336213,
+    -71.169242
+  ],
+  "web": "www.bc.edu/",
+  "references": [
+    "usunitid:164924",
+    "opeid:00212800"
+  ]
 }

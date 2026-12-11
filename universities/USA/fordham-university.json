@@ -1,0 +1,16 @@
+{
+  "id": "fordham-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Fordham University",
+  "address": "441 E Fordham Rd\nBronx\nNY\n10458",
+  "city": "geon:5128581",
+  "coord": [
+    40.859354,
+    -73.882705
+  ],
+  "web": "www.fordham.edu/",
+  "references": [
+    "usunitid:191241",
+    "opeid:00272200"
+  ]
+}

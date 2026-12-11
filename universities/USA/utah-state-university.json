@@ -1,0 +1,17 @@
+{
+  "id": "utah-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Utah State University",
+  "address": "Old Main Hill\nLogan\nUT\n84322-1400",
+  "city": "geon:5777544",
+  "coord": [
+    41.740748,
+    -111.81391
+  ],
+  "web": "www.usu.edu/",
+  "system": "usohe-149020",
+  "references": [
+    "usunitid:230728",
+    "opeid:00367700"
+  ]
+}

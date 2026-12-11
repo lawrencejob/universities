@@ -1,0 +1,20 @@
+{
+  "id": "university-system-of-maryland-research-centers",
+  "countryIsoAlpha3": "USA",
+  "name": "University System of Maryland-Research Centers",
+  "address": "701 E. Pratt St.\nBaltimore\nMD\n21201",
+  "city": "geon:4347778",
+  "coord": [
+    39.286077,
+    -76.605479
+  ],
+  "alternativeNames": [
+    "USM--Research Centers"
+  ],
+  "web": "www.usmd.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:404480",
+    "opeid:00795900"
+  ]
+}

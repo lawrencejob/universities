@@ -1,0 +1,22 @@
+{
+  "id": "lumiere-university-lyon-2",
+  "name": "Lumière University Lyon 2",
+  "nameLocal": "Université Lumière - Lyon 2",
+  "countryIsoAlpha3": "FRA",
+  "address": "Lyon\n69365",
+  "city": "geon:2996944",
+  "region": "eunuts3:FRK26",
+  "coord": [
+    45.7507835216,
+    4.83627413457
+  ],
+  "founded": "1969",
+  "web": "http://www.univ-lyon2.fr/",
+  "references": [
+    "eter:FR0158",
+    "ror:https://ror.org/03rth4p18",
+    "whed:IAU-019768",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 23106
+}

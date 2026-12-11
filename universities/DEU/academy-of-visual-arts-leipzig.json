@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-visual-arts-leipzig",
+  "name": "Academy of Visual Arts Leipzig",
+  "nameLocal": "Hochschule für Graphik und Buchkunst Leipzig",
+  "countryIsoAlpha3": "DEU",
+  "address": "Leipzig\n04107",
+  "city": "geon:2879139",
+  "region": "eunuts3:DED51",
+  "coord": [
+    51.333312,
+    12.367923
+  ],
+  "founded": "1764",
+  "web": "http://www.hgb-leipzig.de",
+  "references": [
+    "eter:DE0177",
+    "ror:https://ror.org/03hzkp562",
+    "whed:IAU-007401"
+  ],
+  "approximatePopulation": 506,
+  "shortName": "HGB-Leipzig"
+}

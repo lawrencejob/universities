@@ -1,0 +1,16 @@
+{
+  "id": "rabbinical-seminary-mkor-chaim",
+  "countryIsoAlpha3": "USA",
+  "name": "Rabbinical Seminary Mkor Chaim",
+  "address": "160 Locust Street\nLakewood\nNJ\n08701-5827",
+  "city": "geon:5100280",
+  "coord": [
+    40.04695,
+    -74.214566
+  ],
+  "web": "https://www.mkorchaim.org/",
+  "references": [
+    "usunitid:194718",
+    "opeid:00861700"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-basel",
+  "name": "University of Basel",
+  "nameLocal": "Universität Basel",
+  "countryIsoAlpha3": "CHE",
+  "address": "Basel\n4001",
+  "city": "geon:2661604",
+  "region": "eunuts3:CH031",
+  "coord": [
+    47.558613,
+    7.582793
+  ],
+  "founded": "1460",
+  "web": "http://www.unibas.ch",
+  "references": [
+    "eter:CH0001",
+    "ror:https://ror.org/02s6k3f65",
+    "whed:IAU-019314"
+  ],
+  "approximatePopulation": 10647,
+  "shortName": "UNIBAS"
+}

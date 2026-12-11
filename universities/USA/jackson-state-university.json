@@ -1,0 +1,17 @@
+{
+  "id": "jackson-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Jackson State University",
+  "address": "1400 John R. Lynch Street\nJackson\nMS\n39217",
+  "city": "geon:4431410",
+  "coord": [
+    32.296105,
+    -90.207405
+  ],
+  "web": "https://www.jsums.edu/",
+  "system": "miohl-128010",
+  "references": [
+    "usunitid:175856",
+    "opeid:00241000"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "tyler-junior-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Tyler Junior College",
+  "address": "1400 East Fifth Street\nTyler\nTX\n75701",
+  "city": "geon:4738214",
+  "coord": [
+    32.33601,
+    -95.284122
+  ],
+  "web": "www.tjc.edu/",
+  "references": [
+    "usunitid:229355",
+    "opeid:00364800"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "barnes-jewish-college-goldfarb-school-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Barnes-Jewish College Goldfarb School of Nursing",
+  "address": "4483 Duncan Avenue, Mailstop 90-36-697\nSaint Louis\nMO\n63110",
+  "city": "geon:4407066",
+  "coord": [
+    38.637165,
+    -90.258772
+  ],
+  "alternativeNames": [
+    "Barnes-Jewish College of Nursing  Barnes-Jewish College of Nursing and Allied Health   Jewish Hospital College of Nursing"
+  ],
+  "web": "www.barnesjewishcollege.edu/",
+  "system": "barnes-jewish-hospital-200180",
+  "references": [
+    "usunitid:177719",
+    "opeid:00638900"
+  ]
+}

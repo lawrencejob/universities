@@ -1,0 +1,16 @@
+{
+  "id": "saint-vladimirs-orthodox-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Vladimirs Orthodox Theological Seminary",
+  "address": "575 Scarsdale Rd\nYonkers\nNY\n10707-1699",
+  "city": "geon:5128581",
+  "coord": [
+    40.969393,
+    -73.824358
+  ],
+  "web": "www.svots.edu/",
+  "references": [
+    "usunitid:195580",
+    "opeid:00283300"
+  ]
+}

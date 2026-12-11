@@ -4,7 +4,7 @@
   "shortName": "VSTU",
   "web": "https://vorstu.ru",
   "founded": "1956",
-  "approximatePopulaton": 21175,
+  "approximatePopulation": 21175,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:472045"
 }

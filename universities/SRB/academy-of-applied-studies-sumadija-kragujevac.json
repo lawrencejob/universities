@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-applied-studies-sumadija-kragujevac",
+  "name": "Academy of Applied Studies Šumadija - Kragujevac",
+  "nameLocal": "Академија струковних студија Шумадија - Крагујевац",
+  "countryIsoAlpha3": "SRB",
+  "address": "Kragujevac\n34000",
+  "city": "geon:789128",
+  "region": "eunuts3:RS218",
+  "coord": [
+    44.023382,
+    20.921976
+  ],
+  "founded": "2020",
+  "web": "https://vts.edu.rs/",
+  "references": [
+    "eter:RS0057"
+  ],
+  "approximatePopulation": 1624,
+  "shortName": "VTS"
+}

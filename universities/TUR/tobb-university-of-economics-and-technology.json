@@ -1,23 +1,22 @@
 {
   "id": "tobb-university-of-economics-and-technology",
   "name": "TOBB University of Economics and Technology",
-  "shortName": "TOBB",
-  "web": "https://etu.edu.tr/en",
-  "founded": "2003",
-  "approximatePopulaton": 5839,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.92131,
-    32.79882
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "TOBB Ekonomi ve Teknoloji Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Ankara",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Ankara\n06560",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.921307,
+    32.798752
+  ],
+  "founded": "2003",
+  "web": "https://www.etu.edu.tr/en/bolum/economics",
+  "references": [
+    "eter:TR0155",
+    "ror:https://ror.org/03ewx7v96",
+    "whed:IAU-016687"
+  ],
+  "approximatePopulation": 5694,
+  "shortName": "TOBB ETU"
 }

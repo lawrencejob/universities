@@ -1,0 +1,16 @@
+{
+  "id": "aaniiih-nakoda-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Aaniiih Nakoda College",
+  "address": "269 Blackfeet Avenue\nHarlem\nMT\n59526",
+  "city": "Harlem",
+  "coord": [
+    48.484196,
+    -108.757816
+  ],
+  "web": "www.ancollege.edu/",
+  "references": [
+    "usunitid:180203",
+    "opeid:02517500"
+  ]
+}

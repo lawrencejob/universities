@@ -1,0 +1,22 @@
+{
+  "id": "university-of-technology-in-zvolen",
+  "name": "University of Technology in Zvolen",
+  "nameLocal": "Technická Univerzita vo Zvolene",
+  "countryIsoAlpha3": "SVK",
+  "address": "Zvolen\n960 53",
+  "city": "geon:3056459",
+  "region": "eunuts3:SK032",
+  "coord": [
+    48.571979,
+    19.118064
+  ],
+  "founded": "1952",
+  "web": "http://www.tuzvo.sk",
+  "references": [
+    "eter:SK0027",
+    "ror:https://ror.org/00j75pt62",
+    "whed:IAU-016238"
+  ],
+  "approximatePopulation": 2067,
+  "shortName": "TUZVO"
+}

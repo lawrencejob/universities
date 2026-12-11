@@ -1,0 +1,22 @@
+{
+  "id": "ba-school-of-business-and-finance",
+  "name": "BA School of Business and Finance",
+  "nameLocal": "Banku augstskola",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1013",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.975511,
+    24.134665
+  ],
+  "founded": "1997",
+  "web": "http://www.ba.lv",
+  "references": [
+    "eter:LV0017",
+    "ror:https://ror.org/04xvv6376",
+    "whed:IAU-001446"
+  ],
+  "approximatePopulation": 1062,
+  "shortName": "BA"
+}

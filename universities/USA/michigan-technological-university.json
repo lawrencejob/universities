@@ -1,0 +1,25 @@
+{
+  "id": "michigan-technological-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Michigan Technological University",
+  "address": "1400 Townsend Drive\nHoughton\nMI\n49931-1295",
+  "city": "geon:4996572",
+  "coord": [
+    47.11866,
+    -88.548092
+  ],
+  "alternativeNames": [
+    "Michigan Tech",
+    "MTU",
+    "Michigan Tech University",
+    "Mich Tech",
+    "Michigan Technological Univ",
+    "Michigan Tech Univ",
+    "MT"
+  ],
+  "web": "https://www.mtu.edu/",
+  "references": [
+    "usunitid:171128",
+    "opeid:00229200"
+  ]
+}

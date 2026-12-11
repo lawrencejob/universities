@@ -1,0 +1,22 @@
+{
+  "id": "hannover-medical-school",
+  "name": "Hannover Medical School",
+  "nameLocal": "Medizinische Hochschule Hannover",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hannover\n30625",
+  "city": "geon:2910831",
+  "region": "eunuts3:DE929",
+  "coord": [
+    52.381388,
+    9.801932
+  ],
+  "founded": "1965",
+  "web": "https://www.mh-hannover.de/index.php?id=2&L=1",
+  "references": [
+    "eter:DE0062",
+    "ror:https://ror.org/00f2yqf98",
+    "whed:IAU-011529"
+  ],
+  "approximatePopulation": 3089,
+  "shortName": "MHH"
+}

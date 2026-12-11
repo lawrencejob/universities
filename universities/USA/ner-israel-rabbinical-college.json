@@ -1,0 +1,16 @@
+{
+  "id": "ner-israel-rabbinical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ner Israel Rabbinical College",
+  "address": "400 Mount Wilson Ln\nBaltimore\nMD\n21208",
+  "city": "geon:4347778",
+  "coord": [
+    39.388021,
+    -76.753526
+  ],
+  "web": "https://nirc.edu/",
+  "references": [
+    "usunitid:163532",
+    "opeid:00208700"
+  ]
+}

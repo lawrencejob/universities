@@ -1,0 +1,19 @@
+{
+  "id": "alderson-broaddus-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Alderson Broaddus University",
+  "address": "101 College Hill Drive\nPhilippi\nWV\n26416-2035",
+  "city": "Philippi",
+  "coord": [
+    39.158067,
+    -80.047728
+  ],
+  "alternativeNames": [
+    "Alderson-Broaddus College"
+  ],
+  "web": "ab.edu/",
+  "references": [
+    "usunitid:237118",
+    "opeid:00380600"
+  ]
+}

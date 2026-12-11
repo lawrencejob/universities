@@ -1,0 +1,21 @@
+{
+  "id": "mid-america-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mid-America Christian University",
+  "address": "3500 SW 119th St\nOklahoma City\nOK\n73170-9797",
+  "city": "geon:4544349",
+  "coord": [
+    35.347785,
+    -97.578297
+  ],
+  "alternativeNames": [
+    "Gulf Coast Bible College",
+    "Mid-America Bible College",
+    "MACU"
+  ],
+  "web": "www.macu.edu/",
+  "references": [
+    "usunitid:245953",
+    "opeid:00694200"
+  ]
+}

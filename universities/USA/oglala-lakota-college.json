@@ -1,0 +1,16 @@
+{
+  "id": "oglala-lakota-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Oglala Lakota College",
+  "address": "490 Piya Wiconi Road\nKyle\nSD\n57752-0490",
+  "city": "Kyle",
+  "coord": [
+    43.366813,
+    -102.240331
+  ],
+  "web": "www.olc.edu/",
+  "references": [
+    "usunitid:219277",
+    "opeid:01465900"
+  ]
+}

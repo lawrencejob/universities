@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "queen-mary-university-of-london",
   "name": "Queen Mary University of London",
   "shortName": "QMUL / QM",
   "web": "https://www.qmul.ac.uk",
   "founded": "1995",
-  "approximatePopulaton": 19035,
+  "approximatePopulation": 19035,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.52408,
     -0.04038
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,61 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "mile-end",
+      "name": "Mile End",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.524,
+        -0.0404
+      ]
+    },
+    {
+      "id": "whitechapel",
+      "name": "Whitechapel",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.518,
+        -0.0583
+      ]
+    },
+    {
+      "id": "Charterhouse Square",
+      "name": "Charterhouse Square",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.522,
+        -0.0987
+      ]
+    },
+    {
+      "id": "west-smithfield",
+      "name": "West Smithfield",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.5176,
+        -0.1019
+      ]
+    },
+    {
+      "id": "lincolns-inn-fields",
+      "name": "Lincoln's Inn Fields",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.517,
+        -0.117
+      ]
+    }
+  ],
   "address": "327 Mile End Road\nLondon\nE1 4NS\nUnited Kingdom",
   "email": "studentenquiry@qmul.ac.uk",
-  "UKPRN": "10007775"
+  "references": [
+    "ukprn:10007775"
+  ]
 }

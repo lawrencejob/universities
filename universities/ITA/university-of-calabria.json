@@ -1,0 +1,22 @@
+{
+  "id": "university-of-calabria",
+  "name": "University of Calabria",
+  "nameLocal": "Università della CALABRIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Arcavacata Di Rende\n87036",
+  "city": "geon:2524907",
+  "region": "eunuts3:ITF61",
+  "coord": [
+    39.365036,
+    16.225714
+  ],
+  "founded": "1972",
+  "web": "http://www.unical.it",
+  "references": [
+    "eter:IT0003",
+    "ror:https://ror.org/02rc97e94",
+    "whed:IAU-018765"
+  ],
+  "approximatePopulation": 24646,
+  "shortName": "UNICAL"
+}

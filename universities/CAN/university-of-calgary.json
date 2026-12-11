@@ -4,7 +4,7 @@
   "shortName": "UCalgary",
   "web": "https://ucalgary.ca",
   "founded": "1966",
-  "approximatePopulaton": 31863,
+  "approximatePopulation": 31863,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:5913490"
 }

@@ -1,0 +1,22 @@
+{
+  "id": "royal-conservatoire-of-brussels",
+  "name": "Royal Conservatoire of Brussels",
+  "nameLocal": "Conservatoire royal de musique de Bruxelles",
+  "countryIsoAlpha3": "BEL",
+  "address": "Brussels\n1000",
+  "city": "geon:2800866",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.83935952,
+    4.3557521
+  ],
+  "founded": "1832",
+  "web": "http://www.conservatoire.be",
+  "references": [
+    "eter:BE0035",
+    "ror:https://ror.org/033wswd35",
+    "whed:IAU-003186"
+  ],
+  "approximatePopulation": 696,
+  "shortName": "CRB"
+}

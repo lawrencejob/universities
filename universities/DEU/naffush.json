@@ -1,0 +1,53 @@
+{
+  "id": "naffush",
+  "name": "Norddeutsche Akademie für Finanzen und Steuerrecht Hamburg",
+  "nameLocal": "Norddeutsche Akademie für Finanzen und Steuerrecht Hamburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n20535",
+  "city": "geon:2911298",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.561183,
+    10.056818
+  ],
+  "founded": "2010",
+  "web": "https://www.hamburg.de/fb/norddeutsche-akademie-fuer-finanzen-und-steuerrecht-hamburg/?fbclid=IwAR0Sx4iGvAbojuLJxpJiYpUdi-zinxymEWCgYPsd7KzvkZ3OG8ULKG-Hf_I",
+  "references": [
+    "eter:DE0389"
+  ],
+  "approximatePopulation": 340,
+  "shortName": "NoA",
+  "campuses": [
+    {
+      "id": "hamburg",
+      "type": "primary",
+      "name": "Hamburg",
+      "city": "geon:2911298",
+      "coord": [
+        53.561183,
+        10.056818
+      ],
+      "region": "eunuts3:DE600"
+    },
+    {
+      "id": "bremen",
+      "name": "Bremen",
+      "city": "geon:2944388",
+      "region": "eunuts3:DE501",
+      "coord": [
+        53.079175,
+        8.812487
+      ]
+    },
+    {
+      "id": "guestrow",
+      "name": "Güstrow",
+      "city": "geon:2913433",
+      "region": "eunuts3:DE80K",
+      "coord": [
+        53.782936,
+        12.177269
+      ]
+    }
+  ]
+}

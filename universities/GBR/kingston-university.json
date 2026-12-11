@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "kingston-university",
   "countryIsoAlpha3": "GBR",
   "name": "Kingston University",
@@ -6,9 +7,68 @@
     51.406309,
     -0.30786
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "River House\n53-57 High Street\nKingston upon Thames\nSurrey\nKT1 1LQ\nUnited Kingdom",
   "email": "KU-Secretariat@kingston.ac.uk",
-  "UKPRN": "10003678",
-  "web": "https://www.kingston.ac.uk"
+  "web": "https://www.kingston.ac.uk",
+  "campuses": [
+    {
+      "id": "penrhyn-road",
+      "name": "Penrhyn Road",
+      "city": "geon:2643743",
+      "coord": [
+        51.4032,
+        -0.3034
+      ]
+    },
+    {
+      "id": "kingston-hill",
+      "name": "Kingston Hill",
+      "city": "geon:2643743",
+      "coord": [
+        51.4292,
+        -0.2648
+      ]
+    },
+    {
+      "id": "kingston-school-of-art-at-knights-park",
+      "name": "Kingston School of Art at Knights Park",
+      "city": "geon:2643743",
+      "coord": [
+        51.405,
+        -0.2986
+      ]
+    },
+    {
+      "id": "roehampton-vale",
+      "name": "Roehampton Vale",
+      "city": "geon:2643743",
+      "coord": [
+        51.4373,
+        -0.2516
+      ]
+    },
+    {
+      "id": "st-georges",
+      "name": "St George's",
+      "type": "hospital",
+      "city": "geon:2643743",
+      "coord": [
+        51.4991,
+        -0.1188
+      ]
+    },
+    {
+      "id": "kingston-school-of-art-river-house",
+      "name": "Kingston School of Art, River House",
+      "city": "geon:2643743",
+      "coord": [
+        51.405,
+        -0.3078
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10003678"
+  ]
 }

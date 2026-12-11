@@ -1,0 +1,22 @@
+{
+  "id": "university-of-zilina-in-zilina",
+  "name": "University of Žilina in Žilina",
+  "nameLocal": "Žilinská Univerzita v Žiline",
+  "countryIsoAlpha3": "SVK",
+  "address": "Žilina\n010 26",
+  "city": "geon:3056508",
+  "region": "eunuts3:SK031",
+  "coord": [
+    49.203299,
+    18.755288
+  ],
+  "founded": "1953",
+  "web": "http://www.uniza.sk",
+  "references": [
+    "eter:SK0019",
+    "ror:https://ror.org/031wwwj55",
+    "whed:IAU-021852"
+  ],
+  "approximatePopulation": 7522,
+  "shortName": "UNIZA"
+}

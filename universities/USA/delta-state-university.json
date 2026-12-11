@@ -1,0 +1,17 @@
+{
+  "id": "delta-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Delta State University",
+  "address": "1003 W Sunflower Road\nCleveland\nMS\n38733",
+  "city": "geon:4422106",
+  "coord": [
+    33.744745,
+    -90.735365
+  ],
+  "web": "www.deltastate.edu/",
+  "system": "miohl-128010",
+  "references": [
+    "usunitid:175616",
+    "opeid:00240300"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "higher-institute-of-business-and-tourism",
+  "name": "Higher Institute of Business and Tourism",
+  "nameLocal": "Instituto Superior de Ciências Empresariais e do Turismo",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4050-180",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.1520370379098,
+    -8.6180140078068
+  ],
+  "founded": "1990",
+  "web": "http://www.iscet.pt",
+  "references": [
+    "eter:PT0127",
+    "whed:IAU-008905"
+  ],
+  "approximatePopulation": 642,
+  "shortName": "ISCET"
+}

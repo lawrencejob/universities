@@ -1,0 +1,16 @@
+{
+  "id": "maryville-university-of-saint-louis",
+  "countryIsoAlpha3": "USA",
+  "name": "Maryville University of Saint Louis",
+  "address": "650 Maryville University Drive\nSaint Louis\nMO\n63141-7299",
+  "city": "Saint Louis",
+  "coord": [
+    38.644774,
+    -90.505998
+  ],
+  "web": "https://www.maryville.edu/",
+  "references": [
+    "usunitid:178059",
+    "opeid:00248200"
+  ]
+}

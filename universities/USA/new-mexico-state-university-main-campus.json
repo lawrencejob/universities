@@ -1,0 +1,20 @@
+{
+  "id": "new-mexico-state-university-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "New Mexico State University-Main Campus",
+  "address": "2850 Weddell Street\nLas Cruces\nNM\n88003-8001",
+  "city": "geon:5475352",
+  "coord": [
+    32.281568,
+    -106.752069
+  ],
+  "alternativeNames": [
+    "NMSU"
+  ],
+  "web": "www.nmsu.edu/",
+  "system": "nmsus-135020",
+  "references": [
+    "usunitid:188030",
+    "opeid:00265700"
+  ]
+}

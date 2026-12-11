@@ -1,0 +1,21 @@
+{
+  "id": "akcent-college",
+  "name": "AKCENT College",
+  "nameLocal": "AKCENT College, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n140 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.0462,
+    14.454242
+  ],
+  "founded": "2008",
+  "web": "http://www.akcentcollege.cz/",
+  "references": [
+    "eter:CZ0071",
+    "ror:https://ror.org/00qabtj63"
+  ],
+  "approximatePopulation": 0,
+  "shortName": "AKCENT"
+}

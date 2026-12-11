@@ -4,7 +4,7 @@
   "shortName": "UL",
   "web": "https://uni-lj.si",
   "founded": "1919",
-  "approximatePopulaton": 38762,
+  "approximatePopulation": 38762,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:3196359"
 }

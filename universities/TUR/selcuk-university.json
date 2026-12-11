@@ -1,0 +1,21 @@
+{
+  "id": "selcuk-university",
+  "name": "Selçuk University",
+  "nameLocal": "Selçuk Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Konya\n42130",
+  "city": "geon:306571",
+  "region": "eunuts3:TR521",
+  "coord": [
+    38.025572,
+    32.51442
+  ],
+  "founded": "1975",
+  "web": "http://www.selcuk.edu.tr/",
+  "references": [
+    "eter:TR0090",
+    "ror:https://ror.org/045hgzm75",
+    "whed:IAU-015148"
+  ],
+  "approximatePopulation": 62325
+}

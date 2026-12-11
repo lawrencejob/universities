@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "rose-bruford-college",
   "countryIsoAlpha3": "GBR",
   "name": "Rose Bruford College of Theatre and Performance",
@@ -6,9 +7,12 @@
     51.439271,
     0.106446
   ],
-  "city": "sidcup",
+  "city": "geon:2637861",
   "address": "Lamorbey Park\nBurnt Oak Lane\nSidcup\nKent\nDA15 9DF\nUnited Kingdom",
   "email": "enquiries@bruford.ac.uk",
-  "UKPRN": "10005523",
-  "web": "https://www.bruford.ac.uk"
+  "web": "https://www.bruford.ac.uk",
+  "notes": "Rose Bruford is validated by University of Manchester",
+  "references": [
+    "ukprn:10005523"
+  ]
 }

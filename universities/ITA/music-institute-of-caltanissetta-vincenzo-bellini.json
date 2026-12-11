@@ -1,0 +1,20 @@
+{
+  "id": "music-institute-of-caltanissetta-vincenzo-bellini",
+  "name": "Music Institute of CALTANISSETTA \"Vincenzo Bellini\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di CALTANISSETTA \"Vincenzo Bellini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Caltanissetta\n93100",
+  "city": "geon:2525448",
+  "region": "eunuts3:ITG15",
+  "coord": [
+    37.492196,
+    14.061851
+  ],
+  "founded": "1979",
+  "web": "https://www.issmbellini.cl.it",
+  "references": [
+    "eter:IT0199",
+    "ror:https://ror.org/0522bga53"
+  ],
+  "approximatePopulation": 270
+}

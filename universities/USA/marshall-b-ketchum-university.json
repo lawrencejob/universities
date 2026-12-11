@@ -1,0 +1,19 @@
+{
+  "id": "marshall-b-ketchum-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Marshall B Ketchum University",
+  "address": "2575 Yorba Linda Blvd\nFullerton\nCA\n92831-1699",
+  "city": "geon:5351247",
+  "coord": [
+    33.889348,
+    -117.886229
+  ],
+  "alternativeNames": [
+    "formerly Southern California College of Optometry"
+  ],
+  "web": "www.ketchum.edu/",
+  "references": [
+    "usunitid:123943",
+    "opeid:00123000"
+  ]
+}

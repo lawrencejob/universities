@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "royal-northern-college-of-music",
   "countryIsoAlpha3": "GBR",
   "name": "Royal Northern College of Music",
@@ -6,9 +7,11 @@
     53.468557,
     -2.236963
   ],
-  "city": "manchester",
+  "city": "geon:2643123",
   "address": "124 Oxford Road\nManchester\nM13 9RD\nUnited Kingdom",
   "email": "info@rncm.ac.uk",
-  "UKPRN": "10007837",
-  "web": "https://www.rncm.ac.uk"
+  "web": "https://www.rncm.ac.uk",
+  "references": [
+    "ukprn:10007837"
+  ]
 }

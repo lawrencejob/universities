@@ -1,0 +1,19 @@
+{
+  "id": "columbia-university-in-the-city-of-new-york",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbia University in the City of New York",
+  "address": "West 116 St and Broadway\nNew York\nNY\n10027",
+  "city": "geon:5128581",
+  "coord": [
+    40.808286,
+    -73.961885
+  ],
+  "alternativeNames": [
+    "Columbia University"
+  ],
+  "web": "www.columbia.edu/",
+  "references": [
+    "usunitid:190150",
+    "opeid:00270700"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ottawa-university-kansas-city",
+  "countryIsoAlpha3": "USA",
+  "name": "Ottawa University-Kansas City",
+  "address": "4370 W. 109th Street Suite 200\nOverland Park\nKS\n66211",
+  "city": "geon:4393217",
+  "coord": [
+    38.932055,
+    -94.635461
+  ],
+  "alternativeNames": [
+    "Ottawa University - Overland Park"
+  ],
+  "web": "www.ottawa.edu/",
+  "references": [
+    "usunitid:155636",
+    "opeid:00193702"
+  ]
+}

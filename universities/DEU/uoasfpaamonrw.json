@@ -1,0 +1,84 @@
+{
+  "id": "uoasfpaamonrw",
+  "name": "University of Applied Sciences for Public Administration and Management of North Rhine-Westphalia",
+  "nameLocal": "Fachhochschule für öffentliche Verwaltung Nordrhein-Westfalen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Gelsenkirchen\n45886",
+  "city": "geon:2921466",
+  "region": "eunuts3:DEA32",
+  "coord": [
+    51.501108,
+    7.135021
+  ],
+  "founded": "1976",
+  "web": "http://www.fhoev.nrw.de",
+  "references": [
+    "eter:DE0399",
+    "ror:https://ror.org/02qbcmz19"
+  ],
+  "approximatePopulation": 12115,
+  "shortName": "FHöV NRW",
+  "campuses": [
+    {
+      "id": "gelsenkirchen",
+      "type": "primary",
+      "name": "Gelsenkirchen",
+      "city": "geon:2921466",
+      "coord": [
+        51.501108,
+        7.135021
+      ],
+      "region": "eunuts3:DEA32"
+    },
+    {
+      "id": "cologne",
+      "name": "Cologne",
+      "city": "geon:2886242",
+      "region": "eunuts3:DEA23",
+      "coord": [
+        50.943835,
+        6.945939
+      ]
+    },
+    {
+      "id": "hagen",
+      "name": "Hagen",
+      "city": "geon:2912621",
+      "region": "eunuts3:DEA53",
+      "coord": [
+        51.348913,
+        7.445772
+      ]
+    },
+    {
+      "id": "bielefeld",
+      "name": "Bielefeld",
+      "city": "geon:2949186",
+      "region": "eunuts3:DEA41",
+      "coord": [
+        52.027643,
+        8.554359
+      ]
+    },
+    {
+      "id": "muenster",
+      "name": "Münster",
+      "city": "geon:2867543",
+      "region": "eunuts3:DEA33",
+      "coord": [
+        51.983046,
+        7.633017
+      ]
+    },
+    {
+      "id": "duisburg",
+      "name": "Duisburg",
+      "city": "geon:2934691",
+      "region": "eunuts3:DEA12",
+      "coord": [
+        51.363664,
+        6.776947
+      ]
+    }
+  ]
+}

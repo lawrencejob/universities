@@ -1,0 +1,23 @@
+{
+  "id": "university-of-technology-of-troyes",
+  "name": "University of Technology of Troyes",
+  "nameLocal": "Université de technologie de Troyes",
+  "countryIsoAlpha3": "FRA",
+  "address": "Troyes\n10010",
+  "city": "geon:2971549",
+  "region": "eunuts3:FRF22",
+  "coord": [
+    48.269146,
+    4.066716
+  ],
+  "founded": "1994",
+  "web": "http://www.utt.fr/",
+  "references": [
+    "eter:FR0002",
+    "ror:https://ror.org/01qhqcj41",
+    "whed:IAU-019653",
+    "eualliance:INT6036"
+  ],
+  "approximatePopulation": 5509,
+  "shortName": "UTT"
+}

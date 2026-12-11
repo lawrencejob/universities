@@ -1,0 +1,22 @@
+{
+  "id": "iscte-university-institute-of-lisbon",
+  "name": "ISCTE - University Institute of Lisbon",
+  "nameLocal": "ISCTE - Instituto Universitário de Lisboa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1649-026",
+  "city": "geon:2267057",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.748753,
+    -9.153692
+  ],
+  "founded": "1972",
+  "web": "http://www.iscte-iul.pt",
+  "references": [
+    "eter:PT0014",
+    "ror:https://ror.org/014837179",
+    "whed:IAU-009337"
+  ],
+  "approximatePopulation": 9257,
+  "shortName": "ISCTE"
+}

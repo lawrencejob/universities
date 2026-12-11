@@ -1,0 +1,74 @@
+{
+  "id": "spiru-haret-university-of-bucharest",
+  "name": "\"Spiru Haret\" University of Bucharest",
+  "nameLocal": "Universitatea \"Spiru Haret\" din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n030045",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.433217,
+    26.100972
+  ],
+  "founded": "2000",
+  "web": "http://www.spiruharet.ro",
+  "references": [
+    "eter:RO0079",
+    "ror:https://ror.org/01qkq8c66",
+    "whed:IAU-019465"
+  ],
+  "shortName": "USH",
+  "campuses": [
+    {
+      "id": "bucharest",
+      "type": "primary",
+      "name": "Bucharest",
+      "city": "geon:683506",
+      "coord": [
+        44.433217,
+        26.100972
+      ],
+      "region": "eunuts3:RO321"
+    },
+    {
+      "id": "brasov",
+      "name": "Brașov",
+      "city": "geon:683844",
+      "region": "eunuts3:RO122",
+      "coord": [
+        45.664674,
+        25.615141
+      ]
+    },
+    {
+      "id": "campulung",
+      "name": "Câmpulung",
+      "city": "Câmpulung",
+      "region": "eunuts3:RO311",
+      "coord": [
+        45.281142,
+        25.052341
+      ]
+    },
+    {
+      "id": "constanta",
+      "name": "Constanța",
+      "city": "geon:680963",
+      "region": "eunuts3:RO223",
+      "coord": [
+        44.19705,
+        28.652619
+      ]
+    },
+    {
+      "id": "craiova",
+      "name": "Craiova",
+      "city": "geon:680332",
+      "region": "eunuts3:RO411",
+      "coord": [
+        44.321082,
+        23.799086
+      ]
+    }
+  ]
+}

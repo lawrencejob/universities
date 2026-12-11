@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "de-montfort-university",
-  "name": "De Montfort University Higher Education Corporation",
+  "name": "De Montfort University",
   "shortName": "DMU",
   "web": "https://www.dmu.ac.uk",
   "founded": "1992",
-  "approximatePopulaton": 21570,
+  "approximatePopulation": 21570,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     52.62921,
     -1.13972
   ],
-  "city": "leicester",
+  "city": "geon:2644668",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +24,7 @@
   "campuses": [],
   "address": "The Gateway\nLeicester \nLE1 9BH\nUnited Kingdom",
   "email": "askus@dmu.ac.uk",
-  "UKPRN": "10001883"
+  "references": [
+    "ukprn:10001883"
+  ]
 }

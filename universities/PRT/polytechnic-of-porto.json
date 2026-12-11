@@ -1,0 +1,45 @@
+{
+  "id": "polytechnic-of-porto",
+  "name": "Polytechnic of Porto",
+  "nameLocal": "Instituto Politécnico do Porto",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4200-465",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.18097,
+    -8.597604
+  ],
+  "founded": "1985",
+  "web": "http://www.ipp.pt",
+  "references": [
+    "eter:PT0025",
+    "ror:https://ror.org/04988re48",
+    "whed:IAU-008821",
+    "eualliance:INT6022"
+  ],
+  "approximatePopulation": 19826,
+  "campuses": [
+    {
+      "id": "porto",
+      "type": "primary",
+      "name": "Porto",
+      "city": "geon:2735943",
+      "coord": [
+        41.18097,
+        -8.597604
+      ],
+      "region": "eunuts3:PT11A"
+    },
+    {
+      "id": "margaride",
+      "name": "Margaride",
+      "city": "geon:2737914",
+      "region": "eunuts3:PT11C",
+      "coord": [
+        41.36685,
+        -8.194738
+      ]
+    }
+  ]
+}

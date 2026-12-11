@@ -1,0 +1,44 @@
+{
+  "id": "josip-juraj-strossmayer-university-of-osijek",
+  "name": "Josip Juraj Strossmayer University of Osijek",
+  "nameLocal": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+  "countryIsoAlpha3": "HRV",
+  "address": "Osijek\n31000",
+  "city": "geon:3193935",
+  "region": "eunuts3:HR025",
+  "coord": [
+    45.56096,
+    18.695932
+  ],
+  "founded": "1975",
+  "web": "http://www.unios.hr",
+  "references": [
+    "eter:HR0003",
+    "ror:https://ror.org/05sw4wc49",
+    "whed:IAU-016003"
+  ],
+  "approximatePopulation": 14164,
+  "campuses": [
+    {
+      "id": "osijek",
+      "type": "primary",
+      "name": "Osijek",
+      "city": "geon:3193935",
+      "coord": [
+        45.56096,
+        18.695932
+      ],
+      "region": "eunuts3:HR025"
+    },
+    {
+      "id": "slavonski-brod",
+      "name": "Slavonski Brod",
+      "city": "geon:3190586",
+      "region": "eunuts3:HR024",
+      "coord": [
+        45.154601,
+        18.012402
+      ]
+    }
+  ]
+}

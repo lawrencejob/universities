@@ -1,0 +1,23 @@
+{
+  "id": "agricultural-university-of-athens",
+  "name": "Agricultural University of Athens",
+  "nameLocal": "Γεωπονικό Πανεπιστήμιο Αθηνών",
+  "countryIsoAlpha3": "GRC",
+  "address": "Athens\n11855",
+  "city": "geon:264371",
+  "region": "eunuts3:EL303",
+  "coord": [
+    37.982667,
+    23.70546
+  ],
+  "founded": "1920",
+  "web": "http://www.aua.gr/",
+  "references": [
+    "eter:GR0009",
+    "ror:https://ror.org/03xawq568",
+    "whed:IAU-006628",
+    "eualliance:INT6009"
+  ],
+  "approximatePopulation": 8872,
+  "shortName": "AUA (ΓΠΑ)"
+}

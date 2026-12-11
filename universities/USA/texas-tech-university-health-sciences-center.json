@@ -1,0 +1,17 @@
+{
+  "id": "texas-tech-university-health-sciences-center",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas Tech University Health Sciences Center",
+  "address": "3601 4th Street\nLubbock\nTX\n79430",
+  "city": "geon:5525577",
+  "coord": [
+    33.589284,
+    -101.891915
+  ],
+  "web": "https://www.ttuhsc.edu/",
+  "system": "texas-tech-university-system-148050",
+  "references": [
+    "usunitid:229337",
+    "opeid:01067400"
+  ]
+}

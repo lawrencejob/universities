@@ -1,0 +1,17 @@
+{
+  "id": "san-joaquin-valley-college-visalia",
+  "countryIsoAlpha3": "USA",
+  "name": "San Joaquin Valley College-Visalia",
+  "address": "8344 W Mineral King Ave\nVisalia\nCA\n93291-9283",
+  "city": "geon:5406567",
+  "coord": [
+    36.328049,
+    -119.384981
+  ],
+  "web": "www.sjvc.edu/",
+  "system": "san-joaquin-valley-college-inc-304180",
+  "references": [
+    "usunitid:122685",
+    "opeid:02120700"
+  ]
+}

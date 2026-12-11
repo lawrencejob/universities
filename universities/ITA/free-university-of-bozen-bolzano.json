@@ -1,0 +1,22 @@
+{
+  "id": "free-university-of-bozen-bolzano",
+  "name": "Free University of Bozen-Bolzano",
+  "nameLocal": "Libera Università di BOLZANO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bolzano\n39100",
+  "city": "geon:3181913",
+  "region": "eunuts3:ITH10",
+  "coord": [
+    46.498443,
+    11.349001
+  ],
+  "founded": "1997",
+  "web": "http://www.unibz.it",
+  "references": [
+    "eter:IT0010",
+    "ror:https://ror.org/012ajp527",
+    "whed:IAU-010943"
+  ],
+  "approximatePopulation": 4059,
+  "shortName": "UNIBZ"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ottawa-university-phoenix",
+  "countryIsoAlpha3": "USA",
+  "name": "Ottawa University-Phoenix",
+  "address": "9414 North 25th Avenue\nPhoenix\nAZ\n85021",
+  "city": "geon:5308655",
+  "coord": [
+    33.572173,
+    -112.113001
+  ],
+  "alternativeNames": [
+    "OUAZ - Phoenix"
+  ],
+  "web": "www.ottawa.edu/",
+  "references": [
+    "usunitid:105367",
+    "opeid:00193701"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rfuomas",
+  "countryIsoAlpha3": "USA",
+  "name": "Rosalind Franklin University of Medicine and Science",
+  "address": "3333 Green Bay Road\nNorth Chicago\nIL\n60064-3095",
+  "city": "geon:4915734",
+  "coord": [
+    42.300069,
+    -87.859632
+  ],
+  "alternativeNames": [
+    "RFUMS"
+  ],
+  "web": "www.rosalindfranklin.edu/",
+  "references": [
+    "usunitid:145558",
+    "opeid:00165900"
+  ]
+}

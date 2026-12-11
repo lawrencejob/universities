@@ -1,0 +1,17 @@
+{
+  "id": "bryant-and-stratton-college-virginia-beach",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryant & Stratton College-Virginia Beach",
+  "address": "301 Centre Pointe Dr\nVirginia Beach\nVA\n23462",
+  "city": "geon:4791259",
+  "coord": [
+    36.827826,
+    -76.13819
+  ],
+  "web": "https://www.bryantstratton.edu/",
+  "system": "bryant-and-stratton-college-300650",
+  "references": [
+    "usunitid:231785",
+    "opeid:00267811"
+  ]
+}

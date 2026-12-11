@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-latina-ottorino-respighi",
+  "name": "Music Conservatory of LATINA \"Ottorino Respighi\"",
+  "nameLocal": "Conservatorio di LATINA \"Ottorino Respighi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Latina\n04100",
+  "city": "geon:3175058",
+  "region": "eunuts3:ITI44",
+  "coord": [
+    41.471677,
+    12.91084
+  ],
+  "founded": "1988",
+  "web": "http://www.conslatina.it/",
+  "references": [
+    "eter:IT0165",
+    "ror:https://ror.org/04rkgm763"
+  ],
+  "approximatePopulation": 243
+}

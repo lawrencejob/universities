@@ -1,0 +1,17 @@
+{
+  "id": "southern-illinois-university-carbondale",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Illinois University-Carbondale",
+  "address": "Lincoln Drive\nCarbondale\nIL\n62901-4512",
+  "city": "geon:4235193",
+  "coord": [
+    37.714193,
+    -89.217273
+  ],
+  "web": "www.siu.edu/",
+  "system": "southern-illinois-university-117030",
+  "references": [
+    "usunitid:149222",
+    "opeid:00175800"
+  ]
+}

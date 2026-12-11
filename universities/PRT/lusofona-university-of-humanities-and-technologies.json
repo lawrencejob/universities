@@ -1,0 +1,22 @@
+{
+  "id": "lusofona-university-of-humanities-and-technologies",
+  "name": "Lusófona University of Humanities and Technologies",
+  "nameLocal": "Universidade Lusófona de Humanidades e Tecnologias",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1749-024",
+  "city": "geon:2267057",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7586916666667,
+    -9.1516
+  ],
+  "founded": "1991",
+  "web": "http://www.ulusofona.pt",
+  "references": [
+    "eter:PT0080",
+    "ror:https://ror.org/05xxfer42",
+    "whed:IAU-018702",
+    "eualliance:INT6037"
+  ],
+  "approximatePopulation": 7813
+}

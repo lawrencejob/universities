@@ -1,0 +1,22 @@
+{
+  "id": "soedertoern-university",
+  "name": "Södertörn University",
+  "nameLocal": "Södertörns högskola",
+  "countryIsoAlpha3": "SWE",
+  "address": "Huddinge\n141 28",
+  "city": "geon:2704620",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.219331,
+    17.943255
+  ],
+  "founded": "1997",
+  "web": "http://www.sh.se/inenglish",
+  "references": [
+    "eter:SE0031",
+    "ror:https://ror.org/00d973h41",
+    "whed:IAU-015506"
+  ],
+  "approximatePopulation": 11024,
+  "shortName": "SH"
+}

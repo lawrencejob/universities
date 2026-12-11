@@ -1,0 +1,22 @@
+{
+  "id": "poznan-university-of-economics-and-business",
+  "name": "Poznań University of Economics and Business",
+  "nameLocal": "Uniwersytet Ekonomiczny w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n61-875",
+  "city": "geon:3088171",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.40621,
+    16.918481
+  ],
+  "founded": "1926",
+  "web": "http://www.ue.poznan.pl",
+  "references": [
+    "eter:PL0186",
+    "ror:https://ror.org/0532c1x92",
+    "whed:IAU-020713"
+  ],
+  "approximatePopulation": 8612,
+  "shortName": "UEP"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bay-path-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bay Path University",
+  "address": "588 Longmeadow Street\nLongmeadow\nMA\n01106",
+  "city": "geon:4951788",
+  "coord": [
+    42.055088,
+    -72.583382
+  ],
+  "web": "www.baypath.edu/",
+  "references": [
+    "usunitid:164632",
+    "opeid:00212200"
+  ]
+}

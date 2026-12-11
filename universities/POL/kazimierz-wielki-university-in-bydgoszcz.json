@@ -1,0 +1,22 @@
+{
+  "id": "kazimierz-wielki-university-in-bydgoszcz",
+  "name": "Kazimierz Wielki University in Bydgoszcz",
+  "nameLocal": "Uniwersytet Kazimierza Wielkiego w Bydgoszczy",
+  "countryIsoAlpha3": "POL",
+  "address": "Bydgoszcz\n85-064",
+  "city": "geon:3102014",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.131103,
+    18.019253
+  ],
+  "founded": "2005",
+  "web": "http://ukw.edu.pl",
+  "references": [
+    "eter:PL0193",
+    "ror:https://ror.org/018zpxs61",
+    "whed:IAU-020720"
+  ],
+  "approximatePopulation": 6745,
+  "shortName": "UKW"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "university-of-trento",
+  "name": "University of Trento",
+  "nameLocal": "Università degli Studi di TRENTO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Trento\n38122",
+  "city": "geon:3165243",
+  "region": "eunuts3:ITH20",
+  "coord": [
+    46.066277,
+    11.117637
+  ],
+  "founded": "1962",
+  "web": "http://www.unitn.it",
+  "references": [
+    "eter:IT0085",
+    "ror:https://ror.org/05trd4x28",
+    "whed:IAU-018801",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 16692,
+  "shortName": "UNITN"
+}

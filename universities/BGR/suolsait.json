@@ -1,0 +1,22 @@
+{
+  "id": "suolsait",
+  "name": "State University of Library Studies and Information Technologies",
+  "nameLocal": "Университет по библиотекознание и информационни технологии",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "geon:727011",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.657992,
+    23.387811
+  ],
+  "founded": "1950",
+  "web": "http://www.unibit.bg/en",
+  "references": [
+    "eter:BG0043",
+    "ror:https://ror.org/001nkz398",
+    "whed:IAU-015686"
+  ],
+  "approximatePopulation": 2512,
+  "shortName": "UNIBIT"
+}

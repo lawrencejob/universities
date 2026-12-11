@@ -1,0 +1,19 @@
+{
+  "id": "st-thomas-aquinas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "St. Thomas Aquinas College",
+  "address": "125 Rte 340\nSparkill\nNY\n10976-1050",
+  "city": "geon:5128581",
+  "coord": [
+    41.041576,
+    -73.936799
+  ],
+  "alternativeNames": [
+    "STAC"
+  ],
+  "web": "www.stac.edu/",
+  "references": [
+    "usunitid:195243",
+    "opeid:00283200"
+  ]
+}

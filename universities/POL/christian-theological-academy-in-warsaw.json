@@ -1,0 +1,22 @@
+{
+  "id": "christian-theological-academy-in-warsaw",
+  "name": "Christian Theological Academy in Warsaw",
+  "nameLocal": "Chrześcijańska Akademia Teologiczna w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n01-771",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.269527,
+    20.954775
+  ],
+  "founded": "1954",
+  "web": "http://www.chat.edu.pl",
+  "references": [
+    "eter:PL0046",
+    "ror:https://ror.org/00s1rmw18",
+    "whed:IAU-002798"
+  ],
+  "approximatePopulation": 400,
+  "shortName": "ChAT"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "munich-school-of-philosophy",
+  "name": "Munich School of Philosophy",
+  "nameLocal": "Hochschule für Philosophie München (rk)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n80539",
+  "city": "geon:2867714",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.148884,
+    11.583524
+  ],
+  "founded": "1925",
+  "web": "http://www.hfph.de",
+  "references": [
+    "eter:DE0119",
+    "ror:https://ror.org/02kqy4228",
+    "whed:IAU-007428"
+  ],
+  "approximatePopulation": 368,
+  "shortName": "HFPH"
+}

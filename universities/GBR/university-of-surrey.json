@@ -1,17 +1,16 @@
 {
   "id": "university-of-surrey",
   "name": "The University of Surrey",
-  "shortName": "N/A",
   "web": "https://www.surrey.ac.uk",
   "founded": "1966",
-  "approximatePopulaton": 15090,
+  "approximatePopulation": 15090,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.24231,
     -0.59045
   ],
-  "city": "guildford",
+  "city": "geon:2647793",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +22,7 @@
   "campuses": [],
   "address": "Guildford\nSurrey\nGU2 7XH\nUnited Kingdom",
   "email": "",
-  "UKPRN": "10007160"
+  "references": [
+    "ukprn:10007160"
+  ]
 }

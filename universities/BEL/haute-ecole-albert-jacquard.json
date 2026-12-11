@@ -1,0 +1,22 @@
+{
+  "id": "haute-ecole-albert-jacquard",
+  "name": "Haute Ecole Albert Jacquard",
+  "nameLocal": "Haute Ecole Albert Jacquard",
+  "countryIsoAlpha3": "BEL",
+  "address": "Namur\n5000",
+  "city": "geon:2790471",
+  "region": "eunuts3:BE352",
+  "coord": [
+    50.4669577,
+    4.8625226
+  ],
+  "founded": "1995",
+  "web": "http://heaj.be",
+  "references": [
+    "eter:BE0012",
+    "ror:https://ror.org/00zx7z876",
+    "whed:IAU-007056"
+  ],
+  "approximatePopulation": 2723,
+  "shortName": "HEAJ"
+}

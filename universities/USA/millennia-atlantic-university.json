@@ -1,0 +1,16 @@
+{
+  "id": "millennia-atlantic-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Millennia Atlantic University",
+  "address": "3801 NW 97TH Avenue, Suite 100\nDoral\nFL\n33178-2369",
+  "city": "geon:4153471",
+  "coord": [
+    25.808134,
+    -80.352717
+  ],
+  "web": "www.maufl.edu/en/home",
+  "references": [
+    "usunitid:461883",
+    "opeid:04182500"
+  ]
+}

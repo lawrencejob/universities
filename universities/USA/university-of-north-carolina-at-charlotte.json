@@ -1,0 +1,20 @@
+{
+  "id": "university-of-north-carolina-at-charlotte",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Carolina at Charlotte",
+  "address": "9201 University City Blvd\nCharlotte\nNC\n28223-0001",
+  "city": "geon:4460243",
+  "coord": [
+    35.306022,
+    -80.730919
+  ],
+  "alternativeNames": [
+    "UNC Charlotte"
+  ],
+  "web": "https://www.uncc.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199139",
+    "opeid:00297500"
+  ]
+}

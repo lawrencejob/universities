@@ -1,0 +1,22 @@
+{
+  "id": "deggendorf-institute-of-technology",
+  "name": "Deggendorf Institute of Technology",
+  "nameLocal": "Technische Hochschule Deggendorf",
+  "countryIsoAlpha3": "DEU",
+  "address": "Deggendorf\n94469",
+  "city": "geon:2938540",
+  "region": "eunuts3:DE224",
+  "coord": [
+    48.830885,
+    12.958141
+  ],
+  "founded": "1994",
+  "web": "https://www.th-deg.de/en/",
+  "references": [
+    "eter:DE0226",
+    "ror:https://ror.org/02kw5st29",
+    "whed:IAU-004928"
+  ],
+  "approximatePopulation": 7799,
+  "shortName": "THD"
+}

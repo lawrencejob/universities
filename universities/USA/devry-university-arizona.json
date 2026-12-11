@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-arizona",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Arizona",
+  "address": "2149 W. Dunlap Ave.\nPhoenix\nAZ\n85021",
+  "city": "geon:5308655",
+  "coord": [
+    33.565758,
+    -112.104601
+  ],
+  "alternativeNames": [
+    "DeVry University-Phoenix  DeVry University-Glendale  DeVry University-Mesa"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482422",
+    "opeid:01072702"
+  ]
+}

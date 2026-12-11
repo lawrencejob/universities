@@ -1,0 +1,22 @@
+{
+  "id": "university-of-nimes",
+  "name": "University of Nîmes",
+  "nameLocal": "Université de Nîmes",
+  "countryIsoAlpha3": "FRA",
+  "address": "Nîmes\n30021",
+  "city": "geon:2990363",
+  "region": "eunuts3:FRJ12",
+  "coord": [
+    43.8422579735,
+    4.3564583783
+  ],
+  "founded": "2007",
+  "web": "http://www.unimes.fr/",
+  "references": [
+    "eter:FR0030",
+    "ror:https://ror.org/044t4x544",
+    "whed:IAU-019632"
+  ],
+  "approximatePopulation": 5296,
+  "shortName": "UNÎMES"
+}

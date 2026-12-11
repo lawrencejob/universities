@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-derech-chaim",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Derech Chaim",
+  "address": "1573 39th Street\nBrooklyn\nNY\n11218-0000",
+  "city": "geon:5128581",
+  "coord": [
+    40.636889,
+    -73.979757
+  ],
+  "web": "https://ydc.edu/",
+  "references": [
+    "usunitid:197647",
+    "opeid:02265100"
+  ]
+}

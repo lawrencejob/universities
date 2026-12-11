@@ -1,0 +1,20 @@
+{
+  "id": "oklahoma-panhandle-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oklahoma Panhandle State University",
+  "address": "323 Eagle Ave\nGoodwell\nOK\n73939-0430",
+  "city": "Goodwell",
+  "coord": [
+    36.594518,
+    -101.638488
+  ],
+  "alternativeNames": [
+    "OPSU, Panhandle, Panhandle State"
+  ],
+  "web": "www.opsu.edu/",
+  "system": "ossohe-140030",
+  "references": [
+    "usunitid:207351",
+    "opeid:00317400"
+  ]
+}

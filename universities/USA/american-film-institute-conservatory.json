@@ -1,0 +1,19 @@
+{
+  "id": "american-film-institute-conservatory",
+  "countryIsoAlpha3": "USA",
+  "name": "American Film Institute Conservatory",
+  "address": "2021 N Western Ave\nLos Angeles\nCA\n90027-1625",
+  "city": "geon:5368361",
+  "coord": [
+    34.10767,
+    -118.310018
+  ],
+  "alternativeNames": [
+    "AFI Conservatory"
+  ],
+  "web": "www.afi.com/",
+  "references": [
+    "usunitid:108870",
+    "opeid:02222000"
+  ]
+}

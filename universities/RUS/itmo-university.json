@@ -4,7 +4,7 @@
   "shortName": "ITMO",
   "web": "https://en.ifmo.ru",
   "founded": "1900",
-  "approximatePopulaton": 10094,
+  "approximatePopulation": 10094,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:498817"
 }

@@ -1,0 +1,19 @@
+{
+  "id": "university-of-the-ozarks",
+  "countryIsoAlpha3": "USA",
+  "name": "University of the Ozarks",
+  "address": "415 N College Ave\nClarksville\nAR\n72830",
+  "city": "geon:4105879",
+  "coord": [
+    35.476278,
+    -93.467221
+  ],
+  "alternativeNames": [
+    "Ozarks"
+  ],
+  "web": "https://www.ozarks.edu/",
+  "references": [
+    "usunitid:107558",
+    "opeid:00109400"
+  ]
+}

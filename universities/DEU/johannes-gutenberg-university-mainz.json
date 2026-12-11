@@ -1,0 +1,45 @@
+{
+  "id": "johannes-gutenberg-university-mainz",
+  "name": "Johannes Gutenberg University Mainz",
+  "nameLocal": "Johannes Gutenberg-Universität Mainz",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mainz\n55122",
+  "city": "geon:2874225",
+  "region": "eunuts3:DEB35",
+  "coord": [
+    49.992626,
+    8.241534
+  ],
+  "founded": "1477",
+  "web": "http://www.uni-mainz.de",
+  "references": [
+    "eter:DE0087",
+    "ror:https://ror.org/023b0x485",
+    "whed:IAU-009956"
+  ],
+  "approximatePopulation": 29420,
+  "shortName": "JGU",
+  "campuses": [
+    {
+      "id": "mainz",
+      "type": "primary",
+      "name": "Mainz",
+      "city": "geon:2874225",
+      "coord": [
+        49.992626,
+        8.241534
+      ],
+      "region": "eunuts3:DEB35"
+    },
+    {
+      "id": "germersheim",
+      "name": "Germersheim",
+      "city": "geon:2921034",
+      "region": "eunuts3:DEB3E",
+      "coord": [
+        49.216579,
+        8.370649
+      ]
+    }
+  ]
+}

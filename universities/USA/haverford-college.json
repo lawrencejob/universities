@@ -1,0 +1,16 @@
+{
+  "id": "haverford-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Haverford College",
+  "address": "370  Lancaster Ave\nHaverford\nPA\n19041-1392",
+  "city": "geon:4560349",
+  "coord": [
+    40.007452,
+    -75.305207
+  ],
+  "web": "https://www.haverford.edu/",
+  "references": [
+    "usunitid:212911",
+    "opeid:00327400"
+  ]
+}

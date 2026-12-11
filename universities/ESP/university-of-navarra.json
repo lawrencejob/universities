@@ -1,23 +1,65 @@
 {
   "id": "university-of-navarra",
   "name": "University of Navarra",
-  "shortName": "UNAV",
-  "web": "https://unav.edu",
-  "founded": "1952",
-  "approximatePopulaton": 10544,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.80142,
-    -1.65971
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidad de Navarra",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Pamplona",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Pamplona\n31008",
+  "city": "geon:3114472",
+  "region": "eunuts3:ES220",
+  "coord": [
+    42.801812,
+    -1.657811
+  ],
+  "founded": "1952",
+  "web": "http://www.unav.edu",
+  "references": [
+    "eter:ES0058",
+    "ror:https://ror.org/02rxc7m23",
+    "whed:IAU-017548"
+  ],
+  "approximatePopulation": 11567,
+  "shortName": "UN",
+  "campuses": [
+    {
+      "id": "pamplona",
+      "type": "primary",
+      "name": "Pamplona",
+      "city": "geon:3114472",
+      "coord": [
+        42.801812,
+        -1.657811
+      ],
+      "region": "eunuts3:ES220"
+    },
+    {
+      "id": "san-sebastian",
+      "name": "San Sebastian",
+      "city": "geon:3110044",
+      "region": "eunuts3:ES212",
+      "coord": [
+        43.320786,
+        -1.984413
+      ]
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "city": "geon:3117735",
+      "region": "eunuts3:ES300",
+      "coord": [
+        40.416643,
+        -3.700375
+      ]
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "city": "geon:3128760",
+      "region": "eunuts3:ES511",
+      "coord": [
+        41.387921,
+        2.169912
+      ]
+    }
+  ]
 }

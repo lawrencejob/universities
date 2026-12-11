@@ -1,0 +1,22 @@
+{
+  "id": "royal-institute-of-art",
+  "name": "Royal Institute of Art",
+  "nameLocal": "Kungliga Konsthögskolan",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n111 49",
+  "city": "geon:2673730",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.324299,
+    18.083263
+  ],
+  "founded": "1978",
+  "web": "http://www.kkh.se/index.php/en",
+  "references": [
+    "eter:SE0036",
+    "ror:https://ror.org/031fw8h15",
+    "whed:IAU-010603"
+  ],
+  "approximatePopulation": 213,
+  "shortName": "KKH"
+}

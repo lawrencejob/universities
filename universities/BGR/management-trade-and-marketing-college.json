@@ -1,0 +1,19 @@
+{
+  "id": "management-trade-and-marketing-college",
+  "name": "Management, Trade and Marketing College",
+  "nameLocal": "Колеж по мениджмънт, търговия и маркетинг",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "geon:727011",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.685132,
+    23.297426
+  ],
+  "founded": "2001",
+  "web": "http://www.mtmcollege.org/en/default.aspx",
+  "references": [
+    "eter:BG0045"
+  ],
+  "approximatePopulation": 647
+}

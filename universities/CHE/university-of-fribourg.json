@@ -1,0 +1,22 @@
+{
+  "id": "university-of-fribourg",
+  "name": "University of Fribourg",
+  "nameLocal": "Université de Fribourg",
+  "countryIsoAlpha3": "CHE",
+  "address": "Fribourg\n1700",
+  "city": "geon:2660718",
+  "region": "eunuts3:CH022",
+  "coord": [
+    46.806279,
+    7.151929
+  ],
+  "founded": "1889",
+  "web": "http://www.unifr.ch",
+  "references": [
+    "eter:CH0003",
+    "ror:https://ror.org/022fs9h90",
+    "whed:IAU-019584"
+  ],
+  "approximatePopulation": 9171,
+  "shortName": "UNIFR"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "university-of-new-haven",
+  "countryIsoAlpha3": "USA",
+  "name": "University of New Haven",
+  "address": "300 Boston Post Road\nWest Haven\nCT\n06516-1916",
+  "city": "geon:4839366",
+  "coord": [
+    41.291314,
+    -72.961472
+  ],
+  "alternativeNames": [
+    "UNH"
+  ],
+  "web": "www.newhaven.edu/",
+  "references": [
+    "usunitid:129941",
+    "opeid:00139700"
+  ]
+}

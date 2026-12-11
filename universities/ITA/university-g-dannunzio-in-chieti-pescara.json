@@ -1,0 +1,45 @@
+{
+  "id": "university-g-dannunzio-in-chieti-pescara",
+  "name": "University G. d’Annunzío in Chieti-Pescara",
+  "nameLocal": "Università degli Studi \"G. d'Annunzio\" CHIETI-PESCARA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Chieti\n66013",
+  "city": "geon:3171168",
+  "region": "eunuts3:ITF14",
+  "coord": [
+    42.369547,
+    14.148256
+  ],
+  "founded": "1965",
+  "web": "http://www.unich.it",
+  "references": [
+    "eter:IT0021",
+    "ror:https://ror.org/00qjgza05",
+    "whed:IAU-018805"
+  ],
+  "approximatePopulation": 23350,
+  "shortName": "UNICH",
+  "campuses": [
+    {
+      "id": "chieti",
+      "type": "primary",
+      "name": "Chieti",
+      "city": "geon:3178796",
+      "coord": [
+        42.369547,
+        14.148256
+      ],
+      "region": "eunuts3:ITF14"
+    },
+    {
+      "id": "pescara",
+      "name": "Pescara",
+      "city": "geon:3171168",
+      "region": "eunuts3:ITF13",
+      "coord": [
+        42.452037,
+        14.225538
+      ]
+    }
+  ]
+}

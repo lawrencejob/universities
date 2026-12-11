@@ -1,0 +1,23 @@
+{
+  "id": "vienna-university-of-economics-and-business",
+  "name": "Vienna University of Economics and Business",
+  "nameLocal": "Wirtschaftsuniversität Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1020",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.213451,
+    16.408475
+  ],
+  "founded": "1975",
+  "web": "http://www.wu.ac.at/",
+  "references": [
+    "eter:AT0010",
+    "ror:https://ror.org/03yn8s215",
+    "whed:IAU-021289",
+    "eualliance:INT6028"
+  ],
+  "approximatePopulation": 18086,
+  "shortName": "WU Wien"
+}

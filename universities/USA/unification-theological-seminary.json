@@ -1,0 +1,19 @@
+{
+  "id": "unification-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Unification Theological Seminary",
+  "address": "4 West 43rd Street\nNew York\nNY\n10036",
+  "city": "geon:5128581",
+  "coord": [
+    40.754309,
+    -73.981154
+  ],
+  "alternativeNames": [
+    "UTS"
+  ],
+  "web": "https://www.uts.edu/",
+  "references": [
+    "usunitid:246789",
+    "opeid:03216300"
+  ]
+}

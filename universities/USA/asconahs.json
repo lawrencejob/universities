@@ -1,0 +1,19 @@
+{
+  "id": "asconahs",
+  "countryIsoAlpha3": "USA",
+  "name": "American Sentinel College of Nursing and Health Sciences",
+  "address": "800 Country Club Road\nWaterbury\nCT\n06723-2540",
+  "city": "geon:4845193",
+  "coord": [
+    41.535549,
+    -73.081497
+  ],
+  "alternativeNames": [
+    "Post University"
+  ],
+  "web": "www.americansentinel.edu/",
+  "references": [
+    "usunitid:460738",
+    "opeid:04127700"
+  ]
+}

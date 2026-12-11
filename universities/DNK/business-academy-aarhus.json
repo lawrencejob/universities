@@ -1,0 +1,44 @@
+{
+  "id": "business-academy-aarhus",
+  "name": "Business Academy Aarhus",
+  "nameLocal": "Erhvervsakademi Aarhus",
+  "countryIsoAlpha3": "DNK",
+  "address": "Viby\n8260",
+  "city": "geon:2624652",
+  "region": "eunuts3:DK042",
+  "coord": [
+    56.120638,
+    10.146379
+  ],
+  "founded": "2009",
+  "web": "https://www.baaa.dk",
+  "references": [
+    "eter:DK0031",
+    "ror:https://ror.org/055dvgm08"
+  ],
+  "approximatePopulation": 5201,
+  "shortName": "BAAA",
+  "campuses": [
+    {
+      "id": "viby",
+      "type": "primary",
+      "name": "Viby",
+      "city": "geon:2624652",
+      "coord": [
+        56.120638,
+        10.146379
+      ],
+      "region": "eunuts3:DK042"
+    },
+    {
+      "id": "aarhus",
+      "name": "Aarhus",
+      "city": "geon:2624652",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.139081,
+        10.186864
+      ]
+    }
+  ]
+}

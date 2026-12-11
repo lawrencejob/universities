@@ -1,0 +1,23 @@
+{
+  "id": "lulea-university-of-technology",
+  "name": "Luleå University of Technology",
+  "nameLocal": "Luleå tekniska universitet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Luleå\n971 87",
+  "city": "geon:604490",
+  "region": "eunuts3:SE332",
+  "coord": [
+    65.617996,
+    22.140179
+  ],
+  "founded": "1997",
+  "web": "http://www.ltu.se/?l=en",
+  "references": [
+    "eter:SE0010",
+    "ror:https://ror.org/016st3p78",
+    "whed:IAU-011072",
+    "eualliance:INT6045"
+  ],
+  "approximatePopulation": 16112,
+  "shortName": "LTU"
+}

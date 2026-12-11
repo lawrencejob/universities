@@ -4,7 +4,7 @@
   "shortName": "RANEPA",
   "web": "https://ranepa.ru/eng",
   "founded": "1977",
-  "approximatePopulaton": 15067,
+  "approximatePopulation": 15067,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

@@ -1,0 +1,17 @@
+{
+  "id": "winona-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Winona State University",
+  "address": "175 West Mark Street\nWinona\nMN\n55987-5838",
+  "city": "geon:5053156",
+  "coord": [
+    44.046159,
+    -91.643723
+  ],
+  "web": "www.winona.edu/",
+  "system": "mscau-127010",
+  "references": [
+    "usunitid:175272",
+    "opeid:00239400"
+  ]
+}

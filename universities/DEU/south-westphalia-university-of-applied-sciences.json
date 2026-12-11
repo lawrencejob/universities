@@ -1,0 +1,64 @@
+{
+  "id": "south-westphalia-university-of-applied-sciences",
+  "name": "South Westphalia University of Applied Sciences",
+  "nameLocal": "Fachhochschule Südwestfalen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hagen\n58095",
+  "city": "geon:2912621",
+  "region": "eunuts3:DEA53",
+  "coord": [
+    51.366214,
+    7.497817
+  ],
+  "founded": "2002",
+  "web": "http://www.fh-swf.de",
+  "references": [
+    "eter:DE0319",
+    "ror:https://ror.org/04t5phd24",
+    "whed:IAU-004969"
+  ],
+  "approximatePopulation": 11893,
+  "campuses": [
+    {
+      "id": "hagen",
+      "type": "primary",
+      "name": "Hagen",
+      "city": "geon:2912621",
+      "coord": [
+        51.366214,
+        7.497817
+      ],
+      "region": "eunuts3:DEA53"
+    },
+    {
+      "id": "meschede",
+      "name": "Meschede",
+      "city": "geon:2871668",
+      "region": "eunuts3:DEA57",
+      "coord": [
+        51.361859,
+        8.29513
+      ]
+    },
+    {
+      "id": "soest",
+      "name": "Soest",
+      "city": "geon:2831708",
+      "region": "eunuts3:DEA5B",
+      "coord": [
+        51.562173,
+        8.113447
+      ]
+    },
+    {
+      "id": "iserlohn",
+      "name": "Iserlohn",
+      "city": "geon:2895669",
+      "region": "eunuts3:DEA58",
+      "coord": [
+        51.377488,
+        7.696279
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "trinity-college-of-nursing-and-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity College of Nursing & Health Sciences",
+  "address": "2122 25th Avenue\nRock Island\nIL\n61201-5317",
+  "city": "geon:4853423",
+  "coord": [
+    41.484924,
+    -90.568862
+  ],
+  "alternativeNames": [
+    "Trinity College",
+    "Trinity College of Nursing and Health Sciences",
+    "Trinity College of Nursing"
+  ],
+  "web": "www.trinitycollegeqc.edu/default.aspx",
+  "references": [
+    "usunitid:146755",
+    "opeid:00622500"
+  ]
+}

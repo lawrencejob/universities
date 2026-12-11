@@ -1,0 +1,22 @@
+{
+  "id": "hellenic-open-university",
+  "name": "Hellenic Open University",
+  "nameLocal": "Ελληνικό Ανοικτό Πανεπιστήμιο",
+  "countryIsoAlpha3": "GRC",
+  "address": "Patra\n26335",
+  "city": "geon:255683",
+  "region": "eunuts3:EL632",
+  "coord": [
+    38.206531,
+    21.767111
+  ],
+  "founded": "1992",
+  "web": "http://www.eap.gr/",
+  "references": [
+    "eter:GR0001",
+    "ror:https://ror.org/02kq26x23",
+    "whed:IAU-004472"
+  ],
+  "approximatePopulation": 38855,
+  "shortName": "ΕΑΡ-HOU (ΕΑΠ)"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bais-hamedrash-and-mesivta-of-baltimore",
+  "countryIsoAlpha3": "USA",
+  "name": "Bais HaMedrash and Mesivta of Baltimore",
+  "address": "6823 Old Pimlico Road\nBaltimore\nMD\n21209-1613",
+  "city": "geon:4347778",
+  "coord": [
+    39.379528,
+    -76.674414
+  ],
+  "web": "www.bhmb.edu/",
+  "references": [
+    "usunitid:476601",
+    "opeid:04188400"
+  ]
+}

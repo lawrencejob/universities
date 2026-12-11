@@ -1,0 +1,19 @@
+{
+  "id": "arcadia-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Arcadia University",
+  "address": "450 S Easton Rd\nGlenside\nPA\n19038-3295",
+  "city": "geon:4560349",
+  "coord": [
+    40.092606,
+    -75.163876
+  ],
+  "alternativeNames": [
+    "Beaver College"
+  ],
+  "web": "https://www.arcadia.edu/",
+  "references": [
+    "usunitid:211088",
+    "opeid:00323500"
+  ]
+}

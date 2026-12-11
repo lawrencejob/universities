@@ -1,0 +1,22 @@
+{
+  "id": "istanbul-kueltuer-university",
+  "name": "İstanbul Kültür University",
+  "nameLocal": "İstanbul Kültür Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34158",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.991296,
+    28.832136
+  ],
+  "founded": "1997",
+  "web": "https://uib.iku.edu.tr/en",
+  "references": [
+    "eter:TR0133",
+    "ror:https://ror.org/05jvrwv37",
+    "whed:IAU-009657"
+  ],
+  "approximatePopulation": 15769,
+  "shortName": "IKU"
+}

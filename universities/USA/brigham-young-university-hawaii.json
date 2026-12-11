@@ -1,0 +1,19 @@
+{
+  "id": "brigham-young-university-hawaii",
+  "countryIsoAlpha3": "USA",
+  "name": "Brigham Young University-Hawaii",
+  "address": "55-220 Kulanui Street\nLaie\nHI\n96762-1294",
+  "city": "geon:5850027",
+  "coord": [
+    21.642074,
+    -157.926586
+  ],
+  "alternativeNames": [
+    "BYUH  BYUHC  BYU Hawaii  BYU Hawaii Campus  Brigham Young University Hawaii  Brigham Young University Hawaii Campus  BYU-H  BYU-HC  BYU-Hawaii  BYU-Hawaii Campus  Brigham Young University Hawaii Campus  BYU - H  BYU - HC  BYU - Hawaii  BYU - Hawaii Campus  Brigham Young University - Hawaii  Brigham Young University - Hawaii Campus  BYUHawaii  BYUHawaii Campus"
+  ],
+  "web": "www.byuh.edu/",
+  "references": [
+    "usunitid:230047",
+    "opeid:00160600"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "new-orleans-baptist-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "New Orleans Baptist Theological Seminary",
+  "address": "3939 Gentilly Blvd\nNew Orleans\nLA\n70126",
+  "city": "geon:4335045",
+  "coord": [
+    30.004336,
+    -90.043439
+  ],
+  "alternativeNames": [
+    "NOBTS"
+  ],
+  "web": "www.nobts.edu/",
+  "references": [
+    "usunitid:159948",
+    "opeid:00201900"
+  ]
+}

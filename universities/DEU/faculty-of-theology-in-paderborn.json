@@ -1,0 +1,20 @@
+{
+  "id": "faculty-of-theology-in-paderborn",
+  "name": "Faculty of Theology in Paderborn",
+  "nameLocal": "Theologische Fakultät Paderborn (rk)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Paderborn\n33098",
+  "city": "geon:2855745",
+  "region": "eunuts3:DEA47",
+  "coord": [
+    51.71613,
+    8.755069
+  ],
+  "founded": "1614",
+  "web": "https://www.thf-paderborn.de/",
+  "references": [
+    "eter:DE0127",
+    "ror:https://ror.org/00e8f1a50"
+  ],
+  "approximatePopulation": 52
+}

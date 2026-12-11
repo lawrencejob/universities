@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-channel-islands",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Channel Islands",
+  "address": "1 University Drive\nCamarillo\nCA\n93012",
+  "city": "geon:5333180",
+  "coord": [
+    34.162949,
+    -119.04356
+  ],
+  "alternativeNames": [
+    "CSU Channel Islands"
+  ],
+  "web": "www.csuci.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:441937",
+    "opeid:03980300"
+  ]
+}

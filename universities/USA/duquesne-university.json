@@ -1,0 +1,16 @@
+{
+  "id": "duquesne-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Duquesne University",
+  "address": "Administration Bldg 600 Forbes Ave\nPittsburgh\nPA\n15282",
+  "city": "geon:5206379",
+  "coord": [
+    40.43589,
+    -79.993123
+  ],
+  "web": "www.duq.edu/",
+  "references": [
+    "usunitid:212106",
+    "opeid:00325800"
+  ]
+}

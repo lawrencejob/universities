@@ -1,0 +1,15 @@
+{
+  "id": "daybreak-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Daybreak University",
+  "address": "1818 S. Western Ave. 2nd fI., #207\nLos Angeles\nCA\n90006",
+  "city": "geon:5368361",
+  "coord": [
+    34.041256,
+    -118.308745
+  ],
+  "web": "https://daybreak.edu/",
+  "references": [
+    "usunitid:496469"
+  ]
+}

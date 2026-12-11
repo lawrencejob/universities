@@ -1,0 +1,22 @@
+{
+  "id": "university-for-foreigners-dante-alighieri",
+  "name": "University for Foreigners \"Dante Alighieri\"",
+  "nameLocal": "Università per Stranieri \"Dante Alighieri\" di REGGIO CALABRIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Reggio Calabria\n89125",
+  "city": "geon:2523630",
+  "region": "eunuts3:ITF65",
+  "coord": [
+    38.108385,
+    15.645737
+  ],
+  "founded": "2007",
+  "web": "http://www.unistrada.it",
+  "references": [
+    "eter:IT0062",
+    "ror:https://ror.org/01gz5zx42",
+    "whed:IAU-018818"
+  ],
+  "approximatePopulation": 5339,
+  "shortName": "UNISTRADA"
+}

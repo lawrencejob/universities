@@ -1,0 +1,64 @@
+{
+  "id": "university-of-clermont-auvergne",
+  "name": "University of Clermont Auvergne",
+  "nameLocal": "Université Clermont Auvergne",
+  "countryIsoAlpha3": "FRA",
+  "address": "Clermont-Ferrand\n63001",
+  "city": "geon:3024635",
+  "region": "eunuts3:FRK14",
+  "coord": [
+    45.7756518261,
+    3.09242367122
+  ],
+  "founded": "2016",
+  "web": "http://www.uca.fr/",
+  "references": [
+    "eter:FR0945",
+    "ror:https://ror.org/01a8ajp46",
+    "whed:IAU-019555"
+  ],
+  "shortName": "UCA",
+  "campuses": [
+    {
+      "id": "clermont-ferrand",
+      "type": "primary",
+      "name": "Clermont-Ferrand",
+      "city": "geon:3024635",
+      "coord": [
+        45.7756518261,
+        3.09242367122
+      ],
+      "region": "eunuts3:FRK14"
+    },
+    {
+      "id": "le-puy-en-velay",
+      "name": "Le Puy-en-Velay",
+      "city": "geon:3002465",
+      "region": "eunuts3:FRK13",
+      "coord": [
+        45.0398240116,
+        3.88087475845
+      ]
+    },
+    {
+      "id": "vichy",
+      "name": "Vichy",
+      "city": "geon:2969392",
+      "region": "eunuts3:FRK11",
+      "coord": [
+        46.1193067394,
+        3.42508890801
+      ]
+    },
+    {
+      "id": "aurillac",
+      "name": "Aurillac",
+      "city": "geon:3036016",
+      "region": "eunuts3:FRK12",
+      "coord": [
+        44.9332216021,
+        2.44240304417
+      ]
+    }
+  ]
+}

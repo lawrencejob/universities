@@ -1,0 +1,16 @@
+{
+  "id": "scripps-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Scripps College",
+  "address": "1030 North Columbia Avenue\nClaremont\nCA\n91711-3905",
+  "city": "geon:5337696",
+  "coord": [
+    34.104147,
+    -117.711294
+  ],
+  "web": "www.scrippscollege.edu/",
+  "references": [
+    "usunitid:123165",
+    "opeid:00117400"
+  ]
+}

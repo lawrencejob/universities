@@ -1,0 +1,22 @@
+{
+  "id": "waterford-institute-of-technology",
+  "name": "Waterford Institute of Technology",
+  "nameLocal": "Waterford Institute of Technology",
+  "countryIsoAlpha3": "IRL",
+  "address": "Waterford\nE91 KOEK",
+  "city": "geon:2960992",
+  "region": "eunuts3:IE051",
+  "coord": [
+    52.245878,
+    -7.138828
+  ],
+  "founded": "1970",
+  "web": "http://www.wit.ie",
+  "references": [
+    "eter:IE0021",
+    "ror:https://ror.org/03ypxwh20",
+    "whed:IAU-007859"
+  ],
+  "approximatePopulation": 8450,
+  "shortName": "WIT"
+}

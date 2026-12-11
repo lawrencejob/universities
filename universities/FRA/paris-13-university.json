@@ -1,0 +1,44 @@
+{
+  "id": "paris-13-university",
+  "name": "Paris 13 University",
+  "nameLocal": "Université Paris 13 - Paris Nord",
+  "countryIsoAlpha3": "FRA",
+  "address": "Villetaneuse\n93430",
+  "city": "geon:2988507",
+  "region": "eunuts3:FR106",
+  "coord": [
+    48.9571228123,
+    2.33972109511
+  ],
+  "founded": "1971",
+  "web": "http://www.univ-paris13.fr/",
+  "references": [
+    "eter:FR0262",
+    "ror:https://ror.org/0199hds37",
+    "whed:IAU-019796"
+  ],
+  "approximatePopulation": 23712,
+  "campuses": [
+    {
+      "id": "villetaneuse",
+      "type": "primary",
+      "name": "Villetaneuse",
+      "city": "geon:2968275",
+      "coord": [
+        48.9571228123,
+        2.33972109511
+      ],
+      "region": "eunuts3:FR106"
+    },
+    {
+      "id": "argenteuil",
+      "name": "Argenteuil",
+      "city": "geon:2988507",
+      "region": "eunuts3:FR108",
+      "coord": [
+        48.945799,
+        2.254634
+      ]
+    }
+  ]
+}

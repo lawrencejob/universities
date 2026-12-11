@@ -1,0 +1,21 @@
+{
+  "id": "hochschule-der-polizei-baden-wuerttemberg",
+  "name": "Hochschule der Polizei Baden-Württemberg",
+  "nameLocal": "Hochschule der Polizei Baden-Württemberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Villingen-Schwenningen\n78054",
+  "city": "geon:2817220",
+  "region": "eunuts3:DE136",
+  "coord": [
+    48.065211,
+    8.514573
+  ],
+  "founded": "1979",
+  "web": "https://www.hfpol-bw.de/",
+  "references": [
+    "eter:DE0380",
+    "ror:https://ror.org/055s1wn27"
+  ],
+  "approximatePopulation": 1925,
+  "shortName": "HfPolBW"
+}

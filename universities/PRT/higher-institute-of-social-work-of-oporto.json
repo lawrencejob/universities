@@ -1,0 +1,22 @@
+{
+  "id": "higher-institute-of-social-work-of-oporto",
+  "name": "Higher Institute of Social Work of Oporto",
+  "nameLocal": "Instituto Superior de Serviço Social do Porto",
+  "countryIsoAlpha3": "PRT",
+  "address": "Matosinhos\n4460-362",
+  "city": "geon:2737824",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.1844368289871,
+    -8.6584281921387
+  ],
+  "founded": "1956",
+  "web": "http://www.isssp.pt",
+  "references": [
+    "eter:PT0069",
+    "ror:https://ror.org/0304t8e63",
+    "whed:IAU-009018"
+  ],
+  "approximatePopulation": 268,
+  "shortName": "ISSSP"
+}

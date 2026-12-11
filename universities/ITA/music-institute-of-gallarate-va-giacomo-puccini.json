@@ -1,0 +1,20 @@
+{
+  "id": "music-institute-of-gallarate-va-giacomo-puccini",
+  "name": "Music Institute of GALLARATE (VA) \"Giacomo Puccini\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di GALLARATE (VA) \"Giacomo Puccini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Gallarate\n21013",
+  "city": "geon:3176391",
+  "region": "eunuts3:ITC41",
+  "coord": [
+    45.665041,
+    8.788561
+  ],
+  "founded": "1984",
+  "web": "http://www.issmpuccinigallarate.it/",
+  "references": [
+    "eter:IT0204",
+    "ror:https://ror.org/031gd3q51"
+  ],
+  "approximatePopulation": 67
+}

@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-brescia-luca-marenzio",
+  "name": "Music Conservatory of BRESCIA \"Luca Marenzio\"",
+  "nameLocal": "Conservatorio di BRESCIA \"Luca Marenzio\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Brescia\n25121",
+  "city": "geon:3181554",
+  "region": "eunuts3:ITC47",
+  "coord": [
+    45.535872,
+    10.225713
+  ],
+  "founded": "1971",
+  "web": "https://www.consbs.it/",
+  "references": [
+    "eter:IT0149",
+    "ror:https://ror.org/01pysaw17"
+  ],
+  "approximatePopulation": 295
+}

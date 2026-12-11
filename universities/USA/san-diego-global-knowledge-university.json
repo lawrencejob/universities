@@ -1,0 +1,16 @@
+{
+  "id": "san-diego-global-knowledge-university",
+  "countryIsoAlpha3": "USA",
+  "name": "San Diego Global Knowledge University",
+  "address": "1095 K Street, Suite B\nSan Diego\nCA\n92101-7446",
+  "city": "geon:5391811",
+  "coord": [
+    32.708222,
+    -117.154966
+  ],
+  "web": "www.sdgku.edu/",
+  "references": [
+    "usunitid:493512",
+    "opeid:04265700"
+  ]
+}

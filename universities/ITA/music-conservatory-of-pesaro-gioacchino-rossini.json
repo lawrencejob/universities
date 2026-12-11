@@ -1,0 +1,19 @@
+{
+  "id": "music-conservatory-of-pesaro-gioacchino-rossini",
+  "name": "Music Conservatory of PESARO \"Gioacchino Rossini\"",
+  "nameLocal": "Conservatorio di PESARO \"Gioacchino Rossini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pesaro\n61100",
+  "city": "geon:3171173",
+  "region": "eunuts3:ITI31",
+  "coord": [
+    43.909338,
+    12.91031
+  ],
+  "founded": "1939",
+  "web": "http://www.conservatoriorossini.it/",
+  "references": [
+    "eter:IT0178"
+  ],
+  "approximatePopulation": 422
+}

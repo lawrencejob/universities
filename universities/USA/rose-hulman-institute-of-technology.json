@@ -1,0 +1,29 @@
+{
+  "id": "rose-hulman-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Rose-Hulman Institute of Technology",
+  "address": "5500 Wabash Avenue\nTerre Haute\nIN\n47803-3920",
+  "city": "geon:4265737",
+  "coord": [
+    39.483602,
+    -87.326749
+  ],
+  "alternativeNames": [
+    "R-HIT",
+    "RHIT",
+    "Rose Polytechnic",
+    "Rose Polytechnic Institute",
+    "RP",
+    "RPI",
+    "Rose-Hulman",
+    "Rose Hulman",
+    "Rose-Hulman Institute",
+    "Rose Hulman Institute",
+    "Rose"
+  ],
+  "web": "https://www.rose-hulman.edu/",
+  "references": [
+    "usunitid:152318",
+    "opeid:00183000"
+  ]
+}

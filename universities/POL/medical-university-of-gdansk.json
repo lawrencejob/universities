@@ -1,0 +1,22 @@
+{
+  "id": "medical-university-of-gdansk",
+  "name": "Medical University of Gdańsk",
+  "nameLocal": "Gdański Uniwersytet Medyczny",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdańsk\n80-210",
+  "city": "geon:3099434",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.366317,
+    18.629359
+  ],
+  "founded": "1945",
+  "web": "https://mug.edu.pl/",
+  "references": [
+    "eter:PL0010",
+    "ror:https://ror.org/019sbgd69",
+    "whed:IAU-006599"
+  ],
+  "approximatePopulation": 6425,
+  "shortName": "MUG"
+}

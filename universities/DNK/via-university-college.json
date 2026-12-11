@@ -1,0 +1,135 @@
+{
+  "id": "via-university-college",
+  "name": "VIA University College",
+  "nameLocal": "VIA University College",
+  "countryIsoAlpha3": "DNK",
+  "address": "Risskov\n8200",
+  "city": "geon:2624652",
+  "region": "eunuts3:DK042",
+  "coord": [
+    56.19294039,
+    10.18116742
+  ],
+  "founded": "2008",
+  "web": "http://en.via.dk/",
+  "references": [
+    "eter:DK0022",
+    "ror:https://ror.org/04ctbxy49",
+    "whed:IAU-024115"
+  ],
+  "approximatePopulation": 20029,
+  "shortName": "VIA",
+  "campuses": [
+    {
+      "id": "risskov",
+      "type": "primary",
+      "name": "Risskov",
+      "city": "geon:2624652",
+      "coord": [
+        56.19294039,
+        10.18116742
+      ],
+      "region": "eunuts3:DK042"
+    },
+    {
+      "id": "herning",
+      "name": "Herning",
+      "city": "geon:2620425",
+      "region": "eunuts3:DK041",
+      "coord": [
+        56.131957,
+        9.024629
+      ]
+    },
+    {
+      "id": "randers",
+      "name": "Randers",
+      "city": "geon:2615006",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.461389,
+        10.042643
+      ]
+    },
+    {
+      "id": "ikast",
+      "name": "Ikast",
+      "city": "geon:2624652",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.15608,
+        10.20248
+      ]
+    },
+    {
+      "id": "holstebro",
+      "name": "Holstebro",
+      "city": "geon:2620046",
+      "region": "eunuts3:DK041",
+      "coord": [
+        56.3758,
+        8.604816
+      ]
+    },
+    {
+      "id": "norre-nissum",
+      "name": "Nørre Nissum",
+      "city": "geon:2620425",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.13184,
+        9.024947
+      ]
+    },
+    {
+      "id": "skive",
+      "name": "Skive",
+      "city": "geon:2613731",
+      "region": "eunuts3:DK041",
+      "coord": [
+        56.554084,
+        9.022374
+      ]
+    },
+    {
+      "id": "hojbjerg",
+      "name": "Højbjerg",
+      "city": "geon:2619426",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.13384,
+        9.12636
+      ]
+    },
+    {
+      "id": "grenaa",
+      "name": "Grenaa",
+      "city": "geon:2621230",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.41027,
+        10.88615
+      ]
+    },
+    {
+      "id": "silkeborg",
+      "name": "Silkeborg",
+      "city": "geon:2614030",
+      "region": "eunuts3:DK042",
+      "coord": [
+        56.18987,
+        9.552448
+      ]
+    },
+    {
+      "id": "horsens",
+      "name": "Horsens",
+      "city": "geon:2619771",
+      "region": "eunuts3:DK042",
+      "coord": [
+        55.85683,
+        9.847821
+      ]
+    }
+  ]
+}

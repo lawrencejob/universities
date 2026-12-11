@@ -1,0 +1,45 @@
+{
+  "id": "rome-university-of-international-studies",
+  "name": "Rome University of International Studies",
+  "nameLocal": "Università degli Studi Internazionali di ROMA (UNINT)",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00147",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.859939,
+    12.496611
+  ],
+  "founded": "1996",
+  "web": "http://www.unint.eu/it/",
+  "references": [
+    "eter:IT0064",
+    "ror:https://ror.org/037263487",
+    "whed:IAU-018807"
+  ],
+  "approximatePopulation": 2226,
+  "shortName": "UNINT",
+  "campuses": [
+    {
+      "id": "rome",
+      "type": "primary",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "coord": [
+        41.859939,
+        12.496611
+      ],
+      "region": "eunuts3:ITI43"
+    },
+    {
+      "id": "torino",
+      "name": "Torino",
+      "city": "geon:3165524",
+      "region": "eunuts3:ITC11",
+      "coord": [
+        45.064738,
+        7.691056
+      ]
+    }
+  ]
+}

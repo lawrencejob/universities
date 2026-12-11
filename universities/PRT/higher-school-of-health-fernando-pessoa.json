@@ -1,0 +1,20 @@
+{
+  "id": "higher-school-of-health-fernando-pessoa",
+  "name": "Higher School of Health “Fernando Pessoa”",
+  "nameLocal": "Escola Superior de Saúde da Fundação \"Fernando Pessoa\"",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4200-253",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.1731188793777,
+    -8.61118848842894
+  ],
+  "founded": "2020",
+  "web": "https://ess.fernandopessoa.pt/",
+  "references": [
+    "eter:PT0151"
+  ],
+  "approximatePopulation": 648,
+  "shortName": "ESS-FP"
+}

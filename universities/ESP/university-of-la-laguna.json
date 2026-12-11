@@ -1,0 +1,22 @@
+{
+  "id": "university-of-la-laguna",
+  "name": "University of La Laguna",
+  "nameLocal": "Universidad de La Laguna",
+  "countryIsoAlpha3": "ESP",
+  "address": "San Cristóbal de La Laguna\n38200",
+  "city": "geon:2511401",
+  "region": "eunuts3:ES709",
+  "coord": [
+    28.481151,
+    -16.315848
+  ],
+  "founded": "1701",
+  "web": "http://www.ull.es",
+  "references": [
+    "eter:ES0013",
+    "ror:https://ror.org/01r9z8p25",
+    "whed:IAU-017487"
+  ],
+  "approximatePopulation": 19374,
+  "shortName": "ULL"
+}

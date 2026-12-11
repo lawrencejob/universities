@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-fine-arts-of-roma",
+  "name": "Academy of fine arts of Roma",
+  "nameLocal": "Accademia delle Belle Arti di Roma",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00186",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.907338,
+    12.475338
+  ],
+  "founded": "1593",
+  "web": "https://www.accademiadellearti.it/",
+  "references": [
+    "eter:IT0111",
+    "ror:https://ror.org/04a1nmz13",
+    "eualliance:INT6021"
+  ],
+  "approximatePopulation": 3294
+}

@@ -1,0 +1,19 @@
+{
+  "id": "college-of-idaho",
+  "countryIsoAlpha3": "USA",
+  "name": "The College of Idaho",
+  "address": "2112 Cleveland Blvd\nCaldwell\nID\n83605-4432",
+  "city": "geon:5587698",
+  "coord": [
+    43.652284,
+    -116.677992
+  ],
+  "alternativeNames": [
+    "C of I"
+  ],
+  "web": "www.collegeofidaho.edu/",
+  "references": [
+    "usunitid:142294",
+    "opeid:00161700"
+  ]
+}

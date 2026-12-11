@@ -4,7 +4,7 @@
   "shortName": "NagoyaU",
   "web": "https://nagoya-u.ac.jp",
   "founded": "1939",
-  "approximatePopulaton": 15589,
+  "approximatePopulation": 15589,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1856057"
 }

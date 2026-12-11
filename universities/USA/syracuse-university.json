@@ -1,23 +1,16 @@
 {
   "id": "syracuse-university",
-  "name": "Syracuse University",
-  "shortName": "SU",
-  "web": "https://syr.edu",
-  "founded": "1870",
-  "approximatePopulaton": 20484,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    43.03918,
-    -76.13517
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Syracuse",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Syracuse University",
+  "address": "900 South Crouse Ave.\nSyracuse\nNY\n13244",
+  "city": "geon:5140405",
+  "coord": [
+    43.040176,
+    -76.136975
+  ],
+  "web": "https://www.syracuse.edu/",
+  "references": [
+    "usunitid:196413",
+    "opeid:00288200"
+  ]
 }

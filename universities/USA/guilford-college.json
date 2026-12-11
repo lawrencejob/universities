@@ -1,0 +1,16 @@
+{
+  "id": "guilford-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Guilford College",
+  "address": "5800 W Friendly Avenue\nGreensboro\nNC\n27410-4108",
+  "city": "geon:4469146",
+  "coord": [
+    36.094233,
+    -79.887737
+  ],
+  "web": "https://www.guilford.edu/",
+  "references": [
+    "usunitid:198613",
+    "opeid:00293100"
+  ]
+}

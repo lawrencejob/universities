@@ -1,0 +1,19 @@
+{
+  "id": "american-institute-of-alternative-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "American Institute of Alternative Medicine",
+  "address": "6685 Doubletree Ave\nColumbus\nOH\n43229",
+  "city": "geon:4509177",
+  "coord": [
+    40.102442,
+    -82.988733
+  ],
+  "alternativeNames": [
+    "AIAM"
+  ],
+  "web": "www.aiam.edu/",
+  "references": [
+    "usunitid:441636",
+    "opeid:03534400"
+  ]
+}

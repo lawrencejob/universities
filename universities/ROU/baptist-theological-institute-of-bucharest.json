@@ -1,0 +1,20 @@
+{
+  "id": "baptist-theological-institute-of-bucharest",
+  "name": "Baptist Theological Institute of Bucharest",
+  "nameLocal": "Institutul Teologic Baptist din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n010251",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.439382,
+    26.081801
+  ],
+  "founded": "1990",
+  "web": "http://www.itb.ro",
+  "references": [
+    "eter:RO0088",
+    "ror:https://ror.org/0572trk36"
+  ],
+  "shortName": "ITB"
+}

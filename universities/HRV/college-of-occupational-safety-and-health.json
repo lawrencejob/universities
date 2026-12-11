@@ -1,0 +1,21 @@
+{
+  "id": "college-of-occupational-safety-and-health",
+  "name": "College of occupational safety and health",
+  "nameLocal": "Visoka škola za sigurnost, Zagreb",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "geon:3186886",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.795287,
+    15.971348
+  ],
+  "founded": "1997",
+  "web": "http://www.vss.hr",
+  "references": [
+    "eter:HR0029",
+    "ror:https://ror.org/009epmp89",
+    "whed:IAU-022673"
+  ],
+  "approximatePopulation": 0
+}

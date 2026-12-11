@@ -1,0 +1,19 @@
+{
+  "id": "lutheran-school-of-theology-at-chicago",
+  "countryIsoAlpha3": "USA",
+  "name": "Lutheran School of Theology at Chicago",
+  "address": "1100 E 55th St\nChicago\nIL\n60615-5134",
+  "city": "geon:4887398",
+  "coord": [
+    41.79563,
+    -87.598978
+  ],
+  "alternativeNames": [
+    "LSTC"
+  ],
+  "web": "www.lstc.edu/",
+  "references": [
+    "usunitid:146728",
+    "opeid:00171200"
+  ]
+}

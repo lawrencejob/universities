@@ -1,23 +1,46 @@
 {
   "id": "comenius-university-in-bratislava",
   "name": "Comenius University in Bratislava",
-  "shortName": "CU",
-  "web": "https://uniba.sk",
-  "founded": "1919",
-  "approximatePopulaton": 21141,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    48.14112,
-    17.11549
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Univerzita Komenského v Bratislave",
   "countryIsoAlpha3": "SVK",
-  "nearestCity": "Bratislava",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Bratislava\n814 99",
+  "city": "geon:3060972",
+  "region": "eunuts3:SK010",
+  "coord": [
+    48.141157,
+    17.115457
+  ],
+  "founded": "1919",
+  "web": "http://www.uniba.sk",
+  "references": [
+    "eter:SK0001",
+    "ror:https://ror.org/0587ef340",
+    "whed:IAU-020672",
+    "eualliance:INT6030"
+  ],
+  "approximatePopulation": 20946,
+  "shortName": "UK",
+  "campuses": [
+    {
+      "id": "bratislava",
+      "type": "primary",
+      "name": "Bratislava",
+      "city": "geon:3060972",
+      "coord": [
+        48.141157,
+        17.115457
+      ],
+      "region": "eunuts3:SK010"
+    },
+    {
+      "id": "martin",
+      "name": "Martin",
+      "city": "geon:3058780",
+      "region": "eunuts3:SK031",
+      "coord": [
+        49.066072,
+        18.931466
+      ]
+    }
+  ]
 }

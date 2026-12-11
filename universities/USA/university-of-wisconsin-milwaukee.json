@@ -1,0 +1,20 @@
+{
+  "id": "university-of-wisconsin-milwaukee",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-Milwaukee",
+  "address": "2200 E Kenwood Blvd\nMilwaukee\nWI\n53211",
+  "city": "geon:5263045",
+  "coord": [
+    43.076848,
+    -87.880488
+  ],
+  "alternativeNames": [
+    "UWM"
+  ],
+  "web": "uwm.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:240453",
+    "opeid:00389600"
+  ]
+}

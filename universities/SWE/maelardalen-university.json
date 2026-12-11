@@ -1,0 +1,45 @@
+{
+  "id": "maelardalen-university",
+  "name": "Mälardalen University",
+  "nameLocal": "Mälardalens högskola",
+  "countryIsoAlpha3": "SWE",
+  "address": "Västerås\n721 23",
+  "city": "geon:2664454",
+  "region": "eunuts3:SE125",
+  "coord": [
+    59.618665,
+    16.540558
+  ],
+  "founded": "1977",
+  "web": "http://www.mdh.se/",
+  "references": [
+    "eter:SE0021",
+    "ror:https://ror.org/033vfbz75",
+    "whed:IAU-011317"
+  ],
+  "approximatePopulation": 17847,
+  "shortName": "MDH",
+  "campuses": [
+    {
+      "id": "vaesteras",
+      "type": "primary",
+      "name": "Västerås",
+      "city": "geon:2664454",
+      "coord": [
+        59.618665,
+        16.540558
+      ],
+      "region": "eunuts3:SE125"
+    },
+    {
+      "id": "eskilstuna",
+      "name": "Eskilstuna",
+      "city": "geon:2715953",
+      "region": "eunuts3:SE122",
+      "coord": [
+        59.3712,
+        16.508208
+      ]
+    }
+  ]
+}

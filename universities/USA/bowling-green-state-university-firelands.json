@@ -1,0 +1,19 @@
+{
+  "id": "bowling-green-state-university-firelands",
+  "countryIsoAlpha3": "USA",
+  "name": "Bowling Green State University-Firelands",
+  "address": "One University Drive\nHuron\nOH\n44839-9791",
+  "city": "geon:5158298",
+  "coord": [
+    41.397521,
+    -82.594156
+  ],
+  "alternativeNames": [
+    "BGSU-Firelands"
+  ],
+  "web": "https://www.firelands.bgsu.edu/",
+  "references": [
+    "usunitid:201432",
+    "opeid:00301801"
+  ]
+}

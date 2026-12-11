@@ -1,0 +1,45 @@
+{
+  "id": "slovak-university-of-technology-in-bratislava",
+  "name": "Slovak University of Technology in Bratislava",
+  "nameLocal": "Slovenská Technická Univerzita v Bratislave",
+  "countryIsoAlpha3": "SVK",
+  "address": "Bratislava\n812 43",
+  "city": "geon:3060972",
+  "region": "eunuts3:SK010",
+  "coord": [
+    48.154712,
+    17.117203
+  ],
+  "founded": "1937",
+  "web": "http://www.stuba.sk",
+  "references": [
+    "eter:SK0016",
+    "ror:https://ror.org/0561ghm58",
+    "whed:IAU-015486"
+  ],
+  "approximatePopulation": 9933,
+  "shortName": "STU",
+  "campuses": [
+    {
+      "id": "bratislava",
+      "type": "primary",
+      "name": "Bratislava",
+      "city": "geon:3060972",
+      "coord": [
+        48.154712,
+        17.117203
+      ],
+      "region": "eunuts3:SK010"
+    },
+    {
+      "id": "trnava",
+      "name": "Trnava",
+      "city": "geon:3057124",
+      "region": "eunuts3:SK021",
+      "coord": [
+        48.375946,
+        17.590456
+      ]
+    }
+  ]
+}

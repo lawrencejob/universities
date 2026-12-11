@@ -1,0 +1,22 @@
+{
+  "id": "hamburg-university-of-applied-sciences",
+  "name": "Hamburg University of Applied Sciences",
+  "nameLocal": "Hochschule für Angewandte Wissenschaften Hamburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n20099",
+  "city": "geon:2911298",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.556419,
+    10.022602
+  ],
+  "founded": "1970",
+  "web": "http://www.haw-hamburg.de",
+  "references": [
+    "eter:DE0274",
+    "ror:https://ror.org/00fkqwx76",
+    "whed:IAU-007389"
+  ],
+  "approximatePopulation": 16678,
+  "shortName": "HAW Hamburg"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "silesian-university-of-technology-in-gliwic",
+  "name": "Silesian University of Technology in Gliwic",
+  "nameLocal": "Politechnika Śląska w Gliwicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Gliwice\n44-100",
+  "city": "geon:3099230",
+  "region": "eunuts3:PL229",
+  "coord": [
+    50.29081,
+    18.674783
+  ],
+  "founded": "1945",
+  "web": "http://www.polsl.pl/",
+  "references": [
+    "eter:PL0145",
+    "ror:https://ror.org/02dyjk442",
+    "whed:IAU-013570",
+    "eualliance:INT6034"
+  ],
+  "approximatePopulation": 17822,
+  "shortName": "SUT",
+  "campuses": [
+    {
+      "id": "gliwice",
+      "type": "primary",
+      "name": "Gliwice",
+      "city": "geon:3099230",
+      "coord": [
+        50.29081,
+        18.674783
+      ],
+      "region": "eunuts3:PL229"
+    },
+    {
+      "id": "katowice",
+      "name": "Katowice",
+      "city": "geon:3096472",
+      "region": "eunuts3:PL22A",
+      "coord": [
+        50.25564,
+        19.033276
+      ]
+    },
+    {
+      "id": "zabrze",
+      "name": "Zabrze",
+      "city": "geon:3080985",
+      "region": "eunuts3:PL229",
+      "coord": [
+        50.297155,
+        18.780354
+      ]
+    }
+  ]
+}

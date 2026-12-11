@@ -1,0 +1,19 @@
+{
+  "id": "seattle-school-of-theology-and-psychology",
+  "countryIsoAlpha3": "USA",
+  "name": "The Seattle School of Theology & Psychology",
+  "address": "2501 Elliott Avenue\nSeattle\nWA\n98121",
+  "city": "geon:5809844",
+  "coord": [
+    47.613373,
+    -122.350945
+  ],
+  "alternativeNames": [
+    "The Seattle School"
+  ],
+  "web": "theseattleschool.edu/",
+  "references": [
+    "usunitid:441131",
+    "opeid:03466400"
+  ]
+}

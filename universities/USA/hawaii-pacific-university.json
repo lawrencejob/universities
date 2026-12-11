@@ -1,0 +1,16 @@
+{
+  "id": "hawaii-pacific-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Hawaii Pacific University",
+  "address": "1 Aloha Tower Drive\nHonolulu\nHI\n96813",
+  "city": "geon:5856195",
+  "coord": [
+    21.310306,
+    -157.859645
+  ],
+  "web": "https://www.hpu.edu/",
+  "references": [
+    "usunitid:141644",
+    "opeid:00727900"
+  ]
+}

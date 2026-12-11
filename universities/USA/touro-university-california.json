@@ -1,0 +1,20 @@
+{
+  "id": "touro-university-california",
+  "countryIsoAlpha3": "USA",
+  "name": "Touro University California",
+  "address": "1310 Club Drive\nVallejo\nCA\n94592",
+  "city": "geon:5405380",
+  "coord": [
+    38.085479,
+    -122.263949
+  ],
+  "alternativeNames": [
+    "TUC"
+  ],
+  "web": "www.tu.edu/",
+  "system": "tcaus-201500",
+  "references": [
+    "usunitid:459736",
+    "opeid:04142600"
+  ]
+}

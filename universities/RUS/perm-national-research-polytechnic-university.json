@@ -4,7 +4,7 @@
   "shortName": "PNRPU",
   "web": "https://pstu.ru",
   "founded": "1935",
-  "approximatePopulaton": 8257,
+  "approximatePopulation": 8257,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:511196"
 }

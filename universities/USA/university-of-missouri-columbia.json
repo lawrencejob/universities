@@ -1,0 +1,17 @@
+{
+  "id": "university-of-missouri-columbia",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Missouri-Columbia",
+  "address": "105 Jesse Hall\nColumbia\nMO\n65211",
+  "city": "geon:4381982",
+  "coord": [
+    38.94531,
+    -92.328843
+  ],
+  "web": "https://missouri.edu/",
+  "system": "university-of-missouri-system-129160",
+  "references": [
+    "usunitid:178396",
+    "opeid:00251600"
+  ]
+}

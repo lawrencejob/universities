@@ -1,0 +1,16 @@
+{
+  "id": "felician-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Felician University",
+  "address": "262 S Main St\nLodi\nNJ\n07644",
+  "city": "geon:5128581",
+  "coord": [
+    40.867272,
+    -74.096452
+  ],
+  "web": "www.felician.edu/",
+  "references": [
+    "usunitid:184612",
+    "opeid:00261000"
+  ]
+}

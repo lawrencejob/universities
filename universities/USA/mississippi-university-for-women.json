@@ -1,0 +1,20 @@
+{
+  "id": "mississippi-university-for-women",
+  "countryIsoAlpha3": "USA",
+  "name": "Mississippi University for Women",
+  "address": "1100 College Street\nColumbus\nMS\n39701",
+  "city": "geon:4422442",
+  "coord": [
+    33.493305,
+    -88.418601
+  ],
+  "alternativeNames": [
+    "MUW"
+  ],
+  "web": "https://www.muw.edu/",
+  "system": "miohl-128010",
+  "references": [
+    "usunitid:176035",
+    "opeid:00242200"
+  ]
+}

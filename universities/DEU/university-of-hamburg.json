@@ -1,23 +1,22 @@
 {
   "id": "university-of-hamburg",
   "name": "University of Hamburg",
-  "shortName": "UH",
-  "web": "https://uni-hamburg.de",
-  "founded": "1919",
-  "approximatePopulaton": 30649,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    53.56657,
-    9.9846
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universität Hamburg",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Hamburg",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Hamburg\n20148",
+  "city": "geon:2911298",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.566568,
+    9.984614
+  ],
+  "founded": "1919",
+  "web": "http://www.uni-hamburg.de",
+  "references": [
+    "eter:DE0042",
+    "ror:https://ror.org/00g30e956",
+    "whed:IAU-019339"
+  ],
+  "approximatePopulation": 38679,
+  "shortName": "UHH"
 }

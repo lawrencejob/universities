@@ -1,0 +1,19 @@
+{
+  "id": "champion-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Champion Christian College",
+  "address": "600 Garland Avenue\nHot Springs\nAR\n71913",
+  "city": "geon:4115412",
+  "coord": [
+    34.499589,
+    -93.065945
+  ],
+  "alternativeNames": [
+    "CCC"
+  ],
+  "web": "champion.edu/",
+  "references": [
+    "usunitid:492069",
+    "opeid:04276100"
+  ]
+}

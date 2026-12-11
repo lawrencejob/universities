@@ -1,0 +1,16 @@
+{
+  "id": "saint-louis-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Louis Christian College",
+  "address": "1360 Grandview Dr\nFlorissant\nMO\n63033",
+  "city": "Florissant",
+  "coord": [
+    38.775771,
+    -90.294569
+  ],
+  "web": "www.stlchristian.edu/",
+  "references": [
+    "usunitid:179256",
+    "opeid:01258000"
+  ]
+}

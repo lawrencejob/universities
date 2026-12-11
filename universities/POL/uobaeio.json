@@ -1,0 +1,55 @@
+{
+  "id": "uobaeio",
+  "name": "University of Business and Enterprise in Ostowiec Świętokrzyski",
+  "nameLocal": "Wyższa Szkoła Biznesu i Przedsiębiorczości w Ostrowcu Świętokrzyskim",
+  "countryIsoAlpha3": "POL",
+  "address": "Ostrowiec Świętokrzyski\n27-400",
+  "city": "geon:762863",
+  "region": "eunuts3:PL721",
+  "coord": [
+    50.951814,
+    21.389464
+  ],
+  "founded": "1996",
+  "web": "http://www.wsbip.edu.pl/",
+  "references": [
+    "eter:PL0258",
+    "ror:https://ror.org/03dfz9238",
+    "whed:IAU-021399"
+  ],
+  "approximatePopulation": 2407,
+  "shortName": "WSBiP",
+  "campuses": [
+    {
+      "id": "ostrowiec-swietokrzyski",
+      "type": "primary",
+      "name": "Ostrowiec Świętokrzyski",
+      "city": "geon:762863",
+      "coord": [
+        50.951814,
+        21.389464
+      ],
+      "region": "eunuts3:PL721"
+    },
+    {
+      "id": "limanowa",
+      "name": "Limanowa",
+      "city": "geon:766301",
+      "region": "eunuts3:PL218",
+      "coord": [
+        49.69996,
+        20.417666
+      ]
+    },
+    {
+      "id": "tomaszow-mazowiecki",
+      "name": "Tomaszów Mazowiecki",
+      "city": "geon:756867",
+      "region": "eunuts3:PL713",
+      "coord": [
+        51.528419,
+        20.012062
+      ]
+    }
+  ]
+}

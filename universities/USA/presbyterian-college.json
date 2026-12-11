@@ -1,0 +1,19 @@
+{
+  "id": "presbyterian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Presbyterian College",
+  "address": "503 South Broad Street\nClinton\nSC\n29325",
+  "city": "geon:4575028",
+  "coord": [
+    34.465834,
+    -81.87448
+  ],
+  "alternativeNames": [
+    "PC"
+  ],
+  "web": "https://www.presby.edu/",
+  "references": [
+    "usunitid:218539",
+    "opeid:00344500"
+  ]
+}

@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "sheffield-hallam-university",
   "name": "Sheffield Hallam University",
   "shortName": "SHU",
   "web": "https://www.shu.ac.uk",
   "founded": "1992",
-  "approximatePopulaton": 26540,
+  "approximatePopulation": 26540,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     53.37903,
     -1.46604
   ],
-  "city": "sheffield",
+  "city": "geon:2638077",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,31 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "city",
+      "name": "City Campus",
+      "city": "geon:2638077",
+      "type": "primary",
+      "coord": [
+        53.3785,
+        -1.4663
+      ]
+    },
+    {
+      "id": "collegiate-crescent",
+      "name": "Collegiate Crescent",
+      "city": "geon:2638077",
+      "type": "primary",
+      "coord": [
+        53.374,
+        -1.4936
+      ]
+    }
+  ],
   "address": "Howard Street \nCity Campus \nSheffield \nS1 1WB\nUnited Kingdom",
   "email": "enquiries@shu.ac.uk",
-  "UKPRN": "10005790"
+  "references": [
+    "ukprn:10005790"
+  ]
 }

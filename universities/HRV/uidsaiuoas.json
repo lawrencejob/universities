@@ -1,0 +1,20 @@
+{
+  "id": "uidsaiuoas",
+  "name": "Universita Istriana di scienze applicate Istrian University of Applied Sciences",
+  "nameLocal": "Istarsko veleučilište",
+  "countryIsoAlpha3": "HRV",
+  "address": "Pula\n52100",
+  "city": "geon:3192224",
+  "region": "eunuts3:HR036",
+  "coord": [
+    44.871418,
+    13.842597
+  ],
+  "founded": "2000",
+  "web": "http://www.politehnika-pula.hr",
+  "references": [
+    "eter:HR0033",
+    "ror:https://ror.org/04z58j690"
+  ],
+  "approximatePopulation": 84
+}

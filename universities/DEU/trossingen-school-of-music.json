@@ -1,0 +1,22 @@
+{
+  "id": "trossingen-school-of-music",
+  "name": "Trossingen School of Music",
+  "nameLocal": "Staatliche Hochschule für Musik Trossingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Trossingen\n78647",
+  "city": "geon:2820973",
+  "region": "eunuts3:DE137",
+  "coord": [
+    48.075972,
+    8.637034
+  ],
+  "founded": "1946",
+  "web": "http://www.mh-trossingen.de",
+  "references": [
+    "eter:DE0140",
+    "ror:https://ror.org/02832sw36",
+    "whed:IAU-015808"
+  ],
+  "approximatePopulation": 419,
+  "shortName": "MH Trossingen"
+}

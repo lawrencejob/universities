@@ -1,0 +1,21 @@
+{
+  "id": "technical-university-luebeck",
+  "name": "Technical University Lübeck",
+  "nameLocal": "Technische Hochschule Lübeck",
+  "countryIsoAlpha3": "DEU",
+  "address": "Lübeck\n23562",
+  "city": "geon:2875601",
+  "region": "eunuts3:DEF03",
+  "coord": [
+    53.837004,
+    10.700484
+  ],
+  "founded": "1969",
+  "web": "https://www.th-luebeck.de/",
+  "references": [
+    "eter:DE0366",
+    "ror:https://ror.org/032xqbj11",
+    "whed:IAU-004954"
+  ],
+  "approximatePopulation": 5157
+}

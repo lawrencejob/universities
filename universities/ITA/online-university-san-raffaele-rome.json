@@ -1,0 +1,45 @@
+{
+  "id": "online-university-san-raffaele-rome",
+  "name": "Online University San Raffaele Rome",
+  "nameLocal": "Università Telematica San Raffaele Roma",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00166",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.892869,
+    12.403645
+  ],
+  "founded": "2006",
+  "web": "https://www.uniroma5.it/english",
+  "references": [
+    "eter:IT0041",
+    "ror:https://ror.org/02rwycx38",
+    "whed:IAU-018823"
+  ],
+  "approximatePopulation": 8112,
+  "shortName": "UNISANRAFFAELE",
+  "campuses": [
+    {
+      "id": "rome",
+      "type": "primary",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "coord": [
+        41.892869,
+        12.403645
+      ],
+      "region": "eunuts3:ITI43"
+    },
+    {
+      "id": "milano",
+      "name": "Milano",
+      "city": "geon:3173435",
+      "region": "eunuts3:ITC4C",
+      "coord": [
+        45.459231,
+        9.200839
+      ]
+    }
+  ]
+}

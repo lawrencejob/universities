@@ -1,0 +1,16 @@
+{
+  "id": "university-of-puget-sound",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Puget Sound",
+  "address": "1500 N. Warner Street\nTacoma\nWA\n98416",
+  "city": "geon:5812944",
+  "coord": [
+    47.26308,
+    -122.478982
+  ],
+  "web": "www.pugetsound.edu/",
+  "references": [
+    "usunitid:236328",
+    "opeid:00379700"
+  ]
+}

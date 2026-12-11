@@ -1,0 +1,16 @@
+{
+  "id": "seton-hill-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Seton Hill University",
+  "address": "1 Seton Hill Drive\nGreensburg\nPA\n15601",
+  "city": "geon:5192029",
+  "coord": [
+    40.309407,
+    -79.557433
+  ],
+  "web": "www.setonhill.edu/",
+  "references": [
+    "usunitid:215947",
+    "opeid:00336200"
+  ]
+}

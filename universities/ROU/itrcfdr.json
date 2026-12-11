@@ -1,0 +1,19 @@
+{
+  "id": "itrcfdr",
+  "name": "Institutul Teologic Romano-Catolic Franciscan Din Roman",
+  "nameLocal": "Institutul Teologic Romano-Catolic Franciscan Din Roman",
+  "countryIsoAlpha3": "ROU",
+  "address": "Roman\n611040",
+  "city": "geon:668732",
+  "region": "eunuts3:RO214",
+  "coord": [
+    46.946410403762,
+    26.920335050915
+  ],
+  "founded": "1990",
+  "web": "http://itrcf.ofmconv.ro",
+  "references": [
+    "eter:RO0098"
+  ],
+  "shortName": "ITRCF"
+}

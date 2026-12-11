@@ -1,0 +1,22 @@
+{
+  "id": "karel-de-grote-university-college",
+  "name": "Karel de Grote University College",
+  "nameLocal": "Karel de Grote-Hogeschool - Katholieke Hogeschool Antwerpen",
+  "countryIsoAlpha3": "BEL",
+  "address": "Antwerp\n2018",
+  "city": "geon:2803138",
+  "region": "eunuts3:BE211",
+  "coord": [
+    51.20238,
+    4.390439
+  ],
+  "founded": "1995",
+  "web": "http://www.kdg.be",
+  "references": [
+    "eter:BE0073",
+    "ror:https://ror.org/05acs9g96",
+    "whed:IAU-010142"
+  ],
+  "approximatePopulation": 13243,
+  "shortName": "KdG"
+}

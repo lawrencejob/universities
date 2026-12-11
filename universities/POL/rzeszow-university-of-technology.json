@@ -1,0 +1,21 @@
+{
+  "id": "rzeszow-university-of-technology",
+  "name": "Rzeszow University of Technology",
+  "nameLocal": "Politechnika Rzeszowska im. Ignacego Łukasiewicza",
+  "countryIsoAlpha3": "POL",
+  "address": "Rzeszów\n35-959",
+  "city": "geon:759734",
+  "region": "eunuts3:PL823",
+  "coord": [
+    50.019054,
+    21.989182
+  ],
+  "founded": "1974",
+  "web": "https://w.prz.edu.pl/",
+  "references": [
+    "eter:PL0143",
+    "ror:https://ror.org/056xse072",
+    "whed:IAU-013569"
+  ],
+  "approximatePopulation": 11361
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../misc/university.schema.json",
+  "id": "goldsmiths-university-of-london",
+  "countryIsoAlpha3": "GBR",
+  "name": "Goldsmiths University of London",
+  "coord": [
+    51.474144,
+    -0.035401
+  ],
+  "city": "geon:2643743",
+  "address": "New Cross\nLondon\nSE14 6NW\nUnited Kingdom",
+  "email": "information@gold.ac.uk",
+  "web": "https://www.gold.ac.uk",
+  "references": [
+    "ukprn:10002718"
+  ]
+}

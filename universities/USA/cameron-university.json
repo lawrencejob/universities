@@ -1,0 +1,16 @@
+{
+  "id": "cameron-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Cameron University",
+  "address": "2800 West Gore Blvd\nLawton\nOK\n73505-6377",
+  "city": "geon:4540737",
+  "coord": [
+    34.606487,
+    -98.434163
+  ],
+  "web": "https://www.cameron.edu/",
+  "references": [
+    "usunitid:206914",
+    "opeid:00315000"
+  ]
+}

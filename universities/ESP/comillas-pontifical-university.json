@@ -1,0 +1,45 @@
+{
+  "id": "comillas-pontifical-university",
+  "name": "Comillas Pontifical University",
+  "nameLocal": "Universidad Pontificia Comillas",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28015",
+  "city": "geon:3117735",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.429525,
+    -3.711433
+  ],
+  "founded": "1890",
+  "web": "https://www.comillas.edu/en/",
+  "references": [
+    "eter:ES0068",
+    "ror:https://ror.org/017mdc710",
+    "whed:IAU-018259"
+  ],
+  "approximatePopulation": 9730,
+  "shortName": "COMILLAS",
+  "campuses": [
+    {
+      "id": "madrid",
+      "type": "primary",
+      "name": "Madrid",
+      "city": "geon:3117735",
+      "coord": [
+        40.429525,
+        -3.711433
+      ],
+      "region": "eunuts3:ES300"
+    },
+    {
+      "id": "palma",
+      "name": "Palma",
+      "city": "geon:2512989",
+      "region": "eunuts3:ES532",
+      "coord": [
+        39.591632,
+        2.62001
+      ]
+    }
+  ]
+}

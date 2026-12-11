@@ -1,0 +1,23 @@
+{
+  "id": "university-of-western-brittany",
+  "name": "University of Western Brittany",
+  "nameLocal": "Université de Bretagne Occidentale",
+  "countryIsoAlpha3": "FRA",
+  "address": "Brest\n29238",
+  "city": "geon:3030300",
+  "region": "eunuts3:FRH02",
+  "coord": [
+    48.398286372,
+    -4.50773595993
+  ],
+  "founded": "1971",
+  "web": "http://www.univ-brest.fr/",
+  "references": [
+    "eter:FR0026",
+    "ror:https://ror.org/01b8h3982",
+    "whed:IAU-019568",
+    "eualliance:INT6013"
+  ],
+  "approximatePopulation": 25612,
+  "shortName": "UBO"
+}

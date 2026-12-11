@@ -1,0 +1,16 @@
+{
+  "id": "southern-oregon-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Oregon University",
+  "address": "1250 Siskiyou Blvd\nAshland\nOR\n97520",
+  "city": "geon:5711789",
+  "coord": [
+    42.185077,
+    -122.695081
+  ],
+  "web": "www.sou.edu/",
+  "references": [
+    "usunitid:210146",
+    "opeid:00321900"
+  ]
+}

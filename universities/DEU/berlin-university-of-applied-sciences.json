@@ -1,0 +1,22 @@
+{
+  "id": "berlin-university-of-applied-sciences",
+  "name": "Berlin University of Applied Sciences",
+  "nameLocal": "Hochschule für Technik und Wirtschaft Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10318",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.493216,
+    13.525502
+  ],
+  "founded": "1994",
+  "web": "https://www.srh-berlin.de/en/",
+  "references": [
+    "eter:DE0248",
+    "ror:https://ror.org/01xzwj424",
+    "whed:IAU-004944"
+  ],
+  "approximatePopulation": 14355,
+  "shortName": "HTW Berlin"
+}

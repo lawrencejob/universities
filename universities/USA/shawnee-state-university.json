@@ -1,0 +1,16 @@
+{
+  "id": "shawnee-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Shawnee State University",
+  "address": "940  Second  Street\nPortsmouth\nOH\n45662",
+  "city": "geon:4521816",
+  "coord": [
+    38.730867,
+    -82.993769
+  ],
+  "web": "https://www.shawnee.edu/",
+  "references": [
+    "usunitid:205443",
+    "opeid:00994200"
+  ]
+}

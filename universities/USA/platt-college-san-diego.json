@@ -1,0 +1,16 @@
+{
+  "id": "platt-college-san-diego",
+  "countryIsoAlpha3": "USA",
+  "name": "Platt College-San Diego",
+  "address": "6250 El Cajon Blvd\nSan Diego\nCA\n92115-3919",
+  "city": "geon:5391811",
+  "coord": [
+    32.76373,
+    -117.063483
+  ],
+  "web": "www.platt.edu/",
+  "references": [
+    "usunitid:121275",
+    "opeid:02304300"
+  ]
+}

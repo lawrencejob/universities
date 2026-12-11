@@ -1,0 +1,23 @@
+{
+  "id": "united-arab-emirates-university",
+  "name": "United Arab Emirates University",
+  "shortName": "UAEU",
+  "web": "https://www.uaeu.ac.ae",
+  "founded": "1976",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.1996,
+    55.6797
+  ],
+  "city": "geon:292913",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Al Ain",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

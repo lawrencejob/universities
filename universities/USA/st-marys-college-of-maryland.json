@@ -1,0 +1,19 @@
+{
+  "id": "st-marys-college-of-maryland",
+  "countryIsoAlpha3": "USA",
+  "name": "St. Mary's College of Maryland",
+  "address": "47645 College Drive\nSt. Mary's City\nMD\n20686",
+  "city": "St. Mary's City",
+  "coord": [
+    38.190904,
+    -76.429097
+  ],
+  "alternativeNames": [
+    "St. Mary's or SMCM"
+  ],
+  "web": "www.smcm.edu/",
+  "references": [
+    "usunitid:163912",
+    "opeid:00209500"
+  ]
+}

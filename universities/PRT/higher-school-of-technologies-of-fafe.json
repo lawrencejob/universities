@@ -1,0 +1,21 @@
+{
+  "id": "higher-school-of-technologies-of-fafe",
+  "name": "Higher School of Technologies of Fafe",
+  "nameLocal": "Escola Superior de Tecnologias de Fafe",
+  "countryIsoAlpha3": "PRT",
+  "address": "Medelo\n4824-909",
+  "city": "geon:2739788",
+  "region": "eunuts3:PT119",
+  "coord": [
+    41.463566,
+    -8.153696
+  ],
+  "founded": "1993",
+  "web": "http://www.iesfafe.pt/",
+  "references": [
+    "eter:PT0112",
+    "ror:https://ror.org/03378k036"
+  ],
+  "approximatePopulation": 297,
+  "shortName": "ESTF"
+}

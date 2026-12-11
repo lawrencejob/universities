@@ -1,0 +1,16 @@
+{
+  "id": "elmhurst-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Elmhurst University",
+  "address": "190 Prospect Ave\nElmhurst\nIL\n60126-3296",
+  "city": "geon:4891010",
+  "coord": [
+    41.897164,
+    -87.945369
+  ],
+  "web": "www.elmhurst.edu/",
+  "references": [
+    "usunitid:144962",
+    "opeid:00167600"
+  ]
+}

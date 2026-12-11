@@ -1,0 +1,22 @@
+{
+  "id": "university-of-limerick",
+  "name": "University of Limerick",
+  "nameLocal": "University of Limerick",
+  "countryIsoAlpha3": "IRL",
+  "address": "Limerick\nV94 DPY6",
+  "city": "geon:2962943",
+  "region": "eunuts3:IE051",
+  "coord": [
+    52.673615,
+    -8.572108
+  ],
+  "founded": "1972",
+  "web": "http://www.ul.ie",
+  "references": [
+    "eter:IE0007",
+    "ror:https://ror.org/00a0n9e72",
+    "whed:IAU-013061"
+  ],
+  "approximatePopulation": 15210,
+  "shortName": "UL"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "csomeatm",
+  "name": "Copenhagen School of Marine Engineering and Technology Management",
+  "nameLocal": "Maskinmesterskolen København",
+  "countryIsoAlpha3": "DNK",
+  "address": "Lyngby\n2800",
+  "city": "geon:2618468",
+  "region": "eunuts3:DK012",
+  "coord": [
+    55.7842,
+    12.5114
+  ],
+  "founded": "1906",
+  "web": "https://www.msk.dk/",
+  "references": [
+    "eter:DK0812",
+    "ror:https://ror.org/00j1xwp39",
+    "whed:IAU-024219"
+  ],
+  "approximatePopulation": 745,
+  "shortName": "MSK",
+  "campuses": [
+    {
+      "id": "lyngby",
+      "type": "primary",
+      "name": "Lyngby",
+      "city": "geon:2618468",
+      "coord": [
+        55.7842,
+        12.5114
+      ],
+      "region": "eunuts3:DK012"
+    },
+    {
+      "id": "ronne",
+      "name": "Rønne",
+      "city": "geon:2614553",
+      "region": "eunuts3:DK014",
+      "coord": [
+        55.10831,
+        14.745019
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "teiocm",
+  "name": "Technological Educational Institute of Central Macedonia",
+  "nameLocal": "Τεχνολογικό Εκπαιδευτικό Ίδρυμα Κεντρικής Μακεδονίας",
+  "countryIsoAlpha3": "GRC",
+  "address": "Serres\n62124",
+  "city": "geon:734330",
+  "region": "eunuts3:EL526",
+  "coord": [
+    41.074798,
+    23.553702
+  ],
+  "founded": "1983",
+  "web": "http://www.teiser.gr/",
+  "references": [
+    "eter:GR0030"
+  ],
+  "approximatePopulation": 10452,
+  "shortName": "TEICM",
+  "campuses": [
+    {
+      "id": "serres",
+      "type": "primary",
+      "name": "Serres",
+      "city": "geon:734330",
+      "coord": [
+        41.074798,
+        23.553702
+      ],
+      "region": "eunuts3:EL526"
+    },
+    {
+      "id": "katerini",
+      "name": "Katerini",
+      "city": "geon:735914",
+      "region": "eunuts3:EL525",
+      "coord": [
+        40.280559,
+        22.50584
+      ]
+    },
+    {
+      "id": "kilkis",
+      "name": "Kilkis",
+      "city": "geon:735736",
+      "region": "eunuts3:EL523",
+      "coord": [
+        40.991163,
+        22.886439
+      ]
+    }
+  ]
+}

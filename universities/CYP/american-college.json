@@ -1,0 +1,22 @@
+{
+  "id": "american-college",
+  "name": "American College",
+  "nameLocal": "American College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n1097",
+  "city": "geon:146268",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.169736,
+    33.359925
+  ],
+  "founded": "1975",
+  "web": "http://www.ac.ac.cy",
+  "references": [
+    "eter:CY0014",
+    "ror:https://ror.org/05w3ffa57",
+    "whed:IAU-025989"
+  ],
+  "approximatePopulation": 860,
+  "shortName": "AC C."
+}

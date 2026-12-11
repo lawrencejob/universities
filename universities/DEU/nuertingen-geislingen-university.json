@@ -1,0 +1,45 @@
+{
+  "id": "nuertingen-geislingen-university",
+  "name": "Nuertingen-Geislingen University",
+  "nameLocal": "Hochschule für Wirtschaft und Umwelt Nürtingen-Geislingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Geislingen an der Steige\n73312",
+  "city": "geon:2921653",
+  "region": "eunuts3:DE114",
+  "coord": [
+    48.621935,
+    9.840483
+  ],
+  "founded": "1949",
+  "web": "http://www.hfwu.de",
+  "references": [
+    "eter:DE0195",
+    "ror:https://ror.org/02rqsa469",
+    "whed:IAU-007436"
+  ],
+  "approximatePopulation": 5539,
+  "shortName": "HFWU",
+  "campuses": [
+    {
+      "id": "geislingen-an-der-steige",
+      "type": "primary",
+      "name": "Geislingen an der Steige",
+      "city": "geon:2921653",
+      "coord": [
+        48.621935,
+        9.840483
+      ],
+      "region": "eunuts3:DE114"
+    },
+    {
+      "id": "nuertingen",
+      "name": "Nürtingen",
+      "city": "geon:2861632",
+      "region": "eunuts3:DE113",
+      "coord": [
+        48.627217,
+        9.337795
+      ]
+    }
+  ]
+}

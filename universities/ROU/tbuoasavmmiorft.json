@@ -1,0 +1,21 @@
+{
+  "id": "tbuoasavmmiorft",
+  "name": "The Banat University of Agricultural Sciences and Veterinary Medicine \"King Michael I of Romania\" from Timisoara",
+  "nameLocal": "Universitatea de Științe Agricole și Medicină Veterinară a Banatului “Regele Mihai I al României” din Timișoara",
+  "countryIsoAlpha3": "ROU",
+  "address": "Timișoara\n300645",
+  "city": "geon:665087",
+  "region": "eunuts3:RO424",
+  "coord": [
+    45.78281,
+    21.215693
+  ],
+  "founded": "1991",
+  "web": "http://www.usab-tm.ro",
+  "references": [
+    "eter:RO0039",
+    "ror:https://ror.org/02pjx9m11",
+    "whed:IAU-019423"
+  ],
+  "shortName": "USAMVBT"
+}

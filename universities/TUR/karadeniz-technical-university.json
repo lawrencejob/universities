@@ -1,0 +1,22 @@
+{
+  "id": "karadeniz-technical-university",
+  "name": "Karadeniz Technical University",
+  "nameLocal": "Karadeniz Teknik Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Trabzon\n61080",
+  "city": "geon:738648",
+  "region": "eunuts3:TR901",
+  "coord": [
+    40.997657,
+    39.770881
+  ],
+  "founded": "1955",
+  "web": "http://www.ktu.edu.tr/en",
+  "references": [
+    "eter:TR0065",
+    "ror:https://ror.org/03z8fyr40",
+    "whed:IAU-010128"
+  ],
+  "approximatePopulation": 30729,
+  "shortName": "KTU"
+}

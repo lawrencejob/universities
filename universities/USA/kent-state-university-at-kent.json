@@ -1,0 +1,17 @@
+{
+  "id": "kent-state-university-at-kent",
+  "countryIsoAlpha3": "USA",
+  "name": "Kent State University at Kent",
+  "address": "Executive Office, 2nd Floor Library\nKent\nOH\n44242-0001",
+  "city": "geon:5159537",
+  "coord": [
+    41.146653,
+    -81.342533
+  ],
+  "web": "www.kent.edu/",
+  "system": "university-system-of-ohio-139090",
+  "references": [
+    "usunitid:203517",
+    "opeid:00305100"
+  ]
+}

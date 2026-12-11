@@ -1,0 +1,16 @@
+{
+  "id": "oklahoma-baptist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oklahoma Baptist University",
+  "address": "500 W University\nShawnee\nOK\n74804",
+  "city": "geon:4551177",
+  "coord": [
+    35.360492,
+    -96.932459
+  ],
+  "web": "https://www.okbu.edu/",
+  "references": [
+    "usunitid:207403",
+    "opeid:00316400"
+  ]
+}

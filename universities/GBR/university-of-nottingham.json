@@ -6,9 +6,11 @@
     52.938184,
     -1.19438
   ],
-  "city": "nottingham",
+  "city": "geon:2641170",
   "address": "University Park\nNottingham\nNG7 2RD\nUnited Kingdom",
   "email": "externalrelations@nottingham.ac.uk",
-  "UKPRN": "10007154",
-  "web": "https://www.nottingham.ac.uk"
+  "web": "https://www.nottingham.ac.uk",
+  "references": [
+    "ukprn:10007154"
+  ]
 }

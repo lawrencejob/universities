@@ -1,0 +1,17 @@
+{
+  "id": "brookline-college-albuquerque",
+  "countryIsoAlpha3": "USA",
+  "name": "Brookline College-Albuquerque",
+  "address": "4201 Central Ave NW-Ste J\nAlbuquerque\nNM\n87105",
+  "city": "geon:5454711",
+  "coord": [
+    35.08781,
+    -106.68749
+  ],
+  "web": "www.brooklinecollege.edu/",
+  "system": "brookline-college-llc-300620",
+  "references": [
+    "usunitid:444088",
+    "opeid:02218808"
+  ]
+}

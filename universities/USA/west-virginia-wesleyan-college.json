@@ -1,0 +1,16 @@
+{
+  "id": "west-virginia-wesleyan-college",
+  "countryIsoAlpha3": "USA",
+  "name": "West Virginia Wesleyan College",
+  "address": "59 College Ave\nBuckhannon\nWV\n26201-2994",
+  "city": "geon:4800587",
+  "coord": [
+    38.990661,
+    -80.218969
+  ],
+  "web": "www.wvwc.edu/",
+  "references": [
+    "usunitid:237969",
+    "opeid:00383000"
+  ]
+}

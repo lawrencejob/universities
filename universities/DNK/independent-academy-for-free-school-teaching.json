@@ -1,0 +1,19 @@
+{
+  "id": "independent-academy-for-free-school-teaching",
+  "name": "The Independent Academy for Free School Teaching",
+  "nameLocal": "Den Frie Lærerskole",
+  "countryIsoAlpha3": "DNK",
+  "address": "Vester Skerninge\n5762",
+  "city": "geon:2612045",
+  "region": "eunuts3:DK031",
+  "coord": [
+    55.07075,
+    10.506384
+  ],
+  "founded": "1949",
+  "web": "https://laererskolen.dk",
+  "references": [
+    "eter:DK0037"
+  ],
+  "approximatePopulation": 316
+}

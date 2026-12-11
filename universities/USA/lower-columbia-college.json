@@ -1,0 +1,20 @@
+{
+  "id": "lower-columbia-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lower Columbia College",
+  "address": "1600 Maple Street\nLongview\nWA\n98632",
+  "city": "geon:5801617",
+  "coord": [
+    46.14214,
+    -122.935928
+  ],
+  "alternativeNames": [
+    "LCC"
+  ],
+  "web": "https://lowercolumbia.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:235750",
+    "opeid:00378200"
+  ]
+}

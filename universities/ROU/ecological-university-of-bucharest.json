@@ -1,0 +1,21 @@
+{
+  "id": "ecological-university-of-bucharest",
+  "name": "Ecological University of Bucharest",
+  "nameLocal": "Universitatea Ecologică din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n061341",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.43995,
+    26.058672
+  ],
+  "founded": "2003",
+  "web": "http://www.ueb.ro",
+  "references": [
+    "eter:RO0074",
+    "ror:https://ror.org/00g7xqw85",
+    "whed:IAU-019435"
+  ],
+  "shortName": "UEB"
+}

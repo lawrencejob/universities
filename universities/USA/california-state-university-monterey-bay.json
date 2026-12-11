@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-monterey-bay",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Monterey Bay",
+  "address": "100 Campus Center\nSeaside\nCA\n93955-8001",
+  "city": "geon:5394136",
+  "coord": [
+    36.652397,
+    -121.796178
+  ],
+  "alternativeNames": [
+    "CSUMB"
+  ],
+  "web": "www.csumb.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:409698",
+    "opeid:03260300"
+  ]
+}

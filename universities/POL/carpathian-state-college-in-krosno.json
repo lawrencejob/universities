@@ -1,0 +1,21 @@
+{
+  "id": "carpathian-state-college-in-krosno",
+  "name": "Carpathian State College in Krosno",
+  "nameLocal": "Karpacka Państwowa Uczelnia w Krośnie",
+  "countryIsoAlpha3": "POL",
+  "address": "Krosno\n38-400",
+  "city": "geon:767470",
+  "region": "eunuts3:PL821",
+  "coord": [
+    49.694086,
+    21.765781
+  ],
+  "founded": "1999",
+  "web": "http://www.pwsz.krosno.pl/",
+  "references": [
+    "eter:PL0111",
+    "ror:https://ror.org/01bvxnj28",
+    "whed:IAU-013358"
+  ],
+  "approximatePopulation": 2242
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hyperion-university-of-bucharest",
+  "name": "\"Hyperion\" University of Bucharest",
+  "nameLocal": "Universitatea \"Hyperion\" din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n030615",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.432553,
+    26.125521
+  ],
+  "founded": "2002",
+  "web": "http://www.hyperion.ro",
+  "references": [
+    "eter:RO0075",
+    "ror:https://ror.org/03an7d434",
+    "whed:IAU-019442"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "furtwangen-university",
+  "name": "Furtwangen University",
+  "nameLocal": "Hochuschule Furtwangen (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Furtwangen im Schwarzwald\n78120",
+  "city": "geon:2923521",
+  "region": "eunuts3:DE136",
+  "coord": [
+    48.051348,
+    8.207777
+  ],
+  "founded": "1850",
+  "web": "http://www.hs-furtwangen.de",
+  "references": [
+    "eter:DE0189",
+    "ror:https://ror.org/02m11x738",
+    "whed:IAU-007437"
+  ],
+  "approximatePopulation": 6036,
+  "shortName": "HFU",
+  "campuses": [
+    {
+      "id": "furtwangen-im-schwarzwald",
+      "type": "primary",
+      "name": "Furtwangen im Schwarzwald",
+      "city": "geon:2923521",
+      "coord": [
+        48.051348,
+        8.207777
+      ],
+      "region": "eunuts3:DE136"
+    },
+    {
+      "id": "tuttlingen",
+      "name": "Tuttlingen",
+      "city": "geon:2820693",
+      "region": "eunuts3:DE137",
+      "coord": [
+        47.983133,
+        8.821359
+      ]
+    }
+  ]
+}

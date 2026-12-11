@@ -1,0 +1,21 @@
+{
+  "id": "hochschule-fuer-oeffentliche-verwaltung-bremen",
+  "name": "Hochschule für öffentliche Verwaltung Bremen",
+  "nameLocal": "Hochschule für öffentliche Verwaltung Bremen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bremen\n28195",
+  "city": "geon:2944388",
+  "region": "eunuts3:DE501",
+  "coord": [
+    53.0845,
+    8.796205
+  ],
+  "founded": "1979",
+  "web": "http://www.hfoev.bremen.de",
+  "references": [
+    "eter:DE0387",
+    "ror:https://ror.org/05q2pee13"
+  ],
+  "approximatePopulation": 607,
+  "shortName": "HfÖV"
+}

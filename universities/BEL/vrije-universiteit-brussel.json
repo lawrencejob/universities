@@ -1,0 +1,23 @@
+{
+  "id": "vrije-universiteit-brussel",
+  "name": "The Vrije Universiteit Brussel",
+  "nameLocal": "Vrije Universiteit Brussel",
+  "countryIsoAlpha3": "BEL",
+  "address": "Ixelles\n1030",
+  "city": "geon:2800866",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.82155,
+    4.394813
+  ],
+  "founded": "1970",
+  "web": "http://www.vub.ac.be",
+  "references": [
+    "eter:BE0061",
+    "ror:https://ror.org/006e5kg04",
+    "whed:IAU-021065",
+    "eualliance:INT6011"
+  ],
+  "approximatePopulation": 14879,
+  "shortName": "VUB"
+}

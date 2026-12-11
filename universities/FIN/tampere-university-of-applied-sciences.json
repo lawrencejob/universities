@@ -1,0 +1,22 @@
+{
+  "id": "tampere-university-of-applied-sciences",
+  "name": "Tampere University of Applied Sciences",
+  "nameLocal": "Tampereen ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Tampere\n33520",
+  "city": "geon:634963",
+  "region": "eunuts3:FI197",
+  "coord": [
+    61.503217,
+    23.808275
+  ],
+  "founded": "2010",
+  "web": "http://www.tamk.fi/en",
+  "references": [
+    "eter:FI0466",
+    "ror:https://ror.org/00bwtjf83",
+    "whed:IAU-016139"
+  ],
+  "approximatePopulation": 10006,
+  "shortName": "TAMK"
+}

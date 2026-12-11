@@ -1,0 +1,16 @@
+{
+  "id": "malone-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Malone University",
+  "address": "2600 Cleveland Avenue NW\nCanton\nOH\n44709-3308",
+  "city": "geon:5149222",
+  "coord": [
+    40.825662,
+    -81.376863
+  ],
+  "web": "https://www.malone.edu/",
+  "references": [
+    "usunitid:203775",
+    "opeid:00307200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "northcentral-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northcentral University",
+  "address": "11355 N. Torrey Pines Road\nLa Jolla\nCA\n92037",
+  "city": "geon:5391811",
+  "coord": [
+    32.910805,
+    -117.243889
+  ],
+  "web": "www.ncu.edu/",
+  "references": [
+    "usunitid:444130",
+    "opeid:03813300"
+  ]
+}

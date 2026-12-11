@@ -1,0 +1,16 @@
+{
+  "id": "united-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "United Theological Seminary",
+  "address": "4501 Denlinger Rd.\nDayton\nOH\n45426-2308",
+  "city": "geon:4509884",
+  "coord": [
+    39.813423,
+    -84.276913
+  ],
+  "web": "www.united.edu/",
+  "references": [
+    "usunitid:206288",
+    "opeid:00312200"
+  ]
+}

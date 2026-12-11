@@ -1,0 +1,19 @@
+{
+  "id": "pegaso-international",
+  "name": "Pegaso International",
+  "nameLocal": "Pegaso International",
+  "countryIsoAlpha3": "MLT",
+  "address": "Valletta\nVLT 1520",
+  "city": "geon:2562305",
+  "region": "eunuts3:MT001",
+  "coord": [
+    35.901159238059,
+    14.5122460692537
+  ],
+  "founded": "2015",
+  "web": "https://pegasointernational.eu/",
+  "references": [
+    "eter:MT0007"
+  ],
+  "approximatePopulation": 41
+}

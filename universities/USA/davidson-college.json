@@ -1,0 +1,16 @@
+{
+  "id": "davidson-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Davidson College",
+  "address": "405 N. Main Street\nDavidson\nNC\n28035",
+  "city": "geon:4460243",
+  "coord": [
+    35.499767,
+    -80.843979
+  ],
+  "web": "https://davidson.edu/",
+  "references": [
+    "usunitid:198385",
+    "opeid:00291800"
+  ]
+}

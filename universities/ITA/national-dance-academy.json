@@ -1,0 +1,20 @@
+{
+  "id": "national-dance-academy",
+  "name": "National Dance Academy",
+  "nameLocal": "Accademia nazionale di danza di ROMA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00153",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.883905,
+    12.483023
+  ],
+  "founded": "1940",
+  "web": "http://www.accademianazionaledanza.it",
+  "references": [
+    "eter:IT0141",
+    "ror:https://ror.org/018g0vw88"
+  ],
+  "approximatePopulation": 275
+}

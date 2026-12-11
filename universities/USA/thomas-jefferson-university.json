@@ -1,0 +1,19 @@
+{
+  "id": "thomas-jefferson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Thomas Jefferson University",
+  "address": "1020 Walnut Street\nPhiladelphia\nPA\n19107",
+  "city": "geon:4560349",
+  "coord": [
+    39.948274,
+    -75.158266
+  ],
+  "alternativeNames": [
+    "Jefferson (Philadelphia University + Thomas Jefferson University), Philadelphia University, PhilaU, Jefferson"
+  ],
+  "web": "www.jefferson.edu/",
+  "references": [
+    "usunitid:216366",
+    "opeid:01239300"
+  ]
+}

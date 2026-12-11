@@ -1,0 +1,16 @@
+{
+  "id": "eckerd-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Eckerd College",
+  "address": "4200 54th Ave S\nSaint Petersburg\nFL\n33711-4700",
+  "city": "geon:4171563",
+  "coord": [
+    27.715798,
+    -82.687043
+  ],
+  "web": "https://www.eckerd.edu/",
+  "references": [
+    "usunitid:133492",
+    "opeid:00148700"
+  ]
+}

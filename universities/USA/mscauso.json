@@ -1,0 +1,20 @@
+{
+  "id": "mscauso",
+  "countryIsoAlpha3": "USA",
+  "name": "Minnesota State Colleges and Universities System Office",
+  "address": "30 East 7TH ST\nST PAUL\nMN\n55101",
+  "city": "geon:5045360",
+  "coord": [
+    44.94796,
+    -93.09568
+  ],
+  "alternativeNames": [
+    "Minnesota State"
+  ],
+  "web": "www.minnstate.edu/",
+  "system": "mscau-127010",
+  "references": [
+    "usunitid:428453",
+    "opeid:00934600"
+  ]
+}

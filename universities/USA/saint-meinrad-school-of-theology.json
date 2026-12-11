@@ -1,0 +1,19 @@
+{
+  "id": "saint-meinrad-school-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Meinrad School of Theology",
+  "address": "200 Hill Drive\nSt. Meinrad\nIN\n47577",
+  "city": "St. Meinrad",
+  "coord": [
+    38.165546,
+    -86.810388
+  ],
+  "alternativeNames": [
+    "Saint Meinrad Seminary and School of Theology"
+  ],
+  "web": "https://www.saintmeinrad.edu/",
+  "references": [
+    "usunitid:152451",
+    "opeid:00727600"
+  ]
+}

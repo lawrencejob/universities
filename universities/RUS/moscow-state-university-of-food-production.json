@@ -4,7 +4,7 @@
   "shortName": "MSUFP",
   "web": "https://mgupp.ru",
   "founded": "1930",
-  "approximatePopulaton": 4182,
+  "approximatePopulation": 4182,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

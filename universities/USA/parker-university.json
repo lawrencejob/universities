@@ -1,0 +1,16 @@
+{
+  "id": "parker-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Parker University",
+  "address": "2540 Walnut Hill Lane\nDallas\nTX\n75229-5668",
+  "city": "geon:4684888",
+  "coord": [
+    32.880335,
+    -96.893564
+  ],
+  "web": "www.parker.edu/",
+  "references": [
+    "usunitid:243823",
+    "opeid:02305300"
+  ]
+}

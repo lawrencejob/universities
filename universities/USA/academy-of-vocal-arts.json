@@ -1,0 +1,16 @@
+{
+  "id": "academy-of-vocal-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "Academy of Vocal Arts",
+  "address": "1920 Spruce St\nPhiladelphia\nPA\n19103-6685",
+  "city": "geon:4560349",
+  "coord": [
+    39.94796,
+    -75.173735
+  ],
+  "web": "www.avaopera.org/",
+  "references": [
+    "usunitid:210508",
+    "opeid:03353300"
+  ]
+}

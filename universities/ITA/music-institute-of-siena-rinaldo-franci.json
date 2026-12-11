@@ -1,0 +1,19 @@
+{
+  "id": "music-institute-of-siena-rinaldo-franci",
+  "name": "Music Institute of SIENA \"Rinaldo Franci\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di SIENA \"Rinaldo Franci\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Siena\n53100",
+  "city": "geon:3166548",
+  "region": "eunuts3:ITI19",
+  "coord": [
+    43.314279,
+    11.331393
+  ],
+  "founded": "1985",
+  "web": "http://www.istitutofranci.com",
+  "references": [
+    "eter:IT0213"
+  ],
+  "approximatePopulation": 129
+}

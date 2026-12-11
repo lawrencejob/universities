@@ -1,0 +1,20 @@
+{
+  "id": "embry-riddle-aeronautical-university-prescott",
+  "countryIsoAlpha3": "USA",
+  "name": "Embry-Riddle Aeronautical University-Prescott",
+  "address": "3700 Willow Creek Road\nPrescott\nAZ\n86301-3720",
+  "city": "geon:5309842",
+  "coord": [
+    34.616766,
+    -112.449741
+  ],
+  "alternativeNames": [
+    "Embry Riddle Aeronautical University-Prescott"
+  ],
+  "web": "prescott.erau.edu/",
+  "system": "eraui-200554",
+  "references": [
+    "usunitid:104586",
+    "opeid:00147902"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "fashion-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Fashion Institute of Technology",
+  "address": "227 W 27th St\nNew York\nNY\n10001-5992",
+  "city": "geon:5128581",
+  "coord": [
+    40.74731,
+    -73.994781
+  ],
+  "alternativeNames": [
+    "FIT"
+  ],
+  "web": "www.fitnyc.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:191126",
+    "opeid:00286600"
+  ]
+}

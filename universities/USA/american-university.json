@@ -1,23 +1,16 @@
 {
   "id": "american-university",
-  "name": "American University",
-  "shortName": "AU / American",
-  "web": "https://american.edu",
-  "founded": "1893",
-  "approximatePopulaton": 11442,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.01782,
-    -77.11459
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Washington, D.C",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "American University",
+  "address": "4400 Massachusetts Ave NW\nWashington\nDC\n20016-8001",
+  "city": "geon:4140963",
+  "coord": [
+    38.936005,
+    -77.088875
+  ],
+  "web": "www.american.edu/",
+  "references": [
+    "usunitid:131159",
+    "opeid:00143400"
+  ]
 }

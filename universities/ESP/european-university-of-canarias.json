@@ -1,0 +1,21 @@
+{
+  "id": "european-university-of-canarias",
+  "name": "European University of Canarias",
+  "nameLocal": "Universidad Europea de Canarias",
+  "countryIsoAlpha3": "ESP",
+  "address": "Orotava (La)\n38311",
+  "city": "geon:2515692",
+  "region": "eunuts3:ES709",
+  "coord": [
+    28.390541,
+    -16.524434
+  ],
+  "founded": "2012",
+  "web": "http://canarias.universidadeuropea.es/",
+  "references": [
+    "eter:ES0078",
+    "ror:https://ror.org/051xcrt66"
+  ],
+  "approximatePopulation": 1201,
+  "shortName": "UEC"
+}

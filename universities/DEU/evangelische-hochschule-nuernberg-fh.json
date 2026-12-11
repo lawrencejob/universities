@@ -1,0 +1,20 @@
+{
+  "id": "evangelische-hochschule-nuernberg-fh",
+  "name": "Evangelische Hochschule Nürnberg (FH)",
+  "nameLocal": "Evangelische Hochschule Nürnberg (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Nuremberg\n90429",
+  "city": "geon:2861650",
+  "region": "eunuts3:DE254",
+  "coord": [
+    49.451017,
+    11.06018
+  ],
+  "founded": "1995",
+  "web": "http://www.evhn.de/",
+  "references": [
+    "eter:DE0244",
+    "ror:https://ror.org/01tbgce33"
+  ],
+  "approximatePopulation": 1418
+}

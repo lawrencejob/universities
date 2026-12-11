@@ -1,0 +1,17 @@
+{
+  "id": "ramapo-college-of-new-jersey",
+  "countryIsoAlpha3": "USA",
+  "name": "Ramapo College of New Jersey",
+  "address": "505 Ramapo Valley Rd\nMahwah\nNJ\n07430-1680",
+  "city": "geon:5100776",
+  "coord": [
+    41.080942,
+    -74.174086
+  ],
+  "web": "www.ramapo.edu/",
+  "system": "state-of-new-jersey-134020",
+  "references": [
+    "usunitid:186201",
+    "opeid:00934400"
+  ]
+}

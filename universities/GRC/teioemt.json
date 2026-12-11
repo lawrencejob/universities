@@ -1,0 +1,54 @@
+{
+  "id": "teioemt",
+  "name": "Technological Educational Institute of Eastern Macedonia & Thrace",
+  "nameLocal": "Ανώτατο Τεχνολογικό Εκπαιδευτικό Ίδρυμα Ανατολικής Μακεδονίας και Θράκης",
+  "countryIsoAlpha3": "GRC",
+  "address": "Kavala\n65404",
+  "city": "geon:735861",
+  "region": "eunuts3:EL515",
+  "coord": [
+    40.929319,
+    24.379031
+  ],
+  "founded": "1983",
+  "web": "http://www.teikav.edu.gr/teikav/",
+  "references": [
+    "eter:GR0034",
+    "ror:https://ror.org/0009xxz90"
+  ],
+  "approximatePopulation": 11459,
+  "shortName": "EMATTECH",
+  "campuses": [
+    {
+      "id": "kavala",
+      "type": "primary",
+      "name": "Kavala",
+      "city": "geon:735861",
+      "coord": [
+        40.929319,
+        24.379031
+      ],
+      "region": "eunuts3:EL515"
+    },
+    {
+      "id": "didimoticho",
+      "name": "Didimoticho",
+      "city": "geon:736447",
+      "region": "eunuts3:EL511",
+      "coord": [
+        41.347829,
+        26.495624
+      ]
+    },
+    {
+      "id": "drama",
+      "name": "Drama",
+      "city": "geon:736364",
+      "region": "eunuts3:EL514",
+      "coord": [
+        41.150105,
+        24.146937
+      ]
+    }
+  ]
+}

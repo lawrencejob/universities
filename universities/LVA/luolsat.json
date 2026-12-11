@@ -1,0 +1,21 @@
+{
+  "id": "luolsat",
+  "name": "Latvia University of Life Sciences and Technologies",
+  "nameLocal": "Latvia University of Life Sciences and Technologies",
+  "countryIsoAlpha3": "LVA",
+  "address": "Jelgava\nLV-3001",
+  "city": "geon:459279",
+  "region": "eunuts3:LV009",
+  "coord": [
+    56.655457,
+    23.733336
+  ],
+  "founded": "1938",
+  "web": "http://www.llu.lv",
+  "references": [
+    "eter:LV0004",
+    "ror:https://ror.org/03f077y84",
+    "whed:IAU-010861"
+  ],
+  "approximatePopulation": 3751
+}

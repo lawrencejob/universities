@@ -1,0 +1,22 @@
+{
+  "id": "anglo-american-university",
+  "name": "Anglo-American University",
+  "nameLocal": "Anglo-americká vysoká škola, z.ú.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n118 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.086623,
+    14.396902
+  ],
+  "founded": "1990",
+  "web": "http://www.aauni.edu/",
+  "references": [
+    "eter:CZ0042",
+    "ror:https://ror.org/03arvv474",
+    "whed:IAU-000975"
+  ],
+  "approximatePopulation": 465,
+  "shortName": "AAVS"
+}

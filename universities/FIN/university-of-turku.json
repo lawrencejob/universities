@@ -1,23 +1,46 @@
 {
   "id": "university-of-turku",
   "name": "University of Turku",
-  "shortName": "UTU",
-  "web": "https://utu.fi",
-  "founded": "1920",
-  "approximatePopulaton": 12639,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    60.45629,
-    22.28506
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Turun yliopisto",
   "countryIsoAlpha3": "FIN",
-  "nearestCity": "Turku",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Turku\n20014",
+  "city": "geon:633679",
+  "region": "eunuts3:FI1C1",
+  "coord": [
+    60.456297,
+    22.285114
+  ],
+  "founded": "1920",
+  "web": "https://www.utu.fi/en",
+  "references": [
+    "eter:FI0002",
+    "ror:https://ror.org/05vghhr25",
+    "whed:IAU-016956",
+    "eualliance:INT6026"
+  ],
+  "approximatePopulation": 14491,
+  "shortName": "TY",
+  "campuses": [
+    {
+      "id": "turku",
+      "type": "primary",
+      "name": "Turku",
+      "city": "geon:633679",
+      "coord": [
+        60.456297,
+        22.285114
+      ],
+      "region": "eunuts3:FI1C1"
+    },
+    {
+      "id": "rauma",
+      "name": "Rauma",
+      "city": "geon:639734",
+      "region": "eunuts3:FI196",
+      "coord": [
+        61.131218,
+        21.496077
+      ]
+    }
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "salve-regina-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Salve Regina University",
+  "address": "100 Ochre Point Avenue\nNewport\nRI\n02840-4192",
+  "city": "geon:5223593",
+  "coord": [
+    41.471545,
+    -71.30124
+  ],
+  "web": "www.salve.edu/",
+  "references": [
+    "usunitid:217536",
+    "opeid:00341100"
+  ]
+}

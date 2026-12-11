@@ -1,0 +1,22 @@
+{
+  "id": "ebz-business-school-university-of-applied-sciences",
+  "name": "EBZ Business School - University of Applied Sciences",
+  "nameLocal": "EBZ Business School Bochum (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bochum\n44795",
+  "city": "geon:2947416",
+  "region": "eunuts3:DEA51",
+  "coord": [
+    51.452276,
+    7.210329
+  ],
+  "founded": "2008",
+  "web": "http://www.ebz-business-school.de",
+  "references": [
+    "eter:DE0323",
+    "ror:https://ror.org/01v0c1y10",
+    "whed:IAU-023116"
+  ],
+  "approximatePopulation": 1163,
+  "shortName": "EBZ"
+}

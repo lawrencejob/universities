@@ -1,0 +1,21 @@
+{
+  "id": "college-of-tourism-and-hotel-management",
+  "name": "College of Tourism and Hotel Management",
+  "nameLocal": "Vysoká škola obchodní a hotelová, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Brno\n625 00",
+  "city": "geon:3078610",
+  "region": "eunuts3:CZ031",
+  "coord": [
+    49.165721,
+    16.554734
+  ],
+  "founded": "2006",
+  "web": "http://www.hotskolabrno.cz/",
+  "references": [
+    "eter:CZ0064",
+    "ror:https://ror.org/045hatt54"
+  ],
+  "approximatePopulation": 186,
+  "shortName": "VSOH"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "florida-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida College",
+  "address": "119 N Glen Arven Ave\nTemple Terrace\nFL\n33617",
+  "city": "geon:4174969",
+  "coord": [
+    28.034936,
+    -82.383289
+  ],
+  "web": "www.floridacollege.edu/",
+  "references": [
+    "usunitid:133809",
+    "opeid:00148200"
+  ]
+}

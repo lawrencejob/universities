@@ -1,0 +1,17 @@
+{
+  "id": "university-of-wisconsin-parkside-flex",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-Parkside Flex",
+  "address": "900 Wood Rd\nKenosha\nWI\n53141",
+  "city": "geon:5258393",
+  "coord": [
+    42.645603,
+    -87.855007
+  ],
+  "web": "https://flex.wisconsin.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:491297",
+    "opeid:00501500"
+  ]
+}

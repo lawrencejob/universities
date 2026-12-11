@@ -1,0 +1,55 @@
+{
+  "id": "pantheon-sorbonne-university",
+  "name": "Pantheon-Sorbonne University",
+  "nameLocal": "Université Paris 1 - Panthéon Sorbonne",
+  "countryIsoAlpha3": "FRA",
+  "address": "Paris\n75231",
+  "city": "geon:2988507",
+  "region": "eunuts3:FR101",
+  "coord": [
+    48.8468015806,
+    2.34487583162
+  ],
+  "founded": "1971",
+  "web": "http://www.pantheonsorbonne.fr/",
+  "references": [
+    "eter:FR0174",
+    "ror:https://ror.org/002t25c44",
+    "whed:IAU-019795",
+    "eualliance:INT6014"
+  ],
+  "approximatePopulation": 35473,
+  "campuses": [
+    {
+      "id": "paris",
+      "type": "primary",
+      "name": "Paris",
+      "city": "geon:2988507",
+      "coord": [
+        48.8468015806,
+        2.34487583162
+      ],
+      "region": "eunuts3:FR101"
+    },
+    {
+      "id": "bourg-la-reine",
+      "name": "Bourg-la-Reine",
+      "city": "geon:3030990",
+      "region": "eunuts3:FR105",
+      "coord": [
+        48.7783359146,
+        2.31806574505
+      ]
+    },
+    {
+      "id": "nogent-sur-marne",
+      "name": "Nogent-sur-Marne",
+      "city": "geon:2988507",
+      "region": "eunuts3:FR107",
+      "coord": [
+        48.8329945628,
+        2.4675248267
+      ]
+    }
+  ]
+}

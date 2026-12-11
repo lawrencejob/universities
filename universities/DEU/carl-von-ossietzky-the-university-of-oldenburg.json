@@ -1,0 +1,21 @@
+{
+  "id": "carl-von-ossietzky-the-university-of-oldenburg",
+  "name": "Carl von Ossietzky the University of Oldenburg",
+  "nameLocal": "Carl von Ossietzky Universität Oldenburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Oldenburg\n26129",
+  "city": "geon:2857458",
+  "region": "eunuts3:DE943",
+  "coord": [
+    53.14671,
+    8.182934
+  ],
+  "founded": "1973",
+  "web": "https://uol.de/",
+  "references": [
+    "eter:DE0066",
+    "ror:https://ror.org/033n9gh91",
+    "whed:IAU-001995"
+  ],
+  "approximatePopulation": 14837
+}

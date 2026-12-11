@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "ravensbourne",
   "countryIsoAlpha3": "GBR",
   "name": "Ravensbourne University London",
@@ -6,9 +7,11 @@
     51.501677,
     0.005651
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "6 Penrose Way\nLondon\n\nSE10 0EW\nUnited Kingdom",
   "email": "info@rave.ac.uk",
-  "UKPRN": "10005389",
-  "web": "https://www.ravensbourne.ac.uk"
+  "web": "https://www.ravensbourne.ac.uk",
+  "references": [
+    "ukprn:10005389"
+  ]
 }

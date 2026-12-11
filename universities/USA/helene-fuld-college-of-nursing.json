@@ -1,0 +1,19 @@
+{
+  "id": "helene-fuld-college-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Helene Fuld College of Nursing",
+  "address": "24 East 120th Street\nNew York\nNY\n10035-2737",
+  "city": "geon:5128581",
+  "coord": [
+    40.802495,
+    -73.943356
+  ],
+  "alternativeNames": [
+    "HFCN"
+  ],
+  "web": "https://www.helenefuld.edu/",
+  "references": [
+    "usunitid:191597",
+    "opeid:01015300"
+  ]
+}

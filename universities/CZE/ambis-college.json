@@ -1,0 +1,42 @@
+{
+  "id": "ambis-college",
+  "name": "Ambis College",
+  "nameLocal": "Ambis Vysoká škola",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n180 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ020",
+  "coord": [
+    50.111822,
+    14.473016
+  ],
+  "founded": "2017",
+  "web": "https://www.ambis.cz/",
+  "references": [
+    "eter:CZ0080"
+  ],
+  "approximatePopulation": 4898,
+  "campuses": [
+    {
+      "id": "prague",
+      "type": "primary",
+      "name": "Prague",
+      "city": "geon:3067696",
+      "coord": [
+        50.111822,
+        14.473016
+      ],
+      "region": "eunuts3:CZ020"
+    },
+    {
+      "id": "brno",
+      "name": "Brno",
+      "city": "geon:3078610",
+      "region": "eunuts3:CZ031",
+      "coord": [
+        49.200937,
+        16.604027
+      ]
+    }
+  ]
+}

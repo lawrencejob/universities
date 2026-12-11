@@ -1,0 +1,20 @@
+{
+  "id": "bethel-seminary-san-diego",
+  "countryIsoAlpha3": "USA",
+  "name": "Bethel Seminary-San Diego",
+  "address": "6116 Arosa St\nSan Diego\nCA\n92115",
+  "city": "geon:5391811",
+  "coord": [
+    32.765387,
+    -117.06605
+  ],
+  "alternativeNames": [
+    "Bethel University/Bethel Seminary San Diego"
+  ],
+  "web": "https://www.bethel.edu/",
+  "system": "bethel-university-200220",
+  "references": [
+    "usunitid:262022",
+    "opeid:00905804"
+  ]
+}

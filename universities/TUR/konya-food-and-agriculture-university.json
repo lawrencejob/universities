@@ -1,0 +1,22 @@
+{
+  "id": "konya-food-and-agriculture-university",
+  "name": "Konya Food and Agriculture University",
+  "nameLocal": "Konya Gıda Ve Tarım Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Konya\n42080",
+  "city": "geon:306571",
+  "region": "eunuts3:TR521",
+  "coord": [
+    37.875767,
+    32.474863
+  ],
+  "founded": "2013",
+  "web": "http://www.gidatarim.edu.tr/en",
+  "references": [
+    "eter:TR0187",
+    "ror:https://ror.org/02zcjqq51",
+    "whed:IAU-024825"
+  ],
+  "approximatePopulation": 890,
+  "shortName": "KFAU"
+}

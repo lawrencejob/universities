@@ -1,0 +1,16 @@
+{
+  "id": "laredo-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Laredo College",
+  "address": "West End Washington St\nLaredo\nTX\n78040-4395",
+  "city": "geon:4705349",
+  "coord": [
+    27.506477,
+    -99.520772
+  ],
+  "web": "www.laredo.edu/",
+  "references": [
+    "usunitid:226134",
+    "opeid:00358200"
+  ]
+}

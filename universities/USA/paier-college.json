@@ -1,0 +1,16 @@
+{
+  "id": "paier-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Paier College",
+  "address": "84 iranistan Ave\nBridgeport\nCT\n06606",
+  "city": "geon:5282804",
+  "coord": [
+    41.163451,
+    -73.194727
+  ],
+  "web": "www.paier.edu/",
+  "references": [
+    "usunitid:130110",
+    "opeid:00745900"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "nueta-hidatsa-sahnish-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Nueta Hidatsa Sahnish College",
+  "address": "301 College Drive\nNew Town\nND\n58763",
+  "city": "New Town",
+  "coord": [
+    47.983311,
+    -102.472814
+  ],
+  "alternativeNames": [
+    "NHSC"
+  ],
+  "web": "www.nhsc.edu/",
+  "references": [
+    "usunitid:200086",
+    "opeid:02553700"
+  ]
+}

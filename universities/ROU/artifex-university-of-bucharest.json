@@ -1,0 +1,21 @@
+{
+  "id": "artifex-university-of-bucharest",
+  "name": "\"Artifex\" University of Bucharest",
+  "nameLocal": "Universitatea \"Artifex\" din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n060757",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.440321,
+    26.056695
+  ],
+  "founded": "2005",
+  "web": "http://www.artifex.org.ro",
+  "references": [
+    "eter:RO0072",
+    "ror:https://ror.org/032pgsv75",
+    "whed:IAU-019385"
+  ],
+  "shortName": "UAB"
+}

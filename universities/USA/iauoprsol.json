@@ -1,0 +1,17 @@
+{
+  "id": "iauoprsol",
+  "countryIsoAlpha3": "PRI",
+  "name": "Inter American University of Puerto Rico-School of Law",
+  "address": "Calle Federico Costa 170 Urb Ind Tres Monjitas\nSan Juan\nPR\n00936-8351",
+  "city": "geon:4568127",
+  "coord": [
+    18.428145,
+    -66.072656
+  ],
+  "web": "www.derecho.inter.edu/",
+  "system": "uidpr-201530",
+  "references": [
+    "usunitid:242723",
+    "opeid:04250900"
+  ]
+}

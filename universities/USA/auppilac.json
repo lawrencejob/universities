@@ -1,0 +1,17 @@
+{
+  "id": "auppilac",
+  "countryIsoAlpha3": "USA",
+  "name": "Antioch University-PhD Program in Leadership and Change",
+  "address": "900 Dayton Street\nYellow Springs\nOH\n45387",
+  "city": "Yellow Springs",
+  "coord": [
+    39.80321,
+    -83.908684
+  ],
+  "web": "www.antioch.edu/gslc/",
+  "system": "antioch-university-200080",
+  "references": [
+    "usunitid:442392",
+    "opeid:00301010"
+  ]
+}

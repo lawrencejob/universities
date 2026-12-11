@@ -1,0 +1,22 @@
+{
+  "id": "huomapcn",
+  "name": "\"Iuliu Haţieganu\" University of Medicine and Pharmacy Cluj-Napoca",
+  "nameLocal": "Universitatea de Medicină și Farmacie \"Iuliu Hațieganu\"",
+  "countryIsoAlpha3": "ROU",
+  "address": "Cluj-Napoca\n400012",
+  "city": "geon:681290",
+  "region": "eunuts3:RO113",
+  "coord": [
+    46.761647,
+    23.582812
+  ],
+  "founded": "1948",
+  "web": "http://www.umfcluj.ro",
+  "references": [
+    "eter:RO0012",
+    "ror:https://ror.org/051h0cw83",
+    "whed:IAU-019407",
+    "eualliance:INT6039"
+  ],
+  "shortName": "UMF"
+}

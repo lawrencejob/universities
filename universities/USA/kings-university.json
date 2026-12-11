@@ -1,0 +1,16 @@
+{
+  "id": "kings-university",
+  "countryIsoAlpha3": "USA",
+  "name": "The King's University",
+  "address": "2121 E. Southlake Boulevard\nSouthlake\nTX\n76092",
+  "city": "geon:4691930",
+  "coord": [
+    32.93973,
+    -97.121526
+  ],
+  "web": "https://www.tku.edu/",
+  "references": [
+    "usunitid:439701",
+    "opeid:03516300"
+  ]
+}

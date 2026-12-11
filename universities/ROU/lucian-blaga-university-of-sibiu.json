@@ -1,0 +1,21 @@
+{
+  "id": "lucian-blaga-university-of-sibiu",
+  "name": "\"Lucian Blaga\" University of Sibiu",
+  "nameLocal": "Universitatea \"Lucian Blaga\" din Sibiu",
+  "countryIsoAlpha3": "ROU",
+  "address": "Sibiu\n550024",
+  "city": "geon:667268",
+  "region": "eunuts3:RO126",
+  "coord": [
+    45.790623,
+    24.145187
+  ],
+  "founded": "1976",
+  "web": "http://www.ulbsibiu.ro",
+  "references": [
+    "eter:RO0034",
+    "ror:https://ror.org/026gdz537",
+    "whed:IAU-019444"
+  ],
+  "shortName": "ULBS"
+}

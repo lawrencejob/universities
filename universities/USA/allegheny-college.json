@@ -1,0 +1,16 @@
+{
+  "id": "allegheny-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Allegheny College",
+  "address": "520 N Main St\nMeadville\nPA\n16335-3902",
+  "city": "geon:5200644",
+  "coord": [
+    41.64869,
+    -80.147168
+  ],
+  "web": "https://allegheny.edu/",
+  "references": [
+    "usunitid:210669",
+    "opeid:00323000"
+  ]
+}

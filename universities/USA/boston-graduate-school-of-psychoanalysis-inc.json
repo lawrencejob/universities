@@ -1,0 +1,16 @@
+{
+  "id": "boston-graduate-school-of-psychoanalysis-inc",
+  "countryIsoAlpha3": "USA",
+  "name": "Boston Graduate School of Psychoanalysis Inc",
+  "address": "1581 Beacon Street\nBrookline\nMA\n02446",
+  "city": "geon:4930956",
+  "coord": [
+    42.33912,
+    -71.133151
+  ],
+  "web": "https://www.bgsp.edu/",
+  "references": [
+    "usunitid:164915",
+    "opeid:03194300"
+  ]
+}

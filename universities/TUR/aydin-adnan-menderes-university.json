@@ -1,0 +1,22 @@
+{
+  "id": "aydin-adnan-menderes-university",
+  "name": "Aydın Adnan Menderes University",
+  "nameLocal": "Aydin Adnan Menderes Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Aydın\n09010",
+  "city": "geon:322830",
+  "region": "eunuts3:TR321",
+  "coord": [
+    37.855267,
+    27.858733
+  ],
+  "founded": "1992",
+  "web": "https://www.adu.edu.tr/en/",
+  "references": [
+    "eter:TR0005",
+    "ror:https://ror.org/03n7yzv56",
+    "whed:IAU-000119"
+  ],
+  "approximatePopulation": 48287,
+  "shortName": "ADU"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "webber-international-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Webber International University",
+  "address": "1201 N Scenic Hwy\nBabson Park\nFL\n33827-0096",
+  "city": "geon:4161400",
+  "coord": [
+    27.838778,
+    -81.532315
+  ],
+  "web": "www.webber.edu/",
+  "references": [
+    "usunitid:138293",
+    "opeid:00154000"
+  ]
+}

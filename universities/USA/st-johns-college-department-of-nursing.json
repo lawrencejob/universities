@@ -1,0 +1,19 @@
+{
+  "id": "st-johns-college-department-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "St. John's College-Department of Nursing",
+  "address": "729 E. Carpenter St\nSpringfield\nIL\n62702",
+  "city": "geon:4250542",
+  "coord": [
+    39.807602,
+    -89.64532
+  ],
+  "alternativeNames": [
+    "St Johns School of Nursing  St John's College of Nursing"
+  ],
+  "web": "https://www.sjcs.edu/",
+  "references": [
+    "usunitid:148593",
+    "opeid:03098000"
+  ]
+}

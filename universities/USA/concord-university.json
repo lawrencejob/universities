@@ -1,0 +1,16 @@
+{
+  "id": "concord-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Concord University",
+  "address": "1000 Vermillion Street\nAthens\nWV\n24712",
+  "city": "geon:4819079",
+  "coord": [
+    37.423723,
+    -81.006696
+  ],
+  "web": "https://www.concord.edu/",
+  "references": [
+    "usunitid:237330",
+    "opeid:00381000"
+  ]
+}

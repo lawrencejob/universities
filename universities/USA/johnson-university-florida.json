@@ -1,0 +1,20 @@
+{
+  "id": "johnson-university-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "Johnson University Florida",
+  "address": "1011 Bill Beck Blvd\nKissimmee\nFL\n34744",
+  "city": "geon:4167147",
+  "coord": [
+    28.302547,
+    -81.363053
+  ],
+  "alternativeNames": [
+    "JUFL"
+  ],
+  "web": "johnsonu.edu/",
+  "system": "johnson-university-200783",
+  "references": [
+    "usunitid:132879",
+    "opeid:00349503"
+  ]
+}

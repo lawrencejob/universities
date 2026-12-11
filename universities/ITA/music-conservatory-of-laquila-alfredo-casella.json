@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-laquila-alfredo-casella",
+  "name": "Music Conservatory of L'AQUILA \"Alfredo Casella\"",
+  "nameLocal": "Conservatorio di L'AQUILA \"Alfredo Casella\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "L'Aquila\n67100",
+  "city": "geon:3175121",
+  "region": "eunuts3:ITF11",
+  "coord": [
+    42.353837,
+    13.416777
+  ],
+  "founded": "1968",
+  "web": "https://www.consaq.it/",
+  "references": [
+    "eter:IT0164",
+    "ror:https://ror.org/04p175r34"
+  ],
+  "approximatePopulation": 521
+}

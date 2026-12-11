@@ -1,0 +1,19 @@
+{
+  "id": "allen-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Allen University",
+  "address": "1530 Harden Street\nColumbia\nSC\n29204",
+  "city": "geon:4575352",
+  "coord": [
+    34.010348,
+    -81.020045
+  ],
+  "alternativeNames": [
+    "Allen University"
+  ],
+  "web": "www.allenuniversity.edu/",
+  "references": [
+    "usunitid:217624",
+    "opeid:00341700"
+  ]
+}

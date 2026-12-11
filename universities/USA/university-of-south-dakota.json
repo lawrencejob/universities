@@ -1,0 +1,20 @@
+{
+  "id": "university-of-south-dakota",
+  "countryIsoAlpha3": "USA",
+  "name": "University of South Dakota",
+  "address": "414 E Clark St\nVermillion\nSD\n57069-2390",
+  "city": "geon:5232592",
+  "coord": [
+    42.786019,
+    -96.925283
+  ],
+  "alternativeNames": [
+    "USD"
+  ],
+  "web": "www.usd.edu/",
+  "system": "south-dakota-board-of-regents-146020",
+  "references": [
+    "usunitid:219471",
+    "opeid:00347400"
+  ]
+}

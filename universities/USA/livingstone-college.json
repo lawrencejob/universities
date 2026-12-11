@@ -1,0 +1,19 @@
+{
+  "id": "livingstone-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Livingstone College",
+  "address": "701 W Monroe St\nSalisbury\nNC\n28144",
+  "city": "geon:4489985",
+  "coord": [
+    35.670877,
+    -80.483956
+  ],
+  "alternativeNames": [
+    "Livingstone College"
+  ],
+  "web": "www.livingstone.edu/",
+  "references": [
+    "usunitid:198862",
+    "opeid:00294200"
+  ]
+}

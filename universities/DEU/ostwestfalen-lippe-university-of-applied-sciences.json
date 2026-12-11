@@ -1,0 +1,44 @@
+{
+  "id": "ostwestfalen-lippe-university-of-applied-sciences",
+  "name": "Ostwestfalen-Lippe University of Applied Sciences",
+  "nameLocal": "Hochschule Ostewestfalen-Lippe",
+  "countryIsoAlpha3": "DEU",
+  "address": "Lemgo\n32657",
+  "city": "geon:2878943",
+  "region": "eunuts3:DEA45",
+  "coord": [
+    52.016405,
+    8.906161
+  ],
+  "founded": "1971",
+  "web": "https://www.hs-owl.de/",
+  "references": [
+    "eter:DE0316",
+    "ror:https://ror.org/04eka8j06"
+  ],
+  "approximatePopulation": 6600,
+  "shortName": "OWL",
+  "campuses": [
+    {
+      "id": "lemgo",
+      "type": "primary",
+      "name": "Lemgo",
+      "city": "geon:2878943",
+      "coord": [
+        52.016405,
+        8.906161
+      ],
+      "region": "eunuts3:DEA45"
+    },
+    {
+      "id": "hoexter",
+      "name": "Höxter",
+      "city": "geon:2898321",
+      "region": "eunuts3:DEA44",
+      "coord": [
+        51.766532,
+        9.371131
+      ]
+    }
+  ]
+}

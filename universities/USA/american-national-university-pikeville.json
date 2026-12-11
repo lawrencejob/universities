@@ -1,0 +1,17 @@
+{
+  "id": "american-national-university-pikeville",
+  "countryIsoAlpha3": "USA",
+  "name": "American National University-Pikeville",
+  "address": "50 National College Boulevard\nPikeville\nKY\n41501-1520",
+  "city": "geon:4304232",
+  "coord": [
+    37.539398,
+    -82.607154
+  ],
+  "web": "https://www.an.edu/locations/",
+  "system": "american-national-university-300032",
+  "references": [
+    "usunitid:157021",
+    "opeid:01048900"
+  ]
+}

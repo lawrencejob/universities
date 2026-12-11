@@ -1,0 +1,45 @@
+{
+  "id": "american-university-in-bulgaria",
+  "name": "American University in Bulgaria",
+  "nameLocal": "Американски университет в България",
+  "countryIsoAlpha3": "BGR",
+  "address": "Blagoevgrad\n2700",
+  "city": "geon:733191",
+  "region": "eunuts3:BG413",
+  "coord": [
+    42.013046,
+    23.095388
+  ],
+  "founded": "1991",
+  "web": "http://www.aubg.bg/",
+  "references": [
+    "eter:BG0002",
+    "ror:https://ror.org/05n8fe870",
+    "whed:IAU-000930"
+  ],
+  "approximatePopulation": 1037,
+  "shortName": "AUBG",
+  "campuses": [
+    {
+      "id": "blagoevgrad",
+      "type": "primary",
+      "name": "Blagoevgrad",
+      "city": "geon:733191",
+      "coord": [
+        42.013046,
+        23.095388
+      ],
+      "region": "eunuts3:BG413"
+    },
+    {
+      "id": "sofia",
+      "name": "Sofia",
+      "city": "geon:727011",
+      "region": "eunuts3:BG411",
+      "coord": [
+        42.651061,
+        23.341296
+      ]
+    }
+  ]
+}

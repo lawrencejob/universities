@@ -1,0 +1,16 @@
+{
+  "id": "university-of-charleston",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Charleston",
+  "address": "2300 MacCorkle Avenue,  SE\nCharleston\nWV\n25304",
+  "city": "geon:4801859",
+  "coord": [
+    38.333367,
+    -81.616244
+  ],
+  "web": "www.ucwv.edu/",
+  "references": [
+    "usunitid:237312",
+    "opeid:00381800"
+  ]
+}

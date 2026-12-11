@@ -1,0 +1,19 @@
+{
+  "id": "houghton-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Houghton College",
+  "address": "1 Willard Ave\nHoughton\nNY\n14744",
+  "city": "Houghton",
+  "coord": [
+    42.426137,
+    -78.155426
+  ],
+  "alternativeNames": [
+    "Houghton College"
+  ],
+  "web": "www.houghton.edu/",
+  "references": [
+    "usunitid:191676",
+    "opeid:00273400"
+  ]
+}

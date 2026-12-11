@@ -1,0 +1,45 @@
+{
+  "id": "university-of-milano-bicocca",
+  "name": "University of Milano-Bicocca",
+  "nameLocal": "Università degli Studi di MILANO-BICOCCA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20126",
+  "city": "geon:3173435",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.518428,
+    9.213079
+  ],
+  "founded": "1998",
+  "web": "http://www.unimib.it",
+  "references": [
+    "eter:IT0040",
+    "ror:https://ror.org/01ynf4891",
+    "whed:IAU-018783"
+  ],
+  "approximatePopulation": 36124,
+  "shortName": "UNIMIB",
+  "campuses": [
+    {
+      "id": "milano",
+      "type": "primary",
+      "name": "Milano",
+      "city": "geon:3173435",
+      "coord": [
+        45.518428,
+        9.213079
+      ],
+      "region": "eunuts3:ITC4C"
+    },
+    {
+      "id": "monza",
+      "name": "Monza",
+      "city": "geon:3172629",
+      "region": "eunuts3:ITC4D",
+      "coord": [
+        45.602361,
+        9.26193
+      ]
+    }
+  ]
+}

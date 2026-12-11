@@ -1,0 +1,22 @@
+{
+  "id": "detmold-music-school",
+  "name": "Detmold Music School",
+  "nameLocal": "Hochschule für Musik Detmold",
+  "countryIsoAlpha3": "DEU",
+  "address": "Detmold\n32756",
+  "city": "geon:2937936",
+  "region": "eunuts3:DEA45",
+  "coord": [
+    51.9309,
+    8.876219
+  ],
+  "founded": "1946",
+  "web": "http://www.hfm-detmold.de",
+  "references": [
+    "eter:DE0163",
+    "ror:https://ror.org/03y02pg02",
+    "whed:IAU-007413"
+  ],
+  "approximatePopulation": 682,
+  "shortName": "Hfm-Detmold"
+}

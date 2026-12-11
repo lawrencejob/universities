@@ -1,0 +1,20 @@
+{
+  "id": "concordia-university-chicago",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia University-Chicago",
+  "address": "7400 Augusta\nRiver Forest\nIL\n60305-1499",
+  "city": "River Forest",
+  "coord": [
+    41.898696,
+    -87.809482
+  ],
+  "alternativeNames": [
+    "Concordia University Chicago"
+  ],
+  "web": "www.cuchicago.edu/",
+  "system": "concordia-university-system-200450",
+  "references": [
+    "usunitid:144351",
+    "opeid:00166600"
+  ]
+}

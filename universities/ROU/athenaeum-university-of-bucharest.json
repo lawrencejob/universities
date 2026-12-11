@@ -1,0 +1,20 @@
+{
+  "id": "athenaeum-university-of-bucharest",
+  "name": "Athenaeum University of Bucharest",
+  "nameLocal": "Universitatea „Athenaeum” din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n014192",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.461415,
+    26.105138
+  ],
+  "founded": "2005",
+  "web": "http://univath.ro/",
+  "references": [
+    "eter:RO0070",
+    "ror:https://ror.org/01cj80s71",
+    "whed:IAU-019386"
+  ]
+}

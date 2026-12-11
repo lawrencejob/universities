@@ -1,0 +1,19 @@
+{
+  "id": "cox-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Cox College",
+  "address": "1423 N Jefferson\nSpringfield\nMO\n65802-1917",
+  "city": "geon:4409896",
+  "coord": [
+    37.225116,
+    -93.290233
+  ],
+  "alternativeNames": [
+    "Lester L Cox College of Nursing and Health Sciences"
+  ],
+  "web": "https://coxcollege.edu/",
+  "references": [
+    "usunitid:176770",
+    "opeid:02068200"
+  ]
+}

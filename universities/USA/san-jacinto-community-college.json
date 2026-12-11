@@ -1,0 +1,19 @@
+{
+  "id": "san-jacinto-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "San Jacinto Community College",
+  "address": "8060 Spencer Hwy\nPasadena\nTX\n77505",
+  "city": "geon:4717782",
+  "coord": [
+    29.660032,
+    -95.114677
+  ],
+  "alternativeNames": [
+    "San Jacinto College"
+  ],
+  "web": "www.sanjac.edu/",
+  "references": [
+    "usunitid:227979",
+    "opeid:00360900"
+  ]
+}

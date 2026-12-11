@@ -1,23 +1,66 @@
 {
   "id": "university-of-trieste",
   "name": "University of Trieste",
-  "shortName": "UNITS",
-  "web": "https://units.it/",
-  "founded": "1924",
-  "approximatePopulaton": 16217,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    45.65865,
-    13.79348
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Università degli Studi di TRIESTE",
   "countryIsoAlpha3": "ITA",
-  "nearestCity": "Trieste",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Trieste\n34127",
+  "city": "geon:3165185",
+  "region": "eunuts3:ITH44",
+  "coord": [
+    45.658011,
+    13.793513
+  ],
+  "founded": "1924",
+  "web": "http://www.units.it",
+  "references": [
+    "eter:IT0087",
+    "ror:https://ror.org/02n742c10",
+    "whed:IAU-018802",
+    "eualliance:INT6041"
+  ],
+  "approximatePopulation": 16756,
+  "shortName": "UNITS",
+  "campuses": [
+    {
+      "id": "trieste",
+      "type": "primary",
+      "name": "Trieste",
+      "city": "geon:3165185",
+      "coord": [
+        45.658011,
+        13.793513
+      ],
+      "region": "eunuts3:ITH44"
+    },
+    {
+      "id": "gorizia",
+      "name": "Gorizia",
+      "city": "geon:3175986",
+      "region": "eunuts3:ITH43",
+      "coord": [
+        45.940771,
+        13.630577
+      ]
+    },
+    {
+      "id": "pordenone",
+      "name": "Pordenone",
+      "city": "geon:3170147",
+      "region": "eunuts3:ITH41",
+      "coord": [
+        45.952278,
+        12.681078
+      ]
+    },
+    {
+      "id": "portogruaro",
+      "name": "Portogruaro",
+      "city": "geon:3170086",
+      "region": "eunuts3:ITH35",
+      "coord": [
+        45.774656,
+        12.835474
+      ]
+    }
+  ]
 }

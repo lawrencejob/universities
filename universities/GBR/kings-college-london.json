@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "kings-college-london",
   "name": "King's College London",
   "shortName": "King's",
   "web": "https://www.kcl.ac.uk/",
   "founded": "1829",
-  "approximatePopulaton": 27425,
+  "approximatePopulation": 27425,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.51142,
     -0.11608
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,69 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "strand",
+      "name": "Strand Campus",
+      "type": "primary",
+      "city": "geon:2643743",
+      "coord": [
+        51.512,
+        -0.117
+      ]
+    },
+    {
+      "id": "guys",
+      "name": "Guy's Campus",
+      "type": "primary",
+      "city": "geon:2643743",
+      "coord": [
+        51.503,
+        -0.089
+      ]
+    },
+    {
+      "id": "waterloo",
+      "name": "Waterloo Campus",
+      "city": "geon:2643743",
+      "coord": [
+        51.506,
+        -0.114
+      ]
+    },
+    {
+      "id": "st-thomas",
+      "name": "St Thomas'",
+      "city": "geon:2643743",
+      "type": "hospital",
+      "coord": [
+        51.496,
+        -0.12
+      ]
+    },
+    {
+      "id": "denmark-hill",
+      "name": "Denmark Hill",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.468,
+        -0.096
+      ]
+    },
+    {
+      "id": "shrivenham",
+      "type": "secondary",
+      "name": "King's College London at Shrivenham",
+      "city": "geon:2636389",
+      "coord": [
+        51.614,
+        -1.636
+      ]
+    }
+  ],
   "address": "c/o Office of the Chairman and College Secretariat\nStrand\nLondon\nWC2R 2LS\nUnited Kingdom",
-  "email": "",
-  "UKPRN": "10003645"
+  "references": [
+    "ukprn:10003645"
+  ]
 }

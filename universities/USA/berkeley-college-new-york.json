@@ -1,0 +1,23 @@
+{
+  "id": "berkeley-college-new-york",
+  "countryIsoAlpha3": "USA",
+  "name": "Berkeley College-New York",
+  "address": "3 East 43 Street\nNew York\nNY\n10017",
+  "city": "geon:5128581",
+  "coord": [
+    40.753986,
+    -73.979458
+  ],
+  "alternativeNames": [
+    "Berkeley College NYC Campus",
+    "Berkeley College New York City Campus",
+    "Berkeley College",
+    "Berkeley College Online"
+  ],
+  "web": "https://berkeleycollege.edu/",
+  "system": "bces-300530",
+  "references": [
+    "usunitid:189228",
+    "opeid:00739400"
+  ]
+}

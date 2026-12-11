@@ -1,0 +1,19 @@
+{
+  "id": "universal-technology-college-of-puerto-rico",
+  "countryIsoAlpha3": "PRI",
+  "name": "Universal Technology College of Puerto Rico",
+  "address": "111 Comercio St\nAguadilla\nPR\n00603",
+  "city": "geon:4562506",
+  "coord": [
+    18.42812,
+    -67.155628
+  ],
+  "alternativeNames": [
+    "Unitec of PR"
+  ],
+  "web": "www.unitecpr.edu/",
+  "references": [
+    "usunitid:376385",
+    "opeid:03029700"
+  ]
+}

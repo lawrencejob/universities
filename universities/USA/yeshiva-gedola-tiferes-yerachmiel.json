@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-gedola-tiferes-yerachmiel",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedola Tiferes Yerachmiel",
+  "address": "911 Somerset Avenue\nLakewood\nNJ\n08701-0000",
+  "city": "geon:5100280",
+  "coord": [
+    40.1037,
+    -74.194376
+  ],
+  "web": "https://yeshivagedolatiferesyerachmiel.com/",
+  "references": [
+    "usunitid:491914",
+    "opeid:04273800"
+  ]
+}

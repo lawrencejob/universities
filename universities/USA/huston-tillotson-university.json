@@ -1,0 +1,16 @@
+{
+  "id": "huston-tillotson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Huston-Tillotson University",
+  "address": "900 Chicon St\nAustin\nTX\n78702-2795",
+  "city": "geon:4671654",
+  "coord": [
+    30.264667,
+    -97.721691
+  ],
+  "web": "www.htu.edu/",
+  "references": [
+    "usunitid:225575",
+    "opeid:00357700"
+  ]
+}

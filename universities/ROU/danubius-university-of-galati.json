@@ -1,0 +1,21 @@
+{
+  "id": "danubius-university-of-galati",
+  "name": "\"Danubius\" University of Galati",
+  "nameLocal": "Universitatea \"DANUBIUS\" din Galați",
+  "countryIsoAlpha3": "ROU",
+  "address": "Galați\n800654",
+  "city": "geon:677697",
+  "region": "eunuts3:RO224",
+  "coord": [
+    45.403635,
+    28.016469
+  ],
+  "founded": "2002",
+  "web": "http://www.univ-danubius.ro",
+  "references": [
+    "eter:RO0085",
+    "ror:https://ror.org/00qt2x502",
+    "whed:IAU-019397"
+  ],
+  "shortName": "DUG"
+}

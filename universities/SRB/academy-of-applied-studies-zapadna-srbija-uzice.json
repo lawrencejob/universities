@@ -1,0 +1,19 @@
+{
+  "id": "academy-of-applied-studies-zapadna-srbija-uzice",
+  "name": "Academy of Applied Studies Zapadna Srbija - Užice",
+  "nameLocal": "Академија струковних студија Западна Србија - Ужице",
+  "countryIsoAlpha3": "SRB",
+  "address": "Užice\n31000",
+  "city": "geon:3188434",
+  "region": "eunuts3:RS211",
+  "coord": [
+    43.856053,
+    19.845855
+  ],
+  "founded": "2020",
+  "web": "https://akademijazs.edu.rs/",
+  "references": [
+    "eter:RS0055"
+  ],
+  "approximatePopulation": 1461
+}

@@ -1,0 +1,22 @@
+{
+  "id": "blekinge-institute-of-technology",
+  "name": "Blekinge Institute of Technology",
+  "nameLocal": "Blekinge tekniska högskola",
+  "countryIsoAlpha3": "SWE",
+  "address": "Karlskrona\n371 79",
+  "city": "geon:2701713",
+  "region": "eunuts3:SE221",
+  "coord": [
+    56.181932,
+    15.590525
+  ],
+  "founded": "1989",
+  "web": "http://www.bth.se/eng",
+  "references": [
+    "eter:SE0017",
+    "ror:https://ror.org/0093a8w51",
+    "whed:IAU-001702"
+  ],
+  "approximatePopulation": 6334,
+  "shortName": "BTH"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "lincoln-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lincoln College",
+  "address": "300 Keokuk St\nLincoln\nIL\n62656",
+  "city": "geon:4899822",
+  "coord": [
+    40.155442,
+    -89.36153
+  ],
+  "web": "lincolncollege.edu/",
+  "references": [
+    "usunitid:146676",
+    "opeid:00170900"
+  ]
+}

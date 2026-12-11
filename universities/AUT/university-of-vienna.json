@@ -1,0 +1,105 @@
+{
+  "id": "university-of-vienna",
+  "name": "University of Vienna",
+  "nameLocal": "Universität Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1010",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.213008,
+    16.360939
+  ],
+  "founded": "1365",
+  "web": "http://www.univie.ac.at",
+  "references": [
+    "eter:AT0001",
+    "ror:https://ror.org/03prydq77",
+    "whed:IAU-019373"
+  ],
+  "approximatePopulation": 76211,
+  "shortName": "UNI WIEN",
+  "campuses": [
+    {
+      "id": "vienna",
+      "type": "primary",
+      "name": "Vienna",
+      "city": "geon:2761369",
+      "coord": [
+        48.213008,
+        16.360939
+      ],
+      "region": "eunuts3:AT130"
+    },
+    {
+      "id": "langau",
+      "name": "Langau",
+      "city": "Langau",
+      "region": "eunuts3:AT124",
+      "coord": [
+        48.831074,
+        15.714612
+      ]
+    },
+    {
+      "id": "gruenau-im-almtal",
+      "name": "Grünau im Almtal",
+      "city": "Grünau im Almtal",
+      "region": "eunuts3:AT315",
+      "coord": [
+        47.855792,
+        13.954927
+      ]
+    },
+    {
+      "id": "ernstbrunn",
+      "name": "Ernstbrunn",
+      "city": "Ernstbrunn",
+      "region": "eunuts3:AT126",
+      "coord": [
+        48.543335,
+        16.351235
+      ]
+    },
+    {
+      "id": "marchegg",
+      "name": "Marchegg",
+      "city": "Marchegg",
+      "region": "eunuts3:AT126",
+      "coord": [
+        48.277525,
+        16.910009
+      ]
+    },
+    {
+      "id": "baden-bei-wien",
+      "name": "Baden bei Wien",
+      "city": "geon:2782067",
+      "region": "eunuts3:AT127",
+      "coord": [
+        48.008343,
+        16.255559
+      ]
+    },
+    {
+      "id": "st-corona",
+      "name": "St. Corona",
+      "city": "St. Corona",
+      "region": "eunuts3:AT122",
+      "coord": [
+        48.064612,
+        15.928067
+      ]
+    },
+    {
+      "id": "moenichkirchen",
+      "name": "Mönichkirchen",
+      "city": "Mönichkirchen",
+      "region": "eunuts3:AT122",
+      "coord": [
+        47.51132,
+        16.03645
+      ]
+    }
+  ]
+}

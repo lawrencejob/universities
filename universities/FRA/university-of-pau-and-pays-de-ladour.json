@@ -1,0 +1,56 @@
+{
+  "id": "university-of-pau-and-pays-de-ladour",
+  "name": "University of Pau and Pays de l'Adour",
+  "nameLocal": "Université de Pau et des Pays de l'Adour",
+  "countryIsoAlpha3": "FRA",
+  "address": "Pau\n64012",
+  "city": "geon:2988358",
+  "region": "eunuts3:FRI15",
+  "coord": [
+    43.3113515907,
+    -0.364211051936
+  ],
+  "founded": "1972",
+  "web": "http://www.univ-pau.fr/",
+  "references": [
+    "eter:FR0140",
+    "ror:https://ror.org/01frn9647",
+    "whed:IAU-019636",
+    "eualliance:INT6044"
+  ],
+  "approximatePopulation": 12691,
+  "shortName": "UPPA",
+  "campuses": [
+    {
+      "id": "pau",
+      "type": "primary",
+      "name": "Pau",
+      "city": "geon:2988358",
+      "coord": [
+        43.3113515907,
+        -0.364211051936
+      ],
+      "region": "eunuts3:FRI15"
+    },
+    {
+      "id": "mont-de-marsan",
+      "name": "Mont-de-Marsan",
+      "city": "geon:2992771",
+      "region": "eunuts3:FRI13",
+      "coord": [
+        43.8855,
+        -0.509227
+      ]
+    },
+    {
+      "id": "tarbes",
+      "name": "Tarbes",
+      "city": "geon:2973385",
+      "region": "eunuts3:FRJ26",
+      "coord": [
+        43.2241182759,
+        0.0499539143285
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "shortName": "Lomonosov MSU",
   "web": "https://msu.ru/en",
   "founded": "1755",
-  "approximatePopulaton": 29235,
+  "approximatePopulation": 29235,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

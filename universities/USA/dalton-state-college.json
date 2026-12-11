@@ -1,0 +1,20 @@
+{
+  "id": "dalton-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Dalton State College",
+  "address": "650 College Drive\nDalton\nGA\n30720-3797",
+  "city": "geon:4190581",
+  "coord": [
+    34.774221,
+    -85.002775
+  ],
+  "alternativeNames": [
+    "DSC, Dalton State"
+  ],
+  "web": "https://www.daltonstate.edu/index.cms",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139463",
+    "opeid:00395600"
+  ]
+}

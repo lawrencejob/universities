@@ -1,0 +1,19 @@
+{
+  "id": "erikson-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Erikson Institute",
+  "address": "451 N. LaSalle Street\nChicago\nIL\n60654-4510",
+  "city": "geon:4887398",
+  "coord": [
+    41.890663,
+    -87.632178
+  ],
+  "alternativeNames": [
+    "The Erikson Institute"
+  ],
+  "web": "https://www.erikson.edu/",
+  "references": [
+    "usunitid:409254",
+    "opeid:03510300"
+  ]
+}

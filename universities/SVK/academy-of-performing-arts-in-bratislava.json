@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-performing-arts-in-bratislava",
+  "name": "Academy of Performing Arts in Bratislava",
+  "nameLocal": "Vysoká Škola Múzických Umení v Bratislave",
+  "countryIsoAlpha3": "SVK",
+  "address": "Bratislava\n813 01",
+  "city": "geon:3060972",
+  "region": "eunuts3:SK010",
+  "coord": [
+    48.142354,
+    17.106358
+  ],
+  "founded": "1949",
+  "web": "http://www.vsmu.sk",
+  "references": [
+    "eter:SK0028",
+    "ror:https://ror.org/05hna7313",
+    "whed:IAU-021090"
+  ],
+  "approximatePopulation": 920,
+  "shortName": "VSMU"
+}

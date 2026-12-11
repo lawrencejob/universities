@@ -1,0 +1,44 @@
+{
+  "id": "university-north-koprivnica",
+  "name": "University North, Koprivnica",
+  "nameLocal": "Sveučilište Sjever, Koprivnica",
+  "countryIsoAlpha3": "HRV",
+  "address": "Koprivnica\n48000",
+  "city": "geon:3197728",
+  "region": "eunuts3:HR063",
+  "coord": [
+    46.174127,
+    16.842374
+  ],
+  "founded": "2014",
+  "web": "http://www.unin.hr",
+  "references": [
+    "eter:HR0037",
+    "ror:https://ror.org/01afbkc02",
+    "whed:IAU-022607"
+  ],
+  "approximatePopulation": 4216,
+  "campuses": [
+    {
+      "id": "koprivnica",
+      "type": "primary",
+      "name": "Koprivnica",
+      "city": "geon:3197728",
+      "coord": [
+        46.174127,
+        16.842374
+      ],
+      "region": "eunuts3:HR063"
+    },
+    {
+      "id": "varazdin",
+      "name": "Varaždin",
+      "city": "geon:3188383",
+      "region": "eunuts3:HR062",
+      "coord": [
+        46.301452,
+        16.328129
+      ]
+    }
+  ]
+}

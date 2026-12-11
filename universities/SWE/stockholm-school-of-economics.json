@@ -1,0 +1,23 @@
+{
+  "id": "stockholm-school-of-economics",
+  "name": "Stockholm School of Economics",
+  "nameLocal": "Handelshögskolan i Stockholm",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n113 83",
+  "city": "geon:2673730",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.341618,
+    18.056791
+  ],
+  "founded": "1909",
+  "web": "http://www.hhs.se/Pages/default.aspx",
+  "references": [
+    "eter:SE0011",
+    "ror:https://ror.org/01s5jzh92",
+    "whed:IAU-006977",
+    "eualliance:INT6004"
+  ],
+  "approximatePopulation": 1813,
+  "shortName": "HHS"
+}

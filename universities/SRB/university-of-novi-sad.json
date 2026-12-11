@@ -1,0 +1,64 @@
+{
+  "id": "university-of-novi-sad",
+  "name": "University of Novi Sad",
+  "nameLocal": "Универзитет У Новом Саду",
+  "countryIsoAlpha3": "SRB",
+  "address": "Novi Sad\n21000",
+  "city": "geon:3194360",
+  "region": "eunuts3:RS123",
+  "coord": [
+    45.247464,
+    19.854042
+  ],
+  "founded": "1960",
+  "web": "http://www.uns.ac.rs/index.php/en/",
+  "references": [
+    "eter:RS0002",
+    "ror:https://ror.org/00xa57a59",
+    "whed:IAU-020699"
+  ],
+  "approximatePopulation": 38152,
+  "campuses": [
+    {
+      "id": "novi-sad",
+      "type": "primary",
+      "name": "Novi Sad",
+      "city": "geon:3194360",
+      "coord": [
+        45.247464,
+        19.854042
+      ],
+      "region": "eunuts3:RS123"
+    },
+    {
+      "id": "subotica",
+      "name": "Subotica",
+      "city": "geon:3189595",
+      "region": "eunuts3:RS125",
+      "coord": [
+        46.111838,
+        19.650746
+      ]
+    },
+    {
+      "id": "zrenjanin",
+      "name": "Zrenjanin",
+      "city": "geon:783814",
+      "region": "eunuts3:RS126",
+      "coord": [
+        45.379583,
+        20.382006
+      ]
+    },
+    {
+      "id": "sombor",
+      "name": "Sombor",
+      "city": "geon:3190342",
+      "region": "eunuts3:RS121",
+      "coord": [
+        45.76817,
+        19.122061
+      ]
+    }
+  ]
+}

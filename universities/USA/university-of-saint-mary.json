@@ -1,0 +1,19 @@
+{
+  "id": "university-of-saint-mary",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Saint Mary",
+  "address": "4100 S 4th St\nLeavenworth\nKS\n66048-5082",
+  "city": "geon:4274305",
+  "coord": [
+    39.279396,
+    -94.906743
+  ],
+  "alternativeNames": [
+    "University of St. Mary, University of St Mary"
+  ],
+  "web": "www.stmary.edu/",
+  "references": [
+    "usunitid:155812",
+    "opeid:00194300"
+  ]
+}

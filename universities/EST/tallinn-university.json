@@ -1,0 +1,55 @@
+{
+  "id": "tallinn-university",
+  "name": "Tallinn University",
+  "nameLocal": "Tallinna Ülikool",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n10120",
+  "city": "geon:588409",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.438742,
+    24.771645
+  ],
+  "founded": "2005",
+  "web": "http://www.tlu.ee",
+  "references": [
+    "eter:EE0003",
+    "ror:https://ror.org/05mey9k78",
+    "whed:IAU-016121"
+  ],
+  "approximatePopulation": 6826,
+  "shortName": "TLÜ/TU",
+  "campuses": [
+    {
+      "id": "tallinn",
+      "type": "primary",
+      "name": "Tallinn",
+      "city": "geon:588409",
+      "coord": [
+        59.438742,
+        24.771645
+      ],
+      "region": "eunuts3:EE001"
+    },
+    {
+      "id": "rakvere",
+      "name": "Rakvere",
+      "city": "geon:589165",
+      "region": "eunuts3:EE009",
+      "coord": [
+        59.346153,
+        26.355252
+      ]
+    },
+    {
+      "id": "haapsalu",
+      "name": "Haapsalu",
+      "city": "geon:592225",
+      "region": "eunuts3:EE004",
+      "coord": [
+        58.935441,
+        23.541648
+      ]
+    }
+  ]
+}

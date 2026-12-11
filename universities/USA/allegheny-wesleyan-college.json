@@ -1,0 +1,16 @@
+{
+  "id": "allegheny-wesleyan-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Allegheny Wesleyan College",
+  "address": "2161 Woodsdale Rd\nSalem\nOH\n44460-9598",
+  "city": "geon:5170511",
+  "coord": [
+    40.86722,
+    -80.861232
+  ],
+  "web": "awc.edu/",
+  "references": [
+    "usunitid:200873",
+    "opeid:03457300"
+  ]
+}

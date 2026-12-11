@@ -1,0 +1,21 @@
+{
+  "id": "cuny-bernard-m-baruch-college",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY Bernard M Baruch College",
+  "address": "One Bernard Baruch Way (55 Lexington Ave at 24th St)\nNew York\nNY\n10010",
+  "city": "geon:5128581",
+  "coord": [
+    40.740238,
+    -73.983417
+  ],
+  "alternativeNames": [
+    "Baruch",
+    "Baruch College"
+  ],
+  "web": "www.baruch.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190512",
+    "opeid:00727300"
+  ]
+}

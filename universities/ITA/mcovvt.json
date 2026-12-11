@@ -1,0 +1,20 @@
+{
+  "id": "mcovvt",
+  "name": "Music Conservatory of VIBO VALENTIA \"Fausto Torrefranca\"",
+  "nameLocal": "Conservatorio di VIBO VALENTIA \"Fausto Torrefranca\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Vibo Valentia\n89900",
+  "city": "geon:2522776",
+  "region": "eunuts3:ITF64",
+  "coord": [
+    38.672012,
+    16.104648
+  ],
+  "founded": "1970",
+  "web": "http://www.conservatoriovibovalentia.it",
+  "references": [
+    "eter:IT0194",
+    "ror:https://ror.org/00r1gaq76"
+  ],
+  "approximatePopulation": 339
+}

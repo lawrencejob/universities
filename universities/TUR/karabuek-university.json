@@ -1,0 +1,22 @@
+{
+  "id": "karabuek-university",
+  "name": "Karabük University",
+  "nameLocal": "Karabük Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Karabük\n78050",
+  "city": "geon:744562",
+  "region": "eunuts3:TR812",
+  "coord": [
+    41.216102,
+    32.651636
+  ],
+  "founded": "2007",
+  "web": "https://www.karabuk.edu.tr/en/",
+  "references": [
+    "eter:TR0063",
+    "ror:https://ror.org/04wy7gp54",
+    "whed:IAU-010126"
+  ],
+  "approximatePopulation": 45446,
+  "shortName": "KBU"
+}

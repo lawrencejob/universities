@@ -1,0 +1,21 @@
+{
+  "id": "zonguldak-buelent-ecevit-university",
+  "name": "Zonguldak Bülent Ecevit University",
+  "nameLocal": "Zonguldak Bülent Ecevit Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Zonguldak\n67100",
+  "city": "geon:737022",
+  "region": "eunuts3:TR811",
+  "coord": [
+    41.451361,
+    31.763046
+  ],
+  "founded": "1992",
+  "web": "https://en.beun.edu.tr",
+  "references": [
+    "eter:TR0027",
+    "ror:https://ror.org/01dvabv26",
+    "whed:IAU-021859"
+  ],
+  "approximatePopulation": 33496
+}

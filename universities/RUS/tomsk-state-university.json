@@ -4,7 +4,7 @@
   "shortName": "TSU",
   "web": "https://tsu.ru",
   "founded": "1880",
-  "approximatePopulaton": 7798,
+  "approximatePopulation": 7798,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1489425"
 }

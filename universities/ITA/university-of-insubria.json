@@ -1,0 +1,45 @@
+{
+  "id": "university-of-insubria",
+  "name": "University of Insubria",
+  "nameLocal": "Università degli Studi INSUBRIA Varese-Como",
+  "countryIsoAlpha3": "ITA",
+  "address": "Varese\n21100",
+  "city": "geon:3164699",
+  "region": "eunuts3:ITC41",
+  "coord": [
+    45.81303,
+    8.828823
+  ],
+  "founded": "1998",
+  "web": "http://www.uninsubria.it",
+  "references": [
+    "eter:IT0090",
+    "ror:https://ror.org/00s409261",
+    "whed:IAU-018762"
+  ],
+  "approximatePopulation": 12342,
+  "shortName": "UNINSUBRIA",
+  "campuses": [
+    {
+      "id": "varese",
+      "type": "primary",
+      "name": "Varese",
+      "city": "geon:3164699",
+      "coord": [
+        45.81303,
+        8.828823
+      ],
+      "region": "eunuts3:ITC41"
+    },
+    {
+      "id": "como",
+      "name": "Como",
+      "city": "geon:3178229",
+      "region": "eunuts3:ITC42",
+      "coord": [
+        45.802751,
+        9.080687
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "east-tennessee-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "East Tennessee State University",
+  "address": "1276 Gilbreath Drive\nJohnson City\nTN\n37614",
+  "city": "geon:4633419",
+  "coord": [
+    36.301643,
+    -82.366954
+  ],
+  "alternativeNames": [
+    "ETSU"
+  ],
+  "web": "https://www.etsu.edu/",
+  "references": [
+    "usunitid:220075",
+    "opeid:00348700"
+  ]
+}

@@ -4,14 +4,14 @@
   "shortName": "UOG",
   "web": "https://gla.ac.uk",
   "founded": "1451",
-  "approximatePopulaton": 26355,
+  "approximatePopulation": 26355,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     55.87217,
     -4.28831
   ],
-  "city": "glasgow",
+  "city": "geon:2648579",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",

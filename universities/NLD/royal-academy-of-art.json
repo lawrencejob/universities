@@ -1,0 +1,22 @@
+{
+  "id": "royal-academy-of-art",
+  "name": "Royal Academy of Art",
+  "nameLocal": "Koninklijke Academie van Beeldende Kunsten",
+  "countryIsoAlpha3": "NLD",
+  "address": "Den Haag\n2514 AN",
+  "city": "geon:2747373",
+  "region": "eunuts3:NL332",
+  "coord": [
+    52.08164,
+    4.319411
+  ],
+  "founded": "1990",
+  "web": "http://www.kabk.nl",
+  "references": [
+    "eter:NL0048",
+    "ror:https://ror.org/00490vc18",
+    "whed:IAU-007472"
+  ],
+  "approximatePopulation": 1659,
+  "shortName": "KABK"
+}

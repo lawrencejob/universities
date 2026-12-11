@@ -1,0 +1,21 @@
+{
+  "id": "dogus-university",
+  "name": "Doğuş University",
+  "nameLocal": "Doğuş Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34722",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.000388,
+    29.047765
+  ],
+  "founded": "1997",
+  "web": "https://www.dogus.edu.tr/",
+  "references": [
+    "eter:TR0117",
+    "ror:https://ror.org/0272rjm42",
+    "whed:IAU-003879"
+  ],
+  "approximatePopulation": 10688
+}

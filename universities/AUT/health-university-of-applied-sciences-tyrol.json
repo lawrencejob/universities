@@ -1,0 +1,22 @@
+{
+  "id": "health-university-of-applied-sciences-tyrol",
+  "name": "Health University of Applied Sciences Tyrol",
+  "nameLocal": "FHG – Zentrum für Gesundheitsberufe Tirol GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Innsbruck\n6020",
+  "city": "geon:2775220",
+  "region": "eunuts3:AT332",
+  "coord": [
+    47.258669,
+    11.379587
+  ],
+  "founded": "2006",
+  "web": "https://www.fhg-tirol.ac.at/page.cfm?vpath=fachhochschule/aktuell",
+  "references": [
+    "eter:AT0060",
+    "ror:https://ror.org/00b063968",
+    "whed:IAU-023175"
+  ],
+  "approximatePopulation": 1439,
+  "shortName": "FHG"
+}

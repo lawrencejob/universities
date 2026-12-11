@@ -1,0 +1,19 @@
+{
+  "id": "colby-sawyer-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Colby-Sawyer College",
+  "address": "541 Main St\nNew London\nNH\n03257-7835",
+  "city": "New London",
+  "coord": [
+    43.411663,
+    -71.975805
+  ],
+  "alternativeNames": [
+    "Colby-Sawyer"
+  ],
+  "web": "www.colby-sawyer.edu/",
+  "references": [
+    "usunitid:182634",
+    "opeid:00257200"
+  ]
+}

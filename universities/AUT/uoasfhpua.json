@@ -1,0 +1,64 @@
+{
+  "id": "uoasfhpua",
+  "name": "University of Applied Sciences for Health Professions Upper Austria",
+  "nameLocal": "FH Gesundheitsberufe Oberösterreich",
+  "countryIsoAlpha3": "AUT",
+  "address": "Linz\n4020",
+  "city": "geon:2772400",
+  "region": "eunuts3:AT312",
+  "coord": [
+    48.302102,
+    14.310824
+  ],
+  "founded": "2010",
+  "web": "http://www.fh-gesundheitsberufe.at/",
+  "references": [
+    "eter:AT0070",
+    "ror:https://ror.org/01jwm2188",
+    "whed:IAU-023177"
+  ],
+  "approximatePopulation": 1637,
+  "campuses": [
+    {
+      "id": "linz",
+      "type": "primary",
+      "name": "Linz",
+      "city": "geon:2772400",
+      "coord": [
+        48.302102,
+        14.310824
+      ],
+      "region": "eunuts3:AT312"
+    },
+    {
+      "id": "reid",
+      "name": "Reid",
+      "city": "geon:2767471",
+      "region": "eunuts3:AT311",
+      "coord": [
+        48.210644,
+        13.493222
+      ]
+    },
+    {
+      "id": "steyr",
+      "name": "Steyr",
+      "city": "geon:2764359",
+      "region": "eunuts3:AT314",
+      "coord": [
+        48.044525,
+        14.394074
+      ]
+    },
+    {
+      "id": "voecklabruck",
+      "name": "Vöcklabruck",
+      "city": "geon:3233832",
+      "region": "eunuts3:AT315",
+      "coord": [
+        48.00276,
+        13.639238
+      ]
+    }
+  ]
+}

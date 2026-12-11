@@ -1,0 +1,16 @@
+{
+  "id": "boise-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Boise Bible College",
+  "address": "8695 W Marigold St\nBoise\nID\n83714-1220",
+  "city": "geon:5586437",
+  "coord": [
+    43.658651,
+    -116.291321
+  ],
+  "web": "https://boisebible.edu/",
+  "references": [
+    "usunitid:142090",
+    "opeid:02234500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pathways-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pathways College",
+  "address": "320 N. Halstead St. Suite 215\nPasadena\nCA\n91107",
+  "city": "geon:5381396",
+  "coord": [
+    34.152285,
+    -118.078697
+  ],
+  "web": "https://www.pathwayscollege.org/",
+  "references": [
+    "usunitid:495916",
+    "opeid:04295300"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "pontifical-urban-university",
+  "name": "Pontifical Urban University",
+  "nameLocal": "Pontificia Università Urbaniana",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00165",
+  "city": "geon:6691831",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.899444,
+    12.459722
+  ],
+  "founded": "1627",
+  "web": "https://www.urbaniana.edu/Urbaniana/Default.aspx",
+  "references": [
+    "eter:VA0006",
+    "ror:https://ror.org/01yjpt684",
+    "whed:IAU-013679"
+  ],
+  "shortName": "PUU"
+}

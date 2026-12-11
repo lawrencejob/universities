@@ -1,0 +1,22 @@
+{
+  "id": "universita-della-svizzera-italiana",
+  "name": "Università della Svizzera italiana",
+  "nameLocal": "Università della Svizzera italiana",
+  "countryIsoAlpha3": "CHE",
+  "address": "Lugano\n6900",
+  "city": "geon:2659836",
+  "region": "eunuts3:CH070",
+  "coord": [
+    46.010731,
+    8.958132
+  ],
+  "founded": "1996",
+  "web": "http://www.usi.ch",
+  "references": [
+    "eter:CH0010",
+    "ror:https://ror.org/03c4atk17",
+    "whed:IAU-018812"
+  ],
+  "approximatePopulation": 3007,
+  "shortName": "USI"
+}

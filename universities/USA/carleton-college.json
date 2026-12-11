@@ -1,0 +1,16 @@
+{
+  "id": "carleton-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Carleton College",
+  "address": "One North College Street\nNorthfield\nMN\n55057",
+  "city": "geon:5039675",
+  "coord": [
+    44.462318,
+    -93.154666
+  ],
+  "web": "https://www.carleton.edu/",
+  "references": [
+    "usunitid:173258",
+    "opeid:00234000"
+  ]
+}

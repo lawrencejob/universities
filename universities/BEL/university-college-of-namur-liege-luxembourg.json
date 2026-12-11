@@ -1,0 +1,85 @@
+{
+  "id": "university-college-of-namur-liege-luxembourg",
+  "name": "University College of Namur - Liège - Luxembourg",
+  "nameLocal": "Haute Ecole de Namur-Liège-Luxembourg",
+  "countryIsoAlpha3": "BEL",
+  "address": "Namur\n5002",
+  "city": "geon:2790471",
+  "region": "eunuts3:BE352",
+  "coord": [
+    50.4733734,
+    4.854954
+  ],
+  "founded": "2011",
+  "web": "http://www.henallux.be/",
+  "references": [
+    "eter:BE0088",
+    "ror:https://ror.org/051e52h07",
+    "whed:IAU-007070"
+  ],
+  "approximatePopulation": 6949,
+  "shortName": "HENaLLux",
+  "campuses": [
+    {
+      "id": "namur",
+      "type": "primary",
+      "name": "Namur",
+      "city": "geon:2790471",
+      "coord": [
+        50.4733734,
+        4.854954
+      ],
+      "region": "eunuts3:BE352"
+    },
+    {
+      "id": "arlon",
+      "name": "Arlon",
+      "city": "geon:2803073",
+      "region": "eunuts3:BE341",
+      "coord": [
+        49.6891565,
+        5.822285
+      ]
+    },
+    {
+      "id": "bastogne",
+      "name": "Bastogne",
+      "city": "geon:2802583",
+      "region": "eunuts3:BE342",
+      "coord": [
+        50.0019472,
+        5.7169586
+      ]
+    },
+    {
+      "id": "marche-en-famenne",
+      "name": "Marche-en-Famenne",
+      "city": "geon:2791744",
+      "region": "eunuts3:BE343",
+      "coord": [
+        50.2287805,
+        5.3355689
+      ]
+    },
+    {
+      "id": "liege",
+      "name": "Liège",
+      "city": "geon:2792413",
+      "region": "eunuts3:BE332",
+      "coord": [
+        50.6083372,
+        5.5133344
+      ]
+    },
+    {
+      "id": "la-tour",
+      "name": "La Tour",
+      "city": "geon:2784555",
+      "region": "eunuts3:BE345",
+      "coord": [
+        49.5742179,
+        5.5520171
+      ]
+    }
+  ]
+}

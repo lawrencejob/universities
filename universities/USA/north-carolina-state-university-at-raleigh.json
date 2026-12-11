@@ -1,0 +1,24 @@
+{
+  "id": "north-carolina-state-university-at-raleigh",
+  "countryIsoAlpha3": "USA",
+  "name": "North Carolina State University at Raleigh",
+  "address": "2101 Hillsborough Street\nRaleigh\nNC\n27695-7001",
+  "city": "geon:4487042",
+  "coord": [
+    35.785111,
+    -78.674517
+  ],
+  "alternativeNames": [
+    "NC State University",
+    "NC State",
+    "N C State University",
+    "N C State",
+    "NCSU"
+  ],
+  "web": "www.ncsu.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199193",
+    "opeid:00297200"
+  ]
+}

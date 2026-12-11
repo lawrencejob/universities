@@ -1,0 +1,16 @@
+{
+  "id": "providence-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Providence College",
+  "address": "1 Cunningham Square\nProvidence\nRI\n02918-0001",
+  "city": "geon:5224151",
+  "coord": [
+    41.842742,
+    -71.437446
+  ],
+  "web": "www.providence.edu/",
+  "references": [
+    "usunitid:217402",
+    "opeid:00340600"
+  ]
+}

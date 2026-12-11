@@ -1,0 +1,44 @@
+{
+  "id": "ferdinand-porsche-fern-fh-studiengaenge",
+  "name": "Ferdinand Porsche Fern FH-Studiengänge",
+  "nameLocal": "FFH Gesellschaft zur Erhaltung und Durchführung von Fachhochschul-Studiengängen mbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Wiener Neustadt\n2700",
+  "city": "geon:2761353",
+  "region": "eunuts3:AT122",
+  "coord": [
+    47.812814,
+    16.23836
+  ],
+  "founded": "2006",
+  "web": "http://www.fernfh.at/",
+  "references": [
+    "eter:AT0061",
+    "whed:IAU-023176"
+  ],
+  "approximatePopulation": 882,
+  "shortName": "FFH",
+  "campuses": [
+    {
+      "id": "wiener-neustadt",
+      "type": "primary",
+      "name": "Wiener Neustadt",
+      "city": "geon:2761353",
+      "coord": [
+        47.812814,
+        16.23836
+      ],
+      "region": "eunuts3:AT122"
+    },
+    {
+      "id": "vienna",
+      "name": "Vienna",
+      "city": "geon:2761369",
+      "region": "eunuts3:AT130",
+      "coord": [
+        48.196792,
+        16.346141
+      ]
+    }
+  ]
+}

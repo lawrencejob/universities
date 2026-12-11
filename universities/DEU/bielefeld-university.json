@@ -1,23 +1,21 @@
 {
   "id": "bielefeld-university",
   "name": "Bielefeld University",
-  "shortName": "Bielefeld U",
-  "web": "https://uni-bielefeld.de",
-  "founded": "1969",
-  "approximatePopulaton": 25015,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    52.03542,
-    8.49633
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universität Bielefeld",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Bielefeld, Northrhine-Westphalia",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Bielefeld\n33615",
+  "city": "geon:2949186",
+  "region": "eunuts3:DEA41",
+  "coord": [
+    52.03792,
+    8.494556
+  ],
+  "founded": "1969",
+  "web": "http://www.uni-bielefeld.de",
+  "references": [
+    "eter:DE0070",
+    "ror:https://ror.org/02hpadn98",
+    "whed:IAU-019317"
+  ],
+  "approximatePopulation": 23664
 }

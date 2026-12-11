@@ -1,0 +1,23 @@
+{
+  "id": "valdosta-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Valdosta State University",
+  "address": "1500 N Patterson St\nValdosta\nGA\n31698",
+  "city": "geon:4228147",
+  "coord": [
+    30.847402,
+    -83.289282
+  ],
+  "alternativeNames": [
+    "VSU",
+    "Valdosta State",
+    "Valdosta State College",
+    "V-State"
+  ],
+  "web": "www.valdosta.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:141264",
+    "opeid:00159900"
+  ]
+}

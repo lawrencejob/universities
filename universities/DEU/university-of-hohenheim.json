@@ -1,0 +1,21 @@
+{
+  "id": "university-of-hohenheim",
+  "name": "University of Hohenheim",
+  "nameLocal": "Universität Hohenheim",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70599",
+  "city": "geon:2825297",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.711712,
+    9.211786
+  ],
+  "founded": "1818",
+  "web": "http://www.uni-hohenheim.de",
+  "references": [
+    "eter:DE0003",
+    "ror:https://ror.org/00b1c9541",
+    "whed:IAU-019342"
+  ],
+  "approximatePopulation": 8182
+}

@@ -1,0 +1,19 @@
+{
+  "id": "miomecvat",
+  "name": "Music Institute of MODENA e CARPI \"Orazio Vecchi - Antonio Tonelli\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di MODENA e CARPI \"Orazio Vecchi - Antonio Tonelli\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Modena\n41121",
+  "city": "geon:3173331",
+  "region": "eunuts3:ITH54",
+  "coord": [
+    44.647204,
+    10.9301
+  ],
+  "founded": "2006",
+  "web": "http://www.comune.modena.it/oraziovecchi",
+  "references": [
+    "eter:IT0245"
+  ],
+  "approximatePopulation": 145
+}

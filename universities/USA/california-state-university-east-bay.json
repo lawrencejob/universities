@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-east-bay",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-East Bay",
+  "address": "25800 Carlos Bee Blvd\nHayward\nCA\n94542",
+  "city": "geon:5355933",
+  "coord": [
+    37.657694,
+    -122.054135
+  ],
+  "alternativeNames": [
+    "Cal State East Bay"
+  ],
+  "web": "www.csueastbay.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110574",
+    "opeid:00113800"
+  ]
+}

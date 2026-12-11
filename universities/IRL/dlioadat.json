@@ -1,0 +1,23 @@
+{
+  "id": "dlioadat",
+  "name": "Dún Laoghaire Institute of Art, Design and Technology",
+  "nameLocal": "Dún Laoghaire Institute of Art, Design and Technology",
+  "countryIsoAlpha3": "IRL",
+  "address": "Dún Laoghaire\nA96 KH79",
+  "city": "geon:2964506",
+  "region": "eunuts3:IE061",
+  "coord": [
+    53.28111,
+    -6.155835
+  ],
+  "founded": "1979",
+  "web": "http://www.iadt.ie",
+  "references": [
+    "eter:IE0011",
+    "ror:https://ror.org/02dk7c653",
+    "whed:IAU-003927",
+    "eualliance:INT6037"
+  ],
+  "approximatePopulation": 2525,
+  "shortName": "IADT"
+}

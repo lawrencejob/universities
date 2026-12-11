@@ -1,0 +1,46 @@
+{
+  "id": "technological-university-dublin",
+  "name": "Technological University Dublin",
+  "nameLocal": "Technological University Dublin",
+  "countryIsoAlpha3": "IRL",
+  "address": "Dublin\nD07 H97W",
+  "city": "geon:2964574",
+  "region": "eunuts3:IE061",
+  "coord": [
+    53.337144,
+    -6.268237
+  ],
+  "founded": "2019",
+  "web": "https://tudublin.ie/",
+  "references": [
+    "eter:IE0028",
+    "ror:https://ror.org/04t0qbt32",
+    "whed:IAU-007852-007853",
+    "eualliance:INT6036"
+  ],
+  "approximatePopulation": 25050,
+  "shortName": "TU Dublin",
+  "campuses": [
+    {
+      "id": "dublin",
+      "type": "primary",
+      "name": "Dublin",
+      "city": "geon:2964574",
+      "coord": [
+        53.337144,
+        -6.268237
+      ],
+      "region": "eunuts3:IE061"
+    },
+    {
+      "id": "dublin2",
+      "name": "Dublin",
+      "city": "geon:2964574",
+      "region": "eunuts3:IE061",
+      "coord": [
+        53.291058,
+        -6.362994
+      ]
+    }
+  ]
+}

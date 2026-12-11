@@ -1,0 +1,22 @@
+{
+  "id": "university-of-kiel",
+  "name": "University of Kiel",
+  "nameLocal": "Christian-Albrechts-Universität zu Kiel",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kiel\n24118",
+  "city": "geon:2891122",
+  "region": "eunuts3:DEF02",
+  "coord": [
+    54.345986,
+    10.114694
+  ],
+  "founded": "1665",
+  "web": "http://www.uni-kiel.de",
+  "references": [
+    "eter:DE0105",
+    "ror:https://ror.org/04v76ef78",
+    "whed:IAU-002794",
+    "eualliance:INT6013"
+  ],
+  "approximatePopulation": 26010
+}

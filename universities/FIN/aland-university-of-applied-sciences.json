@@ -1,0 +1,19 @@
+{
+  "id": "aland-university-of-applied-sciences",
+  "name": "Åland University of Applied Sciences",
+  "nameLocal": "Högskolan på Åland",
+  "countryIsoAlpha3": "ALA",
+  "address": "Maarianhamina - Mariehamn\n22111",
+  "city": "geon:3041732",
+  "region": "eunuts3:FI200",
+  "coord": [
+    60.103478,
+    19.928545
+  ],
+  "founded": "2003",
+  "web": "http://www.ha.ax/text.con?iPage=28&iLan=1",
+  "references": [
+    "eter:FI0031"
+  ],
+  "approximatePopulation": 543
+}

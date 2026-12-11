@@ -1,0 +1,55 @@
+{
+  "id": "san-jorge-university",
+  "name": "San Jorge University",
+  "nameLocal": "Universidad San Jorge",
+  "countryIsoAlpha3": "ESP",
+  "address": "Zaragoza\n50830",
+  "city": "geon:3104324",
+  "region": "eunuts3:ES243",
+  "coord": [
+    41.756273,
+    -0.834215
+  ],
+  "founded": "2005",
+  "web": "https://www.usj.es/",
+  "references": [
+    "eter:ES0070",
+    "ror:https://ror.org/01wbg2c90",
+    "whed:IAU-018328"
+  ],
+  "approximatePopulation": 2725,
+  "shortName": "USJ",
+  "campuses": [
+    {
+      "id": "zaragoza",
+      "type": "primary",
+      "name": "Zaragoza",
+      "city": "geon:3104324",
+      "coord": [
+        41.756273,
+        -0.834215
+      ],
+      "region": "eunuts3:ES243"
+    },
+    {
+      "id": "huesca",
+      "name": "Huesca",
+      "city": "geon:3120514",
+      "region": "eunuts3:ES241",
+      "coord": [
+        42.119142,
+        -0.470329
+      ]
+    },
+    {
+      "id": "a-coruna",
+      "name": "A Coruña",
+      "city": "geon:3119841",
+      "region": "eunuts3:ES113",
+      "coord": [
+        43.319179,
+        -8.427438
+      ]
+    }
+  ]
+}

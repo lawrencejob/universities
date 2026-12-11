@@ -1,0 +1,22 @@
+{
+  "id": "open-university-of-madrid-udima",
+  "name": "Open University of Madrid (UDIMA)",
+  "nameLocal": "Universidad a Distancia de Madrid (UDIMA)",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28420",
+  "city": "geon:3117735",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.609535,
+    -3.974889
+  ],
+  "founded": "2006",
+  "web": "http://www.udima.es",
+  "references": [
+    "eter:ES0049",
+    "ror:https://ror.org/01r9skd65",
+    "whed:IAU-017110"
+  ],
+  "approximatePopulation": 7862,
+  "shortName": "UDIMA"
+}

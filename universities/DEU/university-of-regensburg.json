@@ -1,0 +1,22 @@
+{
+  "id": "university-of-regensburg",
+  "name": "University of Regensburg",
+  "nameLocal": "Universität Regensburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Regensburg\n93053",
+  "city": "geon:2849483",
+  "region": "eunuts3:DE232",
+  "coord": [
+    48.998083,
+    12.095169
+  ],
+  "founded": "1962",
+  "web": "http://www.uni-regensburg.de",
+  "references": [
+    "eter:DE0026",
+    "ror:https://ror.org/01eezs655",
+    "whed:IAU-019363"
+  ],
+  "approximatePopulation": 20490,
+  "shortName": "UR"
+}

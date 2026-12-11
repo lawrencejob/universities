@@ -1,0 +1,16 @@
+{
+  "id": "miami-university-hamilton",
+  "countryIsoAlpha3": "USA",
+  "name": "Miami University-Hamilton",
+  "address": "1601 University Blvd\nHamilton\nOH\n45011",
+  "city": "geon:4513575",
+  "coord": [
+    39.377448,
+    -84.563385
+  ],
+  "web": "miamioh.edu/regionals/",
+  "references": [
+    "usunitid:204006",
+    "opeid:00307702"
+  ]
+}

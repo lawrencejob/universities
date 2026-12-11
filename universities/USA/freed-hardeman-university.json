@@ -1,0 +1,16 @@
+{
+  "id": "freed-hardeman-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Freed-Hardeman University",
+  "address": "158 E Main St\nHenderson\nTN\n38340-2399",
+  "city": "geon:4628695",
+  "coord": [
+    35.440611,
+    -88.637964
+  ],
+  "web": "www.fhu.edu/",
+  "references": [
+    "usunitid:220215",
+    "opeid:00349200"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "tffvg",
+  "name": "Thüringer Fachhochschule für öffentliche Verwaltung Gotha",
+  "nameLocal": "Thüringer Fachhochschule für öffentliche Verwaltung Gotha",
+  "countryIsoAlpha3": "DEU",
+  "address": "Gotha\n99867",
+  "city": "geon:2918752",
+  "region": "eunuts3:DEG0C",
+  "coord": [
+    50.941701,
+    10.710844
+  ],
+  "founded": "1994",
+  "web": "https://www.thueringen.de/th3/vfhs/",
+  "references": [
+    "eter:DE0410"
+  ],
+  "approximatePopulation": 507,
+  "shortName": "BZ Gotha"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-hagen",
+  "name": "University of Hagen",
+  "nameLocal": "Fernuniversität in Hagen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hagen\n58097",
+  "city": "geon:2912621",
+  "region": "eunuts3:DEA53",
+  "coord": [
+    51.377463,
+    7.492176
+  ],
+  "founded": "1974",
+  "web": "http://www.fernuni-hagen.de",
+  "references": [
+    "eter:DE0076",
+    "ror:https://ror.org/04tkkr536",
+    "whed:IAU-006330"
+  ],
+  "approximatePopulation": 68532,
+  "shortName": "FeU"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "gwynedd-mercy-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Gwynedd Mercy University",
+  "address": "1325 Sumneytown Pike\nGwynedd Valley\nPA\n19437-0901",
+  "city": "geon:4560349",
+  "coord": [
+    40.202804,
+    -75.236601
+  ],
+  "web": "https://www.gmercyu.edu/",
+  "references": [
+    "usunitid:212832",
+    "opeid:00327000"
+  ]
+}

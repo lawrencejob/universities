@@ -1,23 +1,46 @@
 {
   "id": "vilnius-university",
   "name": "Vilnius University",
-  "shortName": "VU",
-  "web": "https://vu.lt",
-  "founded": "1579",
-  "approximatePopulaton": 16216,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    54.68259,
-    25.28765
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Vilniaus universitetas",
   "countryIsoAlpha3": "LTU",
-  "nearestCity": "Vilnius",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Vilnius\n1513",
+  "city": "geon:593116",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.682678,
+    25.286769
+  ],
+  "founded": "1579",
+  "web": "http://www.vu.lt",
+  "references": [
+    "eter:LT0001",
+    "ror:https://ror.org/03nadee84",
+    "whed:IAU-020892",
+    "eualliance:INT6002"
+  ],
+  "approximatePopulation": 17538,
+  "shortName": "VU",
+  "campuses": [
+    {
+      "id": "vilnius",
+      "type": "primary",
+      "name": "Vilnius",
+      "city": "geon:593116",
+      "coord": [
+        54.682678,
+        25.286769
+      ],
+      "region": "eunuts3:LT011"
+    },
+    {
+      "id": "kaunas",
+      "name": "Kaunas",
+      "city": "geon:598316",
+      "region": "eunuts3:LT022",
+      "coord": [
+        54.895576,
+        23.889035
+      ]
+    }
+  ]
 }

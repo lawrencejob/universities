@@ -1,0 +1,19 @@
+{
+  "id": "music-institute-of-ribera-ag-arturo-toscanini",
+  "name": "Music Institute of RIBERA (AG) \"Arturo Toscanini\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di RIBERA (AG) \"Arturo Toscanini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Ribera\n92016",
+  "city": "geon:2523619",
+  "region": "eunuts3:ITG14",
+  "coord": [
+    37.503406,
+    13.265392
+  ],
+  "founded": "2003",
+  "web": "http://www.istitutotoscanini.it",
+  "references": [
+    "eter:IT0247"
+  ],
+  "approximatePopulation": 195
+}

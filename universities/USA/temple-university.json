@@ -1,23 +1,19 @@
 {
   "id": "temple-university",
-  "name": "Temple University",
-  "shortName": "Temple",
-  "web": "https://temple.edu",
-  "founded": "1884",
-  "approximatePopulaton": 36398,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.98116,
-    -75.15532
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Philadelphia, PA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Temple University",
+  "address": "1801 North Broad Street\nPhiladelphia\nPA\n19122-6096",
+  "city": "geon:4560349",
+  "coord": [
+    39.980546,
+    -75.156859
+  ],
+  "alternativeNames": [
+    "Temple"
+  ],
+  "web": "www.temple.edu/",
+  "references": [
+    "usunitid:216339",
+    "opeid:00337100"
+  ]
 }

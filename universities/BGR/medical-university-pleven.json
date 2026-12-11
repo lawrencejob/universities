@@ -1,0 +1,22 @@
+{
+  "id": "medical-university-pleven",
+  "name": "Medical University - Pleven",
+  "nameLocal": "Медицински университет - Плевен",
+  "countryIsoAlpha3": "BGR",
+  "address": "Pleven\n5800",
+  "city": "geon:728203",
+  "region": "eunuts3:BG314",
+  "coord": [
+    43.410573,
+    24.626813
+  ],
+  "founded": "1974",
+  "web": "http://www.mu-pleven.bg/index.php?lang=en",
+  "references": [
+    "eter:BG0016",
+    "ror:https://ror.org/049ztct72",
+    "whed:IAU-011518"
+  ],
+  "approximatePopulation": 3130,
+  "shortName": "MU - Pleven"
+}

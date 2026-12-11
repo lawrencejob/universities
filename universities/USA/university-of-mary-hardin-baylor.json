@@ -1,0 +1,21 @@
+{
+  "id": "university-of-mary-hardin-baylor",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Mary Hardin-Baylor",
+  "address": "900 College St\nBelton\nTX\n76513-2599",
+  "city": "geon:4673425",
+  "coord": [
+    31.066793,
+    -97.463471
+  ],
+  "alternativeNames": [
+    "UMHB",
+    "MHB",
+    "Mary Hardin-Baylor"
+  ],
+  "web": "https://go.umhb.edu/",
+  "references": [
+    "usunitid:226471",
+    "opeid:00358800"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lake-erie-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lake Erie College",
+  "address": "391 W Washington St\nPainesville\nOH\n44077-3389",
+  "city": "geon:5166009",
+  "coord": [
+    41.717841,
+    -81.251817
+  ],
+  "alternativeNames": [
+    "LEC"
+  ],
+  "web": "www.lec.edu/",
+  "references": [
+    "usunitid:203580",
+    "opeid:00306600"
+  ]
+}

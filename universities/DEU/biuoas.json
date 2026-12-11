@@ -1,0 +1,19 @@
+{
+  "id": "biuoas",
+  "name": "Berlin International University of Applied Sciences",
+  "nameLocal": "Berlin International University of Applied Sciences",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10587",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.517188,
+    13.322596
+  ],
+  "founded": "2014",
+  "web": "https://www.berlin-international.de/",
+  "references": [
+    "eter:DE0468"
+  ],
+  "approximatePopulation": 420
+}

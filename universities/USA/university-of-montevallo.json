@@ -1,0 +1,16 @@
+{
+  "id": "university-of-montevallo",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Montevallo",
+  "address": "Station 6001\nMontevallo\nAL\n35115-6000",
+  "city": "geon:4076771",
+  "coord": [
+    33.10625,
+    -86.865099
+  ],
+  "web": "www.montevallo.edu/",
+  "references": [
+    "usunitid:101709",
+    "opeid:00100400"
+  ]
+}

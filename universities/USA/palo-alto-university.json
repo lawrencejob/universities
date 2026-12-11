@@ -1,0 +1,19 @@
+{
+  "id": "palo-alto-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Palo Alto University",
+  "address": "1791 Arastradero Rd\nPalo Alto\nCA\n94304-1337",
+  "city": "geon:5380748",
+  "coord": [
+    37.382216,
+    -122.187437
+  ],
+  "alternativeNames": [
+    "Pacific Graduate School of Psychology"
+  ],
+  "web": "www.paloaltou.edu/",
+  "references": [
+    "usunitid:120698",
+    "opeid:02138300"
+  ]
+}

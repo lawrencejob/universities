@@ -1,0 +1,16 @@
+{
+  "id": "ducocps",
+  "countryIsoAlpha3": "USA",
+  "name": "Drury University-College of Continuing Professional Studies",
+  "address": "900 North Benton Avenue\nSpringfield\nMO\n65802",
+  "city": "geon:4409896",
+  "coord": [
+    37.218523,
+    -93.286693
+  ],
+  "web": "www.drury.edu/go/",
+  "references": [
+    "usunitid:492801",
+    "opeid:00246100"
+  ]
+}

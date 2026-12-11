@@ -1,23 +1,45 @@
 {
   "id": "technical-university-of-cluj-napoca",
   "name": "Technical University of Cluj-Napoca",
-  "shortName": "UTCN",
-  "web": "https://admitereonline.utcluj.ro",
-  "founded": "2011",
-  "approximatePopulaton": 19136,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    46.77008,
-    23.58557
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universitatea Technică din Cluj-Napoca",
   "countryIsoAlpha3": "ROU",
-  "nearestCity": "Cluj-Napoca, Romania",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Cluj-Napoca\n400114",
+  "city": "geon:681290",
+  "region": "eunuts3:RO113",
+  "coord": [
+    46.769299,
+    23.585613
+  ],
+  "founded": "1953",
+  "web": "http://www.utcluj.ro",
+  "references": [
+    "eter:RO0009",
+    "ror:https://ror.org/03r8nwp71",
+    "whed:IAU-019468",
+    "eualliance:INT6036"
+  ],
+  "shortName": "UTCN",
+  "campuses": [
+    {
+      "id": "cluj-napoca",
+      "type": "primary",
+      "name": "Cluj-Napoca",
+      "city": "geon:681290",
+      "coord": [
+        46.769299,
+        23.585613
+      ],
+      "region": "eunuts3:RO113"
+    },
+    {
+      "id": "baia-mare",
+      "name": "Baia Mare",
+      "city": "geon:685826",
+      "region": "eunuts3:RO114",
+      "coord": [
+        47.660789,
+        23.544554
+      ]
+    }
+  ]
 }

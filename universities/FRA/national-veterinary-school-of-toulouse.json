@@ -1,0 +1,21 @@
+{
+  "id": "national-veterinary-school-of-toulouse",
+  "name": "National veterinary school of Toulouse",
+  "nameLocal": "École nationale vétérinaire de Toulouse",
+  "countryIsoAlpha3": "FRA",
+  "address": "Toulouse\n31076",
+  "city": "geon:2972315",
+  "region": "eunuts3:FRJ23",
+  "coord": [
+    43.6004478115,
+    1.38189816067
+  ],
+  "founded": "1828",
+  "web": "http://www.envt.fr/",
+  "references": [
+    "eter:FR0329",
+    "ror:https://ror.org/03m3gzv89",
+    "whed:IAU-004188"
+  ],
+  "shortName": "ENVT"
+}

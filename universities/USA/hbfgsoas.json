@@ -1,0 +1,17 @@
+{
+  "id": "hbfgsoas",
+  "countryIsoAlpha3": "USA",
+  "name": "Hazelden Betty Ford Graduate School of Addiction Studies",
+  "address": "15251 Pleasant Valley Rd\nCenter City\nMN\n55012-0011",
+  "city": "Center City",
+  "coord": [
+    45.375319,
+    -92.805285
+  ],
+  "web": "www.hazeldenbettyford.org/education/graduate-school-addiction-studies",
+  "system": "hfbog-200630",
+  "references": [
+    "usunitid:173683",
+    "opeid:04044300"
+  ]
+}

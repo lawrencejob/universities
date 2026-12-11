@@ -1,0 +1,22 @@
+{
+  "id": "suomatpas",
+  "name": "State University of Music and the Performing Arts Stuttgart",
+  "nameLocal": "Staatliche Hochschule für Musik und Darstellende Kunst Stuttgart",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70182",
+  "city": "geon:2825297",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.778458,
+    9.185934
+  ],
+  "founded": "1857",
+  "web": "https://www.hmdk-stuttgart.de/home/",
+  "references": [
+    "eter:DE0139",
+    "ror:https://ror.org/057qv9h29",
+    "whed:IAU-015810"
+  ],
+  "approximatePopulation": 873,
+  "shortName": "HMDK"
+}

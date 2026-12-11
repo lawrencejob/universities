@@ -1,0 +1,16 @@
+{
+  "id": "cem-college-bayamon",
+  "countryIsoAlpha3": "PRI",
+  "name": "CEM College-Bayamon",
+  "address": "25 Degetau St\nBayam�n\nPR\n00961",
+  "city": "geon:4562831",
+  "coord": [
+    18.398651,
+    -66.155406
+  ],
+  "web": "www.cemcollege.edu/",
+  "references": [
+    "usunitid:451741",
+    "opeid:02189103"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "van-yuezuencue-yil-university",
+  "name": "Van Yüzüncü Yıl University",
+  "nameLocal": "Van Yüzüncü Yıl Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Van\n65090",
+  "city": "geon:298117",
+  "region": "eunuts3:TRB21",
+  "coord": [
+    38.569891,
+    43.28908
+  ],
+  "founded": "1982",
+  "web": "https://www.yyu.edu.tr/",
+  "references": [
+    "eter:TR0103",
+    "ror:https://ror.org/041jyzp61",
+    "whed:IAU-021767"
+  ],
+  "approximatePopulation": 25148
+}

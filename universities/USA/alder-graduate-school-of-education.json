@@ -1,0 +1,16 @@
+{
+  "id": "alder-graduate-school-of-education",
+  "countryIsoAlpha3": "USA",
+  "name": "Alder Graduate School of Education",
+  "address": "2946 Broadway\nRedwood City\nCA\n94062",
+  "city": "geon:5386834",
+  "coord": [
+    37.486305,
+    -122.239258
+  ],
+  "web": "https://aldergse.edu/",
+  "references": [
+    "usunitid:495192",
+    "opeid:04287000"
+  ]
+}

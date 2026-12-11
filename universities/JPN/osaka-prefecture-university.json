@@ -4,7 +4,7 @@
   "shortName": "OPU",
   "web": "https://osakafu-u.ac.jp",
   "founded": "1949",
-  "approximatePopulaton": 7710,
+  "approximatePopulation": 7710,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1853909"
 }

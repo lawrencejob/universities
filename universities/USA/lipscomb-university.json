@@ -1,0 +1,19 @@
+{
+  "id": "lipscomb-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lipscomb University",
+  "address": "One University Park Drive\nNashville\nTN\n37204-3951",
+  "city": "geon:4644585",
+  "coord": [
+    36.106253,
+    -86.799791
+  ],
+  "alternativeNames": [
+    "David Lipscomb University  David Lipscomb  Lipscomb"
+  ],
+  "web": "https://www.lipscomb.edu/",
+  "references": [
+    "usunitid:219976",
+    "opeid:00348600"
+  ]
+}

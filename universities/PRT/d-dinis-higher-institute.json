@@ -1,0 +1,21 @@
+{
+  "id": "d-dinis-higher-institute",
+  "name": "D. Dinis Higher Institute",
+  "nameLocal": "Instituto Superior D. Dinis",
+  "countryIsoAlpha3": "PRT",
+  "address": "Marinha Grande\n2430-211",
+  "city": "geon:2266703",
+  "region": "eunuts3:PT16F",
+  "coord": [
+    39.740848,
+    -8.92652
+  ],
+  "founded": "2006",
+  "web": "http://www.isdom.pt",
+  "references": [
+    "eter:PT0120",
+    "ror:https://ror.org/04anjm411"
+  ],
+  "approximatePopulation": 253,
+  "shortName": "ISDOM"
+}

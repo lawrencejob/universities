@@ -1,23 +1,20 @@
 {
   "id": "florida-atlantic-university",
-  "name": "Florida Atlantic University",
-  "shortName": "FAU",
-  "web": "https://fau.edu",
-  "founded": "1961",
-  "approximatePopulaton": 24921,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    26.37633,
-    -80.10115
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Boca",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Florida Atlantic University",
+  "address": "777 Glades Rd, Administration Bldg., Room 339\nBoca Raton\nFL\n33431-0991",
+  "city": "geon:4148411",
+  "coord": [
+    26.372421,
+    -80.102978
+  ],
+  "alternativeNames": [
+    "FAU"
+  ],
+  "web": "www.fau.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:133669",
+    "opeid:00148100"
+  ]
 }

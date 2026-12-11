@@ -1,0 +1,16 @@
+{
+  "id": "college-unbound",
+  "countryIsoAlpha3": "USA",
+  "name": "College Unbound",
+  "address": "325 Public Street\nProvidence\nRI\n02905-2340",
+  "city": "geon:5224151",
+  "coord": [
+    41.80644,
+    -71.412848
+  ],
+  "web": "collegeunbound.edu/",
+  "references": [
+    "usunitid:493822",
+    "opeid:04283600"
+  ]
+}

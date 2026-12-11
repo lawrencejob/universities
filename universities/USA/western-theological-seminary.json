@@ -1,0 +1,16 @@
+{
+  "id": "western-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Theological Seminary",
+  "address": "101 E 13th St\nHolland\nMI\n49423-3622",
+  "city": "geon:4996248",
+  "coord": [
+    42.786246,
+    -86.10324
+  ],
+  "web": "www.westernsem.edu/",
+  "references": [
+    "usunitid:172705",
+    "opeid:00233100"
+  ]
+}

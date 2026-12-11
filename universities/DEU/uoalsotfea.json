@@ -1,0 +1,22 @@
+{
+  "id": "uoalsotfea",
+  "name": "University of Applied Labour Studies of the Federal Employment Agency",
+  "nameLocal": "Hochschule der Bundesagentur für Arbeit",
+  "countryIsoAlpha3": "DEU",
+  "address": "Mannheim\n68163",
+  "city": "geon:2873891",
+  "region": "eunuts3:DE126",
+  "coord": [
+    49.476232,
+    8.515584
+  ],
+  "founded": "2006",
+  "web": "http://www.HdBA.de",
+  "references": [
+    "eter:DE0193",
+    "ror:https://ror.org/02d89at43",
+    "whed:IAU-007377"
+  ],
+  "approximatePopulation": 2032,
+  "shortName": "HdBA"
+}

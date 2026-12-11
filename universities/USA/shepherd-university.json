@@ -1,0 +1,17 @@
+{
+  "id": "shepherd-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Shepherd University",
+  "address": "301 North King St\nShepherdstown\nWV\n25443",
+  "city": "Shepherdstown",
+  "coord": [
+    39.433071,
+    -77.804101
+  ],
+  "web": "www.shepherd.edu/",
+  "system": "wvhepc-154080",
+  "references": [
+    "usunitid:237792",
+    "opeid:00382200"
+  ]
+}

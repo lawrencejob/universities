@@ -1,0 +1,21 @@
+{
+  "id": "college-of-business-administration",
+  "name": "College of Business Administration",
+  "nameLocal": "Biznesa vadibas koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV -1010",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.959273,
+    24.10822
+  ],
+  "founded": "2003",
+  "web": "http://www.bvk.lv",
+  "references": [
+    "eter:LV0056",
+    "ror:https://ror.org/03x1zq178"
+  ],
+  "approximatePopulation": 1349,
+  "shortName": "BVK"
+}

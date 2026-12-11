@@ -1,0 +1,15 @@
+{
+  "id": "university-of-phoenix-utah",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Phoenix-Utah",
+  "address": "5373 S. Green Street\nSalt Lake City\nUT\n84123-4642",
+  "city": "geon:5780993",
+  "coord": [
+    40.653835,
+    -111.904474
+  ],
+  "references": [
+    "usunitid:380465",
+    "opeid:42098884"
+  ]
+}

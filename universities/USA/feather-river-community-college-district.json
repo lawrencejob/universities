@@ -1,0 +1,19 @@
+{
+  "id": "feather-river-community-college-district",
+  "countryIsoAlpha3": "USA",
+  "name": "Feather River Community College District",
+  "address": "570 Golden Eagle Ave\nQuincy\nCA\n95971-9124",
+  "city": "Quincy",
+  "coord": [
+    39.953101,
+    -120.973067
+  ],
+  "alternativeNames": [
+    "Feather River College"
+  ],
+  "web": "www.frc.edu/",
+  "references": [
+    "usunitid:114433",
+    "opeid:00859700"
+  ]
+}

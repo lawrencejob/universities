@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-media-arts",
+  "name": "Academy of Media Arts",
+  "nameLocal": "Kunsthochschule für Medien Köln",
+  "countryIsoAlpha3": "DEU",
+  "address": "Cologne\n50676",
+  "city": "geon:2886242",
+  "region": "eunuts3:DEA23",
+  "coord": [
+    50.932736,
+    6.960281
+  ],
+  "founded": "1990",
+  "web": "http://www.khm.de",
+  "references": [
+    "eter:DE0167",
+    "ror:https://ror.org/00f2wje32",
+    "whed:IAU-010619"
+  ],
+  "approximatePopulation": 370,
+  "shortName": "KHM"
+}

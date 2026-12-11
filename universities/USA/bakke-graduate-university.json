@@ -1,0 +1,19 @@
+{
+  "id": "bakke-graduate-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bakke Graduate University",
+  "address": "8515 Greenville Ave, Suite S206\nDallas\nTX\n75243-7039",
+  "city": "geon:4684888",
+  "coord": [
+    32.894605,
+    -96.753976
+  ],
+  "alternativeNames": [
+    "BGU"
+  ],
+  "web": "https://www.bgu.edu/",
+  "references": [
+    "usunitid:420705",
+    "opeid:03110800"
+  ]
+}

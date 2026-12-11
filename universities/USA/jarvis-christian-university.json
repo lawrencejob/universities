@@ -1,0 +1,19 @@
+{
+  "id": "jarvis-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Jarvis Christian University",
+  "address": "PR 7631, Hwy 80 E\nHawkins\nTX\n75765-1470",
+  "city": "Hawkins",
+  "coord": [
+    32.587942,
+    -95.181513
+  ],
+  "alternativeNames": [
+    "The Bulldogs"
+  ],
+  "web": "www.jarvis.edu/",
+  "references": [
+    "usunitid:225885",
+    "opeid:00363700"
+  ]
+}

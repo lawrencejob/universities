@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "liverpool-institute-for-performing-arts",
   "countryIsoAlpha3": "GBR",
   "name": "The Liverpool Institute for Performing Arts",
@@ -6,9 +7,11 @@
     53.399657,
     -2.972271
   ],
-  "city": "liverpool",
+  "city": "geon:2644210",
   "address": "Mount Street\nLiverpool\nL1 9HF\nUnited Kingdom",
   "email": "enquiries@lipa.ac.uk",
-  "UKPRN": "10003945",
-  "web": "https://www.lipa.ac.uk"
+  "web": "https://www.lipa.ac.uk",
+  "references": [
+    "ukprn:10003945"
+  ]
 }

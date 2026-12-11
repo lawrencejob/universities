@@ -1,0 +1,54 @@
+{
+  "id": "university-of-finance-and-management-in-bialystok",
+  "name": "University of Finance and Management in Białystok",
+  "nameLocal": "Wyższa Szkoła Finansów i Zarządzania w Białymstoku",
+  "countryIsoAlpha3": "POL",
+  "address": "Białystok\n15-472",
+  "city": "geon:776069",
+  "region": "eunuts3:PL841",
+  "coord": [
+    53.141376,
+    23.168135
+  ],
+  "founded": "1993",
+  "web": "http://www.wsfiz.edu.pl/",
+  "references": [
+    "eter:PL0290",
+    "ror:https://ror.org/01bdnyv65",
+    "whed:IAU-021425"
+  ],
+  "approximatePopulation": 1187,
+  "campuses": [
+    {
+      "id": "bialystok",
+      "type": "primary",
+      "name": "Białystok",
+      "city": "geon:776069",
+      "coord": [
+        53.141376,
+        23.168135
+      ],
+      "region": "eunuts3:PL841"
+    },
+    {
+      "id": "elk",
+      "name": "Ełk",
+      "city": "geon:772621",
+      "region": "eunuts3:PL623",
+      "coord": [
+        53.827454,
+        22.341429
+      ]
+    },
+    {
+      "id": "ostrow-mazowiecka",
+      "name": "Ostrów Mazowiecka",
+      "city": "geon:762850",
+      "region": "eunuts3:PL924",
+      "coord": [
+        52.80333,
+        21.902746
+      ]
+    }
+  ]
+}

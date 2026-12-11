@@ -1,0 +1,15 @@
+{
+  "id": "averett-university-non-traditional-programs",
+  "countryIsoAlpha3": "USA",
+  "name": "Averett University-Non-Traditional Programs",
+  "address": "420 W Main St\nDanville\nVA\n24541",
+  "city": "geon:4755280",
+  "coord": [
+    36.577287,
+    -79.413203
+  ],
+  "references": [
+    "usunitid:449931",
+    "opeid:00370200"
+  ]
+}

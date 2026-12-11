@@ -1,0 +1,20 @@
+{
+  "id": "aotaaasb",
+  "name": "Academy of Technical and Arts Applied Studies Belgrade",
+  "nameLocal": "Академија техничко-уметничких струковних студија Београд",
+  "countryIsoAlpha3": "SRB",
+  "address": "Novi Beograd\n11070",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.826404,
+    20.401387
+  ],
+  "founded": "2020",
+  "web": "http://atuss.edu.rs/en",
+  "references": [
+    "eter:RS0053"
+  ],
+  "approximatePopulation": 5926,
+  "shortName": "ATUSS"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-security-and-economics",
+  "name": "University of Security and Economics",
+  "nameLocal": "Висше училище по сигурност и икономика",
+  "countryIsoAlpha3": "BGR",
+  "address": "Plovdiv\n4000",
+  "city": "geon:728193",
+  "region": "eunuts3:BG421",
+  "coord": [
+    42.121311,
+    24.761049
+  ],
+  "founded": "2003",
+  "web": "https://www.vusi.bg/",
+  "references": [
+    "eter:BG0023",
+    "ror:https://ror.org/03athrm05",
+    "whed:IAU-024479"
+  ],
+  "approximatePopulation": 1618,
+  "shortName": "VUSI"
+}

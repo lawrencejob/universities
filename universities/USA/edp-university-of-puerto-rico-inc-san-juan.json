@@ -1,0 +1,20 @@
+{
+  "id": "edp-university-of-puerto-rico-inc-san-juan",
+  "countryIsoAlpha3": "PRI",
+  "name": "EDP University of Puerto Rico Inc-San Juan",
+  "address": "560 Ponce de Leon Ave.  Cr. Arroyo St.\nSan Juan\nPR\n00919-2303",
+  "city": "geon:4568127",
+  "coord": [
+    18.415375,
+    -66.055403
+  ],
+  "alternativeNames": [
+    "EDP University of PR Inc."
+  ],
+  "web": "www.edpuniversity.edu/",
+  "system": "euopri-200530",
+  "references": [
+    "usunitid:243832",
+    "opeid:02165100"
+  ]
+}

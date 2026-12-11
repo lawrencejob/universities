@@ -1,0 +1,19 @@
+{
+  "id": "academy-of-chinese-culture-and-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Academy of Chinese Culture and Health Sciences",
+  "address": "1600 Broadway, Ste. 200\nOakland\nCA\n94612",
+  "city": "geon:5378538",
+  "coord": [
+    37.805972,
+    -122.269839
+  ],
+  "alternativeNames": [
+    "ACCHS"
+  ],
+  "web": "www.acchs.edu/",
+  "references": [
+    "usunitid:108269",
+    "opeid:03288300"
+  ]
+}

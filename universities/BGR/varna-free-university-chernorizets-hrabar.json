@@ -1,0 +1,45 @@
+{
+  "id": "varna-free-university-chernorizets-hrabar",
+  "name": "Varna Free University \"Chernorizets Hrabar\"",
+  "nameLocal": "Варненски свободен университет \"Черноризец Храбър\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Varna\n9000",
+  "city": "geon:726050",
+  "region": "eunuts3:BG331",
+  "coord": [
+    43.257637,
+    28.027783
+  ],
+  "founded": "1991",
+  "web": "http://vfu.bg/en/",
+  "references": [
+    "eter:BG0009",
+    "ror:https://ror.org/00e97v486",
+    "whed:IAU-020831"
+  ],
+  "approximatePopulation": 4415,
+  "shortName": "VFU",
+  "campuses": [
+    {
+      "id": "varna",
+      "type": "primary",
+      "name": "Varna",
+      "city": "geon:726050",
+      "coord": [
+        43.257637,
+        28.027783
+      ],
+      "region": "eunuts3:BG331"
+    },
+    {
+      "id": "smolyan",
+      "name": "Smolyan",
+      "city": "geon:727030",
+      "region": "eunuts3:BG424",
+      "coord": [
+        41.575598,
+        24.718326
+      ]
+    }
+  ]
+}

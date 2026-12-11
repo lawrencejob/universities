@@ -4,7 +4,7 @@
   "shortName": "Mendeleev University",
   "web": "https://muctr.ru/en",
   "founded": "1880",
-  "approximatePopulaton": 5836,
+  "approximatePopulation": 5836,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "hampshire-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hampshire College",
+  "address": "893 West St\nAmherst\nMA\n01002-5001",
+  "city": "geon:4929022",
+  "coord": [
+    42.325852,
+    -72.531469
+  ],
+  "web": "www.hampshire.edu/",
+  "references": [
+    "usunitid:166018",
+    "opeid:00466100"
+  ]
+}

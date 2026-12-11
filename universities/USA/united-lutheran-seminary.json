@@ -1,0 +1,17 @@
+{
+  "id": "united-lutheran-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "United Lutheran Seminary",
+  "address": "61 Seminary Ridge\nGettysburg\nPA\n17325-1795",
+  "city": "geon:4558183",
+  "coord": [
+    39.831701,
+    -77.244111
+  ],
+  "web": "https://www.unitedlutheranseminary.edu/",
+  "system": "united-lutheran-seminary-201528",
+  "references": [
+    "usunitid:213631",
+    "opeid:00329100"
+  ]
+}

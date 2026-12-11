@@ -4,7 +4,7 @@
   "shortName": "SUSU",
   "web": "https://susu.ru",
   "founded": "1943",
-  "approximatePopulaton": 22313,
+  "approximatePopulation": 22313,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1508291"
 }

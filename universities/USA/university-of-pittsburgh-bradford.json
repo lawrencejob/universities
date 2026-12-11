@@ -1,0 +1,20 @@
+{
+  "id": "university-of-pittsburgh-bradford",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Pittsburgh-Bradford",
+  "address": "300 Campus Drive\nBradford\nPA\n16701",
+  "city": "geon:5181407",
+  "coord": [
+    41.943415,
+    -78.673701
+  ],
+  "alternativeNames": [
+    "Pitt-Bradford"
+  ],
+  "web": "www.upb.pitt.edu/",
+  "system": "university-of-pittsburgh-142070",
+  "references": [
+    "usunitid:215266",
+    "opeid:00337903"
+  ]
+}

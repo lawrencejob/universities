@@ -1,0 +1,16 @@
+{
+  "id": "loras-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Loras College",
+  "address": "1450 Alta Vista\nDubuque\nIA\n52004-0178",
+  "city": "geon:4854529",
+  "coord": [
+    42.503908,
+    -90.679023
+  ],
+  "web": "www.loras.edu/",
+  "references": [
+    "usunitid:153825",
+    "opeid:00187300"
+  ]
+}

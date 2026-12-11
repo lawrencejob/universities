@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-texas",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Texas",
+  "address": "11025 Equity Drive\nHouston\nTX\n77041",
+  "city": "geon:4699066",
+  "coord": [
+    29.838386,
+    -95.560414
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Houston Chamberlain College of Nursing-Pearland Chamberlain College of Nursing-Irving Chamberlain College of Nursing-San Antonio"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:466930",
+    "opeid:00638508"
+  ]
+}

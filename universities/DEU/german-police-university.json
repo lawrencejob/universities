@@ -1,0 +1,21 @@
+{
+  "id": "german-police-university",
+  "name": "German Police University",
+  "nameLocal": "Deutsche Hochschule der Polizei, Münster",
+  "countryIsoAlpha3": "DEU",
+  "address": "Münster\n48165",
+  "city": "geon:2867543",
+  "region": "eunuts3:DEA33",
+  "coord": [
+    51.898263,
+    7.645562
+  ],
+  "founded": "2006",
+  "web": "http://www.dhpol.de",
+  "references": [
+    "eter:DE0084",
+    "ror:https://ror.org/01h7vw195"
+  ],
+  "approximatePopulation": 461,
+  "shortName": "DHPol"
+}

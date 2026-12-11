@@ -1,0 +1,19 @@
+{
+  "id": "united-states-sports-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "United States Sports Academy",
+  "address": "One Academy Drive\nDaphne\nAL\n36526-7055",
+  "city": "geon:4076598",
+  "coord": [
+    30.639329,
+    -87.91163
+  ],
+  "alternativeNames": [
+    "The Academy America's Sports University"
+  ],
+  "web": "www.ussa.edu/",
+  "references": [
+    "usunitid:102395",
+    "opeid:02170600"
+  ]
+}

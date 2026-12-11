@@ -1,0 +1,21 @@
+{
+  "id": "university-of-education-schwaebisch-gmuend",
+  "name": "University of Education Schwäbisch Gmünd",
+  "nameLocal": "Pädagogische Hochschule Schwäbisch Gmünd",
+  "countryIsoAlpha3": "DEU",
+  "address": "Schwäbisch Gmünd\n73525",
+  "city": "geon:2835482",
+  "region": "eunuts3:DE11D",
+  "coord": [
+    48.791483,
+    9.829584
+  ],
+  "founded": "1962",
+  "web": "http://www.ph-gmuend.de",
+  "references": [
+    "eter:DE0116",
+    "ror:https://ror.org/02g2sh456",
+    "whed:IAU-013250"
+  ],
+  "approximatePopulation": 3041
+}

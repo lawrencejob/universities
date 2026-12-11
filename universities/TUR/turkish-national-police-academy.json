@@ -1,0 +1,19 @@
+{
+  "id": "turkish-national-police-academy",
+  "name": "Turkish National Police Academy",
+  "nameLocal": "Polis Akademisi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06834",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.804483,
+    32.838494
+  ],
+  "founded": "1937",
+  "web": "https://www.pa.edu.tr/",
+  "references": [
+    "eter:TR0177",
+    "ror:https://ror.org/03p6h3k49"
+  ]
+}

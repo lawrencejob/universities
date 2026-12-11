@@ -1,0 +1,16 @@
+{
+  "id": "fairfax-university-of-america",
+  "countryIsoAlpha3": "USA",
+  "name": "Fairfax University of America",
+  "address": "4401 Village Drive\nFairfax\nVA\n22030-0000",
+  "city": "geon:4758023",
+  "coord": [
+    38.84905,
+    -77.347751
+  ],
+  "web": "https://www.fxua.edu/",
+  "references": [
+    "usunitid:460376",
+    "opeid:04144000"
+  ]
+}

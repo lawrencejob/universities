@@ -1,0 +1,16 @@
+{
+  "id": "indian-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Indian Bible College",
+  "address": "2237 East Cedar Avenue\nFlagstaff\nAZ\n86004-1919",
+  "city": "geon:5294810",
+  "coord": [
+    35.21783,
+    -111.615734
+  ],
+  "web": "https://www.indianbible.org/",
+  "references": [
+    "usunitid:495280",
+    "opeid:04291400"
+  ]
+}

@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-birmingham",
   "name": "The University of Birmingham",
   "shortName": "Ubirmingham",
   "web": "https://www.birmingham.ac.uk",
   "founded": "1900",
-  "approximatePopulaton": 31390,
+  "approximatePopulation": 31390,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     52.45086,
     -1.93047
   ],
-  "city": "birmingham",
+  "city": "geon:2655603",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,51 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "edgbaston",
+      "type": "primary",
+      "name": "Edgbaston",
+      "city": "geon:2655603",
+      "coord": [
+        52.4508,
+        -1.9305
+      ]
+    },
+    {
+      "id": "selly-oak",
+      "type": "primary",
+      "city": "geon:2655603",
+      "name": "Selly Oak",
+      "coord": [
+        52.4353,
+        -1.9481
+      ]
+    },
+    {
+      "id": "the-vale",
+      "type": "secondary",
+      "city": "geon:2655603",
+      "name": "The Vale",
+      "coord": [
+        52.4627,
+        -1.9225
+      ]
+    },
+    {
+      "id": "dubai",
+      "country": "ARE",
+      "city": "geon:292223",
+      "name": "University of Birmingham Dubai",
+      "type": "branch",
+      "coord": [
+        25.1236,
+        55.4116
+      ]
+    }
+  ],
   "address": "University of Birmingham\nEdgbaston\nBirmingham\nB15 2TT\nUnited Kingdom",
-  "email": "https://www.birmingham.ac.uk/contact/index.aspx",
-  "UKPRN": "10006840"
+  "references": [
+    "ukprn:10006840"
+  ]
 }

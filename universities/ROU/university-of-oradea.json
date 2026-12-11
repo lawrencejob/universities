@@ -1,0 +1,20 @@
+{
+  "id": "university-of-oradea",
+  "name": "University of Oradea",
+  "nameLocal": "Universitatea din Oradea - Bihor",
+  "countryIsoAlpha3": "ROU",
+  "address": "Oradea\n410087",
+  "city": "geon:671768",
+  "region": "eunuts3:RO111",
+  "coord": [
+    47.0445974961741,
+    21.9182636306087
+  ],
+  "founded": "1990",
+  "web": "http://www.uoradea.ro",
+  "references": [
+    "eter:RO0005",
+    "ror:https://ror.org/00wzhv093",
+    "whed:IAU-019431"
+  ]
+}

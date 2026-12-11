@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-ulm",
+  "name": "University of Applied Sciences Ulm",
+  "nameLocal": "Hochschule Ulm",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ulm\n89075",
+  "city": "geon:2820256",
+  "region": "eunuts3:DE144",
+  "coord": [
+    48.408848,
+    9.997485
+  ],
+  "founded": "1972",
+  "web": "http://www.hs-ulm.de",
+  "references": [
+    "eter:DE0205",
+    "ror:https://ror.org/05e5kd476",
+    "whed:IAU-007463"
+  ],
+  "approximatePopulation": 3757,
+  "shortName": "HS Ulm"
+}

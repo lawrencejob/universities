@@ -1,0 +1,21 @@
+{
+  "id": "lublin-university-of-technology",
+  "name": "Lublin University of Technology",
+  "nameLocal": "Politechnika Lubelska",
+  "countryIsoAlpha3": "POL",
+  "address": "Lublin\n20-618",
+  "city": "geon:765876",
+  "region": "eunuts3:PL814",
+  "coord": [
+    51.235232,
+    22.548779
+  ],
+  "founded": "1953",
+  "web": "http://www.pollub.pl",
+  "references": [
+    "eter:PL0138",
+    "ror:https://ror.org/024zjzd49",
+    "whed:IAU-013565"
+  ],
+  "approximatePopulation": 7893
+}

@@ -1,0 +1,19 @@
+{
+  "id": "epic-bible-college-and-graduate-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Epic Bible College & Graduate School",
+  "address": "4330 Auburn Boulevard\nSacramento\nCA\n95841",
+  "city": "geon:5389489",
+  "coord": [
+    38.645152,
+    -121.362642
+  ],
+  "alternativeNames": [
+    "Trinity Life Bible College"
+  ],
+  "web": "epic.edu/",
+  "references": [
+    "usunitid:124487",
+    "opeid:03403300"
+  ]
+}

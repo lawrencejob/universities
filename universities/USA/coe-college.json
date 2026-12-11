@@ -1,0 +1,16 @@
+{
+  "id": "coe-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Coe College",
+  "address": "1220 First Ave NE\nCedar Rapids\nIA\n52402-5092",
+  "city": "geon:4850751",
+  "coord": [
+    41.988263,
+    -91.658192
+  ],
+  "web": "www.coe.edu/",
+  "references": [
+    "usunitid:153144",
+    "opeid:00185400"
+  ]
+}

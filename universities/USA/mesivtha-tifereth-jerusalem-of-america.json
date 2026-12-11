@@ -1,0 +1,16 @@
+{
+  "id": "mesivtha-tifereth-jerusalem-of-america",
+  "countryIsoAlpha3": "USA",
+  "name": "Mesivtha Tifereth Jerusalem of America",
+  "address": "145 E Broadway\nNew York\nNY\n10002-6301",
+  "city": "geon:5128581",
+  "coord": [
+    40.713812,
+    -73.991271
+  ],
+  "web": "mtj.edu/",
+  "references": [
+    "usunitid:193070",
+    "opeid:00397400"
+  ]
+}

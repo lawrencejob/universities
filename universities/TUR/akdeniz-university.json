@@ -1,0 +1,55 @@
+{
+  "id": "akdeniz-university",
+  "name": "Akdeniz University",
+  "nameLocal": "Akdeniz Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Antalya\n07058",
+  "city": "geon:323777",
+  "region": "eunuts3:TR611",
+  "coord": [
+    36.894561,
+    30.655352
+  ],
+  "founded": "1982",
+  "web": "https://eng.akdeniz.edu.tr",
+  "references": [
+    "eter:TR0009",
+    "ror:https://ror.org/01m59r132",
+    "whed:IAU-000720"
+  ],
+  "approximatePopulation": 64822,
+  "shortName": "AkdenizU",
+  "campuses": [
+    {
+      "id": "antalya",
+      "type": "primary",
+      "name": "Antalya",
+      "city": "geon:323777",
+      "coord": [
+        36.894561,
+        30.655352
+      ],
+      "region": "eunuts3:TR611"
+    },
+    {
+      "id": "burdur",
+      "name": "Burdur",
+      "city": "geon:320392",
+      "region": "eunuts3:TR613",
+      "coord": [
+        37.69413,
+        30.3495
+      ]
+    },
+    {
+      "id": "alanya",
+      "name": "Alanya",
+      "city": "geon:324190",
+      "region": "eunuts3:TR611",
+      "coord": [
+        36.528751,
+        32.08416
+      ]
+    }
+  ]
+}

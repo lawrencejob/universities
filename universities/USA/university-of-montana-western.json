@@ -1,0 +1,24 @@
+{
+  "id": "university-of-montana-western",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Montana-Western",
+  "address": "710 S Atlantic\nDillon\nMT\n59725-3598",
+  "city": "Dillon",
+  "coord": [
+    45.208306,
+    -112.639264
+  ],
+  "alternativeNames": [
+    "Western Montana College",
+    "Montana Western",
+    "UM Western",
+    "WMC",
+    "UMW"
+  ],
+  "web": "w.umwestern.edu/",
+  "system": "montana-university-system-130020",
+  "references": [
+    "usunitid:180692",
+    "opeid:00253700"
+  ]
+}

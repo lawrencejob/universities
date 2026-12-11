@@ -1,0 +1,21 @@
+{
+  "id": "university-of-petrosani",
+  "name": "University of Petrosani",
+  "nameLocal": "Universitatea din Petroșani",
+  "countryIsoAlpha3": "ROU",
+  "address": "Petroșani\n332006",
+  "city": "geon:670938",
+  "region": "eunuts3:RO423",
+  "coord": [
+    45.419859,
+    23.376479
+  ],
+  "founded": "1991",
+  "web": "http://www.upet.ro",
+  "references": [
+    "eter:RO0023",
+    "ror:https://ror.org/055k3dh55",
+    "whed:IAU-019432",
+    "eualliance:INT6034"
+  ]
+}

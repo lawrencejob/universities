@@ -1,0 +1,22 @@
+{
+  "id": "university-magna-graecia",
+  "name": "University \"Magna Graecia\"",
+  "nameLocal": "Università degli Studi \"Magna Graecia\" di CATANZARO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Catanzaro\n88100",
+  "city": "geon:2525059",
+  "region": "eunuts3:ITF63",
+  "coord": [
+    38.867551,
+    16.579488
+  ],
+  "founded": "1998",
+  "web": "http://www.unicz.it/",
+  "references": [
+    "eter:IT0020",
+    "ror:https://ror.org/0530bdk91",
+    "whed:IAU-018775"
+  ],
+  "approximatePopulation": 11518,
+  "shortName": "UNICZ"
+}

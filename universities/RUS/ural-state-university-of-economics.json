@@ -4,7 +4,7 @@
   "shortName": "USUE",
   "web": "https://usue.ru",
   "founded": "1967",
-  "approximatePopulaton": 5230,
+  "approximatePopulation": 5230,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1486209"
 }

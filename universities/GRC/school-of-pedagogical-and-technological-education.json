@@ -1,0 +1,95 @@
+{
+  "id": "school-of-pedagogical-and-technological-education",
+  "name": "School of Pedagogical and Technological Education",
+  "nameLocal": "Ανώτατη Σχολή Παιδαγωγικής και Τεχνολογικής Εκπαίδευσης",
+  "countryIsoAlpha3": "GRC",
+  "address": "Athens\n14121",
+  "city": "geon:264371",
+  "region": "eunuts3:EL301",
+  "coord": [
+    38.043375,
+    23.786056
+  ],
+  "founded": "2002",
+  "web": "http://www.aspete.gr/",
+  "references": [
+    "eter:GR0025",
+    "ror:https://ror.org/04v3r9z94",
+    "whed:IAU-014567"
+  ],
+  "approximatePopulation": 3728,
+  "shortName": "ASPETE (ΑΣΠΑΙΤΕ)",
+  "campuses": [
+    {
+      "id": "athens",
+      "type": "primary",
+      "name": "Athens",
+      "city": "geon:264371",
+      "coord": [
+        38.043375,
+        23.786056
+      ],
+      "region": "eunuts3:EL301"
+    },
+    {
+      "id": "thessaloniki",
+      "name": "Thessaloniki",
+      "city": "geon:734077",
+      "region": "eunuts3:EL522",
+      "coord": [
+        40.617039,
+        22.96069
+      ]
+    },
+    {
+      "id": "patra",
+      "name": "Patra",
+      "city": "geon:255683",
+      "region": "eunuts3:EL632",
+      "coord": [
+        38.255018,
+        21.750053
+      ]
+    },
+    {
+      "id": "nea-ionia",
+      "name": "Nea Ionia",
+      "city": "geon:9034728",
+      "region": "eunuts3:EL613",
+      "coord": [
+        39.38269,
+        22.934302
+      ]
+    },
+    {
+      "id": "kozani",
+      "name": "Kozani",
+      "city": "geon:735563",
+      "region": "eunuts3:EL531",
+      "coord": [
+        40.30992,
+        21.786969
+      ]
+    },
+    {
+      "id": "mitilini",
+      "name": "Mitilini",
+      "city": "geon:256866",
+      "region": "eunuts3:EL411",
+      "coord": [
+        39.100133,
+        26.55144
+      ]
+    },
+    {
+      "id": "argos",
+      "name": "Argos",
+      "city": "geon:264670",
+      "region": "eunuts3:EL651",
+      "coord": [
+        37.632236,
+        22.727207
+      ]
+    }
+  ]
+}

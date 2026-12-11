@@ -1,0 +1,16 @@
+{
+  "id": "albany-law-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Albany Law School",
+  "address": "80 New Scotland Avenue\nAlbany\nNY\n12208",
+  "city": "geon:5106834",
+  "coord": [
+    42.651818,
+    -73.777495
+  ],
+  "web": "www.albanylaw.edu/",
+  "references": [
+    "usunitid:188535",
+    "opeid:00288600"
+  ]
+}

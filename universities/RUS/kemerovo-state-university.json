@@ -4,7 +4,7 @@
   "shortName": "KemSU",
   "web": "https://kemsu.ru",
   "founded": "1953",
-  "approximatePopulaton": 11629,
+  "approximatePopulation": 11629,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1503901"
 }

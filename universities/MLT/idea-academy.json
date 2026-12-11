@@ -1,0 +1,19 @@
+{
+  "id": "idea-academy",
+  "name": "Idea Academy",
+  "nameLocal": "Idea Academy",
+  "countryIsoAlpha3": "MLT",
+  "address": "Mosta\nMST 1870",
+  "city": "geon:2562704",
+  "region": "eunuts3:MT001",
+  "coord": [
+    35.9148132530718,
+    14.4207920709767
+  ],
+  "founded": "m",
+  "web": "https://mt.ideaeducation.com/",
+  "references": [
+    "eter:MT0005"
+  ],
+  "approximatePopulation": 471
+}

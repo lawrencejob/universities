@@ -1,0 +1,22 @@
+{
+  "id": "link-campus-university",
+  "name": "Link Campus University",
+  "nameLocal": "LINK CAMPUS University",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00165",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.892682,
+    12.432743
+  ],
+  "founded": "1999",
+  "web": "http://www.unilink.it",
+  "references": [
+    "eter:IT0244",
+    "ror:https://ror.org/035mh1293",
+    "whed:IAU-023193"
+  ],
+  "approximatePopulation": 921,
+  "shortName": "UNILINK"
+}

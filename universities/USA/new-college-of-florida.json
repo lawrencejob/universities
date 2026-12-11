@@ -1,0 +1,17 @@
+{
+  "id": "new-college-of-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "New College of Florida",
+  "address": "5800 Bay Shore Road\nSarasota\nFL\n34243-2109",
+  "city": "geon:4172131",
+  "coord": [
+    27.384925,
+    -82.55858
+  ],
+  "web": "www.ncf.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:262129",
+    "opeid:03957400"
+  ]
+}

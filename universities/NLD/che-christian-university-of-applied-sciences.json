@@ -1,0 +1,22 @@
+{
+  "id": "che-christian-university-of-applied-sciences",
+  "name": "CHE Christian University of Applied Sciences",
+  "nameLocal": "Christelijke Hogeschool Ede",
+  "countryIsoAlpha3": "NLD",
+  "address": "Ede\n6717 JS",
+  "city": "geon:2756429",
+  "region": "eunuts3:NL221",
+  "coord": [
+    52.01965,
+    5.663564
+  ],
+  "founded": "1994",
+  "web": "http://www.che.nl/",
+  "references": [
+    "eter:NL0026",
+    "ror:https://ror.org/04tj5wz42",
+    "whed:IAU-002788"
+  ],
+  "approximatePopulation": 5152,
+  "shortName": "CHE"
+}

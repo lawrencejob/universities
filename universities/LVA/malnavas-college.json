@@ -1,0 +1,20 @@
+{
+  "id": "malnavas-college",
+  "name": "Malnavas College",
+  "nameLocal": "Malnavas koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Malnava\nLV-5750",
+  "city": "Malnava",
+  "region": "eunuts3:LV005",
+  "coord": [
+    56.774381,
+    27.71991
+  ],
+  "founded": "2003",
+  "web": "http://www.malnava.lv",
+  "references": [
+    "eter:LV0046",
+    "ror:https://ror.org/000yekt70"
+  ],
+  "approximatePopulation": 211
+}

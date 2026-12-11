@@ -1,0 +1,22 @@
+{
+  "id": "national-academy-of-music-prof-pantcho-vladigerov",
+  "name": "National Academy of Music \"Prof. Pantcho Vladigerov\"",
+  "nameLocal": "Национална музикална академия \"Проф. П. Владигеров\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "geon:727011",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.695066,
+    23.347173
+  ],
+  "founded": "1921",
+  "web": "https://nma.bg",
+  "references": [
+    "eter:BG0037",
+    "ror:https://ror.org/0308pcp34",
+    "whed:IAU-012567"
+  ],
+  "approximatePopulation": 643,
+  "shortName": "NMA"
+}

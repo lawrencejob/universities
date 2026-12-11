@@ -1,0 +1,20 @@
+{
+  "id": "kennesaw-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Kennesaw State University",
+  "address": "1000 Chastain Rd\nKennesaw\nGA\n30144",
+  "city": "geon:4203696",
+  "coord": [
+    34.038807,
+    -84.583052
+  ],
+  "alternativeNames": [
+    "KSU"
+  ],
+  "web": "www.kennesaw.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:486840",
+    "opeid:00157700"
+  ]
+}

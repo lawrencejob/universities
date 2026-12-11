@@ -1,0 +1,22 @@
+{
+  "id": "kes-college",
+  "name": "KES College",
+  "nameLocal": "KES College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n1055",
+  "city": "geon:146268",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.167076,
+    33.371407
+  ],
+  "founded": "1971",
+  "web": "http://www.kescollege.ac.cy/",
+  "references": [
+    "eter:CY0026",
+    "ror:https://ror.org/01nxdaw82",
+    "whed:IAU-010295"
+  ],
+  "approximatePopulation": 389,
+  "shortName": "KES"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "united-states-university",
+  "countryIsoAlpha3": "USA",
+  "name": "United States University",
+  "address": "7675 Mission Valley Road\nSan Diego\nCA\n92108",
+  "city": "geon:5391811",
+  "coord": [
+    32.7769,
+    -117.154904
+  ],
+  "alternativeNames": [
+    "USU"
+  ],
+  "web": "https://www.usuniversity.edu/",
+  "system": "aspen-group-300361",
+  "references": [
+    "usunitid:447050",
+    "opeid:04005300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "depaul-university",
+  "countryIsoAlpha3": "USA",
+  "name": "DePaul University",
+  "address": "1 E Jackson Blvd\nChicago\nIL\n60604",
+  "city": "geon:4887398",
+  "coord": [
+    41.877618,
+    -87.62724
+  ],
+  "web": "https://www.depaul.edu/",
+  "references": [
+    "usunitid:144740",
+    "opeid:00167100"
+  ]
+}

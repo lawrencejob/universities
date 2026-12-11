@@ -1,0 +1,16 @@
+{
+  "id": "medical-college-of-wisconsin",
+  "countryIsoAlpha3": "USA",
+  "name": "Medical College of Wisconsin",
+  "address": "8701 Watertown Plank Road\nMilwaukee\nWI\n53226-0509",
+  "city": "geon:5263045",
+  "coord": [
+    43.044527,
+    -88.022674
+  ],
+  "web": "www.mcw.edu/",
+  "references": [
+    "usunitid:239169",
+    "opeid:02453500"
+  ]
+}

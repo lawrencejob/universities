@@ -1,0 +1,54 @@
+{
+  "id": "micoeaaip",
+  "name": "Mieszko I College of Education and Administration in Poznań",
+  "nameLocal": "Wyższa Szkoła Pedagogiki i Administracji im. Mieszka I w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n60-320",
+  "city": "geon:3088171",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.400473,
+    16.863226
+  ],
+  "founded": "2004",
+  "web": "https://ansm.pl/",
+  "references": [
+    "eter:PL0382",
+    "whed:IAU-021510"
+  ],
+  "approximatePopulation": 3022,
+  "shortName": "WSPiA",
+  "campuses": [
+    {
+      "id": "poznan",
+      "type": "primary",
+      "name": "Poznań",
+      "city": "geon:3088171",
+      "coord": [
+        52.400473,
+        16.863226
+      ],
+      "region": "eunuts3:PL415"
+    },
+    {
+      "id": "wagrowiec",
+      "name": "Wągrowiec",
+      "city": "geon:3082712",
+      "region": "eunuts3:PL411",
+      "coord": [
+        52.817257,
+        17.202605
+      ]
+    },
+    {
+      "id": "warszawa",
+      "name": "Warszawa",
+      "city": "geon:756135",
+      "region": "eunuts3:PL911",
+      "coord": [
+        52.22383,
+        21.012909
+      ]
+    }
+  ]
+}

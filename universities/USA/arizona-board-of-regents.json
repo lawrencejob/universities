@@ -1,0 +1,17 @@
+{
+  "id": "arizona-board-of-regents",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona Board of Regents",
+  "address": "2700 N Central Ave, Suite 400\nPhoenix\nAZ\n85004",
+  "city": "geon:5308655",
+  "coord": [
+    33.478133,
+    -112.074267
+  ],
+  "web": "www.azregents.edu/",
+  "system": "arizona-board-of-regents-104010",
+  "references": [
+    "usunitid:420802",
+    "opeid:02598000"
+  ]
+}

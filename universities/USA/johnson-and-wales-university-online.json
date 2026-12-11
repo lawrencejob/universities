@@ -1,0 +1,17 @@
+{
+  "id": "johnson-and-wales-university-online",
+  "countryIsoAlpha3": "USA",
+  "name": "Johnson & Wales University-Online",
+  "address": "8 Abbott Park Pl\nProvidence\nRI\n02903",
+  "city": "geon:5224151",
+  "coord": [
+    41.819956,
+    -71.41277
+  ],
+  "web": "https://online.jwu.edu/?_ga=2.36357734.752362341.1629739669-391300583.1600981500",
+  "system": "johnson-and-wales-university-200780",
+  "references": [
+    "usunitid:460349",
+    "opeid:00340400"
+  ]
+}

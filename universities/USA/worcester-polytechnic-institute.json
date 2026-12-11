@@ -1,23 +1,19 @@
 {
   "id": "worcester-polytechnic-institute",
-  "name": "Worcester Polytechnic Institute",
-  "shortName": "WPI",
-  "web": "https://wpi.edu",
-  "founded": "1865",
-  "approximatePopulaton": 5761,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.27464,
-    -71.80634
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Worcester, Massachusetts",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Worcester Polytechnic Institute",
+  "address": "100 Institute Road\nWorcester\nMA\n01609-2280",
+  "city": "geon:4956184",
+  "coord": [
+    42.274853,
+    -71.808339
+  ],
+  "alternativeNames": [
+    "WPI"
+  ],
+  "web": "https://www.wpi.edu/",
+  "references": [
+    "usunitid:168421",
+    "opeid:00223300"
+  ]
 }

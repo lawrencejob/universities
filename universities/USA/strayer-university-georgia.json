@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-georgia",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Georgia",
+  "address": "3355 Northeast Expwy, Ste 100\nAtlanta\nGA\n30341",
+  "city": "geon:4180439",
+  "coord": [
+    33.874236,
+    -84.275624
+  ],
+  "web": "www.strayer.edu/campus-locations",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:458919",
+    "opeid:00145939"
+  ]
+}

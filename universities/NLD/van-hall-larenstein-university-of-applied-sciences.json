@@ -1,0 +1,46 @@
+{
+  "id": "van-hall-larenstein-university-of-applied-sciences",
+  "name": "Van Hall Larenstein, University of Applied Sciences",
+  "nameLocal": "Hogeschool Van Hall Larenstein",
+  "countryIsoAlpha3": "NLD",
+  "address": "Velp\n6882 CT",
+  "city": "geon:2759661",
+  "region": "eunuts3:NL226",
+  "coord": [
+    51.99141,
+    5.961417
+  ],
+  "founded": "2003",
+  "web": "http://www.vhluniversity.com/",
+  "references": [
+    "eter:NL0043",
+    "ror:https://ror.org/02mdbnd10",
+    "whed:IAU-007484",
+    "eualliance:INT6038"
+  ],
+  "approximatePopulation": 4518,
+  "shortName": "VHL",
+  "campuses": [
+    {
+      "id": "velp",
+      "type": "primary",
+      "name": "Velp",
+      "city": "geon:2759661",
+      "coord": [
+        51.99141,
+        5.961417
+      ],
+      "region": "eunuts3:NL226"
+    },
+    {
+      "id": "leeuwarden",
+      "name": "Leeuwarden",
+      "city": "geon:2751792",
+      "region": "eunuts3:NL124",
+      "coord": [
+        53.194094,
+        5.80275
+      ]
+    }
+  ]
+}

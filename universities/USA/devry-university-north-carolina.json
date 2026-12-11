@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-north-carolina",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-North Carolina",
+  "address": "2015 Ayrsley Town Blvd., Ste. 109\nCharlotte\nNC\n28273",
+  "city": "geon:4460243",
+  "coord": [
+    35.13766,
+    -80.931971
+  ],
+  "alternativeNames": [
+    "DeVry University-Charlotte  DeVry University-Raleigh"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482565",
+    "opeid:01072751"
+  ]
+}

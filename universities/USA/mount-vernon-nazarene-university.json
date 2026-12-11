@@ -1,0 +1,19 @@
+{
+  "id": "mount-vernon-nazarene-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Vernon Nazarene University",
+  "address": "800 Martinsburg Rd\nMount Vernon\nOH\n43050-9500",
+  "city": "geon:5163799",
+  "coord": [
+    40.372901,
+    -82.471074
+  ],
+  "alternativeNames": [
+    "MVNU"
+  ],
+  "web": "www.mvnu.edu/",
+  "references": [
+    "usunitid:204194",
+    "opeid:00708500"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "munster-technological-university",
+  "name": "Munster Technological University",
+  "nameLocal": "Munster Technological University",
+  "countryIsoAlpha3": "IRL",
+  "address": "Cork\nT12 P928",
+  "city": "geon:2965140",
+  "region": "eunuts3:IE053",
+  "coord": [
+    51.8985,
+    -8.4756
+  ],
+  "founded": "2021",
+  "web": "https://www.mtu.ie/",
+  "references": [
+    "eter:IE0029",
+    "ror:https://ror.org/013xpqh61",
+    "whed:IAU-007856"
+  ],
+  "approximatePopulation": 14240,
+  "shortName": "MTU",
+  "campuses": [
+    {
+      "id": "cork",
+      "type": "primary",
+      "name": "Cork",
+      "city": "geon:2965140",
+      "coord": [
+        51.8985,
+        -8.4756
+      ],
+      "region": "eunuts3:IE053"
+    },
+    {
+      "id": "tralee",
+      "name": "Tralee",
+      "city": "Tralee",
+      "region": "eunuts3:IE053",
+      "coord": [
+        52,
+        -9
+      ]
+    }
+  ]
+}

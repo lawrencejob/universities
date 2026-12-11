@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-milano-brera",
+  "name": "Academy of fine arts of Milano \"Brera\"",
+  "nameLocal": "Accademia delle Belle Arti di Milano \"Brera\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20121",
+  "city": "geon:3173435",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.472034,
+    9.187795
+  ],
+  "founded": "1776",
+  "web": "http://www.accademiadibrera.milano.it",
+  "references": [
+    "eter:IT0107",
+    "whed:IAU-000077"
+  ],
+  "approximatePopulation": 4357
+}

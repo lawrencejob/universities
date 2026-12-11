@@ -1,0 +1,45 @@
+{
+  "id": "kalaidos-university-of-applied-sciences",
+  "name": "Kalaidos University of Applied Sciences",
+  "nameLocal": "Kalaidos Fachhochschule",
+  "countryIsoAlpha3": "CHE",
+  "address": "Zurich\n8050",
+  "city": "geon:2657896",
+  "region": "eunuts3:CH040",
+  "coord": [
+    47.415475,
+    8.543575
+  ],
+  "founded": "2001",
+  "web": "http://www.kalaidos-fh.ch/",
+  "references": [
+    "eter:CH0020",
+    "ror:https://ror.org/049c2kr37",
+    "whed:IAU-010055"
+  ],
+  "approximatePopulation": 2826,
+  "shortName": "KALAIDOS",
+  "campuses": [
+    {
+      "id": "zurich",
+      "type": "primary",
+      "name": "Zurich",
+      "city": "geon:2657896",
+      "coord": [
+        47.415475,
+        8.543575
+      ],
+      "region": "eunuts3:CH040"
+    },
+    {
+      "id": "aarau",
+      "name": "Aarau",
+      "city": "geon:2661881",
+      "region": "eunuts3:CH033",
+      "coord": [
+        47.394922,
+        8.046188
+      ]
+    }
+  ]
+}

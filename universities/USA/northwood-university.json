@@ -1,0 +1,20 @@
+{
+  "id": "northwood-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwood University",
+  "address": "4000 Whiting Dr\nMidland\nMI\n48640-2398",
+  "city": "geon:5001929",
+  "coord": [
+    43.628717,
+    -84.27682
+  ],
+  "alternativeNames": [
+    "NU"
+  ],
+  "web": "www.northwood.edu/",
+  "system": "northwood-university-200990",
+  "references": [
+    "usunitid:171492",
+    "opeid:00407200"
+  ]
+}

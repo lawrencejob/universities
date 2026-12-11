@@ -1,0 +1,16 @@
+{
+  "id": "clarkson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Clarkson University",
+  "address": "8 Clarkson Ave\nPotsdam\nNY\n13699",
+  "city": "geon:5132103",
+  "coord": [
+    44.662716,
+    -74.999359
+  ],
+  "web": "https://www.clarkson.edu/",
+  "references": [
+    "usunitid:190044",
+    "opeid:00269900"
+  ]
+}

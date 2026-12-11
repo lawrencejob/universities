@@ -1,0 +1,21 @@
+{
+  "id": "srh-fernhochschule-riedlingen",
+  "name": "SRH Fernhochschule Riedlingen",
+  "nameLocal": "SRH Fernhochschule Riedlingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Riedlingen\n88499",
+  "city": "geon:2847080",
+  "region": "eunuts3:DE146",
+  "coord": [
+    48.152646,
+    9.474178
+  ],
+  "founded": "1996",
+  "web": "https://www.mobile-university.de/",
+  "references": [
+    "eter:DE0213",
+    "ror:https://ror.org/05ygfpx91",
+    "whed:IAU-015697"
+  ],
+  "approximatePopulation": 6273
+}

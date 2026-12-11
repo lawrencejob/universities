@@ -1,0 +1,16 @@
+{
+  "id": "heritage-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Heritage University",
+  "address": "3240 Fort Rd\nToppenish\nWA\n98948",
+  "city": "geon:5813747",
+  "coord": [
+    46.3748,
+    -120.394972
+  ],
+  "web": "www.heritage.edu/",
+  "references": [
+    "usunitid:235422",
+    "opeid:00377700"
+  ]
+}

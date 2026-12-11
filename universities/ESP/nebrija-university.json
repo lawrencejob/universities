@@ -1,0 +1,22 @@
+{
+  "id": "nebrija-university",
+  "name": "Nebrija University",
+  "nameLocal": "Universidad Antonio de Nebrija",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28003",
+  "city": "geon:3117735",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.43904,
+    -3.715382
+  ],
+  "founded": "1995",
+  "web": "http://www.nebrija.com",
+  "references": [
+    "eter:ES0051",
+    "ror:https://ror.org/03tzyrt94",
+    "whed:IAU-017165"
+  ],
+  "approximatePopulation": 11911,
+  "shortName": "UANE"
+}

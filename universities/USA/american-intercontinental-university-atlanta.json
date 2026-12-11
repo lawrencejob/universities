@@ -1,0 +1,20 @@
+{
+  "id": "american-intercontinental-university-atlanta",
+  "countryIsoAlpha3": "USA",
+  "name": "American InterContinental University-Atlanta",
+  "address": "6600 Peachtree Dunwoody Road, 500 Embassy Row\nAtlanta\nGA\n30328",
+  "city": "geon:4180439",
+  "coord": [
+    33.938779,
+    -84.354907
+  ],
+  "alternativeNames": [
+    "AIU Atlanta"
+  ],
+  "web": "www.aiuniv.edu/online-campus/campus-locations/atlanta",
+  "system": "perdoceo-education-corporation-300840",
+  "references": [
+    "usunitid:438586",
+    "opeid:02113613"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "northpoint-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Northpoint Bible College",
+  "address": "320 South Main Street\nHaverhill\nMA\n01835",
+  "city": "geon:4939085",
+  "coord": [
+    42.765357,
+    -71.079335
+  ],
+  "web": "www.northpoint.edu/",
+  "references": [
+    "usunitid:217606",
+    "opeid:03570500"
+  ]
+}

@@ -4,7 +4,7 @@
   "shortName": "SPbGASU",
   "web": "https://spbgasu.ru",
   "founded": "1832",
-  "approximatePopulaton": 11357,
+  "approximatePopulation": 11357,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:498817"
 }

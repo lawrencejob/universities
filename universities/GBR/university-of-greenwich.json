@@ -4,14 +4,14 @@
   "shortName": "UG",
   "web": "https://www.gre.ac.uk/",
   "founded": "1890",
-  "approximatePopulaton": 15480,
+  "approximatePopulation": 15480,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.48266,
     -0.00696
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Old Royal Naval College\nPark Row\nLondon\nSE10 9LS\nUnited Kingdom",
   "email": "courseinfo@gre.ac.uk",
-  "UKPRN": "10007146"
+  "references": [
+    "ukprn:10007146"
+  ]
 }

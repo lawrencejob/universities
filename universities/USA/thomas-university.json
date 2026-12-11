@@ -1,0 +1,19 @@
+{
+  "id": "thomas-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Thomas University",
+  "address": "1501 Millpond Rd\nThomasville\nGA\n31792",
+  "city": "geon:4226348",
+  "coord": [
+    30.815576,
+    -83.963587
+  ],
+  "alternativeNames": [
+    "TU"
+  ],
+  "web": "www.thomasu.edu/",
+  "references": [
+    "usunitid:141167",
+    "opeid:00155500"
+  ]
+}

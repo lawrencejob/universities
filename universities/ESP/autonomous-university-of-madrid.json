@@ -1,23 +1,23 @@
 {
   "id": "autonomous-university-of-madrid",
   "name": "Autonomous University of Madrid",
-  "shortName": "UAM",
-  "web": "https://uam.es",
-  "founded": "1968",
-  "approximatePopulaton": 29825,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.54667,
-    -3.69436
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidad Autónoma de Madrid",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Madrid, Community of Madrid",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Madrid\n28049",
+  "city": "geon:3117735",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.544517,
+    -3.695439
+  ],
+  "founded": "1968",
+  "web": "http://www.uam.es",
+  "references": [
+    "eter:ES0038",
+    "ror:https://ror.org/01r9skd65",
+    "whed:IAU-017213",
+    "eualliance:INT6005"
+  ],
+  "approximatePopulation": 26401,
+  "shortName": "UAM"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "midland-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Midland College",
+  "address": "3600 N Garfield\nMidland\nTX\n79705",
+  "city": "geon:5526337",
+  "coord": [
+    32.029646,
+    -102.106153
+  ],
+  "web": "www.midland.edu/",
+  "references": [
+    "usunitid:226806",
+    "opeid:00979700"
+  ]
+}

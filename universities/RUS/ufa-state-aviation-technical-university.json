@@ -4,7 +4,7 @@
   "shortName": "USATU",
   "web": "https://ugatu.su",
   "founded": "1932",
-  "approximatePopulaton": 14111,
+  "approximatePopulation": 14111,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:479561"
 }

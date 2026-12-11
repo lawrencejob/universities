@@ -1,0 +1,65 @@
+{
+  "id": "varna-medical-university-prof-dr-paraskev-stoyanov",
+  "name": "Varna Medical University \"prof. dr. Paraskev Stoyanov\"",
+  "nameLocal": "Медицински университет \"проф. д-р Параскев Стоянов\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Varna\n9000",
+  "city": "geon:726050",
+  "region": "eunuts3:BG331",
+  "coord": [
+    43.212159,
+    27.92123
+  ],
+  "founded": "1961",
+  "web": "http://www.mu-varna.bg/EN",
+  "references": [
+    "eter:BG0008",
+    "ror:https://ror.org/03jkshc47",
+    "whed:IAU-011517"
+  ],
+  "approximatePopulation": 6014,
+  "shortName": "MU - Varna",
+  "campuses": [
+    {
+      "id": "varna",
+      "type": "primary",
+      "name": "Varna",
+      "city": "geon:726050",
+      "coord": [
+        43.212159,
+        27.92123
+      ],
+      "region": "eunuts3:BG331"
+    },
+    {
+      "id": "veliko-tarnovo",
+      "name": "Veliko Tarnovo",
+      "city": "geon:725993",
+      "region": "eunuts3:BG321",
+      "coord": [
+        43.081456,
+        25.646939
+      ]
+    },
+    {
+      "id": "sliven",
+      "name": "Sliven",
+      "city": "geon:727079",
+      "region": "eunuts3:BG342",
+      "coord": [
+        42.676052,
+        26.325005
+      ]
+    },
+    {
+      "id": "shumen",
+      "name": "Shumen",
+      "city": "geon:727233",
+      "region": "eunuts3:BG333",
+      "coord": [
+        43.272489,
+        26.93578
+      ]
+    }
+  ]
+}

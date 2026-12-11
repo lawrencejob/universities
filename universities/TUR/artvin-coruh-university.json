@@ -1,0 +1,21 @@
+{
+  "id": "artvin-coruh-university",
+  "name": "Artvin Çoruh University",
+  "nameLocal": "Artvin Çoruh Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Artvin\n08100",
+  "city": "geon:751817",
+  "region": "eunuts3:TR905",
+  "coord": [
+    41.198406,
+    41.849579
+  ],
+  "founded": "2007",
+  "web": "https://www.artvin.edu.tr/en",
+  "references": [
+    "eter:TR0014",
+    "ror:https://ror.org/02wcpmn42",
+    "whed:IAU-001108"
+  ],
+  "approximatePopulation": 10538
+}

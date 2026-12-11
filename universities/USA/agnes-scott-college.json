@@ -1,0 +1,16 @@
+{
+  "id": "agnes-scott-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Agnes Scott College",
+  "address": "141 E. College Ave.\nDecatur\nGA\n30030-3770",
+  "city": "geon:4180439",
+  "coord": [
+    33.769268,
+    -84.295459
+  ],
+  "web": "www.agnesscott.edu/",
+  "references": [
+    "usunitid:138600",
+    "opeid:00154200"
+  ]
+}

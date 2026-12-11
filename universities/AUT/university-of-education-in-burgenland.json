@@ -1,0 +1,21 @@
+{
+  "id": "university-of-education-in-burgenland",
+  "name": "University of Education in Burgenland",
+  "nameLocal": "Private Pädagogische Hochschule Stiftung Burgenland",
+  "countryIsoAlpha3": "AUT",
+  "address": "Eisenstadt\n7000",
+  "city": "geon:2780190",
+  "region": "eunuts3:AT112",
+  "coord": [
+    47.829538,
+    16.533653
+  ],
+  "founded": "2007",
+  "web": "http://www.ph-burgenland.at/",
+  "references": [
+    "eter:AT0035",
+    "ror:https://ror.org/02d290x88",
+    "whed:IAU-027025"
+  ],
+  "approximatePopulation": 790
+}

@@ -1,0 +1,17 @@
+{
+  "id": "nevada-system-of-higher-education-system-office",
+  "countryIsoAlpha3": "USA",
+  "name": "Nevada System of Higher Education-System Office",
+  "address": "2601 Enterprise Rd\nReno\nNV\n89512",
+  "city": "geon:5511077",
+  "coord": [
+    39.551272,
+    -119.812301
+  ],
+  "web": "https://nshe.nevada.edu/",
+  "system": "nsohe-132010",
+  "references": [
+    "usunitid:182519",
+    "opeid:00802600"
+  ]
+}

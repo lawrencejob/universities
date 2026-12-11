@@ -1,0 +1,22 @@
+{
+  "id": "th-bingen-university-of-applied-sciences",
+  "name": "TH Bingen University of Applied Sciences",
+  "nameLocal": "Technische Hochschule Bingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bingen am Rhein\n55411",
+  "city": "geon:2948825",
+  "region": "eunuts3:DEB3J",
+  "coord": [
+    49.952184,
+    7.925314
+  ],
+  "founded": "1897",
+  "web": "https://www.th-bingen.de/home/",
+  "references": [
+    "eter:DE0336",
+    "ror:https://ror.org/01pxkj057",
+    "whed:IAU-004925"
+  ],
+  "approximatePopulation": 2535,
+  "shortName": "TH Bingen"
+}

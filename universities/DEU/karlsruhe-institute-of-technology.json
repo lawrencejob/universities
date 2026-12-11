@@ -1,23 +1,66 @@
 {
   "id": "karlsruhe-institute-of-technology",
   "name": "Karlsruhe Institute of Technology",
-  "shortName": "KIT",
-  "web": "https://kit.edu",
-  "founded": "2009",
-  "approximatePopulaton": 26903,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    49.01193,
-    8.4171
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Karlsruher Institut für Technologie (KIT) - Bereich Hochschule",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Karlsruhe, Baden-Wurttemberg",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Karlsruhe\n76131",
+  "city": "geon:2892794",
+  "region": "eunuts3:DE122",
+  "coord": [
+    49.011914,
+    8.417002
+  ],
+  "founded": "2009",
+  "web": "http://www.kit.edu/english/index.php",
+  "references": [
+    "eter:DE0004",
+    "ror:https://ror.org/04t3en479",
+    "whed:IAU-010148",
+    "eualliance:INT6008"
+  ],
+  "approximatePopulation": 22447,
+  "shortName": "KIT",
+  "campuses": [
+    {
+      "id": "karlsruhe",
+      "type": "primary",
+      "name": "Karlsruhe",
+      "city": "geon:2892794",
+      "coord": [
+        49.011914,
+        8.417002
+      ],
+      "region": "eunuts3:DE122"
+    },
+    {
+      "id": "dresden",
+      "name": "Dresden",
+      "city": "geon:2935022",
+      "region": "eunuts3:DED21",
+      "coord": [
+        51.026046,
+        13.726808
+      ]
+    },
+    {
+      "id": "garmisch-partenkirchen",
+      "name": "Garmisch-Partenkirchen",
+      "city": "geon:2922530",
+      "region": "eunuts3:DE21D",
+      "coord": [
+        47.476491,
+        11.062892
+      ]
+    },
+    {
+      "id": "ulm",
+      "name": "Ulm",
+      "city": "geon:2820256",
+      "region": "eunuts3:DE144",
+      "coord": [
+        48.426402,
+        9.959988
+      ]
+    }
+  ]
 }

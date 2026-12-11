@@ -1,23 +1,17 @@
 {
   "id": "san-diego-state-university",
-  "name": "San Diego State University",
-  "shortName": "SDSU / State",
-  "web": "https://sdsu.edu",
-  "founded": "1897",
-  "approximatePopulaton": 31109,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    32.77569,
-    -117.0719
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "San Diego, CA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "San Diego State University",
+  "address": "5500 Campanile Dr\nSan Diego\nCA\n92182-0001",
+  "city": "geon:5391811",
+  "coord": [
+    32.77525,
+    -117.071228
+  ],
+  "web": "www.sdsu.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:122409",
+    "opeid:00115100"
+  ]
 }

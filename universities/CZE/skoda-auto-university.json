@@ -1,0 +1,22 @@
+{
+  "id": "skoda-auto-university",
+  "name": "Škoda Auto University",
+  "nameLocal": "ŠKODA AUTO VYSOKÁ ŠKOLA o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Mladá Bolesav\n293 01",
+  "city": "geon:3070544",
+  "region": "eunuts3:CZ020",
+  "coord": [
+    50.413425,
+    14.908438
+  ],
+  "founded": "2000",
+  "web": "http://www.savs.cz/",
+  "references": [
+    "eter:CZ0033",
+    "ror:https://ror.org/02zpfcb35",
+    "whed:IAU-015472"
+  ],
+  "approximatePopulation": 1175,
+  "shortName": "SKODA"
+}

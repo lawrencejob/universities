@@ -1,23 +1,21 @@
 {
   "id": "oakland-university",
-  "name": "Oakland University",
-  "shortName": "OU",
-  "web": "https://oakland.edu",
-  "founded": "1957",
-  "approximatePopulaton": 15441,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.67007,
-    -83.20612
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Rochester, MI",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Oakland University",
+  "address": "2200 North Squirrel Road\nRochester Hills\nMI\n48309-4401",
+  "city": "geon:5007402",
+  "coord": [
+    42.674573,
+    -83.216418
+  ],
+  "alternativeNames": [
+    "Oakland",
+    "OU",
+    "O.U."
+  ],
+  "web": "www.oakland.edu/",
+  "references": [
+    "usunitid:171571",
+    "opeid:00230700"
+  ]
 }

@@ -1,0 +1,21 @@
+{
+  "id": "new-england-law-boston",
+  "countryIsoAlpha3": "USA",
+  "name": "New England Law-Boston",
+  "address": "154 Stuart St\nBoston\nMA\n02116",
+  "city": "geon:4930956",
+  "coord": [
+    42.350833,
+    -71.0665
+  ],
+  "alternativeNames": [
+    "New England Law",
+    "Boston"
+  ],
+  "web": "www.nesl.edu/",
+  "system": "nesolc-200960",
+  "references": [
+    "usunitid:167215",
+    "opeid:00891600"
+  ]
+}

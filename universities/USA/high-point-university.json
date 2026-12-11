@@ -1,0 +1,19 @@
+{
+  "id": "high-point-university",
+  "countryIsoAlpha3": "USA",
+  "name": "High Point University",
+  "address": "One University Parkway\nHigh Point\nNC\n27268",
+  "city": "geon:4471025",
+  "coord": [
+    35.972035,
+    -79.994675
+  ],
+  "alternativeNames": [
+    "HPU"
+  ],
+  "web": "www.highpoint.edu/",
+  "references": [
+    "usunitid:198695",
+    "opeid:00293300"
+  ]
+}

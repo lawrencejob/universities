@@ -1,0 +1,20 @@
+{
+  "id": "front-range-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Front Range Community College",
+  "address": "3645 W 112th Ave\nWestminster\nCO\n80031",
+  "city": "geon:5443910",
+  "coord": [
+    39.901452,
+    -105.038068
+  ],
+  "alternativeNames": [
+    "FRCC"
+  ],
+  "web": "www.frontrange.edu/",
+  "system": "cccs-108010",
+  "references": [
+    "usunitid:127200",
+    "opeid:00793300"
+  ]
+}

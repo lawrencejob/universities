@@ -1,0 +1,21 @@
+{
+  "id": "university-of-french-polynesia",
+  "name": "University of French Polynesia",
+  "nameLocal": "Université de la Polynésie Française",
+  "countryIsoAlpha3": "PYF",
+  "address": "Punaauia\n98704",
+  "city": "geon:4033936",
+  "region": "eunuts3:FRZZZ",
+  "coord": [
+    -17.576947,
+    -149.609135
+  ],
+  "founded": "1987",
+  "web": "http://www.upf.pf/",
+  "references": [
+    "eter:FR0286",
+    "ror:https://ror.org/03ay59x86",
+    "whed:IAU-019603"
+  ],
+  "shortName": "UPF"
+}

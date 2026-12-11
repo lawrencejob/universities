@@ -1,0 +1,44 @@
+{
+  "id": "reutlingen-university",
+  "name": "Reutlingen University",
+  "nameLocal": "Hochschule Reutlingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Reutlingen\n72762",
+  "city": "geon:2847736",
+  "region": "eunuts3:DE141",
+  "coord": [
+    48.482566,
+    9.186065
+  ],
+  "founded": "1855",
+  "web": "http://www.reutlingen-university.de",
+  "references": [
+    "eter:DE0200",
+    "ror:https://ror.org/00q644y50",
+    "whed:IAU-007458"
+  ],
+  "approximatePopulation": 5227,
+  "campuses": [
+    {
+      "id": "reutlingen",
+      "type": "primary",
+      "name": "Reutlingen",
+      "city": "geon:2847736",
+      "coord": [
+        48.482566,
+        9.186065
+      ],
+      "region": "eunuts3:DE141"
+    },
+    {
+      "id": "boeblingen",
+      "name": "Böblingen",
+      "city": "geon:2947444",
+      "region": "eunuts3:DE112",
+      "coord": [
+        48.679823,
+        8.999446
+      ]
+    }
+  ]
+}

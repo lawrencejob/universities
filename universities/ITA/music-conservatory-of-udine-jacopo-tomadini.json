@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-udine-jacopo-tomadini",
+  "name": "Music Conservatory of UDINE \"Jacopo Tomadini\"",
+  "nameLocal": "Conservatorio di UDINE \"Jacopo Tomadini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Udine\n33100",
+  "city": "geon:3165072",
+  "region": "eunuts3:ITH42",
+  "coord": [
+    46.065205,
+    13.239434
+  ],
+  "founded": "1925",
+  "web": "http://www.conservatorio.udine.it/",
+  "references": [
+    "eter:IT0191",
+    "ror:https://ror.org/04yddv436"
+  ],
+  "approximatePopulation": 240
+}

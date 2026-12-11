@@ -1,0 +1,21 @@
+{
+  "id": "kilis-7-aralik-university",
+  "name": "Kilis 7 Aralık University",
+  "nameLocal": "Kilis 7 Aralık Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kilis\n79000",
+  "city": "geon:307864",
+  "region": "eunuts3:TRC13",
+  "coord": [
+    36.731481,
+    37.102748
+  ],
+  "founded": "2007",
+  "web": "http://www.kilis.edu.tr/en/index.php",
+  "references": [
+    "eter:TR0069",
+    "ror:https://ror.org/048b6qs33",
+    "whed:IAU-010364"
+  ],
+  "approximatePopulation": 9348
+}

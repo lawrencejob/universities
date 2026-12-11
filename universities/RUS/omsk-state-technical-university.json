@@ -4,7 +4,7 @@
   "shortName": "OmSTU",
   "web": "https://omgtu.ru",
   "founded": "1942",
-  "approximatePopulaton": 13102,
+  "approximatePopulation": 13102,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1496153"
 }

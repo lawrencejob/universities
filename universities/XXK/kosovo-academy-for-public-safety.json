@@ -1,0 +1,20 @@
+{
+  "id": "kosovo-academy-for-public-safety",
+  "name": "Kosovo Academy for Public Safety",
+  "nameLocal": "Akademia e kosovës për siguri publike",
+  "countryIsoAlpha3": "XXK",
+  "address": "Vučitrn\n42000",
+  "city": "geon:784097",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.826486,
+    20.964448
+  ],
+  "founded": "1999",
+  "web": "http://www.aksp-ks.net/?page=2,1",
+  "references": [
+    "eter:XK0006"
+  ],
+  "approximatePopulation": 24,
+  "shortName": "AKSP"
+}

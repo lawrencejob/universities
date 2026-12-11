@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "london-south-bank-university",
   "countryIsoAlpha3": "GBR",
   "name": "London South Bank University",
@@ -6,9 +7,43 @@
     51.498708,
     -0.101772
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "103 Borough Road\nLondon\nSE1 0AA\nUnited Kingdom",
   "email": "lsbuinfo@lsbu.ac.uk",
-  "UKPRN": "10004078",
-  "web": "https://www.lsbu.ac.uk"
+  "web": "https://www.lsbu.ac.uk",
+  "campuses": [
+    {
+      "id": "southark",
+      "name": "Southark",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.4981,
+        -0.1024
+      ]
+    },
+    {
+      "id": "croydon",
+      "name": "Croydon",
+      "type": "primary",
+      "city": "geon:2643743",
+      "coord": [
+        51.3747,
+        -0.0977
+      ]
+    },
+    {
+      "id": "havering",
+      "name": "LSBU at Havering",
+      "city": "geon:2643743",
+      "type": "secondary",
+      "coord": [
+        51.5923,
+        0.226
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10004078"
+  ]
 }

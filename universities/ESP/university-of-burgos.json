@@ -1,0 +1,22 @@
+{
+  "id": "university-of-burgos",
+  "name": "University of Burgos",
+  "nameLocal": "Universidad de Burgos",
+  "countryIsoAlpha3": "ESP",
+  "address": "Burgos\n09001",
+  "city": "geon:3127461",
+  "region": "eunuts3:ES412",
+  "coord": [
+    42.340879,
+    -3.727448
+  ],
+  "founded": "1994",
+  "web": "http://www.ubu.es",
+  "references": [
+    "eter:ES0029",
+    "ror:https://ror.org/049da5t36",
+    "whed:IAU-017408"
+  ],
+  "approximatePopulation": 7276,
+  "shortName": "UBU"
+}

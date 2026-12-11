@@ -1,0 +1,16 @@
+{
+  "id": "southwestern-adventist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwestern Adventist University",
+  "address": "100 W Hillcrest\nKeene\nTX\n76059",
+  "city": "geon:4681976",
+  "coord": [
+    32.397617,
+    -97.32702
+  ],
+  "web": "www.swau.edu/",
+  "references": [
+    "usunitid:228468",
+    "opeid:00361900"
+  ]
+}

@@ -4,7 +4,7 @@
   "shortName": "UQAC",
   "web": "https://uqac.ca",
   "founded": "1969",
-  "approximatePopulaton": 5155,
+  "approximatePopulation": 5155,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:6137270"
 }

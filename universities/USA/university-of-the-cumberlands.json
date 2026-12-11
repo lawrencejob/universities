@@ -1,0 +1,19 @@
+{
+  "id": "university-of-the-cumberlands",
+  "countryIsoAlpha3": "USA",
+  "name": "University of the Cumberlands",
+  "address": "6191 College Station Drive\nWilliamsburg\nKY\n40769",
+  "city": "geon:4313563",
+  "coord": [
+    36.737048,
+    -84.161646
+  ],
+  "alternativeNames": [
+    "Cumberland College"
+  ],
+  "web": "www.ucumberlands.edu/",
+  "references": [
+    "usunitid:156541",
+    "opeid:00196200"
+  ]
+}

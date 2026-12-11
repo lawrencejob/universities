@@ -1,0 +1,20 @@
+{
+  "id": "protestant-theological-institute-of-cluj-napoca",
+  "name": "Protestant Theological Institute of Cluj Napoca",
+  "nameLocal": "Institutul Teologic Protestant din Cluj-Napoca",
+  "countryIsoAlpha3": "ROU",
+  "address": "Cluj-Napoca\n400124",
+  "city": "geon:681290",
+  "region": "eunuts3:RO113",
+  "coord": [
+    46.773147,
+    23.595337
+  ],
+  "founded": "2009",
+  "web": "http://www.proteo.cj.edu.ro",
+  "references": [
+    "eter:RO0090",
+    "ror:https://ror.org/01hb90y08"
+  ],
+  "shortName": "PTI"
+}

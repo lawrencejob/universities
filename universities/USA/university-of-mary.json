@@ -1,0 +1,19 @@
+{
+  "id": "university-of-mary",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Mary",
+  "address": "7500 University Dr\nBismarck\nND\n58504",
+  "city": "geon:5688025",
+  "coord": [
+    46.723767,
+    -100.75274
+  ],
+  "alternativeNames": [
+    "UMary/Marauders"
+  ],
+  "web": "https://www.umary.edu/",
+  "references": [
+    "usunitid:200217",
+    "opeid:00299200"
+  ]
+}

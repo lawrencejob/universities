@@ -1,23 +1,23 @@
 {
   "id": "riga-technical-university",
   "name": "Riga Technical University",
-  "shortName": "RTU",
-  "web": "https://rtu.lv",
-  "founded": "1862",
-  "approximatePopulaton": 11134,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    56.94721,
-    24.10521
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Rigas Tehniska universitate",
   "countryIsoAlpha3": "LVA",
-  "nearestCity": "Riga",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Riga\nLV-1658",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.94724,
+    24.1052
+  ],
+  "founded": "1958",
+  "web": "http://www.rtu.lv",
+  "references": [
+    "eter:LV0002",
+    "ror:https://ror.org/00twb6c09",
+    "whed:IAU-014004",
+    "eualliance:INT6036"
+  ],
+  "approximatePopulation": 13491,
+  "shortName": "RTU"
 }

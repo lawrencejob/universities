@@ -1,0 +1,16 @@
+{
+  "id": "montana-technological-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Montana Technological University",
+  "address": "1300 W Park St\nButte\nMT\n59701-8997",
+  "city": "Butte",
+  "coord": [
+    46.012868,
+    -112.559511
+  ],
+  "web": "https://www.mtech.edu/",
+  "references": [
+    "usunitid:180416",
+    "opeid:00253100"
+  ]
+}

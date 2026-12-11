@@ -1,0 +1,21 @@
+{
+  "id": "purdue-university-northwest",
+  "countryIsoAlpha3": "USA",
+  "name": "Purdue University Northwest",
+  "address": "2200 169th Street\nHammond\nIN\n46323",
+  "city": "geon:4921100",
+  "coord": [
+    41.584324,
+    -87.474236
+  ],
+  "alternativeNames": [
+    "Purdue Northwest",
+    "PNW"
+  ],
+  "web": "www.pnw.edu/",
+  "system": "purdue-university-118070",
+  "references": [
+    "usunitid:490805",
+    "opeid:00182700"
+  ]
+}

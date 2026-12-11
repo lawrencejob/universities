@@ -1,0 +1,16 @@
+{
+  "id": "gnomon",
+  "countryIsoAlpha3": "USA",
+  "name": "Gnomon",
+  "address": "1015 N Cahuenga Blvd Ste 54301\nHollywood\nCA\n90038",
+  "city": "geon:5357527",
+  "coord": [
+    34.089501,
+    -118.329083
+  ],
+  "web": "https://www.gnomon.edu/",
+  "references": [
+    "usunitid:449384",
+    "opeid:04076400"
+  ]
+}

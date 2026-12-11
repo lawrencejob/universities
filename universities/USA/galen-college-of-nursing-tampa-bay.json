@@ -1,0 +1,16 @@
+{
+  "id": "galen-college-of-nursing-tampa-bay",
+  "countryIsoAlpha3": "USA",
+  "name": "Galen College of Nursing-Tampa Bay",
+  "address": "10200 Dr. Martin Luther King Jr. Street N\nSaint Petersburg\nFL\n33716",
+  "city": "geon:4171563",
+  "coord": [
+    27.865391,
+    -82.648151
+  ],
+  "web": "www.galencollege.edu/tampabay",
+  "references": [
+    "usunitid:406024",
+    "opeid:03083702"
+  ]
+}

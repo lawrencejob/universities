@@ -1,0 +1,56 @@
+{
+  "id": "university-of-agribusiness-and-rural-development",
+  "name": "University of Agribusiness and Rural Development",
+  "nameLocal": "Висше училище по агробизнес и развитие на регионите",
+  "countryIsoAlpha3": "BGR",
+  "address": "Plovdiv\n4000",
+  "city": "geon:728193",
+  "region": "eunuts3:BG421",
+  "coord": [
+    42.162524,
+    24.744902
+  ],
+  "founded": "1992",
+  "web": "http://uard.bg/en",
+  "references": [
+    "eter:BG0022",
+    "ror:https://ror.org/04ewbdy08",
+    "whed:IAU-021816",
+    "eualliance:INT6038"
+  ],
+  "approximatePopulation": 3876,
+  "shortName": "UARD",
+  "campuses": [
+    {
+      "id": "plovdiv",
+      "type": "primary",
+      "name": "Plovdiv",
+      "city": "geon:728193",
+      "coord": [
+        42.162524,
+        24.744902
+      ],
+      "region": "eunuts3:BG421"
+    },
+    {
+      "id": "veliko-tarnovo",
+      "name": "Veliko Tarnovo",
+      "city": "geon:725993",
+      "region": "eunuts3:BG321",
+      "coord": [
+        43.074298,
+        25.609404
+      ]
+    },
+    {
+      "id": "ruse",
+      "name": "Ruse",
+      "city": "geon:727523",
+      "region": "eunuts3:BG323",
+      "coord": [
+        43.842829,
+        25.960642
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sao-jose-de-cluny-higher-education-nursing-school",
+  "name": "São José de Cluny Higher Education Nursing School",
+  "nameLocal": "Escola Superior de Enfermagem de S. José de Cluny",
+  "countryIsoAlpha3": "PRT",
+  "address": "Funchal\n9050-535",
+  "city": "geon:2267827",
+  "region": "eunuts3:PT300",
+  "coord": [
+    32.6671111111111,
+    -16.9046388888889
+  ],
+  "founded": "1940",
+  "web": "http://www.esesjcluny.pt",
+  "references": [
+    "eter:PT0100",
+    "ror:https://ror.org/03d5pp684",
+    "whed:IAU-004580"
+  ],
+  "approximatePopulation": 273
+}

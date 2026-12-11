@@ -1,0 +1,21 @@
+{
+  "id": "yalova-university",
+  "name": "Yalova University",
+  "nameLocal": "Yalova Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Yalova\n77200",
+  "city": "geon:738025",
+  "region": "eunuts3:TR823",
+  "coord": [
+    40.651961,
+    29.219379
+  ],
+  "founded": "2008",
+  "web": "http://www.yalova.edu.tr/en",
+  "references": [
+    "eter:TR0100",
+    "ror:https://ror.org/01x18ax09",
+    "whed:IAU-021641"
+  ],
+  "approximatePopulation": 13780
+}

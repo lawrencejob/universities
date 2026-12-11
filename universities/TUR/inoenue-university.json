@@ -1,0 +1,21 @@
+{
+  "id": "inoenue-university",
+  "name": "İnönü University",
+  "nameLocal": "Inönü Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Malatya\n44000",
+  "city": "geon:304922",
+  "region": "eunuts3:TRB11",
+  "coord": [
+    38.330313,
+    38.439967
+  ],
+  "founded": "1975",
+  "web": "http://inonu.edu.tr/en/",
+  "references": [
+    "eter:TR0056",
+    "ror:https://ror.org/04asck240",
+    "whed:IAU-007848"
+  ],
+  "approximatePopulation": 37215
+}

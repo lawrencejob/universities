@@ -1,0 +1,22 @@
+{
+  "id": "university-of-toulon",
+  "name": "University of Toulon",
+  "nameLocal": "Université de Toulon",
+  "countryIsoAlpha3": "FRA",
+  "address": "La Garde\n83957",
+  "city": "geon:2972328",
+  "region": "eunuts3:FRL05",
+  "coord": [
+    43.1368902102,
+    6.0168403795
+  ],
+  "founded": "1979",
+  "web": "http://www.univ-tln.fr/",
+  "references": [
+    "eter:FR0234",
+    "ror:https://ror.org/02m9kbe37",
+    "whed:IAU-019710"
+  ],
+  "approximatePopulation": 10590,
+  "shortName": "UTLN"
+}

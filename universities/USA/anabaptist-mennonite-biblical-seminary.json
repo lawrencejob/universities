@@ -1,0 +1,21 @@
+{
+  "id": "anabaptist-mennonite-biblical-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Anabaptist Mennonite Biblical Seminary",
+  "address": "3003 Benham Ave\nElkhart\nIN\n46517-1999",
+  "city": "geon:4919987",
+  "coord": [
+    41.656013,
+    -85.972165
+  ],
+  "alternativeNames": [
+    "AMBS",
+    "Mennonite Biblical Seminary",
+    "Mennonite Seminary"
+  ],
+  "web": "www.ambs.edu/",
+  "references": [
+    "usunitid:151865",
+    "opeid:00182300"
+  ]
+}

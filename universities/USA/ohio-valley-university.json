@@ -1,0 +1,16 @@
+{
+  "id": "ohio-valley-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio Valley University",
+  "address": "1 Campus View Drive\nVienna\nWV\n26105-8000",
+  "city": "geon:4817641",
+  "coord": [
+    39.312447,
+    -81.537808
+  ],
+  "web": "https://www.ovu.edu/",
+  "references": [
+    "usunitid:237640",
+    "opeid:00381900"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-alaska-anchorage",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Alaska Anchorage",
+  "address": "3211 Providence Drive\nAnchorage\nAK\n99508",
+  "city": "geon:5879400",
+  "coord": [
+    61.190163,
+    -149.82619
+  ],
+  "alternativeNames": [
+    "UAA"
+  ],
+  "web": "www.uaa.alaska.edu/",
+  "system": "uoasohe-102010",
+  "references": [
+    "usunitid:102553",
+    "opeid:01146200"
+  ]
+}

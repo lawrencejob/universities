@@ -1,0 +1,22 @@
+{
+  "id": "university-of-tuscia",
+  "name": "University of Tuscia",
+  "nameLocal": "Università degli Studi della TUSCIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Viterbo\n01100",
+  "city": "geon:3164039",
+  "region": "eunuts3:ITI41",
+  "coord": [
+    42.413932,
+    12.111031
+  ],
+  "founded": "1979",
+  "web": "http://www.unitus.it",
+  "references": [
+    "eter:IT0095",
+    "ror:https://ror.org/03svwq685",
+    "whed:IAU-018767"
+  ],
+  "approximatePopulation": 7941,
+  "shortName": "UNITUS"
+}

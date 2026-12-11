@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-firenze",
+  "name": "Academy of fine arts of Firenze",
+  "nameLocal": "Accademia delle Belle Arti di Firenze",
+  "countryIsoAlpha3": "ITA",
+  "address": "Firenze\n50122",
+  "city": "geon:3176959",
+  "region": "eunuts3:ITI14",
+  "coord": [
+    43.777054,
+    11.259473
+  ],
+  "founded": "1563",
+  "web": "http://www.accademia.firenze.it",
+  "references": [
+    "eter:IT0101",
+    "ror:https://ror.org/01ym43775"
+  ],
+  "approximatePopulation": 1730
+}

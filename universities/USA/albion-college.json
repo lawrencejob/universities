@@ -1,0 +1,16 @@
+{
+  "id": "albion-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Albion College",
+  "address": "611 E Porter St\nAlbion\nMI\n49224",
+  "city": "geon:4983905",
+  "coord": [
+    42.245049,
+    -84.745639
+  ],
+  "web": "www.albion.edu/",
+  "references": [
+    "usunitid:168546",
+    "opeid:00223500"
+  ]
+}

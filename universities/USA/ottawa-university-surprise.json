@@ -1,0 +1,19 @@
+{
+  "id": "ottawa-university-surprise",
+  "countryIsoAlpha3": "USA",
+  "name": "Ottawa University-Surprise",
+  "address": "15950 N. Civic Center Plaza\nSurprise\nAZ\n85374",
+  "city": "geon:5316428",
+  "coord": [
+    33.628923,
+    -112.368233
+  ],
+  "alternativeNames": [
+    "OUAZ-Surprise"
+  ],
+  "web": "www.ottawa.edu/ouaz/home/",
+  "references": [
+    "usunitid:464226",
+    "opeid:00193722"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "pan-european-university",
+  "name": "Pan-European University",
+  "nameLocal": "Paneurópska vysoká škola",
+  "countryIsoAlpha3": "SVK",
+  "address": "Bratislava\n820 09",
+  "city": "geon:3060972",
+  "region": "eunuts3:SK010",
+  "coord": [
+    48.159133,
+    17.163524
+  ],
+  "founded": "2004",
+  "web": "http://www.paneurouni.com/en/home/",
+  "references": [
+    "eter:SK0009",
+    "ror:https://ror.org/016zyd315",
+    "whed:IAU-013323"
+  ],
+  "approximatePopulation": 1765,
+  "shortName": "PEVS"
+}

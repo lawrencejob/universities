@@ -1,0 +1,22 @@
+{
+  "id": "weissensee-academy-of-art-berlin",
+  "name": "Weißensee Academy of Art Berlin",
+  "nameLocal": "Weißensee Kunsthochschule Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n13086",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.558048,
+    13.439394
+  ],
+  "founded": "1946",
+  "web": "http://www.kh-berlin.de",
+  "references": [
+    "eter:DE0150",
+    "ror:https://ror.org/00zbhen47",
+    "whed:IAU-010618"
+  ],
+  "approximatePopulation": 891,
+  "shortName": "KH Berlin"
+}

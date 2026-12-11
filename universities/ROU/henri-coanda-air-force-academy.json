@@ -1,0 +1,20 @@
+{
+  "id": "henri-coanda-air-force-academy",
+  "name": "\"Henri Coanda\" Air Force Academy",
+  "nameLocal": "Academia Forțelor Aeriene Henri Coandă Brașov",
+  "countryIsoAlpha3": "ROU",
+  "address": "Brașov\n500183",
+  "city": "geon:683844",
+  "region": "eunuts3:RO122",
+  "coord": [
+    45.66214,
+    25.58742
+  ],
+  "founded": "1995",
+  "web": "http://www.afahc.ro",
+  "references": [
+    "eter:RO0007",
+    "ror:https://ror.org/0425rjj21"
+  ],
+  "shortName": "AFAHC"
+}

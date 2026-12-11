@@ -1,23 +1,20 @@
 {
   "id": "east-carolina-university",
-  "name": "East Carolina University",
-  "shortName": "ECU / East Carolina",
-  "web": "https://ecu.edu",
-  "founded": "1907",
-  "approximatePopulaton": 26230,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    35.60551,
-    -77.36456
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": " Greenville, NC",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "East Carolina University",
+  "address": "East 5th Street\nGreenville\nNC\n27858-4353",
+  "city": "geon:4469160",
+  "coord": [
+    35.607186,
+    -77.368291
+  ],
+  "alternativeNames": [
+    "ECU"
+  ],
+  "web": "www.ecu.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:198464",
+    "opeid:00292300"
+  ]
 }

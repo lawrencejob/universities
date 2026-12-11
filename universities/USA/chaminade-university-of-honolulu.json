@@ -1,0 +1,16 @@
+{
+  "id": "chaminade-university-of-honolulu",
+  "countryIsoAlpha3": "USA",
+  "name": "Chaminade University of Honolulu",
+  "address": "3140 Waialae Avenue\nHonolulu\nHI\n96816-1578",
+  "city": "geon:5856195",
+  "coord": [
+    21.28995,
+    -157.807851
+  ],
+  "web": "https://www.chaminade.edu/",
+  "references": [
+    "usunitid:141486",
+    "opeid:00160500"
+  ]
+}

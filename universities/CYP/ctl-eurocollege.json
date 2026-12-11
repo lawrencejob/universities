@@ -1,0 +1,22 @@
+{
+  "id": "ctl-eurocollege",
+  "name": "The CTL Eurocollege",
+  "nameLocal": "The CTL Eurocollege",
+  "countryIsoAlpha3": "CYP",
+  "address": "Limassol\n3077",
+  "city": "geon:146384",
+  "region": "eunuts3:CY000",
+  "coord": [
+    34.696705,
+    33.033142
+  ],
+  "founded": "1966",
+  "web": "http://www.ctleuro.ac.cy",
+  "references": [
+    "eter:CY0033",
+    "ror:https://ror.org/04z4n1a35",
+    "whed:IAU-016404"
+  ],
+  "approximatePopulation": 373,
+  "shortName": "CTL"
+}

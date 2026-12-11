@@ -1,0 +1,19 @@
+{
+  "id": "new-york-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "New York Theological Seminary",
+  "address": "475 Riverside Dr  Ste 650\nNew York\nNY\n10115-0083",
+  "city": "geon:5128581",
+  "coord": [
+    40.810869,
+    -73.963793
+  ],
+  "alternativeNames": [
+    "NYTS"
+  ],
+  "web": "nyts.edu/",
+  "references": [
+    "usunitid:193894",
+    "opeid:00267400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "stillman-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Stillman College",
+  "address": "3601 Stillman Boulevard\nTuscaloosa\nAL\n35401",
+  "city": "geon:4094455",
+  "coord": [
+    33.200006,
+    -87.585278
+  ],
+  "web": "https://stillman.edu/",
+  "references": [
+    "usunitid:102270",
+    "opeid:00104400"
+  ]
+}

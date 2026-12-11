@@ -1,0 +1,45 @@
+{
+  "id": "online-university-pegaso",
+  "name": "Online University \"Pegaso\"",
+  "nameLocal": "Università Telematica PEGASO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Naples\n80121",
+  "city": "geon:3172394",
+  "region": "eunuts3:ITF33",
+  "coord": [
+    40.858254,
+    14.283597
+  ],
+  "founded": "2006",
+  "web": "http://www.unipegaso.it",
+  "references": [
+    "eter:IT0048",
+    "ror:https://ror.org/03cxwg632",
+    "whed:IAU-018829"
+  ],
+  "approximatePopulation": 66189,
+  "shortName": "UNIPEGASO",
+  "campuses": [
+    {
+      "id": "naples",
+      "type": "primary",
+      "name": "Naples",
+      "city": "geon:3172394",
+      "coord": [
+        40.858254,
+        14.283597
+      ],
+      "region": "eunuts3:ITF33"
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "region": "eunuts3:ITI43",
+      "coord": [
+        41.897522,
+        12.472355
+      ]
+    }
+  ]
+}

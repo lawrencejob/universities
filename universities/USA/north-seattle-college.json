@@ -1,0 +1,21 @@
+{
+  "id": "north-seattle-college",
+  "countryIsoAlpha3": "USA",
+  "name": "North Seattle College",
+  "address": "9600 College Way North\nSeattle\nWA\n98103-3599",
+  "city": "geon:5809844",
+  "coord": [
+    47.698408,
+    -122.333584
+  ],
+  "alternativeNames": [
+    "NSCC",
+    "North Seattle  NSC"
+  ],
+  "web": "www.northseattle.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:236072",
+    "opeid:00970400"
+  ]
+}

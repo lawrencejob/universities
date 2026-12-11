@@ -1,0 +1,19 @@
+{
+  "id": "bennington-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bennington College",
+  "address": "One College Drive\nBennington\nVT\n05201-6003",
+  "city": "geon:5233742",
+  "coord": [
+    42.919547,
+    -73.237799
+  ],
+  "alternativeNames": [
+    "Bennington"
+  ],
+  "web": "https://www.bennington.edu/",
+  "references": [
+    "usunitid:230816",
+    "opeid:00368200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "baylor-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Baylor University",
+  "address": " \nWaco\nTX\n76798",
+  "city": "geon:4739526",
+  "coord": [
+    31.546872,
+    -97.121041
+  ],
+  "web": "www.baylor.edu/",
+  "references": [
+    "usunitid:223232",
+    "opeid:00354500"
+  ]
+}

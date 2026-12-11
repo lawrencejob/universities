@@ -1,0 +1,22 @@
+{
+  "id": "otto-von-guericke-university-of-magdeburg",
+  "name": "Otto von Guericke University of Magdeburg",
+  "nameLocal": "Otto-von-Guericke-Universität Magdeburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Magdeburg\n39106",
+  "city": "geon:2874545",
+  "region": "eunuts3:DEE03",
+  "coord": [
+    52.139654,
+    11.647405
+  ],
+  "founded": "1993",
+  "web": "http://www.ovgu.de",
+  "references": [
+    "eter:DE0103",
+    "ror:https://ror.org/00ggpsq73",
+    "whed:IAU-013199"
+  ],
+  "approximatePopulation": 12860,
+  "shortName": "OVGU"
+}

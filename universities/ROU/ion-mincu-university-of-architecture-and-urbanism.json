@@ -1,0 +1,20 @@
+{
+  "id": "ion-mincu-university-of-architecture-and-urbanism",
+  "name": "\"Ion Mincu\" University of Architecture and Urbanism",
+  "nameLocal": "Universitatea de Arhitectură şi Urbanism \"Ion Mincu\" din Bucuresti",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n010014",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.435945,
+    26.099739
+  ],
+  "founded": "1948",
+  "web": "http://www.uauim.ro",
+  "references": [
+    "eter:RO0042",
+    "ror:https://ror.org/04z5xnd65"
+  ],
+  "shortName": "UAUIM"
+}

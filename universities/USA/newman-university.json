@@ -1,0 +1,16 @@
+{
+  "id": "newman-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Newman University",
+  "address": "3100 McCormick Ave\nWichita\nKS\n67213-2097",
+  "city": "Wichita",
+  "coord": [
+    37.672643,
+    -97.37768
+  ],
+  "web": "www.newmanu.edu/",
+  "references": [
+    "usunitid:155335",
+    "opeid:00193900"
+  ]
+}

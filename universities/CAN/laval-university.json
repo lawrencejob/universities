@@ -4,7 +4,7 @@
   "shortName": "LU",
   "web": "https://ulaval.ca",
   "founded": "1663",
-  "approximatePopulaton": 28855,
+  "approximatePopulation": 28855,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:6325494"
 }

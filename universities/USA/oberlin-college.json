@@ -1,0 +1,16 @@
+{
+  "id": "oberlin-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Oberlin College",
+  "address": "70 N Professor St\nOberlin\nOH\n44074",
+  "city": "geon:5165445",
+  "coord": [
+    41.291992,
+    -82.216795
+  ],
+  "web": "www.oberlin.edu/",
+  "references": [
+    "usunitid:204501",
+    "opeid:00308600"
+  ]
+}

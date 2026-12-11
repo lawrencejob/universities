@@ -1,0 +1,17 @@
+{
+  "id": "ohio-state-university-marion-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio State University-Marion Campus",
+  "address": "1461 Mount Vernon Ave\nMarion\nOH\n43302-5695",
+  "city": "geon:5161902",
+  "coord": [
+    40.577779,
+    -83.090597
+  ],
+  "web": "osumarion.osu.edu/",
+  "system": "tosumc-139065",
+  "references": [
+    "usunitid:204699",
+    "opeid:00309003"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sae-institute-of-technology-nashville",
+  "countryIsoAlpha3": "USA",
+  "name": "SAE Institute of Technology-Nashville",
+  "address": "7 Music Circle N\nNashville\nTN\n37203",
+  "city": "geon:4644585",
+  "coord": [
+    36.15039,
+    -86.790448
+  ],
+  "web": "www.nashville.sae.edu/",
+  "system": "sae-institute-group-inc-304120",
+  "references": [
+    "usunitid:446525",
+    "opeid:03830300"
+  ]
+}

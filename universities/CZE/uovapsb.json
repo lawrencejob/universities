@@ -1,0 +1,22 @@
+{
+  "id": "uovapsb",
+  "name": "University of Veterinary and Pharmaceutical Sciences, Brno",
+  "nameLocal": "Veterinární a farmaceutická univerzita Brno",
+  "countryIsoAlpha3": "CZE",
+  "address": "Brno\n612 00",
+  "city": "geon:3078610",
+  "region": "eunuts3:CZ053",
+  "coord": [
+    49.217798,
+    16.59783
+  ],
+  "founded": "1918",
+  "web": "http://www.vfu.cz/",
+  "references": [
+    "eter:CZ0018",
+    "ror:https://ror.org/04rk6w354",
+    "whed:IAU-020866"
+  ],
+  "approximatePopulation": 1712,
+  "shortName": "VFU"
+}

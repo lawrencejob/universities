@@ -1,0 +1,16 @@
+{
+  "id": "christian-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Christian Theological Seminary",
+  "address": "1000 W 42nd St\nIndianapolis\nIN\n46208-3301",
+  "city": "geon:4259418",
+  "coord": [
+    39.832673,
+    -86.178551
+  ],
+  "web": "www.cts.edu/",
+  "references": [
+    "usunitid:150215",
+    "opeid:00178900"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "california-state-university-chancellors-office",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Chancellors Office",
+  "address": "Institutional Research & Analyses 401 Golden Shore, 6th Floor\nLong Beach\nCA\n90802-4210",
+  "city": "geon:5367929",
+  "coord": [
+    33.764338,
+    -118.201255
+  ],
+  "web": "www.calstate.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110501",
+    "opeid:00113600"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "fsofmhh",
+  "name": "Frankfurt School of Finance & Management-HfB (Priv. H)",
+  "nameLocal": "Frankfurt School of Finance & Management-HfB (Priv. H)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Frankfurt am Main\n60322",
+  "city": "geon:2925533",
+  "region": "eunuts3:DE712",
+  "coord": [
+    50.132975,
+    8.680798
+  ],
+  "founded": "2007",
+  "web": "http://www.frankfurt-school.de",
+  "references": [
+    "eter:DE0053",
+    "ror:https://ror.org/05gxyna29",
+    "whed:IAU-006413"
+  ],
+  "approximatePopulation": 3008
+}

@@ -1,0 +1,16 @@
+{
+  "id": "stockton-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Stockton University",
+  "address": "101 Vera King Farris Drive\nGalloway\nNJ\n08205-9441",
+  "city": "Galloway",
+  "coord": [
+    39.492036,
+    -74.531087
+  ],
+  "web": "https://www.stockton.edu/",
+  "references": [
+    "usunitid:186876",
+    "opeid:00934500"
+  ]
+}

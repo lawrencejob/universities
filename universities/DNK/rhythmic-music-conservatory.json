@@ -1,0 +1,20 @@
+{
+  "id": "rhythmic-music-conservatory",
+  "name": "Rhythmic Music Conservatory",
+  "nameLocal": "Rytmisk Musikkonservatorium",
+  "countryIsoAlpha3": "DNK",
+  "address": "Copenhagen\n1437",
+  "city": "geon:2618425",
+  "region": "eunuts3:DK011",
+  "coord": [
+    55.68245518,
+    12.60628436
+  ],
+  "founded": "1986",
+  "web": "https://rmc.dk/en#.YSTmQo4zYuU",
+  "references": [
+    "eter:DK0041"
+  ],
+  "approximatePopulation": 197,
+  "shortName": "RMC"
+}

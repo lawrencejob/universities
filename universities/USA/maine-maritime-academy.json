@@ -1,0 +1,16 @@
+{
+  "id": "maine-maritime-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "Maine Maritime Academy",
+  "address": "1 Pleasant Street\nCastine\nME\n04420-0001",
+  "city": "Castine",
+  "coord": [
+    44.389654,
+    -68.804347
+  ],
+  "web": "https://mainemaritime.edu/",
+  "references": [
+    "usunitid:161299",
+    "opeid:00204400"
+  ]
+}

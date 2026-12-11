@@ -1,0 +1,46 @@
+{
+  "id": "buotcs",
+  "name": "Brandenburg University of Technology (BTU) Cottbus – Senftenberg",
+  "nameLocal": "Brandenburgische Technische Universität Cottbus-Senftenberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Cottbus\n03046",
+  "city": "geon:2939811",
+  "region": "eunuts3:DE402",
+  "coord": [
+    51.76702,
+    14.32707
+  ],
+  "founded": "2013",
+  "web": "http://www.b-tu.de/",
+  "references": [
+    "eter:DE0455",
+    "ror:https://ror.org/02wxx3e24",
+    "whed:IAU-001746",
+    "eualliance:INT6032"
+  ],
+  "approximatePopulation": 6176,
+  "shortName": "BTU",
+  "campuses": [
+    {
+      "id": "cottbus",
+      "type": "primary",
+      "name": "Cottbus",
+      "city": "geon:2939811",
+      "coord": [
+        51.76702,
+        14.32707
+      ],
+      "region": "eunuts3:DE402"
+    },
+    {
+      "id": "senftenberg",
+      "name": "Senftenberg",
+      "city": "geon:2833073",
+      "region": "eunuts3:DE40B",
+      "coord": [
+        51.521244,
+        13.986999
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "baldwin-wallace-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Baldwin Wallace University",
+  "address": "275 Eastland Rd\nBerea\nOH\n44017-2088",
+  "city": "geon:5150529",
+  "coord": [
+    41.373017,
+    -81.851145
+  ],
+  "alternativeNames": [
+    "Baldwin Wallace  Baldwin-Wallace College  Baldwin-Wallace"
+  ],
+  "web": "https://www.bw.edu/",
+  "references": [
+    "usunitid:201195",
+    "opeid:00301400"
+  ]
+}

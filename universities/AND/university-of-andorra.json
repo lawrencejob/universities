@@ -1,0 +1,21 @@
+{
+  "id": "university-of-andorra",
+  "name": "University of Andorra",
+  "nameLocal": "Universitat d'Andorra",
+  "countryIsoAlpha3": "AND",
+  "address": "Sant Julià de Lòria\nAD600",
+  "city": "geon:3039163",
+  "region": "eunuts3:AD000",
+  "coord": [
+    42.4632273,
+    1.4865593
+  ],
+  "founded": "1988",
+  "web": "https://www.uda.ad/",
+  "references": [
+    "eter:AD0001",
+    "ror:https://ror.org/00w7mf142",
+    "whed:IAU-023044"
+  ],
+  "approximatePopulation": 524
+}

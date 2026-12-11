@@ -1,0 +1,55 @@
+{
+  "id": "artez-institute-of-the-arts",
+  "name": "ArtEZ institute of the arts",
+  "nameLocal": "ArtEZ Hogeschool voor de Kunsten",
+  "countryIsoAlpha3": "NLD",
+  "address": "Arnhem\n6812 CE",
+  "city": "geon:2759661",
+  "region": "eunuts3:NL226",
+  "coord": [
+    51.983851,
+    5.893887
+  ],
+  "founded": "2001",
+  "web": "http://www.artez.nl/",
+  "references": [
+    "eter:NL0022",
+    "ror:https://ror.org/05az93f25",
+    "whed:IAU-001105"
+  ],
+  "approximatePopulation": 3142,
+  "shortName": "ArtEZ",
+  "campuses": [
+    {
+      "id": "arnhem",
+      "type": "primary",
+      "name": "Arnhem",
+      "city": "geon:2759661",
+      "coord": [
+        51.983851,
+        5.893887
+      ],
+      "region": "eunuts3:NL226"
+    },
+    {
+      "id": "enschede",
+      "name": "Enschede",
+      "city": "geon:2756071",
+      "region": "eunuts3:NL213",
+      "coord": [
+        52.238303,
+        6.854923
+      ]
+    },
+    {
+      "id": "zwolle",
+      "name": "Zwolle",
+      "city": "geon:2743477",
+      "region": "eunuts3:NL211",
+      "coord": [
+        52.514106,
+        6.106416
+      ]
+    }
+  ]
+}

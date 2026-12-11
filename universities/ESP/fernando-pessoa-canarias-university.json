@@ -1,0 +1,21 @@
+{
+  "id": "fernando-pessoa-canarias-university",
+  "name": "Fernando Pessoa Canarias University",
+  "nameLocal": "Universidad Fernando Pessoa-Canarias",
+  "countryIsoAlpha3": "ESP",
+  "address": "Santa María de Guía de Gran Canaria\n35450",
+  "city": "geon:2516861",
+  "region": "eunuts3:ES705",
+  "coord": [
+    28.136593,
+    -15.633778
+  ],
+  "founded": "2014",
+  "web": "http://www.ufpcanarias.es/",
+  "references": [
+    "eter:ES0082",
+    "ror:https://ror.org/00bqe3914"
+  ],
+  "approximatePopulation": 991,
+  "shortName": "UFPC"
+}

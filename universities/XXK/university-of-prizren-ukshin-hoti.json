@@ -1,0 +1,20 @@
+{
+  "id": "university-of-prizren-ukshin-hoti",
+  "name": "University of Prizren \"Ukshin Hoti\"",
+  "nameLocal": "Universiteti i Prizrenit \"Ukshin Hoti\"",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prizren\n20000",
+  "city": "geon:786712",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.205954,
+    20.725295
+  ],
+  "founded": "2009",
+  "web": "https://uni-prizren.com/en/Home",
+  "references": [
+    "eter:XK0002"
+  ],
+  "approximatePopulation": 1539,
+  "shortName": "UPZ"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rogers-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Rogers State University",
+  "address": "1701 W Will Rogers Blvd\nClaremore\nOK\n74017-3252",
+  "city": "geon:4533580",
+  "coord": [
+    36.321437,
+    -95.635718
+  ],
+  "alternativeNames": [
+    "RSU",
+    "Rogers University",
+    "Rogers State College",
+    "Claremore Junior College",
+    "Claremore Jr. College",
+    "CJC",
+    "Oklahoma Military Academy",
+    "OMA",
+    "Eastern University Preparatory School"
+  ],
+  "web": "https://www.rsu.edu/",
+  "system": "ossohe-140030",
+  "references": [
+    "usunitid:207661",
+    "opeid:00316800"
+  ]
+}

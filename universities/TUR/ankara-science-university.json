@@ -1,0 +1,20 @@
+{
+  "id": "ankara-science-university",
+  "name": "Ankara Science University",
+  "nameLocal": "Ankara Bilim Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06570",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.9241394325615,
+    32.8456675423283
+  ],
+  "founded": "2020",
+  "web": "https://ankarabilim.edu.tr/",
+  "references": [
+    "eter:TR0204",
+    "ror:https://ror.org/01wntqw50"
+  ],
+  "approximatePopulation": 393
+}

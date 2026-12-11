@@ -1,0 +1,20 @@
+{
+  "id": "soka-university-of-america",
+  "countryIsoAlpha3": "USA",
+  "name": "Soka University of America",
+  "address": "1 University Drive\nAliso Viejo\nCA\n92656-8081",
+  "city": "geon:5323163",
+  "coord": [
+    33.554546,
+    -117.735344
+  ],
+  "alternativeNames": [
+    "Soka",
+    "SUA"
+  ],
+  "web": "www.soka.edu/",
+  "references": [
+    "usunitid:399911",
+    "opeid:03814400"
+  ]
+}

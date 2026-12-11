@@ -1,0 +1,21 @@
+{
+  "id": "aatsatu",
+  "name": "Adana Alparslan Türkeş Science and Technology University",
+  "nameLocal": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Adana\n01250",
+  "city": "geon:325363",
+  "region": "eunuts3:TR621",
+  "coord": [
+    37.039244,
+    35.385539
+  ],
+  "founded": "2011",
+  "web": "https://www.atu.edu.tr/#!/EN",
+  "references": [
+    "eter:TR0003",
+    "ror:https://ror.org/013z3yn41",
+    "whed:IAU-024820"
+  ],
+  "approximatePopulation": 3973
+}

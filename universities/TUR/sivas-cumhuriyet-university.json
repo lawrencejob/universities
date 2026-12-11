@@ -1,0 +1,21 @@
+{
+  "id": "sivas-cumhuriyet-university",
+  "name": "Sivas Cumhuriyet University",
+  "nameLocal": "Sivas Cumhuriyet Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Sivas\n58140",
+  "city": "geon:300619",
+  "region": "eunuts3:TR722",
+  "coord": [
+    39.708689,
+    37.020294
+  ],
+  "founded": "1974",
+  "web": "http://www.cumhuriyet.edu.tr/en/",
+  "references": [
+    "eter:TR0029",
+    "ror:https://ror.org/04f81fm77",
+    "whed:IAU-003363"
+  ],
+  "approximatePopulation": 46842
+}

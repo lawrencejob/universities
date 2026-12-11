@@ -1,0 +1,19 @@
+{
+  "id": "music-institute-of-terni-giulio-briccialdi",
+  "name": "Music Institute of TERNI \"Giulio Briccialdi\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di TERNI \"Giulio Briccialdi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Terni\n05100",
+  "city": "geon:3165771",
+  "region": "eunuts3:ITI22",
+  "coord": [
+    42.563395,
+    12.649209
+  ],
+  "founded": "1995",
+  "web": "http://www.briccialditerni.it",
+  "references": [
+    "eter:IT0216"
+  ],
+  "approximatePopulation": 136
+}

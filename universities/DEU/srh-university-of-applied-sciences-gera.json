@@ -1,0 +1,22 @@
+{
+  "id": "srh-university-of-applied-sciences-gera",
+  "name": "SRH University of Applied Sciences Gera",
+  "nameLocal": "SRH Hochschule für Gesundheit Gera (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Gera\n07548",
+  "city": "geon:2921232",
+  "region": "eunuts3:DEG02",
+  "coord": [
+    50.880583,
+    12.072141
+  ],
+  "founded": "2006",
+  "web": "http://www.gesundheitshochschule.de",
+  "references": [
+    "eter:DE0376",
+    "ror:https://ror.org/026kenw55",
+    "whed:IAU-015696"
+  ],
+  "approximatePopulation": 1344,
+  "shortName": "SRH Gera"
+}

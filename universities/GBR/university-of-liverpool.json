@@ -4,14 +4,14 @@
   "shortName": "UOLe",
   "web": "https://www.liverpool.ac.uk",
   "founded": "1903",
-  "approximatePopulaton": 26035,
+  "approximatePopulation": 26035,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     53.40594,
     -2.96557
   ],
-  "city": "liverpool",
+  "city": "geon:2644210",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Foundation Building\n765 Brownlow Hill\nLiverpool\nL69 7ZX\nUnited Kingdom",
   "email": "enquiries@liverpool.ac.uk",
-  "UKPRN": "10006842"
+  "references": [
+    "ukprn:10006842"
+  ]
 }

@@ -1,0 +1,21 @@
+{
+  "id": "mersin-university",
+  "name": "Mersin University",
+  "nameLocal": "Mersin Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Mersin\n33343",
+  "city": "geon:304531",
+  "region": "eunuts3:TR622",
+  "coord": [
+    36.787014,
+    34.525433
+  ],
+  "founded": "1992",
+  "web": "https://www.mersin.edu.tr",
+  "references": [
+    "eter:TR0074",
+    "ror:https://ror.org/04nqdwb39"
+  ],
+  "approximatePopulation": 38586,
+  "shortName": "MersinU"
+}

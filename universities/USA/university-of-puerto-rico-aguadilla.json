@@ -1,0 +1,20 @@
+{
+  "id": "university-of-puerto-rico-aguadilla",
+  "countryIsoAlpha3": "PRI",
+  "name": "University of Puerto Rico-Aguadilla",
+  "address": "Belt St. Ramey Base\nAguadilla\nPR\n00604-6150",
+  "city": "geon:4562506",
+  "coord": [
+    18.498652,
+    -67.13793
+  ],
+  "alternativeNames": [
+    "UPRAg, University of Puerto Rico at Aguadilla"
+  ],
+  "web": "https://www.uprag.edu/",
+  "system": "university-of-puerto-rico-172020",
+  "references": [
+    "usunitid:243106",
+    "opeid:01212300"
+  ]
+}

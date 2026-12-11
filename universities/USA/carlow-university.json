@@ -1,0 +1,16 @@
+{
+  "id": "carlow-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Carlow University",
+  "address": "3333 Fifth Ave\nPittsburgh\nPA\n15213-3165",
+  "city": "geon:5206379",
+  "coord": [
+    40.439293,
+    -79.963448
+  ],
+  "web": "www.carlow.edu/",
+  "references": [
+    "usunitid:211431",
+    "opeid:00330300"
+  ]
+}

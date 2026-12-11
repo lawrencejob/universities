@@ -1,0 +1,22 @@
+{
+  "id": "new-design-university-st-poelten-ndu",
+  "name": "New Design University St. Pölten (NDU)",
+  "nameLocal": "NDU New Design University Privatuniversität St. Pölten",
+  "countryIsoAlpha3": "AUT",
+  "address": "St. Pölten\n3100",
+  "city": "geon:2766429",
+  "region": "eunuts3:AT123",
+  "coord": [
+    48.187461,
+    15.619269
+  ],
+  "founded": "2004",
+  "web": "http://www.ndu.ac.at/",
+  "references": [
+    "eter:AT0030",
+    "ror:https://ror.org/022jmgp84",
+    "whed:IAU-013756"
+  ],
+  "approximatePopulation": 552,
+  "shortName": "NDU"
+}

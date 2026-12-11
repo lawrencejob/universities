@@ -1,0 +1,22 @@
+{
+  "id": "east-european-state-higher-school-in-przemysl",
+  "name": "The East European State Higher School in Przemyśl",
+  "nameLocal": "Państwowa Wyższa Szkoła Wschodnioeuropejska w Przemyślu",
+  "countryIsoAlpha3": "POL",
+  "address": "Przemyśl\n37-700",
+  "city": "geon:761168",
+  "region": "eunuts3:PL822",
+  "coord": [
+    49.774329,
+    22.793206
+  ],
+  "founded": "2001",
+  "web": "http://www.pwsw.pl/",
+  "references": [
+    "eter:PL0094",
+    "ror:https://ror.org/03fzdmt35",
+    "whed:IAU-013340"
+  ],
+  "approximatePopulation": 857,
+  "shortName": "PWSW"
+}

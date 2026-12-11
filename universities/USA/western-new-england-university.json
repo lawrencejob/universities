@@ -1,0 +1,19 @@
+{
+  "id": "western-new-england-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western New England University",
+  "address": "1215 Wilbraham Rd\nSpringfield\nMA\n01119-2684",
+  "city": "geon:4951788",
+  "coord": [
+    42.115017,
+    -72.520466
+  ],
+  "alternativeNames": [
+    "WNE"
+  ],
+  "web": "www1.wne.edu/",
+  "references": [
+    "usunitid:168254",
+    "opeid:00222600"
+  ]
+}

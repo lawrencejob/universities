@@ -1,0 +1,16 @@
+{
+  "id": "point-park-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Point Park University",
+  "address": "201 Wood St\nPittsburgh\nPA\n15222-1984",
+  "city": "geon:5206379",
+  "coord": [
+    40.438768,
+    -80.002061
+  ],
+  "web": "www.pointpark.edu/",
+  "references": [
+    "usunitid:215442",
+    "opeid:00335700"
+  ]
+}

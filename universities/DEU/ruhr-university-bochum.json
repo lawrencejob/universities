@@ -1,0 +1,23 @@
+{
+  "id": "ruhr-university-bochum",
+  "name": "Ruhr-University Bochum",
+  "nameLocal": "Ruhr-Universität Bochum",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bochum\n44801",
+  "city": "geon:2947416",
+  "region": "eunuts3:DEA51",
+  "coord": [
+    51.445786,
+    7.260902
+  ],
+  "founded": "1965",
+  "web": "https://www.ruhr-uni-bochum.de/de",
+  "references": [
+    "eter:DE0071",
+    "ror:https://ror.org/04tsk2644",
+    "whed:IAU-014132",
+    "eualliance:INT6043"
+  ],
+  "approximatePopulation": 38963,
+  "shortName": "RUB"
+}

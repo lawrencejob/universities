@@ -4,14 +4,14 @@
   "shortName": "UE",
   "web": "https://www.essex.ac.uk/",
   "founded": "1965",
-  "approximatePopulaton": 13485,
+  "approximatePopulation": 13485,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.87772,
     0.94723
   ],
-  "city": "colchester",
+  "city": "geon:2652618",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Wivenhoe Park\nColchester\nEssex\nCO4 3SQ\nUnited Kingdom",
   "email": "registrar@essex.ac.uk",
-  "UKPRN": "10007791"
+  "references": [
+    "ukprn:10007791"
+  ]
 }

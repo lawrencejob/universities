@@ -1,0 +1,21 @@
+{
+  "id": "c-d-a-college",
+  "name": "C.D.A. College",
+  "nameLocal": "C.D.A. College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n1515",
+  "city": "geon:146268",
+  "region": "eunuts3:CY000",
+  "coord": [
+    34.70086,
+    33.007562
+  ],
+  "founded": "1991",
+  "web": "http://www.cdacollege.ac.cy",
+  "references": [
+    "eter:CY0017",
+    "whed:IAU-001868"
+  ],
+  "approximatePopulation": 1073,
+  "shortName": "CDA"
+}

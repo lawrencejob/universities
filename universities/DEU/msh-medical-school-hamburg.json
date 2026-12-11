@@ -1,0 +1,22 @@
+{
+  "id": "msh-medical-school-hamburg",
+  "name": "MSH Medical School Hamburg",
+  "nameLocal": "MSH Medical School Hamburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n20457",
+  "city": "geon:2911298",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.541393,
+    9.993082
+  ],
+  "founded": "2009",
+  "web": "http://www.medicalschool-hamburg.de/",
+  "references": [
+    "eter:DE0417",
+    "ror:https://ror.org/006thab72",
+    "whed:IAU-023142"
+  ],
+  "approximatePopulation": 3497,
+  "shortName": "MSH"
+}

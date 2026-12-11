@@ -1,0 +1,20 @@
+{
+  "id": "lake-erie-college-of-osteopathic-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Lake Erie College of Osteopathic Medicine",
+  "address": "1858 W Grandview Blvd\nErie\nPA\n16509-1025",
+  "city": "geon:5188843",
+  "coord": [
+    42.080699,
+    -80.105969
+  ],
+  "alternativeNames": [
+    "LECOM"
+  ],
+  "web": "www.lecom.edu/",
+  "system": "lecom-health-system-200910",
+  "references": [
+    "usunitid:407629",
+    "opeid:03090800"
+  ]
+}

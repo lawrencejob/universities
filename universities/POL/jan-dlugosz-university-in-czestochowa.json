@@ -1,0 +1,22 @@
+{
+  "id": "jan-dlugosz-university-in-czestochowa",
+  "name": "Jan Długosz University in Częstochowa",
+  "nameLocal": "Uniwersytet Humanistyczno-Przyrodniczy im. Jana Długosza w Częstochowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Częstochowa\n42-200",
+  "city": "geon:3100946",
+  "region": "eunuts3:PL224",
+  "coord": [
+    50.810195,
+    19.11623
+  ],
+  "founded": "1971",
+  "web": "http://www.en.ujd.edu.pl",
+  "references": [
+    "eter:PL0005",
+    "ror:https://ror.org/0566yhn94",
+    "whed:IAU-000640"
+  ],
+  "approximatePopulation": 5361,
+  "shortName": "JDU"
+}

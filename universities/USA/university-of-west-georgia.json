@@ -1,0 +1,17 @@
+{
+  "id": "university-of-west-georgia",
+  "countryIsoAlpha3": "USA",
+  "name": "University of West Georgia",
+  "address": "1601 Maple St\nCarrollton\nGA\n30118-0001",
+  "city": "geon:4186416",
+  "coord": [
+    33.573621,
+    -85.097762
+  ],
+  "web": "www.westga.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:141334",
+    "opeid:00160100"
+  ]
+}

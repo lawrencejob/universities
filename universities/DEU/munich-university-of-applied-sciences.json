@@ -1,0 +1,22 @@
+{
+  "id": "munich-university-of-applied-sciences",
+  "name": "Munich University of Applied Sciences",
+  "nameLocal": "Hochschule für angewandte Wissenschaften München",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n80335",
+  "city": "geon:2867714",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.153554,
+    11.553148
+  ],
+  "founded": "1971",
+  "web": "http://www.hm.edu",
+  "references": [
+    "eter:DE0231",
+    "ror:https://ror.org/012k1v959",
+    "whed:IAU-025972"
+  ],
+  "approximatePopulation": 18544,
+  "shortName": "MUAS"
+}

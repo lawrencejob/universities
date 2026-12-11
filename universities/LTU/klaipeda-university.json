@@ -1,0 +1,23 @@
+{
+  "id": "klaipeda-university",
+  "name": "Klaipeda University",
+  "nameLocal": "Klaipedos universitetas",
+  "countryIsoAlpha3": "LTU",
+  "address": "Klaipeda\n92294",
+  "city": "geon:598098",
+  "region": "eunuts3:LT023",
+  "coord": [
+    55.723841,
+    21.124595
+  ],
+  "founded": "1991",
+  "web": "http://www.ku.lt",
+  "references": [
+    "eter:LT0014",
+    "ror:https://ror.org/027sdcz20",
+    "whed:IAU-010408",
+    "eualliance:INT6009"
+  ],
+  "approximatePopulation": 2482,
+  "shortName": "KU"
+}

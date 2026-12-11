@@ -1,0 +1,20 @@
+{
+  "id": "concordia-university-nebraska",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia University-Nebraska",
+  "address": "800 N Columbia Ave\nSeward\nNE\n68434-1556",
+  "city": "geon:5078792",
+  "coord": [
+    40.914853,
+    -97.089054
+  ],
+  "alternativeNames": [
+    "Concordia Teachers College  Concordia College  Concordia University, Seward"
+  ],
+  "web": "www.cune.edu/",
+  "system": "concordia-university-system-200450",
+  "references": [
+    "usunitid:180984",
+    "opeid:00254100"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "laurus-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Laurus College",
+  "address": "81 Higuera St Ste 110\nSan Luis Obispo\nCA\n93401",
+  "city": "geon:5392323",
+  "coord": [
+    35.2682,
+    -120.669519
+  ],
+  "web": "www.lauruscollege.edu/",
+  "system": "qe2-systems-inc-303840",
+  "references": [
+    "usunitid:454786",
+    "opeid:04141400"
+  ]
+}

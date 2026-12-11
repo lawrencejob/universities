@@ -1,0 +1,45 @@
+{
+  "id": "international-university-isabel-i-de-castilla",
+  "name": "International University Isabel I de Castilla",
+  "nameLocal": "Universidad Internacional Isabel I de Castilla",
+  "countryIsoAlpha3": "ESP",
+  "address": "Burgos\n9003",
+  "city": "geon:3127461",
+  "region": "eunuts3:ES412",
+  "coord": [
+    42.341249,
+    -3.710031
+  ],
+  "founded": "2011",
+  "web": "http://www.ui1.es",
+  "references": [
+    "eter:ES0063",
+    "ror:https://ror.org/055sgt471",
+    "whed:IAU-023034"
+  ],
+  "approximatePopulation": 4101,
+  "shortName": "UI1",
+  "campuses": [
+    {
+      "id": "burgos",
+      "type": "primary",
+      "name": "Burgos",
+      "city": "geon:3127461",
+      "coord": [
+        42.341249,
+        -3.710031
+      ],
+      "region": "eunuts3:ES412"
+    },
+    {
+      "id": "valladolid",
+      "name": "Valladolid",
+      "city": "geon:3106672",
+      "region": "eunuts3:ES418",
+      "coord": [
+        41.644299,
+        -4.72863
+      ]
+    }
+  ]
+}

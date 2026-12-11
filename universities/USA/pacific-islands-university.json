@@ -1,0 +1,16 @@
+{
+  "id": "pacific-islands-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific Islands University",
+  "address": "172 Kinney's Road\nMangilao\nGU\n96913",
+  "city": "Mangilao",
+  "coord": [
+    13.465046,
+    144.835821
+  ],
+  "web": "www.piu.edu/",
+  "references": [
+    "usunitid:439862",
+    "opeid:03438300"
+  ]
+}

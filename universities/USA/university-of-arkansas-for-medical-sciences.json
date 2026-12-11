@@ -1,0 +1,20 @@
+{
+  "id": "university-of-arkansas-for-medical-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Arkansas for Medical Sciences",
+  "address": "4301 W Markham\nLittle Rock\nAR\n72205-7199",
+  "city": "geon:4119403",
+  "coord": [
+    34.750152,
+    -92.322348
+  ],
+  "alternativeNames": [
+    "UAMS"
+  ],
+  "web": "www.uams.edu/",
+  "system": "university-of-arkansas-system-105030",
+  "references": [
+    "usunitid:106263",
+    "opeid:00110900"
+  ]
+}

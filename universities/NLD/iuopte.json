@@ -1,0 +1,21 @@
+{
+  "id": "iuopte",
+  "name": "Iselinge University of Professional Teacher Education",
+  "nameLocal": "Iselinge Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "Doetinchem\n7002 MZ",
+  "city": "geon:2756767",
+  "region": "eunuts3:NL225",
+  "coord": [
+    51.967155,
+    6.302867
+  ],
+  "founded": "1984",
+  "web": "http://www.iselinge.nl/",
+  "references": [
+    "eter:NL0053",
+    "ror:https://ror.org/047kqmy39",
+    "whed:IAU-009634"
+  ],
+  "approximatePopulation": 536
+}

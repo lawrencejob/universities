@@ -1,0 +1,21 @@
+{
+  "id": "college-of-rehabilitation-in-warsaw",
+  "name": "College of Rehabilitation in Warsaw",
+  "nameLocal": "Wyższa Szkoła Rehabilitacji w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n01-234",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.226192,
+    20.945566
+  ],
+  "founded": "2007",
+  "web": "http://www.wsr.edu.pl/",
+  "references": [
+    "eter:PL0464",
+    "whed:IAU-021521"
+  ],
+  "approximatePopulation": 1743,
+  "shortName": "WSR Warszawa"
+}

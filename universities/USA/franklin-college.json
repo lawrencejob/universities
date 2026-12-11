@@ -1,0 +1,19 @@
+{
+  "id": "franklin-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Franklin College",
+  "address": "101 Branigin Blvd\nFranklin\nIN\n46131-2623",
+  "city": "geon:4828382",
+  "coord": [
+    39.478298,
+    -86.047182
+  ],
+  "alternativeNames": [
+    "Franklin College of Indiana"
+  ],
+  "web": "www.franklincollege.edu/",
+  "references": [
+    "usunitid:150604",
+    "opeid:00179800"
+  ]
+}

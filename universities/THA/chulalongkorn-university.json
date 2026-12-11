@@ -4,7 +4,7 @@
   "shortName": "CU / Chula",
   "web": "https://chula.ac.th",
   "founded": "1917",
-  "approximatePopulaton": 33643,
+  "approximatePopulation": 33643,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1609350"
 }

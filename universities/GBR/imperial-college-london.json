@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "imperial-college-london",
   "name": "Imperial College of Science, Technology and Medicine",
   "shortName": "ICL",
   "web": "https://www.imperial.ac.uk",
   "founded": "1907",
-  "approximatePopulaton": 17050,
+  "approximatePopulation": 17050,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.49878,
     -0.17486
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,99 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "charing-cross",
+      "name": "Charing Cross",
+      "type": "hospital",
+      "city": "geon:2643743",
+      "coord": [
+        51.4877427,
+        -0.2190632
+      ]
+    },
+    {
+      "id": "chelsea-and-westminster",
+      "name": "Chelsea and Westminster",
+      "city": "geon:2643743",
+      "type": "hospital",
+      "coord": [
+        51.4843947,
+        -0.1817018
+      ]
+    },
+    {
+      "id": "hammersmith",
+      "name": "Hammersmith",
+      "city": "geon:2643743",
+      "type": "hospital",
+      "coord": [
+        51.516972,
+        -0.2343109
+      ]
+    },
+    {
+      "id": "north-west-london-hospitals",
+      "name": "North West London Hospitals",
+      "city": "geon:2643743",
+      "type": "hospital",
+      "coord": [
+        51.5753934,
+        -0.3201713
+      ]
+    },
+    {
+      "id": "royal-brompton",
+      "name": "Royal Brompton",
+      "city": "geon:2643743",
+      "type": "hospital",
+      "coord": [
+        51.4892038,
+        -0.1705546
+      ]
+    },
+    {
+      "id": "silwood-park",
+      "name": "Silwood Park",
+      "type": "secondary",
+      "city": "geon:2637627",
+      "coord": [
+        51.4091266,
+        -0.6392096
+      ]
+    },
+    {
+      "id": "south-kensington",
+      "name": "South Kensington",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.4987112,
+        -0.1794271
+      ]
+    },
+    {
+      "id": "st-marys",
+      "name": "St Mary's",
+      "city": "geon:2643743",
+      "type": "hospital",
+      "coord": [
+        51.5177246,
+        -0.1732294
+      ]
+    },
+    {
+      "id": "white-city",
+      "name": "White City",
+      "city": "geon:2643743",
+      "coord": [
+        51.5164579,
+        -0.2252575
+      ]
+    }
+  ],
   "address": "Exhibition Road\nLondon\nSW7 2AZ\nUnited Kingdom",
-  "email": "",
-  "UKPRN": "10003270"
+  "references": [
+    "ukprn:10003270"
+  ]
 }

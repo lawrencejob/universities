@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-torino-albertina",
+  "name": "Academy of fine arts of Torino \"Albertina\"",
+  "nameLocal": "Accademia delle Belle Arti di Torino \"Albertina\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Torino\n10123",
+  "city": "geon:3165524",
+  "region": "eunuts3:ITC11",
+  "coord": [
+    45.067628,
+    7.689564
+  ],
+  "founded": "1678",
+  "web": "https://www.albertina.academy/",
+  "references": [
+    "eter:IT0113",
+    "ror:https://ror.org/00se00q44"
+  ],
+  "approximatePopulation": 1276
+}

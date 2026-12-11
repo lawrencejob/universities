@@ -1,0 +1,6 @@
+// neo4j:pvB8kASOVMlGeF1X_e4yBy7mGvvYJzuq_F4MpeuYoF4
+
+// unique constraints
+CREATE CONSTRAINT institutionIdConstraint FOR (institution:Institution) REQUIRE institution.id IS UNIQUE
+CREATE CONSTRAINT cityIdConstraint FOR (city:City) REQUIRE city.id IS UNIQUE
+CREATE CONSTRAINT countryIdConstraint FOR (country:Country) REQUIRE country.id IS UNIQUE

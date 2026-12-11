@@ -1,0 +1,19 @@
+{
+  "id": "jpuohaas",
+  "countryIsoAlpha3": "USA",
+  "name": "John Patrick University of Health and Applied Sciences",
+  "address": "100 East Wayne Street, Suite 140\nSouth Bend\nIN\n46601-2352",
+  "city": "geon:4926563",
+  "coord": [
+    41.67338,
+    -86.24973
+  ],
+  "alternativeNames": [
+    "John Patrick University of Health and Applied Sciences"
+  ],
+  "web": "https://jpu.edu/",
+  "references": [
+    "usunitid:488776",
+    "opeid:04232800"
+  ]
+}

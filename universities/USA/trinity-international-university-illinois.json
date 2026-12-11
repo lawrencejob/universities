@@ -1,0 +1,16 @@
+{
+  "id": "trinity-international-university-illinois",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity International University-Illinois",
+  "address": "2065 Half Day Rd\nDeerfield\nIL\n60015-1283",
+  "city": "geon:4887398",
+  "coord": [
+    42.197945,
+    -87.880851
+  ],
+  "web": "https://www.tiu.edu/",
+  "references": [
+    "usunitid:149514",
+    "opeid:00177200"
+  ]
+}

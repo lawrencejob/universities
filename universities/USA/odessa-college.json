@@ -1,0 +1,16 @@
+{
+  "id": "odessa-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Odessa College",
+  "address": "201 W University Blvd\nOdessa\nTX\n79764",
+  "city": "geon:5527554",
+  "coord": [
+    31.866812,
+    -102.383477
+  ],
+  "web": "www.odessa.edu/",
+  "references": [
+    "usunitid:227304",
+    "opeid:00359600"
+  ]
+}

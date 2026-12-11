@@ -1,0 +1,55 @@
+{
+  "id": "pcoepir",
+  "name": "Private College of Environmental Protection in Radom",
+  "nameLocal": "Prywatna Wyższa Szkoła Ochrony Środowiska w Radomiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Radom\n26-600",
+  "city": "geon:760778",
+  "region": "eunuts3:PL921",
+  "coord": [
+    51.421022,
+    21.199935
+  ],
+  "founded": "1993",
+  "web": "http://www.pwsos.pl/",
+  "references": [
+    "eter:PL0159",
+    "ror:https://ror.org/00qghhw55",
+    "whed:IAU-013771"
+  ],
+  "approximatePopulation": 352,
+  "shortName": "PWSOŚ",
+  "campuses": [
+    {
+      "id": "radom",
+      "type": "primary",
+      "name": "Radom",
+      "city": "geon:760778",
+      "coord": [
+        51.421022,
+        21.199935
+      ],
+      "region": "eunuts3:PL921"
+    },
+    {
+      "id": "miechow",
+      "name": "Miechów",
+      "city": "geon:764917",
+      "region": "eunuts3:PL214",
+      "coord": [
+        50.361012,
+        20.046133
+      ]
+    },
+    {
+      "id": "zakopane",
+      "name": "Zakopane",
+      "city": "geon:3080866",
+      "region": "eunuts3:PL219",
+      "coord": [
+        49.286999,
+        19.969976
+      ]
+    }
+  ]
+}

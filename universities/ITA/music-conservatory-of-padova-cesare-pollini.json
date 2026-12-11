@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-padova-cesare-pollini",
+  "name": "Music Conservatory of PADOVA \"Cesare Pollini\"",
+  "nameLocal": "Conservatorio di PADOVA \"Cesare Pollini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Padua\n35121",
+  "city": "geon:3171728",
+  "region": "eunuts3:ITH36",
+  "coord": [
+    45.409602,
+    11.879065
+  ],
+  "founded": "1924",
+  "web": "http://www.conservatoriopollini.it",
+  "references": [
+    "eter:IT0174",
+    "ror:https://ror.org/01ktrdf59"
+  ],
+  "approximatePopulation": 443
+}

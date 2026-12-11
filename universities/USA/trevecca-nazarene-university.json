@@ -1,0 +1,16 @@
+{
+  "id": "trevecca-nazarene-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Trevecca Nazarene University",
+  "address": "333 Murfreesboro Rd\nNashville\nTN\n37210",
+  "city": "geon:4644585",
+  "coord": [
+    36.141324,
+    -86.754238
+  ],
+  "web": "https://www.trevecca.edu/",
+  "references": [
+    "usunitid:221892",
+    "opeid:00352600"
+  ]
+}

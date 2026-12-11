@@ -1,0 +1,21 @@
+{
+  "id": "culver-stockton-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Culver-Stockton College",
+  "address": "One College Hill\nCanton\nMO\n63435-1299",
+  "city": "Canton",
+  "coord": [
+    40.128993,
+    -91.529374
+  ],
+  "alternativeNames": [
+    "CULVER",
+    "C-SC",
+    ""
+  ],
+  "web": "https://www.culver.edu/",
+  "references": [
+    "usunitid:177144",
+    "opeid:00246000"
+  ]
+}

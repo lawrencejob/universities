@@ -1,0 +1,22 @@
+{
+  "id": "design-school-kolding",
+  "name": "Design School Kolding",
+  "nameLocal": "Designskolen Kolding",
+  "countryIsoAlpha3": "DNK",
+  "address": "Kolding\n6000",
+  "city": "geon:2618528",
+  "region": "eunuts3:DK032",
+  "coord": [
+    55.495973,
+    9.473052
+  ],
+  "founded": "1996",
+  "web": "http://www.designskolenkolding.dk/en",
+  "references": [
+    "eter:DK0013",
+    "ror:https://ror.org/00a736592",
+    "whed:IAU-003680"
+  ],
+  "approximatePopulation": 370,
+  "shortName": "DSKD"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "iceland-academy-of-arts",
+  "name": "Iceland Academy of Arts",
+  "nameLocal": "Listaháskóli Íslands",
+  "countryIsoAlpha3": "ISL",
+  "address": "Reykjavík\n105",
+  "city": "geon:3413829",
+  "region": "eunuts3:IS001",
+  "coord": [
+    64.141432,
+    -21.91311
+  ],
+  "founded": "1999",
+  "web": "https://www.lhi.is",
+  "references": [
+    "eter:IS0004",
+    "ror:https://ror.org/00xpsqk75"
+  ],
+  "approximatePopulation": 548,
+  "shortName": "LHI"
+}

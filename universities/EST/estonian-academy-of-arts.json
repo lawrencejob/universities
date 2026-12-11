@@ -1,0 +1,23 @@
+{
+  "id": "estonian-academy-of-arts",
+  "name": "Estonian Academy of Arts",
+  "nameLocal": "Eesti Kunstiakadeemia",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n10143",
+  "city": "geon:588409",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.43436,
+    24.752371
+  ],
+  "founded": "1914",
+  "web": "http://www.artun.ee",
+  "references": [
+    "eter:EE0011",
+    "ror:https://ror.org/007530q75",
+    "whed:IAU-004419",
+    "eualliance:INT6041"
+  ],
+  "approximatePopulation": 1155,
+  "shortName": "EKA"
+}

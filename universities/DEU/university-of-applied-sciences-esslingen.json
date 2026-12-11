@@ -1,0 +1,44 @@
+{
+  "id": "university-of-applied-sciences-esslingen",
+  "name": "University of Applied Sciences Esslingen",
+  "nameLocal": "Hochschule Esslingen (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Esslingen am Neckar\n73728",
+  "city": "geon:2928751",
+  "region": "eunuts3:DE113",
+  "coord": [
+    48.738116,
+    9.31089
+  ],
+  "founded": "2006",
+  "web": "http://www.hs-esslingen.de",
+  "references": [
+    "eter:DE0188",
+    "ror:https://ror.org/056cezx90",
+    "whed:IAU-007381"
+  ],
+  "approximatePopulation": 6382,
+  "campuses": [
+    {
+      "id": "esslingen-am-neckar",
+      "type": "primary",
+      "name": "Esslingen am Neckar",
+      "city": "geon:2928751",
+      "coord": [
+        48.738116,
+        9.31089
+      ],
+      "region": "eunuts3:DE113"
+    },
+    {
+      "id": "goeppingen",
+      "name": "Göppingen",
+      "city": "geon:2919054",
+      "region": "eunuts3:DE114",
+      "coord": [
+        48.697938,
+        9.656172
+      ]
+    }
+  ]
+}

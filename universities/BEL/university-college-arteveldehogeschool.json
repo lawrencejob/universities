@@ -1,0 +1,19 @@
+{
+  "id": "university-college-arteveldehogeschool",
+  "name": "University college Arteveldehogeschool",
+  "nameLocal": "Arteveldehogeschool",
+  "countryIsoAlpha3": "BEL",
+  "address": "Gent\n9000",
+  "city": "geon:2797656",
+  "region": "eunuts3:BE234",
+  "coord": [
+    51.055572,
+    3.723217
+  ],
+  "founded": "2000",
+  "web": "http://www.arteveldehogeschool.be",
+  "references": [
+    "eter:BE0062"
+  ],
+  "approximatePopulation": 13677
+}

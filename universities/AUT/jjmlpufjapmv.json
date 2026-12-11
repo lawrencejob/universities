@@ -1,0 +1,20 @@
+{
+  "id": "jjmlpufjapmv",
+  "name": "JML Jam Music Lab Private University for Jazz and Popular Music Vienna",
+  "nameLocal": "JML Jam Music Lab Private University for Jazz and Popular Music Vienna",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1110",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.181551,
+    16.389863
+  ],
+  "founded": "2011",
+  "web": "https://www.jammusiclab.com/",
+  "references": [
+    "eter:AT0072",
+    "whed:IAU-027020"
+  ],
+  "approximatePopulation": 150
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dominican-university-of-california",
+  "countryIsoAlpha3": "USA",
+  "name": "Dominican University of California",
+  "address": "50 Acacia Ave\nSan Rafael\nCA\n94901-2298",
+  "city": "geon:5392567",
+  "coord": [
+    37.981279,
+    -122.512051
+  ],
+  "alternativeNames": [
+    "DUofC"
+  ],
+  "web": "https://www.dominican.edu/",
+  "references": [
+    "usunitid:113698",
+    "opeid:00119600"
+  ]
+}

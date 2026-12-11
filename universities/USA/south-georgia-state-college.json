@@ -1,0 +1,17 @@
+{
+  "id": "south-georgia-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "South Georgia State College",
+  "address": "100 West College Park Drive\nDouglas\nGA\n31533",
+  "city": "geon:4191916",
+  "coord": [
+    31.495903,
+    -82.855231
+  ],
+  "web": "www.sgsc.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:482699",
+    "opeid:00159200"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "state-school-of-higher-education-in-zamosc",
+  "name": "The State School of Higher Education in Zamość",
+  "nameLocal": "Uczelnia Państwowa im. Szymona Szymonowica w Zamościu",
+  "countryIsoAlpha3": "POL",
+  "address": "Zamość\n22-400",
+  "city": "geon:753866",
+  "region": "eunuts3:PL812",
+  "coord": [
+    50.717549,
+    23.255718
+  ],
+  "founded": "2005",
+  "web": "http://pwszzamosc.pl/",
+  "references": [
+    "eter:PL0123",
+    "ror:https://ror.org/04y4hcz67"
+  ],
+  "approximatePopulation": 763
+}

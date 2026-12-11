@@ -1,0 +1,19 @@
+{
+  "id": "music-institute-of-lucca-luigi-boccherini",
+  "name": "Music Institute of LUCCA \"Luigi Boccherini\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di LUCCA \"Luigi Boccherini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Lucca\n55100",
+  "city": "geon:3174530",
+  "region": "eunuts3:ITI12",
+  "coord": [
+    43.842925,
+    10.505802
+  ],
+  "founded": "1924",
+  "web": "http://www.boccherini.it",
+  "references": [
+    "eter:IT0206"
+  ],
+  "approximatePopulation": 249
+}

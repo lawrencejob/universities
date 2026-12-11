@@ -1,0 +1,19 @@
+{
+  "id": "furman-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Furman University",
+  "address": "3300 Poinsett Highway\nGreenville\nSC\n29613-6162",
+  "city": "geon:4580543",
+  "coord": [
+    34.924676,
+    -82.440458
+  ],
+  "alternativeNames": [
+    "Furman University"
+  ],
+  "web": "www.furman.edu/",
+  "references": [
+    "usunitid:218070",
+    "opeid:00343400"
+  ]
+}

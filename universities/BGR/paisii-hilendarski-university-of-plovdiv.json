@@ -1,0 +1,55 @@
+{
+  "id": "paisii-hilendarski-university-of-plovdiv",
+  "name": "Paisii Hilendarski University of Plovdiv",
+  "nameLocal": "Пловдивски университет \"Паисий Хилендарски\"",
+  "countryIsoAlpha3": "BGR",
+  "address": "Plovdiv\n4000",
+  "city": "geon:728193",
+  "region": "eunuts3:BG421",
+  "coord": [
+    42.13825,
+    24.751393
+  ],
+  "founded": "1961",
+  "web": "https://uni-plovdiv.bg/",
+  "references": [
+    "eter:BG0017",
+    "ror:https://ror.org/0545p3742",
+    "whed:IAU-013537"
+  ],
+  "approximatePopulation": 17398,
+  "shortName": "PU",
+  "campuses": [
+    {
+      "id": "plovdiv",
+      "type": "primary",
+      "name": "Plovdiv",
+      "city": "geon:728193",
+      "coord": [
+        42.13825,
+        24.751393
+      ],
+      "region": "eunuts3:BG421"
+    },
+    {
+      "id": "kardzhali",
+      "name": "Kardzhali",
+      "city": "geon:729794",
+      "region": "eunuts3:BG425",
+      "coord": [
+        41.643413,
+        25.375915
+      ]
+    },
+    {
+      "id": "smolyan",
+      "name": "Smolyan",
+      "city": "geon:727030",
+      "region": "eunuts3:BG424",
+      "coord": [
+        41.577023,
+        24.706176
+      ]
+    }
+  ]
+}

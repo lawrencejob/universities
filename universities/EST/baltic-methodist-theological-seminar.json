@@ -1,0 +1,21 @@
+{
+  "id": "baltic-methodist-theological-seminar",
+  "name": "Baltic Methodist Theological Seminar",
+  "nameLocal": "Eesti Metodisti Kiriku Teoloogiline Seminar",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n10152",
+  "city": "geon:588409",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.439792,
+    24.775881
+  ],
+  "founded": "1994",
+  "web": "http://www.emkts.ee",
+  "references": [
+    "eter:EE0029",
+    "ror:https://ror.org/035dn9148"
+  ],
+  "approximatePopulation": 54,
+  "shortName": "EMKTS"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "oregon-health-and-science-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oregon Health & Science University",
+  "address": "3181 SW Sam Jackson Park Rd\nPortland\nOR\n97239-3098",
+  "city": "geon:5746545",
+  "coord": [
+    45.498772,
+    -122.686096
+  ],
+  "alternativeNames": [
+    "OHSU",
+    "Oregon Health and Sciences University"
+  ],
+  "web": "www.ohsu.edu/",
+  "references": [
+    "usunitid:209490",
+    "opeid:00488200"
+  ]
+}

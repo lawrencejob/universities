@@ -1,0 +1,46 @@
+{
+  "id": "haeme-university-of-applied-sciences",
+  "name": "Häme University of Applied Sciences",
+  "nameLocal": "Hämeen ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Hämeenlinna\n13101",
+  "city": "geon:659180",
+  "region": "eunuts3:FI1C2",
+  "coord": [
+    60.97649,
+    24.47633
+  ],
+  "founded": "1991",
+  "web": "https://www.hamk.fi/?lang=en",
+  "references": [
+    "eter:FI0467",
+    "ror:https://ror.org/01eg9n443",
+    "whed:IAU-006960",
+    "eualliance:INT6040"
+  ],
+  "approximatePopulation": 8111,
+  "shortName": "HAMK",
+  "campuses": [
+    {
+      "id": "haemeenlinna",
+      "type": "primary",
+      "name": "Hämeenlinna",
+      "city": "geon:659180",
+      "coord": [
+        60.97649,
+        24.47633
+      ],
+      "region": "eunuts3:FI1C2"
+    },
+    {
+      "id": "valkeakoski",
+      "name": "Valkeakoski",
+      "city": "geon:632672",
+      "region": "eunuts3:FI197",
+      "coord": [
+        61.280014,
+        23.995292
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "university-of-lorraine",
+  "name": "University of Lorraine",
+  "nameLocal": "Université de Lorraine",
+  "countryIsoAlpha3": "FRA",
+  "address": "Nancy\n54052",
+  "city": "geon:2990999",
+  "region": "eunuts3:FRF31",
+  "coord": [
+    48.6959023275,
+    6.17666840401
+  ],
+  "founded": "2012",
+  "web": "http://www.univ-lorraine.fr/",
+  "references": [
+    "eter:FR0105",
+    "ror:https://ror.org/04vfs2w97",
+    "whed:IAU-019610"
+  ],
+  "approximatePopulation": 71372,
+  "campuses": [
+    {
+      "id": "nancy",
+      "type": "primary",
+      "name": "Nancy",
+      "city": "geon:2990999",
+      "coord": [
+        48.6959023275,
+        6.17666840401
+      ],
+      "region": "eunuts3:FRF31"
+    },
+    {
+      "id": "bar-le-duc",
+      "name": "Bar-le-Duc",
+      "city": "geon:3034911",
+      "region": "eunuts3:FRF32",
+      "coord": [
+        48.7626065782,
+        5.15397685533
+      ]
+    },
+    {
+      "id": "epinal",
+      "name": "Épinal",
+      "city": "geon:3020035",
+      "region": "eunuts3:FRF34",
+      "coord": [
+        48.184064,
+        6.457257
+      ]
+    },
+    {
+      "id": "metz",
+      "name": "Metz",
+      "city": "geon:2994160",
+      "region": "eunuts3:FRF33",
+      "coord": [
+        49.103202,
+        6.221148
+      ]
+    },
+    {
+      "id": "poligny",
+      "name": "Poligny",
+      "city": "Poligny",
+      "region": "eunuts3:FRC22",
+      "coord": [
+        46.8346634651,
+        5.70462563113
+      ]
+    }
+  ]
+}

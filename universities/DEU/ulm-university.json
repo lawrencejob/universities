@@ -1,0 +1,21 @@
+{
+  "id": "ulm-university",
+  "name": "Ulm University",
+  "nameLocal": "Universität Ulm",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ulm\n89081",
+  "city": "geon:2820256",
+  "region": "eunuts3:DE144",
+  "coord": [
+    48.422203,
+    9.955557
+  ],
+  "founded": "1967",
+  "web": "http://www.uni-ulm.de/",
+  "references": [
+    "eter:DE0009",
+    "ror:https://ror.org/032000t02",
+    "whed:IAU-019371"
+  ],
+  "approximatePopulation": 8918
+}

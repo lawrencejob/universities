@@ -1,0 +1,19 @@
+{
+  "id": "mississippi-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Mississippi College",
+  "address": "200 South Capitol Street\nClinton\nMS\n39058",
+  "city": "geon:4422133",
+  "coord": [
+    32.335515,
+    -90.329821
+  ],
+  "alternativeNames": [
+    "MC"
+  ],
+  "web": "www.mc.edu/",
+  "references": [
+    "usunitid:176053",
+    "opeid:00241500"
+  ]
+}

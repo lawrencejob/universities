@@ -1,0 +1,16 @@
+{
+  "id": "misericordia-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Misericordia University",
+  "address": "301 Lake St\nDallas\nPA\n18612-1098",
+  "city": "Dallas",
+  "coord": [
+    41.345277,
+    -75.971541
+  ],
+  "web": "www.misericordia.edu/",
+  "references": [
+    "usunitid:214069",
+    "opeid:00324700"
+  ]
+}

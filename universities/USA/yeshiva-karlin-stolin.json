@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-karlin-stolin",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Karlin Stolin",
+  "address": "1818 54th St\nBrooklyn\nNY\n11204-1545",
+  "city": "geon:5128581",
+  "coord": [
+    40.624918,
+    -73.983373
+  ],
+  "web": "https://yeshivakarlinstolin.org/",
+  "references": [
+    "usunitid:197601",
+    "opeid:02505800"
+  ]
+}

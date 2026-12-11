@@ -1,0 +1,19 @@
+{
+  "id": "massachusetts-college-of-liberal-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "Massachusetts College of Liberal Arts",
+  "address": "375 Church Street\nNorth Adams\nMA\n01247-4100",
+  "city": "geon:4945486",
+  "coord": [
+    42.691361,
+    -73.102817
+  ],
+  "alternativeNames": [
+    "MCLA"
+  ],
+  "web": "https://www.mcla.edu/",
+  "references": [
+    "usunitid:167288",
+    "opeid:00218700"
+  ]
+}

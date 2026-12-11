@@ -1,0 +1,20 @@
+{
+  "id": "universidad-ana-g-mendez-carolina-campus",
+  "countryIsoAlpha3": "PRI",
+  "name": "Universidad Ana G. Mendez-Carolina Campus",
+  "address": "Carr. # 190 Esq. Calle 220 Bo. Sabana Abajo\nCarolina\nPR\n00985-0985",
+  "city": "geon:4563243",
+  "coord": [
+    18.414805,
+    -65.983869
+  ],
+  "alternativeNames": [
+    "UAGM Carolina"
+  ],
+  "web": "uagm.edu/",
+  "system": "suagm-201320",
+  "references": [
+    "usunitid:243346",
+    "opeid:00394100"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "lake-superior-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lake Superior State University",
+  "address": "650 W Easterday Ave\nSault Ste Marie\nMI\n49783",
+  "city": "geon:5009004",
+  "coord": [
+    46.492849,
+    -84.365573
+  ],
+  "web": "www.lssu.edu/",
+  "references": [
+    "usunitid:170639",
+    "opeid:00229300"
+  ]
+}

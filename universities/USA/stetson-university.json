@@ -1,0 +1,16 @@
+{
+  "id": "stetson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Stetson University",
+  "address": "421 N Woodland Blvd\nDeLand\nFL\n32723",
+  "city": "geon:4152890",
+  "coord": [
+    29.035475,
+    -81.300746
+  ],
+  "web": "https://www.stetson.edu/",
+  "references": [
+    "usunitid:137546",
+    "opeid:00153100"
+  ]
+}

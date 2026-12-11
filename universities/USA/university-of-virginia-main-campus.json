@@ -1,0 +1,19 @@
+{
+  "id": "university-of-virginia-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Virginia-Main Campus",
+  "address": "1827 University Avenue\nCharlottesville\nVA\n22903-2628",
+  "city": "geon:4752031",
+  "coord": [
+    38.035665,
+    -78.503428
+  ],
+  "alternativeNames": [
+    "University of Virginia  UVa  UVA"
+  ],
+  "web": "https://www.virginia.edu/",
+  "references": [
+    "usunitid:234076",
+    "opeid:00374500"
+  ]
+}

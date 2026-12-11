@@ -1,0 +1,16 @@
+{
+  "id": "adler-graduate-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Adler Graduate School",
+  "address": "10225 Yellow Circle Dr.\nMinnetonka\nMN\n55343",
+  "city": "geon:5037649",
+  "coord": [
+    44.893479,
+    -93.410236
+  ],
+  "web": "www.alfredadler.edu/",
+  "references": [
+    "usunitid:374024",
+    "opeid:03051900"
+  ]
+}

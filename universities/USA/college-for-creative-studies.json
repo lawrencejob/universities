@@ -1,0 +1,19 @@
+{
+  "id": "college-for-creative-studies",
+  "countryIsoAlpha3": "USA",
+  "name": "College for Creative Studies",
+  "address": "201 E Kirby\nDetroit\nMI\n48202",
+  "city": "geon:4990729",
+  "coord": [
+    42.361839,
+    -83.062352
+  ],
+  "alternativeNames": [
+    "CCS"
+  ],
+  "web": "https://www.collegeforcreativestudies.edu/",
+  "references": [
+    "usunitid:169442",
+    "opeid:00677100"
+  ]
+}

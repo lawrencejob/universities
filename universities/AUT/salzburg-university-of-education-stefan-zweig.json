@@ -1,0 +1,21 @@
+{
+  "id": "salzburg-university-of-education-stefan-zweig",
+  "name": "Salzburg University of Education Stefan Zweig",
+  "nameLocal": "Pädagogische Hochschule Salzburg Stefan Zweig",
+  "countryIsoAlpha3": "AUT",
+  "address": "Salzburg\n5020",
+  "city": "geon:2766824",
+  "region": "eunuts3:AT323",
+  "coord": [
+    47.792704,
+    13.054129
+  ],
+  "founded": "2007",
+  "web": "http://www.phsalzburg.at/",
+  "references": [
+    "eter:AT0040",
+    "ror:https://ror.org/05q3g7p38",
+    "whed:IAU-027032"
+  ],
+  "approximatePopulation": 1227
+}

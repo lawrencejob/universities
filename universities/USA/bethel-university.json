@@ -1,0 +1,19 @@
+{
+  "id": "bethel-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bethel University",
+  "address": "325 Cherry Ave\nMcKenzie\nTN\n38201",
+  "city": "geon:4640736",
+  "coord": [
+    36.137848,
+    -88.516762
+  ],
+  "alternativeNames": [
+    "Bethel"
+  ],
+  "web": "www.bethelu.edu/",
+  "references": [
+    "usunitid:219718",
+    "opeid:00348000"
+  ]
+}

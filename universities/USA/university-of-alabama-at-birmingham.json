@@ -1,0 +1,20 @@
+{
+  "id": "university-of-alabama-at-birmingham",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Alabama at Birmingham",
+  "address": "Administration Bldg Suite 1070\nBirmingham\nAL\n35294-0110",
+  "city": "geon:4049979",
+  "coord": [
+    33.505697,
+    -86.799345
+  ],
+  "alternativeNames": [
+    "UAB"
+  ],
+  "web": "https://www.uab.edu/",
+  "system": "university-of-alabama-system-101050",
+  "references": [
+    "usunitid:100663",
+    "opeid:00105200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mitchell-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Mitchell College",
+  "address": "437 Pequot Avenue\nNew London\nCT\n06320",
+  "city": "geon:4839416",
+  "coord": [
+    41.328013,
+    -72.09523
+  ],
+  "web": "www.mitchell.edu/",
+  "references": [
+    "usunitid:129774",
+    "opeid:00139300"
+  ]
+}

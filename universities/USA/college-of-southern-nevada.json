@@ -1,0 +1,20 @@
+{
+  "id": "college-of-southern-nevada",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Southern Nevada",
+  "address": "6375 W. Charleston Blvd.\nLas Vegas\nNV\n89146-1164",
+  "city": "geon:5506956",
+  "coord": [
+    36.158114,
+    -115.233099
+  ],
+  "alternativeNames": [
+    "CSN"
+  ],
+  "web": "www.csn.edu/",
+  "system": "nsohe-132010",
+  "references": [
+    "usunitid:182005",
+    "opeid:01036200"
+  ]
+}

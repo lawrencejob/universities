@@ -1,0 +1,85 @@
+{
+  "id": "pfisomd",
+  "name": "Private Fachhochschule International School of Management, Dortmund",
+  "nameLocal": "Private Fachhochschule International School of Management, Dortmund",
+  "countryIsoAlpha3": "DEU",
+  "address": "Dortmund\n44227",
+  "city": "geon:2935517",
+  "region": "eunuts3:DEA52",
+  "coord": [
+    51.48907,
+    7.405666
+  ],
+  "founded": "1990",
+  "web": "http://www.ism.de",
+  "references": [
+    "eter:DE0326",
+    "ror:https://ror.org/04sn8qj61",
+    "whed:IAU-009573"
+  ],
+  "approximatePopulation": 3701,
+  "shortName": "ISM",
+  "campuses": [
+    {
+      "id": "dortmund",
+      "type": "primary",
+      "name": "Dortmund",
+      "city": "geon:2935517",
+      "coord": [
+        51.48907,
+        7.405666
+      ],
+      "region": "eunuts3:DEA52"
+    },
+    {
+      "id": "frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "city": "geon:2925533",
+      "region": "eunuts3:DE712",
+      "coord": [
+        50.098388,
+        8.687218
+      ]
+    },
+    {
+      "id": "munich",
+      "name": "Munich",
+      "city": "geon:2867714",
+      "region": "eunuts3:DE212",
+      "coord": [
+        48.144095,
+        11.56147
+      ]
+    },
+    {
+      "id": "hamburg",
+      "name": "Hamburg",
+      "city": "geon:2911298",
+      "region": "eunuts3:DE600",
+      "coord": [
+        53.545155,
+        10.002217
+      ]
+    },
+    {
+      "id": "cologne",
+      "name": "Cologne",
+      "city": "geon:2886242",
+      "region": "eunuts3:DEA23",
+      "coord": [
+        50.948625,
+        6.944829
+      ]
+    },
+    {
+      "id": "stuttgart",
+      "name": "Stuttgart",
+      "city": "geon:2825297",
+      "region": "eunuts3:DE111",
+      "coord": [
+        48.769836,
+        9.180432
+      ]
+    }
+  ]
+}

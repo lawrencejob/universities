@@ -1,0 +1,17 @@
+{
+  "id": "university-of-missouri-kansas-city",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Missouri-Kansas City",
+  "address": "5000 Holmes St.\nKansas City\nMO\n64110",
+  "city": "geon:4393217",
+  "coord": [
+    39.034179,
+    -94.582141
+  ],
+  "web": "https://www.umkc.edu/",
+  "system": "university-of-missouri-system-129160",
+  "references": [
+    "usunitid:178402",
+    "opeid:00251800"
+  ]
+}

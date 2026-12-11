@@ -1,0 +1,16 @@
+{
+  "id": "tusculum-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Tusculum University",
+  "address": "60 Shiloh Road\nGreeneville\nTN\n37743",
+  "city": "geon:4626334",
+  "coord": [
+    36.172435,
+    -82.760818
+  ],
+  "web": "www.tusculum.edu/",
+  "references": [
+    "usunitid:221953",
+    "opeid:00352700"
+  ]
+}

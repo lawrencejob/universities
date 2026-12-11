@@ -1,0 +1,16 @@
+{
+  "id": "university-of-west-los-angeles",
+  "countryIsoAlpha3": "USA",
+  "name": "University of West Los Angeles",
+  "address": "9800 S. La Cienega Blvd.\nInglewood\nCA\n90301",
+  "city": "geon:5359488",
+  "coord": [
+    33.947341,
+    -118.36957
+  ],
+  "web": "www.uwla.edu/",
+  "references": [
+    "usunitid:484862",
+    "opeid:02052300"
+  ]
+}

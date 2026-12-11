@@ -1,0 +1,17 @@
+{
+  "id": "southern-california-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern California Seminary",
+  "address": "2075 E. Madison Avenue\nEl Cajon\nCA\n92019-1108",
+  "city": "geon:5345529",
+  "coord": [
+    32.799614,
+    -116.905461
+  ],
+  "web": "www.socalsem.edu/",
+  "system": "shadow-mountain-ministries-201290",
+  "references": [
+    "usunitid:117575",
+    "opeid:03332300"
+  ]
+}

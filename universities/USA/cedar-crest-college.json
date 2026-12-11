@@ -1,0 +1,16 @@
+{
+  "id": "cedar-crest-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Cedar Crest College",
+  "address": "100 College Drive\nAllentown\nPA\n18104-6196",
+  "city": "geon:5178127",
+  "coord": [
+    40.586318,
+    -75.519221
+  ],
+  "web": "www.cedarcrest.edu/",
+  "references": [
+    "usunitid:211468",
+    "opeid:00324300"
+  ]
+}

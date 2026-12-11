@@ -1,0 +1,19 @@
+{
+  "id": "pennsylvania-college-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Pennsylvania College of Technology",
+  "address": "One College Ave\nWilliamsport\nPA\n17701-5799",
+  "city": "geon:5219585",
+  "coord": [
+    41.234145,
+    -77.023665
+  ],
+  "alternativeNames": [
+    "Penn College"
+  ],
+  "web": "https://www.pct.edu/",
+  "references": [
+    "usunitid:366252",
+    "opeid:00339500"
+  ]
+}

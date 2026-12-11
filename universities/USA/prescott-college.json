@@ -1,0 +1,24 @@
+{
+  "id": "prescott-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Prescott College",
+  "address": "220 Grove Ave\nPrescott\nAZ\n86301",
+  "city": "geon:5309842",
+  "coord": [
+    34.5452,
+    -112.477185
+  ],
+  "alternativeNames": [
+    "Prescot College",
+    "Prescott University",
+    "Prescott University",
+    "Prescott",
+    "PC",
+    "Prescott Center for Alternative Education"
+  ],
+  "web": "https://www.prescott.edu/",
+  "references": [
+    "usunitid:105589",
+    "opeid:02065300"
+  ]
+}

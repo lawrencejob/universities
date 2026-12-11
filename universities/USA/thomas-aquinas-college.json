@@ -1,0 +1,16 @@
+{
+  "id": "thomas-aquinas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Thomas Aquinas College",
+  "address": "10,000 Ojai Road\nSanta Paula\nCA\n93060",
+  "city": "geon:5393245",
+  "coord": [
+    34.429009,
+    -119.087141
+  ],
+  "web": "https://thomasaquinas.edu/",
+  "references": [
+    "usunitid:124292",
+    "opeid:02358000"
+  ]
+}

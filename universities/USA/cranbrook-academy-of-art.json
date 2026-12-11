@@ -1,0 +1,17 @@
+{
+  "id": "cranbrook-academy-of-art",
+  "countryIsoAlpha3": "USA",
+  "name": "Cranbrook Academy of Art",
+  "address": "39221  Woodward Avenue\nBloomfield Hills\nMI\n48304",
+  "city": "geon:4990729",
+  "coord": [
+    42.568904,
+    -83.250681
+  ],
+  "web": "https://cranbrookart.edu/",
+  "system": "cec-200490",
+  "references": [
+    "usunitid:169424",
+    "opeid:00224800"
+  ]
+}

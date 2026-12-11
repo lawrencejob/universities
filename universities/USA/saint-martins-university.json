@@ -1,0 +1,16 @@
+{
+  "id": "saint-martins-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Martin's University",
+  "address": "5000 Abbey Way SE\nLacey\nWA\n98503-7500",
+  "city": "geon:5800112",
+  "coord": [
+    47.041068,
+    -122.816354
+  ],
+  "web": "https://www.stmartin.edu/",
+  "references": [
+    "usunitid:236452",
+    "opeid:00379400"
+  ]
+}

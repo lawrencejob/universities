@@ -1,0 +1,22 @@
+{
+  "id": "university-of-education-heidelberg",
+  "name": "University of Education Heidelberg",
+  "nameLocal": "Pädagogische Hochschule Heidelberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Heidelberg\n69120",
+  "city": "geon:2907911",
+  "region": "eunuts3:DE125",
+  "coord": [
+    49.420461,
+    8.684414
+  ],
+  "founded": "1962",
+  "web": "http://www.ph-heidelberg.de",
+  "references": [
+    "eter:DE0113",
+    "ror:https://ror.org/0044w3h23",
+    "whed:IAU-013246"
+  ],
+  "approximatePopulation": 4479,
+  "shortName": "PH Heidelberg"
+}

@@ -1,23 +1,21 @@
 {
   "id": "university-of-notre-dame",
-  "name": "University of Notre Dame",
-  "shortName": "Notre Dame",
-  "web": "https://nd.edu",
-  "founded": "1842",
-  "approximatePopulaton": 12149,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.70557,
-    -86.23538
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Notre Dame, IN",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Notre Dame",
+  "address": "400 Main Building\nNotre Dame\nIN\n46556",
+  "city": "geon:4926563",
+  "coord": [
+    41.703058,
+    -86.238959
+  ],
+  "alternativeNames": [
+    "Notre Dame",
+    "Fighting Irish",
+    "ND"
+  ],
+  "web": "www.nd.edu/",
+  "references": [
+    "usunitid:152080",
+    "opeid:00184000"
+  ]
 }

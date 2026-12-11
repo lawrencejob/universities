@@ -1,0 +1,22 @@
+{
+  "id": "nuopsapa",
+  "name": "National University of Political Studies and Public Administration",
+  "nameLocal": "Școala Națională de Studii Politice și Administrative din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n010643",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.473425,
+    26.059325
+  ],
+  "founded": "1991",
+  "web": "http://www.snspa.ro",
+  "references": [
+    "eter:RO0052",
+    "ror:https://ror.org/05750v978",
+    "whed:IAU-021867",
+    "eualliance:INT6004"
+  ],
+  "shortName": "SNSPA"
+}

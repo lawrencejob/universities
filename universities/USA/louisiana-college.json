@@ -1,0 +1,16 @@
+{
+  "id": "louisiana-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Louisiana College",
+  "address": "1140 College Dr\nPineville\nLA\n71359",
+  "city": "geon:4314550",
+  "coord": [
+    31.324528,
+    -92.425973
+  ],
+  "web": "www.lacollege.edu/",
+  "references": [
+    "usunitid:159568",
+    "opeid:00200700"
+  ]
+}

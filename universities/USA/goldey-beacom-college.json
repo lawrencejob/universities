@@ -1,0 +1,16 @@
+{
+  "id": "goldey-beacom-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Goldey-Beacom College",
+  "address": "4701 Limestone Rd\nWilmington\nDE\n19808",
+  "city": "geon:4145381",
+  "coord": [
+    39.741501,
+    -75.689624
+  ],
+  "web": "www.gbc.edu/",
+  "references": [
+    "usunitid:130989",
+    "opeid:00142900"
+  ]
+}

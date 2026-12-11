@@ -1,0 +1,16 @@
+{
+  "id": "burrell-college-of-osteopathic-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Burrell College of Osteopathic Medicine",
+  "address": "3501 Arrowhead Drive\nLas Cruces\nNM\n88001",
+  "city": "geon:5475352",
+  "coord": [
+    32.278068,
+    -106.737787
+  ],
+  "web": "https://burrell.edu/",
+  "references": [
+    "usunitid:488554",
+    "opeid:04259300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "elmira-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Elmira College",
+  "address": "One Park Place\nElmira\nNY\n14901",
+  "city": "geon:5116497",
+  "coord": [
+    42.0961,
+    -76.813459
+  ],
+  "alternativeNames": [
+    "EC"
+  ],
+  "web": "https://www.elmira.edu/",
+  "references": [
+    "usunitid:190983",
+    "opeid:00271800"
+  ]
+}

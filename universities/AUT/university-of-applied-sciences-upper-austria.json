@@ -1,0 +1,54 @@
+{
+  "id": "university-of-applied-sciences-upper-austria",
+  "name": "University of Applied Sciences Upper Austria",
+  "nameLocal": "FH OÖ Studienbetriebs GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Wels\n4600",
+  "city": "geon:2761524",
+  "region": "eunuts3:AT312",
+  "coord": [
+    48.154925,
+    14.01125
+  ],
+  "founded": "1993",
+  "web": "http://www.fh-ooe.at/",
+  "references": [
+    "eter:AT0057",
+    "ror:https://ror.org/03jqp6d56",
+    "whed:IAU-004921"
+  ],
+  "approximatePopulation": 5927,
+  "campuses": [
+    {
+      "id": "wels",
+      "type": "primary",
+      "name": "Wels",
+      "city": "geon:2761524",
+      "coord": [
+        48.154925,
+        14.01125
+      ],
+      "region": "eunuts3:AT312"
+    },
+    {
+      "id": "hagenberg-im-muehlkreis",
+      "name": "Hagenberg im Mühlkreis",
+      "city": "geon:2778966",
+      "region": "eunuts3:AT313",
+      "coord": [
+        48.368395,
+        14.514397
+      ]
+    },
+    {
+      "id": "steyr",
+      "name": "Steyr",
+      "city": "geon:2764359",
+      "region": "eunuts3:AT314",
+      "coord": [
+        48.043037,
+        14.418267
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "shortName": "MSTU",
   "web": "https://mkgtu.ru",
   "founded": "1993",
-  "approximatePopulaton": 6015,
+  "approximatePopulation": 6015,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:528293"
 }

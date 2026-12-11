@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-alessandria-antonio-vivaldi",
+  "name": "Music Conservatory of ALESSANDRIA \"Antonio Vivaldi\"",
+  "nameLocal": "Conservatorio di ALESSANDRIA \"Antonio Vivaldi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Alessandria\n15100",
+  "city": "geon:3183299",
+  "region": "eunuts3:ITC18",
+  "coord": [
+    44.912524,
+    8.61734
+  ],
+  "founded": "1969",
+  "web": "http://www.conservatoriovivaldi.it",
+  "references": [
+    "eter:IT0143",
+    "ror:https://ror.org/00ermve21"
+  ],
+  "approximatePopulation": 230
+}

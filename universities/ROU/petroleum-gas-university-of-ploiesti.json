@@ -1,0 +1,21 @@
+{
+  "id": "petroleum-gas-university-of-ploiesti",
+  "name": "\"Petroleum-Gas\" University of Ploiesti",
+  "nameLocal": "Universitatea \"Petrol - Gaze\" din Ploiești",
+  "countryIsoAlpha3": "ROU",
+  "address": "Ploieşti\n100680",
+  "city": "geon:685354",
+  "region": "eunuts3:RO316",
+  "coord": [
+    44.91433,
+    26.036643
+  ],
+  "founded": "2001",
+  "web": "http://www.upg-ploiesti.ro",
+  "references": [
+    "eter:RO0033",
+    "ror:https://ror.org/00abdnc40",
+    "whed:IAU-019455"
+  ],
+  "shortName": "UPG"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "salzburg-university-of-applied-sciences",
+  "name": "Salzburg University of Applied Sciences",
+  "nameLocal": "Fachhochschule Salzburg GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Puch bei Hallein\n5412",
+  "city": "geon:2766824",
+  "region": "eunuts3:AT323",
+  "coord": [
+    47.723353,
+    13.087109
+  ],
+  "founded": "1995",
+  "web": "http://www.fh-salzburg.ac.at/",
+  "references": [
+    "eter:AT0050",
+    "ror:https://ror.org/0072dxg89",
+    "whed:IAU-004962"
+  ],
+  "approximatePopulation": 3377
+}

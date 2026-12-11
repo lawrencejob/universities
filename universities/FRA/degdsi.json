@@ -1,0 +1,20 @@
+{
+  "id": "degdsi",
+  "name": "École d'ingénieurs en génie des systèmes industriels",
+  "nameLocal": "École d'ingénieurs en génie des systèmes industriels",
+  "countryIsoAlpha3": "FRA",
+  "address": "La Rochelle\n17041",
+  "city": "geon:3006787",
+  "region": "eunuts3:FRI32",
+  "coord": [
+    46.139727,
+    -1.154497
+  ],
+  "founded": "1990",
+  "web": "http://www.eigsi.fr/",
+  "references": [
+    "eter:FR0013",
+    "whed:IAU-004052"
+  ],
+  "shortName": "EIGSI"
+}

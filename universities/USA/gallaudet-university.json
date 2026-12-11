@@ -1,0 +1,16 @@
+{
+  "id": "gallaudet-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Gallaudet University",
+  "address": "800 Florida Ave, NE\nWashington\nDC\n20002-3695",
+  "city": "geon:4140963",
+  "coord": [
+    38.907371,
+    -76.993675
+  ],
+  "web": "www.gallaudet.edu/",
+  "references": [
+    "usunitid:131450",
+    "opeid:00144300"
+  ]
+}

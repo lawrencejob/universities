@@ -1,0 +1,20 @@
+{
+  "id": "boise-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Boise State University",
+  "address": "1910 University Dr\nBoise\nID\n83725",
+  "city": "geon:5586437",
+  "coord": [
+    43.604284,
+    -116.203301
+  ],
+  "alternativeNames": [
+    "Boise State"
+  ],
+  "web": "https://www.boisestate.edu/",
+  "system": "idaho-state-board-of-education-116010",
+  "references": [
+    "usunitid:142115",
+    "opeid:00161600"
+  ]
+}

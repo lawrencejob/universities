@@ -1,0 +1,16 @@
+{
+  "id": "national-paralegal-college",
+  "countryIsoAlpha3": "USA",
+  "name": "National Paralegal College",
+  "address": "717 E Maryland Ave\nPhoenix\nAZ\n85014-1561",
+  "city": "geon:5308655",
+  "coord": [
+    33.530663,
+    -112.064275
+  ],
+  "web": "https://nationalparalegal.edu/",
+  "references": [
+    "usunitid:461023",
+    "opeid:04157400"
+  ]
+}

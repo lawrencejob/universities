@@ -1,0 +1,23 @@
+{
+  "id": "vu-university-amsterdam",
+  "name": "VU University Amsterdam",
+  "nameLocal": "Vrije Universiteit Amsterdam",
+  "countryIsoAlpha3": "NLD",
+  "address": "Amsterdam\n1081 HV",
+  "city": "geon:2759794",
+  "region": "eunuts3:NL329",
+  "coord": [
+    52.334267,
+    4.866963
+  ],
+  "founded": "1880",
+  "web": "http://www.vu.nl/",
+  "references": [
+    "eter:NL0002",
+    "ror:https://ror.org/008xxew50",
+    "whed:IAU-021064",
+    "eualliance:INT6023"
+  ],
+  "approximatePopulation": 29796,
+  "shortName": "VU"
+}

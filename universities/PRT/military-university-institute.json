@@ -1,0 +1,20 @@
+{
+  "id": "military-university-institute",
+  "name": "Military University Institute",
+  "nameLocal": "Instituto Universitário Militar",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1449-027",
+  "city": "Lisboa",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7223,
+    9.1393
+  ],
+  "founded": "2017",
+  "web": "https://www.ium.pt",
+  "references": [
+    "eter:PT0146"
+  ],
+  "approximatePopulation": 1194,
+  "shortName": "IUM"
+}

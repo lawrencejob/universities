@@ -1,0 +1,55 @@
+{
+  "id": "polytechnic-health-higher-institute-of-the-north",
+  "name": "Polytechnic Health Higher Institute of the North",
+  "nameLocal": "Instituto Politécnico de Saúde do Norte - CESPU",
+  "countryIsoAlpha3": "PRT",
+  "address": "Paredes\n4585-116",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.183509,
+    -8.445928
+  ],
+  "founded": "1997",
+  "web": "http://www.cespu.pt",
+  "references": [
+    "eter:PT0115",
+    "ror:https://ror.org/00w7bj245",
+    "whed:IAU-022510"
+  ],
+  "approximatePopulation": 1539,
+  "shortName": "CESPU",
+  "campuses": [
+    {
+      "id": "paredes",
+      "type": "primary",
+      "name": "Paredes",
+      "city": "geon:2736657",
+      "coord": [
+        41.183509,
+        -8.445928
+      ],
+      "region": "eunuts3:PT11A"
+    },
+    {
+      "id": "penafiel",
+      "name": "Penafiel",
+      "city": "geon:2736469",
+      "region": "eunuts3:PT11C",
+      "coord": [
+        41.207107,
+        -8.283267
+      ]
+    },
+    {
+      "id": "vila-nova-de-famalicao",
+      "name": "Vila Nova de Famalicão",
+      "city": "geon:2732547",
+      "region": "eunuts3:PT119",
+      "coord": [
+        41.40662,
+        -8.51476
+      ]
+    }
+  ]
+}

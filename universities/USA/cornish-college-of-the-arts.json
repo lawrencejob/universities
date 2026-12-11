@@ -1,0 +1,16 @@
+{
+  "id": "cornish-college-of-the-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "Cornish College of the Arts",
+  "address": "1000 Lenora Street\nSeattle\nWA\n98121",
+  "city": "geon:5809844",
+  "coord": [
+    47.618174,
+    -122.336238
+  ],
+  "web": "www.cornish.edu/",
+  "references": [
+    "usunitid:235024",
+    "opeid:01231500"
+  ]
+}

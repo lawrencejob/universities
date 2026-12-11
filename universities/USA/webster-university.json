@@ -1,0 +1,16 @@
+{
+  "id": "webster-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Webster University",
+  "address": "470 E Lockwood Ave.\nSaint Louis\nMO\n63119-3194",
+  "city": "geon:4407066",
+  "coord": [
+    38.588875,
+    -90.345151
+  ],
+  "web": "www.webster.edu/",
+  "references": [
+    "usunitid:179894",
+    "opeid:00252100"
+  ]
+}

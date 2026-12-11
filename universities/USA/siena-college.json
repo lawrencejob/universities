@@ -1,0 +1,16 @@
+{
+  "id": "siena-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Siena College",
+  "address": "515 Loudon Rd\nLoudonville\nNY\n12211-1462",
+  "city": "geon:5106834",
+  "coord": [
+    42.717602,
+    -73.7526
+  ],
+  "web": "https://www.siena.edu/",
+  "references": [
+    "usunitid:195474",
+    "opeid:00281600"
+  ]
+}

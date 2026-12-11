@@ -1,0 +1,20 @@
+{
+  "id": "centre-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Centre College",
+  "address": "625 W Walnut St\nDanville\nKY\n40422-1394",
+  "city": "geon:4289445",
+  "coord": [
+    37.645709,
+    -84.779392
+  ],
+  "alternativeNames": [
+    "Centre",
+    "Centre College of Kentucky"
+  ],
+  "web": "https://www.centre.edu/",
+  "references": [
+    "usunitid:156408",
+    "opeid:00196100"
+  ]
+}

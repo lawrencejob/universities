@@ -1,0 +1,45 @@
+{
+  "id": "catholic-university-in-ruzomberok",
+  "name": "Catholic University in Ružomberok",
+  "nameLocal": "Katolická Univerzita v Ružomberku",
+  "countryIsoAlpha3": "SVK",
+  "address": "Ružomerok\n034 01",
+  "city": "geon:3057789",
+  "region": "eunuts3:SK031",
+  "coord": [
+    49.079376,
+    19.299236
+  ],
+  "founded": "2000",
+  "web": "http://www.ku.sk",
+  "references": [
+    "eter:SK0005",
+    "ror:https://ror.org/05ra6d150",
+    "whed:IAU-010186"
+  ],
+  "approximatePopulation": 3482,
+  "shortName": "KU",
+  "campuses": [
+    {
+      "id": "ruzomerok",
+      "type": "primary",
+      "name": "Ružomerok",
+      "city": "geon:3057789",
+      "coord": [
+        49.079376,
+        19.299236
+      ],
+      "region": "eunuts3:SK031"
+    },
+    {
+      "id": "kosice",
+      "name": "Košice",
+      "city": "geon:724443",
+      "region": "eunuts3:SK042",
+      "coord": [
+        48.724234,
+        21.256455
+      ]
+    }
+  ]
+}

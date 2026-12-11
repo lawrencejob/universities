@@ -1,0 +1,20 @@
+{
+  "id": "shvspint",
+  "name": "State Higher Vocational School Podhale in Nowy Targ",
+  "nameLocal": "Podhalańska Państwowa Wyższa Szkoła Zawodowa w Nowym Targu",
+  "countryIsoAlpha3": "POL",
+  "address": "Nowy Targ\n34-400",
+  "city": "geon:763523",
+  "region": "eunuts3:PL219",
+  "coord": [
+    49.489889,
+    20.045914
+  ],
+  "founded": "2001",
+  "web": "http://www.ppwsz.edu.pl/",
+  "references": [
+    "eter:PL0130",
+    "ror:https://ror.org/00m94dk17"
+  ],
+  "approximatePopulation": 2011
+}

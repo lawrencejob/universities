@@ -1,0 +1,24 @@
+{
+  "id": "university-of-louisiana-at-monroe",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Louisiana at Monroe",
+  "address": "700 University Avenue\nMonroe\nLA\n71209-0000",
+  "city": "geon:4333669",
+  "coord": [
+    32.527748,
+    -92.07374
+  ],
+  "alternativeNames": [
+    "ULM",
+    "University of Louisiana-Monroe",
+    "Uni of LA-Monroe",
+    "University of Louisiana Monroe",
+    "University of Louisiana at Monroe"
+  ],
+  "web": "www.ulm.edu/",
+  "system": "university-of-louisiana-system-122040",
+  "references": [
+    "usunitid:159993",
+    "opeid:00202000"
+  ]
+}

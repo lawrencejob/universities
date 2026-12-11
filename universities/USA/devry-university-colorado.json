@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-colorado",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Colorado",
+  "address": "1870 W. 122nd Ave.\nWestminster\nCO\n80234",
+  "city": "geon:5443910",
+  "coord": [
+    39.91934,
+    -105.008901
+  ],
+  "alternativeNames": [
+    "DeVry University-Westminster"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482440",
+    "opeid:01072709"
+  ]
+}

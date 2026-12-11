@@ -1,0 +1,45 @@
+{
+  "id": "european-university-of-madrid",
+  "name": "European University of Madrid",
+  "nameLocal": "Universidad Europea de Madrid",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28670",
+  "city": "geon:3117735",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.375093,
+    -3.923644
+  ],
+  "founded": "1995",
+  "web": "https://universidadeuropea.es/",
+  "references": [
+    "eter:ES0059",
+    "ror:https://ror.org/04dp46240",
+    "whed:IAU-017758"
+  ],
+  "approximatePopulation": 12473,
+  "shortName": "UEM",
+  "campuses": [
+    {
+      "id": "madrid",
+      "type": "primary",
+      "name": "Madrid",
+      "city": "geon:3117735",
+      "coord": [
+        40.375093,
+        -3.923644
+      ],
+      "region": "eunuts3:ES300"
+    },
+    {
+      "id": "valencia",
+      "name": "València",
+      "city": "geon:2509954",
+      "region": "eunuts3:ES523",
+      "coord": [
+        39.477542,
+        -0.367001
+      ]
+    }
+  ]
+}

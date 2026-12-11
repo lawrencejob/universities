@@ -1,23 +1,19 @@
 {
   "id": "dartmouth-college",
-  "name": "Dartmouth College",
-  "shortName": "Dartmouth",
-  "web": "https://dartmouth.edu",
-  "founded": "1769",
-  "approximatePopulaton": 6336,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    43.70443,
-    -72.2887
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Hanover, NH",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Dartmouth College",
+  "address": "207 Parkhurst Hall\nHanover\nNH\n03755-3529",
+  "city": "geon:5087168",
+  "coord": [
+    43.704115,
+    -72.289949
+  ],
+  "alternativeNames": [
+    "Dartmouth, Big Green"
+  ],
+  "web": "www.dartmouth.edu/",
+  "references": [
+    "usunitid:182670",
+    "opeid:00257300"
+  ]
 }

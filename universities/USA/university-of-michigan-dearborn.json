@@ -1,0 +1,20 @@
+{
+  "id": "university-of-michigan-dearborn",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Michigan-Dearborn",
+  "address": "4901 Evergreen Rd\nDearborn\nMI\n48128-1491",
+  "city": "geon:4990729",
+  "coord": [
+    42.317287,
+    -83.231417
+  ],
+  "alternativeNames": [
+    "UM-Dearborn"
+  ],
+  "web": "https://umdearborn.edu/",
+  "system": "university-of-michigan-126010",
+  "references": [
+    "usunitid:171137",
+    "opeid:00232600"
+  ]
+}

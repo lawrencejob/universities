@@ -1,0 +1,19 @@
+{
+  "id": "oak-hills-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Oak Hills Christian College",
+  "address": "1600 Oak Hills Rd SW\nBemidji\nMN\n56601-8834",
+  "city": "geon:5017822",
+  "coord": [
+    47.425836,
+    -94.901503
+  ],
+  "alternativeNames": [
+    "OHCC"
+  ],
+  "web": "www.oakhills.edu/",
+  "references": [
+    "usunitid:174525",
+    "opeid:00999200"
+  ]
+}

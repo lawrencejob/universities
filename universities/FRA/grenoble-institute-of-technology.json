@@ -1,0 +1,44 @@
+{
+  "id": "grenoble-institute-of-technology",
+  "name": "Grenoble institute of technology",
+  "nameLocal": "Grenoble INP",
+  "countryIsoAlpha3": "FRA",
+  "address": "Grenoble\n38031",
+  "city": "geon:3014728",
+  "region": "eunuts3:FRK24",
+  "coord": [
+    45.191182,
+    5.717299
+  ],
+  "founded": "1900",
+  "web": "http://www.grenoble-inp.fr/",
+  "references": [
+    "eter:FR0076",
+    "ror:https://ror.org/05sbt2524",
+    "whed:IAU-019745-008108"
+  ],
+  "approximatePopulation": 12616,
+  "campuses": [
+    {
+      "id": "grenoble",
+      "type": "primary",
+      "name": "Grenoble",
+      "city": "geon:3014728",
+      "coord": [
+        45.191182,
+        5.717299
+      ],
+      "region": "eunuts3:FRK24"
+    },
+    {
+      "id": "valence",
+      "name": "Valence",
+      "city": "geon:2971053",
+      "region": "eunuts3:FRK23",
+      "coord": [
+        44.9191742141,
+        4.9166453299
+      ]
+    }
+  ]
+}

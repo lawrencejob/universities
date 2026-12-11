@@ -1,0 +1,21 @@
+{
+  "id": "susquehanna-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Susquehanna University",
+  "address": "514 University Ave\nSelinsgrove\nPA\n17870-1025",
+  "city": "Selinsgrove",
+  "coord": [
+    40.797502,
+    -76.875329
+  ],
+  "alternativeNames": [
+    "Susquahanna",
+    "Susquehana",
+    "Sesquehanna"
+  ],
+  "web": "www.susqu.edu/",
+  "references": [
+    "usunitid:216278",
+    "opeid:00336900"
+  ]
+}

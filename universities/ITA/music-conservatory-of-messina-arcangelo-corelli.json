@@ -1,0 +1,19 @@
+{
+  "id": "music-conservatory-of-messina-arcangelo-corelli",
+  "name": "Music Conservatory of MESSINA \"Arcangelo Corelli\"",
+  "nameLocal": "Conservatorio di MESSINA \"Arcangelo Corelli\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Messina\n98147",
+  "city": "geon:2524170",
+  "region": "eunuts3:ITG13",
+  "coord": [
+    38.168011,
+    15.535607
+  ],
+  "founded": "1953",
+  "web": "http://www.consme.it",
+  "references": [
+    "eter:IT0169"
+  ],
+  "approximatePopulation": 466
+}

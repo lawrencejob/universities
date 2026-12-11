@@ -1,0 +1,84 @@
+{
+  "id": "higher-colleges-of-technology",
+  "name": "Higher Colleges of Technology",
+  "shortName": "HCT",
+  "web": "https://www.hct.ac.ae",
+  "founded": "1988",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.4539,
+    54.3773
+  ],
+  "city": "geon:292968",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Abu Dhabi",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "abu-dhabi",
+      "type": "primary",
+      "name": "Abu Dhabi",
+      "city": "geon:292968",
+      "coord": [
+        24.4539,
+        54.3773
+      ]
+    },
+    {
+      "id": "al-ain",
+      "type": "secondary",
+      "name": "Al Ain",
+      "city": "geon:292913",
+      "coord": [
+        24.1917,
+        55.7606
+      ]
+    },
+    {
+      "id": "dubai",
+      "type": "secondary",
+      "name": "Dubai",
+      "city": "geon:292223",
+      "coord": [
+        25.0773,
+        55.3093
+      ]
+    },
+    {
+      "id": "sharjah",
+      "type": "secondary",
+      "name": "Sharjah",
+      "city": "geon:292672",
+      "coord": [
+        25.3374,
+        55.4121
+      ]
+    },
+    {
+      "id": "ras-al-khaimah",
+      "type": "secondary",
+      "name": "Ras Al Khaimah",
+      "city": "geon:291074",
+      "coord": [
+        25.7895,
+        55.9432
+      ]
+    },
+    {
+      "id": "fujairah",
+      "type": "secondary",
+      "name": "Fujairah",
+      "city": "geon:292878",
+      "coord": [
+        25.1164,
+        56.3414
+      ]
+    }
+  ]
+}

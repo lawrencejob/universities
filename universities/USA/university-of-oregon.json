@@ -1,23 +1,19 @@
 {
   "id": "university-of-oregon",
-  "name": "University of Oregon",
-  "shortName": "UO",
-  "web": "https://uoregon.edu",
-  "founded": "1876",
-  "approximatePopulaton": 22019,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    44.04483,
-    -123.07265
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Eugene, Oregon",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Oregon",
+  "address": "110 Johnson Hall\nEugene\nOR\n97403",
+  "city": "geon:5725846",
+  "coord": [
+    44.045146,
+    -123.075792
+  ],
+  "alternativeNames": [
+    "UO"
+  ],
+  "web": "https://www.uoregon.edu/",
+  "references": [
+    "usunitid:209551",
+    "opeid:00322300"
+  ]
 }

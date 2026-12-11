@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-northridge",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Northridge",
+  "address": "18111 Nordhoff St\nNorthridge\nCA\n91330",
+  "city": "geon:5377985",
+  "coord": [
+    34.240126,
+    -118.529319
+  ],
+  "alternativeNames": [
+    "CSUN"
+  ],
+  "web": "https://www.csun.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110608",
+    "opeid:00115300"
+  ]
+}

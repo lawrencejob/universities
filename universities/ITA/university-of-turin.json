@@ -1,23 +1,76 @@
 {
   "id": "university-of-turin",
   "name": "University of Turin",
-  "shortName": "UNITO",
-  "web": "https://unito.it",
-  "founded": "1404",
-  "approximatePopulaton": 55957,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    45.06944,
-    7.68891
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Università degli Studi di TORINO",
   "countryIsoAlpha3": "ITA",
-  "nearestCity": "Turin",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Torino\n10124",
+  "city": "geon:3165524",
+  "region": "eunuts3:ITC11",
+  "coord": [
+    45.069494,
+    7.689368
+  ],
+  "founded": "1404",
+  "web": "http://www.unito.it",
+  "references": [
+    "eter:IT0083",
+    "ror:https://ror.org/048tbm396",
+    "whed:IAU-018800",
+    "eualliance:INT6044"
+  ],
+  "approximatePopulation": 82040,
+  "shortName": "UNITO",
+  "campuses": [
+    {
+      "id": "torino",
+      "type": "primary",
+      "name": "Torino",
+      "city": "geon:3165524",
+      "coord": [
+        45.069494,
+        7.689368
+      ],
+      "region": "eunuts3:ITC11"
+    },
+    {
+      "id": "alba",
+      "name": "Alba",
+      "city": "geon:3183364",
+      "region": "eunuts3:ITC16",
+      "coord": [
+        44.682964,
+        8.030573
+      ]
+    },
+    {
+      "id": "aosta",
+      "name": "Aosta",
+      "city": "geon:3182997",
+      "region": "eunuts3:ITC20",
+      "coord": [
+        45.739651,
+        7.31374
+      ]
+    },
+    {
+      "id": "asti",
+      "name": "Asti",
+      "city": "geon:3182714",
+      "region": "eunuts3:ITC17",
+      "coord": [
+        44.879314,
+        8.233474
+      ]
+    },
+    {
+      "id": "biella",
+      "name": "Biella",
+      "city": "geon:3182043",
+      "region": "eunuts3:ITC13",
+      "coord": [
+        45.563427,
+        8.053752
+      ]
+    }
+  ]
 }

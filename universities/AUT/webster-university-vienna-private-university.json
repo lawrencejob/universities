@@ -1,0 +1,21 @@
+{
+  "id": "webster-university-vienna-private-university",
+  "name": "Webster University Vienna - Private University",
+  "nameLocal": "Webster University Vienna - Private University",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1020",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.214162,
+    16.382935
+  ],
+  "founded": "1981",
+  "web": "http://www.webster.ac.at/",
+  "references": [
+    "eter:AT0027",
+    "ror:https://ror.org/03nhjjj32",
+    "whed:IAU-021164"
+  ],
+  "approximatePopulation": 483
+}

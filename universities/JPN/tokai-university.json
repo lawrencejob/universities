@@ -4,7 +4,7 @@
   "shortName": "UT",
   "web": "https://u-tokai.ac.jp",
   "founded": "1942",
-  "approximatePopulaton": 29644,
+  "approximatePopulation": 29644,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1850147"
 }

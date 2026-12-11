@@ -1,0 +1,16 @@
+{
+  "id": "shepherds-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Shepherds Theological Seminary",
+  "address": "6051 Tryon Road\nCary\nNC\n27518-9316",
+  "city": "geon:4459467",
+  "coord": [
+    35.744334,
+    -78.742623
+  ],
+  "web": "shepherds.edu/",
+  "references": [
+    "usunitid:461485",
+    "opeid:04173000"
+  ]
+}

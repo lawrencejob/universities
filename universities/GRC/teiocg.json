@@ -1,0 +1,44 @@
+{
+  "id": "teiocg",
+  "name": "Technological Educational Institute Of Central Greece",
+  "nameLocal": "ΤΕΙ Στερεάς Ελλάδας",
+  "countryIsoAlpha3": "GRC",
+  "address": "Lamia\n35100",
+  "city": "geon:258620",
+  "region": "eunuts3:EL644",
+  "coord": [
+    38.875416,
+    22.437498
+  ],
+  "founded": "2013",
+  "web": "http://www.teiste.gr",
+  "references": [
+    "eter:GR0063",
+    "ror:https://ror.org/03ed9w591"
+  ],
+  "approximatePopulation": 18366,
+  "shortName": "TEISTE",
+  "campuses": [
+    {
+      "id": "lamia",
+      "type": "primary",
+      "name": "Lamia",
+      "city": "geon:258620",
+      "coord": [
+        38.875416,
+        22.437498
+      ],
+      "region": "eunuts3:EL644"
+    },
+    {
+      "id": "chalkida",
+      "name": "Chalkida",
+      "city": "geon:260133",
+      "region": "eunuts3:EL642",
+      "coord": [
+        38.570243,
+        23.648481
+      ]
+    }
+  ]
+}

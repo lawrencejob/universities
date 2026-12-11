@@ -1,0 +1,55 @@
+{
+  "id": "european-university-of-applied-sciences",
+  "name": "European University of Applied Sciences",
+  "nameLocal": "Europäische FH (EUFH) Rhein/Erft (Priv.)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Brühl\n50321",
+  "city": "geon:2886242",
+  "region": "eunuts3:DEA27",
+  "coord": [
+    50.834082,
+    6.905506
+  ],
+  "founded": "2001",
+  "web": "http://www.eufh.de",
+  "references": [
+    "eter:DE0325",
+    "ror:https://ror.org/00j9xkc07",
+    "whed:IAU-004848"
+  ],
+  "approximatePopulation": 2619,
+  "shortName": "EUFH",
+  "campuses": [
+    {
+      "id": "bruehl",
+      "type": "primary",
+      "name": "Brühl",
+      "city": "geon:2943320",
+      "coord": [
+        50.834082,
+        6.905506
+      ],
+      "region": "eunuts3:DEA27"
+    },
+    {
+      "id": "neuss",
+      "name": "Neuss",
+      "city": "geon:2864118",
+      "region": "eunuts3:DEA1D",
+      "coord": [
+        51.202958,
+        6.71106
+      ]
+    },
+    {
+      "id": "aachen",
+      "name": "Aachen",
+      "city": "geon:3247449",
+      "region": "eunuts3:DEA2D",
+      "coord": [
+        50.771382,
+        6.086313
+      ]
+    }
+  ]
+}

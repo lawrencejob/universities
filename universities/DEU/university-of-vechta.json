@@ -1,0 +1,21 @@
+{
+  "id": "university-of-vechta",
+  "name": "University of Vechta",
+  "nameLocal": "Universität Vechta",
+  "countryIsoAlpha3": "DEU",
+  "address": "Vechta\n49377",
+  "city": "geon:2817812",
+  "region": "eunuts3:DE94F",
+  "coord": [
+    52.72091,
+    8.294086
+  ],
+  "founded": "1830",
+  "web": "http://www.uni-vechta.de",
+  "references": [
+    "eter:DE0068",
+    "ror:https://ror.org/045y6d111",
+    "whed:IAU-019372"
+  ],
+  "approximatePopulation": 4598
+}

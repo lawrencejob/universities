@@ -1,0 +1,22 @@
+{
+  "id": "norwegian-school-of-theology",
+  "name": "Norwegian School of Theology",
+  "nameLocal": "Det teologiske menighetsfakultet",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n363",
+  "city": "geon:3143244",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.932856,
+    10.713571
+  ],
+  "founded": "1907",
+  "web": "http://www.mf.no/en",
+  "references": [
+    "eter:NO0015",
+    "ror:https://ror.org/01qafy255",
+    "whed:IAU-025215"
+  ],
+  "approximatePopulation": 1286,
+  "shortName": "MF"
+}

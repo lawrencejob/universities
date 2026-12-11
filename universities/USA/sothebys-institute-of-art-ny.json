@@ -1,0 +1,16 @@
+{
+  "id": "sothebys-institute-of-art-ny",
+  "countryIsoAlpha3": "USA",
+  "name": "Sotheby's Institute of Art-NY",
+  "address": "570 Lexington Avenue, 6th Floor\nNew York\nNY\n10022-6717",
+  "city": "geon:5128581",
+  "coord": [
+    40.756988,
+    -73.972232
+  ],
+  "web": "www.sothebysinstitute.com/Programmes/PNewyork.aspx",
+  "references": [
+    "usunitid:481094",
+    "opeid:04179800"
+  ]
+}

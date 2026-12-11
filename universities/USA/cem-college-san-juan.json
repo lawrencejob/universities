@@ -1,0 +1,16 @@
+{
+  "id": "cem-college-san-juan",
+  "countryIsoAlpha3": "PRI",
+  "name": "CEM College-San Juan",
+  "address": "1206  13th. Street  Ext San Agustin\nSan Juan\nPR\n00926-1931",
+  "city": "geon:4568127",
+  "coord": [
+    18.393955,
+    -66.035797
+  ],
+  "web": "www.cemcollege.edu/cem/",
+  "references": [
+    "usunitid:241517",
+    "opeid:02189100"
+  ]
+}

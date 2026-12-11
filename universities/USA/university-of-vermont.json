@@ -1,23 +1,19 @@
 {
   "id": "university-of-vermont",
-  "name": "University of Vermont",
-  "shortName": "UVM",
-  "web": "https://uvm.edu",
-  "founded": "1791",
-  "approximatePopulaton": 12582,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    44.47786,
-    -73.19644
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Burlington, VT",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Vermont",
+  "address": "85 S Prospect St\nBurlington\nVT\n05405-0160",
+  "city": "geon:5234372",
+  "coord": [
+    44.477325,
+    -73.196646
+  ],
+  "alternativeNames": [
+    "UVM"
+  ],
+  "web": "www.uvm.edu/",
+  "references": [
+    "usunitid:231174",
+    "opeid:00369600"
+  ]
 }

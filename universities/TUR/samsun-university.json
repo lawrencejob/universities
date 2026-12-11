@@ -1,0 +1,20 @@
+{
+  "id": "samsun-university",
+  "name": "Samsun University",
+  "nameLocal": "Samsun Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Samsun\n55060",
+  "city": "geon:740264",
+  "region": "eunuts3:TR831",
+  "coord": [
+    41.28711524,
+    36.34141844
+  ],
+  "founded": "2018",
+  "web": "https://samsun.edu.tr/",
+  "references": [
+    "eter:TR0227",
+    "ror:https://ror.org/02brte405"
+  ],
+  "approximatePopulation": 3735
+}

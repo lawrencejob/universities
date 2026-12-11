@@ -1,0 +1,45 @@
+{
+  "id": "rochester-institute-of-technology-croatia",
+  "name": "Rochester Institute of Technology Croatia",
+  "nameLocal": "RIT Croatia",
+  "countryIsoAlpha3": "HRV",
+  "address": "Dubrovnik\n20000",
+  "city": "geon:3201047",
+  "region": "eunuts3:HR037",
+  "coord": [
+    42.642021,
+    18.10301
+  ],
+  "founded": "1995",
+  "web": "http://www.croatia.rit.edu/",
+  "references": [
+    "eter:HR0025",
+    "ror:https://ror.org/03jgxzm03",
+    "whed:IAU-022587"
+  ],
+  "approximatePopulation": 811,
+  "shortName": "RIT Croatia",
+  "campuses": [
+    {
+      "id": "dubrovnik",
+      "type": "primary",
+      "name": "Dubrovnik",
+      "city": "geon:3201047",
+      "coord": [
+        42.642021,
+        18.10301
+      ],
+      "region": "eunuts3:HR037"
+    },
+    {
+      "id": "zagreb",
+      "name": "Zagreb",
+      "city": "geon:3186886",
+      "region": "eunuts3:HR050",
+      "coord": [
+        45.782527,
+        15.981195
+      ]
+    }
+  ]
+}

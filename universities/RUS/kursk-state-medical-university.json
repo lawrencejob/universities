@@ -4,7 +4,7 @@
   "shortName": "KSMU",
   "web": "https://kurskmed.com",
   "founded": "1935",
-  "approximatePopulaton": 7058,
+  "approximatePopulation": 7058,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:538560"
 }

@@ -1,0 +1,21 @@
+{
+  "id": "mugla-sitki-kocman-university",
+  "name": "Muğla Sıtkı Koçman University",
+  "nameLocal": "Muğla Sıtkı Koçman Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Muğla\n48000",
+  "city": "geon:304184",
+  "region": "eunuts3:TR323",
+  "coord": [
+    37.1636,
+    28.371327
+  ],
+  "founded": "1992",
+  "web": "http://mu.edu.tr/en",
+  "references": [
+    "eter:TR0076",
+    "ror:https://ror.org/05n2cz176",
+    "whed:IAU-012251"
+  ],
+  "approximatePopulation": 41925
+}

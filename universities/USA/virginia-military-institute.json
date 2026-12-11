@@ -1,0 +1,19 @@
+{
+  "id": "virginia-military-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Virginia Military Institute",
+  "address": "VMI Parade\nLexington\nVA\n24450-0304",
+  "city": "geon:4769339",
+  "coord": [
+    37.7896,
+    -79.437067
+  ],
+  "alternativeNames": [
+    "VMI"
+  ],
+  "web": "www.vmi.edu/",
+  "references": [
+    "usunitid:234085",
+    "opeid:00375300"
+  ]
+}

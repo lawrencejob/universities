@@ -1,0 +1,20 @@
+{
+  "id": "scoaatac",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY College of Agriculture and Technology at Cobleskill",
+  "address": "State Route 7\nCobleskill\nNY\n12043",
+  "city": "Cobleskill",
+  "coord": [
+    42.672534,
+    -74.498258
+  ],
+  "alternativeNames": [
+    "SUNY Cobleskill"
+  ],
+  "web": "www.cobleskill.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196033",
+    "opeid:00285600"
+  ]
+}

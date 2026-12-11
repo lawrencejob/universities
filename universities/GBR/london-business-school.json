@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "london-business-school",
   "countryIsoAlpha3": "GBR",
   "name": "London Business School",
@@ -6,9 +7,33 @@
     51.526581,
     -0.161378
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "Regent's Park\nLondon\nNW1 4SA\nUnited Kingdom",
-  "email": "https://www.london.edu/about/contact",
-  "UKPRN": "10007769",
-  "web": "https://www.london.edu"
+  "web": "https://www.london.edu",
+  "campuses": [
+    {
+      "id": "london",
+      "name": "London",
+      "type": "primary",
+      "city": "geon:2643743",
+      "coord": [
+        51.5262,
+        -0.1607
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "type": "branch",
+      "city": "geon:292223",
+      "country": "ARE",
+      "coord": [
+        25.213,
+        55.282
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10007769"
+  ]
 }

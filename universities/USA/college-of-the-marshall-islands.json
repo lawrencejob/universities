@@ -1,0 +1,19 @@
+{
+  "id": "college-of-the-marshall-islands",
+  "countryIsoAlpha3": "USA",
+  "name": "College of the Marshall Islands",
+  "address": "Oceanside Uliga - PO Box 1258\nMajuro\nMH\n96960",
+  "city": "Majuro",
+  "coord": [
+    7.102688,
+    171.378129
+  ],
+  "alternativeNames": [
+    "CMI"
+  ],
+  "web": "www.cmi.edu/",
+  "references": [
+    "usunitid:376695",
+    "opeid:03022400"
+  ]
+}

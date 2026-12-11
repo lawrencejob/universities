@@ -1,0 +1,20 @@
+{
+  "id": "western-carolina-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Carolina University",
+  "address": "Highway 107\nCullowhee\nNC\n28723-9646",
+  "city": "geon:4462701",
+  "coord": [
+    35.308979,
+    -83.186258
+  ],
+  "alternativeNames": [
+    "Western"
+  ],
+  "web": "www.wcu.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:200004",
+    "opeid:00298100"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hampton-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Hampton University",
+  "address": "200 William R. Harvey Way\nHampton\nVA\n23668-0099",
+  "city": "geon:4762894",
+  "coord": [
+    37.019944,
+    -76.339161
+  ],
+  "web": "www.hamptonu.edu/",
+  "references": [
+    "usunitid:232265",
+    "opeid:00371400"
+  ]
+}

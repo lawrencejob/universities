@@ -1,23 +1,20 @@
 {
   "id": "university-of-texas-at-dallas",
-  "name": "University of Texas at Dallas",
-  "shortName": "UT Dallas",
-  "web": "https://utdallas.edu",
-  "founded": "1969",
-  "approximatePopulaton": 23587,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    32.98576,
-    -96.75014
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Richardson, TX",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "The University of Texas at Dallas",
+  "address": "800 West Campbell  Road\nRichardson\nTX\n75080-3021",
+  "city": "geon:4722625",
+  "coord": [
+    32.984673,
+    -96.749702
+  ],
+  "alternativeNames": [
+    "UT Dallas"
+  ],
+  "web": "www.utdallas.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:228787",
+    "opeid:00974100"
+  ]
 }

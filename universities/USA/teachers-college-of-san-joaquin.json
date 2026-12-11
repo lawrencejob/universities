@@ -1,0 +1,16 @@
+{
+  "id": "teachers-college-of-san-joaquin",
+  "countryIsoAlpha3": "USA",
+  "name": "Teachers College of San Joaquin",
+  "address": "2721 Transworld Dr.\nStockton\nCA\n95206",
+  "city": "geon:5399020",
+  "coord": [
+    37.908696,
+    -121.231507
+  ],
+  "web": "www.teacherscollegesj.edu/",
+  "references": [
+    "usunitid:488800",
+    "opeid:04224800"
+  ]
+}

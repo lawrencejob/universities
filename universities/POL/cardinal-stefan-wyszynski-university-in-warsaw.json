@@ -1,0 +1,22 @@
+{
+  "id": "cardinal-stefan-wyszynski-university-in-warsaw",
+  "name": "The Cardinal Stefan Wyszyński University in Warsaw",
+  "nameLocal": "Uniwersytet Kardynała Stefana Wyszyńskiego w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n01-815",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.295249,
+    20.959959
+  ],
+  "founded": "1999",
+  "web": "http://www.uksw.edu.pl",
+  "references": [
+    "eter:PL0192",
+    "ror:https://ror.org/05sdyjv16",
+    "whed:IAU-020719"
+  ],
+  "approximatePopulation": 9833,
+  "shortName": "UKSW"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "esomatb",
+  "name": "European School of Management and Technology, Berlin",
+  "nameLocal": "European School of Management and Technology, Berlin (Priv. H)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10178",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.515716,
+    13.40146
+  ],
+  "founded": "2002",
+  "web": "http://www.esmt.org",
+  "references": [
+    "eter:DE0033",
+    "ror:https://ror.org/024xejm70",
+    "whed:IAU-004826"
+  ],
+  "approximatePopulation": 472,
+  "shortName": "ESMT",
+  "campuses": [
+    {
+      "id": "berlin",
+      "type": "primary",
+      "name": "Berlin",
+      "city": "geon:2950159",
+      "coord": [
+        52.515716,
+        13.40146
+      ],
+      "region": "eunuts3:DE300"
+    },
+    {
+      "id": "erftstadt",
+      "name": "Erftstadt",
+      "city": "geon:2929671",
+      "region": "eunuts3:DEA27",
+      "coord": [
+        50.812175,
+        6.814463
+      ]
+    }
+  ]
+}

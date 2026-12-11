@@ -1,0 +1,22 @@
+{
+  "id": "berlin-university-of-the-arts",
+  "name": "Berlin University of the Arts",
+  "nameLocal": "Universität der Künste Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10587",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.517188,
+    13.322596
+  ],
+  "founded": "1975",
+  "web": "http://www.udk-berlin.de",
+  "references": [
+    "eter:DE0149",
+    "ror:https://ror.org/03eznrw16",
+    "whed:IAU-019328"
+  ],
+  "approximatePopulation": 4035,
+  "shortName": "UDK Berlin"
+}

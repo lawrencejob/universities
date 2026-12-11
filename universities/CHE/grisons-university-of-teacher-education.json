@@ -1,0 +1,20 @@
+{
+  "id": "grisons-university-of-teacher-education",
+  "name": "Grisons University of Teacher Education",
+  "nameLocal": "Pädagogische Hochschule Graubünden",
+  "countryIsoAlpha3": "CHE",
+  "address": "Chur\n7000",
+  "city": "geon:2661169",
+  "region": "eunuts3:CH056",
+  "coord": [
+    46.866984,
+    9.536721
+  ],
+  "founded": "2003",
+  "web": "http://www.phgr.ch",
+  "references": [
+    "eter:CH0032"
+  ],
+  "approximatePopulation": 391,
+  "shortName": "PH GR"
+}

@@ -1,17 +1,16 @@
 {
   "id": "university-of-portsmouth",
   "name": "University of Portsmouth Higher Education Corporation",
-  "shortName": "N/A",
   "web": "https://www.port.ac.uk",
   "founded": "1992",
-  "approximatePopulaton": 21545,
+  "approximatePopulation": 21545,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     50.79506,
     -1.09357
   ],
-  "city": "portsmouth",
+  "city": "geon:2639996",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +22,7 @@
   "campuses": [],
   "address": "University House\nWinston Churchill Avenue\nPortsmouth\nPO1 2UP\nUnited Kingdom",
   "email": "myport@port.ac.uk",
-  "UKPRN": "10007155"
+  "references": [
+    "ukprn:10007155"
+  ]
 }

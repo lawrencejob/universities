@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-nevada",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Nevada",
+  "address": "2490 Paseo Verde Pkwy., Ste. 150\nHenderson\nNV\n89074",
+  "city": "geon:5505411",
+  "coord": [
+    36.020266,
+    -115.096601
+  ],
+  "alternativeNames": [
+    "DeVry University-Henderson"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482547",
+    "opeid:01072755"
+  ]
+}

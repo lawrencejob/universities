@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-cuneo-g-f-ghedini",
+  "name": "Music Conservatory of CUNEO \"G.F. Ghedini\"",
+  "nameLocal": "Conservatorio di CUNEO \"G.F. Ghedini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Cuneo\n12100",
+  "city": "geon:3177700",
+  "region": "eunuts3:ITC16",
+  "coord": [
+    44.393164,
+    7.551733
+  ],
+  "founded": "1995",
+  "web": "http://www.conservatoriocuneo.it/",
+  "references": [
+    "eter:IT0156",
+    "ror:https://ror.org/00ym2nt63"
+  ],
+  "approximatePopulation": 299
+}

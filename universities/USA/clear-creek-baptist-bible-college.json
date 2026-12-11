@@ -1,0 +1,22 @@
+{
+  "id": "clear-creek-baptist-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Clear Creek Baptist Bible College",
+  "address": "300 Clear Creek Rd\nPineville\nKY\n40977-9752",
+  "city": "geon:4300717",
+  "coord": [
+    36.725236,
+    -83.727702
+  ],
+  "alternativeNames": [
+    "Clear Creek Springs",
+    "Clear Creek Mountain Preachers Bible School",
+    "Clear Creek Baptist School",
+    "CCBBC"
+  ],
+  "web": "https://ccbbc.edu/",
+  "references": [
+    "usunitid:156417",
+    "opeid:02535600"
+  ]
+}

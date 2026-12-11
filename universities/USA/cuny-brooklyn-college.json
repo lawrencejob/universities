@@ -1,0 +1,21 @@
+{
+  "id": "cuny-brooklyn-college",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY Brooklyn College",
+  "address": "2900 Bedford Ave\nBrooklyn\nNY\n11210",
+  "city": "geon:5128581",
+  "coord": [
+    40.631517,
+    -73.949898
+  ],
+  "alternativeNames": [
+    "Brooklyn",
+    "Brooklyn College"
+  ],
+  "web": "www.brooklyn.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190549",
+    "opeid:00268700"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "truckee-meadows-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Truckee Meadows Community College",
+  "address": "7000 Dandini Blvd\nReno\nNV\n89512-3999",
+  "city": "geon:5511077",
+  "coord": [
+    39.571402,
+    -119.796975
+  ],
+  "web": "www.tmcc.edu/",
+  "system": "nsohe-132010",
+  "references": [
+    "usunitid:182500",
+    "opeid:02107700"
+  ]
+}

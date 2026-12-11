@@ -1,0 +1,21 @@
+{
+  "id": "istanbul-yeni-yuezyil-university",
+  "name": "İstanbul Yeni Yüzyıl University",
+  "nameLocal": "İstanbul Yeni Yüzyıl Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34010",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.016524,
+    28.906578
+  ],
+  "founded": "2009",
+  "web": "http://www.yeniyuzyil.edu.tr/",
+  "references": [
+    "eter:TR0164",
+    "ror:https://ror.org/04z33a802",
+    "whed:IAU-021685"
+  ],
+  "approximatePopulation": 8683
+}

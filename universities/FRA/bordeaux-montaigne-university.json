@@ -1,0 +1,45 @@
+{
+  "id": "bordeaux-montaigne-university",
+  "name": "Bordeaux Montaigne University",
+  "nameLocal": "Université Bordeaux Montaigne",
+  "countryIsoAlpha3": "FRA",
+  "address": "Pessac\n33607",
+  "city": "geon:3031582",
+  "region": "eunuts3:FRI12",
+  "coord": [
+    44.801464485,
+    -0.61505808481
+  ],
+  "founded": "1971",
+  "web": "http://www.u-bordeaux3.fr/",
+  "references": [
+    "eter:FR0046",
+    "ror:https://ror.org/03pbgwk21",
+    "whed:IAU-023089"
+  ],
+  "approximatePopulation": 14486,
+  "shortName": "UBM",
+  "campuses": [
+    {
+      "id": "pessac",
+      "type": "primary",
+      "name": "Pessac",
+      "city": "geon:2987805",
+      "coord": [
+        44.801464485,
+        -0.61505808481
+      ],
+      "region": "eunuts3:FRI12"
+    },
+    {
+      "id": "agen",
+      "name": "Agen",
+      "city": "geon:3038634",
+      "region": "eunuts3:FRI14",
+      "coord": [
+        44.2079646153,
+        0.627120974526
+      ]
+    }
+  ]
+}

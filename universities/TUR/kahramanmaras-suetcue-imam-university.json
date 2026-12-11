@@ -1,0 +1,22 @@
+{
+  "id": "kahramanmaras-suetcue-imam-university",
+  "name": "Kahramanmaraş Sütçü İmam University",
+  "nameLocal": "Kahramanmaraş Sütçü İmam Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kahramanmaraş\n46040",
+  "city": "geon:310859",
+  "region": "eunuts3:TR632",
+  "coord": [
+    37.585747,
+    36.818799
+  ],
+  "founded": "1992",
+  "web": "http://www.ksu.edu.tr/",
+  "references": [
+    "eter:TR0062",
+    "ror:https://ror.org/03gn5cg19",
+    "whed:IAU-010050"
+  ],
+  "approximatePopulation": 34341,
+  "shortName": "KSU"
+}

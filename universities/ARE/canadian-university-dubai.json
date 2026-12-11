@@ -1,0 +1,23 @@
+{
+  "id": "canadian-university-dubai",
+  "name": "Canadian University Dubai",
+  "shortName": "CUD",
+  "web": "https://www.cud.ac.ae",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.2063,
+    55.261
+  ],
+  "city": "geon:292223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Dubai",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

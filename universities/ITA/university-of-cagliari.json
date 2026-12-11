@@ -1,0 +1,23 @@
+{
+  "id": "university-of-cagliari",
+  "name": "University of Cagliari",
+  "nameLocal": "Università degli Studi di CAGLIARI",
+  "countryIsoAlpha3": "ITA",
+  "address": "Cagliari\n9124",
+  "city": "geon:2525473",
+  "region": "eunuts3:ITG2F",
+  "coord": [
+    39.217548,
+    9.114957
+  ],
+  "founded": "1620",
+  "web": "http://www.unica.it",
+  "references": [
+    "eter:IT0013",
+    "ror:https://ror.org/003109y17",
+    "whed:IAU-018771",
+    "eualliance:INT6007"
+  ],
+  "approximatePopulation": 25322,
+  "shortName": "UNICA"
+}

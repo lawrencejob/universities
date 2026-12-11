@@ -6,9 +6,11 @@
     51.507485,
     0.064759
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "4-6 University Way \nLondon \nE16 2RD\nUnited Kingdom",
-  "email": "gov&legal@uel.ac.uk",
-  "UKPRN": "10007144",
-  "web": "https://www.uel.ac.uk"
+  "email": "international@uel.ac.uk",
+  "web": "https://www.uel.ac.uk",
+  "references": [
+    "ukprn:10007144"
+  ]
 }

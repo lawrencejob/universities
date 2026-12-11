@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-maryland",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Maryland",
+  "address": "5110 Auth Way\nSuitland\nMD\n20746",
+  "city": "geon:4140963",
+  "coord": [
+    38.827438,
+    -76.918039
+  ],
+  "web": "www.strayer.edu/campus-locations/maryland/prince-georges",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:430184",
+    "opeid:00145911"
+  ]
+}

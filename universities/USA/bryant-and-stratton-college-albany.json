@@ -1,0 +1,17 @@
+{
+  "id": "bryant-and-stratton-college-albany",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryant & Stratton College-Albany",
+  "address": "1259 Central Ave\nAlbany\nNY\n12205",
+  "city": "geon:5106834",
+  "coord": [
+    42.698125,
+    -73.809977
+  ],
+  "web": "https://www.bryantstratton.edu/",
+  "system": "bryant-and-stratton-college-300650",
+  "references": [
+    "usunitid:188517",
+    "opeid:00267807"
+  ]
+}

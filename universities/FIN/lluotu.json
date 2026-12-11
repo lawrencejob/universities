@@ -1,0 +1,22 @@
+{
+  "id": "lluotu",
+  "name": "Lappeenranta-Lahti University of Technology (LUT University)",
+  "nameLocal": "Lappeenrannan-Lahden teknillinen yliopisto LUT",
+  "countryIsoAlpha3": "FIN",
+  "address": "Lappeenranta\n53851",
+  "city": "geon:648900",
+  "region": "eunuts3:FI1C5",
+  "coord": [
+    61.064568,
+    28.093246
+  ],
+  "founded": "1969",
+  "web": "http://www.lut.fi/web/en/",
+  "references": [
+    "eter:FI0014",
+    "ror:https://ror.org/0208vgz68",
+    "whed:IAU-010851"
+  ],
+  "approximatePopulation": 5329,
+  "shortName": "LUT"
+}

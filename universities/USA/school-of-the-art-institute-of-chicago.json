@@ -1,0 +1,16 @@
+{
+  "id": "school-of-the-art-institute-of-chicago",
+  "countryIsoAlpha3": "USA",
+  "name": "School of the Art Institute of Chicago",
+  "address": "36 S Wabash\nChicago\nIL\n60603",
+  "city": "geon:4887398",
+  "coord": [
+    41.88105,
+    -87.625758
+  ],
+  "web": "www.saic.edu/",
+  "references": [
+    "usunitid:143048",
+    "opeid:00175300"
+  ]
+}

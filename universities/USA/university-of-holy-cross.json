@@ -1,0 +1,16 @@
+{
+  "id": "university-of-holy-cross",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Holy Cross",
+  "address": "4123 Woodland Drive\nNew Orleans\nLA\n70131-7399",
+  "city": "geon:4335045",
+  "coord": [
+    29.912003,
+    -89.99445
+  ],
+  "web": "uhcno.edu/",
+  "references": [
+    "usunitid:160065",
+    "opeid:00202300"
+  ]
+}

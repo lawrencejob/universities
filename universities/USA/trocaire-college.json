@@ -1,0 +1,22 @@
+{
+  "id": "trocaire-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Trocaire College",
+  "address": "360 Choate Ave\nBuffalo\nNY\n14220-2094",
+  "city": "geon:5110629",
+  "coord": [
+    42.846693,
+    -78.812398
+  ],
+  "alternativeNames": [
+    "Trocaire",
+    "Trocare",
+    "TC",
+    "Troc"
+  ],
+  "web": "https://trocaire.edu/",
+  "references": [
+    "usunitid:196653",
+    "opeid:00281200"
+  ]
+}

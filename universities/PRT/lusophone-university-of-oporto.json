@@ -1,0 +1,21 @@
+{
+  "id": "lusophone-university-of-oporto",
+  "name": "Lusophone University of Oporto",
+  "nameLocal": "Universidade Lusófona do Porto",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4000-098",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.143106,
+    -8.607321
+  ],
+  "founded": "2005",
+  "web": "http://www.ulp.pt",
+  "references": [
+    "eter:PT0081",
+    "ror:https://ror.org/052kcks88",
+    "whed:IAU-018703"
+  ],
+  "approximatePopulation": 2343
+}

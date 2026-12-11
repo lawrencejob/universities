@@ -1,0 +1,19 @@
+{
+  "id": "texas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas College",
+  "address": "2404 N. Grand Avenue\nTyler\nTX\n75702",
+  "city": "geon:4738214",
+  "coord": [
+    32.37456,
+    -95.312454
+  ],
+  "alternativeNames": [
+    "TC"
+  ],
+  "web": "www.texascollege.edu/",
+  "references": [
+    "usunitid:228884",
+    "opeid:00363800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "wesley-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Wesley Theological Seminary",
+  "address": "4500 Massachusetts Ave., NW\nWashington\nDC\n20016-5690",
+  "city": "geon:4140963",
+  "coord": [
+    38.939606,
+    -77.08996
+  ],
+  "web": "www.wesleyseminary.edu/",
+  "references": [
+    "usunitid:131973",
+    "opeid:00146400"
+  ]
+}

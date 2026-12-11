@@ -1,0 +1,21 @@
+{
+  "id": "wilhelm-buechner-hochschule-darmstadt-priv-fern-fh",
+  "name": "Wilhelm Büchner Hochschule Darmstadt (Priv. Fern-FH)",
+  "nameLocal": "Wilhelm Büchner Hochschule Darmstadt (Priv. Fern-FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Pfungstadt\n64319",
+  "city": "geon:2938913",
+  "region": "eunuts3:DE716",
+  "coord": [
+    49.813134,
+    8.616023
+  ],
+  "founded": "1997",
+  "web": "http://www.wb-fernstudium.de",
+  "references": [
+    "eter:DE0289",
+    "ror:https://ror.org/00vkbtf98",
+    "whed:IAU-021265"
+  ],
+  "approximatePopulation": 4961
+}

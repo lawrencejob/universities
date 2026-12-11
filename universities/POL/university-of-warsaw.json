@@ -1,23 +1,23 @@
 {
   "id": "university-of-warsaw",
   "name": "University of Warsaw",
-  "shortName": "UW",
-  "web": "https://uw.edu.pl",
-  "founded": "1816",
-  "approximatePopulaton": 41344,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    52.24029,
-    21.01859
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Uniwersytet Warszawski",
   "countryIsoAlpha3": "POL",
-  "nearestCity": "Warsaw",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Warszawa\n00-927",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.240346,
+    21.018604
+  ],
+  "founded": "1816",
+  "web": "http://www.uw.edu.pl",
+  "references": [
+    "eter:PL0213",
+    "ror:https://ror.org/039bjqg32",
+    "whed:IAU-020743",
+    "eualliance:INT6001"
+  ],
+  "approximatePopulation": 40426,
+  "shortName": "UW"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "a-t-still-university-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "A T Still University of Health Sciences",
+  "address": "800 W Jefferson\nKirksville\nMO\n63501",
+  "city": "geon:5055787",
+  "coord": [
+    40.193648,
+    -92.589183
+  ],
+  "web": "www.atsu.edu/",
+  "references": [
+    "usunitid:177834",
+    "opeid:00247700"
+  ]
+}

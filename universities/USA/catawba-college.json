@@ -1,0 +1,16 @@
+{
+  "id": "catawba-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Catawba College",
+  "address": "2300 W Innes St\nSalisbury\nNC\n28144",
+  "city": "geon:4489985",
+  "coord": [
+    35.691443,
+    -80.482751
+  ],
+  "web": "www.catawba.edu/",
+  "references": [
+    "usunitid:198215",
+    "opeid:00291400"
+  ]
+}

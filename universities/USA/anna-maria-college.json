@@ -1,0 +1,16 @@
+{
+  "id": "anna-maria-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Anna Maria College",
+  "address": "50 Sunset Lane\nPaxton\nMA\n01612-1198",
+  "city": "geon:4956184",
+  "coord": [
+    42.330542,
+    -71.91896
+  ],
+  "web": "www.annamaria.edu/",
+  "references": [
+    "usunitid:164492",
+    "opeid:00211700"
+  ]
+}

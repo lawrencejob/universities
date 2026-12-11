@@ -1,0 +1,17 @@
+{
+  "id": "university-of-phoenix-arizona",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Phoenix-Arizona",
+  "address": "4035 South Riverpoint Parkway\nPhoenix\nAZ\n85040",
+  "city": "geon:5308655",
+  "coord": [
+    33.41128,
+    -112.012761
+  ],
+  "web": "https://www.phoenix.edu/",
+  "system": "university-of-phoenix-304820",
+  "references": [
+    "usunitid:484613",
+    "opeid:02098800"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-washington-seattle-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Washington-Seattle Campus",
+  "address": "1400 NE Campus Parkway\nSeattle\nWA\n98195-4550",
+  "city": "geon:5809844",
+  "coord": [
+    47.65538,
+    -122.30514
+  ],
+  "alternativeNames": [
+    "UW-Seattle, UDub, UW, Washington"
+  ],
+  "web": "www.washington.edu/",
+  "system": "university-of-washington-153010",
+  "references": [
+    "usunitid:236948",
+    "opeid:00379800"
+  ]
+}

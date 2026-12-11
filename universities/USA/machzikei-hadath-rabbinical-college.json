@@ -1,0 +1,16 @@
+{
+  "id": "machzikei-hadath-rabbinical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Machzikei Hadath Rabbinical College",
+  "address": "5407 16th Ave\nBrooklyn\nNY\n11204-1805",
+  "city": "geon:5128581",
+  "coord": [
+    40.627937,
+    -73.988378
+  ],
+  "web": "https://mhrc.edu/",
+  "references": [
+    "usunitid:192624",
+    "opeid:01302600"
+  ]
+}

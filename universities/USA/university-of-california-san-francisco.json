@@ -1,0 +1,20 @@
+{
+  "id": "university-of-california-san-francisco",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-San Francisco",
+  "address": "500 Parnassus Ave\nSan Francisco\nCA\n94143-0244",
+  "city": "geon:5391959",
+  "coord": [
+    37.763737,
+    -122.458489
+  ],
+  "alternativeNames": [
+    "UCSF  UC San Francisco  University of California at San Francisco  University of California, San Francisco"
+  ],
+  "web": "ucsf.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110699",
+    "opeid:00131900"
+  ]
+}

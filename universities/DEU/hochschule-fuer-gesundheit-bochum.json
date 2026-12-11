@@ -1,0 +1,22 @@
+{
+  "id": "hochschule-fuer-gesundheit-bochum",
+  "name": "Hochschule für Gesundheit, Bochum",
+  "nameLocal": "Hochschule für Gesundheit, Bochum",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bochum\n44789",
+  "city": "geon:2947416",
+  "region": "eunuts3:DEA51",
+  "coord": [
+    51.447286,
+    7.245638
+  ],
+  "founded": "2010",
+  "web": "http://www.hs-gesundheit.de/de",
+  "references": [
+    "eter:DE0440",
+    "ror:https://ror.org/03hj8rz96",
+    "whed:IAU-025974"
+  ],
+  "approximatePopulation": 1714,
+  "shortName": "HSG"
+}

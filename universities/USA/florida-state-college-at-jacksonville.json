@@ -1,0 +1,19 @@
+{
+  "id": "florida-state-college-at-jacksonville",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida State College at Jacksonville",
+  "address": "501 W State St\nJacksonville\nFL\n32202",
+  "city": "geon:4160021",
+  "coord": [
+    30.334918,
+    -81.659901
+  ],
+  "alternativeNames": [
+    "FSCJ"
+  ],
+  "web": "www.fscj.edu/",
+  "references": [
+    "usunitid:133702",
+    "opeid:00148400"
+  ]
+}

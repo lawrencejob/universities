@@ -1,0 +1,20 @@
+{
+  "id": "hellenic-army-academy",
+  "name": "Hellenic Army Academy",
+  "nameLocal": "Στρατιωτικες Σχολες Ευελπίδων",
+  "countryIsoAlpha3": "GRC",
+  "address": "Kitsi\n16673",
+  "city": "geon:264371",
+  "region": "eunuts3:EL305",
+  "coord": [
+    37.841146,
+    23.815131
+  ],
+  "founded": "1828",
+  "web": "https://sse.army.gr/en",
+  "references": [
+    "eter:GR0061",
+    "ror:https://ror.org/01esc8r67"
+  ],
+  "shortName": "MILITARY"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "texas-tech-university-system-administration",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas Tech University System Administration",
+  "address": "1508 Knoxville Avenue\nLubbock\nTX\n79409-2013",
+  "city": "geon:5525577",
+  "coord": [
+    33.581169,
+    -101.892826
+  ],
+  "web": "www.texastech.edu/",
+  "system": "texas-tech-university-system-148050",
+  "references": [
+    "usunitid:439154",
+    "opeid:00364400"
+  ]
+}

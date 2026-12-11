@@ -1,0 +1,22 @@
+{
+  "id": "virginia-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Virginia Wesleyan University",
+  "address": "5817 Wesleyan Drive\nVirginia Beach\nVA\n23455",
+  "city": "geon:4791259",
+  "coord": [
+    36.868417,
+    -76.18606
+  ],
+  "alternativeNames": [
+    "VWU",
+    "Marlins",
+    "VA Wesleyan",
+    "Wesleyan"
+  ],
+  "web": "https://www.vwu.edu/",
+  "references": [
+    "usunitid:234173",
+    "opeid:00376700"
+  ]
+}

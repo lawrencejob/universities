@@ -1,0 +1,16 @@
+{
+  "id": "whittier-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Whittier College",
+  "address": "13406 E Philadelphia Street\nWhittier\nCA\n90601",
+  "city": "geon:5409059",
+  "coord": [
+    33.978773,
+    -118.032299
+  ],
+  "web": "www.whittier.edu/",
+  "references": [
+    "usunitid:125763",
+    "opeid:00134200"
+  ]
+}

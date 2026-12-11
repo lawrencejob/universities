@@ -1,0 +1,16 @@
+{
+  "id": "whitman-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Whitman College",
+  "address": "345 Boyer Ave\nWalla Walla\nWA\n99362",
+  "city": "geon:5814916",
+  "coord": [
+    46.069815,
+    -118.331546
+  ],
+  "web": "www.whitman.edu/",
+  "references": [
+    "usunitid:237057",
+    "opeid:00380300"
+  ]
+}

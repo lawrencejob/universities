@@ -1,0 +1,45 @@
+{
+  "id": "university-of-ostrava",
+  "name": "University of Ostrava",
+  "nameLocal": "Ostravská univerzita",
+  "countryIsoAlpha3": "CZE",
+  "address": "Ostrava\n702 00",
+  "city": "geon:3068799",
+  "region": "eunuts3:CZ080",
+  "coord": [
+    49.838256,
+    18.290743
+  ],
+  "founded": "1991",
+  "web": "http://www.osu.eu/",
+  "references": [
+    "eter:CZ0009",
+    "ror:https://ror.org/00pyqav47",
+    "whed:IAU-013183"
+  ],
+  "approximatePopulation": 7980,
+  "shortName": "OU",
+  "campuses": [
+    {
+      "id": "ostrava",
+      "type": "primary",
+      "name": "Ostrava",
+      "city": "geon:3068799",
+      "coord": [
+        49.838256,
+        18.290743
+      ],
+      "region": "eunuts3:CZ080"
+    },
+    {
+      "id": "marianske-hory-a-hulvaky",
+      "name": "Mariánské Hory a Hulváky",
+      "city": "geon:3068799",
+      "region": "eunuts3:CZ051",
+      "coord": [
+        49.83263,
+        18.255348
+      ]
+    }
+  ]
+}

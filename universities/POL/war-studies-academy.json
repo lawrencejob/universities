@@ -1,0 +1,22 @@
+{
+  "id": "war-studies-academy",
+  "name": "War Studies Academy",
+  "nameLocal": "Akademia Sztuki Wojennej",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n00-910",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.267098,
+    21.176129
+  ],
+  "founded": "1990",
+  "web": "http://www.akademia.mil.pl",
+  "references": [
+    "eter:PL0020",
+    "ror:https://ror.org/05113d564",
+    "whed:IAU-000653"
+  ],
+  "approximatePopulation": 3087,
+  "shortName": "ASZWoj"
+}

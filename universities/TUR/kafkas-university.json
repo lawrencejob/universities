@@ -1,0 +1,21 @@
+{
+  "id": "kafkas-university",
+  "name": "Kafkas University",
+  "nameLocal": "Kafkas Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kars\n36100",
+  "city": "geon:743952",
+  "region": "eunuts3:TRA22",
+  "coord": [
+    40.583735,
+    43.06664
+  ],
+  "founded": "1992",
+  "web": "https://www.kafkas.edu.tr/kau/en",
+  "references": [
+    "eter:TR0061",
+    "ror:https://ror.org/04v302n28",
+    "whed:IAU-010043"
+  ],
+  "approximatePopulation": 19290
+}

@@ -1,0 +1,22 @@
+{
+  "id": "security-management-college-in-kosice",
+  "name": "Security Management College in Košice",
+  "nameLocal": "Vysoká Škola Bezpečnostného Manažérstva v Košiciach",
+  "countryIsoAlpha3": "SVK",
+  "address": "Košice\n040 01",
+  "city": "geon:724443",
+  "region": "eunuts3:SK042",
+  "coord": [
+    48.714318,
+    21.253795
+  ],
+  "founded": "2006",
+  "web": "http://www.vsbm.sk",
+  "references": [
+    "eter:SK0033",
+    "ror:https://ror.org/054ygw858",
+    "whed:IAU-021073"
+  ],
+  "approximatePopulation": 726,
+  "shortName": "VSBM"
+}

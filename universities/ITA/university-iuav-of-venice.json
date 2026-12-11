@@ -1,0 +1,22 @@
+{
+  "id": "university-iuav-of-venice",
+  "name": "University IUAV of Venice",
+  "nameLocal": "Università IUAV di VENEZIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Venice\n30125",
+  "city": "geon:3164603",
+  "region": "eunuts3:ITH35",
+  "coord": [
+    45.43769,
+    12.322326
+  ],
+  "founded": "1926",
+  "web": "http://www.iuav.it",
+  "references": [
+    "eter:IT0092",
+    "ror:https://ror.org/05xtnfk88",
+    "whed:IAU-018817"
+  ],
+  "approximatePopulation": 4164,
+  "shortName": "IUAV"
+}

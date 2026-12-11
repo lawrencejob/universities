@@ -1,23 +1,16 @@
 {
   "id": "new-york-university",
-  "name": "New York University",
-  "shortName": "NYU",
-  "web": "https://nyu.edu",
-  "founded": "1831",
-  "approximatePopulaton": 44474,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.72946,
-    -73.99648
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "New York, NY",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "New York University",
+  "address": "70 Washington Sq South\nNew York\nNY\n10012-1091",
+  "city": "geon:5128581",
+  "coord": [
+    40.729452,
+    -73.997264
+  ],
+  "web": "www.nyu.edu/",
+  "references": [
+    "usunitid:193900",
+    "opeid:00278500"
+  ]
 }

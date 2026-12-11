@@ -1,0 +1,22 @@
+{
+  "id": "university-of-teacher-education-styria",
+  "name": "University of Teacher Education Styria",
+  "nameLocal": "Pädagogische Hochschule Steiermark",
+  "countryIsoAlpha3": "AUT",
+  "address": "Graz\n8010",
+  "city": "geon:2778067",
+  "region": "eunuts3:AT221",
+  "coord": [
+    47.082623,
+    15.433965
+  ],
+  "founded": "2007",
+  "web": "https://www.phst.at/home/",
+  "references": [
+    "eter:AT0041",
+    "ror:https://ror.org/014xc4822",
+    "whed:IAU-027021"
+  ],
+  "approximatePopulation": 2640,
+  "shortName": "PHSt"
+}

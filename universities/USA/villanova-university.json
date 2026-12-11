@@ -1,0 +1,16 @@
+{
+  "id": "villanova-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Villanova University",
+  "address": "800 Lancaster Avenue\nVillanova\nPA\n19085-1699",
+  "city": "geon:4560349",
+  "coord": [
+    40.036463,
+    -75.340502
+  ],
+  "web": "www.villanova.edu/",
+  "references": [
+    "usunitid:216597",
+    "opeid:00338800"
+  ]
+}

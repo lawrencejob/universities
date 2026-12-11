@@ -1,0 +1,23 @@
+{
+  "id": "carlos-iii-university-of-madrid",
+  "name": "Carlos III University of Madrid",
+  "nameLocal": "Universidad Carlos III de Madrid",
+  "countryIsoAlpha3": "ESP",
+  "address": "Getafe\n28903",
+  "city": "geon:3117735",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.315858,
+    -3.726675
+  ],
+  "founded": "1989",
+  "web": "http://www.uc3m.es",
+  "references": [
+    "eter:ES0039",
+    "ror:https://ror.org/03ths8210",
+    "whed:IAU-017266",
+    "eualliance:INT6016"
+  ],
+  "approximatePopulation": 20025,
+  "shortName": "UC3M"
+}

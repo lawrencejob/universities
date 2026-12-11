@@ -1,23 +1,21 @@
 {
   "id": "ankara-university",
   "name": "Ankara University",
-  "shortName": "AU",
-  "web": "https://ankara.edu.tr",
-  "founded": "1946",
-  "approximatePopulaton": 76364,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.93849,
-    32.82658
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Ankara Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Ankara",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Ankara\n06100",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.934888,
+    32.833851
+  ],
+  "founded": "1946",
+  "web": "https://en.ankara.edu.tr/",
+  "references": [
+    "eter:TR0013",
+    "ror:https://ror.org/01wntqw50",
+    "whed:IAU-000990"
+  ],
+  "approximatePopulation": 62148
 }

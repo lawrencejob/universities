@@ -1,0 +1,45 @@
+{
+  "id": "cyprus-college",
+  "name": "Cyprus College",
+  "nameLocal": "Cyprus College",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n1516",
+  "city": "geon:146268",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.159699,
+    33.339409
+  ],
+  "founded": "1961",
+  "web": "http://www.cycollege.ac.cy",
+  "references": [
+    "eter:CY0019",
+    "ror:https://ror.org/05xjkag81",
+    "whed:IAU-026000"
+  ],
+  "approximatePopulation": 685,
+  "shortName": "CY C.",
+  "campuses": [
+    {
+      "id": "nicosia",
+      "type": "primary",
+      "name": "Nicosia",
+      "city": "geon:146268",
+      "coord": [
+        35.159699,
+        33.339409
+      ],
+      "region": "eunuts3:CY000"
+    },
+    {
+      "id": "limassol",
+      "name": "Limassol",
+      "city": "geon:146384",
+      "region": "eunuts3:CY000",
+      "coord": [
+        34.679633,
+        33.025238
+      ]
+    }
+  ]
+}

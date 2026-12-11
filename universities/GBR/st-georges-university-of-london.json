@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "st-georges-university-of-london",
   "name": "St. George's Hospital Medical School",
   "shortName": "St George's",
   "web": "https://www.sgul.ac.uk",
   "founded": "1733",
-  "approximatePopulaton": 3475,
+  "approximatePopulation": 3475,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.427798,
     -0.175228
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,9 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
   "address": "St. George's Hospital\nCranmer Terrace\nLondon\nSW17 0RE\nUnited Kingdom",
   "email": "principal@sgul.ac.uk",
-  "UKPRN": "10007782"
+  "references": [
+    "ukprn:10007782"
+  ]
 }

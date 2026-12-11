@@ -1,0 +1,20 @@
+{
+  "id": "calumet-college-of-saint-joseph",
+  "countryIsoAlpha3": "USA",
+  "name": "Calumet College of Saint Joseph",
+  "address": "2400 New York Ave\nWhiting\nIN\n46394",
+  "city": "geon:4887398",
+  "coord": [
+    41.671008,
+    -87.494123
+  ],
+  "alternativeNames": [
+    "CCSJ, CAL COLLEGE, CALUMET COLLEGE",
+    "Calumet College of St. Joseph   Calumet College of St Joseph"
+  ],
+  "web": "www.ccsj.edu/",
+  "references": [
+    "usunitid:150172",
+    "opeid:00183400"
+  ]
+}

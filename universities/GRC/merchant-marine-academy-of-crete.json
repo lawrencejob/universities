@@ -1,0 +1,20 @@
+{
+  "id": "merchant-marine-academy-of-crete",
+  "name": "Merchant Marine Academy of Crete",
+  "nameLocal": "Ακαδημίες Εμπορικού Ναυτικού Κρήτης",
+  "countryIsoAlpha3": "GRC",
+  "address": "Chania\n73200",
+  "city": "geon:260114",
+  "region": "eunuts3:EL434",
+  "coord": [
+    35.500743,
+    24.063677
+  ],
+  "founded": "1998",
+  "web": "http://aen-kritis.chan.sch.gr/",
+  "references": [
+    "eter:GR0048"
+  ],
+  "approximatePopulation": 650,
+  "shortName": "AEN CRETE"
+}

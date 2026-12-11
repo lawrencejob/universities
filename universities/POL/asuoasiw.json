@@ -1,0 +1,22 @@
+{
+  "id": "asuoasiw",
+  "name": "Angelus Silesius University of Applied Sciences in Wałbrzych",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa im. Angelusa Silesiusa w Wałbrzychu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wałbrzych\n58-300",
+  "city": "geon:3082707",
+  "region": "eunuts3:PL517",
+  "coord": [
+    50.762096,
+    16.282122
+  ],
+  "founded": "1999",
+  "web": "http://www.pwsz.com.pl/",
+  "references": [
+    "eter:PL0095",
+    "ror:https://ror.org/04qw9bn98",
+    "whed:IAU-013341"
+  ],
+  "approximatePopulation": 1022,
+  "shortName": "PWSZ"
+}

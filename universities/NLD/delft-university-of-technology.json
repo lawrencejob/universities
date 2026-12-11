@@ -1,0 +1,22 @@
+{
+  "id": "delft-university-of-technology",
+  "name": "Delft University of Technology",
+  "nameLocal": "Technische Universiteit Delft",
+  "countryIsoAlpha3": "NLD",
+  "address": "Delft\n2628 CN",
+  "city": "geon:2757345",
+  "region": "eunuts3:NL333",
+  "coord": [
+    52,
+    4.375193
+  ],
+  "founded": "1842",
+  "web": "http://www.tudelft.nl/",
+  "references": [
+    "eter:NL0003",
+    "ror:https://ror.org/02e2c7k09",
+    "whed:IAU-016257"
+  ],
+  "approximatePopulation": 26028,
+  "shortName": "TUD"
+}

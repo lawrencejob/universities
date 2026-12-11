@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "loughborough-university",
   "name": "Loughborough University",
   "shortName": "Lough",
   "web": "https://www.lboro.ac.uk",
   "founded": "1966",
-  "approximatePopulaton": 15990,
+  "approximatePopulation": 15990,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     52.7692,
     -1.22461
   ],
-  "city": "loughborough",
+  "city": "geon:2643567",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,31 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "loughborough",
+      "name": "Loughborough Campus",
+      "type": "primary",
+      "city": "geon:2643567",
+      "coord": [
+        52.765,
+        -1.2321
+      ]
+    },
+    {
+      "id": "london",
+      "name": "London Campus",
+      "type": "primary",
+      "city": "geon:2643743",
+      "coord": [
+        51.548,
+        -0.0234
+      ]
+    }
+  ],
   "address": "Epinal Way\nLoughborough\nLE11 3TU\nUnited Kingdom",
   "email": "enquiries@lboro.ac.uk",
-  "UKPRN": "10004113"
+  "references": [
+    "ukprn:10004113"
+  ]
 }

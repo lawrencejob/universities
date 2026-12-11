@@ -1,0 +1,65 @@
+{
+  "id": "vilnius-academy-of-arts",
+  "name": "Vilnius Academy of Arts",
+  "nameLocal": "Vilniaus dailes akademija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n1124",
+  "city": "geon:593116",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.683464,
+    25.293944
+  ],
+  "founded": "1793",
+  "web": "http://www.vda.lt",
+  "references": [
+    "eter:LT0004",
+    "ror:https://ror.org/05r42kg44",
+    "whed:IAU-020884"
+  ],
+  "approximatePopulation": 1538,
+  "shortName": "VDA",
+  "campuses": [
+    {
+      "id": "vilnius",
+      "type": "primary",
+      "name": "Vilnius",
+      "city": "geon:593116",
+      "coord": [
+        54.683464,
+        25.293944
+      ],
+      "region": "eunuts3:LT011"
+    },
+    {
+      "id": "kaunas",
+      "name": "Kaunas",
+      "city": "geon:598316",
+      "region": "eunuts3:LT022",
+      "coord": [
+        54.89558,
+        23.888069
+      ]
+    },
+    {
+      "id": "klaipeda",
+      "name": "Klaipeda",
+      "city": "geon:598098",
+      "region": "eunuts3:LT023",
+      "coord": [
+        55.70642,
+        21.134727
+      ]
+    },
+    {
+      "id": "telsiai",
+      "name": "Telšiai",
+      "city": "geon:593926",
+      "region": "eunuts3:LT028",
+      "coord": [
+        55.97593,
+        22.237064
+      ]
+    }
+  ]
+}

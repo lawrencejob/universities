@@ -1,0 +1,19 @@
+{
+  "id": "new-york-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "New York Institute of Technology",
+  "address": "Northern Blvd\nOld Westbury\nNY\n11568-8000",
+  "city": "geon:5128581",
+  "coord": [
+    40.812447,
+    -73.6078
+  ],
+  "alternativeNames": [
+    "New York Tech"
+  ],
+  "web": "www.nyit.edu/",
+  "references": [
+    "usunitid:194091",
+    "opeid:00278200"
+  ]
+}

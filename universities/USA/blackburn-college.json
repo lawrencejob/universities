@@ -1,0 +1,16 @@
+{
+  "id": "blackburn-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Blackburn College",
+  "address": "700 College Ave\nCarlinville\nIL\n62626",
+  "city": "geon:4235211",
+  "coord": [
+    39.287896,
+    -89.870241
+  ],
+  "web": "www.blackburn.edu/",
+  "references": [
+    "usunitid:143288",
+    "opeid:00163900"
+  ]
+}

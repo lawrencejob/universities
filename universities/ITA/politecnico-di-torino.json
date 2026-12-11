@@ -1,0 +1,76 @@
+{
+  "id": "politecnico-di-torino",
+  "name": "Politecnico di Torino",
+  "nameLocal": "Politecnico di TORINO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Torino\n10129",
+  "city": "geon:3165524",
+  "region": "eunuts3:ITC11",
+  "coord": [
+    45.062473,
+    7.662171
+  ],
+  "founded": "1906",
+  "web": "http://www.polito.it",
+  "references": [
+    "eter:IT0082",
+    "ror:https://ror.org/00bgk9508",
+    "whed:IAU-013582",
+    "eualliance:INT6015"
+  ],
+  "approximatePopulation": 33326,
+  "shortName": "POLITO",
+  "campuses": [
+    {
+      "id": "torino",
+      "type": "primary",
+      "name": "Torino",
+      "city": "geon:3165524",
+      "coord": [
+        45.062473,
+        7.662171
+      ],
+      "region": "eunuts3:ITC11"
+    },
+    {
+      "id": "mondovi",
+      "name": "Mondovì",
+      "city": "geon:3173162",
+      "region": "eunuts3:ITC16",
+      "coord": [
+        44.391593,
+        7.823291
+      ]
+    },
+    {
+      "id": "alessandria",
+      "name": "Alessandria",
+      "city": "geon:3183299",
+      "region": "eunuts3:ITC18",
+      "coord": [
+        44.923401,
+        8.616371
+      ]
+    },
+    {
+      "id": "biella",
+      "name": "Biella",
+      "city": "geon:3182043",
+      "region": "eunuts3:ITC13",
+      "coord": [
+        45.556518,
+        8.032421
+      ]
+    },
+    {
+      "id": "verres",
+      "name": "Verrès",
+      "city": "Verrès",
+      "region": "eunuts3:ITC20",
+      "coord": [
+        45.664466,
+        7.690637
+      ]
+    }
+  ]
+}

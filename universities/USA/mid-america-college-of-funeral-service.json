@@ -1,0 +1,17 @@
+{
+  "id": "mid-america-college-of-funeral-service",
+  "countryIsoAlpha3": "USA",
+  "name": "Mid-America College of Funeral Service",
+  "address": "3111 Hamburg Pke\nJeffersonville\nIN\n47130",
+  "city": "geon:4299276",
+  "coord": [
+    38.31209,
+    -85.744696
+  ],
+  "web": "www.mid-america.edu/",
+  "system": "pierce-mortuary-colleges-inc-201070",
+  "references": [
+    "usunitid:151962",
+    "opeid:01061800"
+  ]
+}

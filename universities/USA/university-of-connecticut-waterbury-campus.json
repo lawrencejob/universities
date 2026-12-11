@@ -1,0 +1,16 @@
+{
+  "id": "university-of-connecticut-waterbury-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Connecticut-Waterbury Campus",
+  "address": "99 East Main Street\nWaterbury\nCT\n06702",
+  "city": "geon:4845193",
+  "coord": [
+    41.555617,
+    -73.039242
+  ],
+  "web": "waterbury.uconn.edu/",
+  "references": [
+    "usunitid:436818",
+    "opeid:00141704"
+  ]
+}

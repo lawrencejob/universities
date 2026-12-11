@@ -1,0 +1,21 @@
+{
+  "id": "dimitrie-cantemir-christian-university",
+  "name": "\"Dimitrie Cantemir\" Christian University",
+  "nameLocal": "Universitatea Creștină \"Dimitrie Cantemir\" din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n040441",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.414577,
+    26.115411
+  ],
+  "founded": "2002",
+  "web": "http://www.ucdc.ro",
+  "references": [
+    "eter:RO0073",
+    "ror:https://ror.org/03378gm70",
+    "whed:IAU-019396"
+  ],
+  "shortName": "UCDC"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-gedolah-zichron-leyma",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedolah Zichron Leyma",
+  "address": "2035 Vauxhall Road\nUnion\nNJ\n07083-3618",
+  "city": "geon:5105608",
+  "coord": [
+    40.6992,
+    -74.268351
+  ],
+  "web": "https://www.yzl.edu/",
+  "references": [
+    "usunitid:476692",
+    "opeid:04192400"
+  ]
+}

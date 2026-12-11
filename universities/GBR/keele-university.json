@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "keele-university",
   "name": "University of Keele",
   "shortName": "KU",
   "web": "https://www.keele.ac.uk",
   "founded": "1949",
-  "approximatePopulaton": 9055,
+  "approximatePopulation": 9055,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
-    53.00344,
-    -2.27203
+    53.0034,
+    -2.272
   ],
-  "city": "newcastle",
+  "city": "geon:2641674",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,31 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "keele-university",
+      "name": "Keele University",
+      "type": "primary",
+      "city": "geon:2636841",
+      "coord": [
+        53.003,
+        -2.272
+      ]
+    },
+    {
+      "id": "royal-stoke-university-hospital",
+      "name": "Royal Stoke University Hospital",
+      "type": "hospital",
+      "city": "geon:2636841",
+      "coord": [
+        53.0039,
+        -2.2145
+      ]
+    }
+  ],
   "address": "Keele\nStaffordshire\nST5 5BG\nUnited Kingdom",
   "email": "governance@keele.ac.uk",
-  "UKPRN": "10007767"
+  "references": [
+    "ukprn:10007767"
+  ]
 }

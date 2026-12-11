@@ -1,0 +1,22 @@
+{
+  "id": "swedish-defence-university",
+  "name": "Swedish Defence University",
+  "nameLocal": "Försvarshögskolan",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n114 28",
+  "city": "geon:2673730",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.349095,
+    18.069446
+  ],
+  "founded": "1997",
+  "web": "http://www.fhs.se/en/",
+  "references": [
+    "eter:SE0032",
+    "ror:https://ror.org/04mj8af82",
+    "whed:IAU-027119"
+  ],
+  "approximatePopulation": 1112,
+  "shortName": "FHS"
+}

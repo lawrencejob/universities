@@ -1,0 +1,19 @@
+{
+  "id": "university-of-peja-haxhi-zeka",
+  "name": "University of Peja \"Haxhi Zeka\"",
+  "nameLocal": "Universiteti \"Haxhi Zeka\"",
+  "countryIsoAlpha3": "XXK",
+  "address": "Pejë\n30000",
+  "city": "geon:787157",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.65091,
+    20.292191
+  ],
+  "founded": "2010",
+  "web": "http://unhz.eu/language/en/",
+  "references": [
+    "eter:XK0003"
+  ],
+  "approximatePopulation": 1059
+}

@@ -1,0 +1,16 @@
+{
+  "id": "trinity-college-of-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity College of Florida",
+  "address": "2430 Welbilt Boulevard\nTrinity\nFL\n34655-4401",
+  "city": "geon:4047906",
+  "coord": [
+    28.194732,
+    -82.678318
+  ],
+  "web": "trinitycollege.edu/",
+  "references": [
+    "usunitid:137962",
+    "opeid:03028200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "tuskegee-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Tuskegee University",
+  "address": "Kresge Center, 3rd Floor\nTuskegee\nAL\n36088-1920",
+  "city": "Tuskegee",
+  "coord": [
+    32.4309,
+    -85.708492
+  ],
+  "web": "www.tuskegee.edu/",
+  "references": [
+    "usunitid:102377",
+    "opeid:00105000"
+  ]
+}

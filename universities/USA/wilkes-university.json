@@ -1,0 +1,19 @@
+{
+  "id": "wilkes-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wilkes University",
+  "address": "84 West South Street\nWilkes-Barre\nPA\n18766",
+  "city": "geon:5219488",
+  "coord": [
+    41.244199,
+    -75.890262
+  ],
+  "alternativeNames": [
+    "Wilkes"
+  ],
+  "web": "https://www.wilkes.edu/",
+  "references": [
+    "usunitid:216931",
+    "opeid:00339400"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "touro-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Touro College",
+  "address": "50 West 47th Street\nNew York\nNY\n10036",
+  "city": "geon:5128581",
+  "coord": [
+    40.757267,
+    -73.980813
+  ],
+  "web": "www.touro.edu/",
+  "system": "tcaus-201500",
+  "references": [
+    "usunitid:196592",
+    "opeid:01014200"
+  ]
+}

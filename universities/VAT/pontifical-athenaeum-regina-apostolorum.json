@@ -1,0 +1,21 @@
+{
+  "id": "pontifical-athenaeum-regina-apostolorum",
+  "name": "Pontifical Athenaeum Regina Apostolorum",
+  "nameLocal": "Pontificio Ateneo Regina Apostolorum",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00163",
+  "city": "geon:6691831",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.880937,
+    12.39953
+  ],
+  "founded": "1993",
+  "web": "http://www.upra.org/",
+  "references": [
+    "eter:VA0007",
+    "ror:https://ror.org/01qv7e222",
+    "whed:IAU-013685"
+  ],
+  "shortName": "UPRA"
+}

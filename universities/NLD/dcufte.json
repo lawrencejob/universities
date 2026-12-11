@@ -1,0 +1,20 @@
+{
+  "id": "dcufte",
+  "name": "Driestar Christian University for Teacher Education",
+  "nameLocal": "Driestar Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "Gouda\n2803 PD",
+  "city": "geon:2755420",
+  "region": "eunuts3:NL33B",
+  "coord": [
+    52.018873,
+    4.699348
+  ],
+  "founded": "1982",
+  "web": "http://www.driestar-educatief.nl/",
+  "references": [
+    "eter:NL0025",
+    "whed:IAU-003910"
+  ],
+  "approximatePopulation": 1503
+}

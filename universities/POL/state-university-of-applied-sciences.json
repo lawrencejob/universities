@@ -1,0 +1,21 @@
+{
+  "id": "state-university-of-applied-sciences",
+  "name": "State University of Applied Sciences",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa w Koninie",
+  "countryIsoAlpha3": "POL",
+  "address": "Konin\n62-510",
+  "city": "geon:3095321",
+  "region": "eunuts3:PL414",
+  "coord": [
+    52.227671,
+    18.271068
+  ],
+  "founded": "1998",
+  "web": "http://www.pwsz.konin.edu.pl/",
+  "references": [
+    "eter:PL0110",
+    "ror:https://ror.org/04r0j3d36",
+    "whed:IAU-013356"
+  ],
+  "approximatePopulation": 1757
+}

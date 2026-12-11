@@ -1,0 +1,16 @@
+{
+  "id": "maryland-university-of-integrative-health",
+  "countryIsoAlpha3": "USA",
+  "name": "Maryland University of Integrative Health",
+  "address": "7750 Montpelier Road\nLaurel\nMD\n20723",
+  "city": "Laurel",
+  "coord": [
+    39.165872,
+    -76.888025
+  ],
+  "web": "www.muih.edu/",
+  "references": [
+    "usunitid:164085",
+    "opeid:02578400"
+  ]
+}

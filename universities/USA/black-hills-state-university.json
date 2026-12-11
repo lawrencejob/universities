@@ -1,0 +1,20 @@
+{
+  "id": "black-hills-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Black Hills State University",
+  "address": "1200 University St\nSpearfish\nSD\n57799-9500",
+  "city": "geon:5769288",
+  "coord": [
+    44.494889,
+    -103.870966
+  ],
+  "alternativeNames": [
+    "BHSU"
+  ],
+  "web": "www.bhsu.edu/",
+  "system": "south-dakota-board-of-regents-146020",
+  "references": [
+    "usunitid:219046",
+    "opeid:00345900"
+  ]
+}

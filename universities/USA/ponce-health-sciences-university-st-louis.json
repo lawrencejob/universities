@@ -1,0 +1,16 @@
+{
+  "id": "ponce-health-sciences-university-st-louis",
+  "countryIsoAlpha3": "USA",
+  "name": "Ponce Health Sciences University-St Louis",
+  "address": "710 North Tucker Street\nSt. Louis\nMO\n63101-1150",
+  "city": "geon:4407066",
+  "coord": [
+    38.63271,
+    -90.195676
+  ],
+  "web": "stlouis.psm.edu/#",
+  "references": [
+    "usunitid:494010",
+    "opeid:02482402"
+  ]
+}

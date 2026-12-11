@@ -1,0 +1,20 @@
+{
+  "id": "university-of-maryland-eastern-shore",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Maryland Eastern Shore",
+  "address": "J.T. Williams Hall\nPrincess Anne\nMD\n21853-1299",
+  "city": "Princess Anne",
+  "coord": [
+    38.207386,
+    -75.686852
+  ],
+  "alternativeNames": [
+    "UMES"
+  ],
+  "web": "www.umes.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:163338",
+    "opeid:00210600"
+  ]
+}

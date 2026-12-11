@@ -1,0 +1,20 @@
+{
+  "id": "probation-learning-center",
+  "name": "Probation Learning Center",
+  "nameLocal": "Kriminalforsorgens Uddannelsescenter",
+  "countryIsoAlpha3": "DNK",
+  "address": "Birkerød\n3460",
+  "city": "geon:2624112",
+  "region": "eunuts3:DK013",
+  "coord": [
+    55.844295,
+    12.422112
+  ],
+  "founded": "1942",
+  "web": "https://blivfaengselsbetjent.dk/",
+  "references": [
+    "eter:DK0034"
+  ],
+  "approximatePopulation": 477,
+  "shortName": "KUC"
+}

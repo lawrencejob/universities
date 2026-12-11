@@ -1,0 +1,16 @@
+{
+  "id": "kansas-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Kansas Wesleyan University",
+  "address": "100 E. Claflin Ave.\nSalina\nKS\n67401-6146",
+  "city": "geon:4278890",
+  "coord": [
+    38.813795,
+    -97.607973
+  ],
+  "web": "www.kwu.edu/",
+  "references": [
+    "usunitid:155414",
+    "opeid:00192900"
+  ]
+}

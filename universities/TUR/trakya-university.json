@@ -1,0 +1,21 @@
+{
+  "id": "trakya-university",
+  "name": "Trakya University",
+  "nameLocal": "Trakya Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Edirne\n22030",
+  "city": "geon:747712",
+  "region": "eunuts3:TR212",
+  "coord": [
+    41.636538,
+    26.613364
+  ],
+  "founded": "1982",
+  "web": "https://www-en.trakya.edu.tr/",
+  "references": [
+    "eter:TR0095",
+    "ror:https://ror.org/00xa0xn82",
+    "whed:IAU-016834"
+  ],
+  "approximatePopulation": 40741
+}

@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-administrative-office",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-Administrative Office",
+  "address": "1200 E. Diehl Road\nNaperville\nIL\n60563",
+  "city": "geon:4903279",
+  "coord": [
+    41.799874,
+    -88.126334
+  ],
+  "alternativeNames": [
+    "DeVry University-Administrative Office"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:144777",
+    "opeid:02075400"
+  ]
+}

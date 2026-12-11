@@ -1,0 +1,17 @@
+{
+  "id": "waldorf-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Waldorf University",
+  "address": "106 S Sixth St\nForest City\nIA\n50436-1713",
+  "city": "Forest City",
+  "coord": [
+    43.262923,
+    -93.641714
+  ],
+  "web": "www.waldorf.edu/",
+  "system": "csegi-301110",
+  "references": [
+    "usunitid:154518",
+    "opeid:00189500"
+  ]
+}

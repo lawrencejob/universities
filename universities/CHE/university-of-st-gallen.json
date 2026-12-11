@@ -4,7 +4,7 @@
   "shortName": "HSG",
   "web": "https://unisg.ch",
   "founded": "1898",
-  "approximatePopulaton": 7759,
+  "approximatePopulation": 7759,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:2658822"
 }

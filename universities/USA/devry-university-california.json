@@ -1,0 +1,20 @@
+{
+  "id": "devry-university-california",
+  "countryIsoAlpha3": "USA",
+  "name": "DeVry University-California",
+  "address": "2970 E Inland Empire Blvd, Ste 100\nOntario\nCA\n91764",
+  "city": "geon:5379439",
+  "coord": [
+    34.068481,
+    -117.5876
+  ],
+  "alternativeNames": [
+    "DeVry University-Colton  DeVry University-Folsom  DeVry University-Newark  DeVry University-Fresno  DeVry University-Long Beach  DeVry University-Ontario  DeVry University-San Diego  DeVry University-San Jose  DeVry University-Sherman Oaks"
+  ],
+  "web": "https://www.devry.edu/",
+  "system": "cogswell-capital-301015",
+  "references": [
+    "usunitid:482431",
+    "opeid:01072706"
+  ]
+}

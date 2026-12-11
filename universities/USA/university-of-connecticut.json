@@ -1,23 +1,16 @@
 {
   "id": "university-of-connecticut",
-  "name": "University of Connecticut",
-  "shortName": "Uconn",
-  "web": "https://uconn.edu",
-  "founded": "1881",
-  "approximatePopulaton": 27996,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.80772,
-    -72.254
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Storrs, CT",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Connecticut",
+  "address": "352 Mansfield Road\nStorrs\nCT\n06269",
+  "city": "geon:4843786",
+  "coord": [
+    41.809098,
+    -72.249948
+  ],
+  "web": "uconn.edu/",
+  "references": [
+    "usunitid:129020",
+    "opeid:00141700"
+  ]
 }

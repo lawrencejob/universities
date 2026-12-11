@@ -1,0 +1,21 @@
+{
+  "id": "tgjzmaol",
+  "name": "The General Jonas Zemaitis Military Academy of Lithuania",
+  "nameLocal": "Generolo Jono Žemaicio Lietuvos karo akademija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n10322",
+  "city": "geon:593116",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.701575,
+    25.314172
+  ],
+  "founded": "1992",
+  "web": "http://www.lka.lt",
+  "references": [
+    "eter:LT0007",
+    "ror:https://ror.org/048m2aa35"
+  ],
+  "approximatePopulation": null,
+  "shortName": "LKA"
+}

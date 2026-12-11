@@ -1,0 +1,19 @@
+{
+  "id": "montessori-education-center-of-the-rockies",
+  "countryIsoAlpha3": "USA",
+  "name": "Montessori Education Center of the Rockies",
+  "address": "3975 Martin Luther King Blvd.\nDenver\nCO\n80205",
+  "city": "geon:5419384",
+  "coord": [
+    39.762942,
+    -104.943415
+  ],
+  "alternativeNames": [
+    "Rocky Mountain Montessori Teacher Training Center"
+  ],
+  "web": "www.mecr.edu/",
+  "references": [
+    "usunitid:127954",
+    "opeid:03306300"
+  ]
+}

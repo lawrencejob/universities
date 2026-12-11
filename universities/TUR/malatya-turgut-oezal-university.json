@@ -1,0 +1,20 @@
+{
+  "id": "malatya-turgut-oezal-university",
+  "name": "Malatya Turgut Özal University",
+  "nameLocal": "Malatya Turgut Özal Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Malatya\n44210",
+  "city": "geon:304922",
+  "region": "eunuts3:TRB11",
+  "coord": [
+    38.47382633,
+    38.35835011
+  ],
+  "founded": "2018",
+  "web": "https://ozal.edu.tr/",
+  "references": [
+    "eter:TR0224",
+    "ror:https://ror.org/01v2xem26"
+  ],
+  "approximatePopulation": 3814
+}

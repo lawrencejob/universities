@@ -1,0 +1,16 @@
+{
+  "id": "caribbean-university-ponce",
+  "countryIsoAlpha3": "PRI",
+  "name": "Caribbean University-Ponce",
+  "address": "AVE. EDNITA NAZARIO #1015\nPonce\nPR\n00716-7733",
+  "city": "geon:4566880",
+  "coord": [
+    18.006633,
+    -66.59425
+  ],
+  "web": "www.caribbean.edu/",
+  "references": [
+    "usunitid:363907",
+    "opeid:01252502"
+  ]
+}

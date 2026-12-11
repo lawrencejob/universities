@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-fine-arts-in-nuremberg",
+  "name": "Academy of Fine Arts in Nuremberg",
+  "nameLocal": "Akademie der Bildenden Künste Nürnberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Nuremberg\n90480",
+  "city": "geon:2861650",
+  "region": "eunuts3:DE254",
+  "coord": [
+    49.445798,
+    11.134816
+  ],
+  "founded": "1662",
+  "web": "http://www.adbk-nuernberg.de",
+  "references": [
+    "eter:DE0144",
+    "ror:https://ror.org/03yxw1t21",
+    "whed:IAU-000674"
+  ],
+  "approximatePopulation": 301,
+  "shortName": "ADBK Nuernberg"
+}

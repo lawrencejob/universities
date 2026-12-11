@@ -1,0 +1,20 @@
+{
+  "id": "wichita-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Wichita State University",
+  "address": "1845 N. Fairmount\nWichita\nKS\n67260-0124",
+  "city": "geon:4281730",
+  "coord": [
+    37.718882,
+    -97.292361
+  ],
+  "alternativeNames": [
+    "WSU"
+  ],
+  "web": "www.wichita.edu/",
+  "system": "kansas-state-university-system-120010",
+  "references": [
+    "usunitid:156125",
+    "opeid:00195000"
+  ]
+}

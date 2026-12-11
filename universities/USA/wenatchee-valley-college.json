@@ -1,0 +1,20 @@
+{
+  "id": "wenatchee-valley-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wenatchee Valley College",
+  "address": "1300 Fifth St\nWenatchee\nWA\n98801-1799",
+  "city": "geon:5815342",
+  "coord": [
+    47.431234,
+    -120.337198
+  ],
+  "alternativeNames": [
+    "WVC"
+  ],
+  "web": "www.wvc.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:236975",
+    "opeid:00380100"
+  ]
+}

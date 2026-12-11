@@ -1,0 +1,21 @@
+{
+  "id": "tgakbaomi",
+  "name": "The Grazyna and Kiejstut Bacewicz Academy of Music in Łódź",
+  "nameLocal": "Akademia Muzyczna im. Grażyny i Kiejstuta Bacewiczów w Łodzi",
+  "countryIsoAlpha3": "POL",
+  "address": "Łódź\n90-716",
+  "city": "geon:3093133",
+  "region": "eunuts3:PL711",
+  "coord": [
+    51.773056,
+    19.448568
+  ],
+  "founded": "1945",
+  "web": "http://www.amuz.lodz.pl/",
+  "references": [
+    "eter:PL0014",
+    "ror:https://ror.org/046wvt864",
+    "whed:IAU-000647"
+  ],
+  "approximatePopulation": 865
+}

@@ -1,0 +1,22 @@
+{
+  "id": "estonian-aviation-academy",
+  "name": "Estonian Aviation Academy",
+  "nameLocal": "Eesti Lennuakadeemia",
+  "countryIsoAlpha3": "EST",
+  "address": "Reola\n61707",
+  "city": "geon:588335",
+  "region": "eunuts3:EE008",
+  "coord": [
+    58.310779,
+    26.693775
+  ],
+  "founded": "1993",
+  "web": "http://www.eava.ee",
+  "references": [
+    "eter:EE0025",
+    "ror:https://ror.org/04fj67t72",
+    "whed:IAU-004420"
+  ],
+  "approximatePopulation": 250,
+  "shortName": "ELA"
+}

@@ -1,23 +1,19 @@
 {
   "id": "johns-hopkins-university",
-  "name": "Johns Hopkins University",
-  "shortName": "JHU / Hopkins",
-  "web": "https://jhu.edu",
-  "founded": "1876",
-  "approximatePopulaton": 16432,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.32991,
-    -76.62049
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Baltimore, MD",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Johns Hopkins University",
+  "address": "3400 N Charles St\nBaltimore\nMD\n21218-2688",
+  "city": "geon:4347778",
+  "coord": [
+    39.328977,
+    -76.621595
+  ],
+  "alternativeNames": [
+    "Johns Hopkins"
+  ],
+  "web": "www.jhu.edu/",
+  "references": [
+    "usunitid:162928",
+    "opeid:00207700"
+  ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-parma",
+  "name": "University of Parma",
+  "nameLocal": "Università degli Studi di PARMA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Parma\n43121",
+  "city": "geon:3171457",
+  "region": "eunuts3:ITH52",
+  "coord": [
+    44.801251,
+    10.325517
+  ],
+  "founded": "1117",
+  "web": "http://www.unipr.it",
+  "references": [
+    "eter:IT0052",
+    "ror:https://ror.org/02k7wn190",
+    "whed:IAU-018790"
+  ],
+  "approximatePopulation": 29362,
+  "shortName": "UNIPR"
+}

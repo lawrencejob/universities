@@ -1,0 +1,16 @@
+{
+  "id": "daemen-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Daemen University",
+  "address": "4380 Main St\nAmherst\nNY\n14226-3592",
+  "city": "geon:5107129",
+  "coord": [
+    42.965605,
+    -78.788111
+  ],
+  "web": "www.daemen.edu/",
+  "references": [
+    "usunitid:190725",
+    "opeid:00280800"
+  ]
+}

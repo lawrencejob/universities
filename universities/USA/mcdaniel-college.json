@@ -1,0 +1,16 @@
+{
+  "id": "mcdaniel-college",
+  "countryIsoAlpha3": "USA",
+  "name": "McDaniel College",
+  "address": "2 College Hill\nWestminster\nMD\n21157",
+  "city": "geon:4373238",
+  "coord": [
+    39.584231,
+    -77.001992
+  ],
+  "web": "www.mcdaniel.edu/",
+  "references": [
+    "usunitid:164270",
+    "opeid:00210900"
+  ]
+}

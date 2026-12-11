@@ -1,0 +1,19 @@
+{
+  "id": "faculty-of-islamic-studies",
+  "name": "Faculty of Islamic Studies",
+  "nameLocal": "Fakultetit të Studimeve Islame",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "geon:786714",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.664422,
+    21.167524
+  ],
+  "founded": "1992",
+  "web": "http://www.fsi92.net/",
+  "references": [
+    "eter:XK0004"
+  ],
+  "approximatePopulation": 108
+}

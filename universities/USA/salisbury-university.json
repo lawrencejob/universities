@@ -1,0 +1,21 @@
+{
+  "id": "salisbury-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Salisbury University",
+  "address": "1101 Camden Ave\nSalisbury\nMD\n21801-6862",
+  "city": "geon:4368711",
+  "coord": [
+    38.34648,
+    -75.604815
+  ],
+  "alternativeNames": [
+    "SU",
+    "Salisbury"
+  ],
+  "web": "https://www.salisbury.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:163851",
+    "opeid:00209100"
+  ]
+}

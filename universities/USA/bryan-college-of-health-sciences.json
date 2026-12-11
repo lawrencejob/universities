@@ -1,0 +1,16 @@
+{
+  "id": "bryan-college-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Bryan College of Health Sciences",
+  "address": "1535 S 52nd St\nLincoln\nNE\n68506",
+  "city": "geon:5072006",
+  "coord": [
+    40.796768,
+    -96.651532
+  ],
+  "web": "https://www.bryanhealthcollege.edu/bcohs/",
+  "references": [
+    "usunitid:180878",
+    "opeid:00639900"
+  ]
+}

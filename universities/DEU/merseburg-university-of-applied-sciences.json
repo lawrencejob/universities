@@ -1,0 +1,22 @@
+{
+  "id": "merseburg-university-of-applied-sciences",
+  "name": "Merseburg University of Applied Sciences",
+  "nameLocal": "Hochschule Merseburg (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Merseburg\n06217",
+  "city": "geon:2871736",
+  "region": "eunuts3:DEE0B",
+  "coord": [
+    51.343861,
+    11.97628
+  ],
+  "founded": "1992",
+  "web": "http://www.hs-merseburg.de",
+  "references": [
+    "eter:DE0361",
+    "ror:https://ror.org/04f8x5b20",
+    "whed:IAU-007447"
+  ],
+  "approximatePopulation": 3091,
+  "shortName": "HoME"
+}

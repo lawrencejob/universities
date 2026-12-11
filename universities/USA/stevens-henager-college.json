@@ -1,0 +1,15 @@
+{
+  "id": "stevens-henager-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Stevens-Henager College",
+  "address": "1444 Entertainment Avenue\nBoise\nID\n83709-6733",
+  "city": "geon:5586437",
+  "coord": [
+    43.591087,
+    -116.27829
+  ],
+  "references": [
+    "usunitid:460899",
+    "opeid:00367406"
+  ]
+}

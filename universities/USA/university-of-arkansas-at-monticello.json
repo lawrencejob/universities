@@ -1,0 +1,20 @@
+{
+  "id": "university-of-arkansas-at-monticello",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Arkansas at Monticello",
+  "address": "Highway 425 South\nMonticello\nAR\n71656",
+  "city": "geon:4122015",
+  "coord": [
+    33.590909,
+    -91.811153
+  ],
+  "alternativeNames": [
+    "UAM"
+  ],
+  "web": "www.uamont.edu/",
+  "system": "university-of-arkansas-system-105030",
+  "references": [
+    "usunitid:106485",
+    "opeid:00108500"
+  ]
+}

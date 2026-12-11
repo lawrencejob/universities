@@ -1,0 +1,20 @@
+{
+  "id": "european-university-belgrade",
+  "name": "European University Belgrade",
+  "nameLocal": "Evropski Univerzitet",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.818463,
+    20.473473
+  ],
+  "founded": "2000",
+  "web": "http://www.eu.ac.rs/",
+  "references": [
+    "eter:RS0008",
+    "ror:https://ror.org/058k9k832",
+    "whed:IAU-004908"
+  ]
+}

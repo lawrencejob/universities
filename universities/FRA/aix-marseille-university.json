@@ -1,23 +1,66 @@
 {
   "id": "aix-marseille-university",
-  "name": "Aix Marseille University",
-  "shortName": "AMU",
-  "web": "https://univ-amu.fr",
-  "founded": "1409",
-  "approximatePopulaton": 68841,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    43.29375,
-    5.358
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "Aix-Marseille University",
+  "nameLocal": "Aix-Marseille université",
   "countryIsoAlpha3": "FRA",
-  "nearestCity": " Aix-en-Provence and Marseille",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Marseille\n13284",
+  "city": "geon:2995469",
+  "region": "eunuts3:FRL04",
+  "coord": [
+    43.2936444552,
+    5.3587082935
+  ],
+  "founded": "2012",
+  "web": "http://www.univ-amu.fr/",
+  "references": [
+    "eter:FR0007",
+    "ror:https://ror.org/035xkbk20",
+    "whed:IAU-000217",
+    "eualliance:INT6005"
+  ],
+  "approximatePopulation": 73976,
+  "shortName": "AMU",
+  "campuses": [
+    {
+      "id": "marseille",
+      "type": "primary",
+      "name": "Marseille",
+      "city": "geon:2995469",
+      "coord": [
+        43.2936444552,
+        5.3587082935
+      ],
+      "region": "eunuts3:FRL04"
+    },
+    {
+      "id": "avignon",
+      "name": "Avignon",
+      "city": "geon:3035681",
+      "region": "eunuts3:FRL06",
+      "coord": [
+        43.9259123272,
+        4.80855670038
+      ]
+    },
+    {
+      "id": "digne-les-bains",
+      "name": "Digne-les-Bains",
+      "city": "geon:3021382",
+      "region": "eunuts3:FRL01",
+      "coord": [
+        44.0903234462,
+        6.22587365603
+      ]
+    },
+    {
+      "id": "gap",
+      "name": "Gap",
+      "city": "geon:3016702",
+      "region": "eunuts3:FRL02",
+      "coord": [
+        44.5620636118,
+        6.07999988891
+      ]
+    }
+  ]
 }

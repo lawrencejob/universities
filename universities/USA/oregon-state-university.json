@@ -1,0 +1,16 @@
+{
+  "id": "oregon-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oregon State University",
+  "address": "1500 SW Jefferson Avenue\nCorvallis\nOR\n97331",
+  "city": "geon:5720727",
+  "coord": [
+    44.56395,
+    -123.274723
+  ],
+  "web": "https://oregonstate.edu/",
+  "references": [
+    "usunitid:209542",
+    "opeid:00321000"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-turkish-aeronautical-association",
+  "name": "University of Turkish Aeronautical Association",
+  "nameLocal": "Türk Hava Kurumu Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06790",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.945554,
+    32.687084
+  ],
+  "founded": "2011",
+  "web": "https://www.thk.edu.tr",
+  "references": [
+    "eter:TR0158",
+    "ror:https://ror.org/055p14r26",
+    "whed:IAU-016941"
+  ],
+  "approximatePopulation": 2957,
+  "shortName": "UTAA"
+}

@@ -4,7 +4,7 @@
   "shortName": "OkayamaU",
   "web": "https://okayama-u.ac.jp",
   "founded": "1922",
-  "approximatePopulaton": 13136,
+  "approximatePopulation": 13136,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1854383"
 }

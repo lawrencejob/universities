@@ -1,23 +1,22 @@
 {
   "id": "university-of-bremen",
   "name": "University of Bremen",
-  "shortName": "UB",
-  "web": "https://uni-bremen.de",
-  "founded": "1971",
-  "approximatePopulaton": 18843,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    53.10667,
-    8.85213
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universität Bremen",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Bremen, Free Hanseatic City of Bremen",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Bremen\n28359",
+  "city": "geon:2944388",
+  "region": "eunuts3:DE501",
+  "coord": [
+    53.10679,
+    8.852076
+  ],
+  "founded": "1971",
+  "web": "http://www.uni-bremen.de",
+  "references": [
+    "eter:DE0040",
+    "ror:https://ror.org/04ers2y35",
+    "whed:IAU-019318",
+    "eualliance:INT6016"
+  ],
+  "approximatePopulation": 17802
 }

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "liverpool-school-of-tropical-medicine",
   "countryIsoAlpha3": "GBR",
   "name": "Liverpool School of Tropical Medicine",
@@ -6,9 +7,11 @@
     53.408563,
     -2.969135
   ],
-  "city": "liverpool",
+  "city": "geon:2644210",
   "address": "Pembroke Place\nLiverpool\nL3 5QA\nUnited Kingdom\n",
   "email": "info@lstmed.ac.uk",
-  "UKPRN": "10003958",
-  "web": "https://www.lstmed.ac.uk"
+  "web": "https://www.lstmed.ac.uk",
+  "references": [
+    "ukprn:10003958"
+  ]
 }

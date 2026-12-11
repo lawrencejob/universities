@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-virginia",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Virginia",
+  "address": "2121 15th Street N\nArlington\nVA\n22201",
+  "city": "geon:4140963",
+  "coord": [
+    38.890995,
+    -77.085294
+  ],
+  "web": "www.strayer.edu/campus-locations/virginia/arlington",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:233684",
+    "opeid:00145901"
+  ]
+}

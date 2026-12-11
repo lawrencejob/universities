@@ -1,0 +1,16 @@
+{
+  "id": "ashland-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ashland University",
+  "address": "401 College Avenue\nAshland\nOH\n44805",
+  "city": "geon:5146055",
+  "coord": [
+    40.861755,
+    -82.321061
+  ],
+  "web": "https://www.ashland.edu/",
+  "references": [
+    "usunitid:201104",
+    "opeid:00301200"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bern-university-of-teacher-education",
+  "name": "Bern University of Teacher education",
+  "nameLocal": "Pädagogische Hochschule Bern",
+  "countryIsoAlpha3": "CHE",
+  "address": "Bern\n3012",
+  "city": "geon:2661552",
+  "region": "eunuts3:CH021",
+  "coord": [
+    46.952239,
+    7.42268
+  ],
+  "founded": "2005",
+  "web": "http://www.phbern.ch",
+  "references": [
+    "eter:CH0026",
+    "ror:https://ror.org/05jf1ma54"
+  ],
+  "approximatePopulation": 2825,
+  "shortName": "PHBern"
+}

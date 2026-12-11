@@ -1,0 +1,22 @@
+{
+  "id": "latvian-academy-of-sport-education",
+  "name": "Latvian Academy of Sport Education",
+  "nameLocal": "Latvijas Sporta Pedagogijas akademija",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1006",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.985411,
+    24.206725
+  ],
+  "founded": "1921",
+  "web": "http://www.lspa.lv",
+  "references": [
+    "eter:LV0010",
+    "ror:https://ror.org/02h9hn661",
+    "whed:IAU-010865"
+  ],
+  "approximatePopulation": 1375,
+  "shortName": "LSPA"
+}

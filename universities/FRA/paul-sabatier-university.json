@@ -1,0 +1,64 @@
+{
+  "id": "paul-sabatier-university",
+  "name": "Paul Sabatier University",
+  "nameLocal": "Université de Toulouse 3 - Paul Sabatier",
+  "countryIsoAlpha3": "FRA",
+  "address": "Toulouse\n31062",
+  "city": "geon:2972315",
+  "region": "eunuts3:FRJ23",
+  "coord": [
+    43.5608264691,
+    1.46936246291
+  ],
+  "founded": "1969",
+  "web": "http://www.univ-tlse3.fr/",
+  "references": [
+    "eter:FR0040",
+    "ror:https://ror.org/02v6kpv12",
+    "eualliance:INT6045"
+  ],
+  "approximatePopulation": 32955,
+  "campuses": [
+    {
+      "id": "toulouse",
+      "type": "primary",
+      "name": "Toulouse",
+      "city": "geon:2972315",
+      "coord": [
+        43.5608264691,
+        1.46936246291
+      ],
+      "region": "eunuts3:FRJ23"
+    },
+    {
+      "id": "auch",
+      "name": "Auch",
+      "city": "geon:3036281",
+      "region": "eunuts3:FRJ24",
+      "coord": [
+        43.6469269053,
+        0.577133423963
+      ]
+    },
+    {
+      "id": "castres",
+      "name": "Castres",
+      "city": "geon:3028263",
+      "region": "eunuts3:FRJ27",
+      "coord": [
+        43.621097947,
+        2.26621411103
+      ]
+    },
+    {
+      "id": "tarbes",
+      "name": "Tarbes",
+      "city": "geon:2973385",
+      "region": "eunuts3:FRJ26",
+      "coord": [
+        43.227483705,
+        0.0481028480518
+      ]
+    }
+  ]
+}

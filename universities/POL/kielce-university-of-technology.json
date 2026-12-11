@@ -1,0 +1,22 @@
+{
+  "id": "kielce-university-of-technology",
+  "name": "Kielce University of Technology",
+  "nameLocal": "Politechnika Świętokrzyska w Kielcach",
+  "countryIsoAlpha3": "POL",
+  "address": "Kielce\n25-314",
+  "city": "geon:769250",
+  "region": "eunuts3:PL721",
+  "coord": [
+    50.878724,
+    20.639984
+  ],
+  "founded": "1965",
+  "web": "http://www.tu.kielce.pl/",
+  "references": [
+    "eter:PL0146",
+    "ror:https://ror.org/01zywja13",
+    "whed:IAU-013572"
+  ],
+  "approximatePopulation": 4974,
+  "shortName": "KUT"
+}

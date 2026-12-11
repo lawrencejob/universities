@@ -1,23 +1,20 @@
 {
   "id": "university-of-houston",
-  "name": "University of Houston",
-  "shortName": "UH",
-  "web": "https://uh.edu",
-  "founded": "1927",
-  "approximatePopulaton": 46052,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    29.71995,
-    -95.34219
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Houston, TX",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Houston",
+  "address": "212 E. Cullen Building\nHouston\nTX\n77204-2018",
+  "city": "geon:4699066",
+  "coord": [
+    29.720393,
+    -95.343537
+  ],
+  "alternativeNames": [
+    "UH"
+  ],
+  "web": "www.uh.edu/",
+  "system": "university-of-houston-system-148070",
+  "references": [
+    "usunitid:225511",
+    "opeid:00365200"
+  ]
 }

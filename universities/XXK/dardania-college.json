@@ -1,0 +1,20 @@
+{
+  "id": "dardania-college",
+  "name": "Dardania College",
+  "nameLocal": "Kolegji Dardania",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "geon:786714",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.667423,
+    21.167797
+  ],
+  "founded": "2004",
+  "web": "http://www.kolegjidardania.com/en",
+  "references": [
+    "eter:XK0013",
+    "ror:https://ror.org/012tyys59"
+  ],
+  "approximatePopulation": 164
+}

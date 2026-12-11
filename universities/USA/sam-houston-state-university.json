@@ -1,0 +1,20 @@
+{
+  "id": "sam-houston-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Sam Houston State University",
+  "address": "1806 Ave J\nHuntsville\nTX\n77340",
+  "city": "geon:4699540",
+  "coord": [
+    30.714738,
+    -95.546205
+  ],
+  "alternativeNames": [
+    "SHSU"
+  ],
+  "web": "www.shsu.edu/",
+  "system": "texas-state-university-system-148040",
+  "references": [
+    "usunitid:227881",
+    "opeid:00360600"
+  ]
+}

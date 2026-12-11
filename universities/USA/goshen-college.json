@@ -1,0 +1,16 @@
+{
+  "id": "goshen-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Goshen College",
+  "address": "1700 S Main St\nGoshen\nIN\n46526-4794",
+  "city": "geon:4920808",
+  "coord": [
+    41.563582,
+    -85.827795
+  ],
+  "web": "www.goshen.edu/",
+  "references": [
+    "usunitid:150668",
+    "opeid:00179900"
+  ]
+}

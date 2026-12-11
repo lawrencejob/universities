@@ -1,0 +1,20 @@
+{
+  "id": "georgia-southwestern-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Georgia Southwestern State University",
+  "address": "800 Georgia Southwestern State University Dr.\nAmericus\nGA\n31709-4693",
+  "city": "geon:4179667",
+  "coord": [
+    32.054662,
+    -84.217738
+  ],
+  "alternativeNames": [
+    "GSW, Georgia Southwestern"
+  ],
+  "web": "https://gsw.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139764",
+    "opeid:00157300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "alanya-alaaddin-keykubat-university",
+  "name": "Alanya Alaaddin Keykubat University",
+  "nameLocal": "Alanya Alaaddin Keykubat Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Alanya\n07450",
+  "city": "geon:324190",
+  "region": "eunuts3:TR611",
+  "coord": [
+    36.525192,
+    32.081586
+  ],
+  "founded": "2015",
+  "web": "https://www.alanya.edu.tr/en",
+  "references": [
+    "eter:TR0192"
+  ],
+  "approximatePopulation": 13562
+}

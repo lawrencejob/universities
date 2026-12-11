@@ -1,0 +1,21 @@
+{
+  "id": "constantin-brancusi-university-of-targu-jiu",
+  "name": "\"Constantin Brancusi\" University of Targu Jiu",
+  "nameLocal": "Universitatea \"Constantin Brâncuși\" din Târgu Jiu",
+  "countryIsoAlpha3": "ROU",
+  "address": "Târgu-Jiu\n210135",
+  "city": "geon:665010",
+  "region": "eunuts3:RO412",
+  "coord": [
+    45.038525,
+    23.275035
+  ],
+  "founded": "1992",
+  "web": "http://www.utgjiu.ro",
+  "references": [
+    "eter:RO0022",
+    "ror:https://ror.org/0058xhs49",
+    "whed:IAU-019393"
+  ],
+  "shortName": "UCB"
+}

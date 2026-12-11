@@ -1,0 +1,21 @@
+{
+  "id": "university-center-of-mayotte",
+  "name": "University Center of Mayotte",
+  "nameLocal": "Centre Universitaire de Mayotte",
+  "countryIsoAlpha3": "MYT",
+  "address": "Dembéni\n97660",
+  "city": "geon:921917",
+  "region": "eunuts3:FRZZZ",
+  "coord": [
+    -12.84548,
+    45.187217
+  ],
+  "founded": "2011",
+  "web": "http://www.univ-mayotte.fr/",
+  "references": [
+    "eter:FR0287",
+    "whed:IAU-028685"
+  ],
+  "approximatePopulation": 1188,
+  "shortName": "CU de Mayotte"
+}

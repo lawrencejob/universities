@@ -1,0 +1,20 @@
+{
+  "id": "uoasopapaaojig",
+  "name": "University of Applied Sciences of Public Administration, Police and Administration of Justice in Güstrow",
+  "nameLocal": "Verwaltungs-Fachhochschule Güstrow",
+  "countryIsoAlpha3": "DEU",
+  "address": "Güstrow\n18273",
+  "city": "geon:2913433",
+  "region": "eunuts3:DE80K",
+  "coord": [
+    53.78365,
+    12.17727
+  ],
+  "founded": "1991",
+  "web": "http://www.fh-guestrow.de",
+  "references": [
+    "eter:DE0394"
+  ],
+  "approximatePopulation": 756,
+  "shortName": "FHOVPR"
+}

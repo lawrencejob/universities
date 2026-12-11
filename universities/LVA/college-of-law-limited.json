@@ -1,0 +1,20 @@
+{
+  "id": "college-of-law-limited",
+  "name": "College of Law, Limited",
+  "nameLocal": "Juridiska koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1010",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.953535,
+    24.10416
+  ],
+  "founded": "2000",
+  "web": "http://www.jk.lv/eng/",
+  "references": [
+    "eter:LV0054",
+    "ror:https://ror.org/006xbp572"
+  ],
+  "approximatePopulation": 639
+}

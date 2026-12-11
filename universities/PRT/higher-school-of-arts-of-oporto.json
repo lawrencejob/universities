@@ -1,0 +1,22 @@
+{
+  "id": "higher-school-of-arts-of-oporto",
+  "name": "Higher School of Arts of Oporto",
+  "nameLocal": "Escola Superior Artística do Porto",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4050-545",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.143135,
+    -8.614884
+  ],
+  "founded": "1982",
+  "web": "http://www.esap.pt",
+  "references": [
+    "eter:PT0042",
+    "ror:https://ror.org/01vgbcw83",
+    "whed:IAU-004546"
+  ],
+  "approximatePopulation": 295,
+  "shortName": "ESAP"
+}

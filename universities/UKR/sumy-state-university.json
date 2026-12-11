@@ -4,7 +4,7 @@
   "shortName": "SSU",
   "web": "https://sumdu.edu.ua",
   "founded": "1948",
-  "approximatePopulaton": 8911,
+  "approximatePopulation": 8911,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:692194"
 }

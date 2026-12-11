@@ -1,0 +1,19 @@
+{
+  "id": "wartburg-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Wartburg Theological Seminary",
+  "address": "333 Wartburg Pl\nDubuque\nIA\n52003-7769",
+  "city": "geon:4854529",
+  "coord": [
+    42.485761,
+    -90.691225
+  ],
+  "alternativeNames": [
+    "Wartburg Seminary"
+  ],
+  "web": "https://www.wartburgseminary.edu/",
+  "references": [
+    "usunitid:154536",
+    "opeid:00189700"
+  ]
+}

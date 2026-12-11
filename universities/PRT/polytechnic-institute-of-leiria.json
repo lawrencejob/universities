@@ -1,0 +1,45 @@
+{
+  "id": "polytechnic-institute-of-leiria",
+  "name": "Polytechnic Institute of Leiria",
+  "nameLocal": "Instituto Politécnico de Leiria",
+  "countryIsoAlpha3": "PRT",
+  "address": "Leiria\n2411-901",
+  "city": "geon:2267095",
+  "region": "eunuts3:PT16F",
+  "coord": [
+    39.7372222222222,
+    -8.8108333333333
+  ],
+  "founded": "1980",
+  "web": "http://www.ipleiria.pt",
+  "references": [
+    "eter:PT0022",
+    "ror:https://ror.org/010dvvh94",
+    "whed:IAU-008811",
+    "eualliance:INT6040"
+  ],
+  "approximatePopulation": 11666,
+  "campuses": [
+    {
+      "id": "leiria",
+      "type": "primary",
+      "name": "Leiria",
+      "city": "geon:2267095",
+      "coord": [
+        39.7372222222222,
+        -8.8108333333333
+      ],
+      "region": "eunuts3:PT16F"
+    },
+    {
+      "id": "caldas-da-rainha",
+      "name": "Caldas da Rainha",
+      "city": "geon:2270437",
+      "region": "eunuts3:PT16B",
+      "coord": [
+        39.405037,
+        -9.141394
+      ]
+    }
+  ]
+}

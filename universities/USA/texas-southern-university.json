@@ -1,0 +1,19 @@
+{
+  "id": "texas-southern-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas Southern University",
+  "address": "3100 Cleburne St\nHouston\nTX\n77004",
+  "city": "geon:4699066",
+  "coord": [
+    29.721046,
+    -95.361113
+  ],
+  "alternativeNames": [
+    "TSU"
+  ],
+  "web": "www.tsu.edu/",
+  "references": [
+    "usunitid:229063",
+    "opeid:00364200"
+  ]
+}

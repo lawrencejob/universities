@@ -1,0 +1,16 @@
+{
+  "id": "friends-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Friends University",
+  "address": "2100 W. University Ave.\nWichita\nKS\n67213",
+  "city": "geon:4281730",
+  "coord": [
+    37.678459,
+    -97.367048
+  ],
+  "web": "www.friends.edu/",
+  "references": [
+    "usunitid:155089",
+    "opeid:00191800"
+  ]
+}

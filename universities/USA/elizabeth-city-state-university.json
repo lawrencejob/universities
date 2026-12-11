@@ -1,0 +1,20 @@
+{
+  "id": "elizabeth-city-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Elizabeth City State University",
+  "address": "1704 Weeksville Rd\nElizabeth City\nNC\n27909",
+  "city": "geon:4465088",
+  "coord": [
+    36.277978,
+    -76.214041
+  ],
+  "alternativeNames": [
+    "ECSU"
+  ],
+  "web": "www.ecsu.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:198507",
+    "opeid:00292600"
+  ]
+}

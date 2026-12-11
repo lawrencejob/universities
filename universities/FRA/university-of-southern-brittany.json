@@ -1,0 +1,22 @@
+{
+  "id": "university-of-southern-brittany",
+  "name": "University of Southern Brittany",
+  "nameLocal": "Université de Bretagne-Sud",
+  "countryIsoAlpha3": "FRA",
+  "address": "Lorient\n56321",
+  "city": "geon:2997577",
+  "region": "eunuts3:FRH04",
+  "coord": [
+    47.7461304199,
+    -3.39083209416
+  ],
+  "founded": "1995",
+  "web": "http://www.univ-ubs.fr/",
+  "references": [
+    "eter:FR0108",
+    "ror:https://ror.org/04ed7fw48",
+    "whed:IAU-019569"
+  ],
+  "approximatePopulation": 8889,
+  "shortName": "UBS"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "portuguese-maritime-college-infante-d-henrique",
+  "name": "Portuguese Maritime College Infante D. Henrique",
+  "nameLocal": "Escola Superior Náutica Infante D. Henrique",
+  "countryIsoAlpha3": "PRT",
+  "address": "Oeiras\n2770-058",
+  "city": "geon:2265464",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.6905277777778,
+    -9.3000833333333
+  ],
+  "founded": "1936",
+  "web": "http://www.enautica.pt",
+  "references": [
+    "eter:PT0031",
+    "ror:https://ror.org/01xdt7541",
+    "whed:IAU-004607"
+  ],
+  "approximatePopulation": 717,
+  "shortName": "ENIDH"
+}

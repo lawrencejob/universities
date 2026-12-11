@@ -1,0 +1,16 @@
+{
+  "id": "russell-sage-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Russell Sage College",
+  "address": "65 1st Street\nTroy\nNY\n12180",
+  "city": "geon:5141502",
+  "coord": [
+    42.72822,
+    -73.693711
+  ],
+  "web": "www.sage.edu/",
+  "references": [
+    "usunitid:195128",
+    "opeid:00281000"
+  ]
+}

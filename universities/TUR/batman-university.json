@@ -1,0 +1,21 @@
+{
+  "id": "batman-university",
+  "name": "Batman University",
+  "nameLocal": "Batman Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Batman\n72060",
+  "city": "geon:321836",
+  "region": "eunuts3:TRC32",
+  "coord": [
+    37.787488,
+    41.063081
+  ],
+  "founded": "2007",
+  "web": "https://www.batman.edu.tr/",
+  "references": [
+    "eter:TR0019",
+    "ror:https://ror.org/051tsqh55",
+    "whed:IAU-001486"
+  ],
+  "approximatePopulation": 12476
+}

@@ -1,0 +1,16 @@
+{
+  "id": "monmouth-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Monmouth College",
+  "address": "700 E Broadway\nMonmouth\nIL\n61462-1998",
+  "city": "geon:4902512",
+  "coord": [
+    40.914824,
+    -90.63731
+  ],
+  "web": "www.monmouthcollege.edu/",
+  "references": [
+    "usunitid:147341",
+    "opeid:00172500"
+  ]
+}

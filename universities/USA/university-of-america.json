@@ -1,0 +1,18 @@
+{
+  "id": "university-of-america",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of America",
+  "address": "41707 Winchester  Road\nTemecula\nCA\n92590",
+  "city": "geon:5401395",
+  "coord": [
+    33.519293,
+    -117.167871
+  ],
+  "alternativeNames": [
+    "THE AMERICAS` COLLEGE"
+  ],
+  "web": "ua-edu.us/",
+  "references": [
+    "usunitid:475237"
+  ]
+}

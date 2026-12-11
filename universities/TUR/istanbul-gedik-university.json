@@ -1,0 +1,21 @@
+{
+  "id": "istanbul-gedik-university",
+  "name": "İstanbul Gedik University",
+  "nameLocal": "İstanbul Gedik Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34876",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.901546,
+    29.219381
+  ],
+  "founded": "2010",
+  "web": "https://www.gedik.edu.tr/en/",
+  "references": [
+    "eter:TR0120",
+    "ror:https://ror.org/05msvfx67",
+    "whed:IAU-024824"
+  ],
+  "approximatePopulation": 5441
+}

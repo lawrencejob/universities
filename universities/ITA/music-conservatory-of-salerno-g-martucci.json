@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-salerno-g-martucci",
+  "name": "Music Conservatory of SALERNO \"G. Martucci\"",
+  "nameLocal": "Conservatorio di SALERNO \"G. Martucci\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Salerno\n84125",
+  "city": "geon:3168673",
+  "region": "eunuts3:ITF35",
+  "coord": [
+    40.681713,
+    14.753282
+  ],
+  "founded": "1953",
+  "web": "https://www.consalerno.it/",
+  "references": [
+    "eter:IT0185",
+    "ror:https://ror.org/01h0gdq60"
+  ],
+  "approximatePopulation": 1244
+}

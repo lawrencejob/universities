@@ -1,0 +1,21 @@
+{
+  "id": "maria-grzegorzewska-academy-of-pedagogy-special",
+  "name": "Maria Grzegorzewska Academy of Pedagogy Special",
+  "nameLocal": "Akademia Pedagogiki Specjalnej im. Marii Grzegorzewskiej",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-353",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.216634,
+    20.971029
+  ],
+  "founded": "1922",
+  "web": "http://www.aps.edu.pl",
+  "references": [
+    "eter:PL0021",
+    "ror:https://ror.org/02w6v9q55",
+    "whed:IAU-000654"
+  ],
+  "approximatePopulation": 5062
+}

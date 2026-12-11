@@ -1,0 +1,22 @@
+{
+  "id": "bauhaus-universitaet-weimar",
+  "name": "Bauhaus-Universität Weimar",
+  "nameLocal": "Bauhaus-Universität Weimar",
+  "countryIsoAlpha3": "DEU",
+  "address": "Weimar\n99423",
+  "city": "geon:2812482",
+  "region": "eunuts3:DEG05",
+  "coord": [
+    50.974585,
+    11.329056
+  ],
+  "founded": "1860",
+  "web": "http://www.uni-weimar.de",
+  "references": [
+    "eter:DE0111",
+    "ror:https://ror.org/033bb5z47",
+    "whed:IAU-001495"
+  ],
+  "approximatePopulation": 3764,
+  "shortName": "BUW"
+}

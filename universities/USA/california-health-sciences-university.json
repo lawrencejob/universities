@@ -1,0 +1,19 @@
+{
+  "id": "california-health-sciences-university",
+  "countryIsoAlpha3": "USA",
+  "name": "California Health Sciences University",
+  "address": "120 North Clovis Avenue\nClovis\nCA\n93612",
+  "city": "geon:5350937",
+  "coord": [
+    36.832466,
+    -119.701977
+  ],
+  "alternativeNames": [
+    "CHSU"
+  ],
+  "web": "https://chsu.edu/",
+  "references": [
+    "usunitid:488572",
+    "opeid:04281400"
+  ]
+}

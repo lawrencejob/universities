@@ -1,0 +1,16 @@
+{
+  "id": "luther-rice-college-and-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Luther Rice College & Seminary",
+  "address": "3038 Evans Mill Road\nLithonia\nGA\n30038-9869",
+  "city": "Lithonia",
+  "coord": [
+    33.698126,
+    -84.123179
+  ],
+  "web": "www.lutherrice.edu/",
+  "references": [
+    "usunitid:135364",
+    "opeid:03100900"
+  ]
+}

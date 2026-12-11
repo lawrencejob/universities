@@ -1,0 +1,20 @@
+{
+  "id": "augustana-hochschule-neuendettelsau-ev",
+  "name": "Augustana-Hochschule Neuendettelsau (ev)",
+  "nameLocal": "Augustana-Hochschule Neuendettelsau (ev)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Neuendettelsau\n91564",
+  "city": "geon:2865798",
+  "region": "eunuts3:DE256",
+  "coord": [
+    49.283301,
+    10.778462
+  ],
+  "founded": "1947",
+  "web": "http://www.augustana.de",
+  "references": [
+    "eter:DE0120",
+    "ror:https://ror.org/04nkken68"
+  ],
+  "approximatePopulation": 121
+}

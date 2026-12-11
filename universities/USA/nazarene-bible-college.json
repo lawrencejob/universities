@@ -1,0 +1,16 @@
+{
+  "id": "nazarene-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Nazarene Bible College",
+  "address": "1465 Kelly Johnson Blvd\nColorado Springs\nCO\n80920",
+  "city": "geon:5417598",
+  "coord": [
+    38.944824,
+    -104.803251
+  ],
+  "web": "www.nbc.edu/",
+  "references": [
+    "usunitid:127714",
+    "opeid:01300700"
+  ]
+}

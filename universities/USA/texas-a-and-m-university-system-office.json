@@ -1,0 +1,17 @@
+{
+  "id": "texas-a-and-m-university-system-office",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas A & M University-System Office",
+  "address": "301 Tarrow\nCollege Station\nTX\n77840-7896",
+  "city": "geon:4682464",
+  "coord": [
+    30.636846,
+    -96.327705
+  ],
+  "web": "tamus.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:228732",
+    "opeid:00363200"
+  ]
+}

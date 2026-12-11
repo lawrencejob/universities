@@ -1,0 +1,19 @@
+{
+  "id": "university-of-virginias-college-at-wise",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Virginia's College at Wise",
+  "address": "1 College Avenue\nWise\nVA\n24293-4400",
+  "city": "Wise",
+  "coord": [
+    36.970602,
+    -82.559656
+  ],
+  "alternativeNames": [
+    "UVA Wise"
+  ],
+  "web": "https://www.uvawise.edu/",
+  "references": [
+    "usunitid:233897",
+    "opeid:00374700"
+  ]
+}

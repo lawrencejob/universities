@@ -1,0 +1,19 @@
+{
+  "id": "american-jewish-university",
+  "countryIsoAlpha3": "USA",
+  "name": "American Jewish University",
+  "address": "15600 Mulholland Dr\nLos Angeles\nCA\n90077-1519",
+  "city": "geon:5368361",
+  "coord": [
+    34.128153,
+    -118.471706
+  ],
+  "alternativeNames": [
+    "AJU"
+  ],
+  "web": "www.aju.edu/",
+  "references": [
+    "usunitid:116846",
+    "opeid:00274100"
+  ]
+}

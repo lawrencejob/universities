@@ -1,0 +1,44 @@
+{
+  "id": "norwegian-university-of-life-sciences",
+  "name": "Norwegian University of Life Sciences",
+  "nameLocal": "Norges miljø- og biovitenskapelige universitet",
+  "countryIsoAlpha3": "NOR",
+  "address": "Ås\n1432",
+  "city": "geon:3162797",
+  "region": "eunuts3:NO082",
+  "coord": [
+    59.666265,
+    10.767884
+  ],
+  "founded": "2005",
+  "web": "https://www.nmbu.no",
+  "references": [
+    "eter:NO0005",
+    "whed:IAU-019885"
+  ],
+  "approximatePopulation": 6282,
+  "shortName": "NMBU",
+  "campuses": [
+    {
+      "id": "as",
+      "type": "primary",
+      "name": "Ås",
+      "city": "geon:3162797",
+      "coord": [
+        59.666265,
+        10.767884
+      ],
+      "region": "eunuts3:NO082"
+    },
+    {
+      "id": "oslo",
+      "name": "Oslo",
+      "city": "geon:3143244",
+      "region": "eunuts3:NO081",
+      "coord": [
+        59.9138688,
+        10.7522454
+      ]
+    }
+  ]
+}

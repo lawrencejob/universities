@@ -1,23 +1,65 @@
 {
   "id": "swedish-university-of-agricultural-sciences",
   "name": "Swedish University of Agricultural Sciences",
-  "shortName": "SLU",
-  "web": "https://slu.se",
-  "founded": "1977",
-  "approximatePopulaton": 3720,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    59.81497,
-    17.66287
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Sveriges lantbruksuniversitet",
   "countryIsoAlpha3": "SWE",
-  "nearestCity": "Uppsala, Alnarp, Skara, Umea",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Uppsala\n750 07",
+  "city": "geon:2666199",
+  "region": "eunuts3:SE121",
+  "coord": [
+    59.900276,
+    17.594444
+  ],
+  "founded": "1977",
+  "web": "http://www.slu.se/en/",
+  "references": [
+    "eter:SE0012",
+    "ror:https://ror.org/02yy8x990",
+    "whed:IAU-016001"
+  ],
+  "approximatePopulation": 6661,
+  "shortName": "SLU",
+  "campuses": [
+    {
+      "id": "uppsala",
+      "type": "primary",
+      "name": "Uppsala",
+      "city": "geon:2666199",
+      "coord": [
+        59.900276,
+        17.594444
+      ],
+      "region": "eunuts3:SE121"
+    },
+    {
+      "id": "alnarp",
+      "name": "Alnarp",
+      "city": "geon:2727320",
+      "region": "eunuts3:SE224",
+      "coord": [
+        55.656106,
+        13.082932
+      ]
+    },
+    {
+      "id": "umea",
+      "name": "Umeå",
+      "city": "geon:602150",
+      "region": "eunuts3:SE331",
+      "coord": [
+        63.820736,
+        20.314346
+      ]
+    },
+    {
+      "id": "skara",
+      "name": "Skara",
+      "city": "geon:2678210",
+      "region": "eunuts3:SE232",
+      "coord": [
+        58.389023,
+        13.436852
+      ]
+    }
+  ]
 }

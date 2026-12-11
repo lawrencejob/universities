@@ -1,23 +1,20 @@
 {
   "id": "university-of-texas-at-arlington",
-  "name": "University of Texas at Arlington",
-  "shortName": "UTA",
-  "web": "https://uta.edu/uta/",
-  "founded": "1895",
-  "approximatePopulaton": 29817,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    32.73114,
-    -97.11409
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Arlington",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "The University of Texas at Arlington",
+  "address": "701 S. Nedderman Dr.\nArlington\nTX\n76013",
+  "city": "geon:4671240",
+  "coord": [
+    32.729718,
+    -97.11296
+  ],
+  "alternativeNames": [
+    "UT Arlington"
+  ],
+  "web": "https://www.uta.edu/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:228769",
+    "opeid:00365600"
+  ]
 }

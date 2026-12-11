@@ -1,0 +1,22 @@
+{
+  "id": "university-of-girona",
+  "name": "University of Girona",
+  "nameLocal": "Universitat de Girona",
+  "countryIsoAlpha3": "ESP",
+  "address": "Girona\n17004",
+  "city": "geon:3121456",
+  "region": "eunuts3:ES512",
+  "coord": [
+    41.985542,
+    2.827146
+  ],
+  "founded": "1992",
+  "web": "http://www.udg.edu",
+  "references": [
+    "eter:ES0018",
+    "ror:https://ror.org/01xdxns91",
+    "whed:IAU-019321"
+  ],
+  "approximatePopulation": 14612,
+  "shortName": "UDG"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "coibisip",
+  "name": "College of International Business ISM Slovakia in Prešov",
+  "nameLocal": "Vysoká Škola Medzinárodného Podnikania Ism Slovakia v Prešove",
+  "countryIsoAlpha3": "SVK",
+  "address": "Prešov\n080 01",
+  "city": "geon:723819",
+  "region": "eunuts3:SK041",
+  "coord": [
+    48.993233,
+    21.232157
+  ],
+  "founded": "2005",
+  "web": "http://www.ismpo.sk",
+  "references": [
+    "eter:SK0025",
+    "ror:https://ror.org/013r8hx77",
+    "whed:IAU-021088"
+  ],
+  "approximatePopulation": 267,
+  "shortName": "VSMP ISM"
+}

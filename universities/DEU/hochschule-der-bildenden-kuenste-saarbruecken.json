@@ -1,0 +1,22 @@
+{
+  "id": "hochschule-der-bildenden-kuenste-saarbruecken",
+  "name": "Hochschule der Bildenden Künste Saarbrücken",
+  "nameLocal": "Hochschule der Bildenden Künste Saarbrücken",
+  "countryIsoAlpha3": "DEU",
+  "address": "Saarbrücken\n66117",
+  "city": "geon:2842647",
+  "region": "eunuts3:DEC01",
+  "coord": [
+    49.23251,
+    6.984932
+  ],
+  "founded": "1989",
+  "web": "http://www.hbksaar.de",
+  "references": [
+    "eter:DE0171",
+    "ror:https://ror.org/04z03cz64",
+    "whed:IAU-007376"
+  ],
+  "approximatePopulation": 460,
+  "shortName": "HBKSAAR"
+}

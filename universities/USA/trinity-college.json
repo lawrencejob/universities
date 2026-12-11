@@ -1,0 +1,19 @@
+{
+  "id": "trinity-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity College",
+  "address": "300 Summit St\nHartford\nCT\n06106-3100",
+  "city": "geon:4835797",
+  "coord": [
+    41.747451,
+    -72.690882
+  ],
+  "alternativeNames": [
+    "Trinity College, Hartford, Connecticut"
+  ],
+  "web": "https://www.trincoll.edu/",
+  "references": [
+    "usunitid:130590",
+    "opeid:00141400"
+  ]
+}

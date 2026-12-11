@@ -1,0 +1,16 @@
+{
+  "id": "hobe-sound-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hobe Sound Bible College",
+  "address": "11298 SE Gomez Ave\nHobe Sound\nFL\n33455-1065",
+  "city": "geon:4158758",
+  "coord": [
+    27.066304,
+    -80.13184
+  ],
+  "web": "www.hsbc.edu/",
+  "references": [
+    "usunitid:134510",
+    "opeid:02188900"
+  ]
+}

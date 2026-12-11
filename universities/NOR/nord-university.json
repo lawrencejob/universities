@@ -1,0 +1,55 @@
+{
+  "id": "nord-university",
+  "name": "Nord University",
+  "nameLocal": "Nord universitet",
+  "countryIsoAlpha3": "NOR",
+  "address": "Bodø\n8049",
+  "city": "geon:3160881",
+  "region": "eunuts3:NO071",
+  "coord": [
+    67.289222,
+    14.560548
+  ],
+  "founded": "1994",
+  "web": "http://www.nord.no/",
+  "references": [
+    "eter:NO0018",
+    "ror:https://ror.org/030mwrt98",
+    "whed:IAU-019888"
+  ],
+  "approximatePopulation": 11462,
+  "shortName": "UN",
+  "campuses": [
+    {
+      "id": "bodo",
+      "type": "primary",
+      "name": "Bodø",
+      "city": "geon:3160881",
+      "coord": [
+        67.289222,
+        14.560548
+      ],
+      "region": "eunuts3:NO071"
+    },
+    {
+      "id": "stokmarknes",
+      "name": "Stokmarknes",
+      "city": "Stokmarknes",
+      "region": "eunuts3:NO071",
+      "coord": [
+        68.569076,
+        14.911097
+      ]
+    },
+    {
+      "id": "stjordal",
+      "name": "Stjørdal",
+      "city": "geon:6951004",
+      "region": "eunuts3:NO060",
+      "coord": [
+        63.47213,
+        10.902028
+      ]
+    }
+  ]
+}

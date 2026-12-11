@@ -1,0 +1,16 @@
+{
+  "id": "five-branches-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Five Branches University",
+  "address": "200 7th Avenue\nSanta Cruz\nCA\n95062",
+  "city": "geon:5393052",
+  "coord": [
+    36.964348,
+    -121.998245
+  ],
+  "web": "www.fivebranches.edu/",
+  "references": [
+    "usunitid:114585",
+    "opeid:03131300"
+  ]
+}

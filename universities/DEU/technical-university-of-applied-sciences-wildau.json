@@ -1,0 +1,21 @@
+{
+  "id": "technical-university-of-applied-sciences-wildau",
+  "name": "Technical University of Applied Sciences Wildau",
+  "nameLocal": "Technische Hochschule Wildau (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Wildau\n15745",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE406",
+  "coord": [
+    52.319168,
+    13.632034
+  ],
+  "founded": "1991",
+  "web": "https://en.th-wildau.de/",
+  "references": [
+    "eter:DE0268",
+    "ror:https://ror.org/00k62pe27"
+  ],
+  "approximatePopulation": 3717,
+  "shortName": "TH Wildau"
+}

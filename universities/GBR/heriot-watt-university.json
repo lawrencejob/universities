@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "heriot-watt-university",
   "name": "Heriot-Watt University",
   "shortName": "Heriot-Watt",
   "web": "https://hw.ac.uk",
   "founded": "1966",
-  "approximatePopulaton": 9615,
+  "approximatePopulation": 9615,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     55.90966,
     -3.32033
   ],
-  "city": "edinburgh",
+  "city": "geon:2650225",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,5 +21,58 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "edinburgh",
+      "type": "primary",
+      "name": "Edinburgh",
+      "city": "geon:2650225",
+      "coord": [
+        55.911,
+        -3.322
+      ]
+    },
+    {
+      "id": "scottish-borders",
+      "type": "secondary",
+      "name": "Scottish Borders",
+      "city": "geon:2648928",
+      "coord": [
+        55.608,
+        -2.784
+      ]
+    },
+    {
+      "id": "orkney",
+      "type": "secondary",
+      "name": "Orkney",
+      "city": "stromness/orkney",
+      "coord": [
+        58.963,
+        -3.301
+      ]
+    },
+    {
+      "id": "dubai",
+      "type": "branch",
+      "name": "Heriot Watt University Dubai",
+      "city": "geon:292223",
+      "country": "ARE",
+      "coord": [
+        25.102,
+        55.162
+      ]
+    },
+    {
+      "id": "malaysia",
+      "type": "branch",
+      "name": "Heriot Watt University Malaysia",
+      "city": "geon:6697380",
+      "country": "MYS",
+      "coord": [
+        2.899,
+        101.673
+      ]
+    }
+  ]
 }

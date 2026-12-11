@@ -1,23 +1,21 @@
 {
   "id": "university-of-arkansas",
-  "name": "University of Arkansas",
-  "shortName": "UARK / UA",
-  "web": "https://uark.edu",
-  "founded": "1871",
-  "approximatePopulaton": 25238,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    36.06771,
-    -94.17362
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Fayetteville, AR",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Arkansas",
+  "address": "Administration Bldg 425\nFayetteville\nAR\n72701",
+  "city": "geon:4110486",
+  "coord": [
+    36.070009,
+    -94.176981
+  ],
+  "alternativeNames": [
+    "University of Arkansas",
+    "Arkansas"
+  ],
+  "web": "https://www.uark.edu/",
+  "system": "university-of-arkansas-system-105030",
+  "references": [
+    "usunitid:106397",
+    "opeid:00110800"
+  ]
 }

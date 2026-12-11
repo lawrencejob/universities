@@ -4,7 +4,7 @@
   "shortName": "U of G",
   "web": "https://uoguelph.ca",
   "founded": "1964",
-  "approximatePopulaton": 22384,
+  "approximatePopulation": 22384,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:5967629"
 }

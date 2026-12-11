@@ -1,0 +1,16 @@
+{
+  "id": "babson-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Babson College",
+  "address": "231 Forest Street\nWellesley\nMA\n02457-0310",
+  "city": "geon:4954738",
+  "coord": [
+    42.297017,
+    -71.264057
+  ],
+  "web": "www.babson.edu/",
+  "references": [
+    "usunitid:164580",
+    "opeid:00212100"
+  ]
+}

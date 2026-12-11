@@ -1,0 +1,16 @@
+{
+  "id": "regent-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Regent University",
+  "address": "1000 Regent University Dr\nVirginia Beach\nVA\n23464",
+  "city": "geon:4791259",
+  "coord": [
+    36.801173,
+    -76.194627
+  ],
+  "web": "https://www.regent.edu/",
+  "references": [
+    "usunitid:231651",
+    "opeid:03091300"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lewis-clark-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lewis-Clark State College",
+  "address": "500 8th Ave\nLewiston\nID\n83501-2698",
+  "city": "geon:5598538",
+  "coord": [
+    46.412199,
+    -117.024875
+  ],
+  "alternativeNames": [
+    "LCSC"
+  ],
+  "web": "www.lcsc.edu/",
+  "references": [
+    "usunitid:142328",
+    "opeid:00162100"
+  ]
+}

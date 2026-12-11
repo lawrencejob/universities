@@ -1,0 +1,22 @@
+{
+  "id": "dominican-school-of-philosophy-and-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Dominican School of Philosophy & Theology",
+  "address": "2301 Vine Street\nBerkeley\nCA\n94708-1816",
+  "city": "geon:5327684",
+  "coord": [
+    37.881099,
+    -122.264612
+  ],
+  "alternativeNames": [
+    "The Dominican School",
+    "DSPT",
+    "St. Albert's College",
+    "College of St. Albert the Great"
+  ],
+  "web": "https://www.dspt.edu/",
+  "references": [
+    "usunitid:113704",
+    "opeid:00129600"
+  ]
+}

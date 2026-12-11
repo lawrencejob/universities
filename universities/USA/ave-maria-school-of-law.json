@@ -1,0 +1,16 @@
+{
+  "id": "ave-maria-school-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "Ave Maria School of Law",
+  "address": "1025 Commons Circle\nNaples\nFL\n34119",
+  "city": "geon:4165565",
+  "coord": [
+    26.242138,
+    -81.731358
+  ],
+  "web": "https://www.avemarialaw.edu/",
+  "references": [
+    "usunitid:442295",
+    "opeid:03691400"
+  ]
+}

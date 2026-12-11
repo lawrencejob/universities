@@ -1,0 +1,21 @@
+{
+  "id": "lapland-university-of-applied-sciences",
+  "name": "Lapland University of Applied Sciences",
+  "nameLocal": "Lapin ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Rovaniemi\n96300",
+  "city": "geon:638936",
+  "region": "eunuts3:FI1D7",
+  "coord": [
+    66.481552,
+    25.721936
+  ],
+  "founded": "2014",
+  "web": "http://www.lapinamk.fi/en",
+  "references": [
+    "eter:FI0028",
+    "ror:https://ror.org/047h64h89",
+    "whed:IAU-014109"
+  ],
+  "approximatePopulation": 5901
+}

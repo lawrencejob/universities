@@ -1,0 +1,19 @@
+{
+  "id": "franciscan-missionaries-of-our-lady-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Franciscan Missionaries of Our Lady University",
+  "address": "5414 Brittany Dr\nBaton Rouge\nLA\n70808",
+  "city": "geon:4315588",
+  "coord": [
+    30.401379,
+    -91.110587
+  ],
+  "alternativeNames": [
+    "FranU"
+  ],
+  "web": "www.franu.edu/",
+  "references": [
+    "usunitid:160074",
+    "opeid:03106200"
+  ]
+}

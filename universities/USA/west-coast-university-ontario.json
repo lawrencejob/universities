@@ -1,0 +1,17 @@
+{
+  "id": "west-coast-university-ontario",
+  "countryIsoAlpha3": "USA",
+  "name": "West Coast University-Ontario",
+  "address": "2855 E. Guasti Rd\nOntario\nCA\n91761",
+  "city": "geon:5379439",
+  "coord": [
+    34.066591,
+    -117.590035
+  ],
+  "web": "westcoastuniversity.edu/",
+  "system": "west-coast-university-inc-304950",
+  "references": [
+    "usunitid:458229",
+    "opeid:03698302"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "university-of-campania-luigi-vanvitelli",
+  "name": "University of Campania Luigi Vanvitelli",
+  "nameLocal": "Università degli Studi della Campania Luigi Vanvitelli",
+  "countryIsoAlpha3": "ITA",
+  "address": "Caserta\n81100",
+  "city": "geon:3179866",
+  "region": "eunuts3:ITF31",
+  "coord": [
+    41.066549,
+    14.330518
+  ],
+  "founded": "1991",
+  "web": "http://www.unina2.it",
+  "references": [
+    "eter:IT0044",
+    "ror:https://ror.org/02kqnpp86",
+    "whed:IAU-014598"
+  ],
+  "approximatePopulation": 24144,
+  "shortName": "SUN",
+  "campuses": [
+    {
+      "id": "caserta",
+      "type": "primary",
+      "name": "Caserta",
+      "city": "geon:3179866",
+      "coord": [
+        41.066549,
+        14.330518
+      ],
+      "region": "eunuts3:ITF31"
+    },
+    {
+      "id": "naples",
+      "name": "Naples",
+      "city": "geon:3172394",
+      "region": "eunuts3:ITF33",
+      "coord": [
+        40.852403,
+        14.252586
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "park-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Park University",
+  "address": "8700 NW River Park Dr\nParkville\nMO\n64152-3795",
+  "city": "geon:4393217",
+  "coord": [
+    39.189256,
+    -94.679041
+  ],
+  "web": "www.park.edu/",
+  "references": [
+    "usunitid:178721",
+    "opeid:00249800"
+  ]
+}

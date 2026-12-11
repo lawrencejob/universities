@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "canterbury-christ-church-university",
   "countryIsoAlpha3": "GBR",
   "name": "Canterbury Christ Church University",
@@ -6,9 +7,41 @@
     51.279643,
     1.089364
   ],
-  "city": "canterbury",
+  "city": "geon:2653877",
   "address": "Anselm Building\nNorth Holmes Road\nCanterbury\nKent \nCT1 1QU\nUnited Kingdom",
   "email": "i-zone@canterbury.ac.uk",
-  "UKPRN": "10001143",
-  "web": "https://www.canterbury.ac.uk"
+  "web": "https://www.canterbury.ac.uk",
+  "campuses": [
+    {
+      "id": "canterbury",
+      "name": "Canterbury",
+      "city": "geon:2653877",
+      "type": "primary",
+      "coord": [
+        51.278,
+        1.0906
+      ]
+    },
+    {
+      "id": "medway",
+      "name": "medway",
+      "city": "geon:2648657",
+      "coord": [
+        51.3989,
+        0.5391
+      ]
+    },
+    {
+      "id": "salomons-institute",
+      "name": "Salomons Institute",
+      "city": "geon:2639022",
+      "coord": [
+        51.1361,
+        0.2642
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10001143"
+  ]
 }

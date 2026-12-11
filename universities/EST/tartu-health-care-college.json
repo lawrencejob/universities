@@ -1,0 +1,21 @@
+{
+  "id": "tartu-health-care-college",
+  "name": "Tartu Health Care College",
+  "nameLocal": "Tartu Tervishoiu Kõrgkool",
+  "countryIsoAlpha3": "EST",
+  "address": "Tartu\n50411",
+  "city": "geon:588335",
+  "region": "eunuts3:EE008",
+  "coord": [
+    58.365156,
+    26.691299
+  ],
+  "founded": "1811",
+  "web": "http://www.nooruse.ee",
+  "references": [
+    "eter:EE0010",
+    "ror:https://ror.org/04twzkg92"
+  ],
+  "approximatePopulation": 1193,
+  "shortName": "TTHKK"
+}

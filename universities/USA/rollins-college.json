@@ -1,0 +1,19 @@
+{
+  "id": "rollins-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Rollins College",
+  "address": "1000 Holt Avenue\nWinter Park\nFL\n32789-4499",
+  "city": "geon:4167147",
+  "coord": [
+    28.592787,
+    -81.349239
+  ],
+  "alternativeNames": [
+    "Rollins"
+  ],
+  "web": "www.rollins.edu/",
+  "references": [
+    "usunitid:136950",
+    "opeid:00151500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "houston-graduate-school-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Houston Graduate School of Theology",
+  "address": "4300-C West Bellfort\nHouston\nTX\n77035-3602",
+  "city": "geon:4699066",
+  "coord": [
+    29.673594,
+    -95.448846
+  ],
+  "web": "www.hgst.edu/",
+  "references": [
+    "usunitid:246345",
+    "opeid:02320200"
+  ]
+}

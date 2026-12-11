@@ -1,0 +1,45 @@
+{
+  "id": "royal-academy-of-music",
+  "name": "The Royal Academy of Music",
+  "nameLocal": "Det Jyske Musikkonservatorium",
+  "countryIsoAlpha3": "DNK",
+  "address": "Aarhus\n8000",
+  "city": "geon:2624652",
+  "region": "eunuts3:DK042",
+  "coord": [
+    56.1531108,
+    10.19770434
+  ],
+  "founded": "1927",
+  "web": "https://musikkons.dk/en/",
+  "references": [
+    "eter:DK0042",
+    "ror:https://ror.org/01jvdtb95",
+    "whed:IAU-003684"
+  ],
+  "approximatePopulation": 393,
+  "shortName": "musikkons",
+  "campuses": [
+    {
+      "id": "aarhus",
+      "type": "primary",
+      "name": "Aarhus",
+      "city": "geon:2624652",
+      "coord": [
+        56.1531108,
+        10.19770434
+      ],
+      "region": "eunuts3:DK042"
+    },
+    {
+      "id": "aalborg",
+      "name": "Aalborg",
+      "city": "geon:2624886",
+      "region": "eunuts3:DK050",
+      "coord": [
+        57.048216,
+        9.929298
+      ]
+    }
+  ]
+}

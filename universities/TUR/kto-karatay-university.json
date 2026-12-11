@@ -1,0 +1,22 @@
+{
+  "id": "kto-karatay-university",
+  "name": "KTO Karatay University",
+  "nameLocal": "KTO Karatay Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Konya\n42020",
+  "city": "geon:306571",
+  "region": "eunuts3:TR521",
+  "coord": [
+    37.866784,
+    32.534002
+  ],
+  "founded": "2009",
+  "web": "https://www.karatay.edu.tr/",
+  "references": [
+    "eter:TR0142",
+    "ror:https://ror.org/054341q84",
+    "whed:IAU-010581"
+  ],
+  "approximatePopulation": 8619,
+  "shortName": "KTO"
+}

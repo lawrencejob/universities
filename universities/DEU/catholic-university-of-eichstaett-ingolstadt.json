@@ -1,0 +1,45 @@
+{
+  "id": "catholic-university-of-eichstaett-ingolstadt",
+  "name": "Catholic University of Eichstätt-Ingolstadt",
+  "nameLocal": "Katholische Universität Eichstätt-Ingolstadt (KU)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Eichstätt\n85072",
+  "city": "geon:2932069",
+  "region": "eunuts3:DE219",
+  "coord": [
+    48.888851,
+    11.189692
+  ],
+  "founded": "1972",
+  "web": "http://www.ku.de/en/",
+  "references": [
+    "eter:DE0019",
+    "ror:https://ror.org/00mx91s63",
+    "whed:IAU-010184"
+  ],
+  "approximatePopulation": 4701,
+  "shortName": "KU",
+  "campuses": [
+    {
+      "id": "eichstaett",
+      "type": "primary",
+      "name": "Eichstätt",
+      "city": "geon:2932069",
+      "coord": [
+        48.888851,
+        11.189692
+      ],
+      "region": "eunuts3:DE219"
+    },
+    {
+      "id": "ingolstadt",
+      "name": "Ingolstadt",
+      "city": "geon:2895992",
+      "region": "eunuts3:DE211",
+      "coord": [
+        48.765333,
+        11.416148
+      ]
+    }
+  ]
+}

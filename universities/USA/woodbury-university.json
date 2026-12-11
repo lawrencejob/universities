@@ -1,0 +1,16 @@
+{
+  "id": "woodbury-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Woodbury University",
+  "address": "7500 Glenoaks Blvd\nBurbank\nCA\n91504-1052",
+  "city": "geon:5331835",
+  "coord": [
+    34.208011,
+    -118.341147
+  ],
+  "web": "https://woodbury.edu/",
+  "references": [
+    "usunitid:125897",
+    "opeid:00134300"
+  ]
+}

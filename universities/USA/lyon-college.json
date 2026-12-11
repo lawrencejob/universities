@@ -1,0 +1,16 @@
+{
+  "id": "lyon-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lyon College",
+  "address": "2300 Highland Road\nBatesville\nAR\n72501",
+  "city": "geon:4100525",
+  "coord": [
+    35.777619,
+    -91.625354
+  ],
+  "web": "www.lyon.edu/",
+  "references": [
+    "usunitid:106342",
+    "opeid:00108800"
+  ]
+}

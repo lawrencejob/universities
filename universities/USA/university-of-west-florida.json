@@ -1,0 +1,20 @@
+{
+  "id": "university-of-west-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of West Florida",
+  "address": "11000 University Parkway\nPensacola\nFL\n32514-5750",
+  "city": "geon:4168228",
+  "coord": [
+    30.549076,
+    -87.218511
+  ],
+  "alternativeNames": [
+    "University of West Florida"
+  ],
+  "web": "uwf.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:138354",
+    "opeid:00395500"
+  ]
+}

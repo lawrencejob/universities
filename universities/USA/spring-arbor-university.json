@@ -1,0 +1,25 @@
+{
+  "id": "spring-arbor-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Spring Arbor University",
+  "address": "106 E. Main St\nSpring Arbor\nMI\n49283-9799",
+  "city": "geon:4997384",
+  "coord": [
+    42.206568,
+    -84.556074
+  ],
+  "alternativeNames": [
+    "SAU",
+    "SAC",
+    "Spring Arbor College",
+    "Spring Arber Unviversity",
+    "Spring Arbor",
+    "Spring Arber",
+    "Spring Arbor Collage"
+  ],
+  "web": "https://www.arbor.edu/",
+  "references": [
+    "usunitid:172334",
+    "opeid:00231800"
+  ]
+}

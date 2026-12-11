@@ -1,0 +1,19 @@
+{
+  "id": "theological-university-of-the-reformed-churches",
+  "name": "Theological University of the Reformed Churches",
+  "nameLocal": "Theologische Universiteit van de Gereformeerde Kerken",
+  "countryIsoAlpha3": "NLD",
+  "address": "Kampen\n8261 GS",
+  "city": "geon:2753106",
+  "region": "eunuts3:NL211",
+  "coord": [
+    52.557664,
+    5.913024
+  ],
+  "founded": "1854",
+  "web": "http://www.tukampen.nl/",
+  "references": [
+    "eter:NL0018"
+  ],
+  "approximatePopulation": 124
+}

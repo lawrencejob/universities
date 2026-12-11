@@ -1,0 +1,17 @@
+{
+  "id": "tcsoppac",
+  "countryIsoAlpha3": "USA",
+  "name": "The Chicago School of Professional Psychology at Chicago",
+  "address": "325 N Wells Street\nChicago\nIL\n60654",
+  "city": "geon:4887398",
+  "coord": [
+    41.888293,
+    -87.63379
+  ],
+  "web": "https://www.thechicagoschool.edu/chicago/",
+  "system": "tcsopp-201460",
+  "references": [
+    "usunitid:143978",
+    "opeid:02155307"
+  ]
+}

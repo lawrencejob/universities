@@ -1,0 +1,22 @@
+{
+  "id": "viadrina-european-university",
+  "name": "Viadrina European University",
+  "nameLocal": "Europa-Universität Viadrina Frankfurt (Oder)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Frankfurt (Oder)\n15230",
+  "city": "geon:2925535",
+  "region": "eunuts3:DE403",
+  "coord": [
+    52.342162,
+    14.554283
+  ],
+  "founded": "1991",
+  "web": "https://www.europa-uni.de/en/index.html",
+  "references": [
+    "eter:DE0038",
+    "ror:https://ror.org/02msan859",
+    "whed:IAU-004846"
+  ],
+  "approximatePopulation": 5311,
+  "shortName": "EUV"
+}

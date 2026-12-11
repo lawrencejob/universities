@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-yesoda-hatorah-vetz-chaim",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Yesoda Hatorah Vetz Chaim",
+  "address": "27 Lee Avenue\nBrooklyn\nNY\n11211-7106",
+  "city": "geon:5128581",
+  "coord": [
+    40.706959,
+    -73.961026
+  ],
+  "web": "yeshivayh.org/",
+  "references": [
+    "usunitid:494737",
+    "opeid:04287600"
+  ]
+}

@@ -4,7 +4,7 @@
   "shortName": "TSU",
   "web": "https://tversu.ru",
   "founded": "1870",
-  "approximatePopulaton": 8554,
+  "approximatePopulation": 8554,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:480060"
 }

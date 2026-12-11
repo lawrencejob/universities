@@ -1,23 +1,19 @@
 {
   "id": "savannah-college-of-art-and-design",
-  "name": "Savannah College of Art and Design",
-  "shortName": "SCAD",
-  "web": "https://scad.edu",
-  "founded": "1978",
-  "approximatePopulaton": 12147,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    32.0729,
-    -81.09387
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Savannah",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Savannah College of Art and Design",
+  "address": "342 Bull St\nSavannah\nGA\n31402-3146",
+  "city": "geon:4221552",
+  "coord": [
+    32.072964,
+    -81.09395
+  ],
+  "alternativeNames": [
+    "SCAD"
+  ],
+  "web": "www.scad.edu/",
+  "references": [
+    "usunitid:140951",
+    "opeid:02141500"
+  ]
 }

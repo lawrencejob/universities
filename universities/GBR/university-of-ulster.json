@@ -4,14 +4,14 @@
   "shortName": "UU",
   "web": "https://ulster.ac.uk",
   "founded": "1984",
-  "approximatePopulaton": 18493,
+  "approximatePopulation": 18493,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     55.00612,
     -7.32451
   ],
-  "city": "belfast",
+  "city": "geon:2643736",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",

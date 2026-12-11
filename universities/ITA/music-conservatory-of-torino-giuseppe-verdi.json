@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-torino-giuseppe-verdi",
+  "name": "Music Conservatory of TORINO \"Giuseppe Verdi\"",
+  "nameLocal": "Conservatorio di TORINO \"Giuseppe Verdi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Torino\n10123",
+  "city": "geon:3165524",
+  "region": "eunuts3:ITC11",
+  "coord": [
+    45.063009,
+    7.684545
+  ],
+  "founded": "1936",
+  "web": "http://www.conservatoriotorino.eu/",
+  "references": [
+    "eter:IT0187",
+    "ror:https://ror.org/03pbxrn39"
+  ],
+  "approximatePopulation": 550
+}

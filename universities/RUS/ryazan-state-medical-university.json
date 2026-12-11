@@ -4,7 +4,7 @@
   "shortName": "RSMU",
   "web": "https://rzgmu.ru",
   "founded": "1943",
-  "approximatePopulaton": 5812,
+  "approximatePopulation": 5812,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:500096"
 }

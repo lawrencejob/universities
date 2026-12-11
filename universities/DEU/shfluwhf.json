@@ -1,0 +1,22 @@
+{
+  "id": "shfluwhf",
+  "name": "SRH Hochschule für Logistik und Wirtschaft Hamm (Priv. FH)",
+  "nameLocal": "SRH Hochschule für Logistik und Wirtschaft Hamm (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamm\n59065",
+  "city": "geon:2911240",
+  "region": "eunuts3:DEA54",
+  "coord": [
+    51.678666,
+    7.811091
+  ],
+  "founded": "2005",
+  "web": "https://www.srh-hochschule-nrw.de/",
+  "references": [
+    "eter:DE0328",
+    "ror:https://ror.org/01k6xby62",
+    "whed:IAU-015700"
+  ],
+  "approximatePopulation": 715,
+  "shortName": "SRH"
+}

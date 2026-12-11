@@ -1,0 +1,21 @@
+{
+  "id": "utena-university-of-applied-sciences",
+  "name": "Utena University of Applied Sciences",
+  "nameLocal": "Utenos kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Utena\n28142",
+  "city": "geon:593672",
+  "region": "eunuts3:LT029",
+  "coord": [
+    55.499077,
+    25.601434
+  ],
+  "founded": "2000",
+  "web": "http://www.utenos-kolegija.lt",
+  "references": [
+    "eter:LT0031",
+    "ror:https://ror.org/05q4md098"
+  ],
+  "approximatePopulation": 1440,
+  "shortName": "UK"
+}

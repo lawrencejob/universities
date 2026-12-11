@@ -1,0 +1,20 @@
+{
+  "id": "pswsuoasik",
+  "name": "President Stanisław Wojciechowski State University of Applied Science in Kalisz",
+  "nameLocal": "Akademia Kaliska im. Prezydenta Stanisława Wojciechowskiego",
+  "countryIsoAlpha3": "POL",
+  "address": "Kalisz\n62-800",
+  "city": "geon:3096880",
+  "region": "eunuts3:PL416",
+  "coord": [
+    51.757102,
+    18.085162
+  ],
+  "founded": "1999",
+  "web": "http://www.pwsz.kalisz.pl/",
+  "references": [
+    "eter:PL0100",
+    "whed:IAU-013344"
+  ],
+  "approximatePopulation": 2897
+}

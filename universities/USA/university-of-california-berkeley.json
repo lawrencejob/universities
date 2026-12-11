@@ -1,23 +1,20 @@
 {
   "id": "university-of-california-berkeley",
-  "name": "University of California, Berkeley",
-  "shortName": "Berkeley",
-  "web": "https://berkeley.edu",
-  "founded": "1868",
-  "approximatePopulaton": 39918,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    37.8719,
-    -122.25854
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Berkeley, CA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of California-Berkeley",
+  "address": "200 California Hall\nBerkeley\nCA\n94720",
+  "city": "geon:5327684",
+  "coord": [
+    37.871918,
+    -122.260463
+  ],
+  "alternativeNames": [
+    "UC Berkeley"
+  ],
+  "web": "www.berkeley.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110635",
+    "opeid:00131200"
+  ]
 }

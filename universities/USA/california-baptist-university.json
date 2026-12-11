@@ -1,0 +1,19 @@
+{
+  "id": "california-baptist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "California Baptist University",
+  "address": "8432 Magnolia Ave\nRiverside\nCA\n92504-3297",
+  "city": "geon:5387877",
+  "coord": [
+    33.929321,
+    -117.425619
+  ],
+  "alternativeNames": [
+    "CBU"
+  ],
+  "web": "www.calbaptist.edu/",
+  "references": [
+    "usunitid:110361",
+    "opeid:00112500"
+  ]
+}

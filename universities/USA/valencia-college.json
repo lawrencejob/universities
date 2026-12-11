@@ -1,0 +1,16 @@
+{
+  "id": "valencia-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Valencia College",
+  "address": "1768 Park Center Drive\nOrlando\nFL\n32835",
+  "city": "geon:4167147",
+  "coord": [
+    28.520898,
+    -81.471466
+  ],
+  "web": "valenciacollege.edu/",
+  "references": [
+    "usunitid:138187",
+    "opeid:00675000"
+  ]
+}

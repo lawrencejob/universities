@@ -1,0 +1,16 @@
+{
+  "id": "lancaster-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lancaster Bible College",
+  "address": "901 Eden Rd\nLancaster\nPA\n17601-5036",
+  "city": "geon:5197079",
+  "coord": [
+    40.075347,
+    -76.287761
+  ],
+  "web": "https://www.lbc.edu/",
+  "references": [
+    "usunitid:213400",
+    "opeid:00328500"
+  ]
+}

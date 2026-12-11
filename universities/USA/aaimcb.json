@@ -1,0 +1,19 @@
+{
+  "id": "aaimcb",
+  "countryIsoAlpha3": "USA",
+  "name": "Acupuncture and Integrative Medicine College-Berkeley",
+  "address": "2550 Shattuck Avenue\nBerkeley\nCA\n94704",
+  "city": "geon:5327684",
+  "coord": [
+    37.862754,
+    -122.267636
+  ],
+  "alternativeNames": [
+    "AIMC Berkeley"
+  ],
+  "web": "https://www.aimc.edu/",
+  "references": [
+    "usunitid:384306",
+    "opeid:03327400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "york-college",
+  "countryIsoAlpha3": "USA",
+  "name": "York College",
+  "address": "1125 E 8th St\nYork\nNE\n68467-2699",
+  "city": "geon:5082331",
+  "coord": [
+    40.869526,
+    -97.579352
+  ],
+  "web": "www.york.edu/",
+  "references": [
+    "usunitid:181853",
+    "opeid:00256700"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "inter-american-university-of-puerto-rico-metro",
+  "countryIsoAlpha3": "PRI",
+  "name": "Inter American University of Puerto Rico-Metro",
+  "address": "Highway #1 Km 16 3 Corner Francisco Sein St\nSan Juan\nPR\n00919",
+  "city": "geon:4568127",
+  "coord": [
+    18.368988,
+    -66.077711
+  ],
+  "web": "metro.inter.edu/",
+  "system": "uidpr-201530",
+  "references": [
+    "usunitid:242653",
+    "opeid:00394000"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "university-of-east-west-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "University of East-West Medicine",
+  "address": "595 Lawrence Expressway\nSunnyvale\nCA\n94085-3922",
+  "city": "geon:5400075",
+  "coord": [
+    37.3864,
+    -121.997011
+  ],
+  "web": "www.uewm.edu/",
+  "references": [
+    "usunitid:447801",
+    "opeid:03995300"
+  ]
+}

@@ -1,0 +1,125 @@
+ncl.ac.uk	[independently funded and funded by the British Government]		Newcastle University	1
+anglia.ac.uk	[independently funded and funded by the British Government]		Anglia Ruskin University	2
+aub.ac.uk	[independently funded and funded by the British Government]		Arts University Bournemouth	3
+bangor.ac.uk	[independently funded and funded by the British Government]		Bangor University	4
+bbk.ac.uk	[independently funded and funded by the British Government]		Birkbeck, University of London	5
+bcu.ac.uk	[independently funded and funded by the British Government]		Birmingham City University	6
+bournemouth.ac.uk	[independent and funded by the British Government]	University	Bournemouth
+bucks.ac.uk	[independently funded and funded by the British Government]		Buckinghamshire New University	8
+canterbury.ac.uk	[independently funded and funded by the British Government]		Canterbury Christ Church University	9
+cardiffmet.ac.uk	[independently funded and funded by the British Government]		Cardiff Metropolitan University	10
+cardiff.ac.uk	[independently funded and funded by the British Government]		Cardiff University	11
+city.ac.uk	[independently funded and funded by the British Government]		City University London	12
+coventry.ac.uk	[independently funded and funded by the British Government]		Coventry University	13
+cranfield.ac.uk	[independently funded and funded by the British Government]		Cranfield University	14
+dmu.ac.uk	[independently funded and funded by the British Government]		De Montfort University	15
+edgehill.ac.uk	[independently funded and funded by the British Government]		Edge Hill University	16
+gcu.ac.uk	[independently funded and funded by the British Government]		Glasgow Caledonian University	17
+gold.ac.uk	[independently funded and funded by the British Government]		Goldsmith, University of London	18
+hw.ac.uk	[independently funded and funded by the British Government]		Heriot – Watt University	19
+hud.ac.uk	[independently funded and funded by the British Government]		Huddersfield University	20
+hult.edu	[special]	Hult International Business School	21
+imperial.ac.uk	[independently funded and funded by the British Government]		Imperial College London	22
+ioe.ac.uk	[independently funded and funded by the British Government]		Institute of Education, University of London	23
+keele.ac.uk	[independently funded and funded by the British Government]		Keele University	24
+kcl.ac.uk	[independently funded and funded by the British Government]		King’s College London	25
+kingston.ac.uk	[independently funded and funded by the British Government]		Kingston University	26
+leedsbeckett.ac.uk	[independently funded and funded by the British Government]		Leeds Beckett University	27
+hope.ac.uk	[independently funded and funded by the British Government]		Liverpool Hope University	28
+ljmu.ac.uk	[independently funded and funded by the British Government]		Liverpool John Moors University	29
+london.edu	[independently funded and funded by the British Government]		London Business School	30
+londonmet.ac.uk	[independently funded and funded by the British Government]		London Metropolitan University	31
+lse.ac.uk	[independently funded and funded by the British Government]		London School of Economics and Political Science 	32
+lshtm.ac.uk	[independently funded and funded by the British Government]		London School of Hygiene and Tropical Medicine 	33
+lsbu.ac.uk	[independently funded and funded by the British Government]		London South Bank University	34
+mdx.ac.uk	[independently funded and funded by the British Government]		Middlesex University	35
+napier.ac.uk	[independently funded and funded by the British Government]		Napier University Edinburgh	36
+ntu.ac.uk	[independently funded and funded by the British Government]		Nottingham Trent University	37
+brookes.ac.uk	[independently funded and funded by the British Government]		Oxford Brookes University	38
+ox.ac.uk	[independently funded and funded by the British Government]		Oxford University	39
+qmu.ac.uk	[independently funded and funded by the British Government]		Queen Margaret university	40
+qmul.ac.uk	[independently funded and funded by the British Government]		Queen Mary University of London	41
+qub.ac.uk	[independently funded and funded by the British Government]		Queen's University of Belfast	42
+regents.ac.uk	[special] Regent's University London	43
+rgu.ac.uk	[independently funded and funded by the British Government]		Robert Gordon University	44
+roehampton.ac.uk	[independently funded and funded by the British Government]		Roehampton University	45
+rca.ac.uk	[independently funded and funded by the British Government]		Royal Colege of Art	46
+royalholloway.ac.uk	[independently funded and funded by the British Government]		Royal Holloway, University of London	47
+soas.ac.uk	[independently funded and funded by the British Government]		School of Oriental and African Studies, University of London	48
+shu.ac.uk	[independently funded and funded by the British Government]		Sheffield Hallam University	49
+solent.ac.uk	[independent and funded by the British Government]	University Solent	Southampton
+southampton.ac.uk	[independently funded and funded by the British Government]		Southampton University	51
+marjon.ac.uk	[catholic independent]	St Mark & John University	52
+staffs.ac.uk	[independently funded and funded by the British Government]		Staffordshire University	53
+mmu.ac.uk	[independently funded and funded by the British Government]		The Manchester Metropolitan University	54
+chi.ac.uk	[independently funded and funded by the British Government]		The University of Chichester	55
+ed.ac.uk	[independently funded and funded by the British Government]		The University of Edinburgh (Scotland)	56
+exeter.ac.uk	[independently funded and funded by the British Government]		The University of Exeter	57
+sussex.ac.uk	[independently funded and funded by the British Government]		The University of Sussex	58
+york.ac.uk	[independently funded and funded by the British Government]		The University of York	59
+ucb.ac.uk	[independently funded and funded by the British Government]		University College Birmingham	60
+ucl.ac.uk	[independently funded and funded by the British Government]		University College London	61
+abdn.ac.uk	[independently funded and funded by the British Government]		University of Aberdeen (Scotland)	62
+abertay.ac.uk	[independently funded and funded by the British Government]		University of Abertay Dundee	63
+aber.ac.uk	[independently funded and funded by the British Government]		University of Aberystwyth	64
+aston.ac.uk	[independently funded and funded by the British Government]		University of Aston	65
+bath.ac.uk	[independently funded and funded by the British Government]		University of Bath	66
+beds.ac.uk	[independently funded and funded by the British Government]		University of Bedfordshire	67
+birmingham.ac.uk	[independently funded and funded by the British Government]		University of Birmingham	68
+bolton.ac.uk	[independently funded and funded by the British Government]		University of Bolton	69
+brad.ac.uk	[independently funded and funded by the British Government]		University of Bradford	70
+brighton.ac.uk	[independently funded and funded by the British Government]		University of Brighton	71
+bristol.ac.uk	[independently funded and funded by the British Government]		University of Bristol	72
+brunel.ac.uk	[independently funded and funded by the British Government]		University of Brunel	73
+cam.ac.uk	[independently funded and funded by the British Government]		University of Cambridge	74
+uclan.ac.uk	[independently funded and funded by the British Government]		University of Central Lancashire	75
+chester.ac.uk	[independently funded and funded by the British Government]		University of Chester	76
+cumbria.ac.uk	[independent and funded by the British Government]	University of Cumbria	77
+derby.ac.uk	[independently funded and funded by the British Government]		University of Derby	78
+dundee.ac.uk	[independently funded and funded by the British Government]		University of Dundee (Scotland)	79
+dur.ac.uk	[independently funded and funded by the British Government]		University of Durham	80
+uea.ac.uk	[independently funded and funded by the British Government]		University of East Anglia	81
+uel.ac.uk	[independently funded and funded by the British Government]		University of East London	82
+essex.ac.uk	[independently funded and funded by the British Government]		University of Essex	83
+gla.ac.uk	[independently funded and funded by the British Government]		University of Glasgow (Scotland)	84
+glos.ac.uk	[independent and funded by the British Government]	University of Gloucestershire	85
+gre.ac.uk	[independently funded and funded by the British Government]		University of Greenwich	86
+herts.ac.uk	[independently funded and funded by the British Government]		University of Hertfordshire	87
+hull.ac.uk	[independently funded and funded by the British Government]		University of Hull	88
+kent.ac.uk	[independently funded and funded by the British Government]		University of Kent	89
+lancaster.ac.uk	[independently funded and funded by the British Government]		University of Lancaster	90
+law.ac.uk	[special]	University of Law	91
+leeds.ac.uk	[independently funded and funded by the British Government]		University of Leeds	92
+le.ac.uk	[independently funded and funded by the British Government]		University of Leicester	93
+lincoln.ac.uk	[independently funded and funded by the British Government]		University of Lincoln	94
+liv.ac.uk	[independently funded and funded by the British Government]		University of Liverpool	95
+london.ac.uk	[independently funded and funded by the British Government]		University of London	96
+lboro.ac.uk	[independently funded and funded by the British Government]		University of Loughborough	97
+manchester.ac.uk	[independently funded and funded by the British Government]		University of Manchester	98
+northampton.ac.uk	[independently funded and funded by the British Government]		University of Northampton	99
+northumbria.ac.uk	[independently funded and funded by the British Government]		University of Northumbria	100
+nottingham.ac.uk	[independently funded and funded by the British Government]		University of Nottingham	101
+plymouth.ac.uk	[independently funded and funded by the British Government]		University of Plymouth	102
+port.ac.uk	[independently funded and funded by the British Government]		University of Portsmouth	103
+reading.ac.uk	[independently funded and funded by the British Government]		University of Reading	104
+salford.ac.uk	[independently funded and funded by the British Government]		University of Salford	105
+sheffield.ac.uk	[independently funded and funded by the British Government]		University of Sheffield	106
+southwales.ac.uk	[independently funded and funded by the British Government]		University of Southwales	107
+st-andrews.ac.uk	[independently funded and funded by the British Government]		University of St Andrews (Scotland)	108
+stir.ac.uk	[independently funded and funded by the British Government]		University of Stirling (Scotland)	109
+strath.ac.uk	[independently funded and funded by the British Government]		University of Strathclyde (Scotland)	110
+sunderland.ac.uk	[independently funded and funded by the British Government]		University of Sunderland	111
+surrey.ac.uk	[independently funded and funded by the British Government]		University of Surrey	112
+swan.ac.uk	[independently funded and funded by the British Government]		University of Swansea	113
+arts.ac.uk	[independently funded and funded by the British Government]		University of the Art London	114
+uws.ac.uk	[independently funded and funded by the British Government]		University of the West of Scotland	115
+ulster.ac.uk	[independently funded and funded by the British Government]		University of Ulster	116
+wales.ac.uk	[independently funded and funded by the British Government]		University of Wales	117
+uwtsd.ac.uk	[independently funded and funded by the British Government]		University of Wales Trinity Saint David	118
+warwick.ac.uk	[independently funded and funded by the British Government]		University of Warwick	119
+uwl.ac.uk	[independently funded and funded by the British Government]		University of West London	120
+uwe.ac.uk	[independently funded and funded by the British Government]		University of West of England	121
+westminster.ac.uk	[independently funded and funded by the British Government]		University of Westminster	122
+winchester.ac.uk	[independently funded and funded by the British Government]		University of Winchester	123
+worcester.ac.uk	[independently funded and funded by the British Government]		University of Worcester	124
+yorksj.ac.uk	[independently funded and funded by the British Government]		York St John University	125

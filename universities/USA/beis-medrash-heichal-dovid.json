@@ -1,0 +1,16 @@
+{
+  "id": "beis-medrash-heichal-dovid",
+  "countryIsoAlpha3": "USA",
+  "name": "Beis Medrash Heichal Dovid",
+  "address": "211 Beach Seventeenth Street\nFar Rockaway\nNY\n11691-4433",
+  "city": "geon:5116917",
+  "coord": [
+    40.596845,
+    -73.751633
+  ],
+  "web": "www.heichaldovid.org/",
+  "references": [
+    "usunitid:444413",
+    "opeid:03713300"
+  ]
+}

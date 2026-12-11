@@ -1,0 +1,44 @@
+{
+  "id": "zayed-university",
+  "name": "Zayed University",
+  "shortName": "ZU",
+  "web": "https://www.zu.ac.ae",
+  "founded": "1998",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.4129,
+    54.5973
+  ],
+  "city": "geon:292968",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Abu Dhabi",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "abu-dhabi",
+      "type": "primary",
+      "name": "Abu Dhabi",
+      "city": "geon:292968",
+      "coord": [
+        24.4129,
+        54.5973
+      ]
+    },
+    {
+      "id": "dubai",
+      "type": "secondary",
+      "name": "Dubai",
+      "city": "geon:292223",
+      "coord": [
+        25.1018,
+        55.4229
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "national-veterinary-school-of-alfort",
+  "name": "National veterinary school of Alfort",
+  "nameLocal": "École nationale vétérinaire d'Alfort",
+  "countryIsoAlpha3": "FRA",
+  "address": "Maisons-Alfort\n94704",
+  "city": "geon:2988507",
+  "region": "eunuts3:FR107",
+  "coord": [
+    48.814267,
+    2.421109
+  ],
+  "founded": "1765",
+  "web": "http://www.vet-alfort.fr/",
+  "references": [
+    "eter:FR0330",
+    "ror:https://ror.org/04k031t90",
+    "whed:IAU-004187"
+  ],
+  "shortName": "ENVA"
+}

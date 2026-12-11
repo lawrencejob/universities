@@ -1,0 +1,16 @@
+{
+  "id": "won-institute-of-graduate-studies",
+  "countryIsoAlpha3": "USA",
+  "name": "Won Institute of Graduate Studies",
+  "address": "800 Jacksonville Rd\nWarminster\nPA\n18974",
+  "city": "geon:4560349",
+  "coord": [
+    40.201117,
+    -75.078944
+  ],
+  "web": "www.woninstitute.edu/",
+  "references": [
+    "usunitid:442064",
+    "opeid:03949300"
+  ]
+}

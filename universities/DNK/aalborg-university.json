@@ -1,23 +1,66 @@
 {
   "id": "aalborg-university",
   "name": "Aalborg University",
-  "shortName": "AAU",
-  "web": "https://en.aau.dk",
-  "founded": "1974",
-  "approximatePopulaton": 16227,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    57.01458,
-    9.98191
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Aalborg Universitet",
   "countryIsoAlpha3": "DNK",
-  "nearestCity": "Aalborg",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Aalborg\n9220",
+  "city": "geon:2624886",
+  "region": "eunuts3:DK050",
+  "coord": [
+    57.01396047,
+    9.98446934
+  ],
+  "founded": "1974",
+  "web": "http://www.en.aau.dk/",
+  "references": [
+    "eter:DK0005",
+    "ror:https://ror.org/04m5j1k67",
+    "whed:IAU-000009",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 19805,
+  "shortName": "AAU",
+  "campuses": [
+    {
+      "id": "aalborg",
+      "type": "primary",
+      "name": "Aalborg",
+      "city": "geon:2624886",
+      "coord": [
+        57.01396047,
+        9.98446934
+      ],
+      "region": "eunuts3:DK050"
+    },
+    {
+      "id": "frederikshavn",
+      "name": "Frederikshavn",
+      "city": "geon:2621927",
+      "region": "eunuts3:DK050",
+      "coord": [
+        57.42775099,
+        10.50590323
+      ]
+    },
+    {
+      "id": "esbjerg",
+      "name": "Esbjerg",
+      "city": "geon:2622447",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.491332,
+        8.445765
+      ]
+    },
+    {
+      "id": "copenhagen",
+      "name": "Copenhagen",
+      "city": "geon:2618425",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.650369,
+        12.543034
+      ]
+    }
+  ]
 }

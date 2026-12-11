@@ -1,0 +1,22 @@
+{
+  "id": "coaslriv",
+  "name": "College of Applied Sciences Lavoslav Ružička in Vukovar",
+  "nameLocal": "Veleucilište \"Lavoslav Ružička\" u Vukovaru",
+  "countryIsoAlpha3": "HRV",
+  "address": "Vukovar\n32000",
+  "city": "geon:3187047",
+  "region": "eunuts3:HR026",
+  "coord": [
+    45.358384,
+    18.995367
+  ],
+  "founded": "2005",
+  "web": "http://www.vevu.hr",
+  "references": [
+    "eter:HR0011",
+    "ror:https://ror.org/01w4tn863",
+    "whed:IAU-020840"
+  ],
+  "approximatePopulation": 903,
+  "shortName": "VEVU"
+}

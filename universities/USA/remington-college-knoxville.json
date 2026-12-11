@@ -1,0 +1,17 @@
+{
+  "id": "remington-college-knoxville",
+  "countryIsoAlpha3": "USA",
+  "name": "Remington College-Knoxville",
+  "address": "7415 Maynardville Pike Suite 106\nKnoxville\nTN\n37938-3763",
+  "city": "geon:4634946",
+  "coord": [
+    36.087082,
+    -83.925557
+  ],
+  "web": "https://www.remingtoncollege.edu/locations/online/",
+  "system": "remington-college-inc-201170",
+  "references": [
+    "usunitid:497000",
+    "opeid:03026523"
+  ]
+}

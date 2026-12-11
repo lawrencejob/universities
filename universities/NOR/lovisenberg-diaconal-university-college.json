@@ -1,0 +1,22 @@
+{
+  "id": "lovisenberg-diaconal-university-college",
+  "name": "Lovisenberg Diaconal University College",
+  "nameLocal": "Lovisenberg diakonale høgskole",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n456",
+  "city": "geon:3143244",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.931796,
+    10.746326
+  ],
+  "founded": "1994",
+  "web": "http://www.ldh.no/",
+  "references": [
+    "eter:NO0064",
+    "ror:https://ror.org/015rzvz05",
+    "whed:IAU-011050"
+  ],
+  "approximatePopulation": 1062,
+  "shortName": "LDH"
+}

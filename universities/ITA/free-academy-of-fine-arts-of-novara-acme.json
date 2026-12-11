@@ -1,0 +1,20 @@
+{
+  "id": "free-academy-of-fine-arts-of-novara-acme",
+  "name": "Free Academy of fine arts of NOVARA \"ACME\"",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di NOVARA \"ACME\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Novara\n28100",
+  "city": "geon:3172189",
+  "region": "eunuts3:ITC15",
+  "coord": [
+    45.452753,
+    8.615847
+  ],
+  "founded": "1996",
+  "web": "http://www.acmenovara.it",
+  "references": [
+    "eter:IT0126"
+  ],
+  "approximatePopulation": 244,
+  "shortName": "ACME"
+}

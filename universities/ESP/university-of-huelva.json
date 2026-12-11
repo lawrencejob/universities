@@ -1,0 +1,22 @@
+{
+  "id": "university-of-huelva",
+  "name": "University of Huelva",
+  "nameLocal": "Universidad de Huelva",
+  "countryIsoAlpha3": "ESP",
+  "address": "Huelva\n21000",
+  "city": "geon:2516548",
+  "region": "eunuts3:ES615",
+  "coord": [
+    37.259595,
+    -6.942715
+  ],
+  "founded": "1993",
+  "web": "http://www.uhu.es",
+  "references": [
+    "eter:ES0005",
+    "ror:https://ror.org/03a1kt624",
+    "whed:IAU-017468"
+  ],
+  "approximatePopulation": 10173,
+  "shortName": "UHU"
+}

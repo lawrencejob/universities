@@ -1,0 +1,20 @@
+{
+  "id": "prairie-view-a-and-m-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Prairie View A & M University",
+  "address": "FM 1098 Road & University Drive\nPrairie View\nTX\n77446",
+  "city": "geon:4720493",
+  "coord": [
+    30.092425,
+    -95.989475
+  ],
+  "alternativeNames": [
+    "PVAMU"
+  ],
+  "web": "www.pvamu.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:227526",
+    "opeid:00363000"
+  ]
+}

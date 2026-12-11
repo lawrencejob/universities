@@ -1,0 +1,16 @@
+{
+  "id": "university-of-fort-lauderdale",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Fort Lauderdale",
+  "address": "4131 NW 16th St\nLauderhill\nFL\n33313",
+  "city": "geon:4155966",
+  "coord": [
+    26.147098,
+    -80.204938
+  ],
+  "web": "uftl.edu/",
+  "references": [
+    "usunitid:457402",
+    "opeid:04156300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "tennessee-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Tennessee Wesleyan University",
+  "address": "204 East College Street\nAthens\nTN\n37303",
+  "city": "geon:4603284",
+  "coord": [
+    35.446331,
+    -84.592728
+  ],
+  "web": "www.tnwesleyan.edu/",
+  "references": [
+    "usunitid:221731",
+    "opeid:00352500"
+  ]
+}

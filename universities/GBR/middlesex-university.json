@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "middlesex-university",
   "name": "Middlesex University Higher Education Corporation",
   "shortName": "MU",
-  "web": "https://www.mdx.ac.uk/",
+  "web": "https://www.mdx.ac.uk",
   "founded": "1973",
-  "approximatePopulaton": 16115,
+  "approximatePopulation": 16115,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.58978,
     -0.22827
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,43 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "london",
+      "name": "London",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.5897,
+        -0.2293
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "city": "geon:292223",
+      "country": "ARE",
+      "type": "branch",
+      "coord": [
+        25.1034,
+        55.1643
+      ]
+    },
+    {
+      "id": "mauritius",
+      "name": "Mauritius",
+      "type": "branch",
+      "country": "MUS",
+      "city": "geon:934154",
+      "coord": [
+        -20.2807,
+        57.3953
+      ]
+    }
+  ],
   "address": "The Burroughs\nLondon\nNW4 4BT\nUnited Kingdom",
   "email": "enquiries@mdx.ac.uk",
-  "UKPRN": "10004351"
+  "references": [
+    "ukprn:10004351"
+  ]
 }

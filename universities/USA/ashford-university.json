@@ -1,0 +1,17 @@
+{
+  "id": "ashford-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ashford University",
+  "address": "8620 Spectrum Center Boulevard\nSan Diego\nCA\n92123",
+  "city": "geon:5391811",
+  "coord": [
+    32.8273,
+    -117.141961
+  ],
+  "web": "www.uagc.edu/",
+  "system": "zovio-300570",
+  "references": [
+    "usunitid:154022",
+    "opeid:00188100"
+  ]
+}

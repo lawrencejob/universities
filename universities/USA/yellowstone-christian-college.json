@@ -1,0 +1,16 @@
+{
+  "id": "yellowstone-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Yellowstone Christian College",
+  "address": "1515 S. Shiloh Road\nBillings\nMT\n59106-3303",
+  "city": "geon:5640350",
+  "coord": [
+    45.742342,
+    -108.616865
+  ],
+  "web": "yellowstonechristian.edu/",
+  "references": [
+    "usunitid:180717",
+    "opeid:04249900"
+  ]
+}

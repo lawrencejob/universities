@@ -1,0 +1,22 @@
+{
+  "id": "open-university-of-catalonia",
+  "name": "Open University of Catalonia",
+  "nameLocal": "Universitat Oberta de Catalunya",
+  "countryIsoAlpha3": "ESP",
+  "address": "Barcelona\n08018",
+  "city": "geon:3128760",
+  "region": "eunuts3:ES511",
+  "coord": [
+    41.406408,
+    2.194724
+  ],
+  "founded": "1994",
+  "web": "http://www.uoc.edu",
+  "references": [
+    "eter:ES0076",
+    "ror:https://ror.org/03mb6wj31",
+    "whed:IAU-019354"
+  ],
+  "approximatePopulation": 66178,
+  "shortName": "UOC"
+}

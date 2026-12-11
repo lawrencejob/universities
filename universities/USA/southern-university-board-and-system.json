@@ -1,0 +1,17 @@
+{
+  "id": "southern-university-board-and-system",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern University-Board and System",
+  "address": "JS Clark Admin Bldg 4th Floor\nBaton Rouge\nLA\n70813",
+  "city": "geon:4315588",
+  "coord": [
+    30.521517,
+    -91.196629
+  ],
+  "web": "www.sus.edu/",
+  "system": "southern-university-system-122030",
+  "references": [
+    "usunitid:160533",
+    "opeid:00202500"
+  ]
+}

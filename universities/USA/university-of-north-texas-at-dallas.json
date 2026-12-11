@@ -1,0 +1,20 @@
+{
+  "id": "university-of-north-texas-at-dallas",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Texas at Dallas",
+  "address": "7300 University Hills Drive\nDallas\nTX\n75241",
+  "city": "geon:4684888",
+  "coord": [
+    32.659588,
+    -96.803446
+  ],
+  "alternativeNames": [
+    "UNTD"
+  ],
+  "web": "untdallas.edu/",
+  "system": "uonts-148080",
+  "references": [
+    "usunitid:484905",
+    "opeid:04242100"
+  ]
+}

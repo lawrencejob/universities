@@ -1,0 +1,16 @@
+{
+  "id": "dallas-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Dallas Theological Seminary",
+  "address": "3909 Swiss Ave\nDallas\nTX\n75204",
+  "city": "geon:4684888",
+  "coord": [
+    32.795361,
+    -96.780497
+  ],
+  "web": "www.dts.edu/",
+  "references": [
+    "usunitid:224305",
+    "opeid:00356200"
+  ]
+}

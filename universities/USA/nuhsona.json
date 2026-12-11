@@ -1,0 +1,16 @@
+{
+  "id": "nuhsona",
+  "countryIsoAlpha3": "USA",
+  "name": "NorthShore University HealthSystem School of Nurse Anesthesia",
+  "address": "2650 Ridge Ave, Rm G603C\nEvanston\nIL\n60201-1718",
+  "city": "geon:4887398",
+  "coord": [
+    42.065549,
+    -87.684445
+  ],
+  "web": "www.northshore.org/academics/other-programs/school-of-nurse-anesthesia/",
+  "references": [
+    "usunitid:443030",
+    "opeid:03684300"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "multnomah-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Multnomah University",
+  "address": "8435 NE Glisan St\nPortland\nOR\n97220",
+  "city": "geon:5746545",
+  "coord": [
+    45.527139,
+    -122.575557
+  ],
+  "alternativeNames": [
+    "Multnomah Bible College",
+    "Multnomah Biblical Seminary",
+    "MBC",
+    "MBS",
+    "Multnomah School of the Bible"
+  ],
+  "web": "https://www.multnomah.edu/",
+  "references": [
+    "usunitid:209287",
+    "opeid:00320600"
+  ]
+}

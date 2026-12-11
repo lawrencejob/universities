@@ -1,0 +1,45 @@
+{
+  "id": "western-greece-university-of-applied-sciences",
+  "name": "Western Greece University of Applied Sciences",
+  "nameLocal": "Τεχνολογικο Εκπαιδευτικο Ιδρυμα Δυτικης Ελλαδας",
+  "countryIsoAlpha3": "GRC",
+  "address": "Patra\n26334",
+  "city": "geon:255683",
+  "region": "eunuts3:EL632",
+  "coord": [
+    38.220232,
+    21.747341
+  ],
+  "founded": "2013",
+  "web": "http://www.teiwest.gr",
+  "references": [
+    "eter:GR0064",
+    "ror:https://ror.org/01mymm084",
+    "whed:IAU-016272"
+  ],
+  "approximatePopulation": 14182,
+  "shortName": "TEIWEST",
+  "campuses": [
+    {
+      "id": "patra",
+      "type": "primary",
+      "name": "Patra",
+      "city": "geon:255683",
+      "coord": [
+        38.220232,
+        21.747341
+      ],
+      "region": "eunuts3:EL632"
+    },
+    {
+      "id": "pirgos",
+      "name": "Pirgos",
+      "city": "geon:255229",
+      "region": "eunuts3:EL633",
+      "coord": [
+        37.669912,
+        21.433359
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "university-of-rome-tor-vergata",
+  "name": "University of Rome Tor Vergata",
+  "nameLocal": "Università degli Studi di ROMA \"Tor Vergata\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00173",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.849136,
+    12.597576
+  ],
+  "founded": "1982",
+  "web": "http://www.uniroma2.it",
+  "references": [
+    "eter:IT0070",
+    "ror:https://ror.org/02p77k626",
+    "whed:IAU-018795",
+    "eualliance:INT6016"
+  ],
+  "approximatePopulation": 30477,
+  "shortName": "UNIROMA2"
+}

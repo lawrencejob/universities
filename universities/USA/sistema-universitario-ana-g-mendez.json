@@ -1,0 +1,20 @@
+{
+  "id": "sistema-universitario-ana-g-mendez",
+  "countryIsoAlpha3": "PRI",
+  "name": "Sistema Universitario Ana G. Mendez",
+  "address": "Universidad Ana G. Mendez, 1399 Ave Ana G. Mendez\nRio Piedras\nPR\n00928-1345",
+  "city": "geon:4568127",
+  "coord": [
+    18.387204,
+    -66.061653
+  ],
+  "alternativeNames": [
+    "SUAGM"
+  ],
+  "web": "www.uagm.edu/",
+  "system": "suagm-201320",
+  "references": [
+    "usunitid:242060",
+    "opeid:02601700"
+  ]
+}

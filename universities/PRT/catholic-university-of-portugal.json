@@ -1,0 +1,65 @@
+{
+  "id": "catholic-university-of-portugal",
+  "name": "Catholic University of Portugal",
+  "nameLocal": "Universidade Católica Portuguesa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1649-023",
+  "city": "geon:2267057",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7483333333333,
+    -9.165
+  ],
+  "founded": "1967",
+  "web": "http://www.ucp.pt",
+  "references": [
+    "eter:PT0041",
+    "ror:https://ror.org/03b9snr86",
+    "whed:IAU-018529"
+  ],
+  "approximatePopulation": 10657,
+  "shortName": "UCP",
+  "campuses": [
+    {
+      "id": "lisboa",
+      "type": "primary",
+      "name": "Lisboa",
+      "city": "geon:2267057",
+      "coord": [
+        38.7483333333333,
+        -9.165
+      ],
+      "region": "eunuts3:PT170"
+    },
+    {
+      "id": "viseu",
+      "name": "Viseu",
+      "city": "geon:2732265",
+      "region": "eunuts3:PT16G",
+      "coord": [
+        40.653756,
+        -7.906443
+      ]
+    },
+    {
+      "id": "braga",
+      "name": "Braga",
+      "city": "geon:2742032",
+      "region": "eunuts3:PT112",
+      "coord": [
+        41.554699,
+        -8.419622
+      ]
+    },
+    {
+      "id": "porto",
+      "name": "Porto",
+      "city": "geon:2735943",
+      "region": "eunuts3:PT11A",
+      "coord": [
+        41.153163,
+        -8.67186
+      ]
+    }
+  ]
+}

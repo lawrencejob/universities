@@ -1,0 +1,19 @@
+{
+  "id": "bethany-global-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bethany Global University",
+  "address": "6820 Auto Club Road\nBloomington\nMN\n55438-2849",
+  "city": "geon:5018739",
+  "coord": [
+    44.795501,
+    -93.371754
+  ],
+  "alternativeNames": [
+    "BGU, Bethany College of Missions, BCOM, Bethany"
+  ],
+  "web": "https://www.bethanygu.edu/",
+  "references": [
+    "usunitid:486284",
+    "opeid:04227800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "watts-school-of-nursing",
+  "countryIsoAlpha3": "USA",
+  "name": "Watts School of Nursing",
+  "address": "2828 Croadsaile Drive Suite 200\nDurham\nNC\n27705-2505",
+  "city": "geon:4464368",
+  "coord": [
+    36.027649,
+    -78.9413
+  ],
+  "web": "www.wattsschoolofnursing.org/",
+  "references": [
+    "usunitid:199883",
+    "opeid:00648300"
+  ]
+}

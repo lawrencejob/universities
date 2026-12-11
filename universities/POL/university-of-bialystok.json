@@ -1,0 +1,22 @@
+{
+  "id": "university-of-bialystok",
+  "name": "University of Białystok",
+  "nameLocal": "Uniwersytet w Białymstoku",
+  "countryIsoAlpha3": "POL",
+  "address": "Białystok\n15-328",
+  "city": "geon:776069",
+  "region": "eunuts3:PL841",
+  "coord": [
+    53.115466,
+    23.148539
+  ],
+  "founded": "1997",
+  "web": "http://www.uwb.edu.pl",
+  "references": [
+    "eter:PL0211",
+    "ror:https://ror.org/01qaqcf60",
+    "whed:IAU-020741"
+  ],
+  "approximatePopulation": 8751,
+  "shortName": "UwB"
+}

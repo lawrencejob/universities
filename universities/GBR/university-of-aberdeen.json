@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-aberdeen",
   "name": "University of Aberdeen",
   "shortName": "UA",
   "web": "https://abdn.ac.uk",
   "founded": "1495",
-  "approximatePopulaton": 12615,
+  "approximatePopulation": 12615,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     57.16475,
     -2.10153
   ],
-  "city": "aberdeen",
+  "city": "geon:2657832",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,5 +21,57 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "old-aberdeen",
+      "name": "Old Aberdeen",
+      "city": "geon:2657832",
+      "type": "primary",
+      "coord": [
+        57.165,
+        -2.102
+      ]
+    },
+    {
+      "id": "foresterhill",
+      "name": "Foresterhill",
+      "city": "geon:2657832",
+      "type": "primary",
+      "coord": [
+        57.156,
+        -2.134
+      ]
+    },
+    {
+      "id": "cromarty",
+      "name": "Cromarty",
+      "city": "iverness",
+      "type": "secondary",
+      "coord": [
+        57.683035,
+        -4.036695
+      ]
+    },
+    {
+      "id": "oceanlab",
+      "name": "Oceanlab",
+      "city": "geon:2650086",
+      "type": "secondary",
+      "coord": [
+        57.325129,
+        -2.001208
+      ]
+    },
+    {
+      "id": "qatar",
+      "name": "Qatar",
+      "city": "geon:290030",
+      "country": "QAT",
+      "type": "partnership",
+      "coord": [
+        25.2607,
+        51.5013
+      ]
+    }
+  ]
 }

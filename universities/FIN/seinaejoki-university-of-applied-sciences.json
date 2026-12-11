@@ -1,0 +1,21 @@
+{
+  "id": "seinaejoki-university-of-applied-sciences",
+  "name": "Seinäjoki University of Applied Sciences",
+  "nameLocal": "Seinäjoen ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Seinäjoki\n60101",
+  "city": "geon:637219",
+  "region": "eunuts3:FI194",
+  "coord": [
+    62.789595,
+    22.82184
+  ],
+  "founded": "1992",
+  "web": "http://www.seamk.fi/en",
+  "references": [
+    "eter:FI0472",
+    "ror:https://ror.org/036je1b38",
+    "whed:IAU-014616"
+  ],
+  "approximatePopulation": 4784
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pentecostal-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Pentecostal Theological Seminary",
+  "address": "900 Walker St NE\nCleveland\nTN\n37311-3330",
+  "city": "geon:4614088",
+  "coord": [
+    35.162528,
+    -84.868326
+  ],
+  "web": "www.ptseminary.edu/",
+  "references": [
+    "usunitid:219842",
+    "opeid:02188300"
+  ]
+}

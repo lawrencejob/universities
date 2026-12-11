@@ -1,0 +1,16 @@
+{
+  "id": "mechon-lhoyroa",
+  "countryIsoAlpha3": "USA",
+  "name": "Mechon L'hoyroa",
+  "address": "168 Maple Avenue\nMonsey\nNY\n10952-2710",
+  "city": "geon:5127315",
+  "coord": [
+    41.117029,
+    -74.058177
+  ],
+  "web": "https://www.mechonlhoyroa.com/",
+  "references": [
+    "usunitid:490328",
+    "opeid:04261500"
+  ]
+}

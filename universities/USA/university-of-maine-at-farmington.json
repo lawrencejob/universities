@@ -1,0 +1,20 @@
+{
+  "id": "university-of-maine-at-farmington",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Maine at Farmington",
+  "address": "224 Main St.\nFarmington\nME\n04938-9978",
+  "city": "Farmington",
+  "coord": [
+    44.666911,
+    -70.147121
+  ],
+  "alternativeNames": [
+    "UMF"
+  ],
+  "web": "https://www.umf.maine.edu/",
+  "system": "university-of-maine-system-123020",
+  "references": [
+    "usunitid:161226",
+    "opeid:00204000"
+  ]
+}

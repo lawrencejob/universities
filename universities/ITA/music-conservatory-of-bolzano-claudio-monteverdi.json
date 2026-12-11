@@ -1,0 +1,19 @@
+{
+  "id": "music-conservatory-of-bolzano-claudio-monteverdi",
+  "name": "Music Conservatory of BOLZANO \"Claudio Monteverdi\"",
+  "nameLocal": "Conservatorio di BOLZANO \"Claudio Monteverdi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bolzano\n39100",
+  "city": "geon:3181913",
+  "region": "eunuts3:ITH10",
+  "coord": [
+    46.497714,
+    11.35155
+  ],
+  "founded": "1939",
+  "web": "http://cons.bz.it/IT/institute/Pages/default.aspx",
+  "references": [
+    "eter:IT0148"
+  ],
+  "approximatePopulation": 252
+}

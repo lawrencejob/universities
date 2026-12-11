@@ -1,0 +1,20 @@
+{
+  "id": "university-of-north-carolina-at-pembroke",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Carolina at Pembroke",
+  "address": "One University Drive\nPembroke\nNC\n28372-1510",
+  "city": "Pembroke",
+  "coord": [
+    34.688313,
+    -79.200347
+  ],
+  "alternativeNames": [
+    "UNCP"
+  ],
+  "web": "https://www.uncp.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199281",
+    "opeid:00295400"
+  ]
+}

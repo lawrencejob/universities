@@ -1,0 +1,22 @@
+{
+  "id": "maritime-university-in-szczecin",
+  "name": "Maritime University in Szczecin",
+  "nameLocal": "Akademia Morska w Szczecinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Szczecin\n70-500",
+  "city": "geon:3083829",
+  "region": "eunuts3:PL424",
+  "coord": [
+    53.429139,
+    14.564017
+  ],
+  "founded": "1947",
+  "web": "http://www.am.szczecin.pl/",
+  "references": [
+    "eter:PL0012",
+    "ror:https://ror.org/02sj9tq04",
+    "whed:IAU-027103"
+  ],
+  "approximatePopulation": 2528,
+  "shortName": "MUS"
+}

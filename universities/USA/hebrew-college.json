@@ -1,0 +1,16 @@
+{
+  "id": "hebrew-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hebrew College",
+  "address": "160 Herrick Road\nNewton Centre\nMA\n02459-2237",
+  "city": "geon:4930956",
+  "coord": [
+    42.325677,
+    -71.189226
+  ],
+  "web": "www.hebrewcollege.edu/",
+  "references": [
+    "usunitid:166045",
+    "opeid:00215700"
+  ]
+}

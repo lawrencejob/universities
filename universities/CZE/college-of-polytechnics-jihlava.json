@@ -1,0 +1,21 @@
+{
+  "id": "college-of-polytechnics-jihlava",
+  "name": "College of Polytechnics, Jihlava",
+  "nameLocal": "Vysoká škola polytechnická Jihlava",
+  "countryIsoAlpha3": "CZE",
+  "address": "Jihlava\n586 01",
+  "city": "geon:3074199",
+  "region": "eunuts3:CZ063",
+  "coord": [
+    49.398922,
+    15.582465
+  ],
+  "founded": "2004",
+  "web": "http://www.vspj.cz/",
+  "references": [
+    "eter:CZ0022",
+    "ror:https://ror.org/05c4w7j07"
+  ],
+  "approximatePopulation": 2149,
+  "shortName": "VSPJ"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "university-of-education-ludwigsburg",
+  "name": "University of Education Ludwigsburg",
+  "nameLocal": "Pädagogische Hochschule Ludwigsburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ludwigsburg\n71634",
+  "city": "geon:2875392",
+  "region": "eunuts3:DE115",
+  "coord": [
+    48.909873,
+    9.18311
+  ],
+  "founded": "1962",
+  "web": "http://www.ph-ludwigsburg.de",
+  "references": [
+    "eter:DE0115",
+    "ror:https://ror.org/02j0n6s98",
+    "whed:IAU-013248"
+  ],
+  "approximatePopulation": 6317,
+  "campuses": [
+    {
+      "id": "ludwigsburg",
+      "type": "primary",
+      "name": "Ludwigsburg",
+      "city": "geon:2875392",
+      "coord": [
+        48.909873,
+        9.18311
+      ],
+      "region": "eunuts3:DE115"
+    },
+    {
+      "id": "reutlingen",
+      "name": "Reutlingen",
+      "city": "geon:2847736",
+      "region": "eunuts3:DE141",
+      "coord": [
+        48.48186,
+        9.187093
+      ]
+    }
+  ]
+}

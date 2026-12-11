@@ -1,0 +1,44 @@
+{
+  "id": "university-paris-nanterre",
+  "name": "University Paris Nanterre",
+  "nameLocal": "Université Paris Nanterre",
+  "countryIsoAlpha3": "FRA",
+  "address": "Nanterre\n92001",
+  "city": "geon:2988507",
+  "region": "eunuts3:FR105",
+  "coord": [
+    48.9035308824,
+    2.21448515493
+  ],
+  "founded": "1964",
+  "web": "https://www.parisnanterre.fr/",
+  "references": [
+    "eter:FR0255",
+    "whed:IAU-019799",
+    "eualliance:INT6007"
+  ],
+  "approximatePopulation": 27671,
+  "campuses": [
+    {
+      "id": "nanterre",
+      "type": "primary",
+      "name": "Nanterre",
+      "city": "geon:2988507",
+      "coord": [
+        48.9035308824,
+        2.21448515493
+      ],
+      "region": "eunuts3:FR105"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "city": "geon:2988507",
+      "region": "eunuts3:FR101",
+      "coord": [
+        48.8560179323,
+        2.3122938476
+      ]
+    }
+  ]
+}

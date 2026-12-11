@@ -1,23 +1,16 @@
 {
   "id": "university-of-rochester",
-  "name": "University of Rochester",
-  "shortName": "U of R / UR",
-  "web": "https://rochester.edu",
-  "founded": "1850",
-  "approximatePopulaton": 10017,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    43.13051,
-    -77.62602
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Rochester, NY",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Rochester",
+  "address": "Wilson Blvd. - Wallis Hall\nRochester\nNY\n14627-0011",
+  "city": "geon:5134086",
+  "coord": [
+    43.126397,
+    -77.631202
+  ],
+  "web": "https://www.rochester.edu/",
+  "references": [
+    "usunitid:195030",
+    "opeid:00289400"
+  ]
 }

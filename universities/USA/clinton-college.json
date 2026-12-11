@@ -1,0 +1,16 @@
+{
+  "id": "clinton-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Clinton College",
+  "address": "1029 Crawford Rd\nRock Hill\nSC\n29730",
+  "city": "geon:4593142",
+  "coord": [
+    34.913721,
+    -81.043469
+  ],
+  "web": "www.clintoncollege.edu/",
+  "references": [
+    "usunitid:217891",
+    "opeid:00492300"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "florida-southwestern-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida SouthWestern State College",
+  "address": "8099 College Parkway\nFort Myers\nFL\n33919",
+  "city": "geon:4155995",
+  "coord": [
+    26.552403,
+    -81.887102
+  ],
+  "web": "https://www.fsw.edu/",
+  "references": [
+    "usunitid:133508",
+    "opeid:00147700"
+  ]
+}

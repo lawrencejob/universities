@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-fine-arts-in-wroclaw",
+  "name": "Academy of Fine Arts in Wrocław",
+  "nameLocal": "Akademia Sztuk Pięknych im. Eugeniusza Gepperta we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n50-156",
+  "city": "geon:3081368",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.106813,
+    17.044127
+  ],
+  "founded": "1946",
+  "web": "http://www.asp.wroc.pl/",
+  "references": [
+    "eter:PL0032",
+    "ror:https://ror.org/04ztvfe59",
+    "whed:IAU-000658"
+  ],
+  "approximatePopulation": 1294
+}

@@ -1,0 +1,16 @@
+{
+  "id": "stratford-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Stratford University",
+  "address": "2900 Eisenhower Avenue\nAlexandria\nVA\n22314",
+  "city": "geon:4744091",
+  "coord": [
+    38.801799,
+    -77.083035
+  ],
+  "web": "www.stratford.edu/",
+  "references": [
+    "usunitid:438498",
+    "opeid:02541200"
+  ]
+}

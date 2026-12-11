@@ -1,0 +1,54 @@
+{
+  "id": "ast-national-academy-of-theatre-arts-in-krakow",
+  "name": "AST National Academy of Theatre Arts in Krakow",
+  "nameLocal": "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n31-109",
+  "city": "geon:3094802",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.060166,
+    19.93214
+  ],
+  "founded": "1946",
+  "web": "http://www.ast.krakow.pl/",
+  "references": [
+    "eter:PL0093",
+    "whed:IAU-013338"
+  ],
+  "approximatePopulation": 502,
+  "shortName": "AST",
+  "campuses": [
+    {
+      "id": "krakow",
+      "type": "primary",
+      "name": "Kraków",
+      "city": "geon:3094802",
+      "coord": [
+        50.060166,
+        19.93214
+      ],
+      "region": "eunuts3:PL213"
+    },
+    {
+      "id": "wroclaw",
+      "name": "Wrocław",
+      "city": "geon:3081368",
+      "region": "eunuts3:PL514",
+      "coord": [
+        51.112028,
+        17.008678
+      ]
+    },
+    {
+      "id": "bytom",
+      "name": "Bytom",
+      "city": "geon:3101950",
+      "region": "eunuts3:PL228",
+      "coord": [
+        50.350041,
+        18.919769
+      ]
+    }
+  ]
+}

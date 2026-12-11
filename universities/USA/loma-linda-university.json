@@ -1,0 +1,16 @@
+{
+  "id": "loma-linda-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Loma Linda University",
+  "address": "11139 Anderson Street\nLoma Linda\nCA\n92350",
+  "city": "geon:5391710",
+  "coord": [
+    34.051241,
+    -117.260605
+  ],
+  "web": "www.llu.edu/index.html",
+  "references": [
+    "usunitid:117636",
+    "opeid:00121800"
+  ]
+}

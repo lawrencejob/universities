@@ -1,0 +1,21 @@
+{
+  "id": "archip-s-r-o",
+  "name": "ARCHIP, s.r.o.",
+  "nameLocal": "ARCHIP, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n170 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.106944,
+    14.447362
+  ],
+  "founded": "2010",
+  "web": "https://www.archip.eu/",
+  "references": [
+    "eter:CZ0074",
+    "ror:https://ror.org/0286btk29"
+  ],
+  "approximatePopulation": 60,
+  "shortName": "ARCHIP"
+}

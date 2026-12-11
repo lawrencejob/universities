@@ -4,7 +4,7 @@
   "shortName": "SUNPU",
   "web": "https://pdpu.edu.ua",
   "founded": "1817",
-  "approximatePopulaton": 5439,
+  "approximatePopulation": 5439,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:698740"
 }

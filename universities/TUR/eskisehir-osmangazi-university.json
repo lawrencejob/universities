@@ -1,23 +1,22 @@
 {
   "id": "eskisehir-osmangazi-university",
-  "name": "Eskisehir Osmangazi University",
-  "shortName": "ESOGU",
-  "web": "https://ogu.edu.tr",
-  "founded": "1993",
-  "approximatePopulaton": 30533,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.75241,
-    30.49006
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "Eskişehir Osmangazi University",
+  "nameLocal": "Eskişehir Osmangazi Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Eskişehir, Turkey",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Eskişehir\n26480",
+  "city": "geon:315202",
+  "region": "eunuts3:TR412",
+  "coord": [
+    39.75041,
+    30.485291
+  ],
+  "founded": "1993",
+  "web": "https://www.ogu.edu.tr/en",
+  "references": [
+    "eter:TR0041",
+    "ror:https://ror.org/01dzjez04",
+    "whed:IAU-004824"
+  ],
+  "approximatePopulation": 29606,
+  "shortName": "ESOGU"
 }

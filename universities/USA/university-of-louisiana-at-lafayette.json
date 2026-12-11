@@ -1,0 +1,20 @@
+{
+  "id": "university-of-louisiana-at-lafayette",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Louisiana at Lafayette",
+  "address": "104 University Circle\nLafayette\nLA\n70503",
+  "city": "geon:4330145",
+  "coord": [
+    30.212191,
+    -92.020165
+  ],
+  "alternativeNames": [
+    "UL Lafayette"
+  ],
+  "web": "www.louisiana.edu/",
+  "system": "university-of-louisiana-system-122040",
+  "references": [
+    "usunitid:160658",
+    "opeid:00203100"
+  ]
+}

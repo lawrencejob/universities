@@ -1,0 +1,19 @@
+{
+  "id": "hbsovsns",
+  "name": "Higher Business School of Vocational Studies - Novi Sad",
+  "nameLocal": "Visoka poslovna škola strukovnih studija u Novom Sadu",
+  "countryIsoAlpha3": "SRB",
+  "address": "Novi Sad\n21000",
+  "city": "geon:3194360",
+  "region": "eunuts3:RS123",
+  "coord": [
+    45.244661,
+    19.851044
+  ],
+  "founded": "1959",
+  "web": "http://www.vps.ns.ac.rs/en/home/",
+  "references": [
+    "eter:RS0032"
+  ],
+  "approximatePopulation": 1124
+}

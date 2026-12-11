@@ -1,0 +1,43 @@
+{
+  "id": "music-conservatory-of-lecce-tito-schipa",
+  "name": "Music Conservatory of LECCE \"Tito Schipa\"",
+  "nameLocal": "Conservatorio di LECCE \"Tito Schipa\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Lecce\n73100",
+  "city": "geon:3174953",
+  "region": "eunuts3:ITF45",
+  "coord": [
+    40.348496,
+    18.189757
+  ],
+  "founded": "1970",
+  "web": "http://www.conservatoriolecce.it",
+  "references": [
+    "eter:IT0166",
+    "ror:https://ror.org/03t9v7a05"
+  ],
+  "approximatePopulation": 380,
+  "campuses": [
+    {
+      "id": "lecce",
+      "type": "primary",
+      "name": "Lecce",
+      "city": "geon:3174953",
+      "coord": [
+        40.348496,
+        18.189757
+      ],
+      "region": "eunuts3:ITF45"
+    },
+    {
+      "id": "messapica",
+      "name": "Messapica",
+      "city": "geon:3179218",
+      "region": "eunuts3:ITF44",
+      "coord": [
+        40.643322,
+        17.517551
+      ]
+    }
+  ]
+}

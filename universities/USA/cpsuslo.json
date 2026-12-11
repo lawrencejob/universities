@@ -1,0 +1,20 @@
+{
+  "id": "cpsuslo",
+  "countryIsoAlpha3": "USA",
+  "name": "California Polytechnic State University-San Luis Obispo",
+  "address": "1 Grand Ave.\nSan Luis Obispo\nCA\n93407",
+  "city": "geon:5392323",
+  "coord": [
+    35.299513,
+    -120.657311
+  ],
+  "alternativeNames": [
+    "Cal Poly"
+  ],
+  "web": "calpoly.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110422",
+    "opeid:00114300"
+  ]
+}

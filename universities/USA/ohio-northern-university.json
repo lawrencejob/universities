@@ -1,0 +1,20 @@
+{
+  "id": "ohio-northern-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio Northern University",
+  "address": "525 S. Main St\nAda\nOH\n45810-1599",
+  "city": "geon:5145374",
+  "coord": [
+    40.7662,
+    -83.827441
+  ],
+  "alternativeNames": [
+    "Northern",
+    "ONU"
+  ],
+  "web": "www.onu.edu/",
+  "references": [
+    "usunitid:204635",
+    "opeid:00308900"
+  ]
+}

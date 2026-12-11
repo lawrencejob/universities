@@ -1,0 +1,21 @@
+{
+  "id": "leibniz-fachhochschule-hannover-priv-fh",
+  "name": "Leibniz - Fachhochschule Hannover (Priv. FH)",
+  "nameLocal": "Leibniz - Fachhochschule Hannover (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hannover\n30539",
+  "city": "geon:2910831",
+  "region": "eunuts3:DE929",
+  "coord": [
+    52.321475,
+    9.818797
+  ],
+  "founded": "2011",
+  "web": "http://www.leibniz-fh.de/",
+  "references": [
+    "eter:DE0439",
+    "ror:https://ror.org/0304hq317",
+    "whed:IAU-023140"
+  ],
+  "approximatePopulation": 593
+}

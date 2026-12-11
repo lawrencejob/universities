@@ -1,0 +1,19 @@
+{
+  "id": "new-jersey-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "New Jersey Institute of Technology",
+  "address": "University Heights\nNewark\nNJ\n07102",
+  "city": "geon:5101798",
+  "coord": [
+    40.741997,
+    -74.177113
+  ],
+  "alternativeNames": [
+    "NJIT"
+  ],
+  "web": "www.njit.edu/",
+  "references": [
+    "usunitid:185828",
+    "opeid:00262100"
+  ]
+}

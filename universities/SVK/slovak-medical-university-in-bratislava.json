@@ -1,0 +1,44 @@
+{
+  "id": "slovak-medical-university-in-bratislava",
+  "name": "Slovak Medical University in Bratislava",
+  "nameLocal": "Slovenská Zdravotnícka Univerzita v Bratislave",
+  "countryIsoAlpha3": "SVK",
+  "address": "Bratislava\n833 03",
+  "city": "geon:3060972",
+  "region": "eunuts3:SK010",
+  "coord": [
+    48.168501,
+    17.086746
+  ],
+  "founded": "2002",
+  "web": "http://eng.szu.sk",
+  "references": [
+    "eter:SK0010",
+    "ror:https://ror.org/040mc4x48"
+  ],
+  "approximatePopulation": 2062,
+  "shortName": "SZU",
+  "campuses": [
+    {
+      "id": "bratislava",
+      "type": "primary",
+      "name": "Bratislava",
+      "city": "geon:3060972",
+      "coord": [
+        48.168501,
+        17.086746
+      ],
+      "region": "eunuts3:SK010"
+    },
+    {
+      "id": "banska-bystrica",
+      "name": "Banská Bystrica",
+      "city": "geon:3061186",
+      "region": "eunuts3:SK032",
+      "coord": [
+        48.714553,
+        19.132499
+      ]
+    }
+  ]
+}

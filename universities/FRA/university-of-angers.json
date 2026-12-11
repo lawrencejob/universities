@@ -1,0 +1,21 @@
+{
+  "id": "university-of-angers",
+  "name": "University of Angers",
+  "nameLocal": "Université d'Angers",
+  "countryIsoAlpha3": "FRA",
+  "address": "Angers\n49035",
+  "city": "geon:3037656",
+  "region": "eunuts3:FRG02",
+  "coord": [
+    47.4770921719,
+    -0.549936885083
+  ],
+  "founded": "1971",
+  "web": "http://www.univ-angers.fr/",
+  "references": [
+    "eter:FR0099",
+    "ror:https://ror.org/04yrqp957",
+    "whed:IAU-019545"
+  ],
+  "approximatePopulation": 24192
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rostock-university-of-music-and-drama",
+  "name": "Rostock University of Music and Drama",
+  "nameLocal": "Hochschule für Musik und Theater, Rostock",
+  "countryIsoAlpha3": "DEU",
+  "address": "Rostock\n18055",
+  "city": "geon:2844588",
+  "region": "eunuts3:DE803",
+  "coord": [
+    54.091286,
+    12.144707
+  ],
+  "founded": "1994",
+  "web": "http://www.hmt-rostock.de",
+  "references": [
+    "eter:DE0160",
+    "ror:https://ror.org/031yv7164",
+    "whed:IAU-007424"
+  ],
+  "approximatePopulation": 522,
+  "shortName": "HMT Rostock"
+}

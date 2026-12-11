@@ -1,0 +1,17 @@
+{
+  "id": "university-of-north-texas-system",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Texas System",
+  "address": "1901 Main Street\nDallas\nTX\n75201",
+  "city": "geon:4684888",
+  "coord": [
+    32.78176,
+    -96.795217
+  ],
+  "web": "untsystem.unt.edu/",
+  "system": "uonts-148080",
+  "references": [
+    "usunitid:443711",
+    "opeid:00359400"
+  ]
+}

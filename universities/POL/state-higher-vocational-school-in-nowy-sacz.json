@@ -1,0 +1,21 @@
+{
+  "id": "state-higher-vocational-school-in-nowy-sacz",
+  "name": "State Higher Vocational School in Nowy Sącz",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa w Nowym Sączu",
+  "countryIsoAlpha3": "POL",
+  "address": "Nowy Sącz\n33-300",
+  "city": "geon:763534",
+  "region": "eunuts3:PL218",
+  "coord": [
+    49.617035,
+    20.695914
+  ],
+  "founded": "1998",
+  "web": "http://www.pwsz-ns.edu.pl/",
+  "references": [
+    "eter:PL0112",
+    "ror:https://ror.org/04e2ggq49",
+    "whed:IAU-013359"
+  ],
+  "approximatePopulation": 3234
+}

@@ -1,0 +1,19 @@
+{
+  "id": "chestnut-hill-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Chestnut Hill College",
+  "address": "9601 Germantown Ave\nPhiladelphia\nPA\n19118-2693",
+  "city": "geon:4560349",
+  "coord": [
+    40.08678,
+    -75.228742
+  ],
+  "alternativeNames": [
+    "CHC"
+  ],
+  "web": "www.chc.edu/",
+  "references": [
+    "usunitid:211583",
+    "opeid:00324500"
+  ]
+}

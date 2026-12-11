@@ -1,0 +1,22 @@
+{
+  "id": "hertie-school-of-governance",
+  "name": "Hertie School of Governance",
+  "nameLocal": "Hertie School of Governance Berlin (Priv. wiss. H)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10117",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.51281,
+    13.389274
+  ],
+  "founded": "2003",
+  "web": "http://www.hertie-school.org",
+  "references": [
+    "eter:DE0034",
+    "ror:https://ror.org/0473a4773",
+    "whed:IAU-007193",
+    "eualliance:INT6004"
+  ],
+  "approximatePopulation": 590
+}

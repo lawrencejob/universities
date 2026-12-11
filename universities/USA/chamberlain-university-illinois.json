@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-illinois",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Illinois",
+  "address": "1221 N. Swift Road\nAddison\nIL\n60101",
+  "city": "geon:4887398",
+  "coord": [
+    41.949727,
+    -88.038558
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Addison Chamberlain College of Nursing-Chicago Chamberlain College of Nursing-Tinley Park"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:454227",
+    "opeid:00638500"
+  ]
+}

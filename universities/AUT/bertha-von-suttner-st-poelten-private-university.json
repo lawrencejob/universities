@@ -1,0 +1,19 @@
+{
+  "id": "bertha-von-suttner-st-poelten-private-university",
+  "name": "Bertha von Suttner St. Pölten Private University",
+  "nameLocal": "Bertha von Suttner Privatuniversität",
+  "countryIsoAlpha3": "AUT",
+  "address": "St. Pölten\n3100",
+  "city": "geon:2766429",
+  "region": "eunuts3:AT123",
+  "coord": [
+    48.2054,
+    15.6183
+  ],
+  "founded": "2018",
+  "web": "https://www.suttneruni.at/de",
+  "references": [
+    "eter:AT0804"
+  ],
+  "approximatePopulation": 63
+}

@@ -1,0 +1,21 @@
+{
+  "id": "lauder-business-school",
+  "name": "Lauder Business School",
+  "nameLocal": "Lauder Business School",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1190",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.242678,
+    16.352458
+  ],
+  "founded": "2003",
+  "web": "http://www.lbs.ac.at/",
+  "references": [
+    "eter:AT0059",
+    "ror:https://ror.org/05v1baa28",
+    "whed:IAU-010868"
+  ],
+  "approximatePopulation": 362
+}

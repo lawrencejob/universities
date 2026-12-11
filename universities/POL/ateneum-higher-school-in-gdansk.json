@@ -1,0 +1,21 @@
+{
+  "id": "ateneum-higher-school-in-gdansk",
+  "name": "\"Ateneum\" Higher School in Gdańsk",
+  "nameLocal": "Ateneum - Szkoła Wyższa w Gdańsku",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdańsk\n80-855",
+  "city": "geon:3099434",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.35995,
+    18.64328
+  ],
+  "founded": "2004",
+  "web": "http://www.ateneum.edu.pl",
+  "references": [
+    "eter:PL0042",
+    "ror:https://ror.org/014anrn41",
+    "whed:IAU-001256"
+  ],
+  "approximatePopulation": 1633
+}

@@ -1,0 +1,22 @@
+{
+  "id": "frankfurt-university-of-applied-sciences",
+  "name": "Frankfurt University of Applied Sciences",
+  "nameLocal": "Frankfurt University of Applied Sciences",
+  "countryIsoAlpha3": "DEU",
+  "address": "Frankfurt am Main\n60318",
+  "city": "geon:2925533",
+  "region": "eunuts3:DE712",
+  "coord": [
+    50.128697,
+    8.691678
+  ],
+  "founded": "1971",
+  "web": "https://www.frankfurt-university.de/en/",
+  "references": [
+    "eter:DE0283",
+    "ror:https://ror.org/02r625m11",
+    "whed:IAU-004939"
+  ],
+  "approximatePopulation": 15653,
+  "shortName": "FRA-UAS"
+}

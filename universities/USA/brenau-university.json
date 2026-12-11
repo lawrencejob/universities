@@ -1,0 +1,16 @@
+{
+  "id": "brenau-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Brenau University",
+  "address": "500 Washington Street SE\nGainesville\nGA\n30501-3668",
+  "city": "geon:4196586",
+  "coord": [
+    34.303117,
+    -83.821513
+  ],
+  "web": "www.brenau.edu/",
+  "references": [
+    "usunitid:139199",
+    "opeid:00155600"
+  ]
+}

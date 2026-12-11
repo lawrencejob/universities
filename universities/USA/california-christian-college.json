@@ -1,0 +1,16 @@
+{
+  "id": "california-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "California Christian College",
+  "address": "5364 E. Belmont Avenue\nFresno\nCA\n93727",
+  "city": "geon:5350937",
+  "coord": [
+    36.749366,
+    -119.711123
+  ],
+  "web": "www.calchristiancollege.edu/",
+  "references": [
+    "usunitid:110918",
+    "opeid:00884400"
+  ]
+}

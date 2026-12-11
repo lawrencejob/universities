@@ -1,0 +1,17 @@
+{
+  "id": "south-university-austin",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-Austin",
+  "address": "1220 West Louis Henna Boulevard\nRound Rock\nTX\n78681-2300",
+  "city": "geon:4724129",
+  "coord": [
+    30.479474,
+    -97.689972
+  ],
+  "web": "www.southuniversity.edu/austin#location=Austin, TX",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:480073",
+    "opeid:01303915"
+  ]
+}

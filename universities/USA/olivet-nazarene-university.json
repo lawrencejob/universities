@@ -1,0 +1,16 @@
+{
+  "id": "olivet-nazarene-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Olivet Nazarene University",
+  "address": "One University Avenue\nBourbonnais\nIL\n60914-2271",
+  "city": "geon:4885342",
+  "coord": [
+    41.155237,
+    -87.875165
+  ],
+  "web": "www.olivet.edu/",
+  "references": [
+    "usunitid:147828",
+    "opeid:00174100"
+  ]
+}

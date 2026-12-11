@@ -1,0 +1,55 @@
+{
+  "id": "university-of-bari-aldo-moro",
+  "name": "University of Bari Aldo Moro",
+  "nameLocal": "Università degli Studi di BARI ALDO MORO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bari\n70121",
+  "city": "geon:3182351",
+  "region": "eunuts3:ITF47",
+  "coord": [
+    41.120639,
+    16.868435
+  ],
+  "founded": "1925",
+  "web": "http://www.uniba.it",
+  "references": [
+    "eter:IT0005",
+    "ror:https://ror.org/027ynra39",
+    "whed:IAU-018768"
+  ],
+  "approximatePopulation": 44364,
+  "shortName": "UNIBA",
+  "campuses": [
+    {
+      "id": "bari",
+      "type": "primary",
+      "name": "Bari",
+      "city": "geon:3182351",
+      "coord": [
+        41.120639,
+        16.868435
+      ],
+      "region": "eunuts3:ITF47"
+    },
+    {
+      "id": "taranto",
+      "name": "Taranto",
+      "city": "geon:3165926",
+      "region": "eunuts3:ITF48",
+      "coord": [
+        40.474292,
+        17.234036
+      ]
+    },
+    {
+      "id": "brindisi",
+      "name": "Brindisi",
+      "city": "geon:3181528",
+      "region": "eunuts3:ITF44",
+      "coord": [
+        40.644458,
+        17.938622
+      ]
+    }
+  ]
+}

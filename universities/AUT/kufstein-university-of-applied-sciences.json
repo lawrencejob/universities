@@ -1,0 +1,21 @@
+{
+  "id": "kufstein-university-of-applied-sciences",
+  "name": "Kufstein University of Applied Sciences",
+  "nameLocal": "FHS Kufstein Tirol Bildungs GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Kufstein\n6330",
+  "city": "geon:2773300",
+  "region": "eunuts3:AT335",
+  "coord": [
+    47.584095,
+    12.173451
+  ],
+  "founded": "1997",
+  "web": "http://www.fh-kufstein.ac.at/",
+  "references": [
+    "eter:AT0056",
+    "ror:https://ror.org/04r1x2k35",
+    "whed:IAU-004953"
+  ],
+  "approximatePopulation": 1872
+}

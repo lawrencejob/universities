@@ -1,0 +1,19 @@
+{
+  "id": "university-of-the-virgin-islands",
+  "countryIsoAlpha3": "USA",
+  "name": "University of the Virgin Islands",
+  "address": "2 John Brewers Bay\nCharlotte Amalie\nVI\n00802-9990",
+  "city": "Charlotte Amalie",
+  "coord": [
+    18.344193,
+    -64.972866
+  ],
+  "alternativeNames": [
+    "UVI"
+  ],
+  "web": "www.uvi.edu/",
+  "references": [
+    "usunitid:243665",
+    "opeid:00394600"
+  ]
+}

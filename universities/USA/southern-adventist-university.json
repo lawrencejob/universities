@@ -1,0 +1,16 @@
+{
+  "id": "southern-adventist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Adventist University",
+  "address": "4881 Taylor Cir\nCollegedale\nTN\n37315-0370",
+  "city": "geon:4614720",
+  "coord": [
+    35.048254,
+    -85.052088
+  ],
+  "web": "www.southern.edu/",
+  "references": [
+    "usunitid:221661",
+    "opeid:00351800"
+  ]
+}

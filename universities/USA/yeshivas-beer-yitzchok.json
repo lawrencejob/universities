@@ -1,0 +1,16 @@
+{
+  "id": "yeshivas-beer-yitzchok",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshivas Be'er Yitzchok",
+  "address": "1391 North Ave\nElizabeth\nNJ\n07208",
+  "city": "geon:5097598",
+  "coord": [
+    40.682465,
+    -74.213255
+  ],
+  "web": "https://yeshivasbeeryitzchok.org/",
+  "references": [
+    "usunitid:451370",
+    "opeid:04123400"
+  ]
+}

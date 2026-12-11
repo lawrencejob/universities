@@ -1,0 +1,17 @@
+{
+  "id": "northern-vermont-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northern Vermont University",
+  "address": "337 College Hill\nJohnson\nVT\n05656-9464",
+  "city": "Johnson",
+  "coord": [
+    44.641736,
+    -72.671154
+  ],
+  "web": "www.northernvermont.edu/",
+  "system": "vermont-state-colleges-150010",
+  "references": [
+    "usunitid:230913",
+    "opeid:00368800"
+  ]
+}

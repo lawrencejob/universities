@@ -1,0 +1,19 @@
+{
+  "id": "clark-atlanta-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Clark Atlanta University",
+  "address": "223 James P Brawley Drive, SW\nAtlanta\nGA\n30314-4391",
+  "city": "geon:4180439",
+  "coord": [
+    33.747628,
+    -84.412584
+  ],
+  "alternativeNames": [
+    "CAU"
+  ],
+  "web": "www.cau.edu/",
+  "references": [
+    "usunitid:138947",
+    "opeid:00155900"
+  ]
+}

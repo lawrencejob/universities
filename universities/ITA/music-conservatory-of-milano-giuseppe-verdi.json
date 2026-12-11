@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-milano-giuseppe-verdi",
+  "name": "Music Conservatory of MILANO \"Giuseppe Verdi\"",
+  "nameLocal": "Conservatorio di MILANO \"Giuseppe Verdi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20122",
+  "city": "geon:3173435",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.465061,
+    9.2031
+  ],
+  "founded": "1807",
+  "web": "http://www.consmilano.it/",
+  "references": [
+    "eter:IT0170",
+    "ror:https://ror.org/03pbxrn39"
+  ],
+  "approximatePopulation": 1476
+}

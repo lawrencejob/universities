@@ -1,0 +1,21 @@
+{
+  "id": "yasar-university",
+  "name": "Yaşar University",
+  "nameLocal": "Yaşar Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İzmir\n35100",
+  "city": "geon:311046",
+  "region": "eunuts3:TR310",
+  "coord": [
+    38.454768,
+    27.20179
+  ],
+  "founded": "2001",
+  "web": "https://www.yasar.edu.tr/en/",
+  "references": [
+    "eter:TR0162",
+    "ror:https://ror.org/00dz1eb96",
+    "whed:IAU-021679"
+  ],
+  "approximatePopulation": 8280
+}

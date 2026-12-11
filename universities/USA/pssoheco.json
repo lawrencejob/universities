@@ -1,0 +1,17 @@
+{
+  "id": "pssoheco",
+  "countryIsoAlpha3": "USA",
+  "name": "Pennsylvania State System of Higher Education-Central Office",
+  "address": "2986 N 2nd St Dixon Univ Center\nHarrisburg\nPA\n17110",
+  "city": "geon:5192726",
+  "coord": [
+    40.294887,
+    -76.904363
+  ],
+  "web": "www.passhe.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:214661",
+    "opeid:00331400"
+  ]
+}

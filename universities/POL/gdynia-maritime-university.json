@@ -1,0 +1,21 @@
+{
+  "id": "gdynia-maritime-university",
+  "name": "Gdynia Maritime University",
+  "nameLocal": "Uniwersytet Morski w Gdyni",
+  "countryIsoAlpha3": "POL",
+  "address": "Gdynia\n81-225",
+  "city": "geon:3099424",
+  "region": "eunuts3:PL633",
+  "coord": [
+    54.526426,
+    18.511658
+  ],
+  "founded": "1920",
+  "web": "http://www.umg.edu.pl/en/",
+  "references": [
+    "eter:PL0011",
+    "ror:https://ror.org/02vscf791",
+    "whed:IAU-000644"
+  ],
+  "approximatePopulation": 3973
+}

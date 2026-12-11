@@ -1,0 +1,16 @@
+{
+  "id": "piedmont-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Piedmont University",
+  "address": "1021 Central Ave\nDemorest\nGA\n30535-0010",
+  "city": "Demorest",
+  "coord": [
+    34.566042,
+    -83.542126
+  ],
+  "web": "https://www.piedmont.edu/",
+  "references": [
+    "usunitid:140818",
+    "opeid:00158800"
+  ]
+}

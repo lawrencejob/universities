@@ -1,0 +1,16 @@
+{
+  "id": "manhattan-school-of-music",
+  "countryIsoAlpha3": "USA",
+  "name": "Manhattan School of Music",
+  "address": "130 Claremont Avenue\nNew York\nNY\n10027",
+  "city": "geon:5128581",
+  "coord": [
+    40.812312,
+    -73.961334
+  ],
+  "web": "www.msmnyc.edu/",
+  "references": [
+    "usunitid:192712",
+    "opeid:00275900"
+  ]
+}

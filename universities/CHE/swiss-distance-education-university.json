@@ -1,0 +1,54 @@
+{
+  "id": "swiss-distance-education-university",
+  "name": "Swiss Distance Education University",
+  "nameLocal": "Universitäre Fernstudien Schweiz",
+  "countryIsoAlpha3": "CHE",
+  "address": "Brig\n3900",
+  "city": "geon:2659510",
+  "region": "eunuts3:CH012",
+  "coord": [
+    46.317939,
+    7.983149
+  ],
+  "founded": "1992",
+  "web": "http://www.fernuni.ch",
+  "references": [
+    "eter:CH0035",
+    "whed:IAU-027247"
+  ],
+  "approximatePopulation": 1943,
+  "shortName": "FernUni Schweiz",
+  "campuses": [
+    {
+      "id": "brig",
+      "type": "primary",
+      "name": "Brig",
+      "city": "geon:2659510",
+      "coord": [
+        46.317939,
+        7.983149
+      ],
+      "region": "eunuts3:CH012"
+    },
+    {
+      "id": "pfaeffikon",
+      "name": "Pfäffikon",
+      "city": "geon:2659220",
+      "region": "eunuts3:CH063",
+      "coord": [
+        47.202251,
+        8.790215
+      ]
+    },
+    {
+      "id": "sierre",
+      "name": "Sierre",
+      "city": "geon:2658606",
+      "region": "eunuts3:CH012",
+      "coord": [
+        46.282759,
+        7.538199
+      ]
+    }
+  ]
+}

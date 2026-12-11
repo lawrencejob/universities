@@ -1,0 +1,22 @@
+{
+  "id": "ism-university-of-management-and-economics-jsc",
+  "name": "ISM University of Management and Economics, JSC",
+  "nameLocal": "ISM Vadybos ir ekonomikos universitetas, UAB",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n01305",
+  "city": "geon:593116",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.674991,
+    25.287609
+  ],
+  "founded": "1999",
+  "web": "http://www.ism.lt",
+  "references": [
+    "eter:LT0018",
+    "ror:https://ror.org/05rky1t53",
+    "whed:IAU-009647"
+  ],
+  "approximatePopulation": 1670,
+  "shortName": "ISM"
+}

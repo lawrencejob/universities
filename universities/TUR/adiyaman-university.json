@@ -1,0 +1,22 @@
+{
+  "id": "adiyaman-university",
+  "name": "Adıyaman University",
+  "nameLocal": "Adıyaman Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Adıyaman\n02040",
+  "city": "geon:325330",
+  "region": "eunuts3:TRC12",
+  "coord": [
+    37.743872,
+    38.231285
+  ],
+  "founded": "2006",
+  "web": "https://adiyaman.edu.tr/EN",
+  "references": [
+    "eter:TR0004",
+    "ror:https://ror.org/02s4gkg68",
+    "whed:IAU-000127"
+  ],
+  "approximatePopulation": 18733,
+  "shortName": "ADYÜ"
+}

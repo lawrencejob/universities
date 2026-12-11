@@ -1,0 +1,16 @@
+{
+  "id": "galen-college-of-nursing-cincinnati",
+  "countryIsoAlpha3": "USA",
+  "name": "Galen College of Nursing-Cincinnati",
+  "address": "100 E Business Way Ste 200\nCincinnati\nOH\n45241",
+  "city": "geon:4508722",
+  "coord": [
+    39.283693,
+    -84.365946
+  ],
+  "web": "www.galencollege.edu/cincinnati",
+  "references": [
+    "usunitid:452948",
+    "opeid:03083703"
+  ]
+}

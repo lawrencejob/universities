@@ -1,0 +1,22 @@
+{
+  "id": "college-of-staten-island-cuny",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Staten Island CUNY",
+  "address": "2800 Victory Blvd\nStaten Island\nNY\n10314",
+  "city": "geon:5128581",
+  "coord": [
+    40.601831,
+    -74.14849
+  ],
+  "alternativeNames": [
+    "Staten Island",
+    "CSI",
+    "College of Staten Island"
+  ],
+  "web": "www.csi.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190558",
+    "opeid:00269800"
+  ]
+}

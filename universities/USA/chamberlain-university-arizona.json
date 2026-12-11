@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-arizona",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Arizona",
+  "address": "2149 W. Dunlap Avenue\nPhoenix\nAZ\n85021",
+  "city": "geon:5308655",
+  "coord": [
+    33.565758,
+    -112.104601
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing�Phoenix"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:454245",
+    "opeid:00638503"
+  ]
+}

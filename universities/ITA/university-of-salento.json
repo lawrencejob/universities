@@ -1,0 +1,45 @@
+{
+  "id": "university-of-salento",
+  "name": "University of Salento",
+  "nameLocal": "Università del SALENTO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Lecce\n73100",
+  "city": "geon:3174953",
+  "region": "eunuts3:ITF45",
+  "coord": [
+    40.349579,
+    18.16723
+  ],
+  "founded": "1959",
+  "web": "http://www.unile.it",
+  "references": [
+    "eter:IT0030",
+    "ror:https://ror.org/03fc1k060",
+    "whed:IAU-018811"
+  ],
+  "approximatePopulation": 18507,
+  "shortName": "UNILE",
+  "campuses": [
+    {
+      "id": "lecce",
+      "type": "primary",
+      "name": "Lecce",
+      "city": "geon:3174953",
+      "coord": [
+        40.349579,
+        18.16723
+      ],
+      "region": "eunuts3:ITF45"
+    },
+    {
+      "id": "salento",
+      "name": "Salento",
+      "city": "geon:3181528",
+      "region": "eunuts3:ITF44",
+      "coord": [
+        40.587362,
+        17.84995
+      ]
+    }
+  ]
+}

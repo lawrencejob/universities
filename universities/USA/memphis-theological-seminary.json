@@ -1,0 +1,16 @@
+{
+  "id": "memphis-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Memphis Theological Seminary",
+  "address": "168 East Parkway South\nMemphis\nTN\n38104",
+  "city": "geon:4641239",
+  "coord": [
+    35.13311,
+    -89.982653
+  ],
+  "web": "www.memphisseminary.edu/",
+  "references": [
+    "usunitid:220871",
+    "opeid:01052900"
+  ]
+}

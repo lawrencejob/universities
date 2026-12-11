@@ -1,0 +1,16 @@
+{
+  "id": "benedict-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Benedict College",
+  "address": "1600 Harden Street\nColumbia\nSC\n29204-1086",
+  "city": "geon:4575352",
+  "coord": [
+    34.012941,
+    -81.020403
+  ],
+  "web": "www.benedict.edu/",
+  "references": [
+    "usunitid:217721",
+    "opeid:00342000"
+  ]
+}

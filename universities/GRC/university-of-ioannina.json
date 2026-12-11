@@ -1,0 +1,65 @@
+{
+  "id": "university-of-ioannina",
+  "name": "University of Ioannina",
+  "nameLocal": "Πανεπιστήμιο Ιωαννίνων",
+  "countryIsoAlpha3": "GRC",
+  "address": "Ioannina\n45110",
+  "city": "geon:261779",
+  "region": "eunuts3:EL543",
+  "coord": [
+    39.615859,
+    20.84509
+  ],
+  "founded": "1970",
+  "web": "http://www.uoi.gr/gr/",
+  "references": [
+    "eter:GR0018",
+    "ror:https://ror.org/01qg3j183",
+    "whed:IAU-013319"
+  ],
+  "approximatePopulation": 27794,
+  "shortName": "UOI",
+  "campuses": [
+    {
+      "id": "ioannina",
+      "type": "primary",
+      "name": "Ioannina",
+      "city": "geon:261779",
+      "coord": [
+        39.615859,
+        20.84509
+      ],
+      "region": "eunuts3:EL543"
+    },
+    {
+      "id": "arta",
+      "name": "Arta",
+      "city": "geon:264559",
+      "region": "eunuts3:EL541",
+      "coord": [
+        39.121454,
+        20.94566
+      ]
+    },
+    {
+      "id": "igoumenitsa",
+      "name": "Igoumenitsa",
+      "city": "geon:261807",
+      "region": "eunuts3:EL542",
+      "coord": [
+        39.510876,
+        20.257379
+      ]
+    },
+    {
+      "id": "ioannina2",
+      "name": "Ioannina",
+      "city": "geon:261779",
+      "region": "eunuts3:EL543",
+      "coord": [
+        39.621675,
+        20.859943
+      ]
+    }
+  ]
+}

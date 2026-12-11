@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "queens-university-belfast",
   "name": "Queen's University Belfast",
   "shortName": "QUB",
   "web": "https://qub.ac.uk",
   "founded": "1908",
-  "approximatePopulaton": 19690,
+  "approximatePopulation": 19690,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     54.58438,
     -5.93408
   ],
-  "city": "belfast",
+  "city": "geon:2655984",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",

@@ -1,0 +1,19 @@
+{
+  "id": "eastern-oregon-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Oregon University",
+  "address": "One University Blvd\nLa Grande\nOR\n97850",
+  "city": "geon:5735537",
+  "coord": [
+    45.319795,
+    -118.092495
+  ],
+  "alternativeNames": [
+    "EOU"
+  ],
+  "web": "www.eou.edu/",
+  "references": [
+    "usunitid:208646",
+    "opeid:00319300"
+  ]
+}

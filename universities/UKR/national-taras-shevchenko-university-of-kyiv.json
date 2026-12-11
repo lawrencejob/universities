@@ -4,7 +4,7 @@
   "shortName": "KNU",
   "web": "https://univ.kiev.ua",
   "founded": "1834",
-  "approximatePopulaton": 23687,
+  "approximatePopulation": 23687,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:703448"
 }

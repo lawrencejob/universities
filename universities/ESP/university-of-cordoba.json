@@ -1,0 +1,22 @@
+{
+  "id": "university-of-cordoba",
+  "name": "University of Cordoba",
+  "nameLocal": "Universidad de Córdoba",
+  "countryIsoAlpha3": "ESP",
+  "address": "Córdoba\n14000",
+  "city": "geon:2519240",
+  "region": "eunuts3:ES613",
+  "coord": [
+    37.884685,
+    -4.788526
+  ],
+  "founded": "1972",
+  "web": "http://www.uco.es",
+  "references": [
+    "eter:ES0003",
+    "ror:https://ror.org/05yc77b46",
+    "whed:IAU-017437"
+  ],
+  "approximatePopulation": 16699,
+  "shortName": "UCO"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "simpson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Simpson University",
+  "address": "2211 College View Drive\nRedding\nCA\n96003-8606",
+  "city": "geon:5570160",
+  "coord": [
+    40.61334,
+    -122.332981
+  ],
+  "web": "www.simpsonu.edu/",
+  "references": [
+    "usunitid:123457",
+    "opeid:00129100"
+  ]
+}

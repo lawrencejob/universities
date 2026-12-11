@@ -1,0 +1,22 @@
+{
+  "id": "liepaja-university",
+  "name": "Liepaja University",
+  "nameLocal": "Liepajas Universitate",
+  "countryIsoAlpha3": "LVA",
+  "address": "Liepaja\nLV-3401",
+  "city": "geon:457954",
+  "region": "eunuts3:LV003",
+  "coord": [
+    56.508792,
+    21.010317
+  ],
+  "founded": "1954",
+  "web": "http://www.liepu.lv",
+  "references": [
+    "eter:LV0006",
+    "ror:https://ror.org/01gzemj61",
+    "whed:IAU-010958"
+  ],
+  "approximatePopulation": 1188,
+  "shortName": "LiepU"
+}

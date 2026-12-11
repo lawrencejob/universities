@@ -1,0 +1,20 @@
+{
+  "id": "valparaiso-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Valparaiso University",
+  "address": "US Highway 30 and Sturdy Road\nValparaiso\nIN\n46383",
+  "city": "geon:4927537",
+  "coord": [
+    41.462239,
+    -87.040172
+  ],
+  "alternativeNames": [
+    "Valpo",
+    "VU"
+  ],
+  "web": "https://www.valpo.edu/",
+  "references": [
+    "usunitid:152600",
+    "opeid:00184200"
+  ]
+}

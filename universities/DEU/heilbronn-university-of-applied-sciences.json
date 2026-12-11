@@ -1,0 +1,55 @@
+{
+  "id": "heilbronn-university-of-applied-sciences",
+  "name": "Heilbronn University of Applied Sciences",
+  "nameLocal": "Hochschule Heilbronn",
+  "countryIsoAlpha3": "DEU",
+  "address": "Heilbronn\n74081",
+  "city": "geon:2907669",
+  "region": "eunuts3:DE117",
+  "coord": [
+    49.122144,
+    9.21121
+  ],
+  "founded": "1961",
+  "web": "http://www.hs-heilbronn.de",
+  "references": [
+    "eter:DE0190",
+    "ror:https://ror.org/04g5gcg95",
+    "whed:IAU-007439"
+  ],
+  "approximatePopulation": 8650,
+  "shortName": "HHN",
+  "campuses": [
+    {
+      "id": "heilbronn",
+      "type": "primary",
+      "name": "Heilbronn",
+      "city": "geon:2907669",
+      "coord": [
+        49.122144,
+        9.21121
+      ],
+      "region": "eunuts3:DE117"
+    },
+    {
+      "id": "kuenzelsau",
+      "name": "Künzelsau",
+      "city": "geon:2882439",
+      "region": "eunuts3:DE119",
+      "coord": [
+        49.275393,
+        9.711935
+      ]
+    },
+    {
+      "id": "schwaebisch-hall",
+      "name": "Schwäbisch Hall",
+      "city": "geon:2835481",
+      "region": "eunuts3:DE11A",
+      "coord": [
+        49.112674,
+        9.744006
+      ]
+    }
+  ]
+}

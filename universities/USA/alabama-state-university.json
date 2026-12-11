@@ -1,0 +1,16 @@
+{
+  "id": "alabama-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Alabama State University",
+  "address": "915 S Jackson Street\nMontgomery\nAL\n36104-0271",
+  "city": "geon:4076784",
+  "coord": [
+    32.364317,
+    -86.295677
+  ],
+  "web": "www.alasu.edu/",
+  "references": [
+    "usunitid:100724",
+    "opeid:00100500"
+  ]
+}

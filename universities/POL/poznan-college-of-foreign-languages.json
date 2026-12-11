@@ -1,0 +1,21 @@
+{
+  "id": "poznan-college-of-foreign-languages",
+  "name": "Poznań College of Foreign Languages",
+  "nameLocal": "Wyższa Szkoła Języków Obcych im. S.B. Lindego w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n61-575",
+  "city": "geon:3088171",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.398061,
+    16.922567
+  ],
+  "founded": "2000",
+  "web": "http://www.wsjo.pl/",
+  "references": [
+    "eter:PL0341",
+    "whed:IAU-021471"
+  ],
+  "approximatePopulation": 1164,
+  "shortName": "WSJO"
+}

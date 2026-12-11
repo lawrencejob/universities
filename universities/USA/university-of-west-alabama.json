@@ -1,0 +1,19 @@
+{
+  "id": "university-of-west-alabama",
+  "countryIsoAlpha3": "USA",
+  "name": "University of West Alabama",
+  "address": "Station One\nLivingston\nAL\n35470",
+  "city": "Livingston",
+  "coord": [
+    32.588132,
+    -88.186329
+  ],
+  "alternativeNames": [
+    "UWA"
+  ],
+  "web": "www.uwa.edu/",
+  "references": [
+    "usunitid:101587",
+    "opeid:00102400"
+  ]
+}

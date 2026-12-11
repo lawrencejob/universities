@@ -1,0 +1,16 @@
+{
+  "id": "saint-marys-university-of-minnesota",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Mary's University of Minnesota",
+  "address": "700 Terrace Heights\nWinona\nMN\n55987-1399",
+  "city": "geon:5053156",
+  "coord": [
+    44.044736,
+    -91.695449
+  ],
+  "web": "www.smumn.edu/",
+  "references": [
+    "usunitid:174817",
+    "opeid:00238000"
+  ]
+}

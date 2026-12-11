@@ -1,0 +1,22 @@
+{
+  "id": "police-academy-in-bratislava",
+  "name": "Police Academy in Bratislava",
+  "nameLocal": "Akadémia Policajného Zboru v Bratislave",
+  "countryIsoAlpha3": "SVK",
+  "address": "Rača\n835 17",
+  "city": "geon:3060972",
+  "region": "eunuts3:SK010",
+  "coord": [
+    48.201845,
+    17.166838
+  ],
+  "founded": "1992",
+  "web": "http://www.akademiapz.sk",
+  "references": [
+    "eter:SK0032",
+    "ror:https://ror.org/024ckfb15",
+    "whed:IAU-000655"
+  ],
+  "approximatePopulation": 1211,
+  "shortName": "APZ"
+}

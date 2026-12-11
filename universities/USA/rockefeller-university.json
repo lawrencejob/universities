@@ -1,23 +1,16 @@
 {
   "id": "rockefeller-university",
-  "name": "Rockefeller University",
-  "shortName": "RU",
-  "web": "https://rockefeller.edu",
-  "founded": "1901",
-  "approximatePopulaton": 231,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.76255,
-    -73.95568
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "New York City",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Rockefeller University",
+  "address": "1230 York Avenue\nNew York\nNY\n10065-6399",
+  "city": "geon:5128581",
+  "coord": [
+    40.762489,
+    -73.955198
+  ],
+  "web": "www.rockefeller.edu/",
+  "references": [
+    "usunitid:195049",
+    "opeid:00280700"
+  ]
 }

@@ -1,0 +1,19 @@
+{
+  "id": "trinity-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity University",
+  "address": "One Trinity Place\nSan Antonio\nTX\n78212-7200",
+  "city": "geon:4726206",
+  "coord": [
+    29.462682,
+    -98.48186
+  ],
+  "alternativeNames": [
+    "Trinity"
+  ],
+  "web": "https://new.trinity.edu/",
+  "references": [
+    "usunitid:229267",
+    "opeid:00364700"
+  ]
+}

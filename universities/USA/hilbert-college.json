@@ -1,0 +1,19 @@
+{
+  "id": "hilbert-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hilbert College",
+  "address": "5200 S Park Ave\nHamburg\nNY\n14075-1597",
+  "city": "geon:5110629",
+  "coord": [
+    42.75464,
+    -78.820257
+  ],
+  "alternativeNames": [
+    "Hilbert"
+  ],
+  "web": "www.hilbert.edu/",
+  "references": [
+    "usunitid:191621",
+    "opeid:00273500"
+  ]
+}

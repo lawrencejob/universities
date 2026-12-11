@@ -1,0 +1,16 @@
+{
+  "id": "relay-graduate-school-of-education",
+  "countryIsoAlpha3": "USA",
+  "name": "Relay Graduate School of Education",
+  "address": "25 Broadway, 3rd Fl\nNew York\nNY\n10004",
+  "city": "geon:5128581",
+  "coord": [
+    40.70563,
+    -74.013948
+  ],
+  "web": "www.relay.edu/",
+  "references": [
+    "usunitid:475033",
+    "opeid:04208600"
+  ]
+}

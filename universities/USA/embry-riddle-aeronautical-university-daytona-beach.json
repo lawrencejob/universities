@@ -1,0 +1,20 @@
+{
+  "id": "embry-riddle-aeronautical-university-daytona-beach",
+  "countryIsoAlpha3": "USA",
+  "name": "Embry-Riddle Aeronautical University-Daytona Beach",
+  "address": "1 Aerospace Blvd.\nDaytona Beach\nFL\n32114-3900",
+  "city": "geon:4152872",
+  "coord": [
+    29.189903,
+    -81.048367
+  ],
+  "alternativeNames": [
+    "Embry Riddle Aeronautical University-Daytona Beach"
+  ],
+  "web": "daytonabeach.erau.edu/",
+  "system": "eraui-200554",
+  "references": [
+    "usunitid:133553",
+    "opeid:00147900"
+  ]
+}

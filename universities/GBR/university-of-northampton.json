@@ -6,9 +6,11 @@
     52.271992,
     -0.883103
   ],
-  "city": "northampton",
+  "city": "geon:2641430",
   "address": "University Drive\nNorthampton\nNN1 5PH\nUnited Kingdom",
   "email": "study@northampton.ac.uk",
-  "UKPRN": "10007138",
-  "web": "https://www.northampton.ac.uk"
+  "web": "https://www.northampton.ac.uk",
+  "references": [
+    "ukprn:10007138"
+  ]
 }

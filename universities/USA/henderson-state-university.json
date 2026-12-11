@@ -1,0 +1,17 @@
+{
+  "id": "henderson-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Henderson State University",
+  "address": "1100 Henderson Street\nArkadelphia\nAR\n71999-0001",
+  "city": "geon:4099647",
+  "coord": [
+    34.128155,
+    -93.059703
+  ],
+  "web": "https://www.hsu.edu/",
+  "system": "asus-105010",
+  "references": [
+    "usunitid:107071",
+    "opeid:00109800"
+  ]
+}

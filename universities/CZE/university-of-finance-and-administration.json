@@ -1,0 +1,22 @@
+{
+  "id": "university-of-finance-and-administration",
+  "name": "University of Finance and Administration",
+  "nameLocal": "Vysoká škola finanční a správní, a.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n101 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.06228,
+    14.464862
+  ],
+  "founded": "2016",
+  "web": "https://www.vsfs.cz/",
+  "references": [
+    "eter:CZ0079",
+    "ror:https://ror.org/020ydms54",
+    "whed:IAU-021080"
+  ],
+  "approximatePopulation": 2722,
+  "shortName": "VSFS"
+}

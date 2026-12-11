@@ -4,7 +4,7 @@
   "shortName": "OCU",
   "web": "https://osaka-cu.ac.jp/en",
   "founded": "1880",
-  "approximatePopulaton": 8019,
+  "approximatePopulation": 8019,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1853909"
 }

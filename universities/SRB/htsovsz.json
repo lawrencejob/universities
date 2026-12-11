@@ -1,0 +1,19 @@
+{
+  "id": "htsovsz",
+  "name": "Higher Technical School of Vocational  Studies - Zrenjanin",
+  "nameLocal": "Visoke tehničke škole strukovnih studija u Zrenjaninu",
+  "countryIsoAlpha3": "SRB",
+  "address": "Zrenjanin\n23000",
+  "city": "geon:783814",
+  "region": "eunuts3:RS126",
+  "coord": [
+    45.377797,
+    20.382397
+  ],
+  "founded": "1960",
+  "web": "http://www.vts-zr.edu.rs/",
+  "references": [
+    "eter:RS0026"
+  ],
+  "approximatePopulation": 419
+}

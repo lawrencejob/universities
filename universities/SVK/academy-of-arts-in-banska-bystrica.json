@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-arts-in-banska-bystrica",
+  "name": "Academy of Arts in Banská Bystrica",
+  "nameLocal": "Akadémia Umení v Banskej Bystrici",
+  "countryIsoAlpha3": "SVK",
+  "address": "Banská Bystrica\n974 01",
+  "city": "geon:3061186",
+  "region": "eunuts3:SK032",
+  "coord": [
+    48.741468,
+    19.152539
+  ],
+  "founded": "1997",
+  "web": "http://www.aku.sk",
+  "references": [
+    "eter:SK0030",
+    "whed:IAU-000666"
+  ],
+  "approximatePopulation": 511,
+  "shortName": "AU"
+}

@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "coventry-university",
   "name": "Coventry University",
   "shortName": "CU",
   "web": "https://www.coventry.ac.uk",
   "founded": "1992",
-  "approximatePopulaton": 30095,
+  "approximatePopulation": 30095,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     52.40718,
     -1.50378
   ],
-  "city": "coventry",
+  "city": "geon:2652221",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,72 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "coventry-university",
+      "type": "primary",
+      "name": "Coventry University",
+      "city": "geon:2652221",
+      "coord": [
+        52.4074,
+        -1.5026
+      ]
+    },
+    {
+      "id": "coventry-university-london",
+      "type": "secondary",
+      "name": "Coventry University London",
+      "city": "geon:2643743",
+      "coord": [
+        51.517,
+        -0.0777
+      ]
+    },
+    {
+      "id": "cu-coventry",
+      "type": "secondary",
+      "name": "CU Coventry",
+      "city": "geon:2652221",
+      "coord": [
+        52.4007,
+        -1.506
+      ]
+    },
+    {
+      "id": "cu-london",
+      "type": "secondary",
+      "name": "CU London",
+      "city": "geon:2643743",
+      "coord": [
+        51.5607,
+        0.1556
+      ]
+    },
+    {
+      "id": "cu-scarborough",
+      "type": "secondary",
+      "name": "CU Scarborough",
+      "city": "geon:2638419",
+      "coord": [
+        54.2711,
+        -0.4134
+      ]
+    },
+    {
+      "id": "Coventry University Wroclaw",
+      "type": "branch",
+      "name": "Coventry University Wroclaw",
+      "country": "POL",
+      "city": "geon:3081368",
+      "coord": [
+        51.0953,
+        17.021
+      ]
+    }
+  ],
   "address": "Alan Berry Building\nPriory Street\nCoventry\nCV1 5FB\nUnited Kingdom",
   "email": "info.reg@coventry.ac.uk",
-  "UKPRN": "10001726"
+  "references": [
+    "ukprn:10001726"
+  ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-como-giuseppe-verdi",
+  "name": "Music Conservatory of COMO \"Giuseppe Verdi\"",
+  "nameLocal": "Conservatorio di COMO \"Giuseppe Verdi\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Como\n22100",
+  "city": "geon:3178229",
+  "region": "eunuts3:ITC42",
+  "coord": [
+    45.805035,
+    9.084048
+  ],
+  "founded": "1996",
+  "web": "http://www.conservatoriocomo.it/",
+  "references": [
+    "eter:IT0154",
+    "ror:https://ror.org/03pbxrn39"
+  ],
+  "approximatePopulation": 328
+}

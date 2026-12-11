@@ -1,0 +1,19 @@
+{
+  "id": "polk-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Polk State College",
+  "address": "999 Avenue H NE\nWinter Haven\nFL\n33881-4299",
+  "city": "geon:4178552",
+  "coord": [
+    28.032411,
+    -81.711873
+  ],
+  "alternativeNames": [
+    "Polk State"
+  ],
+  "web": "www.polk.edu/",
+  "references": [
+    "usunitid:136516",
+    "opeid:00151400"
+  ]
+}

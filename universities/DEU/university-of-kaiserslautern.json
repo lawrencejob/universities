@@ -1,0 +1,22 @@
+{
+  "id": "university-of-kaiserslautern",
+  "name": "University of Kaiserslautern",
+  "nameLocal": "Technische Universität Kaiserslautern",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kaiserslautern\n67663",
+  "city": "geon:2894003",
+  "region": "eunuts3:DEB32",
+  "coord": [
+    49.425354,
+    7.755497
+  ],
+  "founded": "1970",
+  "web": "https://www.uni-kl.de/",
+  "references": [
+    "eter:DE0085",
+    "ror:https://ror.org/04zrf7b53",
+    "whed:IAU-016254"
+  ],
+  "approximatePopulation": 13543,
+  "shortName": "UNIKL"
+}

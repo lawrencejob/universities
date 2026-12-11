@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-health-sciences-zagreb",
+  "name": "University of Applied Health Sciences, Zagreb",
+  "nameLocal": "Zdravstveno veleučilište",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "geon:3186886",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.827349,
+    15.977899
+  ],
+  "founded": "2005",
+  "web": "http://www.zvu.hr",
+  "references": [
+    "eter:HR0019",
+    "ror:https://ror.org/019yxat94",
+    "whed:IAU-022676"
+  ],
+  "approximatePopulation": 4270
+}

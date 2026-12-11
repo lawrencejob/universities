@@ -1,0 +1,21 @@
+{
+  "id": "aksaray-university",
+  "name": "Aksaray University",
+  "nameLocal": "Aksaray Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Aksaray\n68100",
+  "city": "geon:324496",
+  "region": "eunuts3:TR712",
+  "coord": [
+    38.325215,
+    33.977648
+  ],
+  "founded": "2006",
+  "web": "https://www.aksaray.edu.tr/",
+  "references": [
+    "eter:TR0010",
+    "ror:https://ror.org/026db3d50",
+    "whed:IAU-000733"
+  ],
+  "approximatePopulation": 20618
+}

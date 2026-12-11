@@ -1,0 +1,16 @@
+{
+  "id": "urshan-graduate-school-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Urshan Graduate School of Theology",
+  "address": "1151 Century Tel Drive\nWentzville\nMO\n63385",
+  "city": "geon:4414001",
+  "coord": [
+    38.808034,
+    -90.830252
+  ],
+  "web": "https://ugst.edu/",
+  "references": [
+    "usunitid:455099",
+    "opeid:04146100"
+  ]
+}

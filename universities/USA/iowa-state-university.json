@@ -1,0 +1,19 @@
+{
+  "id": "iowa-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Iowa State University",
+  "address": "1750 Beardshear Hall\nAmes\nIA\n50011-2103",
+  "city": "geon:4853828",
+  "coord": [
+    42.026212,
+    -93.648504
+  ],
+  "alternativeNames": [
+    "ISU"
+  ],
+  "web": "www.iastate.edu/",
+  "references": [
+    "usunitid:153603",
+    "opeid:00186900"
+  ]
+}

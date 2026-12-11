@@ -1,23 +1,16 @@
 {
   "id": "rice-university",
-  "name": "Rice University",
-  "shortName": "Rice",
-  "web": "https://rice.edu",
-  "founded": "1912",
-  "approximatePopulaton": 6805,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    29.7174,
-    -95.40185
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Houston, TX",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Rice University",
+  "address": "6100 S Main St\nHouston\nTX\n77005-1827",
+  "city": "geon:4699066",
+  "coord": [
+    29.717897,
+    -95.402035
+  ],
+  "web": "www.rice.edu/",
+  "references": [
+    "usunitid:227757",
+    "opeid:00360400"
+  ]
 }

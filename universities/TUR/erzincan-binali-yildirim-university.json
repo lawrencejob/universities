@@ -1,0 +1,21 @@
+{
+  "id": "erzincan-binali-yildirim-university",
+  "name": "Erzincan Binali Yıldırım University",
+  "nameLocal": "Erzincan Binali Yıldırım Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Erzincan\n24100",
+  "city": "geon:315373",
+  "region": "eunuts3:TRA12",
+  "coord": [
+    39.746317,
+    39.514888
+  ],
+  "founded": "2006",
+  "web": "http://www.ebyu.edu.tr/en/",
+  "references": [
+    "eter:TR0039",
+    "ror:https://ror.org/05ryemn72",
+    "whed:IAU-004522"
+  ],
+  "approximatePopulation": 23419
+}

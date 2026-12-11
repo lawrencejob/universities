@@ -1,0 +1,16 @@
+{
+  "id": "north-american-university",
+  "countryIsoAlpha3": "USA",
+  "name": "North American University",
+  "address": "11929 West Airport Blvd.\nStafford\nTX\n77477-0000",
+  "city": "geon:4699066",
+  "coord": [
+    29.646303,
+    -95.588338
+  ],
+  "web": "www.na.edu/",
+  "references": [
+    "usunitid:461795",
+    "opeid:04179500"
+  ]
+}

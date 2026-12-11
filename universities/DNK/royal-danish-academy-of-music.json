@@ -1,0 +1,21 @@
+{
+  "id": "royal-danish-academy-of-music",
+  "name": "The Royal Danish Academy of Music",
+  "nameLocal": "Det Kgl. Danske Musikkonservatorium",
+  "countryIsoAlpha3": "DNK",
+  "address": "Frederiksberg\n1970",
+  "city": "geon:2618425",
+  "region": "eunuts3:DK011",
+  "coord": [
+    55.68221587,
+    12.55252616
+  ],
+  "founded": "1867",
+  "web": "https://english.dkdm.dk/",
+  "references": [
+    "eter:DK0040",
+    "ror:https://ror.org/04np6eb38"
+  ],
+  "approximatePopulation": 456,
+  "shortName": "RDAM"
+}

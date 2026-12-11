@@ -1,0 +1,19 @@
+{
+  "id": "william-peace-university",
+  "countryIsoAlpha3": "USA",
+  "name": "William Peace University",
+  "address": "15 E Peace St\nRaleigh\nNC\n27604-1194",
+  "city": "geon:4487042",
+  "coord": [
+    35.789139,
+    -78.637697
+  ],
+  "alternativeNames": [
+    "Peace"
+  ],
+  "web": "www.peace.edu/",
+  "references": [
+    "usunitid:199272",
+    "opeid:00295300"
+  ]
+}

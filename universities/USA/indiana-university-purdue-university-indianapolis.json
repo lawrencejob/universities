@@ -1,0 +1,20 @@
+{
+  "id": "indiana-university-purdue-university-indianapolis",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana University-Purdue University-Indianapolis",
+  "address": "420 University Blvd\nIndianapolis\nIN\n46202-5143",
+  "city": "geon:4259418",
+  "coord": [
+    39.772948,
+    -86.172217
+  ],
+  "alternativeNames": [
+    "IUPUI"
+  ],
+  "web": "www.iupui.edu/",
+  "system": "iupu-118030",
+  "references": [
+    "usunitid:151111",
+    "opeid:00181300"
+  ]
+}

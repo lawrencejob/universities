@@ -4,7 +4,7 @@
   "shortName": "KMITL",
   "web": "https://kmitl.ac.th",
   "founded": "1960",
-  "approximatePopulaton": 25154,
+  "approximatePopulation": 25154,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1609350"
 }

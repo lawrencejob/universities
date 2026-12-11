@@ -1,0 +1,17 @@
+{
+  "id": "missouri-university-of-science-and-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Missouri University of Science and Technology",
+  "address": "300 W.13th Street\nRolla\nMO\n65409",
+  "city": "geon:4406282",
+  "coord": [
+    37.953426,
+    -91.775583
+  ],
+  "web": "https://www.mst.edu/",
+  "system": "university-of-missouri-system-129160",
+  "references": [
+    "usunitid:178411",
+    "opeid:00251700"
+  ]
+}

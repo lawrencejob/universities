@@ -4,7 +4,7 @@
   "shortName": "KNRTU",
   "web": "https://knrtu.ru",
   "founded": "1890",
-  "approximatePopulaton": 14266,
+  "approximatePopulation": 14266,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:551487"
 }

@@ -1,0 +1,19 @@
+{
+  "id": "milwaukee-institute-of-art-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Milwaukee Institute of Art & Design",
+  "address": "273 E Erie St\nMilwaukee\nWI\n53202-6003",
+  "city": "geon:5263045",
+  "coord": [
+    43.030917,
+    -87.907925
+  ],
+  "alternativeNames": [
+    "MIAD"
+  ],
+  "web": "www.miad.edu/",
+  "references": [
+    "usunitid:239309",
+    "opeid:02077100"
+  ]
+}

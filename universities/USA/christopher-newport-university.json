@@ -1,0 +1,19 @@
+{
+  "id": "christopher-newport-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Christopher Newport University",
+  "address": "1 Avenue of the Arts\nNewport News\nVA\n23606-3072",
+  "city": "geon:4776024",
+  "coord": [
+    37.062495,
+    -76.494364
+  ],
+  "alternativeNames": [
+    "CNU"
+  ],
+  "web": "cnu.edu/",
+  "references": [
+    "usunitid:231712",
+    "opeid:00370600"
+  ]
+}

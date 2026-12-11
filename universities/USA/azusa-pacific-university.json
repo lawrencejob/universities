@@ -1,0 +1,16 @@
+{
+  "id": "azusa-pacific-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Azusa Pacific University",
+  "address": "901 E Alosta\nAzusa\nCA\n91702-7000",
+  "city": "geon:5325423",
+  "coord": [
+    34.130047,
+    -117.888375
+  ],
+  "web": "www.apu.edu/",
+  "references": [
+    "usunitid:109785",
+    "opeid:00111700"
+  ]
+}

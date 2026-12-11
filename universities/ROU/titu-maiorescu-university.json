@@ -1,0 +1,21 @@
+{
+  "id": "titu-maiorescu-university",
+  "name": "\"Titu Maiorescu\" University",
+  "nameLocal": "Universitatea \"Titu Maiorescu\" din București",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n040441",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.413668,
+    26.114403
+  ],
+  "founded": "2002",
+  "web": "http://www.utm.ro",
+  "references": [
+    "eter:RO0076",
+    "ror:https://ror.org/0367qb939",
+    "whed:IAU-019471"
+  ],
+  "shortName": "UTM"
+}

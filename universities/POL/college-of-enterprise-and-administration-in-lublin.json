@@ -1,0 +1,22 @@
+{
+  "id": "college-of-enterprise-and-administration-in-lublin",
+  "name": "College of Enterprise and Administration in Lublin",
+  "nameLocal": "Wyższa Szkoła Przedsiębiorczości i Administracji w Lublinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Lublin\n20-150",
+  "city": "geon:765876",
+  "region": "eunuts3:PL814",
+  "coord": [
+    51.270162,
+    22.569266
+  ],
+  "founded": "1998",
+  "web": "http://www.wspa.pl/",
+  "references": [
+    "eter:PL0388",
+    "ror:https://ror.org/05a3fka94",
+    "whed:IAU-021516"
+  ],
+  "approximatePopulation": 2474,
+  "shortName": "WSPA"
+}

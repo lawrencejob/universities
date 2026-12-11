@@ -1,0 +1,22 @@
+{
+  "id": "philipps-university-of-marburg",
+  "name": "Philipps University of Marburg",
+  "nameLocal": "Philipps-Universität Marburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Marburg\n35037",
+  "city": "geon:2873759",
+  "region": "eunuts3:DE724",
+  "coord": [
+    50.810838,
+    8.773331
+  ],
+  "founded": "1527",
+  "web": "http://www.uni-marburg.de",
+  "references": [
+    "eter:DE0052",
+    "ror:https://ror.org/01rdrb571",
+    "whed:IAU-013499"
+  ],
+  "approximatePopulation": 22123,
+  "shortName": "PUM"
+}

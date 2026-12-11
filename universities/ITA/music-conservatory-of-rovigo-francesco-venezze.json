@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-rovigo-francesco-venezze",
+  "name": "Music Conservatory of ROVIGO \"Francesco Venezze\"",
+  "nameLocal": "Conservatorio di ROVIGO \"Francesco Venezze\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rovigo\n45100",
+  "city": "geon:3168843",
+  "region": "eunuts3:ITH37",
+  "coord": [
+    45.069545,
+    11.791374
+  ],
+  "founded": "1943",
+  "web": "http://www.conservatoriorovigo.it/",
+  "references": [
+    "eter:IT0184",
+    "ror:https://ror.org/026hvzx79"
+  ],
+  "approximatePopulation": 386
+}

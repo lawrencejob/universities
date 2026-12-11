@@ -1,23 +1,22 @@
 {
   "id": "yildiz-technical-university",
-  "name": "Yildiz Technical University",
-  "shortName": "YTU",
-  "web": "https://yildiz.edu.tr",
-  "founded": "1911",
-  "approximatePopulaton": 34336,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.05183,
-    29.01057
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "Yıldız Technical University",
+  "nameLocal": "Yıldız Teknik Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Istanbul",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "İstanbul\n34349",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.052037,
+    29.010676
+  ],
+  "founded": "1911",
+  "web": "http://www.yildiz.edu.tr/en/",
+  "references": [
+    "eter:TR0102",
+    "ror:https://ror.org/0547yzj13",
+    "whed:IAU-021724"
+  ],
+  "approximatePopulation": 33540,
+  "shortName": "YTÜ"
 }

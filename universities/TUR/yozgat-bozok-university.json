@@ -1,0 +1,21 @@
+{
+  "id": "yozgat-bozok-university",
+  "name": "Yozgat Bozok University",
+  "nameLocal": "Yozgat Bozok Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Yozgat\n66200",
+  "city": "geon:296562",
+  "region": "eunuts3:TR723",
+  "coord": [
+    39.818299,
+    34.796112
+  ],
+  "founded": "2006",
+  "web": "http://bozok.edu.tr/",
+  "references": [
+    "eter:TR0025",
+    "ror:https://ror.org/04qvdf239",
+    "whed:IAU-001740"
+  ],
+  "approximatePopulation": 19901
+}

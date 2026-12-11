@@ -1,0 +1,16 @@
+{
+  "id": "boston-baptist-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Boston Baptist College",
+  "address": "950 Metropolitan Ave\nBoston\nMA\n02136-4030",
+  "city": "geon:4930956",
+  "coord": [
+    42.254037,
+    -71.1103
+  ],
+  "web": "www.boston.edu/",
+  "references": [
+    "usunitid:164614",
+    "opeid:03248300"
+  ]
+}

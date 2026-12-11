@@ -1,0 +1,43 @@
+{
+  "id": "metropolitan-university-belgrade",
+  "name": "Metropolitan University Belgrade",
+  "nameLocal": "Универзитет Метрополитан",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.83056,
+    20.454553
+  ],
+  "founded": "2005",
+  "web": "https://www.metropolitan.ac.rs/en/",
+  "references": [
+    "eter:RS0011",
+    "ror:https://ror.org/00ewfne71"
+  ],
+  "approximatePopulation": 730,
+  "campuses": [
+    {
+      "id": "belgrade",
+      "type": "primary",
+      "name": "Belgrade",
+      "city": "geon:792680",
+      "coord": [
+        44.83056,
+        20.454553
+      ],
+      "region": "eunuts3:RS110"
+    },
+    {
+      "id": "nis",
+      "name": "Niš",
+      "city": "geon:787657",
+      "region": "eunuts3:RS225",
+      "coord": [
+        43.307079,
+        21.947238
+      ]
+    }
+  ]
+}

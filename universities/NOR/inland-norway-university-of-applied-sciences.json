@@ -1,0 +1,44 @@
+{
+  "id": "inland-norway-university-of-applied-sciences",
+  "name": "Inland Norway University of Applied Sciences",
+  "nameLocal": "Høgskolen i Innlandet",
+  "countryIsoAlpha3": "NOR",
+  "address": "Elverum\n2418",
+  "city": "geon:3158300",
+  "region": "eunuts3:NO020",
+  "coord": [
+    60.881183,
+    11.536546
+  ],
+  "founded": "2017",
+  "web": "http://eng.inn.no/",
+  "references": [
+    "eter:NO0074",
+    "ror:https://ror.org/02dx4dc92"
+  ],
+  "approximatePopulation": 16001,
+  "shortName": "INN",
+  "campuses": [
+    {
+      "id": "elverum",
+      "type": "primary",
+      "name": "Elverum",
+      "city": "geon:3158300",
+      "coord": [
+        60.881183,
+        11.536546
+      ],
+      "region": "eunuts3:NO020"
+    },
+    {
+      "id": "lillehammer",
+      "name": "Lillehammer",
+      "city": "geon:3147474",
+      "region": "eunuts3:NO020",
+      "coord": [
+        61.149994,
+        10.424043
+      ]
+    }
+  ]
+}

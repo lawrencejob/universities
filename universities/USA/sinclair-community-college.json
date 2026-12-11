@@ -1,0 +1,16 @@
+{
+  "id": "sinclair-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Sinclair Community College",
+  "address": "444 W. Third St.\nDayton\nOH\n45402-1460",
+  "city": "geon:4509884",
+  "coord": [
+    39.757598,
+    -84.200628
+  ],
+  "web": "www.sinclair.edu/",
+  "references": [
+    "usunitid:205470",
+    "opeid:00311900"
+  ]
+}

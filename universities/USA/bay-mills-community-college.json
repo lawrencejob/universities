@@ -1,0 +1,19 @@
+{
+  "id": "bay-mills-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bay Mills Community College",
+  "address": "12214 W Lakeshore Dr\nBrimley\nMI\n49715",
+  "city": "Brimley",
+  "coord": [
+    46.454584,
+    -84.607089
+  ],
+  "alternativeNames": [
+    "BMCC"
+  ],
+  "web": "www.bmcc.edu/",
+  "references": [
+    "usunitid:380359",
+    "opeid:03066600"
+  ]
+}

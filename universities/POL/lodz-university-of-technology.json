@@ -1,23 +1,22 @@
 {
   "id": "lodz-university-of-technology",
   "name": "Lodz University of Technology",
-  "shortName": "TUL",
-  "web": "https://p.lodz.pl",
-  "founded": "1945",
-  "approximatePopulaton": 13958,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    51.75456,
-    19.45163
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Politechnika Łódzka",
   "countryIsoAlpha3": "POL",
-  "nearestCity": "Lodz",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Łódź\n90-532",
+  "city": "geon:3093133",
+  "region": "eunuts3:PL711",
+  "coord": [
+    51.753868,
+    19.450971
+  ],
+  "founded": "1945",
+  "web": "http://www.p.lodz.pl",
+  "references": [
+    "eter:PL0139",
+    "ror:https://ror.org/00s8fpf52",
+    "whed:IAU-013571"
+  ],
+  "approximatePopulation": 12578,
+  "shortName": "TUL"
 }

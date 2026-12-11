@@ -1,0 +1,17 @@
+{
+  "id": "university-of-wisconsin-eau-claire",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-Eau Claire",
+  "address": "105 Garfield Ave\nEau Claire\nWI\n54701",
+  "city": "geon:5251436",
+  "coord": [
+    44.798284,
+    -91.501906
+  ],
+  "web": "www.uwec.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:240268",
+    "opeid:00391700"
+  ]
+}

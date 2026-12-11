@@ -1,0 +1,16 @@
+{
+  "id": "saint-anselm-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Anselm College",
+  "address": "100 Saint Anselm Drive\nManchester\nNH\n03102-1310",
+  "city": "geon:5089178",
+  "coord": [
+    42.986889,
+    -71.503622
+  ],
+  "web": "https://www.anselm.edu/",
+  "references": [
+    "usunitid:183239",
+    "opeid:00258700"
+  ]
+}

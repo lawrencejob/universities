@@ -1,0 +1,20 @@
+{
+  "id": "alexandru-ioan-cuza-police-academy-of-bucharest",
+  "name": "\"Alexandru Ioan Cuza\" Police Academy of Bucharest",
+  "nameLocal": "Academia de Poliție „Alexandru Ioan Cuza” din Bucureşti",
+  "countryIsoAlpha3": "ROU",
+  "address": "Bucharest\n014031",
+  "city": "geon:683506",
+  "region": "eunuts3:RO321",
+  "coord": [
+    44.51841,
+    26.081007
+  ],
+  "founded": "1949",
+  "web": "http://www.academiadepolitie.ro",
+  "references": [
+    "eter:RO0053",
+    "ror:https://ror.org/022kvet57",
+    "whed:IAU-000038"
+  ]
+}

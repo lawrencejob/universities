@@ -1,0 +1,45 @@
+{
+  "id": "new-university-of-lisbon",
+  "name": "New University of Lisbon",
+  "nameLocal": "Universidade Nova de Lisboa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1099-085",
+  "city": "geon:2267057",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7337916666667,
+    -9.1603361111111
+  ],
+  "founded": "1973",
+  "web": "http://www.unl.pt",
+  "references": [
+    "eter:PT0008",
+    "ror:https://ror.org/01c27hj86",
+    "whed:IAU-018714"
+  ],
+  "approximatePopulation": 18597,
+  "shortName": "UNL",
+  "campuses": [
+    {
+      "id": "lisboa",
+      "type": "primary",
+      "name": "Lisboa",
+      "city": "geon:2267057",
+      "coord": [
+        38.7337916666667,
+        -9.1603361111111
+      ],
+      "region": "eunuts3:PT170"
+    },
+    {
+      "id": "caparica",
+      "name": "Caparica",
+      "city": "geon:2270229",
+      "region": "eunuts3:PT170",
+      "coord": [
+        38.66099,
+        -9.20582
+      ]
+    }
+  ]
+}

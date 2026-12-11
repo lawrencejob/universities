@@ -1,0 +1,22 @@
+{
+  "id": "olsztyn-university",
+  "name": "Olsztyn University",
+  "nameLocal": "Olsztyńska Szkoła Wyższa",
+  "countryIsoAlpha3": "POL",
+  "address": "Olsztyn\n10-243",
+  "city": "geon:763166",
+  "region": "eunuts3:PL622",
+  "coord": [
+    53.798146,
+    20.494081
+  ],
+  "founded": "1997",
+  "web": "http://www.osw.olsztyn.pl/",
+  "references": [
+    "eter:PL0087",
+    "ror:https://ror.org/03yzt0f97",
+    "whed:IAU-013073"
+  ],
+  "approximatePopulation": 1293,
+  "shortName": "OSW"
+}

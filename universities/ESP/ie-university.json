@@ -1,0 +1,45 @@
+{
+  "id": "ie-university",
+  "name": "IE University",
+  "nameLocal": "IE Universidad",
+  "countryIsoAlpha3": "ESP",
+  "address": "Segovia\n40003",
+  "city": "geon:3109256",
+  "region": "eunuts3:ES416",
+  "coord": [
+    40.952804,
+    -4.118812
+  ],
+  "founded": "1997",
+  "web": "http://www.ie.edu",
+  "references": [
+    "eter:ES0048",
+    "ror:https://ror.org/02jjdwm75",
+    "whed:IAU-007713"
+  ],
+  "approximatePopulation": 6521,
+  "shortName": "IE",
+  "campuses": [
+    {
+      "id": "segovia",
+      "type": "primary",
+      "name": "Segovia",
+      "city": "geon:3109256",
+      "coord": [
+        40.952804,
+        -4.118812
+      ],
+      "region": "eunuts3:ES416"
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "city": "geon:3117735",
+      "region": "eunuts3:ES300",
+      "coord": [
+        40.438161,
+        -3.682184
+      ]
+    }
+  ]
+}

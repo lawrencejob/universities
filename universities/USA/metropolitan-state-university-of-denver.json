@@ -1,0 +1,16 @@
+{
+  "id": "metropolitan-state-university-of-denver",
+  "countryIsoAlpha3": "USA",
+  "name": "Metropolitan State University of Denver",
+  "address": "Speer Blvd and Colfax Ave\nDenver\nCO\n80217-3362",
+  "city": "geon:5419384",
+  "coord": [
+    39.744202,
+    -105.00504
+  ],
+  "web": "www.msudenver.edu/",
+  "references": [
+    "usunitid:127565",
+    "opeid:00136000"
+  ]
+}

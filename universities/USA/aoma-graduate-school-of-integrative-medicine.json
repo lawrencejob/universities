@@ -1,0 +1,19 @@
+{
+  "id": "aoma-graduate-school-of-integrative-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "AOMA Graduate School of Integrative Medicine",
+  "address": "4701 Westgate Blvd\nAustin\nTX\n78745",
+  "city": "geon:4671654",
+  "coord": [
+    30.228551,
+    -97.800643
+  ],
+  "alternativeNames": [
+    "AOMA"
+  ],
+  "web": "https://aoma.edu/",
+  "references": [
+    "usunitid:429094",
+    "opeid:03156400"
+  ]
+}

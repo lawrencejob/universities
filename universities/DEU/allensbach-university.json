@@ -1,0 +1,21 @@
+{
+  "id": "allensbach-university",
+  "name": "Allensbach University",
+  "nameLocal": "Allensbach Hochschule",
+  "countryIsoAlpha3": "DEU",
+  "address": "Konstanz\n78467",
+  "city": "geon:2885679",
+  "region": "eunuts3:DE138",
+  "coord": [
+    47.672358,
+    9.156214
+  ],
+  "founded": "1996",
+  "web": "http://www.allensbach-hochschule.de/",
+  "references": [
+    "eter:DE0013",
+    "ror:https://ror.org/00x67g916",
+    "whed:IAU-021295"
+  ],
+  "approximatePopulation": 351
+}

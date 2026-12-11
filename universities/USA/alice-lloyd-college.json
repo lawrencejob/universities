@@ -1,0 +1,17 @@
+{
+  "id": "alice-lloyd-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Alice Lloyd College",
+  "address": "100 Purpose Rd\nPippa Passes\nKY\n41844",
+  "city": "Pippa Passes",
+  "coord": [
+    37.335087,
+    -82.875068
+  ],
+  "web": "www.alc.edu/",
+  "system": "cccci-200260",
+  "references": [
+    "usunitid:156189",
+    "opeid:00195100"
+  ]
+}

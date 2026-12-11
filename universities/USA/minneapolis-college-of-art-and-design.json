@@ -1,0 +1,19 @@
+{
+  "id": "minneapolis-college-of-art-and-design",
+  "countryIsoAlpha3": "USA",
+  "name": "Minneapolis College of Art and Design",
+  "address": "2501 Stevens Ave\nMinneapolis\nMN\n55404",
+  "city": "geon:5037649",
+  "coord": [
+    44.956988,
+    -93.274705
+  ],
+  "alternativeNames": [
+    "MCAD"
+  ],
+  "web": "https://mcad.edu/",
+  "references": [
+    "usunitid:174127",
+    "opeid:00236500"
+  ]
+}

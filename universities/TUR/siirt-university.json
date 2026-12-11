@@ -1,0 +1,22 @@
+{
+  "id": "siirt-university",
+  "name": "Siirt University",
+  "nameLocal": "Siirt Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Siirt\n56100",
+  "city": "geon:300822",
+  "region": "eunuts3:TRC34",
+  "coord": [
+    37.96322,
+    41.842963
+  ],
+  "founded": "2007",
+  "web": "http://www.siirt.edu.tr/",
+  "references": [
+    "eter:TR0091",
+    "ror:https://ror.org/05ptwtz25",
+    "whed:IAU-015429"
+  ],
+  "approximatePopulation": 15655,
+  "shortName": "SIU"
+}

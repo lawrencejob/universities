@@ -1,0 +1,22 @@
+{
+  "id": "tgioiads",
+  "name": "The Graduate Institute of International and Development Studies",
+  "nameLocal": "Institut des Hautes Etudes Internationales et du Développement",
+  "countryIsoAlpha3": "CHE",
+  "address": "Geneva\n1202",
+  "city": "geon:2660646",
+  "region": "eunuts3:CH013",
+  "coord": [
+    46.291503,
+    6.129071
+  ],
+  "founded": "1927",
+  "web": "https://www.graduateinstitute.ch",
+  "references": [
+    "eter:CH0039",
+    "ror:https://ror.org/007ygn379",
+    "whed:IAU-007928"
+  ],
+  "approximatePopulation": 761,
+  "shortName": "IHEID"
+}

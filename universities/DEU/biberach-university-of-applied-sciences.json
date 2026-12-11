@@ -1,0 +1,22 @@
+{
+  "id": "biberach-university-of-applied-sciences",
+  "name": "Biberach University of Applied Sciences",
+  "nameLocal": "Fachhochschule Biberach a. d. Riss",
+  "countryIsoAlpha3": "DEU",
+  "address": "Biberach an der Riss\n88400",
+  "city": "geon:2949423",
+  "region": "eunuts3:DE146",
+  "coord": [
+    48.093835,
+    9.787632
+  ],
+  "founded": "1964",
+  "web": "http://www.hochschule-biberach.de",
+  "references": [
+    "eter:DE0187",
+    "ror:https://ror.org/0004r6b85",
+    "whed:IAU-007369"
+  ],
+  "approximatePopulation": 2456,
+  "shortName": "HBC"
+}

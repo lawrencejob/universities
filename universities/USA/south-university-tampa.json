@@ -1,0 +1,17 @@
+{
+  "id": "south-university-tampa",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-Tampa",
+  "address": "4401 N Himes Ave, Suite 175\nTampa\nFL\n33614-7095",
+  "city": "geon:4174757",
+  "coord": [
+    27.982269,
+    -82.500357
+  ],
+  "web": "www.southuniversity.edu/tampa#location=Tampa, FL",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:449898",
+    "opeid:01303908"
+  ]
+}

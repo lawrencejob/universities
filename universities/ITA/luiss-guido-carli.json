@@ -1,0 +1,46 @@
+{
+  "id": "luiss-guido-carli",
+  "name": "LUISS Guido Carli",
+  "nameLocal": "LUISS - Libera Università internazionale degli studi sociali Guido Carli di Roma",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00198",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.918916,
+    12.511345
+  ],
+  "founded": "1974",
+  "web": "http://www.luiss.it",
+  "references": [
+    "eter:IT0065",
+    "ror:https://ror.org/01q8b6q23",
+    "whed:IAU-010945",
+    "eualliance:INT6028"
+  ],
+  "approximatePopulation": 11544,
+  "shortName": "LUISS",
+  "campuses": [
+    {
+      "id": "rome",
+      "type": "primary",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "coord": [
+        41.918916,
+        12.511345
+      ],
+      "region": "eunuts3:ITI43"
+    },
+    {
+      "id": "milano",
+      "name": "Milano",
+      "city": "geon:3173435",
+      "region": "eunuts3:ITC4C",
+      "coord": [
+        45.483149,
+        9.184293
+      ]
+    }
+  ]
+}

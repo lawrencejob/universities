@@ -1,0 +1,16 @@
+{
+  "id": "college-of-saint-mary",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Saint Mary",
+  "address": "7000 Mercy Rd.\nOmaha\nNE\n68106",
+  "city": "geon:5074472",
+  "coord": [
+    41.240028,
+    -96.021425
+  ],
+  "web": "www.csm.edu/",
+  "references": [
+    "usunitid:181604",
+    "opeid:00254000"
+  ]
+}

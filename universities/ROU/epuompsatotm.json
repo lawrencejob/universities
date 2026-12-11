@@ -1,0 +1,21 @@
+{
+  "id": "epuompsatotm",
+  "name": "”George Emil Palade” University of Medicine, Pharmacy, Science, and Technology of Târgu Mureş",
+  "nameLocal": "Universitatea de Medicină, Farmacie, Științe și Tehnologie „George Emil Palade” din Târgu Mureș",
+  "countryIsoAlpha3": "ROU",
+  "address": "Târgu Mureș\n540142",
+  "city": "geon:665004",
+  "region": "eunuts3:RO125",
+  "coord": [
+    46.5509292631283,
+    24.577791570916
+  ],
+  "founded": "2018",
+  "web": "https://www.umfst.ro/en/home.html",
+  "references": [
+    "eter:RO0116",
+    "ror:https://ror.org/03gwbzf29",
+    "whed:IAU-019405"
+  ],
+  "shortName": "UMFST"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "yeshivath-beth-moshe",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshivath Beth Moshe",
+  "address": "930 Hickory St\nScranton\nPA\n18505-2196",
+  "city": "geon:5211303",
+  "coord": [
+    41.394852,
+    -75.656191
+  ],
+  "web": "https://yeshivabethmoshe.com/",
+  "references": [
+    "usunitid:217040",
+    "opeid:01313400"
+  ]
+}

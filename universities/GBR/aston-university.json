@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "aston-university",
   "name": "Aston University",
   "shortName": "Aston",
   "web": "https://www.aston.ac.uk/",
   "founded": "1895",
-  "approximatePopulaton": 12750,
+  "approximatePopulation": 12750,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     52.48687,
     -1.88794
   ],
-  "city": "birmingham",
+  "city": "geon:2655603",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,9 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
   "address": "Aston Triangle\nBirmingham\nWest Midlands\nB4 7ET\nUnited Kingdom",
   "email": "thehub@aston.ac.uk",
-  "UKPRN": "10007759"
+  "references": [
+    "ukprn:10007759"
+  ]
 }

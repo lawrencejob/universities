@@ -1,0 +1,16 @@
+{
+  "id": "roger-williams-university-school-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "Roger Williams University School of Law",
+  "address": "Ten Metacom Ave\nBristol\nRI\n02809-5171",
+  "city": "geon:5221077",
+  "coord": [
+    41.650974,
+    -71.261978
+  ],
+  "web": "law.rwu.edu/",
+  "references": [
+    "usunitid:409616",
+    "opeid:00341001"
+  ]
+}

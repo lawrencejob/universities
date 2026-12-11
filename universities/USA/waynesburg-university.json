@@ -1,0 +1,16 @@
+{
+  "id": "waynesburg-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Waynesburg University",
+  "address": "51 W College St\nWaynesburg\nPA\n15370-1257",
+  "city": "Waynesburg",
+  "coord": [
+    39.899871,
+    -80.186205
+  ],
+  "web": "www.waynesburg.edu/",
+  "references": [
+    "usunitid:216694",
+    "opeid:00339100"
+  ]
+}

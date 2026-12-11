@@ -1,0 +1,17 @@
+{
+  "id": "rasmussen-university-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "Rasmussen University-Florida",
+  "address": "4755 Southwest 46th Court\nOcala\nFL\n34474-6226",
+  "city": "geon:4166673",
+  "coord": [
+    29.140099,
+    -82.197343
+  ],
+  "web": "https://rasmussen.edu/",
+  "system": "rasmussen-college-llc-303910",
+  "references": [
+    "usunitid:138309",
+    "opeid:00869410"
+  ]
+}

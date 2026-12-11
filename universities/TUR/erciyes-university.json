@@ -1,23 +1,21 @@
 {
   "id": "erciyes-university",
   "name": "Erciyes University",
-  "shortName": "EU",
-  "web": "https://erciyes.edu.tr",
-  "founded": "1978",
-  "approximatePopulaton": 37580,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    38.71039,
-    35.53387
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Erciyes Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Kayseri",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Kayseri\n38280",
+  "city": "geon:308464",
+  "region": "eunuts3:TR721",
+  "coord": [
+    38.710282,
+    35.533576
+  ],
+  "founded": "1978",
+  "web": "https://www.erciyes.edu.tr",
+  "references": [
+    "eter:TR0038",
+    "ror:https://ror.org/047g8vk19",
+    "whed:IAU-004510"
+  ],
+  "approximatePopulation": 49950
 }

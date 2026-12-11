@@ -1,0 +1,21 @@
+{
+  "id": "uoasfmc",
+  "name": "University of Applied Sciences for Management & Communication",
+  "nameLocal": "FHWien der WKW",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1180",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.226615,
+    16.34888
+  ],
+  "founded": "1994",
+  "web": "http://www.fh-wien.ac.at/",
+  "references": [
+    "eter:AT0062",
+    "whed:IAU-006335"
+  ],
+  "approximatePopulation": 3593,
+  "shortName": "FHWien"
+}

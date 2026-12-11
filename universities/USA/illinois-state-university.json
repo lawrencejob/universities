@@ -1,0 +1,16 @@
+{
+  "id": "illinois-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Illinois State University",
+  "address": "North and School Streets\nNormal\nIL\n61790-1000",
+  "city": "geon:4885164",
+  "coord": [
+    40.509403,
+    -88.990058
+  ],
+  "web": "illinoisstate.edu/",
+  "references": [
+    "usunitid:145813",
+    "opeid:00169200"
+  ]
+}

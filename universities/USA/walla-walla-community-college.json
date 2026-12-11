@@ -1,0 +1,17 @@
+{
+  "id": "walla-walla-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Walla Walla Community College",
+  "address": "500 Tausick Way\nWalla Walla\nWA\n99362-9267",
+  "city": "Walla Walla",
+  "coord": [
+    46.078557,
+    -118.276505
+  ],
+  "web": "https://www.wwcc.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:236887",
+    "opeid:00500600"
+  ]
+}

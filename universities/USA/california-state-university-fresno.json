@@ -1,0 +1,17 @@
+{
+  "id": "california-state-university-fresno",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Fresno",
+  "address": "5241 N Maple Ave\nFresno\nCA\n93740",
+  "city": "geon:5350937",
+  "coord": [
+    36.811154,
+    -119.744569
+  ],
+  "web": "www.fresnostate.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110556",
+    "opeid:00114700"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "texas-a-and-m-university-san-antonio",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas A&M University-San Antonio",
+  "address": "One University Way\nSan Antonio\nTX\n78224",
+  "city": "geon:4726206",
+  "coord": [
+    29.304762,
+    -98.52417
+  ],
+  "alternativeNames": [
+    "A&M-SA"
+  ],
+  "web": "www.tamusa.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:459949",
+    "opeid:04248500"
+  ]
+}

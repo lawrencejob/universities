@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "open-university",
   "countryIsoAlpha3": "GBR",
   "name": "The Open University",
@@ -6,9 +7,11 @@
     52.024914,
     -0.709747
   ],
-  "city": "milton-keynes",
+  "city": "geon:2642465",
   "address": "Walton Hall\nMilton Keynes\nMK7 6AA\nUnited Kingdom",
   "email": "communications@open.ac.uk",
-  "UKPRN": "10007773",
-  "web": "https://www.open.ac.uk"
+  "web": "https://www.open.ac.uk",
+  "references": [
+    "ukprn:10007773"
+  ]
 }

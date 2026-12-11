@@ -1,0 +1,19 @@
+{
+  "id": "hiram-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hiram College",
+  "address": " \nHiram\nOH\n44234-0067",
+  "city": "Hiram",
+  "coord": [
+    41.3107,
+    -81.143981
+  ],
+  "alternativeNames": [
+    "Hiram"
+  ],
+  "web": "www.hiram.edu/",
+  "references": [
+    "usunitid:203128",
+    "opeid:00304900"
+  ]
+}

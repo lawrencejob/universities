@@ -1,0 +1,17 @@
+{
+  "id": "concorde-career-college-kansas-city",
+  "countryIsoAlpha3": "USA",
+  "name": "Concorde Career College-Kansas City",
+  "address": "3239 Broadway St.\nKansas City\nMO\n64111",
+  "city": "geon:4393217",
+  "coord": [
+    39.06799,
+    -94.589819
+  ],
+  "web": "https://www.concorde.edu/campus/kansas-city-missouri",
+  "system": "concorde-career-colleges-inc-301180",
+  "references": [
+    "usunitid:155283",
+    "opeid:02361600"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "new-york-college-of-health-professions",
+  "countryIsoAlpha3": "USA",
+  "name": "New York College of Health Professions",
+  "address": "6801 Jericho Tpk\nSyosset\nNY\n11791-4413",
+  "city": "geon:5140402",
+  "coord": [
+    40.809329,
+    -73.516191
+  ],
+  "web": "www.nycollege.edu/",
+  "references": [
+    "usunitid:418126",
+    "opeid:02599400"
+  ]
+}

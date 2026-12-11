@@ -1,0 +1,19 @@
+{
+  "id": "hsovsieotns",
+  "name": "Higher school of Vocational Studies in Education of Teachers - Novi Sad",
+  "nameLocal": "Visoka škola strukovnih studija za obrazovanje vaspitača u Novom Sadu",
+  "countryIsoAlpha3": "SRB",
+  "address": "Novi Sad\n21000",
+  "city": "geon:3194360",
+  "region": "eunuts3:RS123",
+  "coord": [
+    45.252827,
+    19.841213
+  ],
+  "founded": "1952",
+  "web": "http://www.vaspitacns.edu.rs/",
+  "references": [
+    "eter:RS0035"
+  ],
+  "approximatePopulation": 630
+}

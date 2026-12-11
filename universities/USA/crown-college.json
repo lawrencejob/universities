@@ -1,0 +1,16 @@
+{
+  "id": "crown-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Crown College",
+  "address": "8700 College View Drive\nSaint Bonifacius\nMN\n55375-9001",
+  "city": "Saint Bonifacius",
+  "coord": [
+    44.885393,
+    -93.743019
+  ],
+  "web": "www.crown.edu/",
+  "references": [
+    "usunitid:174862",
+    "opeid:00238300"
+  ]
+}

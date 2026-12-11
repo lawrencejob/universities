@@ -1,0 +1,19 @@
+{
+  "id": "william-jessup-university",
+  "countryIsoAlpha3": "USA",
+  "name": "William Jessup University",
+  "address": "2121 University Avenue\nRocklin\nCA\n95765-3707",
+  "city": "geon:5388881",
+  "coord": [
+    38.819728,
+    -121.292312
+  ],
+  "alternativeNames": [
+    "San Jose Christian College"
+  ],
+  "web": "www.jessup.edu/",
+  "references": [
+    "usunitid:122728",
+    "opeid:00128100"
+  ]
+}

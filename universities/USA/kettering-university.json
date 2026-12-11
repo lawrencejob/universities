@@ -1,0 +1,19 @@
+{
+  "id": "kettering-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Kettering University",
+  "address": "1700 University Avenue\nFlint\nMI\n48504-6214",
+  "city": "geon:4992982",
+  "coord": [
+    43.012468,
+    -83.71282
+  ],
+  "alternativeNames": [
+    "GMI Engineering & Management Institute"
+  ],
+  "web": "https://www.kettering.edu/",
+  "references": [
+    "usunitid:169983",
+    "opeid:00226200"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "university-of-reims-champagne-ardenne",
+  "name": "University of Reims Champagne-Ardenne",
+  "nameLocal": "Université de Reims Champagne-Ardenne",
+  "countryIsoAlpha3": "FRA",
+  "address": "Reims\n51097",
+  "city": "geon:2984114",
+  "region": "eunuts3:FRF23",
+  "coord": [
+    49.2558587737,
+    4.04031636604
+  ],
+  "founded": "1967",
+  "web": "http://www.univ-reims.fr/",
+  "references": [
+    "eter:FR0102",
+    "ror:https://ror.org/03hypw319",
+    "whed:IAU-019640"
+  ],
+  "approximatePopulation": 28306,
+  "shortName": "URCA",
+  "campuses": [
+    {
+      "id": "reims",
+      "type": "primary",
+      "name": "Reims",
+      "city": "geon:2984114",
+      "coord": [
+        49.2558587737,
+        4.04031636604
+      ],
+      "region": "eunuts3:FRF23"
+    },
+    {
+      "id": "charleville-mezieres",
+      "name": "Charleville-Mézières",
+      "city": "geon:3026613",
+      "region": "eunuts3:FRF21",
+      "coord": [
+        49.739308,
+        4.718569
+      ]
+    },
+    {
+      "id": "chaumont",
+      "name": "Chaumont",
+      "city": "geon:3025892",
+      "region": "eunuts3:FRF24",
+      "coord": [
+        48.1128542744,
+        5.1448452742
+      ]
+    },
+    {
+      "id": "troyes",
+      "name": "Troyes",
+      "city": "geon:2971549",
+      "region": "eunuts3:FRF22",
+      "coord": [
+        48.26934,
+        4.079517
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bowling-green-state-university-main-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Bowling Green State University-Main Campus",
+  "address": "220 McFall Ctr\nBowling Green\nOH\n43403",
+  "city": "geon:5147968",
+  "coord": [
+    41.375513,
+    -83.640896
+  ],
+  "alternativeNames": [
+    "BGSU"
+  ],
+  "web": "www.bgsu.edu/",
+  "references": [
+    "usunitid:201441",
+    "opeid:00301800"
+  ]
+}

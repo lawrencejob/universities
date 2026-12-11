@@ -1,0 +1,20 @@
+{
+  "id": "suny-college-of-technology-at-alfred",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY College of Technology at Alfred",
+  "address": "10 Upper College Drive\nAlfred\nNY\n14802",
+  "city": "Alfred",
+  "coord": [
+    42.255262,
+    -77.794632
+  ],
+  "alternativeNames": [
+    "Alfred State College"
+  ],
+  "web": "www.alfredstate.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196006",
+    "opeid:00285400"
+  ]
+}

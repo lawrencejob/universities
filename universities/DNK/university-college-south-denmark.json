@@ -1,0 +1,65 @@
+{
+  "id": "university-college-south-denmark",
+  "name": "University College South Denmark",
+  "nameLocal": "University College Syddanmark",
+  "countryIsoAlpha3": "DNK",
+  "address": "Esbjerg\n6705",
+  "city": "geon:2622447",
+  "region": "eunuts3:DK032",
+  "coord": [
+    55.483417,
+    8.48606
+  ],
+  "founded": "2010",
+  "web": "https://www.ucsyd.dk/international/",
+  "references": [
+    "eter:DK0019",
+    "ror:https://ror.org/058q57q63",
+    "whed:IAU-024178"
+  ],
+  "approximatePopulation": 6556,
+  "shortName": "UC SYD",
+  "campuses": [
+    {
+      "id": "esbjerg",
+      "type": "primary",
+      "name": "Esbjerg",
+      "city": "geon:2622447",
+      "coord": [
+        55.483417,
+        8.48606
+      ],
+      "region": "eunuts3:DK032"
+    },
+    {
+      "id": "kolding",
+      "name": "Kolding",
+      "city": "geon:2618528",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.487143,
+        9.482797
+      ]
+    },
+    {
+      "id": "aabenraa",
+      "name": "Aabenraa",
+      "city": "geon:2625070",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.04365,
+        9.405909
+      ]
+    },
+    {
+      "id": "kolding2",
+      "name": "Kolding",
+      "city": "geon:2618528",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.49874,
+        9.47464
+      ]
+    }
+  ]
+}

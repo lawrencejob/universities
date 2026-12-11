@@ -1,0 +1,21 @@
+{
+  "id": "bandirma-onyedi-eyluel-university",
+  "name": "Bandırma Onyedi Eylül University",
+  "nameLocal": "Bandırma Onyedi Eylül Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Balıkesir\n10200",
+  "city": "geon:751077",
+  "region": "eunuts3:TR221",
+  "coord": [
+    40.337502,
+    27.936058
+  ],
+  "founded": "2015",
+  "web": "https://studyin.bandirma.edu.tr/en",
+  "references": [
+    "eter:TR0190",
+    "ror:https://ror.org/02mtr7g38",
+    "whed:IAU-026612"
+  ],
+  "approximatePopulation": 14947
+}

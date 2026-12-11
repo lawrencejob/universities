@@ -1,0 +1,16 @@
+{
+  "id": "allen-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Allen College",
+  "address": "1990 Heath St\nWaterloo\nIA\n50703-1999",
+  "city": "geon:4880889",
+  "coord": [
+    42.530084,
+    -92.340148
+  ],
+  "web": "www.allencollege.edu/",
+  "references": [
+    "usunitid:152798",
+    "opeid:03069100"
+  ]
+}

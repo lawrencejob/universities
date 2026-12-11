@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "manchester-metropolitan-university",
   "name": "Manchester Metropolitan University",
   "shortName": "MMU",
   "web": "https://www2.mmu.ac.uk/",
   "founded": "1824",
-  "approximatePopulaton": 28895,
+  "approximatePopulation": 34000,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     53.47114,
     -2.23933
   ],
-  "city": "manchester",
+  "city": "geon:2643123",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,31 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "all-saints",
+      "type": "primary",
+      "name": "All Saints",
+      "city": "geon:2643123",
+      "coord": [
+        53.4701,
+        -2.237
+      ]
+    },
+    {
+      "id": "birley",
+      "name": "Birley",
+      "type": "primary",
+      "city": "geon:2643123",
+      "coord": [
+        53.468,
+        -2.247
+      ]
+    }
+  ],
   "address": "All Saints Building\nAll Saints\nManchester\nM15 6BH\nUnited Kingdom",
   "email": "enquiries@mmu.ac.uk",
-  "UKPRN": "10004180"
+  "references": [
+    "ukprn:10004180"
+  ]
 }

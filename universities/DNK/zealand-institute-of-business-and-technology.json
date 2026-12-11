@@ -1,0 +1,74 @@
+{
+  "id": "zealand-institute-of-business-and-technology",
+  "name": "Zealand Institute of Business and Technology",
+  "nameLocal": "Erhvervsakademi Sjælland",
+  "countryIsoAlpha3": "DNK",
+  "address": "Køge\n4600",
+  "city": "geon:2618415",
+  "region": "eunuts3:DK021",
+  "coord": [
+    55.457526,
+    12.182181
+  ],
+  "founded": "2008",
+  "web": "http://zibat.dk/",
+  "references": [
+    "eter:DK0024",
+    "ror:https://ror.org/01rhp6n73"
+  ],
+  "approximatePopulation": 3522,
+  "shortName": "ZIBAT",
+  "campuses": [
+    {
+      "id": "koge",
+      "type": "primary",
+      "name": "Køge",
+      "city": "geon:2618415",
+      "coord": [
+        55.457526,
+        12.182181
+      ],
+      "region": "eunuts3:DK021"
+    },
+    {
+      "id": "naestved",
+      "name": "Næstved",
+      "city": "geon:2616038",
+      "region": "eunuts3:DK022",
+      "coord": [
+        55.236403,
+        11.759545
+      ]
+    },
+    {
+      "id": "roskilde",
+      "name": "Roskilde",
+      "city": "geon:2614481",
+      "region": "eunuts3:DK021",
+      "coord": [
+        55.6415,
+        12.0803
+      ]
+    },
+    {
+      "id": "slagelse",
+      "name": "Slagelse",
+      "city": "geon:2613460",
+      "region": "eunuts3:DK022",
+      "coord": [
+        55.402798,
+        11.365954
+      ]
+    },
+    {
+      "id": "nykobing-falste",
+      "name": "Nykøbing Falste",
+      "city": "geon:2615961",
+      "region": "eunuts3:DK022",
+      "coord": [
+        54.764648,
+        11.8791
+      ]
+    }
+  ]
+}

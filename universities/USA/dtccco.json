@@ -1,0 +1,20 @@
+{
+  "id": "dtccco",
+  "countryIsoAlpha3": "USA",
+  "name": "Delaware Technical Community College-Central Office",
+  "address": "1832 North Dupont Highway\nDover\nDE\n19901",
+  "city": "geon:4142290",
+  "coord": [
+    39.20109,
+    -75.5582
+  ],
+  "alternativeNames": [
+    "Delaware Tech"
+  ],
+  "web": "https://www.dtcc.edu/",
+  "system": "dtacc-110010",
+  "references": [
+    "usunitid:130882",
+    "opeid:01172700"
+  ]
+}

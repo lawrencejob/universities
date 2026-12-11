@@ -1,0 +1,19 @@
+{
+  "id": "faofaopv",
+  "name": "Free Academy of fine arts of PERUGIA \"Pietro Vannucci\"",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di PERUGIA \"Pietro Vannucci\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Perugia\n06100",
+  "city": "geon:3171180",
+  "region": "eunuts3:ITI21",
+  "coord": [
+    43.113689,
+    12.382705
+  ],
+  "founded": "1573",
+  "web": "http://www.abaperugia.org",
+  "references": [
+    "eter:IT0128"
+  ],
+  "approximatePopulation": 631
+}

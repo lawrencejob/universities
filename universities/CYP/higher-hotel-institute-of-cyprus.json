@@ -1,0 +1,20 @@
+{
+  "id": "higher-hotel-institute-of-cyprus",
+  "name": "Higher Hotel Institute of Cyprus",
+  "nameLocal": "Ανώτερου Ξενοδοχειακού Ινστιτούτου Κύπρου",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n2112",
+  "city": "geon:146268",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.15496,
+    33.380586
+  ],
+  "founded": "1993",
+  "web": "http://www.hhic.moec.gov.cy/moec/hhic/hhic.nsf/index_en/index_en?opendocument",
+  "references": [
+    "eter:CY0007"
+  ],
+  "approximatePopulation": 162,
+  "shortName": "HHIC"
+}

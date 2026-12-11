@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-bradford",
   "name": "The University of Bradford",
   "shortName": "Ubradford",
   "web": "https://www.brad.ac.uk",
   "founded": "1966",
-  "approximatePopulaton": 8490,
+  "approximatePopulation": 8490,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     53.79085,
     -1.76346
   ],
-  "city": "bradford",
+  "city": "geon:2654993",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,9 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
   "address": "Richmond Road\nBradford\nWest Yorkshire\nBD7 1DP\nUnited Kingdom",
   "email": "universitysecretary@bradford.ac.uk",
-  "UKPRN": "10007785"
+  "references": [
+    "ukprn:10007785"
+  ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-fine-arts-and-design-in-bratislava",
+  "name": "Academy of Fine Arts and Design in Bratislava",
+  "nameLocal": "Vysoká Škola Výtvarných Umení v Bratislave",
+  "countryIsoAlpha3": "SVK",
+  "address": "Bratislava\n814 37",
+  "city": "geon:3060972",
+  "region": "eunuts3:SK010",
+  "coord": [
+    48.141823,
+    17.107649
+  ],
+  "founded": "1949",
+  "web": "http://www.vsvu.sk",
+  "references": [
+    "eter:SK0029",
+    "ror:https://ror.org/0443y6a81",
+    "whed:IAU-021099"
+  ],
+  "approximatePopulation": 591,
+  "shortName": "VSVU"
+}

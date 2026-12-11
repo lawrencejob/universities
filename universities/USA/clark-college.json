@@ -1,0 +1,17 @@
+{
+  "id": "clark-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Clark College",
+  "address": "1933 Fort Vancouver Way\nVancouver\nWA\n98663-3598",
+  "city": "geon:5814616",
+  "coord": [
+    45.636133,
+    -122.651257
+  ],
+  "web": "www.clark.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:234933",
+    "opeid:00377300"
+  ]
+}

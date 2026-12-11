@@ -1,0 +1,17 @@
+{
+  "id": "potomac-state-college-of-west-virginia-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Potomac State College of West Virginia University",
+  "address": "101 Fort Ave\nKeyser\nWV\n26726",
+  "city": "geon:4810884",
+  "coord": [
+    39.438323,
+    -78.981441
+  ],
+  "web": "www.potomacstatecollege.edu/",
+  "system": "wvhepc-154080",
+  "references": [
+    "usunitid:237701",
+    "opeid:00382711"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sapientia-hungarian-university-of-transylvania",
+  "name": "Sapientia Hungarian University of Transylvania",
+  "nameLocal": "Universitatea \"Sapientia\"din Cluj-Napoca",
+  "countryIsoAlpha3": "ROU",
+  "address": "Cluj-Napoca\n400112",
+  "city": "geon:681290",
+  "region": "eunuts3:RO113",
+  "coord": [
+    46.770965,
+    23.587936
+  ],
+  "founded": "2001",
+  "web": "http://www.sapientia.ro",
+  "references": [
+    "eter:RO0094",
+    "ror:https://ror.org/04ahh4d11"
+  ]
+}

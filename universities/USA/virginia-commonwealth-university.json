@@ -1,0 +1,19 @@
+{
+  "id": "virginia-commonwealth-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Virginia Commonwealth University",
+  "address": "910 W Franklin St\nRichmond\nVA\n23284-2512",
+  "city": "geon:4781708",
+  "coord": [
+    37.54962,
+    -77.452697
+  ],
+  "alternativeNames": [
+    "VCU"
+  ],
+  "web": "https://www.vcu.edu/",
+  "references": [
+    "usunitid:234030",
+    "opeid:00373500"
+  ]
+}

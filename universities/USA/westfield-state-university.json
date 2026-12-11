@@ -1,0 +1,16 @@
+{
+  "id": "westfield-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Westfield State University",
+  "address": "577 Western Ave\nWestfield\nMA\n01086-1630",
+  "city": "geon:4955190",
+  "coord": [
+    42.132698,
+    -72.796503
+  ],
+  "web": "www.westfield.ma.edu/",
+  "references": [
+    "usunitid:168263",
+    "opeid:00218900"
+  ]
+}

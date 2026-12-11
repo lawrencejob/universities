@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "brunel-university-london",
   "countryIsoAlpha3": "GBR",
   "name": "Brunel University London",
@@ -6,11 +7,11 @@
     51.532838,
     -0.472856
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "shortName": "Brunel",
   "web": "https://www.brunel.ac.uk",
   "founded": "1966",
-  "approximatePopulaton": 12610,
+  "approximatePopulation": 12610,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "campusType": null,
@@ -23,5 +24,7 @@
   "campuses": [],
   "address": "Kingston Lane\nUxbridge\nMiddlesex\nUB8 3PH\nUnited Kingdom",
   "email": "enquiries@brunel.ac.uk",
-  "UKPRN": "10000961"
+  "references": [
+    "ukprn:10000961"
+  ]
 }

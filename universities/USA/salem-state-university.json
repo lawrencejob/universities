@@ -1,0 +1,16 @@
+{
+  "id": "salem-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Salem State University",
+  "address": "352 Lafayette St\nSalem\nMA\n01970",
+  "city": "geon:4950065",
+  "coord": [
+    42.503575,
+    -70.890234
+  ],
+  "web": "www.salemstate.edu/",
+  "references": [
+    "usunitid:167729",
+    "opeid:00218800"
+  ]
+}

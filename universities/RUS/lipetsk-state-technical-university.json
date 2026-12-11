@@ -4,7 +4,7 @@
   "shortName": "LSTU",
   "web": "https://stu.lipetsk.ru",
   "founded": "1956",
-  "approximatePopulaton": 3962,
+  "approximatePopulation": 3962,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:535121"
 }

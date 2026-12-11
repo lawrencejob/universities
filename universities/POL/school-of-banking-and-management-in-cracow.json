@@ -1,0 +1,22 @@
+{
+  "id": "school-of-banking-and-management-in-cracow",
+  "name": "The School of Banking and Management in Cracow",
+  "nameLocal": "Wyższa Szkoła Zarządzania i Bankowości w Krakowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n30-079",
+  "city": "geon:3094802",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.07183,
+    19.915308
+  ],
+  "founded": "1995",
+  "web": "http://www.wszib.edu.pl/",
+  "references": [
+    "eter:PL0431",
+    "ror:https://ror.org/05cxawq11",
+    "whed:IAU-021557"
+  ],
+  "approximatePopulation": 3129,
+  "shortName": "WSZIB"
+}

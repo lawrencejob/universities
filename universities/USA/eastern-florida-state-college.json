@@ -1,0 +1,19 @@
+{
+  "id": "eastern-florida-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Florida State College",
+  "address": "1519 Clearlake Rd\nCocoa\nFL\n32922",
+  "city": "geon:4151440",
+  "coord": [
+    28.38361,
+    -80.756474
+  ],
+  "alternativeNames": [
+    "EFSC"
+  ],
+  "web": "www.easternflorida.edu/",
+  "references": [
+    "usunitid:132693",
+    "opeid:00147000"
+  ]
+}

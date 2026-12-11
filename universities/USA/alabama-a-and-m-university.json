@@ -1,0 +1,19 @@
+{
+  "id": "alabama-a-and-m-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Alabama A & M University",
+  "address": "4900 Meridian Street\nNormal\nAL\n35762",
+  "city": "geon:4068590",
+  "coord": [
+    34.783368,
+    -86.568502
+  ],
+  "alternativeNames": [
+    "AAMU"
+  ],
+  "web": "www.aamu.edu/",
+  "references": [
+    "usunitid:100654",
+    "opeid:00100200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ripon-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ripon College",
+  "address": "300 West Seward Street\nRipon\nWI\n54971-0248",
+  "city": "geon:5268955",
+  "coord": [
+    43.844135,
+    -88.842333
+  ],
+  "web": "www.ripon.edu/",
+  "references": [
+    "usunitid:239628",
+    "opeid:00388400"
+  ]
+}

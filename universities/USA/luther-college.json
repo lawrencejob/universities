@@ -1,0 +1,19 @@
+{
+  "id": "luther-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Luther College",
+  "address": "700 College Drive\nDecorah\nIA\n52101-1045",
+  "city": "geon:4853608",
+  "coord": [
+    43.312304,
+    -91.802809
+  ],
+  "alternativeNames": [
+    "Luther Norse"
+  ],
+  "web": "www.luther.edu/",
+  "references": [
+    "usunitid:153834",
+    "opeid:00187400"
+  ]
+}

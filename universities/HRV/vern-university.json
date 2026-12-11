@@ -1,0 +1,22 @@
+{
+  "id": "vern-university",
+  "name": "VERN University",
+  "nameLocal": "Sveučilište Vern",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "geon:3186886",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.813115,
+    15.985218
+  ],
+  "founded": "2000",
+  "web": "http://www.vern.hr",
+  "references": [
+    "eter:HR0021",
+    "ror:https://ror.org/00mff5m03",
+    "whed:IAU-022672"
+  ],
+  "approximatePopulation": 1286,
+  "shortName": "VERN"
+}

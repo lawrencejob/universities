@@ -1,0 +1,44 @@
+{
+  "id": "university-for-business-and-technology",
+  "name": "University for Business and Technology",
+  "nameLocal": "Universiteti për Biznes dhe Teknologji",
+  "countryIsoAlpha3": "XXK",
+  "address": "Prishtina\n10000",
+  "city": "geon:786714",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.647165,
+    21.153127
+  ],
+  "founded": "2001",
+  "web": "https://www.ubt-uni.net/en/home/",
+  "references": [
+    "eter:XK0030",
+    "ror:https://ror.org/00033n668"
+  ],
+  "approximatePopulation": 4173,
+  "shortName": "UBT",
+  "campuses": [
+    {
+      "id": "prishtina",
+      "type": "primary",
+      "name": "Prishtina",
+      "city": "geon:786714",
+      "coord": [
+        42.647165,
+        21.153127
+      ],
+      "region": "eunuts3:XK000"
+    },
+    {
+      "id": "ferizaj",
+      "name": "Ferizaj",
+      "city": "geon:784759",
+      "region": "eunuts3:XK000",
+      "coord": [
+        42.368434,
+        21.154539
+      ]
+    }
+  ]
+}

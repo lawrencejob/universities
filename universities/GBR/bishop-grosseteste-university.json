@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "bishop-grosseteste-university",
   "countryIsoAlpha3": "GBR",
   "name": "Bishop Grosseteste University",
@@ -6,9 +7,11 @@
     53.243563,
     -0.537139
   ],
-  "city": "lincoln",
+  "city": "geon:2644487",
   "address": "Longdales Road\nLincoln\nLincolnshire\nLN1 3DY\nUnited Kingdom",
   "email": "reception@bishopg.ac.uk",
-  "UKPRN": "10007811",
-  "web": "https://www.bishopg.ac.uk"
+  "web": "https://www.bishopg.ac.uk",
+  "references": [
+    "ukprn:10007811"
+  ]
 }

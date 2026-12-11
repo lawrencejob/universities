@@ -1,0 +1,19 @@
+{
+  "id": "haskell-indian-nations-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Haskell Indian Nations University",
+  "address": "155 Indian Ave\nLawrence\nKS\n66046-4800",
+  "city": "geon:4274277",
+  "coord": [
+    38.938834,
+    -95.232879
+  ],
+  "alternativeNames": [
+    "Haskell"
+  ],
+  "web": "www.haskell.edu/",
+  "references": [
+    "usunitid:155140",
+    "opeid:01043800"
+  ]
+}

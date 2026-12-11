@@ -4,7 +4,7 @@
   "shortName": "AUS",
   "web": "https://aus.edu",
   "founded": "1997",
-  "approximatePopulaton": 4784,
+  "approximatePopulation": 4784,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:292672"
 }

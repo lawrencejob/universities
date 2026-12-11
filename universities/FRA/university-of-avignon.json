@@ -1,0 +1,21 @@
+{
+  "id": "university-of-avignon",
+  "name": "University of Avignon",
+  "nameLocal": "Université d'Avignon",
+  "countryIsoAlpha3": "FRA",
+  "address": "Avignon\n84029",
+  "city": "geon:3035681",
+  "region": "eunuts3:FRL06",
+  "coord": [
+    43.9498871992,
+    4.8176178917
+  ],
+  "founded": "1984",
+  "web": "http://www.univ-avignon.fr/",
+  "references": [
+    "eter:FR0236",
+    "ror:https://ror.org/00mfpxb84",
+    "whed:IAU-019556"
+  ],
+  "approximatePopulation": 6449
+}

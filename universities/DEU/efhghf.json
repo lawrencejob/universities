@@ -1,0 +1,22 @@
+{
+  "id": "efhghf",
+  "name": "Europäische FernHochschule Hamburg GmbH Hamburg (Priv. FH)",
+  "nameLocal": "Europäische Fernhochschule Hamburg GmbH Hamburg (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n22143",
+  "city": "geon:2911298",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.603528,
+    10.151137
+  ],
+  "founded": "1997",
+  "web": "https://www.euro-fh.de/",
+  "references": [
+    "eter:DE0276",
+    "ror:https://ror.org/0243j3z07",
+    "whed:IAU-004849"
+  ],
+  "approximatePopulation": 8503,
+  "shortName": "Euro-FH"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "valais-university-of-teacher-education",
+  "name": "Valais University of Teacher Education",
+  "nameLocal": "Haute école pédagogique du Valais",
+  "countryIsoAlpha3": "CHE",
+  "address": "Saint-Maurice\n1890",
+  "city": "Saint-Maurice",
+  "region": "eunuts3:CH012",
+  "coord": [
+    46.215589,
+    7.005484
+  ],
+  "founded": "1997",
+  "web": "http://www.hepvs.ch",
+  "references": [
+    "eter:CH0022"
+  ],
+  "approximatePopulation": 538,
+  "shortName": "HEP VS"
+}

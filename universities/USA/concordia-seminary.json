@@ -1,0 +1,16 @@
+{
+  "id": "concordia-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia Seminary",
+  "address": "801 Seminary Place\nSaint Louis\nMO\n63105-3196",
+  "city": "geon:4407066",
+  "coord": [
+    38.637181,
+    -90.311324
+  ],
+  "web": "https://www.csl.edu/",
+  "references": [
+    "usunitid:177092",
+    "opeid:00245700"
+  ]
+}

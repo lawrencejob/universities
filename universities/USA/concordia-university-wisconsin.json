@@ -1,0 +1,20 @@
+{
+  "id": "concordia-university-wisconsin",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia University-Wisconsin",
+  "address": "12800 N Lake Shore Dr\nMequon\nWI\n53097-2402",
+  "city": "geon:5263045",
+  "coord": [
+    43.253387,
+    -87.91552
+  ],
+  "alternativeNames": [
+    "CUW"
+  ],
+  "web": "https://www.cuw.edu/",
+  "system": "concordia-university-system-200450",
+  "references": [
+    "usunitid:238616",
+    "opeid:00384200"
+  ]
+}

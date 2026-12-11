@@ -1,0 +1,16 @@
+{
+  "id": "williams-baptist-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Williams Baptist University",
+  "address": "60 W Fulbright Avenue\nWalnut Ridge\nAR\n72476",
+  "city": "Walnut Ridge",
+  "coord": [
+    36.125676,
+    -90.940277
+  ],
+  "web": "https://williamsbaptistuniversity.com/",
+  "references": [
+    "usunitid:107877",
+    "opeid:00110600"
+  ]
+}

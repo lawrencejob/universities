@@ -1,0 +1,19 @@
+{
+  "id": "menlo-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Menlo College",
+  "address": "1000 El Camino Real\nAtherton\nCA\n94027-4301",
+  "city": "geon:5372223",
+  "coord": [
+    37.453475,
+    -122.190797
+  ],
+  "alternativeNames": [
+    "Menlo"
+  ],
+  "web": "www.menlo.edu/",
+  "references": [
+    "usunitid:118693",
+    "opeid:00123600"
+  ]
+}

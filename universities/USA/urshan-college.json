@@ -1,0 +1,16 @@
+{
+  "id": "urshan-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Urshan College",
+  "address": "1151 Century Tel Drive\nWentzville\nMO\n63385",
+  "city": "geon:4414001",
+  "coord": [
+    38.808034,
+    -90.830252
+  ],
+  "web": "urshancollege.org/",
+  "references": [
+    "usunitid:494685",
+    "opeid:04282700"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "friedrich-schiller-university-of-jena",
+  "name": "Friedrich-Schiller-University of Jena",
+  "nameLocal": "Friedrich-Schiller-Universität Jena",
+  "countryIsoAlpha3": "DEU",
+  "address": "Jena\n07743",
+  "city": "geon:2895044",
+  "region": "eunuts3:DEG03",
+  "coord": [
+    50.929584,
+    11.589797
+  ],
+  "founded": "1558",
+  "web": "http://www.uni-jena.de",
+  "references": [
+    "eter:DE0110",
+    "ror:https://ror.org/05qpz1x62",
+    "whed:IAU-006431",
+    "eualliance:INT6026"
+  ],
+  "approximatePopulation": 16624,
+  "shortName": "FSU"
+}

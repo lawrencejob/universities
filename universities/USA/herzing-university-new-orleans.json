@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-new-orleans",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-New Orleans",
+  "address": "3900 N. Causeway Blvd.\nMetairie\nLA\n70002",
+  "city": "geon:4335045",
+  "coord": [
+    30.019252,
+    -90.155851
+  ],
+  "web": "https://www.herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:433536",
+    "opeid:00962110"
+  ]
+}

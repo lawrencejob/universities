@@ -1,0 +1,20 @@
+{
+  "id": "suny-college-of-technology-at-delhi",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY College of Technology at Delhi",
+  "address": "454 Delhi Drive\nDelhi\nNY\n13753-1100",
+  "city": "Delhi",
+  "coord": [
+    42.269859,
+    -74.924612
+  ],
+  "alternativeNames": [
+    "SUNY Delhi"
+  ],
+  "web": "www.delhi.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196024",
+    "opeid:00285700"
+  ]
+}

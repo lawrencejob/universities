@@ -1,23 +1,22 @@
 {
   "id": "university-of-konstanz",
   "name": "University of Konstanz",
-  "shortName": "UK",
-  "web": "https://uni-konstanz.de",
-  "founded": "1966",
-  "approximatePopulaton": 11553,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    47.68941,
-    9.18688
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universität Konstanz",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Konstanz",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Konstanz\n78464",
+  "city": "geon:2885679",
+  "region": "eunuts3:DE138",
+  "coord": [
+    47.689432,
+    9.186882
+  ],
+  "founded": "1966",
+  "web": "http://www.uni-konstanz.de",
+  "references": [
+    "eter:DE0005",
+    "ror:https://ror.org/0546hnb39",
+    "whed:IAU-019348",
+    "eualliance:INT6031"
+  ],
+  "approximatePopulation": 10469
 }

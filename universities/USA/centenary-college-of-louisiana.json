@@ -1,0 +1,16 @@
+{
+  "id": "centenary-college-of-louisiana",
+  "countryIsoAlpha3": "USA",
+  "name": "Centenary College of Louisiana",
+  "address": "2911 Centenary Boulevard\nShreveport\nLA\n71104",
+  "city": "geon:4341513",
+  "coord": [
+    32.483335,
+    -93.730834
+  ],
+  "web": "www.centenary.edu/",
+  "references": [
+    "usunitid:158477",
+    "opeid:00200300"
+  ]
+}

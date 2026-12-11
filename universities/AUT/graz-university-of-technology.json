@@ -1,0 +1,22 @@
+{
+  "id": "graz-university-of-technology",
+  "name": "Graz University of Technology",
+  "nameLocal": "Technische Universität Graz",
+  "countryIsoAlpha3": "AUT",
+  "address": "Graz\n8010",
+  "city": "geon:2778067",
+  "region": "eunuts3:AT221",
+  "coord": [
+    47.069156,
+    15.450313
+  ],
+  "founded": "1874",
+  "web": "http://www.tugraz.at",
+  "references": [
+    "eter:AT0006",
+    "ror:https://ror.org/00d7xrm67",
+    "whed:IAU-016251"
+  ],
+  "approximatePopulation": 11565,
+  "shortName": "TU Graz"
+}

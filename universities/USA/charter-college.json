@@ -1,0 +1,17 @@
+{
+  "id": "charter-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Charter College",
+  "address": "17200 S.E. Mill Plain Boulevard, Suite 100\nVancouver\nWA\n98683-7575",
+  "city": "geon:5814616",
+  "coord": [
+    45.617798,
+    -122.494766
+  ],
+  "web": "https://www.chartercollege.edu/",
+  "system": "prospect-education-303830",
+  "references": [
+    "usunitid:102845",
+    "opeid:02576900"
+  ]
+}

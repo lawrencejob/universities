@@ -1,0 +1,22 @@
+{
+  "id": "zagreb-school-of-business",
+  "name": "Zagreb School of Business",
+  "nameLocal": "Poslovno veleučilište Zagreb",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "geon:3186886",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.799355,
+    15.971284
+  ],
+  "founded": "2006",
+  "web": "https://www.pvzg.hr",
+  "references": [
+    "eter:HR0034",
+    "ror:https://ror.org/03jn6k846",
+    "whed:IAU-022661"
+  ],
+  "approximatePopulation": 349,
+  "shortName": "PVZG"
+}

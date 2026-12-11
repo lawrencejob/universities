@@ -1,0 +1,20 @@
+{
+  "id": "hussian-college-daymar-college-murfreesboro",
+  "countryIsoAlpha3": "USA",
+  "name": "Hussian College-Daymar College Murfreesboro",
+  "address": "415 Golden Bear Court\nMurfreesboro\nTN\n37128",
+  "city": "geon:4644312",
+  "coord": [
+    35.815421,
+    -86.40237
+  ],
+  "alternativeNames": [
+    "Hussian College - Daymar College Murfreesboro"
+  ],
+  "web": "www.daymarcollege.edu/",
+  "system": "hussian-college-inc-302380",
+  "references": [
+    "usunitid:444255",
+    "opeid:00746903"
+  ]
+}

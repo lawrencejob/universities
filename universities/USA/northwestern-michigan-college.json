@@ -1,0 +1,19 @@
+{
+  "id": "northwestern-michigan-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwestern Michigan College",
+  "address": "1701 E Front St\nTraverse City\nMI\n49686",
+  "city": "geon:5012495",
+  "coord": [
+    44.765436,
+    -85.585517
+  ],
+  "alternativeNames": [
+    "NMC"
+  ],
+  "web": "https://www.nmc.edu/",
+  "references": [
+    "usunitid:171483",
+    "opeid:00230200"
+  ]
+}

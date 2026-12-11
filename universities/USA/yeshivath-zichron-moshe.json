@@ -1,0 +1,16 @@
+{
+  "id": "yeshivath-zichron-moshe",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshivath Zichron Moshe",
+  "address": "Laurel Park Road\nSouth Fallsburg\nNY\n12779",
+  "city": "geon:5116900",
+  "coord": [
+    41.73048,
+    -74.621823
+  ],
+  "web": "https://yeshivathzichronmoshe.com/",
+  "references": [
+    "usunitid:197744",
+    "opeid:01182100"
+  ]
+}

@@ -4,7 +4,7 @@
   "shortName": "ONUK",
   "web": "https://kdu.edu.ua",
   "founded": "1960",
-  "approximatePopulaton": 4422,
+  "approximatePopulation": 4422,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:704147"
 }

@@ -1,23 +1,46 @@
 {
   "id": "university-of-twente",
   "name": "University of Twente",
-  "shortName": "UT",
-  "web": "https://utwente.nl/en",
-  "founded": "1961",
-  "approximatePopulaton": 8207,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    52.24099,
-    6.85243
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universiteit Twente",
   "countryIsoAlpha3": "NLD",
-  "nearestCity": "Enschede",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Enschede\n7522 NB",
+  "city": "geon:2756071",
+  "region": "eunuts3:NL213",
+  "coord": [
+    52.239397,
+    6.850871
+  ],
+  "founded": "1961",
+  "web": "http://www.utwente.nl/",
+  "references": [
+    "eter:NL0005",
+    "ror:https://ror.org/006hf6230",
+    "whed:IAU-019861",
+    "eualliance:INT6006"
+  ],
+  "approximatePopulation": 12219,
+  "shortName": "UT",
+  "campuses": [
+    {
+      "id": "enschede",
+      "type": "primary",
+      "name": "Enschede",
+      "city": "geon:2756071",
+      "coord": [
+        52.239397,
+        6.850871
+      ],
+      "region": "eunuts3:NL213"
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "city": "geon:2759794",
+      "region": "eunuts3:NL329",
+      "coord": [
+        52.365929,
+        4.894209
+      ]
+    }
+  ]
 }

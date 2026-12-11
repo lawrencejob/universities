@@ -1,0 +1,17 @@
+{
+  "id": "castleton-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Castleton University",
+  "address": "62 Alumni Dr\nCastleton\nVT\n05735",
+  "city": "Castleton",
+  "coord": [
+    43.608397,
+    -73.180842
+  ],
+  "web": "https://www.castleton.edu/",
+  "system": "vermont-state-colleges-150010",
+  "references": [
+    "usunitid:230834",
+    "opeid:00368300"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "trdaofasoadac",
+  "name": "The Royal Danish Academy of Fine Arts, Schools of Architecture, Design and Conservation",
+  "nameLocal": "Det Kongelige Danske Kunstakademis Skoler for Arkitektur, Design og Konservering",
+  "countryIsoAlpha3": "DNK",
+  "address": "Copenhagen\n1435",
+  "city": "geon:2618425",
+  "region": "eunuts3:DK011",
+  "coord": [
+    55.680737,
+    12.605372
+  ],
+  "founded": "2011",
+  "web": "http://kadk.dk/",
+  "references": [
+    "eter:DK0015",
+    "ror:https://ror.org/031gjxb79",
+    "whed:IAU-003686"
+  ],
+  "approximatePopulation": 1448,
+  "shortName": "KADK",
+  "campuses": [
+    {
+      "id": "copenhagen",
+      "type": "primary",
+      "name": "Copenhagen",
+      "city": "geon:2618425",
+      "coord": [
+        55.680737,
+        12.605372
+      ],
+      "region": "eunuts3:DK011"
+    },
+    {
+      "id": "bornholm",
+      "name": "Bornholm",
+      "city": "Bornholm",
+      "region": "eunuts3:DK014",
+      "coord": [
+        55.074195,
+        15.140773
+      ]
+    },
+    {
+      "id": "copenhagen2",
+      "name": "Copenhagen",
+      "city": "geon:2618425",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.6876549,
+        12.59460759
+      ]
+    }
+  ]
+}

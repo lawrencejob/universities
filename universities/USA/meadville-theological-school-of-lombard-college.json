@@ -1,0 +1,19 @@
+{
+  "id": "meadville-theological-school-of-lombard-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Meadville Theological School of Lombard College",
+  "address": "180 N. Wabash Avenue\nChicago\nIL\n60601",
+  "city": "geon:4887398",
+  "coord": [
+    41.885452,
+    -87.62671
+  ],
+  "alternativeNames": [
+    "Meadville Lombard Theological School"
+  ],
+  "web": "www.meadville.edu/",
+  "references": [
+    "usunitid:147031",
+    "opeid:00172300"
+  ]
+}

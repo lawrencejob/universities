@@ -1,0 +1,16 @@
+{
+  "id": "bais-binyomin-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "Bais Binyomin Academy",
+  "address": "51 Carlton Road\nMonsey\nNY\n10952",
+  "city": "geon:5127315",
+  "coord": [
+    41.123013,
+    -74.078802
+  ],
+  "web": "https://baisbinyominacademy.com/",
+  "references": [
+    "usunitid:128586",
+    "opeid:04267800"
+  ]
+}

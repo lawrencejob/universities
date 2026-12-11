@@ -1,0 +1,20 @@
+{
+  "id": "suny-college-at-potsdam",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY College at Potsdam",
+  "address": "44 Pierrepont Ave\nPotsdam\nNY\n13676-2294",
+  "city": "geon:5132103",
+  "coord": [
+    44.662148,
+    -74.973815
+  ],
+  "alternativeNames": [
+    "SUNY-Potsdam"
+  ],
+  "web": "www.potsdam.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196200",
+    "opeid:00285000"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "community-college-of-denver",
+  "countryIsoAlpha3": "USA",
+  "name": "Community College of Denver",
+  "address": "1111 W. Colfax Ave.\nDenver\nCO\n80204-2026",
+  "city": "geon:5419384",
+  "coord": [
+    39.741413,
+    -105.001044
+  ],
+  "alternativeNames": [
+    "CCD"
+  ],
+  "web": "www.ccd.edu/",
+  "system": "cccs-108010",
+  "references": [
+    "usunitid:126942",
+    "opeid:00954200"
+  ]
+}

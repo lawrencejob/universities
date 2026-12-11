@@ -1,0 +1,16 @@
+{
+  "id": "south-carolina-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "South Carolina State University",
+  "address": "300 College St NE\nOrangeburg\nSC\n29117-0001",
+  "city": "geon:4590184",
+  "coord": [
+    33.497968,
+    -80.848722
+  ],
+  "web": "www.scsu.edu/",
+  "references": [
+    "usunitid:218733",
+    "opeid:00344600"
+  ]
+}

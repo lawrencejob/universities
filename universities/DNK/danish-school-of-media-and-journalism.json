@@ -1,0 +1,45 @@
+{
+  "id": "danish-school-of-media-and-journalism",
+  "name": "Danish School of Media and Journalism",
+  "nameLocal": "Danmarks Medie og Journalisthøjskole",
+  "countryIsoAlpha3": "DNK",
+  "address": "Aarhus\n8200",
+  "city": "geon:2624652",
+  "region": "eunuts3:DK042",
+  "coord": [
+    56.186235,
+    10.188174
+  ],
+  "founded": "2008",
+  "web": "http://www.dmjx.dk/international",
+  "references": [
+    "eter:DK0032",
+    "ror:https://ror.org/044rdrs62",
+    "whed:IAU-003555"
+  ],
+  "approximatePopulation": 1908,
+  "shortName": "DMJX",
+  "campuses": [
+    {
+      "id": "aarhus",
+      "type": "primary",
+      "name": "Aarhus",
+      "city": "geon:2624652",
+      "coord": [
+        56.186235,
+        10.188174
+      ],
+      "region": "eunuts3:DK042"
+    },
+    {
+      "id": "copenhagen",
+      "name": "Copenhagen",
+      "city": "geon:2618425",
+      "region": "eunuts3:DK011",
+      "coord": [
+        55.722826,
+        12.54214
+      ]
+    }
+  ]
+}

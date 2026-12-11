@@ -1,0 +1,15 @@
+{
+  "id": "southwest-university-of-visual-arts-albuquerque",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwest University of Visual Arts-Albuquerque",
+  "address": " \nAlbuquerque\nNM\n87102",
+  "city": "geon:5454711",
+  "coord": [
+    35.088818,
+    -106.589352
+  ],
+  "references": [
+    "usunitid:402776",
+    "opeid:02491501"
+  ]
+}

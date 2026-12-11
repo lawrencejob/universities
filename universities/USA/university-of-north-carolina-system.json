@@ -1,0 +1,20 @@
+{
+  "id": "university-of-north-carolina-system",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Carolina System",
+  "address": "910 Raleigh Rd\nChapel Hill\nNC\n27514",
+  "city": "geon:4460162",
+  "coord": [
+    35.908783,
+    -79.029687
+  ],
+  "alternativeNames": [
+    "UNC System"
+  ],
+  "web": "https://www.northcarolina.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199175",
+    "opeid:00297100"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "istanbul-ayvansaray-university",
+  "name": "İstanbul Ayvansaray University",
+  "nameLocal": "İstanbul Ayvansaray Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34087",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.038048,
+    28.944727
+  ],
+  "founded": "2009",
+  "web": "https://www.ayvansaray.edu.tr/en-US",
+  "references": [
+    "eter:TR0171",
+    "ror:https://ror.org/00tabsj08"
+  ],
+  "approximatePopulation": 7569
+}

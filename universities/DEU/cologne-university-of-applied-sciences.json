@@ -1,0 +1,54 @@
+{
+  "id": "cologne-university-of-applied-sciences",
+  "name": "Cologne University of Applied Sciences",
+  "nameLocal": "Technische Hochschule Köln",
+  "countryIsoAlpha3": "DEU",
+  "address": "Cologne\n50678",
+  "city": "geon:2886242",
+  "region": "eunuts3:DEA23",
+  "coord": [
+    50.919591,
+    6.967701
+  ],
+  "founded": "1971",
+  "web": "https://www.th-koeln.de/",
+  "references": [
+    "eter:DE0315",
+    "whed:IAU-004952"
+  ],
+  "approximatePopulation": 26758,
+  "shortName": "TH Köln",
+  "campuses": [
+    {
+      "id": "cologne",
+      "type": "primary",
+      "name": "Cologne",
+      "city": "geon:2886242",
+      "coord": [
+        50.919591,
+        6.967701
+      ],
+      "region": "eunuts3:DEA23"
+    },
+    {
+      "id": "gummersbach",
+      "name": "Gummersbach",
+      "city": "geon:2913761",
+      "region": "eunuts3:DEA2A",
+      "coord": [
+        51.023041,
+        7.561938
+      ]
+    },
+    {
+      "id": "leverkusen",
+      "name": "Leverkusen",
+      "city": "geon:2878234",
+      "region": "eunuts3:DEA24",
+      "coord": [
+        51.014353,
+        6.989238
+      ]
+    }
+  ]
+}

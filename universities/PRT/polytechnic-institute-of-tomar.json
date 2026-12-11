@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-institute-of-tomar",
+  "name": "Polytechnic Institute of Tomar",
+  "nameLocal": "Instituto Politécnico de Tomar",
+  "countryIsoAlpha3": "PRT",
+  "address": "Tomar\n2300-330",
+  "city": "geon:2262644",
+  "region": "eunuts3:PT16I",
+  "coord": [
+    39.6009,
+    -8.391484
+  ],
+  "founded": "1985",
+  "web": "http://www.ipt.pt",
+  "references": [
+    "eter:PT0028",
+    "ror:https://ror.org/03gsfpp62",
+    "whed:IAU-008817"
+  ],
+  "approximatePopulation": 2312
+}

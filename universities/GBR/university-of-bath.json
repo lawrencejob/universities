@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-bath",
   "name": "The University of Bath",
   "shortName": "Ubath",
   "web": "https://www.bath.ac.uk",
   "founded": "1966",
-  "approximatePopulaton": 16140,
+  "approximatePopulation": 16140,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.37802,
     -2.32735
   ],
-  "city": "bath",
+  "city": "geon:2656173",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,8 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
   "address": "Claverton Down\nBath\nBA2 7AY\nUnited Kingdom",
-  "email": "http://www.bath.ac.uk/guides/contacting-the-university/",
-  "UKPRN": "10007850"
+  "references": [
+    "ukprn:10007850"
+  ]
 }

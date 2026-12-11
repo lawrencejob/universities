@@ -1,0 +1,21 @@
+{
+  "id": "central-wyoming-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Wyoming College",
+  "address": "2660 Peck Avenue\nRiverton\nWY\n82501",
+  "city": "geon:5836665",
+  "coord": [
+    43.030556,
+    -108.426738
+  ],
+  "alternativeNames": [
+    "CWC",
+    "Central Wyoming Community College",
+    "Central"
+  ],
+  "web": "https://www.cwc.edu/",
+  "references": [
+    "usunitid:240514",
+    "opeid:00728900"
+  ]
+}

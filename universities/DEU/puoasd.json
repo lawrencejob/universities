@@ -1,0 +1,44 @@
+{
+  "id": "puoasd",
+  "name": "Protestant University of Applied Sciences Darmstadt",
+  "nameLocal": "Evangelische Hochschule Darmstadt (EHD), FH",
+  "countryIsoAlpha3": "DEU",
+  "address": "Darmstadt\n64293",
+  "city": "geon:2938913",
+  "region": "eunuts3:DE711",
+  "coord": [
+    49.873905,
+    8.627557
+  ],
+  "founded": "1971",
+  "web": "https://www.eh-darmstadt.de/",
+  "references": [
+    "eter:DE0293",
+    "whed:IAU-004882"
+  ],
+  "approximatePopulation": 1663,
+  "shortName": "EHD",
+  "campuses": [
+    {
+      "id": "darmstadt",
+      "type": "primary",
+      "name": "Darmstadt",
+      "city": "geon:2938913",
+      "coord": [
+        49.873905,
+        8.627557
+      ],
+      "region": "eunuts3:DE711"
+    },
+    {
+      "id": "schwalmstadt",
+      "name": "Schwalmstadt",
+      "city": "geon:2835345",
+      "region": "eunuts3:DE735",
+      "coord": [
+        50.912384,
+        9.178319
+      ]
+    }
+  ]
+}

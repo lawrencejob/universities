@@ -1,0 +1,45 @@
+{
+  "id": "university-of-economics-in-wroclaw",
+  "name": "University of Economics in Wrocław",
+  "nameLocal": "Uniwersytet Ekonomiczny we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n53-345",
+  "city": "geon:3081368",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.091078,
+    17.024756
+  ],
+  "founded": "1947",
+  "web": "http://www.ue.wroc.pl",
+  "references": [
+    "eter:PL0187",
+    "ror:https://ror.org/013sm1c65",
+    "whed:IAU-020714"
+  ],
+  "approximatePopulation": 11960,
+  "shortName": "WUE",
+  "campuses": [
+    {
+      "id": "wroclaw",
+      "type": "primary",
+      "name": "Wrocław",
+      "city": "geon:3081368",
+      "coord": [
+        51.091078,
+        17.024756
+      ],
+      "region": "eunuts3:PL514"
+    },
+    {
+      "id": "jelenia-gora",
+      "name": "Jelenia Góra",
+      "city": "geon:3097257",
+      "region": "eunuts3:PL515",
+      "coord": [
+        50.901172,
+        15.745997
+      ]
+    }
+  ]
+}

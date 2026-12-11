@@ -1,0 +1,17 @@
+{
+  "id": "suny-at-fredonia",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY at Fredonia",
+  "address": "280 Central Ave\nFredonia\nNY\n14063-1136",
+  "city": "geon:5115495",
+  "coord": [
+    42.452236,
+    -79.337375
+  ],
+  "web": "www.fredonia.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196158",
+    "opeid:00284400"
+  ]
+}

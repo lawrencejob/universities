@@ -1,0 +1,16 @@
+{
+  "id": "colby-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Colby College",
+  "address": "4000 Mayflower Hill Drive\nWaterville\nME\n04901-8840",
+  "city": "geon:4982236",
+  "coord": [
+    44.564211,
+    -69.66337
+  ],
+  "web": "www.colby.edu/",
+  "references": [
+    "usunitid:161086",
+    "opeid:00203900"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "galen-college-of-nursing-louisville",
+  "countryIsoAlpha3": "USA",
+  "name": "Galen College of Nursing-Louisville",
+  "address": "3050 Terra Crossing Blvd.\nLouisville\nKY\n40245",
+  "city": "geon:4299276",
+  "coord": [
+    38.281333,
+    -85.499039
+  ],
+  "web": "www.galencollege.edu/louisville",
+  "references": [
+    "usunitid:156471",
+    "opeid:03083700"
+  ]
+}

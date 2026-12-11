@@ -1,23 +1,20 @@
 {
   "id": "northern-arizona-university",
-  "name": "Northern Arizona University",
-  "shortName": "NAU",
-  "web": "https://nau.edu",
-  "founded": "2016",
-  "approximatePopulaton": 30222,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    35.18313,
-    -111.65495
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Flagstaff",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Northern Arizona University",
+  "address": "1900 S Knoles Dr, Babbitt Administrative Center, Room 200\nFlagstaff\nAZ\n86011-4092",
+  "city": "geon:5294810",
+  "coord": [
+    35.188449,
+    -111.653724
+  ],
+  "alternativeNames": [
+    "NAU"
+  ],
+  "web": "https://nau.edu/",
+  "system": "arizona-board-of-regents-104010",
+  "references": [
+    "usunitid:105330",
+    "opeid:00108200"
+  ]
 }

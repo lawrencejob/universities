@@ -1,0 +1,17 @@
+{
+  "id": "ohio-state-university-mansfield-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio State University-Mansfield Campus",
+  "address": "1760 University Drive\nMansfield\nOH\n44906",
+  "city": "geon:5161723",
+  "coord": [
+    40.796536,
+    -82.580194
+  ],
+  "web": "mansfield.osu.edu/",
+  "system": "tosumc-139065",
+  "references": [
+    "usunitid:204680",
+    "opeid:00309002"
+  ]
+}

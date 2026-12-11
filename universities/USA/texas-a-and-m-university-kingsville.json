@@ -1,0 +1,20 @@
+{
+  "id": "texas-a-and-m-university-kingsville",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas A & M University-Kingsville",
+  "address": "955 University Blvd\nKingsville\nTX\n78363",
+  "city": "geon:4703384",
+  "coord": [
+    27.525168,
+    -97.882387
+  ],
+  "alternativeNames": [
+    "Texas A&M-Kingsville"
+  ],
+  "web": "https://www.tamuk.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:228705",
+    "opeid:00363900"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "newton-college",
+  "name": "NEWTON College",
+  "nameLocal": "NEWTON College, a.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Brno\n602 00",
+  "city": "geon:3078610",
+  "region": "eunuts3:CZ064",
+  "coord": [
+    49.195715,
+    16.608199
+  ],
+  "founded": "2004",
+  "web": "http://www.newtoncollege.cz/",
+  "references": [
+    "eter:CZ0058",
+    "ror:https://ror.org/049ezvq17"
+  ],
+  "approximatePopulation": 1499,
+  "shortName": "NEWTON",
+  "campuses": [
+    {
+      "id": "brno",
+      "type": "primary",
+      "name": "Brno",
+      "city": "geon:3078610",
+      "coord": [
+        49.195715,
+        16.608199
+      ],
+      "region": "eunuts3:CZ064"
+    },
+    {
+      "id": "prague",
+      "name": "Prague",
+      "city": "geon:3067696",
+      "region": "eunuts3:CZ052",
+      "coord": [
+        50.083491,
+        14.425485
+      ]
+    }
+  ]
+}

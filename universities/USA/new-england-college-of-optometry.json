@@ -1,0 +1,19 @@
+{
+  "id": "new-england-college-of-optometry",
+  "countryIsoAlpha3": "USA",
+  "name": "New England College of Optometry",
+  "address": "424 Beacon St\nBoston\nMA\n02115",
+  "city": "geon:4930956",
+  "coord": [
+    42.351853,
+    -71.086829
+  ],
+  "alternativeNames": [
+    "New England College of Optometry/NECO/NEEI/New England Eye Institute"
+  ],
+  "web": "www.neco.edu/",
+  "references": [
+    "usunitid:167093",
+    "opeid:00216400"
+  ]
+}

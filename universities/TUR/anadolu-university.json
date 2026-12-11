@@ -1,0 +1,21 @@
+{
+  "id": "anadolu-university",
+  "name": "Anadolu University",
+  "nameLocal": "Anadolu Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Eskişehir\n26470",
+  "city": "geon:315202",
+  "region": "eunuts3:TR412",
+  "coord": [
+    39.791291,
+    30.499188
+  ],
+  "founded": "1958",
+  "web": "https://www.anadolu.edu.tr/en",
+  "references": [
+    "eter:TR0012",
+    "ror:https://ror.org/05nz37n09",
+    "whed:IAU-000948"
+  ],
+  "approximatePopulation": 3491090
+}

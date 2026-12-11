@@ -1,0 +1,24 @@
+{
+  "id": "florida-agricultural-and-mechanical-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida Agricultural and Mechanical University",
+  "address": "1500 S Martin Luther King Jr Blvd\nTallahassee\nFL\n32307",
+  "city": "geon:4174715",
+  "coord": [
+    30.428504,
+    -84.290226
+  ],
+  "alternativeNames": [
+    "FAMU",
+    "Florida A&M University",
+    "Florida A&M University",
+    "Rattlers",
+    "FAMU Rattlers"
+  ],
+  "web": "www.famu.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:133650",
+    "opeid:00148000"
+  ]
+}

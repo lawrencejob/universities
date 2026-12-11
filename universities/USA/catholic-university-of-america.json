@@ -1,0 +1,16 @@
+{
+  "id": "catholic-university-of-america",
+  "countryIsoAlpha3": "USA",
+  "name": "The Catholic University of America",
+  "address": "620 Michigan Avenue, NE\nWashington\nDC\n20064",
+  "city": "geon:4140963",
+  "coord": [
+    38.933651,
+    -76.997909
+  ],
+  "web": "https://www.catholic.edu/",
+  "references": [
+    "usunitid:131283",
+    "opeid:00143700"
+  ]
+}

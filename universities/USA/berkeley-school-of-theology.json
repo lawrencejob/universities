@@ -1,0 +1,19 @@
+{
+  "id": "berkeley-school-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Berkeley School of Theology",
+  "address": "2606 Dwight Way\nBerkeley\nCA\n94704-3029",
+  "city": "geon:5327684",
+  "coord": [
+    37.865252,
+    -122.256149
+  ],
+  "alternativeNames": [
+    "BST"
+  ],
+  "web": "www.bst.edu/",
+  "references": [
+    "usunitid:108861",
+    "opeid:00112000"
+  ]
+}

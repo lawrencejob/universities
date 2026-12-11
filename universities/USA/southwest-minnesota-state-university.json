@@ -1,0 +1,17 @@
+{
+  "id": "southwest-minnesota-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwest Minnesota State University",
+  "address": "1501 State St\nMarshall\nMN\n56258-5468",
+  "city": "geon:5036727",
+  "coord": [
+    44.45373,
+    -95.759548
+  ],
+  "web": "www.smsu.edu/",
+  "system": "mscau-127010",
+  "references": [
+    "usunitid:175078",
+    "opeid:00237500"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "fachhochschule-fuer-verwaltung-saarbruecken",
+  "name": "Fachhochschule für Verwaltung Saarbrücken",
+  "nameLocal": "Fachhochschule für Verwaltung Saarbrücken",
+  "countryIsoAlpha3": "DEU",
+  "address": "Quierschied\n66287",
+  "city": "geon:2851337",
+  "region": "eunuts3:DEC01",
+  "coord": [
+    49.343622,
+    7.035186
+  ],
+  "founded": "1980",
+  "web": "https://www.saarland.de/fhsv.htm",
+  "references": [
+    "eter:DE0404",
+    "ror:https://ror.org/01eyhzm47"
+  ],
+  "approximatePopulation": 763
+}

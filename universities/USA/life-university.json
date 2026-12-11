@@ -1,0 +1,16 @@
+{
+  "id": "life-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Life University",
+  "address": "1269 Barclay Circle\nMarietta\nGA\n30060",
+  "city": "geon:4180439",
+  "coord": [
+    33.932781,
+    -84.514729
+  ],
+  "web": "www.life.edu/",
+  "references": [
+    "usunitid:140252",
+    "opeid:02074800"
+  ]
+}

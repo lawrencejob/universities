@@ -1,0 +1,20 @@
+{
+  "id": "mcorcc",
+  "name": "Music Conservatory of REGGIO CALABRIA \"Francesco Cilea\"",
+  "nameLocal": "Conservatorio di REGGIO CALABRIA \"Francesco Cilea\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Reggio Calabria\n89123",
+  "city": "geon:2523630",
+  "region": "eunuts3:ITF65",
+  "coord": [
+    38.113825,
+    15.653142
+  ],
+  "founded": "1968",
+  "web": "https://www.conservatoriocilea.it/",
+  "references": [
+    "eter:IT0182",
+    "ror:https://ror.org/041sz8d87"
+  ],
+  "approximatePopulation": 341
+}

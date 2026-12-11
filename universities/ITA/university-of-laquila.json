@@ -1,0 +1,22 @@
+{
+  "id": "university-of-laquila",
+  "name": "University of L'Aquila",
+  "nameLocal": "Università degli Studi de L'AQUILA",
+  "countryIsoAlpha3": "ITA",
+  "address": "L'Aquila\n67100",
+  "city": "geon:3175121",
+  "region": "eunuts3:ITF11",
+  "coord": [
+    42.356676,
+    13.382864
+  ],
+  "founded": "1964",
+  "web": "http://www.univaq.it",
+  "references": [
+    "eter:IT0029",
+    "ror:https://ror.org/01j9p1r26",
+    "whed:IAU-018763"
+  ],
+  "approximatePopulation": 16731,
+  "shortName": "UNIVAQ"
+}

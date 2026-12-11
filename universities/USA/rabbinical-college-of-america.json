@@ -1,0 +1,16 @@
+{
+  "id": "rabbinical-college-of-america",
+  "countryIsoAlpha3": "USA",
+  "name": "Rabbinical College of America",
+  "address": "226 Sussex Ave\nMorristown\nNJ\n07960-3600",
+  "city": "Morristown",
+  "coord": [
+    40.805705,
+    -74.49878
+  ],
+  "web": "www.rca.edu/",
+  "references": [
+    "usunitid:186186",
+    "opeid:00860900"
+  ]
+}

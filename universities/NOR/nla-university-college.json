@@ -1,0 +1,55 @@
+{
+  "id": "nla-university-college",
+  "name": "NLA University College",
+  "nameLocal": "NLA Høgskolen",
+  "countryIsoAlpha3": "NOR",
+  "address": "Bergen\n5036",
+  "city": "geon:3161732",
+  "region": "eunuts3:NO0A2",
+  "coord": [
+    60.408412,
+    5.325719
+  ],
+  "founded": "1968",
+  "web": "http://www.nla.no/eng/english-frontpage?lang=eng",
+  "references": [
+    "eter:NO0045",
+    "ror:https://ror.org/05fdt2q64",
+    "whed:IAU-012752"
+  ],
+  "approximatePopulation": 2615,
+  "shortName": "NLA",
+  "campuses": [
+    {
+      "id": "bergen",
+      "type": "primary",
+      "name": "Bergen",
+      "city": "geon:3161732",
+      "coord": [
+        60.408412,
+        5.325719
+      ],
+      "region": "eunuts3:NO0A2"
+    },
+    {
+      "id": "kristiansand",
+      "name": "Kristiansand",
+      "city": "geon:3149318",
+      "region": "eunuts3:NO092",
+      "coord": [
+        58.174396,
+        8.023295
+      ]
+    },
+    {
+      "id": "oslo",
+      "name": "Oslo",
+      "city": "geon:3143244",
+      "region": "eunuts3:NO081",
+      "coord": [
+        59.919361,
+        10.732168
+      ]
+    }
+  ]
+}

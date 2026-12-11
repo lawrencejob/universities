@@ -1,0 +1,19 @@
+{
+  "id": "oklahoma-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oklahoma Wesleyan University",
+  "address": "2201 Silver Lake Rd\nBartlesville\nOK\n74006-6299",
+  "city": "geon:4529987",
+  "coord": [
+    36.717453,
+    -95.95671
+  ],
+  "alternativeNames": [
+    "OKWU or OWU"
+  ],
+  "web": "www.okwu.edu/",
+  "references": [
+    "usunitid:206835",
+    "opeid:00315100"
+  ]
+}

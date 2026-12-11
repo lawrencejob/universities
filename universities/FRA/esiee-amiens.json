@@ -1,0 +1,21 @@
+{
+  "id": "esiee-amiens",
+  "name": "ESIEE Amiens",
+  "nameLocal": "École Supérieure d'Ingénieurs en Électronique et Électrotechnique Amiens",
+  "countryIsoAlpha3": "FRA",
+  "address": "Amiens\n80080",
+  "city": "geon:3037854",
+  "region": "eunuts3:FRE23",
+  "coord": [
+    49.899854,
+    2.2915
+  ],
+  "founded": "1992",
+  "web": "http://www.esiee-amiens.fr/",
+  "references": [
+    "eter:FR0231",
+    "ror:https://ror.org/03r13py57",
+    "whed:IAU-004822"
+  ],
+  "shortName": "ESIEE Amiens"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "south-university-virginia-beach",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-Virginia Beach",
+  "address": "301 Bendix Rd, Ste 100\nVirginia Beach\nVA\n23452",
+  "city": "geon:4791259",
+  "coord": [
+    36.8336,
+    -76.124288
+  ],
+  "web": "www.southuniversity.edu/virginia-beach#location=Virginia Beach, VA",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:459268",
+    "opeid:01303911"
+  ]
+}

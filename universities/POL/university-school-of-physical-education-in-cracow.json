@@ -1,0 +1,22 @@
+{
+  "id": "university-school-of-physical-education-in-cracow",
+  "name": "University School of Physical Education in Cracow",
+  "nameLocal": "Akademia Wychowania Fizycznego im. Bronisława Czecha w Krakowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n31-571",
+  "city": "geon:3094802",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.071569,
+    20.001056
+  ],
+  "founded": "1950",
+  "web": "http://www.awf.krakow.pl",
+  "references": [
+    "eter:PL0036",
+    "ror:https://ror.org/05vy8np18",
+    "whed:IAU-000668"
+  ],
+  "approximatePopulation": 3525,
+  "shortName": "AWF Krakow"
+}

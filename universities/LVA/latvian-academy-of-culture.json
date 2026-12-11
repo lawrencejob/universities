@@ -1,0 +1,22 @@
+{
+  "id": "latvian-academy-of-culture",
+  "name": "Latvian Academy of Culture",
+  "nameLocal": "Latvijas Kulturas akademija",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1003",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.940539,
+    24.142826
+  ],
+  "founded": "1990",
+  "web": "http://www.lka.edu.lv",
+  "references": [
+    "eter:LV0007",
+    "ror:https://ror.org/03f18y477",
+    "whed:IAU-010860"
+  ],
+  "approximatePopulation": 634,
+  "shortName": "LKA"
+}

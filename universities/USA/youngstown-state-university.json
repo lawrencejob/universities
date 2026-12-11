@@ -1,0 +1,16 @@
+{
+  "id": "youngstown-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Youngstown State University",
+  "address": "One University Plaza\nYoungstown\nOH\n44555-0001",
+  "city": "Youngstown",
+  "coord": [
+    41.104928,
+    -80.64659
+  ],
+  "web": "https://ysu.edu/",
+  "references": [
+    "usunitid:206695",
+    "opeid:00314500"
+  ]
+}

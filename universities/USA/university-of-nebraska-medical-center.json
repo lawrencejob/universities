@@ -1,23 +1,20 @@
 {
   "id": "university-of-nebraska-medical-center",
-  "name": "University of Nebraska Medical Center",
-  "shortName": "UNMC",
-  "web": "https://unmc.edu",
-  "founded": "1880",
-  "approximatePopulaton": 3675,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.25512,
-    -95.97787
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Omaha",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Nebraska Medical Center",
+  "address": "42nd & Dewey Ave\nOmaha\nNE\n68198-7815",
+  "city": "geon:5074472",
+  "coord": [
+    41.256312,
+    -95.973966
+  ],
+  "alternativeNames": [
+    "UNMC"
+  ],
+  "web": "www.unmc.edu/",
+  "system": "university-of-nebraska-131020",
+  "references": [
+    "usunitid:181428",
+    "opeid:00689500"
+  ]
 }

@@ -4,7 +4,7 @@
   "shortName": "ONAFT",
   "web": "https://onaft.edu.ua",
   "founded": "1902",
-  "approximatePopulaton": 4090,
+  "approximatePopulation": 4090,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:698740"
 }

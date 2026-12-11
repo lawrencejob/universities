@@ -1,0 +1,21 @@
+{
+  "id": "fachhochschule-der-diakonie-bielefeld-bethel",
+  "name": "Fachhochschule der Diakonie Bielefeld-Bethel",
+  "nameLocal": "Fachhochschule der Diakonie Bielefeld-Bethel",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bielefeld\n33617",
+  "city": "geon:2949186",
+  "region": "eunuts3:DEA41",
+  "coord": [
+    52.010119,
+    8.525348
+  ],
+  "founded": "2006",
+  "web": "https://www.fh-diakonie.de/",
+  "references": [
+    "eter:DE0333",
+    "ror:https://ror.org/00yvfbm89"
+  ],
+  "approximatePopulation": 830,
+  "shortName": "FHDD"
+}

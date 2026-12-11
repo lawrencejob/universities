@@ -1,0 +1,136 @@
+{
+  "id": "ku-leuven",
+  "name": "KU Leuven",
+  "nameLocal": "Katholieke Universiteit Leuven",
+  "countryIsoAlpha3": "BEL",
+  "address": "Leuven\n3000",
+  "city": "geon:2792482",
+  "region": "eunuts3:BE242",
+  "coord": [
+    50.877954,
+    4.700295
+  ],
+  "founded": "1425",
+  "web": "http://www.kuleuven.be",
+  "references": [
+    "eter:BE0056",
+    "ror:https://ror.org/05f950310",
+    "whed:IAU-010178",
+    "eualliance:INT6013"
+  ],
+  "approximatePopulation": 49179,
+  "shortName": "KU Leuven",
+  "campuses": [
+    {
+      "id": "leuven",
+      "type": "primary",
+      "name": "Leuven",
+      "city": "geon:2792482",
+      "coord": [
+        50.877954,
+        4.700295
+      ],
+      "region": "eunuts3:BE242"
+    },
+    {
+      "id": "aalst",
+      "name": "Aalst",
+      "city": "geon:2803448",
+      "region": "eunuts3:BE231",
+      "coord": [
+        50.932221,
+        4.021693
+      ]
+    },
+    {
+      "id": "antwerp",
+      "name": "Antwerp",
+      "city": "geon:2803138",
+      "region": "eunuts3:BE211",
+      "coord": [
+        51.216306,
+        4.397293
+      ]
+    },
+    {
+      "id": "brugge",
+      "name": "Brugge",
+      "city": "geon:2800931",
+      "region": "eunuts3:BE251",
+      "coord": [
+        51.193808,
+        3.218095
+      ]
+    },
+    {
+      "id": "brussels",
+      "name": "Brussels",
+      "city": "geon:2800866",
+      "region": "eunuts3:BE100",
+      "coord": [
+        50.848983,
+        4.356409
+      ]
+    },
+    {
+      "id": "diepenbeek",
+      "name": "Diepenbeek",
+      "city": "geon:2799412",
+      "region": "eunuts3:BE224",
+      "coord": [
+        50.92864,
+        5.395375
+      ]
+    },
+    {
+      "id": "geel",
+      "name": "Geel",
+      "city": "geon:2797779",
+      "region": "eunuts3:BE213",
+      "coord": [
+        51.160033,
+        4.960949
+      ]
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "city": "geon:2797656",
+      "region": "eunuts3:BE234",
+      "coord": [
+        51.061099,
+        3.70855
+      ]
+    },
+    {
+      "id": "kortrijk",
+      "name": "Kortrijk",
+      "city": "geon:2794055",
+      "region": "eunuts3:BE254",
+      "coord": [
+        50.807073,
+        3.29283
+      ]
+    },
+    {
+      "id": "oostende",
+      "name": "Oostende",
+      "city": "geon:2789786",
+      "region": "eunuts3:BE255",
+      "coord": [
+        51.225961,
+        2.926183
+      ]
+    },
+    {
+      "id": "sint-katelijne-waver",
+      "name": "Sint-Katelijne-Waver",
+      "city": "geon:2786641",
+      "region": "eunuts3:BE212",
+      "coord": [
+        51.068059,
+        4.499996
+      ]
+    }
+  ]
+}

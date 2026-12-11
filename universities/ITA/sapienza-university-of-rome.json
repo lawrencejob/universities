@@ -1,23 +1,23 @@
 {
   "id": "sapienza-university-of-rome",
   "name": "Sapienza University of Rome",
-  "shortName": "La Sapienza",
-  "web": "https://uniroma1.it",
-  "founded": "1303",
-  "approximatePopulaton": 77548,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.9038,
-    12.51436
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Università degli Studi di ROMA \"La Sapienza\"",
   "countryIsoAlpha3": "ITA",
-  "nearestCity": "Rome",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Rome\n00185",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.901483,
+    12.512316
+  ],
+  "founded": "1303",
+  "web": "http://www.uniroma1.it",
+  "references": [
+    "eter:IT0068",
+    "ror:https://ror.org/02be6w209",
+    "whed:IAU-014486",
+    "eualliance:INT6005"
+  ],
+  "approximatePopulation": 110234,
+  "shortName": "UNIROMA1"
 }

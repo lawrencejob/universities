@@ -1,0 +1,21 @@
+{
+  "id": "pontifical-gregorian-university",
+  "name": "Pontifical Gregorian University",
+  "nameLocal": "Pontificia Università Gregoriana",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00187",
+  "city": "geon:6691831",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.898889,
+    12.484722
+  ],
+  "founded": "1551",
+  "web": "https://unigre.it/en/",
+  "references": [
+    "eter:VA0003",
+    "ror:https://ror.org/02th47404",
+    "whed:IAU-013676"
+  ],
+  "shortName": "UNIGRE"
+}

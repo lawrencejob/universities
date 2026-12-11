@@ -1,0 +1,19 @@
+{
+  "id": "chatham-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Chatham University",
+  "address": "Woodland Road, Office of Institutional Research\nPittsburgh\nPA\n15232",
+  "city": "geon:5206379",
+  "coord": [
+    40.448432,
+    -79.926083
+  ],
+  "alternativeNames": [
+    "Chatham"
+  ],
+  "web": "www.chatham.edu/",
+  "references": [
+    "usunitid:211556",
+    "opeid:00324400"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "grace-mission-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Grace Mission University",
+  "address": "1645 West Valencia Drive\nFullerton\nCA\n92833-3860",
+  "city": "geon:5351247",
+  "coord": [
+    33.867663,
+    -117.958208
+  ],
+  "web": "www.gm.edu/",
+  "references": [
+    "usunitid:481058",
+    "opeid:04157800"
+  ]
+}

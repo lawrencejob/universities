@@ -1,0 +1,22 @@
+{
+  "id": "ankara-yildirim-beyazit-university",
+  "name": "Ankara Yıldırım Beyazıt University",
+  "nameLocal": "Ankara Yıldırım Beyazıt Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06700",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    40.132996,
+    32.943949
+  ],
+  "founded": "2010",
+  "web": "https://aybu.edu.tr",
+  "references": [
+    "eter:TR0101",
+    "ror:https://ror.org/05ryemn72",
+    "whed:IAU-021723"
+  ],
+  "approximatePopulation": 21737,
+  "shortName": "AYBU"
+}

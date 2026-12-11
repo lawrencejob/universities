@@ -1,0 +1,44 @@
+{
+  "id": "education-higher-school-of-management-in-wroclaw",
+  "name": "\"Education\" Higher School of Management in Wrocław",
+  "nameLocal": "Wyższa Szkoła Zarządzania \"Edukacja\" we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n50-425",
+  "city": "geon:3081368",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.09401,
+    17.061909
+  ],
+  "founded": "1997",
+  "web": "http://wszedukacja.pl/",
+  "references": [
+    "eter:PL0428",
+    "ror:https://ror.org/017e2a614",
+    "whed:IAU-021554"
+  ],
+  "approximatePopulation": 876,
+  "campuses": [
+    {
+      "id": "wroclaw",
+      "type": "primary",
+      "name": "Wrocław",
+      "city": "geon:3081368",
+      "coord": [
+        51.09401,
+        17.061909
+      ],
+      "region": "eunuts3:PL514"
+    },
+    {
+      "id": "klodzko",
+      "name": "Kłodzko",
+      "city": "geon:3096053",
+      "region": "eunuts3:PL517",
+      "coord": [
+        50.431984,
+        16.660745
+      ]
+    }
+  ]
+}

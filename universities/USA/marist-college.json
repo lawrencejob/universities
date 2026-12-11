@@ -1,0 +1,16 @@
+{
+  "id": "marist-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Marist College",
+  "address": "3399 North Rd\nPoughkeepsie\nNY\n12601",
+  "city": "geon:5132143",
+  "coord": [
+    41.720937,
+    -73.935484
+  ],
+  "web": "www.marist.edu/",
+  "references": [
+    "usunitid:192819",
+    "opeid:00276500"
+  ]
+}

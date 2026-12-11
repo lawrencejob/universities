@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "harper-adams-university",
   "countryIsoAlpha3": "GBR",
   "name": "Harper Adams University",
@@ -6,9 +7,11 @@
     52.779896,
     -2.425558
   ],
-  "city": "newport",
+  "city": "geon:2641595",
   "address": "Edgmond\nNewport\nShropshire\nTF10 8NB\nUnited Kingdom",
   "email": "ahaycox@harper-adams.ac.uk",
-  "UKPRN": "10040812",
-  "web": "https://www.harper-adams.ac.uk"
+  "web": "https://www.harper-adams.ac.uk",
+  "references": [
+    "ukprn:10040812"
+  ]
 }

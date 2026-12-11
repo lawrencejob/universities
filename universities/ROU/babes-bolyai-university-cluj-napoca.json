@@ -1,0 +1,22 @@
+{
+  "id": "babes-bolyai-university-cluj-napoca",
+  "name": "\"Babes-Bolyai\" University Cluj-Napoca",
+  "nameLocal": "Universitatea \"Babeș-Bolyai\" din Cluj-Napoca",
+  "countryIsoAlpha3": "ROU",
+  "address": "Cluj-Napoca\n400084",
+  "city": "geon:681290",
+  "region": "eunuts3:RO113",
+  "coord": [
+    46.767796,
+    23.591276
+  ],
+  "founded": "1753",
+  "web": "http://www.ubbcluj.ro",
+  "references": [
+    "eter:RO0010",
+    "ror:https://ror.org/02rmd1t30",
+    "whed:IAU-019389"
+  ],
+  "approximatePopulation": 40009,
+  "shortName": "UBB"
+}

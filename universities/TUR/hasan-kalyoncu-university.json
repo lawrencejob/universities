@@ -1,0 +1,22 @@
+{
+  "id": "hasan-kalyoncu-university",
+  "name": "Hasan Kalyoncu University",
+  "nameLocal": "Hasan Kalyoncu Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Gaziantep\n27410",
+  "city": "geon:314830",
+  "region": "eunuts3:TRC11",
+  "coord": [
+    37.006546,
+    37.436537
+  ],
+  "founded": "2008",
+  "web": "https://www.hku.edu.tr/eng/",
+  "references": [
+    "eter:TR0123",
+    "ror:https://ror.org/054g2pw49",
+    "whed:IAU-007043"
+  ],
+  "approximatePopulation": 6819,
+  "shortName": "HKU"
+}

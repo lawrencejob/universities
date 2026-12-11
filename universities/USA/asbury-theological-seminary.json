@@ -1,0 +1,16 @@
+{
+  "id": "asbury-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Asbury Theological Seminary",
+  "address": "204 N Lexington Ave\nWilmore\nKY\n40390-1199",
+  "city": "geon:4313628",
+  "coord": [
+    37.861561,
+    -84.660127
+  ],
+  "web": "www.asburyseminary.edu/",
+  "references": [
+    "usunitid:156222",
+    "opeid:00195300"
+  ]
+}

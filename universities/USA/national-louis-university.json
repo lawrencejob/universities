@@ -1,0 +1,16 @@
+{
+  "id": "national-louis-university",
+  "countryIsoAlpha3": "USA",
+  "name": "National Louis University",
+  "address": "122 S Michigan Ave\nChicago\nIL\n60603",
+  "city": "geon:4887398",
+  "coord": [
+    41.880093,
+    -87.624699
+  ],
+  "web": "www.nl.edu/",
+  "references": [
+    "usunitid:147536",
+    "opeid:00173300"
+  ]
+}

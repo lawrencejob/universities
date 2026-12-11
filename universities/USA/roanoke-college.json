@@ -1,0 +1,16 @@
+{
+  "id": "roanoke-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Roanoke College",
+  "address": "221 College Lane\nSalem\nVA\n24153-3794",
+  "city": "geon:4784112",
+  "coord": [
+    37.294861,
+    -80.055467
+  ],
+  "web": "https://www.roanoke.edu/",
+  "references": [
+    "usunitid:233426",
+    "opeid:00373600"
+  ]
+}

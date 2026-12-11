@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "teesside-university",
   "countryIsoAlpha3": "GBR",
   "name": "Teesside University",
@@ -6,9 +7,43 @@
     54.572076,
     -1.234694
   ],
-  "city": "middlesbrough",
+  "city": "geon:2642607",
   "address": "The Curve \nMiddlesbrough \nTS1 3BX\nUnited Kingdom",
   "email": "enquiries@tees.ac.uk",
-  "UKPRN": "10007161",
-  "web": "https://www.tees.ac.uk"
+  "web": "https://www.tees.ac.uk",
+  "campuses": [
+    {
+      "id": "middlesborough",
+      "name": "Middlesborough",
+      "type": "primary",
+      "city": "geon:2642607",
+      "coord": [
+        54.571,
+        -1.235
+      ]
+    },
+    {
+      "id": "darlington",
+      "name": "Darlington",
+      "type": "primary",
+      "city": "geon:2651513",
+      "coord": [
+        54.528,
+        -1.543
+      ]
+    },
+    {
+      "id": "nhc",
+      "name": "National Horizons Centre",
+      "city": "geon:2651513",
+      "type": "secondary",
+      "coord": [
+        54.527,
+        -1.542
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10007161"
+  ]
 }

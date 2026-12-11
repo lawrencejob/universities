@@ -1,0 +1,44 @@
+{
+  "id": "cucotev",
+  "name": "Christian University College of Teacher Education Vienna/Krems",
+  "nameLocal": "Kirchliche Pädagogische Hochschule Wien/Krems",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1210",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.294276,
+    16.380996
+  ],
+  "founded": "2007",
+  "web": "http://www.kphvie.ac.at",
+  "references": [
+    "eter:AT0047",
+    "ror:https://ror.org/030px0y08",
+    "whed:IAU-027027"
+  ],
+  "approximatePopulation": 2814,
+  "campuses": [
+    {
+      "id": "vienna",
+      "type": "primary",
+      "name": "Vienna",
+      "city": "geon:2761369",
+      "coord": [
+        48.294276,
+        16.380996
+      ],
+      "region": "eunuts3:AT130"
+    },
+    {
+      "id": "krems-an-der-donau",
+      "name": "Krems an der Donau",
+      "city": "geon:2773549",
+      "region": "eunuts3:AT124",
+      "coord": [
+        48.409598,
+        15.616883
+      ]
+    }
+  ]
+}

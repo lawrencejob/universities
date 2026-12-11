@@ -1,0 +1,18 @@
+{
+  "id": "san-francisco-bay-university",
+  "countryIsoAlpha3": "USA",
+  "name": "San Francisco Bay University",
+  "address": "161 Mission Falls Lane\nFremont\nCA\n94539",
+  "city": "geon:5350734",
+  "coord": [
+    37.477991,
+    -121.925953
+  ],
+  "alternativeNames": [
+    "SFBU"
+  ],
+  "web": "https://www.sfbu.edu/",
+  "references": [
+    "usunitid:120166"
+  ]
+}

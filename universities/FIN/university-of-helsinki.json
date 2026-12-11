@@ -1,0 +1,23 @@
+{
+  "id": "university-of-helsinki",
+  "name": "University of Helsinki",
+  "nameLocal": "Helsingin yliopisto",
+  "countryIsoAlpha3": "FIN",
+  "address": "Helsinki\n14",
+  "city": "geon:658225",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.172635,
+    24.951042
+  ],
+  "founded": "1640",
+  "web": "http://www.helsinki.fi/university/index.html",
+  "references": [
+    "eter:FI0001",
+    "ror:https://ror.org/040af2s02",
+    "whed:IAU-007163",
+    "eualliance:INT6014"
+  ],
+  "approximatePopulation": 26901,
+  "shortName": "HY"
+}

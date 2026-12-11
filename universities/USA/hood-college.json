@@ -1,0 +1,19 @@
+{
+  "id": "hood-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hood College",
+  "address": "401 Rosemont Ave\nFrederick\nMD\n21701",
+  "city": "geon:4355585",
+  "coord": [
+    39.420631,
+    -77.419049
+  ],
+  "alternativeNames": [
+    "Hood"
+  ],
+  "web": "www.hood.edu/",
+  "references": [
+    "usunitid:162760",
+    "opeid:00207600"
+  ]
+}

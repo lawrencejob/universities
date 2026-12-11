@@ -1,0 +1,16 @@
+{
+  "id": "lesley-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lesley University",
+  "address": "29 Everett St\nCambridge\nMA\n02138-2790",
+  "city": "geon:4931972",
+  "coord": [
+    42.38012,
+    -71.117303
+  ],
+  "web": "www.lesley.edu/",
+  "references": [
+    "usunitid:166452",
+    "opeid:00216000"
+  ]
+}

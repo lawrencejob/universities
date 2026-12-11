@@ -4,7 +4,7 @@
   "shortName": "SSTU",
   "web": "https://samgtu.ru",
   "founded": "1914",
-  "approximatePopulaton": 14139,
+  "approximatePopulation": 14139,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:499099"
 }

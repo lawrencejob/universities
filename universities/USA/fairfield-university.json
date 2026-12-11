@@ -1,0 +1,16 @@
+{
+  "id": "fairfield-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Fairfield University",
+  "address": "1073 N Benson Rd\nFairfield\nCT\n06824-5195",
+  "city": "geon:4834157",
+  "coord": [
+    41.157673,
+    -73.255903
+  ],
+  "web": "fairfield.edu/",
+  "references": [
+    "usunitid:129242",
+    "opeid:00138500"
+  ]
+}

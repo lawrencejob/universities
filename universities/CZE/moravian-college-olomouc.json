@@ -1,0 +1,21 @@
+{
+  "id": "moravian-college-olomouc",
+  "name": "Moravian College Olomouc",
+  "nameLocal": "Moravská vysoká škola Olomouc, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Olomouc\n779 00",
+  "city": "geon:3069011",
+  "region": "eunuts3:CZ071",
+  "coord": [
+    49.590432,
+    17.26696
+  ],
+  "founded": "2005",
+  "web": "http://www.mvso.cz/",
+  "references": [
+    "eter:CZ0063",
+    "ror:https://ror.org/00mwh6v70"
+  ],
+  "approximatePopulation": 250,
+  "shortName": "MVSO"
+}

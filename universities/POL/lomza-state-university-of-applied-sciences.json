@@ -1,0 +1,21 @@
+{
+  "id": "lomza-state-university-of-applied-sciences",
+  "name": "Lomza State University of Applied Sciences",
+  "nameLocal": "Państwowa Wyższa Szkoła Informatyki i Przedsiębiorczości w Łomży",
+  "countryIsoAlpha3": "POL",
+  "address": "Łomża\n18-400",
+  "city": "geon:766027",
+  "region": "eunuts3:PL842",
+  "coord": [
+    53.160531,
+    22.049942
+  ],
+  "founded": "2004",
+  "web": "http://www.pwsip.edu.pl/",
+  "references": [
+    "eter:PL0092",
+    "ror:https://ror.org/035qf0p33",
+    "whed:IAU-013337"
+  ],
+  "approximatePopulation": 1786
+}

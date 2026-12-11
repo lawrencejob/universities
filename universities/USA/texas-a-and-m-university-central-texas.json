@@ -1,0 +1,20 @@
+{
+  "id": "texas-a-and-m-university-central-texas",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas A&M University-Central Texas",
+  "address": "1001 Leadership Place\nKilleen\nTX\n76549",
+  "city": "geon:4703223",
+  "coord": [
+    31.053407,
+    -97.775182
+  ],
+  "alternativeNames": [
+    "A&M-Central Texas"
+  ],
+  "web": "tamuct.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:483036",
+    "opeid:04229500"
+  ]
+}

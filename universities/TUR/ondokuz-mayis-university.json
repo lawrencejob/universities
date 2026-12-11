@@ -1,0 +1,22 @@
+{
+  "id": "ondokuz-mayis-university",
+  "name": "Ondokuz Mayıs University",
+  "nameLocal": "Ondokuz Mayıs Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Samsun\n55139",
+  "city": "geon:740264",
+  "region": "eunuts3:TR831",
+  "coord": [
+    41.367232,
+    36.198467
+  ],
+  "founded": "1975",
+  "web": "http://www.omu.edu.tr/en",
+  "references": [
+    "eter:TR0083",
+    "ror:https://ror.org/028k5qw24",
+    "whed:IAU-013089"
+  ],
+  "approximatePopulation": 49382,
+  "shortName": "OMÜ"
+}

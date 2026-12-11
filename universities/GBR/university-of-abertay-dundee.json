@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-abertay-dundee",
   "countryIsoAlpha3": "GBR",
   "name": "Abertay University",
@@ -6,5 +7,5 @@
     56.46334,
     -2.973441
   ],
-  "city": "dundee"
+  "city": "geon:2650752"
 }

@@ -1,0 +1,19 @@
+{
+  "id": "queens-university-of-charlotte",
+  "countryIsoAlpha3": "USA",
+  "name": "Queens University of Charlotte",
+  "address": "1900 Selwyn Ave\nCharlotte\nNC\n28274-0001",
+  "city": "geon:4460243",
+  "coord": [
+    35.189051,
+    -80.833509
+  ],
+  "alternativeNames": [
+    "Queens"
+  ],
+  "web": "www.queens.edu/",
+  "references": [
+    "usunitid:199412",
+    "opeid:00295700"
+  ]
+}

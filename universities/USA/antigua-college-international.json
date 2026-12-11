@@ -1,0 +1,16 @@
+{
+  "id": "antigua-college-international",
+  "countryIsoAlpha3": "USA",
+  "name": "Antigua College International",
+  "address": "14505 Commerce Way\nMiami Lakes\nFL\n33016-1511",
+  "city": "geon:4164186",
+  "coord": [
+    25.904817,
+    -80.327618
+  ],
+  "web": "www.antigua.edu/",
+  "references": [
+    "usunitid:496636",
+    "opeid:04282300"
+  ]
+}

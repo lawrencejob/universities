@@ -1,0 +1,16 @@
+{
+  "id": "kansas-city-art-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Kansas City Art Institute",
+  "address": "4415 Warwick Blvd\nKansas City\nMO\n64111-1874",
+  "city": "geon:4393217",
+  "coord": [
+    39.046353,
+    -94.583594
+  ],
+  "web": "www.kcai.edu/",
+  "references": [
+    "usunitid:177746",
+    "opeid:00247300"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "university-college-lillebaelt",
+  "name": "University College Lillebaelt",
+  "nameLocal": "University College Lillebælt",
+  "countryIsoAlpha3": "DNK",
+  "address": "Odense\n5230",
+  "city": "geon:2615876",
+  "region": "eunuts3:DK031",
+  "coord": [
+    55.37292096,
+    10.3995923
+  ],
+  "founded": "2008",
+  "web": "http://international.ucl.dk/",
+  "references": [
+    "eter:DK0020",
+    "ror:https://ror.org/04dj1na10"
+  ],
+  "approximatePopulation": 11754,
+  "shortName": "UCL",
+  "campuses": [
+    {
+      "id": "odense",
+      "type": "primary",
+      "name": "Odense",
+      "city": "geon:2615876",
+      "coord": [
+        55.37292096,
+        10.3995923
+      ],
+      "region": "eunuts3:DK031"
+    },
+    {
+      "id": "vejle",
+      "name": "Vejle",
+      "city": "geon:2610613",
+      "region": "eunuts3:DK032",
+      "coord": [
+        55.707609,
+        9.517326
+      ]
+    },
+    {
+      "id": "odense2",
+      "name": "Odense",
+      "city": "geon:2615876",
+      "region": "eunuts3:DK031",
+      "coord": [
+        55.394786,
+        10.383395
+      ]
+    },
+    {
+      "id": "svendborg",
+      "name": "Svendborg",
+      "city": "geon:2612045",
+      "region": "eunuts3:DK031",
+      "coord": [
+        55.067434,
+        10.607282
+      ]
+    },
+    {
+      "id": "jellng",
+      "name": "Jellng",
+      "city": "geon:2610613",
+      "region": "eunuts3:DK031",
+      "coord": [
+        55.70678,
+        9.522791
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "foothill-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Foothill College",
+  "address": "12345 El Monte Rd\nLos Altos Hills\nCA\n94022",
+  "city": "geon:5375480",
+  "coord": [
+    37.361655,
+    -122.127964
+  ],
+  "web": "https://foothill.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:114716",
+    "opeid:00119900"
+  ]
+}

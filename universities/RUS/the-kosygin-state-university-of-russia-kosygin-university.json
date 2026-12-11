@@ -4,7 +4,7 @@
   "shortName": "Kosygin University",
   "web": "https://kosygin-rgu.ru",
   "founded": "1930",
-  "approximatePopulaton": 9881,
+  "approximatePopulation": 9881,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

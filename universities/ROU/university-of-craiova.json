@@ -1,0 +1,21 @@
+{
+  "id": "university-of-craiova",
+  "name": "University of Craiova",
+  "nameLocal": "Universitatea din Craiova",
+  "countryIsoAlpha3": "ROU",
+  "address": "Craiova\n200585",
+  "city": "geon:680332",
+  "region": "eunuts3:RO411",
+  "coord": [
+    44.318653,
+    23.800721
+  ],
+  "founded": "1947",
+  "web": "http://www.ucv.ro",
+  "references": [
+    "eter:RO0019",
+    "ror:https://ror.org/03s251g81",
+    "whed:IAU-019430"
+  ],
+  "shortName": "UCv"
+}

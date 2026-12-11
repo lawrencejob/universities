@@ -1,0 +1,21 @@
+{
+  "id": "uoccmamer",
+  "name": "University of Catholic Church Music and Music Education Regensburg",
+  "nameLocal": "Hochschule für Katholische Kirchenmusik und Musikpädagogik",
+  "countryIsoAlpha3": "DEU",
+  "address": "Regensburg\n93059",
+  "city": "geon:2849483",
+  "region": "eunuts3:DE232",
+  "coord": [
+    49.02507,
+    12.09875
+  ],
+  "founded": "2001",
+  "web": "https://www.hfkm-regensburg.de/",
+  "references": [
+    "eter:DE0904",
+    "whed:IAU-007403"
+  ],
+  "approximatePopulation": 124,
+  "shortName": "HfKM"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "panev-zys-college",
+  "name": "Panevėžys College",
+  "nameLocal": "Panevežio kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Panevezys\n35200",
+  "city": "geon:596128",
+  "region": "eunuts3:LT025",
+  "coord": [
+    55.727358,
+    24.36186
+  ],
+  "founded": "2002",
+  "web": "http://www.panko.lt",
+  "references": [
+    "eter:LT0028",
+    "ror:https://ror.org/05j03hp45"
+  ],
+  "approximatePopulation": 1324,
+  "shortName": "PK"
+}

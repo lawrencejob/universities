@@ -1,0 +1,17 @@
+{
+  "id": "capella-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Capella University",
+  "address": "225 South 6th Street, 9th Floor\nMinneapolis\nMN\n55402-3389",
+  "city": "geon:5037649",
+  "coord": [
+    44.976286,
+    -93.268796
+  ],
+  "web": "www.capella.edu/",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:413413",
+    "opeid:03267300"
+  ]
+}

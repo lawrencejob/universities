@@ -1,0 +1,22 @@
+{
+  "id": "national-technical-university-of-athens",
+  "name": "National Technical University of Athens",
+  "nameLocal": "Εθνικό Μετσόβιο Πολυτεχνείο",
+  "countryIsoAlpha3": "GRC",
+  "address": "Athens\n15780",
+  "city": "geon:264371",
+  "region": "eunuts3:EL303",
+  "coord": [
+    37.987716,
+    23.731859
+  ],
+  "founded": "1887",
+  "web": "http://www.ntua.gr/",
+  "references": [
+    "eter:GR0015",
+    "ror:https://ror.org/03cx6bg69",
+    "whed:IAU-004836"
+  ],
+  "approximatePopulation": 15680,
+  "shortName": "NTUA (ΕΜΠ)"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "kuyper-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Kuyper College",
+  "address": "3333 East Beltline Ave NE\nGrand Rapids\nMI\n49525-9781",
+  "city": "geon:4994358",
+  "coord": [
+    43.02195,
+    -85.592657
+  ],
+  "web": "https://www.kuyper.edu/",
+  "references": [
+    "usunitid:171881",
+    "opeid:00231100"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-music-hanns-eisler-berlin",
+  "name": "Academy of Music Hanns Eisler Berlin",
+  "nameLocal": "Hochschule für Musik Hanns Eisler Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n12439",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.513597,
+    13.39101
+  ],
+  "founded": "1950",
+  "web": "http://www.hfm-berlin.de",
+  "references": [
+    "eter:DE0151",
+    "ror:https://ror.org/00dnfj623",
+    "whed:IAU-007415"
+  ],
+  "approximatePopulation": 582,
+  "shortName": "HFM Berlin"
+}

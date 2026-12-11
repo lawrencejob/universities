@@ -1,0 +1,16 @@
+{
+  "id": "cedars-sinai-medical-center",
+  "countryIsoAlpha3": "USA",
+  "name": "Cedars Sinai Medical Center",
+  "address": "8700 Beverly Boulevard\nLos Angeles\nCA\n90048-0000",
+  "city": "geon:5368361",
+  "coord": [
+    34.075598,
+    -118.380175
+  ],
+  "web": "www.cedars-sinai.org/education/graduate-school.html",
+  "references": [
+    "usunitid:417053",
+    "opeid:02075900"
+  ]
+}

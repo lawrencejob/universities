@@ -1,0 +1,20 @@
+{
+  "id": "stigcrc",
+  "name": "Schwetzingen Technical Institute & Graduate Court Registrars' College",
+  "nameLocal": "Fachhochschule für Rechtspflege Schwetzingen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Schwetzingen\n68723",
+  "city": "geon:2907911",
+  "region": "eunuts3:DE128",
+  "coord": [
+    49.383538,
+    8.570971
+  ],
+  "founded": "1953",
+  "web": "http://www.hfr-bw.de/pb/,Lde/Startseite",
+  "references": [
+    "eter:DE0379",
+    "ror:https://ror.org/048gb8814"
+  ],
+  "approximatePopulation": 777
+}

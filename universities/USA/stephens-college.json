@@ -1,0 +1,19 @@
+{
+  "id": "stephens-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Stephens College",
+  "address": "1200 E Broadway\nColumbia\nMO\n65215",
+  "city": "geon:4381982",
+  "coord": [
+    38.95204,
+    -92.319204
+  ],
+  "alternativeNames": [
+    "Stephens"
+  ],
+  "web": "https://www.stephens.edu/",
+  "references": [
+    "usunitid:179548",
+    "opeid:00251200"
+  ]
+}

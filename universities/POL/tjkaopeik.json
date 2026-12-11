@@ -1,0 +1,22 @@
+{
+  "id": "tjkaopeik",
+  "name": "The Jerzy Kukuczka Academy of Physical Education in Katowice",
+  "nameLocal": "Akademia Wychowania Fizycznego im. Jerzego Kukuczki w Katowicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Katowice\n40-065",
+  "city": "geon:3096472",
+  "region": "eunuts3:PL22A",
+  "coord": [
+    50.24997,
+    19.003764
+  ],
+  "founded": "1970",
+  "web": "http://www.awf.katowice.pl",
+  "references": [
+    "eter:PL0038",
+    "ror:https://ror.org/05wtrdx73",
+    "whed:IAU-000670"
+  ],
+  "approximatePopulation": 3092,
+  "shortName": "AWF Katowice"
+}

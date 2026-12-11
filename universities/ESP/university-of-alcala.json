@@ -1,23 +1,22 @@
 {
   "id": "university-of-alcala",
-  "name": "University of Alcala",
-  "shortName": "UAH",
-  "web": "https://uah.es",
-  "founded": "1977",
-  "approximatePopulaton": 19400,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.48228,
-    -3.36289
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "University of Alcalá",
+  "nameLocal": "Universidad de Alcalá",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Alcala de Henares",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Alcalá de Henares\n28801",
+  "city": "geon:3130616",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.482428,
+    -3.362855
+  ],
+  "founded": "1977",
+  "web": "http://www.uah.es",
+  "references": [
+    "eter:ES0037",
+    "ror:https://ror.org/04pmn0e78",
+    "whed:IAU-017386"
+  ],
+  "approximatePopulation": 19135,
+  "shortName": "UAH"
 }

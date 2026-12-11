@@ -1,0 +1,19 @@
+{
+  "id": "merrimack-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Merrimack College",
+  "address": "315 Turnpike St\nNorth Andover\nMA\n01845",
+  "city": "geon:4941720",
+  "coord": [
+    42.668344,
+    -71.124216
+  ],
+  "alternativeNames": [
+    "Merrimack"
+  ],
+  "web": "https://www.merrimack.edu/",
+  "references": [
+    "usunitid:166850",
+    "opeid:00212000"
+  ]
+}

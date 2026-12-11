@@ -1,0 +1,45 @@
+{
+  "id": "tepusopeip",
+  "name": "The Eugeniusz Piasecki University School of Physical Education in Poznań",
+  "nameLocal": "Akademia Wychowania Fizycznego im. Eugeniusza Piaseckiego w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n61-871",
+  "city": "geon:3088171",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.398956,
+    16.933146
+  ],
+  "founded": "1922",
+  "web": "http://www.awf.poznan.pl",
+  "references": [
+    "eter:PL0037",
+    "ror:https://ror.org/04s8tv284",
+    "whed:IAU-000669"
+  ],
+  "approximatePopulation": 2753,
+  "shortName": "AWF Poznan",
+  "campuses": [
+    {
+      "id": "poznan",
+      "type": "primary",
+      "name": "Poznań",
+      "city": "geon:3088171",
+      "coord": [
+        52.398956,
+        16.933146
+      ],
+      "region": "eunuts3:PL415"
+    },
+    {
+      "id": "gorzow",
+      "name": "Gorzów",
+      "city": "geon:3098722",
+      "region": "eunuts3:PL431",
+      "coord": [
+        52.731957,
+        15.229795
+      ]
+    }
+  ]
+}

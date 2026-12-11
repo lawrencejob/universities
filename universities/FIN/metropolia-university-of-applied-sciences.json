@@ -1,0 +1,21 @@
+{
+  "id": "metropolia-university-of-applied-sciences",
+  "name": "Metropolia University of Applied Sciences",
+  "nameLocal": "Metropolia ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Helsinki\n79",
+  "city": "geon:658225",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.163079,
+    24.931342
+  ],
+  "founded": "2007",
+  "web": "http://www.metropolia.fi/en/",
+  "references": [
+    "eter:FI0065",
+    "ror:https://ror.org/03hdaef25",
+    "whed:IAU-011589"
+  ],
+  "approximatePopulation": 16579
+}

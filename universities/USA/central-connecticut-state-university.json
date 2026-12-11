@@ -1,0 +1,20 @@
+{
+  "id": "central-connecticut-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Central Connecticut State University",
+  "address": "1615 Stanley St\nNew Britain\nCT\n06050",
+  "city": "geon:4839292",
+  "coord": [
+    41.692502,
+    -72.765991
+  ],
+  "alternativeNames": [
+    "CCSU"
+  ],
+  "web": "www2.ccsu.edu/",
+  "system": "cscau-109010",
+  "references": [
+    "usunitid:128771",
+    "opeid:00137800"
+  ]
+}

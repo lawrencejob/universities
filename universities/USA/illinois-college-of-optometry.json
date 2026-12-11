@@ -1,0 +1,16 @@
+{
+  "id": "illinois-college-of-optometry",
+  "countryIsoAlpha3": "USA",
+  "name": "Illinois College of Optometry",
+  "address": "3241 S Michigan Ave\nChicago\nIL\n60616-3878",
+  "city": "geon:4887398",
+  "coord": [
+    41.835447,
+    -87.623016
+  ],
+  "web": "www.ico.edu/",
+  "references": [
+    "usunitid:145628",
+    "opeid:00168900"
+  ]
+}

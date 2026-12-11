@@ -1,23 +1,20 @@
 {
   "id": "university-of-california-irvine",
-  "name": "University of California, Irvine",
-  "shortName": "UC Irvine",
-  "web": "https://uci.edu",
-  "founded": "1965",
-  "approximatePopulaton": 35040,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    33.6405,
-    -117.8443
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Irvine, CA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of California-Irvine",
+  "address": "501 Aldrich Hall\nIrvine\nCA\n92697",
+  "city": "geon:5359777",
+  "coord": [
+    33.648434,
+    -117.841248
+  ],
+  "alternativeNames": [
+    "UCI  UC Irvine"
+  ],
+  "web": "www.uci.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110653",
+    "opeid:00131400"
+  ]
 }

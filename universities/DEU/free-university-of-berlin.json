@@ -1,23 +1,23 @@
 {
   "id": "free-university-of-berlin",
   "name": "Free University of Berlin",
-  "shortName": "FU Berlin",
-  "web": "https://fu-berlin.de/en",
-  "founded": "1948",
-  "approximatePopulaton": 36380,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    52.45255,
-    13.28961
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Freie Universität Berlin",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Dahlem, Berlin",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Berlin\n14195",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.447941,
+    13.285632
+  ],
+  "founded": "1948",
+  "web": "http://www.fu-berlin.de",
+  "references": [
+    "eter:DE0028",
+    "ror:https://ror.org/046ak2485",
+    "whed:IAU-006426",
+    "eualliance:INT6014"
+  ],
+  "approximatePopulation": 33474,
+  "shortName": "FUB"
 }

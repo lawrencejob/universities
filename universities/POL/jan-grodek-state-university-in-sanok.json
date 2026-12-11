@@ -1,0 +1,22 @@
+{
+  "id": "jan-grodek-state-university-in-sanok",
+  "name": "Jan Grodek State University in Sanok",
+  "nameLocal": "Uczelnia Państwowa im. Jana Grodka w Sanoku",
+  "countryIsoAlpha3": "POL",
+  "address": "Sanok\n38-500",
+  "city": "geon:759591",
+  "region": "eunuts3:PL821",
+  "coord": [
+    49.564088,
+    22.202264
+  ],
+  "founded": "2001",
+  "web": "http://www.pwsz-sanok.edu.pl/",
+  "references": [
+    "eter:PL0097",
+    "ror:https://ror.org/02ach0e13",
+    "whed:IAU-013343"
+  ],
+  "approximatePopulation": 1388,
+  "shortName": "PWSZ Sanok"
+}

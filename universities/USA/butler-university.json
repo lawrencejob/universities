@@ -1,0 +1,16 @@
+{
+  "id": "butler-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Butler University",
+  "address": "4600 Sunset Ave\nIndianapolis\nIN\n46208",
+  "city": "geon:4259418",
+  "coord": [
+    39.8374,
+    -86.172167
+  ],
+  "web": "www.butler.edu/",
+  "references": [
+    "usunitid:150163",
+    "opeid:00178800"
+  ]
+}

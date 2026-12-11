@@ -6,9 +6,11 @@
     51.517765,
     -0.116388
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "272 High Holborn\nLondon\nWC1V 7EY\nUnited Kingdom",
   "email": "governance@arts.ac.uk",
-  "UKPRN": "10007162",
-  "web": "https://www.arts.ac.uk"
+  "web": "https://www.arts.ac.uk",
+  "references": [
+    "ukprn:10007162"
+  ]
 }

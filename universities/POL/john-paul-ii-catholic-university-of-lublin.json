@@ -1,0 +1,45 @@
+{
+  "id": "john-paul-ii-catholic-university-of-lublin",
+  "name": "The John Paul II Catholic University of Lublin",
+  "nameLocal": "Katolicki Uniwersytet Lubelski Jana Pawła II",
+  "countryIsoAlpha3": "POL",
+  "address": "Lublin\n20-950",
+  "city": "geon:765876",
+  "region": "eunuts3:PL814",
+  "coord": [
+    51.247678,
+    22.54478
+  ],
+  "founded": "1918",
+  "web": "http://www.kul.pl",
+  "references": [
+    "eter:PL0069",
+    "ror:https://ror.org/04qyefj88",
+    "whed:IAU-010187"
+  ],
+  "approximatePopulation": 9070,
+  "shortName": "KUL",
+  "campuses": [
+    {
+      "id": "lublin",
+      "type": "primary",
+      "name": "Lublin",
+      "city": "geon:765876",
+      "coord": [
+        51.247678,
+        22.54478
+      ],
+      "region": "eunuts3:PL814"
+    },
+    {
+      "id": "stalowa-wola",
+      "name": "Stalowa Wola",
+      "city": "geon:758445",
+      "region": "eunuts3:PL824",
+      "coord": [
+        50.562889,
+        22.05931
+      ]
+    }
+  ]
+}

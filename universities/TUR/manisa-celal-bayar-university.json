@@ -1,0 +1,21 @@
+{
+  "id": "manisa-celal-bayar-university",
+  "name": "Manisa Celal Bayar University",
+  "nameLocal": "Manisa Celal Bayar Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Manisa\n45140",
+  "city": "geon:304827",
+  "region": "eunuts3:TR331",
+  "coord": [
+    38.678127,
+    27.308033000000002
+  ],
+  "founded": "1992",
+  "web": "http://en.cbu.edu.tr/",
+  "references": [
+    "eter:TR0028",
+    "ror:https://ror.org/053f2w588"
+  ],
+  "approximatePopulation": 46212,
+  "shortName": "MCBÜ"
+}

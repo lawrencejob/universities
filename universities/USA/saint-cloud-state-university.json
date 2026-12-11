@@ -1,0 +1,22 @@
+{
+  "id": "saint-cloud-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Cloud State University",
+  "address": "720 Fourth Ave. South\nSaint Cloud\nMN\n56301-4498",
+  "city": "geon:5044407",
+  "coord": [
+    45.553227,
+    -94.152657
+  ],
+  "alternativeNames": [
+    "St. Cloud State University",
+    "St. Cloud State",
+    "SCSU"
+  ],
+  "web": "https://www.stcloudstate.edu/",
+  "system": "mscau-127010",
+  "references": [
+    "usunitid:174783",
+    "opeid:00237700"
+  ]
+}

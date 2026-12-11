@@ -1,0 +1,15 @@
+{
+  "id": "national-american-university-georgetown",
+  "countryIsoAlpha3": "USA",
+  "name": "National American University-Georgetown",
+  "address": "1015 W. University Avenue, Suite 700\nGeorgetown\nTX\n78628-5355",
+  "city": "geon:4693342",
+  "coord": [
+    30.629212,
+    -97.693185
+  ],
+  "references": [
+    "usunitid:482325",
+    "opeid:00405729"
+  ]
+}

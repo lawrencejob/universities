@@ -1,0 +1,17 @@
+{
+  "id": "albany-medical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Albany Medical College",
+  "address": "47 New Scotland Ave\nAlbany\nNY\n12208-3479",
+  "city": "geon:5106834",
+  "coord": [
+    42.65382,
+    -73.777289
+  ],
+  "web": "www.amc.edu/",
+  "system": "albany-medical-center-200030",
+  "references": [
+    "usunitid:188580",
+    "opeid:00288700"
+  ]
+}

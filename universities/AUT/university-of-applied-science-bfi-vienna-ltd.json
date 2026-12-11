@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-science-bfi-vienna-ltd",
+  "name": "University of Applied Science bfi Vienna Ltd.",
+  "nameLocal": "Fachhochschule des bfi Wien GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1020",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.219207,
+    16.4033
+  ],
+  "founded": "1996",
+  "web": "http://www.fh-vie.ac.at/",
+  "references": [
+    "eter:AT0053",
+    "ror:https://ror.org/01x98fq76",
+    "whed:IAU-004931"
+  ],
+  "approximatePopulation": 2820,
+  "shortName": "FH BFI"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "uoasftaojonrw",
+  "name": "University of Applied Sciences for the Administration of Justice of North Rhine-Westphalia",
+  "nameLocal": "Fachhochschule für Rechtspflege NW, Bad Münstereifel",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bad Münstereifel\n53902",
+  "city": "geon:2953398",
+  "region": "eunuts3:DEA28",
+  "coord": [
+    50.562178,
+    6.767554
+  ],
+  "founded": "1976",
+  "web": "http://www.fhr.nrw.de",
+  "references": [
+    "eter:DE0397",
+    "ror:https://ror.org/02g11qe83"
+  ],
+  "approximatePopulation": 754
+}

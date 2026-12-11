@@ -1,0 +1,21 @@
+{
+  "id": "nursing-school-of-porto",
+  "name": "Nursing School of Porto",
+  "nameLocal": "Escola Superior de Enfermagem do Porto",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4200-072",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.1821138888889,
+    -8.6039222222222
+  ],
+  "founded": "2007",
+  "web": "http://www.esenf.pt/pt/",
+  "references": [
+    "eter:PT0034",
+    "ror:https://ror.org/03562fh87",
+    "whed:IAU-004581"
+  ],
+  "approximatePopulation": 1493
+}

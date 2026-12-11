@@ -1,23 +1,20 @@
 {
   "id": "florida-international-university",
-  "name": "Florida International University",
-  "shortName": "FIU",
-  "web": "https://fiu.edu",
-  "founded": "1965",
-  "approximatePopulaton": 33974,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    25.7564,
-    -80.37391
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "University Park, FL",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Florida International University",
+  "address": "11200 S. W. 8 Street\nMiami\nFL\n33199",
+  "city": "geon:4164138",
+  "coord": [
+    25.75732,
+    -80.373928
+  ],
+  "alternativeNames": [
+    "FIU"
+  ],
+  "web": "www.fiu.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:133951",
+    "opeid:00963500"
+  ]
 }

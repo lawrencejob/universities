@@ -1,0 +1,19 @@
+{
+  "id": "rockford-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Rockford University",
+  "address": "5050 E State St\nRockford\nIL\n61108-2311",
+  "city": "geon:4907959",
+  "coord": [
+    42.270639,
+    -89.019536
+  ],
+  "alternativeNames": [
+    "Rockford College"
+  ],
+  "web": "www.rockford.edu/",
+  "references": [
+    "usunitid:148405",
+    "opeid:00174800"
+  ]
+}

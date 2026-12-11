@@ -4,7 +4,7 @@
   "shortName": "KMUTT",
   "web": "https://kmutt.ac.th",
   "founded": "1960",
-  "approximatePopulaton": 16498,
+  "approximatePopulation": 16498,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1609350"
 }

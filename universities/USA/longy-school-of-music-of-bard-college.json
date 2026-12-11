@@ -1,0 +1,19 @@
+{
+  "id": "longy-school-of-music-of-bard-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Longy School of Music of Bard College",
+  "address": "27 Garden Street\nCambridge\nMA\n02138",
+  "city": "geon:4931972",
+  "coord": [
+    42.378657,
+    -71.123479
+  ],
+  "alternativeNames": [
+    "Longy  Conservatory at Longy School of Music  Longy Conservatory"
+  ],
+  "web": "longy.edu/",
+  "references": [
+    "usunitid:166489",
+    "opeid:00267104"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "faculty-of-theology-trier",
+  "name": "Faculty of Theology Trier",
+  "nameLocal": "Theologische Fakultät Trier",
+  "countryIsoAlpha3": "DEU",
+  "address": "Trier\n54296",
+  "city": "geon:2821164",
+  "region": "eunuts3:DEB21",
+  "coord": [
+    49.746924,
+    6.687573
+  ],
+  "founded": "1970",
+  "web": "https://www.uni-trier.de/index.php?id=41977",
+  "references": [
+    "eter:DE0130",
+    "ror:https://ror.org/02778hg05",
+    "whed:IAU-019370"
+  ],
+  "approximatePopulation": 139
+}

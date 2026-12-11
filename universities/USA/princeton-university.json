@@ -1,23 +1,16 @@
 {
   "id": "princeton-university",
-  "name": "Princeton University",
-  "shortName": "Princeton",
-  "web": "https://princeton.edu",
-  "founded": "1746",
-  "approximatePopulaton": 8091,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.34399,
-    -74.65143
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Princeton, NJ",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Princeton University",
+  "address": "1 Nassau Hall\nPrinceton\nNJ\n08544-0070",
+  "city": "geon:5102922",
+  "coord": [
+    40.348732,
+    -74.659365
+  ],
+  "web": "www.princeton.edu/",
+  "references": [
+    "usunitid:186131",
+    "opeid:00262700"
+  ]
 }

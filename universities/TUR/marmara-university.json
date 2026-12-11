@@ -1,23 +1,21 @@
 {
   "id": "marmara-university",
   "name": "Marmara University",
-  "shortName": "MU",
-  "web": "https://marmara.edu.tr/en",
-  "founded": "1883",
-  "approximatePopulaton": 63090,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.98703,
-    29.05278
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Marmara Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Istanbul",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "İstanbul\n34722",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.985836,
+    29.051
+  ],
+  "founded": "1883",
+  "web": "https://www.marmara.edu.tr/en/",
+  "references": [
+    "eter:TR0072",
+    "ror:https://ror.org/02kswqa67",
+    "whed:IAU-011411"
+  ],
+  "approximatePopulation": 68396
 }

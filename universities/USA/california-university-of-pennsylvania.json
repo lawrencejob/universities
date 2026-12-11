@@ -1,0 +1,17 @@
+{
+  "id": "california-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "California University of Pennsylvania",
+  "address": "250 University Ave\nCalifornia\nPA\n15419-1394",
+  "city": "geon:5182733",
+  "coord": [
+    40.064964,
+    -79.88679
+  ],
+  "web": "www.calu.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:211361",
+    "opeid:00331600"
+  ]
+}

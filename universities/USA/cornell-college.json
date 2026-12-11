@@ -1,0 +1,16 @@
+{
+  "id": "cornell-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Cornell College",
+  "address": "600 First St. SW\nMount Vernon\nIA\n52314-1098",
+  "city": "Mount Vernon",
+  "coord": [
+    41.924554,
+    -91.423741
+  ],
+  "web": "www.cornellcollege.edu/",
+  "references": [
+    "usunitid:153162",
+    "opeid:00185600"
+  ]
+}

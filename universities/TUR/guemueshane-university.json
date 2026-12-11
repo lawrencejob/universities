@@ -1,0 +1,21 @@
+{
+  "id": "guemueshane-university",
+  "name": "Gümüşhane University",
+  "nameLocal": "Gümüşhane Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Gümüşhane\n29000",
+  "city": "geon:746425",
+  "region": "eunuts3:TR906",
+  "coord": [
+    40.436209,
+    39.515871
+  ],
+  "founded": "2008",
+  "web": "http://www.gumushane.edu.tr/?lang=en-us",
+  "references": [
+    "eter:TR0049",
+    "ror:https://ror.org/00r9t7n55",
+    "whed:IAU-006890"
+  ],
+  "approximatePopulation": 19062
+}

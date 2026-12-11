@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-arts-vienna",
+  "name": "University of Applied Arts Vienna",
+  "nameLocal": "Universität für angewandte Kunst Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1010",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.208323,
+    16.382339
+  ],
+  "founded": "1863",
+  "web": "http://www.dieangewandte.at/",
+  "references": [
+    "eter:AT0018",
+    "ror:https://ror.org/05yjy4360",
+    "whed:IAU-019334"
+  ],
+  "approximatePopulation": 1237
+}

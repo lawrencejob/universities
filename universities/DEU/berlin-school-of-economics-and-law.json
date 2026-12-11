@@ -1,0 +1,22 @@
+{
+  "id": "berlin-school-of-economics-and-law",
+  "name": "Berlin School of Economics and Law",
+  "nameLocal": "Hochschule für Wirtschaft und Recht (HWR) Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10825",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.485453,
+    13.337838
+  ],
+  "founded": "2009",
+  "web": "http://www.hwr-berlin.de",
+  "references": [
+    "eter:DE0249",
+    "ror:https://ror.org/03rkmps36",
+    "whed:IAU-007435"
+  ],
+  "approximatePopulation": 11581,
+  "shortName": "BSEL"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "st-johns-university-new-york",
+  "countryIsoAlpha3": "USA",
+  "name": "St. John's University-New York",
+  "address": "8000 Utopia Pky\nQueens\nNY\n11439",
+  "city": "geon:5128581",
+  "coord": [
+    40.722523,
+    -73.796104
+  ],
+  "alternativeNames": [
+    "St. John's University-New York"
+  ],
+  "web": "www.stjohns.edu/",
+  "references": [
+    "usunitid:195809",
+    "opeid:00282300"
+  ]
+}

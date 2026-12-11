@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-atlanta",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-Atlanta",
+  "address": "50 Hurt Plaza SE  Ste. 400\nAtlanta\nGA\n30303",
+  "city": "geon:4180439",
+  "coord": [
+    33.754218,
+    -84.387251
+  ],
+  "web": "https://www.herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:140340",
+    "opeid:00962106"
+  ]
+}

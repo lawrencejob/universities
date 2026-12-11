@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-new-jersey",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-New Jersey",
+  "address": "630 U.S. Highway One\nNorth Brunswick\nNJ\n08902",
+  "city": "geon:5097529",
+  "coord": [
+    40.465934,
+    -74.438877
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-North Brunswick"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:486956",
+    "opeid:00638517"
+  ]
+}

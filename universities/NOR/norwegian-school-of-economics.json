@@ -1,0 +1,23 @@
+{
+  "id": "norwegian-school-of-economics",
+  "name": "Norwegian School of Economics",
+  "nameLocal": "Norges Handelshøyskole",
+  "countryIsoAlpha3": "NOR",
+  "address": "Bergen\n5045",
+  "city": "geon:3161732",
+  "region": "eunuts3:NO0A2",
+  "coord": [
+    60.422875,
+    5.302624
+  ],
+  "founded": "1936",
+  "web": "http://www.nhh.no/Default.aspx?AreaID=7",
+  "references": [
+    "eter:NO0011",
+    "ror:https://ror.org/04v53s997",
+    "whed:IAU-012759",
+    "eualliance:INT6028"
+  ],
+  "approximatePopulation": 3582,
+  "shortName": "NHH"
+}

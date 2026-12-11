@@ -1,0 +1,1998 @@
+Regex for domain extraction: ([a-z0-9-]+\.[\.a-z0-9-]+)(?!.html)
+
+ncl.ac.uk	[independently funded and funded by the British Government]		Newcastle University	1
+anglia.ac.uk	[independently funded and funded by the British Government]		Anglia Ruskin University	2
+aub.ac.uk	[independently funded and funded by the British Government]		Arts University Bournemouth	3
+bangor.ac.uk	[independently funded and funded by the British Government]		Bangor University	4
+bbk.ac.uk	[independently funded and funded by the British Government]		Birkbeck, University of London	5
+bcu.ac.uk	[independently funded and funded by the British Government]		Birmingham City University	6
+bournemouth.ac.uk	[independent and funded by the British Government]	University	Bournemouth
+bucks.ac.uk	[independently funded and funded by the British Government]		Buckinghamshire New University	8
+canterbury.ac.uk	[independently funded and funded by the British Government]		Canterbury Christ Church University	9
+cardiffmet.ac.uk	[independently funded and funded by the British Government]		Cardiff Metropolitan University	10
+cardiff.ac.uk	[independently funded and funded by the British Government]		Cardiff University	11
+city.ac.uk	[independently funded and funded by the British Government]		City University London	12
+coventry.ac.uk	[independently funded and funded by the British Government]		Coventry University	13
+cranfield.ac.uk	[independently funded and funded by the British Government]		Cranfield University	14
+dmu.ac.uk	[independently funded and funded by the British Government]		De Montfort University	15
+edgehill.ac.uk	[independently funded and funded by the British Government]		Edge Hill University	16
+gcu.ac.uk	[independently funded and funded by the British Government]		Glasgow Caledonian University	17
+gold.ac.uk	[independently funded and funded by the British Government]		Goldsmith, University of London	18
+hw.ac.uk	[independently funded and funded by the British Government]		Heriot – Watt University	19
+hud.ac.uk	[independently funded and funded by the British Government]		Huddersfield University	20
+hult.edu	[special]	Hult International Business School	21
+imperial.ac.uk	[independently funded and funded by the British Government]		Imperial College London	22
+ioe.ac.uk	[independently funded and funded by the British Government]		Institute of Education, University of London	23
+keele.ac.uk	[independently funded and funded by the British Government]		Keele University	24
+kcl.ac.uk	[independently funded and funded by the British Government]		King’s College London	25
+kingston.ac.uk	[independently funded and funded by the British Government]		Kingston University	26
+leedsbeckett.ac.uk	[independently funded and funded by the British Government]		Leeds Beckett University	27
+hope.ac.uk	[independently funded and funded by the British Government]		Liverpool Hope University	28
+ljmu.ac.uk	[independently funded and funded by the British Government]		Liverpool John Moors University	29
+london.edu	[independently funded and funded by the British Government]		London Business School	30
+londonmet.ac.uk	[independently funded and funded by the British Government]		London Metropolitan University	31
+lse.ac.uk	[independently funded and funded by the British Government]		London School of Economics and Political Science 	32
+lshtm.ac.uk	[independently funded and funded by the British Government]		London School of Hygiene and Tropical Medicine 	33
+lsbu.ac.uk	[independently funded and funded by the British Government]		London South Bank University	34
+mdx.ac.uk	[independently funded and funded by the British Government]		Middlesex University	35
+napier.ac.uk	[independently funded and funded by the British Government]		Napier University Edinburgh	36
+ntu.ac.uk	[independently funded and funded by the British Government]		Nottingham Trent University	37
+brookes.ac.uk	[independently funded and funded by the British Government]		Oxford Brookes University	38
+ox.ac.uk	[independently funded and funded by the British Government]		Oxford University	39
+qmu.ac.uk	[independently funded and funded by the British Government]		Queen Margaret university	40
+qmul.ac.uk	[independently funded and funded by the British Government]		Queen Mary University of London	41
+qub.ac.uk	[independently funded and funded by the British Government]		Queen's University of Belfast	42
+regents.ac.uk	[special] Regent's University London	43
+rgu.ac.uk	[independently funded and funded by the British Government]		Robert Gordon University	44
+roehampton.ac.uk	[independently funded and funded by the British Government]		Roehampton University	45
+rca.ac.uk	[independently funded and funded by the British Government]		Royal Colege of Art	46
+royalholloway.ac.uk	[independently funded and funded by the British Government]		Royal Holloway, University of London	47
+soas.ac.uk	[independently funded and funded by the British Government]		School of Oriental and African Studies, University of London	48
+shu.ac.uk	[independently funded and funded by the British Government]		Sheffield Hallam University	49
+solent.ac.uk	[independent and funded by the British Government]	University Solent	Southampton
+southampton.ac.uk	[independently funded and funded by the British Government]		Southampton University	51
+marjon.ac.uk	[catholic independent]	St Mark & John University	52
+staffs.ac.uk	[independently funded and funded by the British Government]		Staffordshire University	53
+mmu.ac.uk	[independently funded and funded by the British Government]		The Manchester Metropolitan University	54
+chi.ac.uk	[independently funded and funded by the British Government]		The University of Chichester	55
+ed.ac.uk	[independently funded and funded by the British Government]		The University of Edinburgh (Scotland)	56
+exeter.ac.uk	[independently funded and funded by the British Government]		The University of Exeter	57
+sussex.ac.uk	[independently funded and funded by the British Government]		The University of Sussex	58
+york.ac.uk	[independently funded and funded by the British Government]		The University of York	59
+ucb.ac.uk	[independently funded and funded by the British Government]		University College Birmingham	60
+ucl.ac.uk	[independently funded and funded by the British Government]		University College London	61
+abdn.ac.uk	[independently funded and funded by the British Government]		University of Aberdeen (Scotland)	62
+abertay.ac.uk	[independently funded and funded by the British Government]		University of Abertay Dundee	63
+aber.ac.uk	[independently funded and funded by the British Government]		University of Aberystwyth	64
+aston.ac.uk	[independently funded and funded by the British Government]		University of Aston	65
+bath.ac.uk	[independently funded and funded by the British Government]		University of Bath	66
+beds.ac.uk	[independently funded and funded by the British Government]		University of Bedfordshire	67
+birmingham.ac.uk	[independently funded and funded by the British Government]		University of Birmingham	68
+bolton.ac.uk	[independently funded and funded by the British Government]		University of Bolton	69
+brad.ac.uk	[independently funded and funded by the British Government]		University of Bradford	70
+brighton.ac.uk	[independently funded and funded by the British Government]		University of Brighton	71
+bristol.ac.uk	[independently funded and funded by the British Government]		University of Bristol	72
+brunel.ac.uk	[independently funded and funded by the British Government]		University of Brunel	73
+cam.ac.uk	[independently funded and funded by the British Government]		University of Cambridge	74
+uclan.ac.uk	[independently funded and funded by the British Government]		University of Central Lancashire	75
+chester.ac.uk	[independently funded and funded by the British Government]		University of Chester	76
+cumbria.ac.uk	[independent and funded by the British Government]	University of Cumbria	77
+derby.ac.uk	[independently funded and funded by the British Government]		University of Derby	78
+dundee.ac.uk	[independently funded and funded by the British Government]		University of Dundee (Scotland)	79
+dur.ac.uk	[independently funded and funded by the British Government]		University of Durham	80
+uea.ac.uk	[independently funded and funded by the British Government]		University of East Anglia	81
+uel.ac.uk	[independently funded and funded by the British Government]		University of East London	82
+essex.ac.uk	[independently funded and funded by the British Government]		University of Essex	83
+gla.ac.uk	[independently funded and funded by the British Government]		University of Glasgow (Scotland)	84
+glos.ac.uk	[independent and funded by the British Government]	University of Gloucestershire	85
+gre.ac.uk	[independently funded and funded by the British Government]		University of Greenwich	86
+herts.ac.uk	[independently funded and funded by the British Government]		University of Hertfordshire	87
+hull.ac.uk	[independently funded and funded by the British Government]		University of Hull	88
+kent.ac.uk	[independently funded and funded by the British Government]		University of Kent	89
+lancaster.ac.uk	[independently funded and funded by the British Government]		University of Lancaster	90
+law.ac.uk	[special]	University of Law	91
+leeds.ac.uk	[independently funded and funded by the British Government]		University of Leeds	92
+le.ac.uk	[independently funded and funded by the British Government]		University of Leicester	93
+lincoln.ac.uk	[independently funded and funded by the British Government]		University of Lincoln	94
+liv.ac.uk	[independently funded and funded by the British Government]		University of Liverpool	95
+london.ac.uk	[independently funded and funded by the British Government]		University of London	96
+lboro.ac.uk	[independently funded and funded by the British Government]		University of Loughborough	97
+manchester.ac.uk	[independently funded and funded by the British Government]		University of Manchester	98
+northampton.ac.uk	[independently funded and funded by the British Government]		University of Northampton	99
+northumbria.ac.uk	[independently funded and funded by the British Government]		University of Northumbria	100
+nottingham.ac.uk	[independently funded and funded by the British Government]		University of Nottingham	101
+plymouth.ac.uk	[independently funded and funded by the British Government]		University of Plymouth	102
+port.ac.uk	[independently funded and funded by the British Government]		University of Portsmouth	103
+reading.ac.uk	[independently funded and funded by the British Government]		University of Reading	104
+salford.ac.uk	[independently funded and funded by the British Government]		University of Salford	105
+sheffield.ac.uk	[independently funded and funded by the British Government]		University of Sheffield	106
+southwales.ac.uk	[independently funded and funded by the British Government]		University of Southwales	107
+st-andrews.ac.uk	[independently funded and funded by the British Government]		University of St Andrews (Scotland)	108
+stir.ac.uk	[independently funded and funded by the British Government]		University of Stirling (Scotland)	109
+strath.ac.uk	[independently funded and funded by the British Government]		University of Strathclyde (Scotland)	110
+sunderland.ac.uk	[independently funded and funded by the British Government]		University of Sunderland	111
+surrey.ac.uk	[independently funded and funded by the British Government]		University of Surrey	112
+swan.ac.uk	[independently funded and funded by the British Government]		University of Swansea	113
+arts.ac.uk	[independently funded and funded by the British Government]		University of the Art London	114
+uws.ac.uk	[independently funded and funded by the British Government]		University of the West of Scotland	115
+ulster.ac.uk	[independently funded and funded by the British Government]		University of Ulster	116
+wales.ac.uk	[independently funded and funded by the British Government]		University of Wales	117
+uwtsd.ac.uk	[independently funded and funded by the British Government]		University of Wales Trinity Saint David	118
+warwick.ac.uk	[independently funded and funded by the British Government]		University of Warwick	119
+uwl.ac.uk	[independently funded and funded by the British Government]		University of West London	120
+uwe.ac.uk	[independently funded and funded by the British Government]		University of West of England	121
+westminster.ac.uk	[independently funded and funded by the British Government]		University of Westminster	122
+winchester.ac.uk	[independently funded and funded by the British Government]		University of Winchester	123
+worcester.ac.uk	[independently funded and funded by the British Government]		University of Worcester	124
+yorksj.ac.uk	[independently funded and funded by the British Government]		York St John University	125
+الرقم اسم مؤسسة التعليم العالي الوالية
+املوقع االلكرتوني املؤسسة
+
+http://www2.acadiau.ca/ حكومية Nova Scotia Acadia University 1
+www.auroracollege.nt.ca حكومية Manitba Aurora College 2
+http://www.ubishops.ca/index.html حكومية Quebec Bishop's University 3
+https://www.brandonu.ca/ حكومية Manitba Brandon University 4
+5 British Columbia Institute of Technology British Columbia http://www.bcit.ca/ حكومية 
+http://www.brocku.ca/ حكومية Ontario Brock University 6
+http://www.cbu.ca/ حكومية Nova Scotia Cape Breton University 7
+Capilano University 8 British Columbia https://www.capilanou.ca/ حكومية 
+https://carleton.ca/ حكومية Ontario Carleton University 9
+10 Collège militaire royal du Canada (Royal Military College of Canada) http://www.rmc.ca/fr حكومية
+Ontario 11 College of the North Atlantic Newfoundland & labrador https://www.cna.nl.ca/ حكومية 
+https://www.concordia.ca/ حكومية Quebec Concordia University 12 
+http://www.dal.ca/ حكومية Nova Scotia Dalhousie University 13 
+14 École de Technologie Supérieure http://www.etsmtl.ca/ حكومية Quebec 
+15 École Nationale d'Administration Publique http://www.enap.ca/enap/fr/accueil.aspx حكومية Quebec 
+16 École Polytechnique de Montréal http://www.polymtl.ca/ حكومية Quebec 
+17 Emily Carr University of Art and Design British Columbia https://www.ecuad.ca/ حكومية 
+18 First Nations University of Canada http://fnuniv.ca/ حكومية Saskatchewan 
+19 Grant MacEwan University http://www.macewan.ca/wcm/index.htm حكومية Alberta 
+http://www.hec.ca/en/ حكومية Quebec HEC Montréal 20
+21 Kwantlen Polytechnic University British Columbia http://www.kpu.ca/ حكومية 
+https://www.lakeheadu.ca/ حكومية Ontario Lakehead University 22 
+https://laurentian.ca/ حكومية Ontario Laurentian University 23 
+https://www.luthercollege.edu/ حكومية Saskatchewan Luther College 24 
+https://www.mcgill.ca/ حكومية Quebec McGill University 25 
+http://www.mcmaster.ca/ حكومية Ontario McMaster University 26 
+27 Memorial University of Newfoundland Newfoundland & labrador http://www.mun.ca/ حكومية Mount Allison University 
+28 New Brunswick http://www.mta.ca/Prospective/Default.aspx حكومية 
+http://www.mtroyal.ca/ حكومية Alberta Mount Royal University 29 
+30 Mount Saint Vincent University http://www.msvu.ca/en/home/default.aspx حكومية Nova Scotia 
+http://www.nipissingu.ca/ حكومية Ontario Nipissing University 31 
+32 Northern Alberta Institute of Technology http://www.nait.ca/ حكومية Alberta 
+http://nscad.ca/en/home/default.aspx حكومية Nova Scotia NSCAD University 33 
+http://www.ocadu.ca/ حكومية Ontario OCAD University 34 
+http://www.queensu.ca/ حكومية Ontario Queen's University 35 
+Royal Roads University 36 British Columbia http://www.royalroads.ca/ حكومية 
+http://www.ryerson.ca/index.html حكومية Ontario Ryerson University 37 
+http://www.smu.ca/ حكومية Nova Scotia Saint Mary's University 38 
+http://www.sait.ca/ حكومية Alberta SAIT Polytechnic 39 
+Simon Fraser University 40 British Columbia http://www.sfu.ca/ حكومية 
+41 Sir Wilfred Grenfell College (Memorial University of Newfoundland) Newfoundland & labrador www.mun.ca/ حكومية 
+http://www.stmcollege.ca/ حكومية St. Thomas More College 42 
+43 St.Francis Xavier University http://www.stfx.ca/ حكومية Nova Scotia St.Thomas University 
+44 New Brunswick http://w3.stu.ca/stu/ 
+حكومية 45 The King's University College خاصة Alberta www.kingsu.ca/ 
+46 The University of British Columbia British Columbia https://www.ubc.ca/ حكومية 47 The University of Western Ontario http://uwo.ca/ حكومية Ontario 48 Thompson Rivers University British Columbia http://www.tru.ca/ حكومية http://www.trentu.ca/ حكومية Ontario Trent University 49 Université de Moncton 50 New Brunswick https://www.umoncton.ca/ حكومية http://www.umontreal.ca/ حكومية Quebec Université de Montréal 51 52 Université de SaintBoniface Manitba حكومية http://ustboniface.ca/ http://www.usherbrooke.ca/ حكومية Quebec Université de Sherbrooke 53 http://www.uquebec.ca/reseau/ حكومية Quebec Université du Québec 54 55 Université du Québec à Chicoutimi http://www.uqac.ca/ حكومية Quebec 56 Université du Québec à Montréal http://www.uqam.ca/ حكومية Quebec 57 Université du Québec à Rimouski http://www.uqar.ca/ حكومية Quebec 58 Université du Québec à Trois-Rivières http://www.uqtr.uquebec.ca/ حكومية Quebec 59 Université du Québec en Abitibi-Témiscamingue http://www.uqat.ca/en/ حكومية Quebec 60 Université du Québec en Outaouais http://uqo.ca/ حكومية Quebec https://www2.ulaval.ca/accueil.html حكومية Quebec Université Laval 61 https://www.usainteanne.ca/english حكومية Nova Scotia Université Sainte-Anne 62 http://ualberta.ca/ حكومية Alberta University of Alberta 63 http://www.ucalgary.ca/ حكومية Alberta University of Calgary 64 http://www.uoguelph.ca/ حكومية Ontario University of Guelph 65 66 University of King's College http://www.ukings.ca/ حكومية Nova Scotia http://www.uleth.ca/ حكومية Alberta University of Lethbridge 67 http://umanitoba.ca/ حكومية Manitba University of Manitoba 68 69 University of New Brunswick New Brunswick http://www.unb.ca/ حكومية 70 University of Northern British Columbia British Columbia http://www.unbc.ca/ حكومية 71 University of Ontario Institute of Technology http://www.uoit.ca/ حكومية Ontario https://www.uottawa.ca/en حكومية Ontario University of Ottawa 72 73 University of Prince Edward Island Prince Edward Island http://home.upei.ca/ حكومية http://www.uregina.ca/ حكومية Saskatchewan University of Regina 74 75 University of Saskatchewan https://www.usask.ca/ حكومية Saskatchewan 76 University of the Fraser Valley British Columbia https://www.ufv.ca/ حكومية http://www.utoronto.ca/ حكومية Ontario University of Toronto 77 University of Victoria 78 British Columbia http://www.uvic.ca/ حكومية https://uwaterloo.ca/ حكومية Ontario University of Waterloo 79 http://www.uwindsor.ca/ حكومية Ontario University of Windsor 80 https://www.uwinnipeg.ca/ حكومية Manitba University of Winnipeg 81 82 Vancouver Island University British Columbia https://www.viu.ca/ حكومية 83 Wilfrid Laurier University http://www.wlu.ca/ حكومية Ontario http://www.york.ac.uk/ حكومية Ontario York University 84
+
+
+م
+نوع الوالية العالي
+الموقع االلكتروني المؤسسة
+1
+Academy of Art
+University http://www.academyart.edu/ خاصة California
+http://www.agnesscott.edu/ حكومية Georgia Agnes Scott College 2
+3
+Alabama A&M
+University http://www.aamu.edu/Pages/default.aspx حكومية Alabama
+4
+Alabama State
+University http://www.alasu.edu/index.aspx حكومية Alabama
+5
+Alaska Pacific
+University http://www.alaskapacific.edu/ خاصة Alaska
+6
+Alcorn State
+University http://www.alcorn.edu/ حكومية Mississippi
+7
+Alliant
+International
+University
+http://www.alliant.edu/ خاصة California
+8
+American
+University
+DC District of
+Columbia http://www.american.edu/ خاصة
+www.amherst.edu خاصة Massachusetts Amherst College 9
+10 Anderson
+University http://www.anderson.edu/ خاصة Indiana
+http://www.andrews.edu/ خاصة Michigan Andrews University 11
+12 Appalachian State
+University
+North
+Carolina www.appstate.edu حكومية
+13 Arizona State
+University www.asu .edu حكومية Arizona
+14 Arkansas State
+University http://www.astate.edu/ حكومية Arkansas
+15 Arkansas Tech
+University http://www.atu.edu/ حكومية Arkansas
+16 Armstrong Atlantic
+State University http://www.armstrong.edu/ حكومية Georgia
+17 Art Center College
+of Design http://www.artcenter.edu/accd/index.jsp خاصة California
+www.auburn.edu حكومية Alabama Auburn University 18
+19 Auburn University
+at Montgomery http://www.aum.edu/ حكومية Alabama
+http://www.augustana.edu/ خاصة Illinois Augustana College 20
+http://www.aurora.edu/ خاصة Illinois Aurora University 21
+22 Azusa Pacific
+University http://www.apu.edu/ خاصة California
+http://www.babson.edu/Pages/default.aspx خاصة Massachusetts Babson College 23
+http://www.baker.edu/ خاصة Michigan Baker College 24
+25 Ball State
+University www.bsu.edu حكومية Indiana
+http://www.barry.edu/ حكومية Florida Barry University 26
+http://www.bates.edu/ خاصة Maine Bates College 27
+www.baylor.edu خاصة Texas Baylor University 28
+29 Bellarmine
+University http://www.bellarmine.edu/ خاصة Kentucky
+http://www.bellevue.edu/ خاصة Nebraska Bellevue University 30
+31 Benedictine
+University http://www.ben.edu/ خاصة Illinois
+http://www.bentley.edu/ خاصة Massachusetts Bentley University 32
+https://www.berea.edu/ خاصة Kentucky Berea College 33
+http://www.berry.edu/ خاصة Georgia Berry College 34
+https://www.bethel.edu/ خاصة Minnesota Bethel University 35
+36
+Binghamton
+University, State
+University of New
+York
+http://www.binghamton.edu/index.php حكومية New Yourk
+http://www.biola.edu/ خاصة California Biola University 37
+38 BirminghamSouthern College http://www.bsc.edu/ خاصة Alabama
+39 Boise State
+University www.boisestate.edu حكومية Idaho
+www.bc.edu خاصة Massachusetts Boston College 40
+www.bu.edu خاصة Massachusetts Boston University 41
+www.bowdoin.edu خاصة Maine Bowdoin College 42
+43 Bowling Green
+State University www.bgsu.edu حكومية Ohio
+http://www.bradley.edu/ خاصة Illinois Bradley University 44
+www.brandeis.edu خاصة Massachusetts Brandeis University 45
+46 Bridgewater State
+University http://www.bridgew.edu/ حكومية Massachusetts
+47 Brigham Young
+University www.byu.edu خاصة Utah
+48 Brigham Young
+University-Idaho http://www.byui.edu/ حكومية Idaho
+www.brown.edu خاصة Rhode Island Brown University 49
+www.brynmawr.edu خاصة Pennsylvania Bryn Mawr College 50
+www.bucknell.edu خاصة Pennsylvania Bucknell University 51
+https://www.butler.edu/ خاصة Indiana Butler University 52
+53 California Baptist
+University http://www.calbaptist.edu/ خاصة California
+54 California College
+of the Arts https://www.cca.edu/ خاصة California
+55 California Institute
+of Integral Studies http://www.ciis.edu/ خاصة California
+56
+California Institute
+of Technology
+(Caltech)
+www.caltech.edu خاصة California
+57 California Institute
+of the Arts https://calarts.edu/ خاصة California
+58 California Lutheran
+University http://www.callutheran.edu/ خاصة California
+59
+California State
+Polytechnic
+University, Pomona
+http://www.cpp.edu/ حكومية California
+60
+California State
+University Channel
+Islands
+http://www.csuci.edu/ حكومية California
+61
+California State
+UniversityFullerton
+www.fullerton.edu حكومية California
+62
+California State
+University- Long
+Beach
+www.csulb.edu حكومية California
+63
+California State
+University
+-
+Northridge
+www.csun.edu حكومية California
+64
+California State
+University San
+Marcos
+http://www.csusm.edu/ حكومية California
+65
+California State
+University
+Stanislaus
+https://www.csustan.edu/ حكومية California
+66
+California State
+University,
+Bakersfield
+http://www.csub.edu/ حكومية California
+67 California State
+University, Chico http://www.csuchico.edu/ حكومية California
+68
+California State
+University,
+Dominguez Hills
+http://www.csudh.edu/ حكومية California
+69 California State
+University, East Bay http://www20.csueastbay.edu/ حكومية California
+70 California State
+University, Fresno http://www.csufresno.edu/ حكومية California
+71
+California State
+University, Los
+Angeles
+http://www.calstatela.edu/ حكومية California
+72
+California State
+University,
+Monterey Bay
+https://csumb.edu/ حكومية California
+73
+California State
+University,
+Sacramento
+http://www.csus.edu/ حكومية California
+74
+California State
+University, San
+Bernardino
+http://www.csusb.edu/ حكومية California
+www.calvin.edu خاصة Michigan Calvin College 75
+www.carleton.edu خاصة Michigan Carleton College 76
+77 Carnegie Mellon
+University www.cmu.edu خاصة Pennsylvania
+78 Case Western
+Reserve University www.case.edu خاصة Ohio
+79 Central Connecticut
+State University http://www.ccsu.edu/ حكومية Connecticut
+80 Central Michigan
+University http://global.cmich.edu حكومية Michigan
+81 Central Washington
+University http://www.cwu.edu/ حكومية Washington
+82 Chapman
+University http://www.chapman.edu/ خاصة California
+83 Chicago State
+University http://www.csu.edu/ حكومية Illinois
+84 City College of New
+York http://www.ccny.cuny.edu/ حكومية New Yourk
+85
+Claremont
+Graduate
+University
+http://www.cgu.edu/pages/1.asp خاصة California
+www.clarku.edu خاصة Massachusetts Clark University 86
+http://www.clarkson.edu/ خاصة New Yourk Clarkson University 87
+Clemson University 88 South
+Carolina www.clemson.edu حكومية
+89 Cleveland State
+University www.csuohio.edu حكومية Ohio
+90 Coastal Carolina
+University
+South
+Carolina http://www.coastal.edu/ حكومية
+http://www.colby.edu/ خاصة Maine Colby College 91
+http://www.colgate.edu/ خاصة New Yourk Colgate University 92
+93
+College of Saint
+Benedict and Saint
+John's University
+http://www.csbsju.edu/ خاصة Minnesota
+94 College of the Holy
+Cross http://www.holycross.edu/ خاصة Massachusetts
+https://www.coloradocollege.edu/ خاصة Colorado Colorado College 95
+96 Colorado School of
+Mines www.mines.edu حكومية Colorado
+97 Colorado State
+University www.colostate.edu حكومية Colorado
+98 Colorado Technical
+University http://www.coloradotech.edu/ خاصة Colorado
+99
+Columbia
+University New
+York
+www.columbia.edu خاصة New Yourk
+100 Concordia
+University http://www.cui.edu/ خاصة California
+http://www.conncoll.edu/ خاصة Connecticut Connecticut College 101
+www.cornell.edu خاصة New Yourk Cornell University 102
+103 Creighton
+University www.creighton.edu خاصة Nebraska
+104 Dakota State
+University
+Madison,
+South Dakota http://dsu.edu/ حكومية
+Dartmouth College 105 New
+Hampshire www.dartmouth.edu خاصة
+106 Delaware State
+University http://www.desu.edu/ حكومية Delaware
+https://www.depaul.edu/Pages/default.aspx خاصة Illinois DePaul University 107
+http://www.depauw.edu/ خاصة Indiana DePauw University 108
+109 Dominican
+University http://www.dom.edu/ خاصة Illinois
+http://www.drake.edu/ خاصة Iowa Drake University 110
+http://www.drew.edu/ خاصة New Jersey Drew University 111
+www.drexel.edu خاصة Pennsylvania Drexel University 112
+http://www.drury.edu/ خاصة Missouri Drury University 113
+Duke University 114 North
+Carolina www.duke.edu خاصة
+115 Duquesne
+University http://www.duq.edu خاصة Pennsylvania
+http://www.earlham.edu/ خاصة Indiana Earlham College 116
+117 East Carolina
+University
+North
+Carolina www.ecu.edu حكومية
+118 Eastern Connecticut
+State University http://www1.easternct.edu/ حكومية Connecticut
+119 Eastern Illinois
+University https://www.eiu.edu/index.php حكومية Illinois
+120 Eastern Kentucky
+University www.eku.edu حكومية Kentucky
+121 Eastern Michigan
+University www.emich.edu حكومية Michigan
+122 Eastern Washington
+University http://www.ewu.edu/ حكومية Washington
+http://www.eckerd.edu/ خاصة Florida Eckerd College 123
+http://www.elmhurst.edu/ حكومية Illinois Elmhurst College 124
+Elon University 125 North
+Carolina http://www.elon.edu/home/ خاصة
+126
+Embry-Riddle
+Aeronautical
+University
+www.erau.edu خاصة Florida
+http://www.emerson.edu/ خاصة Massachusetts Emerson College 127
+www.emory.edu خاصة Georgia Emory University 128
+129 Emporia State
+University http://www.emporia.edu/ حكومية Kansas
+http://www.fairfield.edu/ خاصة Connecticut Fairfield University 130
+131 Fairleigh Dickinson
+University http://www.fdu.edu/ خاصة New Jersey
+132 Ferris State
+University http://www.ferris.edu/ حكومية Michigan
+133 Fielding Graduate
+University http://www.fielding.edu/ خاصة California
+134
+Florida Agricultural
+and Mechanical
+University
+http://www.famu.edu/ حكومية Florida
+135 Florida Atlantic
+University www.fau.edu حكومية Florida
+136 Florida Institute of
+Technology www.fit.edu خاصة Florida
+137
+Florida
+International
+University
+www.fiu.edu حكومية Florida
+138 Florida State
+University www.fsu.edu حكومية Florida
+www.fordham.edu خاصة New Yourk Fordham University 139
+140 Fort Hays State
+University http://www.fhsu.edu/ حكومية Kansas
+https://www.fortlewis.edu/ حكومية Colorado Fort Lewis College 141
+142 Franklin and
+Marshal College www.fandm.edu/ خاصة Pennsylvania
+www.franklin.edu/ خاصة Ohio Franklin University 143
+144 Frostburg State
+University http://www.frostburg.edu/ حكومية Maryland
+Furman University 145 South
+Carolina http://www.furman.edu/Pages/default.aspx حكومية
+146 Gallaudet
+University
+DC District of
+Columbia http://www.gallaudet.edu/ خاصة
+www.gannon.edu خاصة Pennsylvania Gannon University 147
+148 George Mason
+University www.gmu.edu حكومية Virginia
+149 George Washington
+University
+DC District of
+Columbia http://www.gwu.edu/ خاصة
+150 Georgetown
+University
+DC District of
+Columbia http://www.georgetown.edu/ خاصة
+151 Georgia Institute of
+Technology www.gatech.edu حكومية Georgia
+152 Georgia Regents
+University http://www.gru.edu/ حكومية Georgia
+153 Georgia Southern
+University http://www.georgiasouthern.edu/ حكومية Georgia
+154 Georgia State
+University www.gsu.edu حكومية Georgia
+155 Golden Gate
+University http://www.ggu.edu/ خاصة California
+http://www.goucher.edu/ خاصة Maryland Goucher College 156
+157 Governors State
+University http://www.govst.edu/ حكومية Illinois
+158 Grand Canyon
+University http://www.gcu.edu/ خاصة Arizona
+159 Grand Valley State
+University www.gvsu.edu حكومية Michigan
+http://www.grinnell.edu/ خاصة Iowa Grinnell College 160
+http://www.hamline.edu/ خاصة Minnesota Hamline University 161
+https://www.hampshire.edu/ خاصة Massachusetts Hampshire College 162
+https://www.hanover.edu/ خاصة Indiana Hanover College 163
+http://www.harding.edu/ خاصة Arkansas Harding University 164
+www.havard.edu خاصة Massachusetts Harvard University 165
+166 Harvey Mudd
+College https://www.hmc.edu/ خاصة California
+167 Henderson State
+University http://www.hsu.edu/ حكومية Arkansas
+https://www.hendrix.edu/ خاصة Arkansas Hendrix College 168
+www.hofstra.edu خاصة New Yourk Hofstra University 169
+https://www.hollins.edu/ خاصة Virginia Hollins University 170
+Howard University 171 DC District of
+Columbia http://www2.howard.edu/ خاصة
+172 Hult International
+Business School
+Boston, San
+Fransisco,New
+York
+http://www.hult.edu/en خاصة
+173 Humboldt State
+University http://www.humboldt.edu/ حكومية California
+174 Idaho State
+University www.isu.edu حكومية Idaho
+175 Illinois Institute of
+Technology http://web.iit.edu/ خاصة Illinois
+176 Illinois state
+University http://illinoisstate.edu/ حكومية Illinois
+177 Illinois Wesleyan
+University https://www.iwu.edu/ خاصة Illinois
+178 Indiana Institute of
+Technology www.indianatech.edu/ خاصة Indiana
+179 Indiana State
+University http://www.indstate.edu/ حكومية Indiana
+www.indiana.edu حكومية Indiana Indiana University 180
+181
+Indiana University -
+Purdue University
+Fort Wayne
+http://www.ipfw.edu/ حكومية Indiana
+182 Indiana University
+Bloomington https://www.indiana.edu/ حكومية Indiana
+183 Indiana University
+South Bend https://www.iusb.edu/ حكومية Indiana
+184 Indiana University
+Southeast https://www.ius.edu/ حكومية Indiana
+185
+Indiana
+University/Purdue
+University
+Indianapolis
+www.iupui.edu حكومية Indiana
+186
+Iowa State
+University of
+Science and
+Technology
+www.iastate.edu حكومية Iowa
+187 Jacksonville State
+University http://www.jsu.edu/ حكومية Alabama
+188 Jacksonville
+University http://www.ju.edu/Pages/default.aspx خاصة Florida
+189 James Madison
+University www.jmu.edu حكومية Virginia
+190 John Brown
+University http://www.jbu.edu/ خاصة Arkansas
+191 Johns Hopkins
+University www.jhu.edu خاصة Maryland
+192 Johnson & Wales
+University http://www.jwu.edu/ خاصة Rhode Island
+193 Kansas State
+University www.k-sate.edu حكومية Kansas
+http://www.kean.edu/ حكومية New Jersey Kean University 194
+195 Kennesaw State
+University www.kennesaw.edu حكومية Georgia
+196 Kent State
+University www.kent.edu حكومية Ohio
+197 Kentucky State
+University http://kysu.edu/ حكومية Kentucky
+198 Kettering
+University http://www.kettering.edu/ خاصة Michigan
+http://www.knox.edu/ خاصة Illinois Knox College 199
+200 La Roche
+University www.laroche.edu/ خاصة Pennsylvania
+201 La Sierra
+University http://lasierra.edu/ خاصة California
+202 Lake Superior State
+University http://www.lssu.edu/ حكومية Michigan
+http://www.lamar.edu/ حكومية Texas Lamar University 203
+204
+Lawrence
+Technological
+University
+http://www.ltu.edu/ خاصة Michigan
+www.lehigh.edu خاصة Pennsylvania Lehigh University 205
+http://www.lesley.edu/ خاصة Massachusetts Lesley University 206
+http://www.lewisu.edu/ خاصة Illinois Lewis University 207
+208 Lewis-Clark State
+College http://www.lcsc.edu/ حكومية Idaho
+http://www.liberty.edu/ خاصة Virginia Liberty University 209
+210 Lindenwood
+University http://www.lindenwood.edu/ خاصة Missouri
+211 Loma Linda
+University http://www.llu.edu/ خاصة California
+212 Long Island
+University http://www.liu.edu/ خاصة New Yourk
+213
+Louisiana State
+University
+(Louisiana State
+University and
+Agricultural and
+Mechanical College)
+www.lsu.edu حكومية Louisiana
+214
+Louisiana State
+University Health
+Sciences Center
+http://www.lsuhscshreveport.edu/ حكومية Louisiana
+215 Louisiana Tech
+University http://www.latech.edu/ خاصة Louisiana
+216 Loyola Marymount
+University http://www.lmu.edu/ خاصة California
+217 Loyola University
+Maryland http://www.loyola.edu/ خاصة Maryland
+218 Loyola University
+New Orleans http://www.loyno.edu/ خاصة Louisiana
+http://www.lynn.edu/ خاصة Florida Lynn University 219
+220
+Maharishi
+University of
+Management
+https://www.mum.edu/ خاصة Iowa
+221 Marquette
+University www.marquette.edu خاصة Wisconsin
+http://www.marshall.edu/landing/home/index.html حكومية West Virginia Marshall University 222
+223 Maryland Institute
+College of Art http://www.mica.edu/ خاصة Maryland
+224
+Massachusetts
+Institute of
+Technology
+www.mit.edu خاصة Massachusetts
+http://www.mcdaniel.edu/ خاصة Maryland McDaniel College 225
+226 McNeese State
+University http://www.mcneese.edu/ حكومية Louisiana
+227 Medical College of
+Wisconsin http://www.mcw.edu/MCW خاصة Wisconsin
+228 Medical University
+of South Carolina
+South
+Carolina http://academicdepartments.musc.edu/musc/ حكومية
+http://www.mercer.edu/ خاصة Georgia Mercer University 229
+230
+Metropolitan State
+University of
+Denver
+http://www.metrostate.edu/ حكومية Colorado
+www.miamioh.edu حكومية Ohio Miami University 231
+232 Michigan State
+University www.msu.edu حكومية Michigan
+233
+Michigan
+Technological
+University
+www.mtu.edu حكومية Michigan
+234 Middle Tennessee
+State University www.mtsu.edu حكومية Tennessee
+http://www.middlebury.edu/#story493894 خاصة Vermont Middlebury College 235
+236
+Minnesota State
+University,
+Mankato
+http://www.mnsu.edu/ حكومية Minnesota
+237 Mississippi State
+University www.msstate.edu حكومية Mississippi
+238 Missouri State
+University http://www.missouristate.edu/ حكومية Missouri
+239
+Missouri University
+of Science and
+Technology
+http://www.mst.edu/ حكومية Missouri
+240 Monmouth
+University http://www.monmouth.edu/university.aspx حكومية New Jersey
+241 Montana State
+University www.montana.edu حكومية Montana
+242 Montclair State
+University http://www.montclair.edu/ حكومية New Jersey
+243 Morehead State
+University http://www.moreheadstate.edu/ حكومية Kentucky
+244 Morgan State
+University http://www.morgan.edu/ حكومية Maryland
+245 Mount Holyoke
+College https://www.mtholyoke.edu/ خاصة Massachusetts
+246 Murray State
+University http://www.murraystate.edu/ حكومية Kentucky
+247 Naval Postgraduate
+School http://www.nps.edu/ حكومية California
+248 New Jersey Institute
+of Technology www.njit.edu حكومية New Jersey
+249
+New Mexico
+Institute of Mining
+and Technology
+http://www.nmt.edu/ حكومية New Mexico
+250 New Mexico State
+University www.nmsu.edu حكومية New Mexico
+251 New York
+University www.nyu.edu خاصة New York
+252 Nicholls State
+University http://www.nicholls.edu/ حكومية Louisiana
+253 North Carolina
+State University
+North
+Carolina www.ncsu.edu حكومية
+254 North Park
+University http://www.northpark.edu/ خاصة Illinois
+255 Northeastern
+Illinois University http://www.neiu.edu/ حكومية Illinois
+256 Northeastern State
+University https://www.nsuok.edu/ حكومية Oklahoma
+257 Northeastern
+University www.northeastern.edu خاصة Massachusetts
+258 Northern Arizona
+University www.nau.edu حكومية Arizona
+259 Northern Illinois
+University www.niu.edu حكومية Illinois
+260 Northern Kentucky
+University http://www.nku.edu/ حكومية Kentucky
+261 Northern Michigan
+University http://www.nmu.edu/ حكومية Michigan
+262 Northwest Missouri
+State University http://www.nwmissouri.edu/ حكومية Missouri
+263 Northwest Nazarene
+University http://www.nnu.edu/ خاصة Idaho
+264 Northwestern
+University www.northwestern.edu خاصة Illinois
+265 Northwood
+University http://www.northwood.edu/ خاصة Michigan
+266 Nova Southeastern
+University www.nova.edu خاصة Florida
+www.oakland.edu حكومية Michigan Oakland University 267
+http://www.oxy.edu/ خاصة California Occidental College 268
+269 Oglethorpe
+University http://www.oglethorpe.edu/ خاصة Georgia
+270 Ohio State
+University www.osu.edu حكومية Ohio
+www.ohio.edu حكومية Ohio Ohio University 271
+272 Oklahoma State
+University www.okstate.edu حكومية Oklahoma
+273 Old Dominion
+University www.odu.edu حكومية Virginia
+274 Oregon Health &
+Science University http://www.ohsu.edu/xd/ حكومية Oregon
+275 Oregon State
+University www.oregonstate.edu حكومية Oregon
+276 Otis College of Art
+and Design http://www.otis.edu/ خاصة California
+http://www.ottawa.edu/home خاصة Kansas Ottawa University 277
+278 Ouachita Baptist
+University http://www.obu.edu/ خاصة Arkansas
+www.pace.edu خاصة New Yourk Pace University 279
+http://www.pacificu.edu/ خاصة Oregon Pacific University 280
+http://www.park.edu/ خاصة Missouri Park University 281
+282 Pennsylvania State
+University www.psu.edu حكومية Pennsylvania
+283 Pepperdine
+University http://www.pepperdine.edu/ خاصة California
+284 Pittsburg State
+University http://www.pittstate.edu/ حكومية Kansas
+http://www.pitzer.edu/ خاصة California Pitzer College 285
+286 Plymouth State
+University
+New
+Hampshire http://www.plymouth.edu/ حكومية
+http://www.pomona.edu/ خاصة California Pomona College 287
+288 Portland State
+University www.pdx.edu حكومية Oregon
+http://www.prescott.edu/ خاصة Arizona Prescott College 289
+290 Princeton
+University www.princeton.edu خاصة New Jersey
+www.purdue.edu حكومية Indiana Purdue University 291
+292 Purdue University
+Northwest
+https://www.pnw.edu/ حكومية Indiana
+293 Quinnipiac
+University www.quinnipiac.edu خاصة Connecticut
+http://www.radford.edu/content/radfordcore/home.html حكومية Virginia Radford University 294
+www.reed.edu خاصة Oregon Reed College 295
+http://www.regis.edu/ خاصة Colorado Regis University 296
+297
+Rensselaer
+Polytechnic
+Institute
+www.rpi.edu خاصة New York
+www.rice.edu خاصة Texas Rice University 298
+http://www.rider.edu/ حكومية New Jersey Rider University 299
+300 Rochester Institute
+of Technology www.rit.edu خاصة New York
+http://www.rollins.edu/ خاصة Florida Rollins College 301
+302 Roosevelt
+University http://www.roosevelt.edu/ خاصة Illinois
+303
+Rose-Hulman
+Institute of
+Technology
+http://www.rose-hulman.edu/ خاصة Indiana
+http://www.rowan.edu/home/ حكومية New Jersey Rowan University 304
+305
+Rutgers, The State
+University of New
+Jersey
+www.rutgers.edu حكومية New Jersey
+306 Sacred Heart
+University http://www.sacredheart.edu/ خاصة Connecticut
+307 Saginaw Valley
+State University http://www.svsu.edu/ حكومية Michigan
+308 Saint Ambrose
+University http://www.sau.edu/ خاصة Iowa
+309 Saint Joseph's
+University www.sju.edu خاصة Pennsylvania
+310 Saint Leo
+University http://www.saintleo.edu/ خاصة Florida
+311 Saint Louis
+University www.slu.edu خاصة Missouri
+312
+Saint Mary's
+College of
+California
+http://www.stmarys-ca.edu/ خاصة California
+313
+Saint Mary's
+University of
+Minnesota
+http://www.smumn.edu خاصة Minnesota
+314 Saint Xavier
+University http://www.sxu.edu/ خاصة Illinois
+http://www.salisbury.edu/ حكومية Maryland Salisbury University 315
+316 Salve Regina
+University https://salve.edu/ خاصة Rhode Island
+317 Sam Houston State
+University http://www.shsu.edu/ حكومية Texas
+http://www.samford.edu/home/ خاصة Alabama Samford University 318
+319 San Diego State
+University www.sdsu.edu حكومية California
+320 San Jose State
+University www.sjsu.edu حكومية California
+321 Santa Clara
+University http://www.scu.edu/ خاصة California
+322 Savannah College of
+Art and Design http://www.scad.edu/ خاصة Georgia
+323 School of the Art
+Institute of Chicago http://www.saic.edu/index.html خاصة Illinois
+http://www.seattleu.edu/ خاصة Washington Seattle University 324
+325 Seton Hall
+University http://www.shu.edu/ خاصة New Jersey
+http://www.simmons.edu/ خاصة Massachusetts Simmons College 326
+327 SIT Graduate
+Institute http://graduate.sit.edu خاصة Vermont
+www.smith.edu خاصة Massachusetts Smith College 328
+329 Sonoma State
+University http://www.sonoma.edu/ حكومية California
+330 Southeast Missouri
+State University http://www.semo.edu/ حكومية Missouri
+331 Southern Arkansas
+University https://web.saumag.edu/ حكومية Arkansas
+332
+Southern
+Connecticut State
+University
+http://www.southernct.edu/ حكومية Connecticut
+333 Southern Illinois
+University www.sdsu.edu حكومية Illinois
+334 Southern Methodist
+University www.smu.edu خاصة Texas
+335
+Southern New
+Hampshire
+University
+New
+Hampshire http://www.snhu.edu/ خاصة
+336 Southern Oregon
+University http://www.sou.edu/ حكومية Oregon
+337 Southern Utah
+University www.suu.edu/ حكومية Utah
+338 St. Cloud State
+University http://www.stcloudstate.edu/ حكومية Minnesota
+339 St. John's
+University http://www.stjohns.edu/ خاصة New Yourk
+340 St.Ambrose
+University http://www.sau.edu/ خاصة Iowa
+www.stanford.edu خاصة California Stanford University 341
+342 Stephen F. Austin
+State University http://www.sfasu.edu/ حكومية Texas
+www.stetson.edu خاصة Florida Stetson University 343
+344 Stevens Institute of
+Technology http://www.stevens.edu/sit/ خاصة New Jersey
+345 Stony Brook
+University www.stonybrook.edu حكومية New York
+Strayer University 346 DC District of
+Columbia http://www.strayer.edu/ خاصة
+http://www.suffolk.edu/ خاصة Massachusetts Suffolk University 347
+348 Susquehanna
+University https://www.susqu.edu/ خاصة Pennsylvania
+www.swarthmore.edu خاصة Pennsylvania Swarthmore College 349
+www.syr.edu خاصة New York Syracuse University 350
+www.temple.edu حكومية Pennsylvania Temple University 351
+352 Texas A&M
+University www.tamu.edu حكومية Texas
+353 Texas State
+University www.txstate.edu حكومية Texas
+354 Texas Tech
+University www.ttu.edu حكومية Texas
+355 The College of New
+Jersey https://tcnj.pages.tcnj.edu/ حكومية New Jersey
+356 The Evergreen
+State College http://evergreen.edu/ حكومية Washington
+https://www.newschool.edu/ خاصة New Yourk The New School 357
+358 The Rockefeller
+University http://www.rockefeller.edu/ خاصة New Yourk
+359 The University of
+Findlay https://www.findlay.edu خاصة Ohio
+360 The University of
+Maine https://umaine.edu حكومية Maine
+361 The University of
+Montana www.umt.edu حكومية Montana
+362
+The University of
+Tennessee at
+Chattanooga
+http://www.utc.edu/ حكومية Tennessee
+363 The University of
+Tennessee at Martin www.utm.edu حكومية Tennessee
+364 The University of
+Texas at Dallas www.utdallas.edu حكومية Texas
+365 The University of
+Texas at El Paso www.utep.edu حكومية Texas
+366
+The University of
+Texas at San
+Antonio
+www.utsa.edu حكومية Texas
+367
+The University of
+Texas Health
+Science Center at
+San Antonio
+http://www.uthscsa.edu/ حكومية Texas
+368
+The University of
+Texas Medical
+Branch at
+Galveston
+http://www.utmb.edu/ حكومية Texas
+369
+Thunderbird School
+of Global
+Management
+http://www.thunderbird.edu/ خاصة Arizona
+www.towson.edu حكومية Maryland Towson University 370
+http://www.trincoll.edu/Pages/default.aspx خاصة Connecticut Trinity College 371
+http://web.trinity.edu/ خاصة Texas Trinity University 372
+373 Trinity Washington
+University
+DC District of
+Columbia http://www.trinitydc.edu/ خاصة
+http://www.troy.edu/ حكومية Alabama Troy University 374
+375 Truman State
+University http://www.truman.edu/ حكومية Missouri
+www.tufts.edu خاصة Massachusetts Tufts University 376
+http://tulane.edu/ حكومية Louisiana Tulane University 377
+http://www.tuskegee.edu/ خاصة Alabama Tuskegee University 378
+379 United States
+Military Academy http://www.usma.edu/SitePages/Home.aspx حكومية New Yourk
+380 University at
+Albany www.albany.edu حكومية New York
+381
+University at
+Albany, State
+University of New
+York
+www.albany.edu حكومية New Yourk
+382 University at
+Buffalo www.buffalo.edu حكومية New York
+www.uakron.edu حكومية Ohio University of Akron 383
+384 University of
+Alabama www.ua.edu حكومية Alabama
+385
+University of
+Alabama
+Birmingham
+www.uab.edu حكومية Alabama
+386
+University of
+Alabama in
+Huntsville
+http://www.uah.edu/ حكومية Alabama
+387
+University of
+AlabamaBirmingham
+http://www.uab.edu/home حكومية Alabama
+388 University of Alaska
+Anchorage http://www.uaa.alaska.edu/ حكومية Alaska
+389 University of Alaska
+Fairbanks www.uaf.edu حكومية Alaska
+390 University of
+Arizona www.arizona.edu حكومية Arizona
+391 University of
+Arkansas www.uark.edu حكومية Arkansas
+392
+University of
+Arkansas at Fort
+Smith
+http://www.uafs.edu/ حكومية Arkansas
+393
+University of
+Arkansas at Little
+Rock
+http://ualr.edu/ حكومية Arkansas
+394
+University of
+Arkansas at
+Monticello
+http://www.uamont.edu/ حكومية Arkansas
+395
+University of
+Arkansas at Pine
+Bluff
+http://www.uapb.edu/ حكومية Arkansas
+396
+University of
+Arkansas for
+Medical Sciences
+http://www.uams.edu/ حكومية Arkansas
+397 University of
+Baltimore http://www.ubalt.edu/index.cfm حكومية Maryland
+398 University of
+Bridgeport http://www.bridgeport.edu/ خاصة Connecticut
+399
+University of
+California
+-
+Berkeley
+www.berkeley.edu حكومية California
+400 University of
+California
+- Davis www.ucdavis.edu حكومية California
+401 University of
+California
+- Irvine www.uci.edu حكومية California
+402
+University of
+California
+- Los
+Angeles UCLA
+www.ucla.edu حكومية California
+403
+University of
+California
+-
+Riverside
+www.ucr.edu حكومية California
+404
+University of
+California
+- San
+Diego
+www.ucsd.edu حكومية California
+405
+University of
+California
+- San
+Francisco
+www.ucsf.edu حكومية California
+406
+University of
+California
+- Santa
+Barbara
+www.ucsb.edu حكومية California
+407
+University of
+California
+- Santa
+Cruz
+www.ucsc.edu حكومية California
+408
+University of
+California, Hastings
+College of the Law
+http://www.uchastings.edu/ حكومية California
+409 University of
+California, Merced http://www.ucmerced.edu/ حكومية California
+410 University of
+Central Arkansas http://uca.edu/ حكومية Arkansas
+411 University of
+Central Florida www.ucf.edu حكومية Florida
+412 University of
+Central Missouri https://www.ucmo.edu/ حكومية Missouri
+413 University of
+Central Oklahoma http://www.uco.edu/ حكومية Oklahoma
+414 University of
+Chicago www.uchicago.edu خاصة Illinois
+415 University of
+Cincinnati www.uc.edu حكومية Ohio
+416
+University of
+Colorado at
+Boulder
+www.colorado.edu حكومية Colorado
+417
+University of
+Colorado at
+Colorado Springs
+http://www.uccs.edu/ حكومية Colorado
+418 University of
+Connecticut www.uconn.edu حكومية Connecticut
+419 University of
+Dayton www.udayton.edu خاصة Ohio
+420 University of
+Delaware www.udel.edu خاصة Delaware
+421 University of
+Denver www.du.edu حكومية Colorado
+422 University of
+Evansville https://www.evansville.edu/ خاصة Indiana
+423 University of
+Florida www.ufl.edu حكومية Florida
+424 University of
+Georgia www.uga.edu حكومية Georgia
+425 University of
+Hartford http://www.hartford.edu/ خاصة Connecticut
+426 University of
+Houston www.uh.edu حكومية Texas
+www.uidaho.edu حكومية Idaho University of Idaho 427
+428 University of Illinois - Chicago www.uic.edu حكومية Illinois
+429
+University of Illinois - Urbana
+Champaign
+www.illinois.edu حكومية Illinois
+430 University of Illinois
+at Springfield http://www.uis.edu/ حكومية Illinois
+431 University of
+Indianapolis http://www.uindy.edu/ خاصة Indiana
+www.uiowa.edu حكومية Iowa University of Iowa 432
+433 University of
+Kansas www.ku.edu حكومية Kansas
+434 University of
+Kentucky www.uky.edu حكومية Kentucky
+435 University of La
+Verne http://laverne.edu/ خاصة California
+436
+University of
+Louisiana at
+Monroe
+http://www.ulm.edu/ حكومية Louisiana
+437
+University of
+Louisiana
+-
+Lafayette
+www.louisiana.edu حكومية Louisiana
+438 University of
+Louisville www.louisville.edu حكومية Kentucky
+439
+University of
+Maryland
+-
+Baltimore
+www.umaryland.edu/ حكومية Maryland
+440
+University of
+Maryland
+-
+Baltimore County
+www.umbc.edu حكومية Maryland
+441
+University of
+Maryland
+- College
+Park
+www.umd.edu حكومية Maryland
+442
+University of
+Maryland Eastern
+Shore
+http://www.umes.edu/ حكومية Maryland
+443
+University of
+Massachusetts
+Amherst
+www.umass.edu حكومية Massachusetts
+444
+University of
+Massachusetts
+Dartmouth
+http://www.umassd.edu/ حكومية Massachusetts
+445
+University of
+Massachusetts
+Medical School
+http://www.umassmed.edu/ حكومية Massachusetts
+446 University of
+Memphis www.memphis.edu حكومية Tennessee
+www.miami.edu خاصة Florida University of Miami 447
+448 University of
+Michigan www.umich.edu حكومية Michigan
+449 University of
+Michigan
+-Dearborn http://umdearborn.edu حكومية Michigan
+450 University of
+Michigan
+-Flint http://www.umflint.edu/ حكومية Michigan
+451 University of
+Minnesota http://twin-cities.umn.edu/ حكومية Minnesota
+452 University of
+Mississippi www.olemiss.edu حكومية Mississippi
+453 University of
+Missouri Columbia www.missouri.edu حكومية Missouri
+454
+University of
+Missouri
+- Kansas
+City
+www.umkc.edu حكومية Missouri
+455 University of
+Missouri
+-St. Louis http://www.umsl.edu/ حكومية Missouri
+456
+University of
+Nebraska at
+Kearney
+http://www.unk.edu/ حكومية Nebraska
+457
+University of
+Nebraska Medical
+Center
+http://www.unmc.edu/ حكومية Nebraska
+458 University of
+Nebraska
+- Omaha www.unomaha.edu حكومية Nebraska
+459 University of
+Nebraska
+–Lincoln www.unl.edu حكومية Nebraska
+460 University of
+Nevada
+- las Vegas www.unlv.edu حكومية Nevada
+461 University of
+Nevada
+- Reno www.unr.edu حكومية Nevada
+462 University of New
+England http://www.une.edu/ خاصة Maine
+463 University of New
+Hampshire
+New
+Hampshire www.unh.edu حكومية
+464 University of New
+Haven http://www.newhaven.edu/ خاصة Connecticut
+465 University of New
+Mexico www.unm.edu حكومية New Mexico
+466 University of North
+Alabama https://www.una.edu/ حكومية Alabama
+467
+University of North
+Carolina at Chapel
+Hill
+North
+Carolina www.unc.edu حكومية
+468
+University of North
+Carolina at
+Charlotte
+North
+Carolina www.uncc.edu حكومية
+469
+University of North
+Carolina at
+Greensboro
+North
+Carolina http://www.uncg.edu/ حكومية
+470
+University of North
+Carolina
+Wilmington
+North
+Carolina http://www.uncw.edu/ حكومية
+471 University of North
+Texas www.unt.edu حكومية Texas
+472 University of
+Northern Colorado http://www.unco.edu/ حكومية Colorado
+473 University of
+Northern Iowa www.uni.edu حكومية Iowa
+474 University of Notre
+Dame www.nd.edu خاصة Indiana
+475 University of
+Oklahoma www.ou.edu حكومية Oklahoma
+476 University of
+Oregon www.uoregon.edu حكومية Oregon
+477 University of
+Pennsylvania www.upenn.edu خاصة Pennsylvania
+478 University of
+Pittsburgh www.pitt.edu حكومية Pennsylvania
+479 University of
+Redlands http://www.redlands.edu/ خاصة California
+480 University of Rhode
+Island www.uri.edu حكومية Rhode Island
+481 University of
+Richmond www.richmond.edu خاصة Virginia
+482 University of
+Rochester www.rochester.edu خاصة New Yourk
+483 University of San
+Diego http://www.sandiego.edu/ خاصة California
+484 University of San
+Francisco https://www.usfca.edu/ خاصة California
+485 University of South
+Alabama http://www.southalabama.edu/ حكومية Alabama
+486 University of South
+Carolina
+South
+Carolina www.sc.edu حكومية
+487 University of South
+Florida www.usf.edu حكومية Florida
+488 University of
+Southern California www.usc.edu خاصة California
+489 University of
+Southern Indiana http://www.usi.edu/ حكومية Indiana
+490
+University of
+Southern
+Mississippi
+www.usm.edu حكومية Mississippi
+491 University of St.
+Thomas http://www.stthomas.edu/ خاصة Minnesota
+492 University of
+Tennessee Knoxville www.utk.edu خاصة Tennessee
+493 University of Texas - Arlington www.uta.edu حكومية Texas
+494 University of Texas
+Austin www.utexas.edu حكومية Texas
+495
+University of Texas
+Southwestern
+Medical Center
+http://www.utsouthwestern.edu/ حكومية Texas
+496
+University of the
+District of
+Columbia
+DC District of
+Columbia http://www.udc.edu/ خاصة
+497 University of the
+Ozarks http://www.ozarks.edu/ خاصة Arkansas
+498 University of the
+Pacific http://www.pacific.edu/ خاصة California
+www.utoledo.edu حكومية Ohio University of Toledo 499
+www.utulsa.edu خاصة Oklahoma University of Tulsa 500
+www.utah.edu حكومية Utah University of Utah 501
+502 University of
+Vermont www.uvm.edu حكومية Vermont
+503 University of
+Virginia www.virginia.edu حكومية Virginia
+504 University of
+Washington www.washington.edu حكومية Washington
+505 University of West
+Georgia http://www.westga.edu/ حكومية Georgia
+506
+University of
+Wisconsin -
+Madison
+www.wisc.edu حكومية Wisconsin
+507
+University of
+Wisconsin -
+Milwaukee
+www4.uwm.edu حكومية Wisconsin
+508
+University of
+Wisconsin-Eau
+Claire
+www.uwec.edu حكومية Wisconsin
+509
+University of
+Wisconsin-La
+Crosse
+http://www.uwlax.edu/ حكومية Wisconsin
+510
+University of
+Wisconsin-Stevens
+Point
+http://www.uwsp.edu/Pages/default.aspx حكومية Wisconsin
+511 University of
+Wyoming www.uwyo.edu حكومية Wyoming
+512 Upper Iowa
+University http://www.uiu.edu/ خاصة Iowa
+513 Utah State
+University www.usu.edu حكومية Utah
+www.utica.edu/ خاصة New Yourk Utica College 514
+515 Valdosta State
+University http://www.valdosta.edu/ حكومية Georgia
+516 Valparaiso
+University http://www.valpo.edu/ خاصة Indiana
+517 Vanderbilt
+University www.vanderbilt.edu خاصة Tennessee
+518 Villanova
+University http://www1.villanova.edu/main.html خاصة Pennsylvania
+519
+Virginia
+Commonwealth
+University
+www.vcu.edu حكومية Virginia
+520
+Virginia Polytechnic
+Institute and State
+University
+www.vt.edu حكومية Virginia
+http://www.wabash.edu/ خاصة Indiana Wabash College 521
+522 Wake Forest
+University
+North
+Carolina www.wfu.edu خاصة
+523 Washburn
+University http://www.washburn.edu/ حكومية Kansas
+524 Washington and
+Jefferson College www.washjeff.edu خاصة Pennsylvania
+525 Washington and
+Lee University http://www.wlu.edu/ خاصة Virginia
+526
+Washington State
+University
+-
+Pullman
+www.wsu.edu حكومية Washington
+527
+Washington
+University
+- Saint
+Louis
+http://wustl.edu/ خاصة Missouri
+528 Wayne State
+University https://wayne.edu/ حكومية Michigan
+http://www.webster.edu/ خاصة Missouri Webster University 529
+www.wellesley.edu خاصة Massachusetts Wellesley College 530
+531 Wesleyan
+University www.wesleyan.edu خاصة Connecticut
+532 West Virginia
+University www.wvu.edu حكومية West Virginia
+533
+Western
+Connecticut State
+University
+http://www.wcsu.edu/ حكومية Connecticut
+534 Western Illinois
+University http://www.wiu.edu/ حكومية Illinois
+535 Western Kentucky
+University www.wku.edu حكومية Kentucky
+536 Western Michigan
+University http://wmich.edu/ حكومية Michigan
+537 Western Oregon
+University http://www.wou.edu/homepage/ حكومية Oregon
+538 Western University
+of Health Sciences http://www.westernu.edu/ خاصة California
+539
+Western
+Washington
+University
+www.wwu.edu حكومية Washington
+http://www.wheaton.edu/ خاصة Illinois Wheaton College 540
+http://www.whittier.edu/ خاصة California Whittier College 541
+542 Wichita State
+University http://www.wichita.edu/thisis/ حكومية Kansas
+www.widener.edu خاصة Pennsylvania Widener University 543
+544 Willamette
+University http://www.willamette.edu/ خاصة Oregon
+545 William Paterson
+University http://www.wpunj.edu/ حكومية New Jersey
+www.williams.edu خاصة Massachusetts Williams College 546
+547 Wilmington
+University http://www.wilmu.edu/ خاصة Delaware
+548
+Worcester
+Polytechnic
+Institute
+www.wpi.edu خاصة Massachusetts
+549 Wright State
+University www.wright.edu حكومية Ohio
+550 Xavier University of
+Louisiana http://www.xula.edu/ خاصة Louisiana
+www.yale.edu خاصة Connecticut Yale University 551
+www.yu.edu خاصة New Yourk Yeshiva University 552
+553 Youngstown State
+University http://www.ysu.edu/ حكومية Ohio
+554 University of
+Charleston https://www.ucwv.edu/ خاصة West Virginia
+555 The College of
+Wooster https://www.wooster.edu/ خاصة Ohio
+556 Thomas Jefferson
+University https://www.jefferson.edu/ خاصة Pennsylvania
+557 University of South
+Dakota https://www.usd.edu/ حكومية South Dakota
+www.wilkes.edu/ خاصة Pennsylvania Wilkes University 558
+www.doane.edu/ خاصة Nebraska Doane University 559
+560 Caldwell
+University www.caldwell.edu/ خاصة New Jersey
+561 New York Institute
+of Technology https://www.nyit.edu خاصة New Yourk
+562
+Millersville
+University of
+Pennsylvania
+www.millersville.edu حكومية Pennsylvania
+563 The University of
+Scranton www.scranton.edu خاصة Pennsylvania
+564 South Dakota State
+University www.sdstate.edu حكومية South Dakota
+www.salus.edu خاصة Pennsylvania Salus University 565
+566 Loyola University of
+Chicago www.luc.edu خاصة Chicago
+567 National Defense
+University
+Washington
+DC https://www.ndu.edu/ حكومية
+568
+Albany College of
+Pharmacy and
+Health Science
+https://www.acphs.edu/ خاصة Albany
+https://www.alma.edu خاصة Michigan Alma College 569
+570 Eastern Mennonite
+University https://emu.edu خاصة Virginia
+571 Oregon Institute of
+Technology
+
+https://www.oit.edu حكومية Oregon
+572 National Louis
+University https://nl.edu/ خاصة Illinois
+573 San Francisco State
+University https://www.sfsu.edu/ حكومية California
+
+
+# JORDAN
+الرقم اسم المؤسسة التخصصات المعتمدة المرحلة الدراسية الموقع اإللكتروني
+http://www.ju.edu.jo/ar/arabic/home
+.aspx
+جميع المراحل
+الدراسية
+التخصصات المعتمدة من هيئة اعتماد مؤسسات
+التعليم العالي األردني ما عدا التخصصات التربوية
+للمرحلة الجامعية األولى
+1 الجامعة األردنية
+/https://www.yu.edu.jo الدراسية المراحل جميع
+التخصصات المعتمدة من هيئة اعتماد مؤسسات
+التعليم العالي األردني ما عدا التخصصات التربوية
+للمرحلة الجامعية األولى
+2 جامعة اليرموك
+/https://hu.edu.jo الدراسية المراحل جميع
+التخصصات المعتمدة من هيئة اعتماد مؤسسات
+التعليم العالي األردني ما عدا التخصصات التربوية
+للمرحلة الجامعية األولى
+3 الجامعة الهاشمية
+/http://www.gju.edu.jo الدراسية المراحل جميع
+التخصصات المعتمدة من هيئة اعتماد مؤسسات
+التعليم العالي األردني ما عدا التخصصات التربوية
+للمرحلة الجامعية األولى
+الجامعة األلمانية
+األردنية
+4
+/https://www.bau.edu.jo الدراسية المراحل جميع
+التخصصات المعتمدة من هيئة اعتماد مؤسسات
+التعليم العالي األردني ما عدا التخصصات التربوية
+للمرحلة الجامعية األولى
+5 جامعة البلقاء التطبيقية
+/https://www.wise.edu.jo الدراسية المراحل جميع
+التخصصات المعتمدة من هيئة اعتماد مؤسسات
+التعليم العالي األردني ما عدا التخصصات التربوية
+للمرحلة الجامعية األولى
+جامعة العلوم اإلسالمية
+العالمية
+6
+https://www.mutah.edu.jo/Home.asp
+x
+جميع المراحل الدراسية
+التخصصات المعتمدة من هيئة اعتماد مؤسسات
+التعليم العالي األردني ما عدا التخصصات التربوية
+للمرحلة الجامعية األولى
+7 جامعة مؤتة
+https://www.just.edu.jo/ar/Pages/Def
+جميع المراحل الدراسية aspx.ault
+التخصصات المعتمدة من هيئة اعتماد مؤسسات
+التعليم العالي األردني ما عدا التخصصات التربوية
+للمرحلة الجامعية األولى
+جامعة العلوم
+والتكنولوجيا األردنية
+8
+https://www.aabu.edu.jo/AR/Pages/d
+جميع المراحل الدراسية aspx.efault
+التخصصات المعتمدة من هيئة اعتماد مؤسسات
+التعليم العالي األردني ما عدا التخصصات التربوية
+للمرحلة الجامعية األولى
+9 جامعة آل البيت
+املؤسسات اخلاصةالمرحلة الموقع االلكتروني
+الرقم اسم المؤسسة التخصصات المعتمدة الدراسية
+www.psut.edu.jo/ar
+جميع
+المراحل
+الدراسية
+التخصصات المعتمدة من هيئة اعتماد
+مؤسسات التعليم العالي األردني ما عدا
+التخصصات التربوية للمرحلة الجامعية
+األولى
+جامعة االميرة سمية
+1 للتكنولوجيا
+https://www.aou.edu.jo/Pages/default.aspx
+جميع
+المراحل
+الدراسية
+التخصصات المعتمدة من هيئة اعتماد
+مؤسسات التعليم العالي األردني ما عدا
+التخصصات التربوية للمرحلة الجامعية
+األولى
+الجامعة العربية
+المفتوحة بالمملكة
+2 األردنية الهاشمية
+www.asu.edu.jo
+جميع
+المراحل
+الدراسية
+التخصصات المعتمدة من هيئة اعتماد
+مؤسسات التعليم العالي األردني ما عدا
+التخصصات التربوية للمرحلة الجامعية
+األولى
+جامعة العلوم
+3 التطبيقية الخاصة
+www.philadelphia.edu.jo/arabic/
+جميع
+المراحل
+الدراسية
+التخصصات المعتمدة من هيئة اعتماد
+مؤسسات التعليم العالي األردني ما عدا
+التخصصات التربوية للمرحلة الجامعية
+األولى
+4
+
+# Malaysia
+
+الرقم اسم مؤسسة التعليم العالي
+املوقع االلكرتوني املؤسسة
+
+
+1
+Asia Pacific University of
+Technology & Innovation www.apu.edu.my/ خاصة
+www.curtin.edu.my/ خاصة Curtin University 2
+www.help.edu.my/ خاصة HELP University 3
+4
+Infrastructure University Kuala
+Lumpur iukl.edu.my/ خاصة
+5
+International Centre for Education
+in Islamic Finance www.inceif.org حكومية
+international.newinti.edu.my/ خاصة INTI International University 6
+www.kbu.edu.my/ خاصة KBU International College 7
+www.kdu.edu.my/ خاصة KDU College 8
+www.uitm.edu.my/index.php/en/ حكومية MARA University of Technology 9
+www.monash.edu/ خاصة Monash University 10
+www.mmu.edu.my/ خاصة Multimedia University 11
+http://nilai.edu.my خاصة Nilai International University 12
+www.upm.edu.my/?LANG=en حكومية Putra Malaysia University 13
+www.sunway.edu.my/jb/ خاصة Sunway College Johor Bahru 14
+sunway.edu.my/university/ خاصة Sunway University 15
+16 Swinburne University of
+Technology www.swinburne.edu.my/ خاصة
+university.taylors.edu.my خاصة Taylor's University 17
+18 Tun Hussein Onn University of
+Malaysia www.uthm.edu.my/v2/ حكومية
+www.ucsiuniversity.edu.my/ خاصة UCSI University 19
+20 Universiti Kebangsaan Malaysia
+(National University of Malaysia) www.ukm.my/v6/ حكومية
+www.ump.edu.my/ حكومية Universiti Malaysia Pahang 21
+www.unimap.edu.my/ حكومية Universiti Malaysia Perlis 22
+www.unimas.my/en/ حكومية Universiti Malaysia Sarawak 23
+www.umt.edu.my/ حكومية Universiti Malaysia Terengganu 24
+25
+Universiti Pendidikan Sultan Idris
+(Sultan Idris Education University
+)
+www.upsi.edu.my/ حكومية
+www.unisel.edu.my/ خاصة Universiti Selangor 26
+27 Universiti Teknikal Malaysia
+Melaka www.utem.edu.my/portal/ حكومية
+www.utp.edu.my/ خاصة Universiti Teknologi Petronas 28
+www.uniten.edu.my/ خاصة Universiti Tenaga Nasional 29
+30 Universiti Utara Malaysia
+(Northern University of Malaysia) www.uum.edu.my/index.php/en/ حكومية
+www.unikl.edu.my/ خاصة University of Kuala Lumpur 31
+www.um.edu.my/ حكومية University of Malaya 32
+www.ums.edu.my/v5/ حكومية University of Malaysia Sabah 33
+34 University of Nottingham
+Malaysia Campus www.nottingham.edu.my خاصة
+www.usm.my/index.php/en/ حكومية University of Science, Malaysia 35
+36 University of Technology
+Malaysia www.utm.my/ حكومية
+37 Management and Science
+University (MSU) www.msu.edu.my خ
+
+# Qatar
+
+كتروني
+جامعة قطر جميع التخصصات جميع المراحل الدراسية qa.edu.qu.www
+1
+المؤسسات الخاصة
+الرقم اسم المؤسسة التخصصات المعتمدة المرحلة الدراسية الموقع اإللكتروني
+1 كلية قطر لعلوم الطيران أدارة عمليات المطار دبلوم في إدارة المطار qa.edu.qac.www://http
+دبلوما عليا
+هندسة الطيران
+مراقبة جوية
+األرصاد الجوية
+www.cna-qatar.com
+الدبلوم
+2 كلية شمال االطلنطي أدارة األعمال
+أدارة مكاتب
+أخصائي دعم حاسوبي
+محلل نظم
+مصمم صفحات اإلنترنت
+هندسة كهربائية
+هندسة ميكانيكية
+هندسة إلكترونيات
+هندسة تقنية صناعة اآلالت
+الطب المساعد في مجال الرعاية األولية
+تكنولوجيا الصحة البيئية
+تقنية العالج التنفسي
+تقنية فحص األشعة
+http://qatar.sfs.georgetown.edu البكالوريوس
+علوم سياسية ودولية
+3 جامعة جورج تاون
+www.qf.org.qa
+جامعة فرجينيا كومنولث التصميم الداخلي البكالوريوس
+)كلية فنون التصميم(
+4
+تصميم األزياء البكالوريوس
+التصميم واالتصال )جرافيك( البكالوريوس
+5 جامعة كارنيجي ميلون إدارة األعمال البكالوريوس edu.cmu.qatar.www
+علوم الحاسب
+www.qatar.tamu.edu.
+البكالوريوس
+6 جامعة تكساس إي أند أم هندسة إلكترونية
+6
+هندسة ميكانيكية
+هندسة كيميائية
+هندسة بترول وغاز
+7 جامعة نورثويسترن صحافة وإعالم البكالوريوس .edu.northwestern.qatar.www
+www.qatar-med.cornell.edu M.D العام الطب كورنيل وايل كلية 8
+www.qatar.tamu.edu
+إدارة الضيافة دبلوم
+الجامعة الهولندية
+9
+البكالوريوس
+إدارة السياحة
+إدارة الفنادق
+10 جامعة جورج تاون علوم سياسية ودولية البكالوريوس edu.georgetown.www3
+http://www.exed.hec.edu/hec-qatar ماجستير MBA
+MSc in Finance
+جامعة الدراسات العليا لإلدارة HEC
+Paris
+11
+https://hbku.edu.qa/ar/hbku اإلسالمية الدراسات كلية
+ماجستير اآلداب في الدراسات اإلسالمية
+ماجستير العلوم في التمويل اإلسالمي
+كلية العلوم والهندسة
+بكالوريوس العلوم في هندسة الحاسوب
+ماجستير العلوم في الطاقة المستدامة
+ماجستير العلوم في البيئة المستدامة
+ماجستير العلوم في األمن السيبراني
+ماجستير العلوم في علوم وهندية البيانات
+الماجستير التنفيذي في الطاقة والموارد
+الدكتوراه في البيئة المستدامة
+الدكتوراه في الطاقة الميتدامة
+الدكتوراه في علوم الحاسوب وهندسة الحاسوب
+كلية العلوم اإلنسانية واالجتماعية
+ماجستير اآلداب في دراسات الترجمة
+ماجستير اآلداب في المجتمع والتنمية
+ماجستير اآلداب في الترجمة السمعية والبصرية
+ماجستير اآلداب في اإلنسانيات والمجتمعات الرقمية
+كلية الصحة وعلوم الحياة
+ماجستير العلوم في علوم الجينوم والطب الدقيقي
+ماجستير العلوم في العلوم البيولوجية والعلوم الطبية
+الدكتوراه في علوم الجينوم والطب الدقيق
+الدكتوراه في العلوم البيولوجية والعلوم الطبية
+12 جامعة حمد بن خليفة
+كلية القانون والسياسات العامة
+د
+
+# Saudi Arabia
+
+سم المؤسسة المرحلة الدراسية التعليمية
+الرقم
+http://www.iu.edu.sa/Pages/def
+ault.aspx
+الجامعة اإلسالمية بالمدينة جميع المراحل الدراسية حكومية
+المنورة
+1
+جامعة األمير سطام بن جميع المراحل الدراسية حكومية sa.edu.sau.www
+عبد العزيز
+2
+جامعة األميرة نورة بنت جميع المراحل الدراسية حكومية /sa.edu.rug.www://http
+عبد الرحمن
+3
+4 جامعة الباحة جميع المراحل الدراسية حكومية /sa.edu.bu.www
+5 جامعة الجوف جميع المراحل الدراسية حكومية /sa.edu.ju.www
+6 جامعة الحدود الشمالية جميع المراحل الدراسية حكومية /sa.edu.nbu.www
+جامعة اإلمام عبد الرحمن جميع المراحل الدراسية حكومية ar/sa.edu.iau.www://https
+بن فيصل
+)سابقاً جامعة الدمام(
+7
+8 جامعة الطائف جميع المراحل الدراسية حكومية /sa.edu.tu.www://http
+9 جامعة القصيم جميع المراحل الدراسية حكومية /sa.edu.qu.www
+10 جامعة المجمعة جميع المراحل الدراسية حكومية /sa.edu.mu.www
+11 جامعة الملك خالد جميع المراحل الدراسية حكومية sa.edu.kku.www
+12 جامعة الملك سعود جميع المراحل الدراسية حكومية sa.edu.ksu.www
+نوع المؤسسة التعليمية الموقع اإللكتروني
+اسم المؤسسة المرحلة الدراسية
+الرقم
+http://www.ksauhs.edu.sa/Arabic/Pages/d
+efault.aspx
+جامعة الملك سعود بن عبد جميع المراحل الدراسية حكومية
+العزيز للعلوم الصحية
+13
+14 جامعة الملك عبد العزيز جميع المراحل الدراسية حكومية sa.edu.kau.www
+www.kfupm.edu.sa/sitepa
+ges/ar/default.aspx
+جامعة الملك فهد للبترول جميع المراحل الدراسية حكومية
+والمعادن
+15
+16 جامعة الملك فيصل جميع المراحل الدراسية حكومية sa.edu.kfu.www
+17 جامعة أم القرى جميع المراحل الدراسية حكومية sa.edu.uqu://https
+18 جامعة تبوك جميع المراحل الدراسية حكومية sa.edu.ut.www
+19 جامعة جازان جميع المراحل الدراسية حكومية sa.edu.jazanu.www
+جامعة حائل جميع المراحل الدراسية حكومية sa.edu.uoh.www
+20
+21 جامعة طيبة جميع المراحل الدراسية حكومية sa.edu.taibahu.www
+22 جامعة نجران جميع المراحل الدراسية حكومية /sa.edu.nu.www
+المؤسسات الخاصة
+الرقم اسم المؤسسة المرحلة الدراسية نوع المؤسسة التعليمية الموقع اإللكتروني
+المراحل المعتمدة من خاصة sa.edu.ubt.www
+قبل وزارة التعليم
+السعودية
+جامعة األعمال والتكنولوجيا
+األهلية
+1
+2 جامعة األمير محمد بن فهد خاصة sa.edu.pmu.www://http
+
+#United Arab Emirates
+
+ي
+1
+جامعة اإلمارات العربية
+حكومية جميع التخصصات جميع المراحل الدراسية ae.ac.uaeu.www المتحدة
+2 جامعة زايد حكومية جميع التخصصات جميع المراحل الدراسية ae.ac.zu.www://http
+3 أكاديمية شرطة دبي حكومية جميع التخصصات جميع المراحل الدراسية
+www.dubaipolice.gov.a
+e
+4 كليات التقنية العليا حكومية جميع التخصصات جميع المراحل الدراسية /en/ae.ac.hct.www://http
+5 جامعة أبو ظبي خاصة
+التخصصات األكاديمية المعتمدة من قبل وزارة
+التربية والتعليم باإلمارات )علماً بأن الوزارة ال
+تقوم بالتصديق على الدبلوم المهني )دبلوم التأهيل
+التربوي( الصادر من جامعة أبو ظبي
+http://www.adu.ac.ae/
+6 الجامعة األمريكية في دبي خاصة
+التخصصات األكاديمية المعتمدة من قبل وزارة
+التربية والتعليم باإلمارات
+www.aud.edu
+7
+الجامعة األمريكية في
+الشارقة www.aus.edu خاصة
+8 الجامعة البريطانية في دبي خاصة ae.ac.buid.www
+www.gmu.ac.ae خاصة الطبية الخليج جامعة 9
+10
+جامعة خليفة للعلوم
+والتكنولوجيا www.ku.ac.ae خاصة
+11 جامعة السوربون- أبو ظبي خاصة ae.sorbonne.www
+www.sharjah.ac.ae خاصة الشارقة جامعة 12
+نوع الرقم اسم المؤسسة التعليمية
+التخصصات المعتمدة المرحلة الدراسية المؤسسة
+جامعة ستراثكليد- كلية 13
+التخصصات األكاديمية المعتمدة من قبل وزارة خاصة إدارة األعمال باإلمارات
+ae.strath.www التربية والتعليم باإلمارات
+14 جامعة ولونغونغ فى دبي خاصة ae.ac.uowdubai.www
+www.aau.ac.ae خاصة العين جامعة 15
+www.ud.ac.ae خاصة دبي جامعة 16
+17 الجامعة الكندية في دبي خاصة /ae.ac.cud.www
+جامعة رأس الخيمة للطب 18
+خاصة والعلوم الصحية
+www.rakmhsu.com/
+الجامعة األمريكية في رأس 19
+الخيمة خاصة http://aurak.ac.ae
+20 جامعة عجمان خاصة
+**تم إعادة إدراجها ضمممن قا مة مؤسممسممات التعليم
+العالي الموصممممممى بالدراسمممممممة بها بقرار من لجنة
+االعتراف بمؤسمممسمممات التعليم عير العمانية ومعادلة
+المؤهالت المممدراسممممممميمممة التي تمنحهممما بتممماري
+15/6/2022م، لتخصصات األكاديمية المعتمدة من
+قبمل وزارة التربيمة والتعليم بماإلممارات بماسممممممتثنما
+التخصصات التربوية
+https://www.ajman.ac.ae/ar
+21
+الجامعة االمريكية في
+التخصصات األكاديمية المعتمدة من قبل وزارة خاصة االمارات
+باإلمارات والتعليم التربية https://aue.ae/ar/ 
+
+
+# Australia
+
+ي
+http://www.anu.edu.au/ حكومية Australian National University 1
+http://www.adelaide.edu.au/ حكومية University of Adelaide 2
+http://www.unimelb.edu.au/ حكومية University of Melbourne 3
+https://www.unsw.edu.au/ حكومية University of New South Wales 4
+http://www.newcastle.edu.au/ حكومية University of Newcastle 5
+http://www.uq.edu.au/ حكومية University of Queensland 6
+http://sydney.edu.au/ حكومية University of Sydney 7
+http://www.uwa.edu.au/ حكومية University of Western Australia 8
+http://bond.edu.au/ خاصة Bond University 9
+www.heinz.cmu.edu خاصة Carnegia Mellon Heinz School Australia 10
+https://www.cqu.edu.au/ حكومية Central Queensland University 11
+http://www.cdu.edu.au/ حكومية Charles Darwin University 12
+http://www.csu.edu.au/ حكومية Charles Sturt University 13
+http://www.curtin.edu.au/ حكومية Curtin University of Technology 14
+http://www.deakin.edu.au/ حكومية Deakin University 15
+https://www.ecu.edu.au/ حكومية Edith Cowan University 16
+http://www.flinders.edu.au/ حكومية Flinders University 17
+http://www.griffith.edu.au/ حكومية Griffith University 18
+http://www.jcu.edu.au/ حكومية James Cook University 19
+www.latrobe.edu.au حكومية La Trobe University 20
+http://mq.edu.au/ حكومية Macquarie University 21
+http://www.monash.edu/ حكومية Monash University 22
+http://www.murdoch.edu.au/ حكومية Murdoch University 23
+https://www.qut.edu.au/ حكومية Queensland University of Technology 24
+https://www.rmit.edu.au/ حكومية RMIT University 25
+http://scu.edu.au/ حكومية Southern Cross University 26
+http://www.swinburne.edu.au/ حكومية Swinburne University of Technology 27
+http://www.canberra.edu.au/ حكومية University of Canberra 28
+http://www.une.edu.au/ حكومية University of New England 29
+https://www.unisa.edu.au/ حكومية University of South Australia 30
+http://www.usq.edu.au/ حكومية University of Southern Queensland 31
+http://www.utas.edu.au/ حكومية University of Tasmania 32
+http://www.uts.edu.au/ حكومية University of Technology, Sydney 33
+http://www.usc.edu.au/ حكومية University of the Sunshine Coast 34
+http://www.uws.edu.au/ حكومية University of Western Sydney 35
+https://www.uow.edu.au/ حكومية University of Wollongong 36
+http://www.vu.edu.au/ حكومية Victoria University 37
+
+# New Zealand
+
+ي المؤسسة
+http://www.aut.ac.nz/ حكومية Auckland University of Technology 1
+http://www.lincoln.ac.nz/ حكومية Lincoln University 2
+http://www.massey.ac.nz/ حكومية Massey University 3
+https://www.auckland.ac.nz/en.html حكومية University of Auckland 4
+www.canterbury.ac.nz/ حكومية University of Canterbury 5
+http://www.otago.ac.nz/ حكومية University of Otago 6
+http://www.waikato.ac.nz/ حكومية University of Waikato 7
+http://www.victoria.ac.nz/ حكومية Victoria University of Wellington 8
+

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-michigan-flint",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Michigan-Flint",
+  "address": "303 E. Kearsley Street\nFlint\nMI\n48502-1950",
+  "city": "geon:4992982",
+  "coord": [
+    43.01875,
+    -83.690276
+  ],
+  "alternativeNames": [
+    "UM-Flint"
+  ],
+  "web": "www.umflint.edu/",
+  "system": "university-of-michigan-126010",
+  "references": [
+    "usunitid:171146",
+    "opeid:00232700"
+  ]
+}

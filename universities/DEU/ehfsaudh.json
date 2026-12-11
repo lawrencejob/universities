@@ -1,0 +1,21 @@
+{
+  "id": "ehfsaudh",
+  "name": "Evangelische Hochschule für Soziale Arbeit und Diakonie, Hamburg (FH)",
+  "nameLocal": "Evangelische Hochschule für Soziale Arbeit und Diakonie, Hamburg (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n22111",
+  "city": "geon:2911298",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.554967,
+    10.071128
+  ],
+  "founded": "1971",
+  "web": "https://www.ev-hochschule-hh.de/",
+  "references": [
+    "eter:DE0279",
+    "ror:https://ror.org/04wb1en98",
+    "whed:IAU-004890"
+  ],
+  "approximatePopulation": 609
+}

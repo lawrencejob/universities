@@ -1,0 +1,19 @@
+{
+  "id": "adventus-university-of-cernica",
+  "name": "Adventus University of Cernica",
+  "nameLocal": "Universitatea \"Adventus\" din Cernica",
+  "countryIsoAlpha3": "ROU",
+  "address": "Cernica\n77035",
+  "city": "Cernica",
+  "region": "eunuts3:RO322",
+  "coord": [
+    44.4225398714796,
+    26.2796120291427
+  ],
+  "founded": "1924",
+  "web": "https://uadventus.ro/",
+  "references": [
+    "eter:RO0096"
+  ],
+  "shortName": "UADVENTUS"
+}

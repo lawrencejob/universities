@@ -1,0 +1,21 @@
+{
+  "id": "higher-advanced-technologies-institute-of-lisbon",
+  "name": "Higher Advanced Technologies Institute of Lisbon",
+  "nameLocal": "Instituto Superior de Tecnologias Avançadas de Lisboa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1750-142",
+  "city": "geon:2267057",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7688888888889,
+    -9.16
+  ],
+  "founded": "1986",
+  "web": "http://www.istec.pt",
+  "references": [
+    "eter:PT0134",
+    "whed:IAU-009021"
+  ],
+  "approximatePopulation": 804,
+  "shortName": "ISTEC"
+}

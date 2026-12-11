@@ -1,0 +1,16 @@
+{
+  "id": "west-liberty-university",
+  "countryIsoAlpha3": "USA",
+  "name": "West Liberty University",
+  "address": "208 University Drive\nWest Liberty\nWV\n26074",
+  "city": "West Liberty",
+  "coord": [
+    40.164417,
+    -80.602256
+  ],
+  "web": "www.westliberty.edu/",
+  "references": [
+    "usunitid:237932",
+    "opeid:00382300"
+  ]
+}

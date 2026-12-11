@@ -1,0 +1,19 @@
+{
+  "id": "academy-of-tehnical-applied-studies-nis",
+  "name": "Academy of Tehnical Applied Studies - Niš",
+  "nameLocal": "Академија техничко-васпитачких струковних студија - Ниш",
+  "countryIsoAlpha3": "SRB",
+  "address": "Niš\n18000",
+  "city": "geon:787657",
+  "region": "eunuts3:RS225",
+  "coord": [
+    43.318756,
+    21.895758
+  ],
+  "founded": "2020",
+  "web": "https://international.akademijanis.edu.rs/",
+  "references": [
+    "eter:RS0059"
+  ],
+  "approximatePopulation": 1759
+}

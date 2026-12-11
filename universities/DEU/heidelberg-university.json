@@ -1,0 +1,23 @@
+{
+  "id": "heidelberg-university",
+  "name": "Heidelberg University",
+  "nameLocal": "Ruprecht-Karls-Universität Heidelberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Heidelberg\n69117",
+  "city": "geon:2907911",
+  "region": "eunuts3:DE125",
+  "coord": [
+    49.411282,
+    8.706172
+  ],
+  "founded": "1386",
+  "web": "http://www.uni-heidelberg.de/",
+  "references": [
+    "eter:DE0002",
+    "ror:https://ror.org/038t36y30",
+    "whed:IAU-019340",
+    "eualliance:INT6001"
+  ],
+  "approximatePopulation": 25147,
+  "shortName": "HD"
+}

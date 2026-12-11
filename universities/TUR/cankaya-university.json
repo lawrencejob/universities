@@ -1,0 +1,21 @@
+{
+  "id": "cankaya-university",
+  "name": "Çankaya University",
+  "nameLocal": "Çankaya Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06790",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.818549,
+    32.562378
+  ],
+  "founded": "1997",
+  "web": "http://www.cankaya.edu.tr/index_en.php",
+  "references": [
+    "eter:TR0116",
+    "ror:https://ror.org/056wqre19",
+    "whed:IAU-001961"
+  ],
+  "approximatePopulation": 6808
+}

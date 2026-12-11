@@ -1,23 +1,23 @@
 {
   "id": "masaryk-university",
   "name": "Masaryk University",
-  "shortName": "MU",
-  "web": "https://muni.cz",
-  "founded": "1919",
-  "approximatePopulaton": 31107,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    49.19861,
-    16.60542
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Masarykova univerzita",
   "countryIsoAlpha3": "CZE",
-  "nearestCity": "Brno",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Brno\n602 00",
+  "city": "geon:3078610",
+  "region": "eunuts3:CZ031",
+  "coord": [
+    49.198557,
+    16.605075
+  ],
+  "founded": "1919",
+  "web": "http://www.muni.cz/",
+  "references": [
+    "eter:CZ0007",
+    "ror:https://ror.org/02j46qs45",
+    "whed:IAU-011438",
+    "eualliance:INT6007"
+  ],
+  "approximatePopulation": 29015,
+  "shortName": "MU"
 }

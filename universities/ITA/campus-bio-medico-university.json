@@ -1,0 +1,22 @@
+{
+  "id": "campus-bio-medico-university",
+  "name": "Campus Bio-Medico University",
+  "nameLocal": "Università \"Campus Bio-Medico\" di ROMA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00128",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.768247,
+    12.470132
+  ],
+  "founded": "1993",
+  "web": "http://www.unicampus.it",
+  "references": [
+    "eter:IT0067",
+    "ror:https://ror.org/04gqx4x78",
+    "whed:IAU-018754"
+  ],
+  "approximatePopulation": 2944,
+  "shortName": "UNICAMPUS"
+}

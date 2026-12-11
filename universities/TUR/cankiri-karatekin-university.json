@@ -1,0 +1,22 @@
+{
+  "id": "cankiri-karatekin-university",
+  "name": "Çankırı Karatekin University",
+  "nameLocal": "Çankırı Karatekin Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Çankırı\n18100",
+  "city": "geon:749748",
+  "region": "eunuts3:TR611",
+  "coord": [
+    40.622354,
+    33.613948
+  ],
+  "founded": "2007",
+  "web": "https://international.karatekin.edu.tr/en",
+  "references": [
+    "eter:TR0031",
+    "ror:https://ror.org/011y7xt38",
+    "whed:IAU-001962"
+  ],
+  "approximatePopulation": 17484,
+  "shortName": "CNU"
+}

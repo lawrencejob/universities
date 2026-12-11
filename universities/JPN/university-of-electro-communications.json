@@ -4,7 +4,7 @@
   "shortName": "UEC",
   "web": "https://uec.ac.jp",
   "founded": "1918",
-  "approximatePopulaton": 4838,
+  "approximatePopulation": 4838,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1864518"
 }

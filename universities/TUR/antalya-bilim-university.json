@@ -1,0 +1,22 @@
+{
+  "id": "antalya-bilim-university",
+  "name": "Antalya Bilim University",
+  "nameLocal": "Antalya Bilim Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Antalya\n07190",
+  "city": "geon:323777",
+  "region": "eunuts3:TR611",
+  "coord": [
+    37.051724,
+    30.621191
+  ],
+  "founded": "2010",
+  "web": "https://antalya.edu.tr/en",
+  "references": [
+    "eter:TR0160",
+    "ror:https://ror.org/013sqra93",
+    "whed:IAU-017020"
+  ],
+  "approximatePopulation": 4726,
+  "shortName": "ABU"
+}

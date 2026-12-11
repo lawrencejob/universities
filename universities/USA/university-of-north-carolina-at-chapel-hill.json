@@ -1,0 +1,17 @@
+{
+  "id": "university-of-north-carolina-at-chapel-hill",
+  "countryIsoAlpha3": "USA",
+  "name": "University of North Carolina at Chapel Hill",
+  "address": "103 South Bldg Cb 9100\nChapel Hill\nNC\n27599",
+  "city": "geon:4464368",
+  "coord": [
+    35.911769,
+    -79.050969
+  ],
+  "web": "www.unc.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:199120",
+    "opeid:00297400"
+  ]
+}

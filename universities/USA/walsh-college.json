@@ -1,0 +1,19 @@
+{
+  "id": "walsh-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Walsh College",
+  "address": "3838 Livernois\nTroy\nMI\n48083-5066",
+  "city": "geon:5012639",
+  "coord": [
+    42.573888,
+    -83.147197
+  ],
+  "alternativeNames": [
+    "Walsh"
+  ],
+  "web": "https://www.walshcollege.edu/",
+  "references": [
+    "usunitid:172608",
+    "opeid:00407100"
+  ]
+}

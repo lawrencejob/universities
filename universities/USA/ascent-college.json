@@ -1,0 +1,16 @@
+{
+  "id": "ascent-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ascent College",
+  "address": "1705 Todds Ln\nHampton\nVA\n23666",
+  "city": "geon:4762894",
+  "coord": [
+    37.04127,
+    -76.409526
+  ],
+  "web": "ascent.edu/",
+  "references": [
+    "usunitid:458113",
+    "opeid:04153800"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "william-and-mary",
+  "countryIsoAlpha3": "USA",
+  "name": "William & Mary",
+  "address": "200 Richmond Road\nWilliamsburg\nVA\n23187-8795",
+  "city": "geon:4793846",
+  "coord": [
+    37.269489,
+    -76.708214
+  ],
+  "alternativeNames": [
+    "William & Mary"
+  ],
+  "web": "https://www.wm.edu/",
+  "references": [
+    "usunitid:231624",
+    "opeid:00370500"
+  ]
+}

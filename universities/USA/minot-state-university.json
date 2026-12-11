@@ -1,0 +1,20 @@
+{
+  "id": "minot-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Minot State University",
+  "address": "500 University Ave W\nMinot\nND\n58707",
+  "city": "geon:5690532",
+  "coord": [
+    48.246961,
+    -101.29861
+  ],
+  "alternativeNames": [
+    "MSU"
+  ],
+  "web": "www.minotstateu.edu/",
+  "system": "north-dakota-university-system-138010",
+  "references": [
+    "usunitid:200253",
+    "opeid:00299400"
+  ]
+}

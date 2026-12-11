@@ -1,0 +1,21 @@
+{
+  "id": "kirsehir-ahi-evran-university",
+  "name": "Kırşehir Ahi Evran University",
+  "nameLocal": "Kırşehir Ahi Evran Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kırşehir\n40100",
+  "city": "geon:307515",
+  "region": "eunuts3:TR715",
+  "coord": [
+    39.142957,
+    34.124721
+  ],
+  "founded": "2006",
+  "web": "https://www.ahievran.edu.tr/en/",
+  "references": [
+    "eter:TR0008",
+    "ror:https://ror.org/05rrfpt58",
+    "whed:IAU-000187"
+  ],
+  "approximatePopulation": 18569
+}

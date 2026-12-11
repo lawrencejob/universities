@@ -1,0 +1,20 @@
+{
+  "id": "merchant-marine-academy-of-macedonia",
+  "name": "Merchant Marine Academy of Macedonia",
+  "nameLocal": "Ακαδημίες Εμπορικού Ναυτικού Μακεδονίας",
+  "countryIsoAlpha3": "GRC",
+  "address": "Thessaloniki\n57004",
+  "city": "geon:734077",
+  "region": "eunuts3:EL522",
+  "coord": [
+    40.471802,
+    22.848175
+  ],
+  "founded": "1998",
+  "web": "http://sites.google.com/site/aenmak/",
+  "references": [
+    "eter:GR0044"
+  ],
+  "approximatePopulation": 1313,
+  "shortName": "AEN MAC"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "northeastern-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northeastern State University",
+  "address": "600 N Grand\nTahlequah\nOK\n74464-2399",
+  "city": "geon:4552707",
+  "coord": [
+    35.919939,
+    -94.967229
+  ],
+  "alternativeNames": [
+    "NSU"
+  ],
+  "web": "https://www.nsuok.edu/",
+  "system": "rusoo-140050",
+  "references": [
+    "usunitid:207263",
+    "opeid:00316100"
+  ]
+}

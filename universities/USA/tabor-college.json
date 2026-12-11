@@ -1,0 +1,20 @@
+{
+  "id": "tabor-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Tabor College",
+  "address": "400 S Jefferson\nHillsboro\nKS\n67063-1799",
+  "city": "geon:4276248",
+  "coord": [
+    38.348606,
+    -97.200949
+  ],
+  "alternativeNames": [
+    "Tabor",
+    "TC"
+  ],
+  "web": "tabor.edu/",
+  "references": [
+    "usunitid:155973",
+    "opeid:00194600"
+  ]
+}

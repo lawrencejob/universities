@@ -1,0 +1,20 @@
+{
+  "id": "south-university-high-point",
+  "countryIsoAlpha3": "USA",
+  "name": "South University-High Point",
+  "address": "3975 Premier Drive\nHigh Point\nNC\n27265-8320",
+  "city": "geon:4471025",
+  "coord": [
+    36.040441,
+    -79.963547
+  ],
+  "alternativeNames": [
+    "South University-High Point"
+  ],
+  "web": "www.southuniversity.edu/high-point#location=High Point, NC",
+  "system": "south-university-member-llc-301555",
+  "references": [
+    "usunitid:481720",
+    "opeid:01303923"
+  ]
+}

@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "birmingham-city-university",
   "countryIsoAlpha3": "GBR",
   "name": "Birmingham City University",
@@ -6,9 +7,42 @@
     52.517271,
     -1.897287
   ],
-  "city": "birmingham",
+  "city": "geon:2655603",
   "address": "University House\n15 Bartholomew Row\nBirmingham\nB5 5JU\nUnited Kingdom",
   "email": "generalenquiries@bcu.ac.uk",
-  "UKPRN": "10007140",
-  "web": "https://www.bcu.ac.uk"
+  "web": "https://www.bcu.ac.uk",
+  "campuses": [
+    {
+      "id": "birmingham-city-centre",
+      "name": "City Centre Campus",
+      "city": "geon:2655603",
+      "coord": [
+        52.484,
+        -1.887
+      ]
+    },
+    {
+      "id": "birmingham-south",
+      "name": "City South Campus",
+      "city": "geon:2655603",
+      "coord": [
+        52.469,
+        -1.925
+      ]
+    },
+    {
+      "id": "bifca",
+      "name": "Birmingham Institute of Fashion and Creative Art (BIFCA)",
+      "city": "geon:1791247",
+      "country": "CHN",
+      "type": "partnership",
+      "coord": [
+        30.486,
+        114.398
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10007140"
+  ]
 }

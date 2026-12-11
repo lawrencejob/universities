@@ -1,0 +1,21 @@
+{
+  "id": "kirikkale-university",
+  "name": "Kırıkkale University",
+  "nameLocal": "Kırıkkale Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kırıkkale\n71450",
+  "city": "geon:307654",
+  "region": "eunuts3:TR711",
+  "coord": [
+    39.879394,
+    33.445779
+  ],
+  "founded": "1992",
+  "web": "https://kku.edu.tr/Anasayfa",
+  "references": [
+    "eter:TR0067",
+    "ror:https://ror.org/01zhwwf82",
+    "whed:IAU-010393"
+  ],
+  "approximatePopulation": 34307
+}

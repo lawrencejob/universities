@@ -1,0 +1,17 @@
+{
+  "id": "ohio-state-university-newark-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio State University-Newark Campus",
+  "address": "1179 University Dr\nNewark\nOH\n43055",
+  "city": "geon:5164466",
+  "coord": [
+    40.069314,
+    -82.447441
+  ],
+  "web": "newark.osu.edu/",
+  "system": "tosumc-139065",
+  "references": [
+    "usunitid:204705",
+    "opeid:00309004"
+  ]
+}

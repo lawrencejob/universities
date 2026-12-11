@@ -1,0 +1,22 @@
+{
+  "id": "unitelma-sapienza",
+  "name": "Unitelma Sapienza",
+  "nameLocal": "Università Telematica UNITELMA SAPIENZA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00161",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.904994,
+    12.51744
+  ],
+  "founded": "2004",
+  "web": "http://www.unitelmasapienza.it/it",
+  "references": [
+    "eter:IT0073",
+    "ror:https://ror.org/04dfrdm61",
+    "whed:IAU-018830"
+  ],
+  "approximatePopulation": 9307,
+  "shortName": "UNITELMA"
+}

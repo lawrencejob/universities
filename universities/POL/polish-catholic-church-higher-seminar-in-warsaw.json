@@ -1,0 +1,18 @@
+{
+  "id": "polish-catholic-church-higher-seminar-in-warsaw",
+  "name": "Polish-Catholic Church Higher Seminar in Warsaw",
+  "nameLocal": "Wyższe Seminarium Duchowne Kościoła Polsko-Katolickiego w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n00-464",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.216404,
+    21.038028
+  ],
+  "founded": "1991",
+  "web": "m",
+  "references": [
+    "eter:PL0454"
+  ]
+}

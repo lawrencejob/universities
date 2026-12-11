@@ -1,0 +1,22 @@
+{
+  "id": "nuremberg-school-of-music",
+  "name": "Nuremberg School of Music",
+  "nameLocal": "Hochschule für Musik Nürnberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Nuremberg\n90489",
+  "city": "geon:2861650",
+  "region": "eunuts3:DE254",
+  "coord": [
+    49.458809,
+    11.108498
+  ],
+  "founded": "1998",
+  "web": "http://www.hfm-nuernberg.de",
+  "references": [
+    "eter:DE0145",
+    "ror:https://ror.org/05b7xvc63",
+    "whed:IAU-007417"
+  ],
+  "approximatePopulation": 444,
+  "shortName": "HFM Nuernberg"
+}

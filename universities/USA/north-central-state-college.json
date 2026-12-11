@@ -1,0 +1,16 @@
+{
+  "id": "north-central-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "North Central State College",
+  "address": "2441 Kenwood Circle\nMansfield\nOH\n44901-0698",
+  "city": "geon:5161723",
+  "coord": [
+    40.798777,
+    -82.581582
+  ],
+  "web": "https://www.ncstatecollege.edu/",
+  "references": [
+    "usunitid:204422",
+    "opeid:00531300"
+  ]
+}

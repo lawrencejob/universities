@@ -1,0 +1,19 @@
+{
+  "id": "lincoln-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lincoln Christian University",
+  "address": "100 Campus View Drive\nLincoln\nIL\n62656-2111",
+  "city": "geon:4899822",
+  "coord": [
+    40.148924,
+    -89.346721
+  ],
+  "alternativeNames": [
+    "Lincoln Christian College and Seminary"
+  ],
+  "web": "www.lincolnchristian.edu/",
+  "references": [
+    "usunitid:146667",
+    "opeid:00170800"
+  ]
+}

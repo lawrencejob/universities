@@ -1,0 +1,21 @@
+{
+  "id": "portucalense-university-infante-d-henrique",
+  "name": "Portucalense University Infante D. Henrique",
+  "nameLocal": "Universidade Portucalense Infante D. Henrique",
+  "countryIsoAlpha3": "PRT",
+  "address": "Porto\n4200-072",
+  "city": "geon:2735943",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.1803222222222,
+    -8.6050472222222
+  ],
+  "founded": "1986",
+  "web": "http://www.upt.pt",
+  "references": [
+    "eter:PT0082",
+    "ror:https://ror.org/01xdt7541",
+    "whed:IAU-018722"
+  ],
+  "approximatePopulation": 2664
+}

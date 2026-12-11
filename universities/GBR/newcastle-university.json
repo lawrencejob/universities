@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "newcastle-university",
   "name": "University of Newcastle upon Tyne",
   "shortName": "NU",
   "web": "https://www.ncl.ac.uk",
   "founded": "1963",
-  "approximatePopulaton": 25235,
+  "approximatePopulation": 25235,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     54.97917,
     -1.61476
   ],
-  "city": "newcastle",
+  "city": "geon:2641673",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,44 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "newcastle",
+      "type": "primary",
+      "city": "geon:2641673",
+      "name": "Newcastle",
+      "coord": [
+        54.979,
+        -1.6147
+      ]
+    },
+    {
+      "id": "singapore",
+      "name": "Newcastle University in Singapore",
+      "type": "partnership",
+      "country": "SGP",
+      "city": "geon:1880252",
+      "coord": [
+        1.3774,
+        103.849
+      ],
+      "notes": "There is a second campus in Singapore not listed on this page."
+    },
+    {
+      "id": "numed",
+      "name": "NUMed Malaysia",
+      "type": "branch",
+      "country": "MYS",
+      "city": "iskandar-puteri",
+      "coord": [
+        1.4292,
+        103.614
+      ]
+    }
+  ],
   "address": "Newcastle Upon Tyne\nTyne and Wear\nNE1 7RU\nUnited Kingdom",
   "email": "press.office@ncl.ac.uk",
-  "UKPRN": "10007799"
+  "references": [
+    "ukprn:10007799"
+  ]
 }

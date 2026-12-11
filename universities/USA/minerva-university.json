@@ -1,0 +1,18 @@
+{
+  "id": "minerva-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Minerva University",
+  "address": "1145 Market Street, Floor 9\nSan Francisco\nCA\n94103",
+  "city": "geon:5391959",
+  "coord": [
+    37.779526,
+    -122.413359
+  ],
+  "alternativeNames": [
+    "Minerva"
+  ],
+  "web": "https://minerva.kgi.edu/",
+  "references": [
+    "usunitid:484844"
+  ]
+}

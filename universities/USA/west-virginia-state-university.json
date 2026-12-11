@@ -1,0 +1,19 @@
+{
+  "id": "west-virginia-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "West Virginia State University",
+  "address": "Rte 25\nInstitute\nWV\n25112-1000",
+  "city": "geon:4801859",
+  "coord": [
+    38.380541,
+    -81.765034
+  ],
+  "alternativeNames": [
+    "WVSU  STATE"
+  ],
+  "web": "www.wvstateu.edu/",
+  "references": [
+    "usunitid:237899",
+    "opeid:00382600"
+  ]
+}

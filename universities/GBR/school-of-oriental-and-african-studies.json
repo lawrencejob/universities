@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "school-of-oriental-and-african-studies",
   "name": "The School of Oriental and African Studies",
   "shortName": "SOAS",
   "web": "https://www.soas.ac.uk",
   "founded": "1916",
-  "approximatePopulaton": 5150,
+  "approximatePopulation": 5150,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.52235,
     -0.12926
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +24,7 @@
   "campuses": [],
   "address": "Thornhaugh Street\nRussell Square\nLondon\nWC1H 0XG\nUnited Kingdom",
   "email": "comms@soas.ac.uk",
-  "UKPRN": "10007780"
+  "references": [
+    "ukprn:10007780"
+  ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "pcisuisdt",
+  "name": "Pentru Cultură Şi Învăţământ Ioan Slavici - Universitatea Ioan Slavici Din Timişoara",
+  "nameLocal": "Pentru Cultură Şi Învăţământ Ioan Slavici - Universitatea Ioan Slavici Din Timişoara",
+  "countryIsoAlpha3": "ROU",
+  "address": "Timișoara\n300587",
+  "city": "geon:665087",
+  "region": "eunuts3:RO424",
+  "coord": [
+    45.744679,
+    21.252272
+  ],
+  "founded": "2000",
+  "web": "http://www.islavici.ro",
+  "references": [
+    "eter:RO0101",
+    "ror:https://ror.org/04vvd8839"
+  ],
+  "shortName": "UISlavici"
+}

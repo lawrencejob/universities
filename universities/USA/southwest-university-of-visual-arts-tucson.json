@@ -1,0 +1,15 @@
+{
+  "id": "southwest-university-of-visual-arts-tucson",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwest University of Visual Arts-Tucson",
+  "address": "20 E. Congress St.\nTucson\nAZ\n85701",
+  "city": "geon:5318313",
+  "coord": [
+    32.221702,
+    -110.970838
+  ],
+  "references": [
+    "usunitid:104188",
+    "opeid:02491500"
+  ]
+}

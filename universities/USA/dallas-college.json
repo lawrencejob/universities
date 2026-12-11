@@ -1,0 +1,16 @@
+{
+  "id": "dallas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Dallas College",
+  "address": "1601 Botham Jean Blvd.\nDallas\nTX\n75215-3604",
+  "city": "geon:4684888",
+  "coord": [
+    32.766319,
+    -96.794036
+  ],
+  "web": "www.dallascollege.edu/pages/default.aspx",
+  "references": [
+    "usunitid:224615",
+    "opeid:00445300"
+  ]
+}

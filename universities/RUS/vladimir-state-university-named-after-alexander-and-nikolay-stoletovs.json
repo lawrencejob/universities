@@ -4,7 +4,7 @@
   "shortName": "VLSU",
   "web": "https://vlsu.ru",
   "founded": "1969",
-  "approximatePopulaton": 18128,
+  "approximatePopulation": 18128,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:473247"
 }

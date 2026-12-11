@@ -1,0 +1,22 @@
+{
+  "id": "university-of-luxembourg",
+  "name": "University of Luxembourg",
+  "nameLocal": "Université du Luxembourg",
+  "countryIsoAlpha3": "LUX",
+  "address": "Luxembourg\n1511",
+  "city": "geon:2960316",
+  "region": "eunuts3:LU000",
+  "coord": [
+    49.622611,
+    6.112162
+  ],
+  "founded": "2003",
+  "web": "http://wwwfr.uni.lu/",
+  "references": [
+    "eter:LU0001",
+    "ror:https://ror.org/036x5ad56",
+    "whed:IAU-019698",
+    "eualliance:INT6045"
+  ],
+  "approximatePopulation": 5853
+}

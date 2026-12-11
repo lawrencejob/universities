@@ -1,0 +1,19 @@
+{
+  "id": "aquinas-institute-of-theology",
+  "countryIsoAlpha3": "USA",
+  "name": "Aquinas Institute of Theology",
+  "address": "23 South Spring Avenue\nSaint Louis\nMO\n63108-3323",
+  "city": "geon:4407066",
+  "coord": [
+    38.634329,
+    -90.237795
+  ],
+  "alternativeNames": [
+    "Aquinas Institute, A.I., A.I.T."
+  ],
+  "web": "www.ai.edu/",
+  "references": [
+    "usunitid:176600",
+    "opeid:00163200"
+  ]
+}

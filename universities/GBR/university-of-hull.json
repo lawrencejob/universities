@@ -4,14 +4,14 @@
   "shortName": "UH",
   "web": "https://www.hull.ac.uk",
   "founded": "1954",
-  "approximatePopulaton": 14000,
+  "approximatePopulation": 14000,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     53.77149,
     -0.36735
   ],
-  "city": "hull",
+  "city": "geon:2645425",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Cottingham Road\nHull\nHU6 7RX\nUnited Kingdom",
   "email": "ofs-enquiries@hull.ac.uk",
-  "UKPRN": "10007149"
+  "references": [
+    "ukprn:10007149"
+  ]
 }

@@ -4,7 +4,7 @@
   "shortName": "NUAA",
   "web": "https://nuaa.edu.cn",
   "founded": "1952",
-  "approximatePopulaton": 28653,
+  "approximatePopulation": 28653,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1799962"
 }

@@ -1,20 +1,21 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "royal-holloway-university-of-london",
   "name": "Royal Holloway and Bedford New College",
   "alternativeNames": [
     "Royal Holloway and Bedford New College"
   ],
   "shortName": "RHC / RHUL",
-  "web": "https://www.rhul.ac.uk",
+  "web": "https://royalholloway.ac.uk",
   "founded": "1985",
-  "approximatePopulaton": 9790,
+  "approximatePopulation": 9790,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.42587,
     -0.56319
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -26,5 +27,7 @@
   "campuses": [],
   "address": "Egham Hill\nEgham\nSurrey\nTW20 0EX\nUnited Kingdom",
   "email": "principal@rhul.ac.uk",
-  "UKPRN": "10005553"
+  "references": [
+    "ukprn:10005553"
+  ]
 }

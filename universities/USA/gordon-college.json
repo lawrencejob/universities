@@ -1,0 +1,16 @@
+{
+  "id": "gordon-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Gordon College",
+  "address": "255 Grapevine Rd\nWenham\nMA\n01984",
+  "city": "Wenham",
+  "coord": [
+    42.590567,
+    -70.82151
+  ],
+  "web": "www.gordon.edu/",
+  "references": [
+    "usunitid:165936",
+    "opeid:00215300"
+  ]
+}

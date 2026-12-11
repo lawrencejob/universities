@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-college-london",
   "name": "University College London",
   "shortName": "UCL",
   "web": "https://www.ucl.ac.uk/",
   "founded": "1826",
-  "approximatePopulaton": 34785,
+  "approximatePopulation": 34785,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.52449,
     -0.13395
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,32 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "bloomsbury",
+      "name": "Bloomsbury",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.525,
+        -0.133
+      ]
+    },
+    {
+      "id": "ucl-east",
+      "name": "UCL East",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.539,
+        -0.008
+      ]
+    }
+  ],
   "address": "Gower Street\nLondon\nWC1E 6BT\nUnited Kingdom",
   "email": "study@ucl.ac.uk",
-  "UKPRN": "10007784"
+  "notes": "{\"id\": \"institute-of-education\",\"countryIsoAlpha3\": \"GBR\",\"name\": \"Institute of Education (UCL)\",\"coord\": [  51.522977,  -0.127965],\"city\": \"london\"  }",
+  "references": [
+    "ukprn:10007784"
+  ]
 }

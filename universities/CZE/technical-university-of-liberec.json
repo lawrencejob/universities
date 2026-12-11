@@ -1,0 +1,22 @@
+{
+  "id": "technical-university-of-liberec",
+  "name": "Technical University of Liberec",
+  "nameLocal": "Technická univerzita v Liberci",
+  "countryIsoAlpha3": "CZE",
+  "address": "Liberec\n460 01",
+  "city": "geon:3071961",
+  "region": "eunuts3:CZ051",
+  "coord": [
+    50.773133,
+    15.074711
+  ],
+  "founded": "1953",
+  "web": "http://www.tul.cz/en/",
+  "references": [
+    "eter:CZ0011",
+    "ror:https://ror.org/02jtk7k02",
+    "whed:IAU-016237"
+  ],
+  "approximatePopulation": 5621,
+  "shortName": "TUL"
+}

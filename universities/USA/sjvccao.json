@@ -1,0 +1,17 @@
+{
+  "id": "sjvccao",
+  "countryIsoAlpha3": "USA",
+  "name": "San Joaquin Valley College-Central Administrative Office",
+  "address": "3828 W. Caldwell Ave.\nVisalia\nCA\n93277",
+  "city": "geon:5406567",
+  "coord": [
+    36.298938,
+    -119.333362
+  ],
+  "web": "www.sjvc.edu/",
+  "system": "san-joaquin-valley-college-inc-304180",
+  "references": [
+    "usunitid:448381",
+    "opeid:02120700"
+  ]
+}

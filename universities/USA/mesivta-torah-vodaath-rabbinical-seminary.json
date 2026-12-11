@@ -1,0 +1,16 @@
+{
+  "id": "mesivta-torah-vodaath-rabbinical-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Mesivta Torah Vodaath Rabbinical Seminary",
+  "address": "425 E 9th St\nBrooklyn\nNY\n11218",
+  "city": "geon:5128581",
+  "coord": [
+    40.6382,
+    -73.969395
+  ],
+  "web": "independentrabbinicalcolleges.org/index.html",
+  "references": [
+    "usunitid:193052",
+    "opeid:00726400"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dimitrie-cantemir-university-of-targu-mures",
+  "name": "\"Dimitrie Cantemir\" University of Targu Mures",
+  "nameLocal": "Universitatea \"Dimitrie Cantemir\" din Târgu Mureș",
+  "countryIsoAlpha3": "ROU",
+  "address": "Târgu Mureș\n540473",
+  "city": "geon:665004",
+  "region": "eunuts3:RO125",
+  "coord": [
+    46.5311852631283,
+    24.584261570916
+  ],
+  "founded": "2005",
+  "web": "http://cantemir.ro/",
+  "references": [
+    "eter:RO0065",
+    "ror:https://ror.org/05ykvq143",
+    "whed:IAU-019428"
+  ]
+}

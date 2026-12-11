@@ -1,0 +1,44 @@
+{
+  "id": "katholische-stiftungsfachhochschule-muenchen",
+  "name": "Katholische Stiftungsfachhochschule München",
+  "nameLocal": "Katholische Stiftungsfachhochschule München",
+  "countryIsoAlpha3": "DEU",
+  "address": "Munich\n81667",
+  "city": "geon:2867714",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.132446,
+    11.601648
+  ],
+  "founded": "1971",
+  "web": "http://www.ksh-muenchen.de/",
+  "references": [
+    "eter:DE0245",
+    "ror:https://ror.org/01j2dwr66"
+  ],
+  "approximatePopulation": 2519,
+  "shortName": "KSFH",
+  "campuses": [
+    {
+      "id": "munich",
+      "type": "primary",
+      "name": "Munich",
+      "city": "geon:2867714",
+      "coord": [
+        48.132446,
+        11.601648
+      ],
+      "region": "eunuts3:DE212"
+    },
+    {
+      "id": "benediktbeuern",
+      "name": "Benediktbeuern",
+      "city": "geon:2854923",
+      "region": "eunuts3:DE216",
+      "coord": [
+        47.707401,
+        11.398799
+      ]
+    }
+  ]
+}

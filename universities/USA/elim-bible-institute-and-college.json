@@ -1,0 +1,19 @@
+{
+  "id": "elim-bible-institute-and-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Elim Bible Institute and College",
+  "address": "7245 College Street\nLima\nNY\n14485-9704",
+  "city": "geon:5120521",
+  "coord": [
+    42.909692,
+    -77.615151
+  ],
+  "alternativeNames": [
+    "EBIC"
+  ],
+  "web": "https://elim.edu/",
+  "references": [
+    "usunitid:488305",
+    "opeid:04251400"
+  ]
+}

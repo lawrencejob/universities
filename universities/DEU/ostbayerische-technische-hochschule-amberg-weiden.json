@@ -1,0 +1,45 @@
+{
+  "id": "ostbayerische-technische-hochschule-amberg-weiden",
+  "name": "Ostbayerische Technische Hochschule Amberg-Weiden",
+  "nameLocal": "Ostbayerische Technische Hochschule Amberg-Weiden",
+  "countryIsoAlpha3": "DEU",
+  "address": "Amberg\n92224",
+  "city": "geon:2956656",
+  "region": "eunuts3:DE233",
+  "coord": [
+    49.443865,
+    11.848048
+  ],
+  "founded": "1994",
+  "web": "http://www.oth-aw.de/",
+  "references": [
+    "eter:DE0221",
+    "ror:https://ror.org/00gm0aw40",
+    "whed:IAU-007365"
+  ],
+  "approximatePopulation": 3490,
+  "shortName": "OTH-AW",
+  "campuses": [
+    {
+      "id": "amberg",
+      "type": "primary",
+      "name": "Amberg",
+      "city": "geon:2956656",
+      "coord": [
+        49.443865,
+        11.848048
+      ],
+      "region": "eunuts3:DE233"
+    },
+    {
+      "id": "weiden-in-der-oberpfalz",
+      "name": "Weiden in der Oberpfalz",
+      "city": "geon:2813040",
+      "region": "eunuts3:DE237",
+      "coord": [
+        49.670559,
+        12.177422
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "wright-state-university-lake-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Wright State University-Lake Campus",
+  "address": "7600 Lake Campus Drive\nCelina\nOH\n45822-2952",
+  "city": "geon:5149493",
+  "coord": [
+    40.546074,
+    -84.509194
+  ],
+  "web": "https://lake.wright.edu/",
+  "references": [
+    "usunitid:206613",
+    "opeid:00307801"
+  ]
+}

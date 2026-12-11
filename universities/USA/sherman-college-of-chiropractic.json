@@ -1,0 +1,19 @@
+{
+  "id": "sherman-college-of-chiropractic",
+  "countryIsoAlpha3": "USA",
+  "name": "Sherman College of Chiropractic",
+  "address": "2020 Springfield Rd\nSpartanburg\nSC\n29316",
+  "city": "geon:4597200",
+  "coord": [
+    35.014602,
+    -81.985878
+  ],
+  "alternativeNames": [
+    "Sherman College / SCSC / Sherman College of Chiropractic / Sherman"
+  ],
+  "web": "https://www.sherman.edu/",
+  "references": [
+    "usunitid:218751",
+    "opeid:02063700"
+  ]
+}

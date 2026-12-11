@@ -1,0 +1,16 @@
+{
+  "id": "university-of-bridgeport",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Bridgeport",
+  "address": "126 Park Avenue\nBridgeport\nCT\n06604-5620",
+  "city": "geon:5282804",
+  "coord": [
+    41.164741,
+    -73.190166
+  ],
+  "web": "www.bridgeport.edu/",
+  "references": [
+    "usunitid:128744",
+    "opeid:00141600"
+  ]
+}

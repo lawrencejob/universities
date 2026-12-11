@@ -1,0 +1,20 @@
+{
+  "id": "international-business-college-mitrovica",
+  "name": "International Business College Mitrovica",
+  "nameLocal": "International Business College Mitrovica",
+  "countryIsoAlpha3": "XXK",
+  "address": "Mitrovica\n38220",
+  "city": "geon:789225",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.89563,
+    20.868256
+  ],
+  "founded": "2010",
+  "web": "http://www.ibcmitrovica.eu/",
+  "references": [
+    "eter:XK0021"
+  ],
+  "approximatePopulation": 135,
+  "shortName": "IBC-M"
+}

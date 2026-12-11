@@ -1,0 +1,22 @@
+{
+  "id": "tpuomapi",
+  "name": "\"Grigore T. Popa\" University of Medicine and Pharmacy Iasi",
+  "nameLocal": "Universitatea de Medicină și Farmacie „Grigore T. Popa” din Iași",
+  "countryIsoAlpha3": "ROU",
+  "address": "Iaşi\n700115",
+  "city": "geon:675810",
+  "region": "eunuts3:RO213",
+  "coord": [
+    47.168334,
+    27.584603
+  ],
+  "founded": "1879",
+  "web": "http://www.umfiasi.ro",
+  "references": [
+    "eter:RO0027",
+    "ror:https://ror.org/03hd30t45",
+    "whed:IAU-019406"
+  ],
+  "approximatePopulation": 9195,
+  "shortName": "UMF"
+}

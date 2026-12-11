@@ -1,0 +1,20 @@
+{
+  "id": "music-institute-of-pavia-franco-vittadini",
+  "name": "Music Institute of PAVIA \"Franco Vittadini\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di PAVIA \"Franco Vittadini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pavia\n27100",
+  "city": "geon:3171366",
+  "region": "eunuts3:ITC48",
+  "coord": [
+    45.186219,
+    9.162413
+  ],
+  "founded": "1867",
+  "web": "http://www.istitutovittadini.it",
+  "references": [
+    "eter:IT0209",
+    "ror:https://ror.org/00s6t1f81"
+  ],
+  "approximatePopulation": 211
+}

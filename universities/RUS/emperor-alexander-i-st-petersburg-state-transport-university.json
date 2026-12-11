@@ -4,7 +4,7 @@
   "shortName": "PGUPS",
   "web": "https://pgups.ru",
   "founded": "1809",
-  "approximatePopulaton": 9445,
+  "approximatePopulation": 9445,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:498817"
 }

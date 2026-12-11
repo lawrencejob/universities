@@ -1,0 +1,16 @@
+{
+  "id": "rabbi-jacob-joseph-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Rabbi Jacob Joseph School",
+  "address": "One Plainfield Ave\nEdison\nNJ\n08817-4494",
+  "city": "geon:5097529",
+  "coord": [
+    40.501001,
+    -74.397954
+  ],
+  "web": "https://rabbijacobjoseph.com/",
+  "references": [
+    "usunitid:384421",
+    "opeid:03077500"
+  ]
+}

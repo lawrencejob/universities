@@ -1,0 +1,22 @@
+{
+  "id": "jaume-i-university",
+  "name": "Jaume I University",
+  "nameLocal": "Universidad Jaume I de Castellón",
+  "countryIsoAlpha3": "ESP",
+  "address": "Castelló de la Plana\n12071",
+  "city": "geon:2519752",
+  "region": "eunuts3:ES522",
+  "coord": [
+    39.994649,
+    -0.068804
+  ],
+  "founded": "1991",
+  "web": "http://www.uji.es",
+  "references": [
+    "eter:ES0025",
+    "ror:https://ror.org/02ws1xc11",
+    "whed:IAU-019344"
+  ],
+  "approximatePopulation": 13031,
+  "shortName": "UJI"
+}

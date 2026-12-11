@@ -1,0 +1,21 @@
+{
+  "id": "afaogmrilm",
+  "name": "Armed Forces Academy of General Milan Rastislav Štefánik in Liptovský Mikuláš",
+  "nameLocal": "Akadémia Ozbrojených Síl Generála Milana Rastislava Štefánika V Liptovskom Mikuláši",
+  "countryIsoAlpha3": "SVK",
+  "address": "Liptovský Mikuláš\n031 01",
+  "city": "geon:3059050",
+  "region": "eunuts3:SK031",
+  "coord": [
+    49.068239,
+    19.590904
+  ],
+  "founded": "1973",
+  "web": "http://www.aos.sk",
+  "references": [
+    "eter:SK0031",
+    "ror:https://ror.org/05m83vp63"
+  ],
+  "approximatePopulation": 476,
+  "shortName": "AOZ"
+}

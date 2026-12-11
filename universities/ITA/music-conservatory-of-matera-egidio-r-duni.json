@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-matera-egidio-r-duni",
+  "name": "Music Conservatory of MATERA \"Egidio R. Duni\"",
+  "nameLocal": "Conservatorio di MATERA \"Egidio R. Duni\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Matera\n75100",
+  "city": "geon:3173721",
+  "region": "eunuts3:ITF52",
+  "coord": [
+    40.665658,
+    16.609732
+  ],
+  "founded": "1981",
+  "web": "http://www.conservatoriomatera.it",
+  "references": [
+    "eter:IT0168",
+    "ror:https://ror.org/04er5hw95"
+  ],
+  "approximatePopulation": 398
+}

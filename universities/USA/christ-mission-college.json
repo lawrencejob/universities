@@ -1,0 +1,16 @@
+{
+  "id": "christ-mission-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Christ Mission College",
+  "address": "10822 FM 1560 North\nSan Antonio\nTX\n78254-1000",
+  "city": "geon:4726206",
+  "coord": [
+    29.543412,
+    -98.70699
+  ],
+  "web": "cmctx.edu/",
+  "references": [
+    "usunitid:494630",
+    "opeid:04279400"
+  ]
+}

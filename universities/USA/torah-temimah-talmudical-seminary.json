@@ -1,0 +1,16 @@
+{
+  "id": "torah-temimah-talmudical-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Torah Temimah Talmudical Seminary",
+  "address": "3323 Richmond Ave\nStaten Island\nNY\n10312",
+  "city": "geon:5128581",
+  "coord": [
+    40.557785,
+    -74.168769
+  ],
+  "web": "https://torahtemimahtalmudicalseminary.com/",
+  "references": [
+    "usunitid:196583",
+    "opeid:02191600"
+  ]
+}

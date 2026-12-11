@@ -1,0 +1,20 @@
+{
+  "id": "university-of-tennessee-martin",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Tennessee-Martin",
+  "address": "554 University Street\nMartin\nTN\n38238",
+  "city": "geon:4639684",
+  "coord": [
+    36.340338,
+    -88.864211
+  ],
+  "alternativeNames": [
+    "UT Martin"
+  ],
+  "web": "www.utm.edu/",
+  "system": "university-of-tennessee-system-147020",
+  "references": [
+    "usunitid:221768",
+    "opeid:00353100"
+  ]
+}

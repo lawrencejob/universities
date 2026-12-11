@@ -1,0 +1,22 @@
+{
+  "id": "european-university-cyprus",
+  "name": "European University - Cyprus",
+  "nameLocal": "Ευρωπαϊκό Πανεπιστήμιο Κύπρου",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n2404",
+  "city": "geon:146268",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.159488,
+    33.339403
+  ],
+  "founded": "2007",
+  "web": "http://www.euc.ac.cy",
+  "references": [
+    "eter:CY0006",
+    "ror:https://ror.org/04xp48827",
+    "whed:IAU-004867"
+  ],
+  "approximatePopulation": 6631,
+  "shortName": "EUC"
+}

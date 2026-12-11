@@ -1,0 +1,17 @@
+{
+  "id": "whatcom-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Whatcom Community College",
+  "address": "237 W Kellogg Rd\nBellingham\nWA\n98226",
+  "city": "geon:5786899",
+  "coord": [
+    48.7939,
+    -122.493253
+  ],
+  "web": "whatcom.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:237039",
+    "opeid:01036400"
+  ]
+}

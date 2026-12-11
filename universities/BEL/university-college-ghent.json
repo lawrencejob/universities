@@ -1,0 +1,45 @@
+{
+  "id": "university-college-ghent",
+  "name": "University College Ghent",
+  "nameLocal": "Hogeschool Gent",
+  "countryIsoAlpha3": "BEL",
+  "address": "Gent\n9000",
+  "city": "geon:2797656",
+  "region": "eunuts3:BE234",
+  "coord": [
+    51.052531,
+    3.728087
+  ],
+  "founded": "1995",
+  "web": "http://www.hogent.be",
+  "references": [
+    "eter:BE0068",
+    "ror:https://ror.org/00rs45z86",
+    "whed:IAU-007474"
+  ],
+  "approximatePopulation": 15537,
+  "shortName": "HoGent",
+  "campuses": [
+    {
+      "id": "gent",
+      "type": "primary",
+      "name": "Gent",
+      "city": "geon:2797656",
+      "coord": [
+        51.052531,
+        3.728087
+      ],
+      "region": "eunuts3:BE234"
+    },
+    {
+      "id": "aalst",
+      "name": "Aalst",
+      "city": "geon:2803448",
+      "region": "eunuts3:BE231",
+      "coord": [
+        50.937339,
+        4.033364
+      ]
+    }
+  ]
+}

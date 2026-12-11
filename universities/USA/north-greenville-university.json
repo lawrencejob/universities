@@ -1,0 +1,16 @@
+{
+  "id": "north-greenville-university",
+  "countryIsoAlpha3": "USA",
+  "name": "North Greenville University",
+  "address": "7801 N. Tigerville Road\nTigerville\nSC\n29688-1892",
+  "city": "geon:4580543",
+  "coord": [
+    35.069758,
+    -82.37026
+  ],
+  "web": "www.ngu.edu/",
+  "references": [
+    "usunitid:218441",
+    "opeid:00344100"
+  ]
+}

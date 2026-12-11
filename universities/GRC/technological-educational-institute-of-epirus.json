@@ -1,0 +1,54 @@
+{
+  "id": "technological-educational-institute-of-epirus",
+  "name": "Technological Educational Institute of Epirus",
+  "nameLocal": "Τεχνολογικό Εκπαιδευτικό Ίδρυμα Ηπείρου",
+  "countryIsoAlpha3": "GRC",
+  "address": "Arta\n47100",
+  "city": "geon:264559",
+  "region": "eunuts3:EL541",
+  "coord": [
+    39.121454,
+    20.94566
+  ],
+  "founded": "1994",
+  "web": "http://www.teiep.gr/",
+  "references": [
+    "eter:GR0027",
+    "ror:https://ror.org/04brn7x66"
+  ],
+  "approximatePopulation": 7606,
+  "shortName": "TEIEP",
+  "campuses": [
+    {
+      "id": "arta",
+      "type": "primary",
+      "name": "Arta",
+      "city": "geon:264559",
+      "coord": [
+        39.121454,
+        20.94566
+      ],
+      "region": "eunuts3:EL541"
+    },
+    {
+      "id": "igoumenitsa",
+      "name": "Igoumenitsa",
+      "city": "geon:261807",
+      "region": "eunuts3:EL542",
+      "coord": [
+        39.510876,
+        20.257379
+      ]
+    },
+    {
+      "id": "ioannina",
+      "name": "Ioannina",
+      "city": "geon:261779",
+      "region": "eunuts3:EL543",
+      "coord": [
+        39.621675,
+        20.859943
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "university-of-alicante",
+  "name": "University of Alicante",
+  "nameLocal": "Universidad de Alicante",
+  "countryIsoAlpha3": "ESP",
+  "address": "Alicante\n03690",
+  "city": "geon:2521978",
+  "region": "eunuts3:ES521",
+  "coord": [
+    38.384301,
+    -0.513957
+  ],
+  "founded": "1979",
+  "web": "http://www.ua.es",
+  "references": [
+    "eter:ES0024",
+    "ror:https://ror.org/05t8bcz72",
+    "whed:IAU-017387",
+    "eualliance:INT6041"
+  ],
+  "approximatePopulation": 23937,
+  "shortName": "UA"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "free-university-of-languages-and-communication",
+  "name": "Free University of Languages and Communication",
+  "nameLocal": "Libera Università di lingue e comunicazione IULM-MI",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20143",
+  "city": "geon:3173435",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.442685,
+    9.163716
+  ],
+  "founded": "1968",
+  "web": "http://www.iulm.it",
+  "references": [
+    "eter:IT0034",
+    "ror:https://ror.org/04pp4xq32",
+    "whed:IAU-010944"
+  ],
+  "approximatePopulation": 7506,
+  "shortName": "IULM",
+  "campuses": [
+    {
+      "id": "milano",
+      "type": "primary",
+      "name": "Milano",
+      "city": "geon:3173435",
+      "coord": [
+        45.442685,
+        9.163716
+      ],
+      "region": "eunuts3:ITC4C"
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "region": "eunuts3:ITI43",
+      "coord": [
+        41.916288,
+        12.512758
+      ]
+    }
+  ]
+}

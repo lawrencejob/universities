@@ -1,0 +1,17 @@
+{
+  "id": "antioch-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Antioch University",
+  "address": "900 Dayton St\nYellow Springs\nOH\n45387",
+  "city": "geon:4509884",
+  "coord": [
+    39.80321,
+    -83.908684
+  ],
+  "web": "midwest.antioch.edu/",
+  "system": "antioch-university-200080",
+  "references": [
+    "usunitid:245892",
+    "opeid:00301000"
+  ]
+}

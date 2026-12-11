@@ -1,0 +1,19 @@
+{
+  "id": "music-institute-of-livorno-pietro-mascagni",
+  "name": "Music Institute of LIVORNO \"Pietro Mascagni\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di LIVORNO \"Pietro Mascagni\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Livorno\n57122",
+  "city": "geon:3174659",
+  "region": "eunuts3:ITI16",
+  "coord": [
+    43.55388,
+    10.319493
+  ],
+  "founded": "1978",
+  "web": "http://www.consli.it/",
+  "references": [
+    "eter:IT0205"
+  ],
+  "approximatePopulation": 204
+}

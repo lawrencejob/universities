@@ -1,0 +1,20 @@
+{
+  "id": "antioch-university-new-england",
+  "countryIsoAlpha3": "USA",
+  "name": "Antioch University-New England",
+  "address": "40 Avon St\nKeene\nNH\n03431",
+  "city": "geon:5088262",
+  "coord": [
+    42.932344,
+    -72.293798
+  ],
+  "alternativeNames": [
+    "Antioch New England Graduate School"
+  ],
+  "web": "www.antiochne.edu/",
+  "system": "antioch-university-200080",
+  "references": [
+    "usunitid:245865",
+    "opeid:00301004"
+  ]
+}

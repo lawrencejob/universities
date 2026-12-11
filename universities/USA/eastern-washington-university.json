@@ -1,0 +1,19 @@
+{
+  "id": "eastern-washington-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Washington University",
+  "address": "526 5th Street\nCheney\nWA\n99004-2496",
+  "city": "geon:5789856",
+  "coord": [
+    47.490667,
+    -117.583808
+  ],
+  "alternativeNames": [
+    "EWU"
+  ],
+  "web": "www.ewu.edu/",
+  "references": [
+    "usunitid:235097",
+    "opeid:00377500"
+  ]
+}

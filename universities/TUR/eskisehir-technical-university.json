@@ -1,0 +1,20 @@
+{
+  "id": "eskisehir-technical-university",
+  "name": "Eskişehir Technical University",
+  "nameLocal": "Eskişehir Teknik Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Eskişehir\n26555",
+  "city": "geon:315202",
+  "region": "eunuts3:TR412",
+  "coord": [
+    39.81670324,
+    30.53380393
+  ],
+  "founded": "2018",
+  "web": "https://www.eskisehir.edu.tr/",
+  "references": [
+    "eter:TR0209",
+    "ror:https://ror.org/00gcgqv39"
+  ],
+  "approximatePopulation": 13881
+}

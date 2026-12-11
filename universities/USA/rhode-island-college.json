@@ -1,0 +1,23 @@
+{
+  "id": "rhode-island-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Rhode Island College",
+  "address": "600 Mount Pleasant Ave\nProvidence\nRI\n02908",
+  "city": "geon:5224151",
+  "coord": [
+    41.842415,
+    -71.46556
+  ],
+  "alternativeNames": [
+    "RIC",
+    "RI College",
+    "R.I. College",
+    ""
+  ],
+  "web": "www.ric.edu/",
+  "system": "riboe-144010",
+  "references": [
+    "usunitid:217420",
+    "opeid:00340700"
+  ]
+}

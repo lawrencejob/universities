@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-fine-arts-vienna",
+  "name": "Academy of Fine Arts Vienna",
+  "nameLocal": "Akademie der bildenden Künste Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1010",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.201261,
+    16.365088
+  ],
+  "founded": "1692",
+  "web": "http://www.akbild.ac.at/",
+  "references": [
+    "eter:AT0017",
+    "ror:https://ror.org/029djt864",
+    "whed:IAU-000676"
+  ],
+  "approximatePopulation": 1084
+}

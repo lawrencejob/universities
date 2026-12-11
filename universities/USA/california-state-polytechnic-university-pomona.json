@@ -1,0 +1,17 @@
+{
+  "id": "california-state-polytechnic-university-pomona",
+  "countryIsoAlpha3": "USA",
+  "name": "California State Polytechnic University-Pomona",
+  "address": "3801 W Temple Avenue\nPomona\nCA\n91768",
+  "city": "geon:5384170",
+  "coord": [
+    34.057912,
+    -117.821476
+  ],
+  "web": "www.cpp.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110529",
+    "opeid:00114400"
+  ]
+}

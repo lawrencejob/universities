@@ -1,0 +1,23 @@
+{
+  "id": "palacky-university-olomouc",
+  "name": "Palacký University, Olomouc",
+  "nameLocal": "Univerzita Palackého v Olomouci",
+  "countryIsoAlpha3": "CZE",
+  "address": "Olomouc\n779 00",
+  "city": "geon:3069011",
+  "region": "eunuts3:CZ071",
+  "coord": [
+    49.595138,
+    17.259239
+  ],
+  "founded": "1573",
+  "web": "http://www.upol.cz/",
+  "references": [
+    "eter:CZ0015",
+    "ror:https://ror.org/04qxnmv42",
+    "whed:IAU-020675",
+    "eualliance:INT6023"
+  ],
+  "approximatePopulation": 20444,
+  "shortName": "UP"
+}

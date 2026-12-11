@@ -1,0 +1,19 @@
+{
+  "id": "ranken-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ranken Technical College",
+  "address": "4431 Finney Ave\nSaint Louis\nMO\n63113-2811",
+  "city": "geon:4407066",
+  "coord": [
+    38.653303,
+    -90.248465
+  ],
+  "alternativeNames": [
+    "Ranken Technical College, Ranken Technical Institute, The David Ranken,Jr. School of Mechanical Trades"
+  ],
+  "web": "www.ranken.edu/",
+  "references": [
+    "usunitid:178891",
+    "opeid:01250000"
+  ]
+}

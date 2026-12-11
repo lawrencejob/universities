@@ -4,7 +4,7 @@
   "shortName": "TMDU",
   "web": "https://tmd.ac.jp",
   "founded": "1928",
-  "approximatePopulaton": 2999,
+  "approximatePopulation": 2999,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1850147"
 }

@@ -1,0 +1,20 @@
+{
+  "id": "edward-bernays-university-college",
+  "name": "Edward Bernays - University College",
+  "nameLocal": "Edwards Bernays - Visoka škola za komunikacijski menadžment",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zagreb\n10000",
+  "city": "geon:3186886",
+  "region": "eunuts3:HR050",
+  "coord": [
+    45.812838,
+    15.987748
+  ],
+  "founded": "2013",
+  "web": "http://www.bernays.hr",
+  "references": [
+    "eter:HR0038",
+    "whed:IAU-027153"
+  ],
+  "approximatePopulation": 338
+}

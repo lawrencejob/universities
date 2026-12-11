@@ -1,0 +1,16 @@
+{
+  "id": "icahn-school-of-medicine-at-mount-sinai",
+  "countryIsoAlpha3": "USA",
+  "name": "Icahn School of Medicine at Mount Sinai",
+  "address": "One Gustave L Levy Place, Box 1217\nNew York\nNY\n10029-6574",
+  "city": "geon:5128581",
+  "coord": [
+    40.790359,
+    -73.952414
+  ],
+  "web": "icahn.mssm.edu/",
+  "references": [
+    "usunitid:193405",
+    "opeid:00702600"
+  ]
+}

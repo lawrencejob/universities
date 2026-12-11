@@ -1,0 +1,16 @@
+{
+  "id": "clemson-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Clemson University",
+  "address": "201 Sikes Hall\nClemson\nSC\n29634",
+  "city": "geon:4574989",
+  "coord": [
+    34.679381,
+    -82.835114
+  ],
+  "web": "www.clemson.edu/",
+  "references": [
+    "usunitid:217882",
+    "opeid:00342500"
+  ]
+}

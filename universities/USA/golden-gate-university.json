@@ -1,0 +1,16 @@
+{
+  "id": "golden-gate-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Golden Gate University",
+  "address": "536 Mission Street\nSan Francisco\nCA\n94105-2968",
+  "city": "geon:5391959",
+  "coord": [
+    37.789374,
+    -122.398969
+  ],
+  "web": "www.ggu.edu/",
+  "references": [
+    "usunitid:115083",
+    "opeid:00120500"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ifp-school",
+  "name": "IFP School",
+  "nameLocal": "École nationale supérieure du pétrole et des moteurs",
+  "countryIsoAlpha3": "FRA",
+  "address": "Rueil-Malmaison\n92852",
+  "city": "geon:2988507",
+  "region": "eunuts3:FR105",
+  "coord": [
+    48.877471,
+    2.172689
+  ],
+  "founded": "1954",
+  "web": "http://www.ifp-school.com/",
+  "references": [
+    "eter:FR0254",
+    "ror:https://ror.org/03gcbhc33",
+    "whed:IAU-007717"
+  ]
+}

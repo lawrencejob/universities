@@ -1,0 +1,16 @@
+{
+  "id": "pittsburgh-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Pittsburgh Technical College",
+  "address": "1111 McKee Road\nOakdale\nPA\n15071",
+  "city": "Oakdale",
+  "coord": [
+    40.424679,
+    -80.189404
+  ],
+  "web": "www.ptcollege.edu/",
+  "references": [
+    "usunitid:215415",
+    "opeid:00743700"
+  ]
+}

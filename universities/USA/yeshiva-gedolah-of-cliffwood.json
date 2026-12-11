@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-gedolah-of-cliffwood",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedolah of Cliffwood",
+  "address": "200 Center Street\nKeyport\nNJ\n07735-5105",
+  "city": "geon:5100008",
+  "coord": [
+    40.442213,
+    -74.224235
+  ],
+  "web": "https://yeshivagedolahcliffwood.com/",
+  "references": [
+    "usunitid:491710",
+    "opeid:04269300"
+  ]
+}

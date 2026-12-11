@@ -1,0 +1,44 @@
+{
+  "id": "university-of-tours",
+  "name": "University of Tours",
+  "nameLocal": "Université de Tours",
+  "countryIsoAlpha3": "FRA",
+  "address": "Tours\n37000",
+  "city": "geon:2972191",
+  "region": "eunuts3:FRB04",
+  "coord": [
+    47.3837342062,
+    0.672511331156
+  ],
+  "founded": "1969",
+  "web": "http://www.univ-tours.fr/",
+  "references": [
+    "eter:FR0070",
+    "ror:https://ror.org/02wwzvj46",
+    "whed:IAU-019720"
+  ],
+  "approximatePopulation": 30052,
+  "campuses": [
+    {
+      "id": "tours",
+      "type": "primary",
+      "name": "Tours",
+      "city": "geon:2972191",
+      "coord": [
+        47.3837342062,
+        0.672511331156
+      ],
+      "region": "eunuts3:FRB04"
+    },
+    {
+      "id": "blois",
+      "name": "Blois",
+      "city": "geon:3032213",
+      "region": "eunuts3:FRB05",
+      "coord": [
+        47.5899700378,
+        1.33641170583
+      ]
+    }
+  ]
+}

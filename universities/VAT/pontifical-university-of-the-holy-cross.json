@@ -1,0 +1,21 @@
+{
+  "id": "pontifical-university-of-the-holy-cross",
+  "name": "Pontifical University of the Holy Cross",
+  "nameLocal": "Pontificia Università della Santa Croce",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00186",
+  "city": "geon:6691831",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.900833,
+    12.473611
+  ],
+  "founded": "1984",
+  "web": "http://www.pusc.it/",
+  "references": [
+    "eter:VA0002",
+    "ror:https://ror.org/02g30pd64",
+    "whed:IAU-013675"
+  ],
+  "shortName": "PUSC"
+}

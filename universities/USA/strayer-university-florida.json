@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-Florida",
+  "address": "5650 Breckenridge Park Drive Suite 300\nTampa\nFL\n33610",
+  "city": "geon:4174757",
+  "coord": [
+    27.997442,
+    -82.35991
+  ],
+  "web": "www.strayer.edu/campus-locations/florida/tampa-east",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:449038",
+    "opeid:00145943"
+  ]
+}

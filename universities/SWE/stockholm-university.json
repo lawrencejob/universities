@@ -1,0 +1,23 @@
+{
+  "id": "stockholm-university",
+  "name": "Stockholm University",
+  "nameLocal": "Stockholms universitet",
+  "countryIsoAlpha3": "SWE",
+  "address": "Stockholm\n106 91",
+  "city": "geon:2673730",
+  "region": "eunuts3:SE110",
+  "coord": [
+    59.362174,
+    18.057831
+  ],
+  "founded": "1904",
+  "web": "http://www.su.se/english/",
+  "references": [
+    "eter:SE0004",
+    "ror:https://ror.org/05f0yaq80",
+    "whed:IAU-015886",
+    "eualliance:INT6005"
+  ],
+  "approximatePopulation": 53988,
+  "shortName": "SU"
+}

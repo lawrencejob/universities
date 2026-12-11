@@ -1,0 +1,22 @@
+{
+  "id": "west-coast-university-of-applied-sciences",
+  "name": "West Coast University of Applied Sciences",
+  "nameLocal": "Fachhochschule Westküste, Heide",
+  "countryIsoAlpha3": "DEU",
+  "address": "Heide\n25746",
+  "city": "geon:2908032",
+  "region": "eunuts3:DEF05",
+  "coord": [
+    54.195407,
+    9.12177
+  ],
+  "founded": "1993",
+  "web": "http://www.fh-westkueste.de",
+  "references": [
+    "eter:DE0364",
+    "ror:https://ror.org/03bthq143",
+    "whed:IAU-004974"
+  ],
+  "approximatePopulation": 1849,
+  "shortName": "FHW"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "villa-maria-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Villa Maria College",
+  "address": "240 Pine Ridge Rd\nBuffalo\nNY\n14225-3999",
+  "city": "geon:5110629",
+  "coord": [
+    42.91223,
+    -78.796823
+  ],
+  "alternativeNames": [
+    "Villa"
+  ],
+  "web": "https://www.villa.edu/",
+  "references": [
+    "usunitid:197142",
+    "opeid:00289600"
+  ]
+}

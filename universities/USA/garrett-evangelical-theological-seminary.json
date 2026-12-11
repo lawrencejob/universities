@@ -1,0 +1,16 @@
+{
+  "id": "garrett-evangelical-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Garrett-Evangelical Theological Seminary",
+  "address": "2121 Sheridan Road\nEvanston\nIL\n60201-3298",
+  "city": "geon:4887398",
+  "coord": [
+    42.056221,
+    -87.675497
+  ],
+  "web": "www.garrett.edu/",
+  "references": [
+    "usunitid:145275",
+    "opeid:00168200"
+  ]
+}

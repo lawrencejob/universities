@@ -1,0 +1,19 @@
+{
+  "id": "izmir-tinaztepe-university",
+  "name": "İzmir Tınaztepe University",
+  "nameLocal": "Izmir Tınaztepe Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İzmir\n35400",
+  "city": "geon:311046",
+  "region": "eunuts3:TR310",
+  "coord": [
+    38.40488448,
+    27.19959047
+  ],
+  "founded": "2018",
+  "web": "https://www.tinaztepe.edu.tr/",
+  "references": [
+    "eter:TR0218"
+  ],
+  "approximatePopulation": 473
+}

@@ -1,23 +1,17 @@
 {
   "id": "university-of-wisconsin-madison",
-  "name": "University of Wisconsin - Madison",
-  "shortName": "UW?Madison",
-  "web": "https://wisc.edu",
-  "founded": "1848",
-  "approximatePopulaton": 39451,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    43.07661,
-    -89.4125
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Madison, WI",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Wisconsin-Madison",
+  "address": "500 Lincoln Dr\nMadison\nWI\n53706-1380",
+  "city": "geon:5261457",
+  "coord": [
+    43.075409,
+    -89.404098
+  ],
+  "web": "www.wisc.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:240444",
+    "opeid:00389500"
+  ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-foggia-umberto-giordano",
+  "name": "Music Conservatory of FOGGIA \"Umberto Giordano\"",
+  "nameLocal": "Conservatorio di FOGGIA \"Umberto Giordano\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Foggia\n71100",
+  "city": "geon:3176885",
+  "region": "eunuts3:ITF46",
+  "coord": [
+    41.465208,
+    15.544913
+  ],
+  "founded": "1938",
+  "web": "http://www.conservatoriofoggia.it",
+  "references": [
+    "eter:IT0160",
+    "ror:https://ror.org/01xtfrw48"
+  ],
+  "approximatePopulation": 330
+}

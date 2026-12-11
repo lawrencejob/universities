@@ -1,0 +1,17 @@
+{
+  "id": "platt-college-riverside",
+  "countryIsoAlpha3": "USA",
+  "name": "Platt College-Riverside",
+  "address": "6465 Sycamore Canyon Blvd Ste 100\nRiverside\nCA\n92507",
+  "city": "geon:5387877",
+  "coord": [
+    33.932923,
+    -117.298365
+  ],
+  "web": "www.plattcollege.edu/",
+  "system": "platt-college-llc-303710",
+  "references": [
+    "usunitid:480204",
+    "opeid:03062702"
+  ]
+}

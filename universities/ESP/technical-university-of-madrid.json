@@ -1,0 +1,23 @@
+{
+  "id": "technical-university-of-madrid",
+  "name": "Technical University of Madrid",
+  "nameLocal": "Universidad Politécnica de Madrid",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28040",
+  "city": "geon:3117735",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.447716,
+    -3.717394
+  ],
+  "founded": "1971",
+  "web": "http://www.upm.es",
+  "references": [
+    "eter:ES0041",
+    "ror:https://ror.org/01r9skd65",
+    "whed:IAU-018223",
+    "eualliance:INT6027"
+  ],
+  "approximatePopulation": 33615,
+  "shortName": "UPM"
+}

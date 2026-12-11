@@ -1,0 +1,21 @@
+{
+  "id": "sssuoasip",
+  "name": "Stanisław Staszic State University of Applied Sciences in Piła",
+  "nameLocal": "Państwowa Uczelnia Stanisława Staszica w Pile",
+  "countryIsoAlpha3": "POL",
+  "address": "Piła\n64-920",
+  "city": "geon:3089033",
+  "region": "eunuts3:PL411",
+  "coord": [
+    53.156181,
+    16.763557
+  ],
+  "founded": "2000",
+  "web": "http://www.pwsz.pila.pl/",
+  "references": [
+    "eter:PL0102",
+    "ror:https://ror.org/05kp9g017",
+    "whed:IAU-013347"
+  ],
+  "approximatePopulation": 1256
+}

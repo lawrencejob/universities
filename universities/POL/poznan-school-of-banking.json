@@ -1,0 +1,22 @@
+{
+  "id": "poznan-school-of-banking",
+  "name": "Poznan School of Banking",
+  "nameLocal": "Wyższa Szkoła Bankowa w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n61-874",
+  "city": "geon:3088171",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.404128,
+    16.921838
+  ],
+  "founded": "1994",
+  "web": "https://www.wsb.pl/poznan/",
+  "references": [
+    "eter:PL0248",
+    "ror:https://ror.org/04kz5ba43",
+    "whed:IAU-021383"
+  ],
+  "approximatePopulation": 25358,
+  "shortName": "WSB Poznan"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "university-of-nevada-reno",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Nevada-Reno",
+  "address": "North Virginia Street\nReno\nNV\n89557",
+  "city": "geon:5511077",
+  "coord": [
+    39.543642,
+    -119.815377
+  ],
+  "web": "www.unr.edu/",
+  "system": "nsohe-132010",
+  "references": [
+    "usunitid:182290",
+    "opeid:00256800"
+  ]
+}

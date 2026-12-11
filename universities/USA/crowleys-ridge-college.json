@@ -1,0 +1,16 @@
+{
+  "id": "crowleys-ridge-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Crowley's Ridge College",
+  "address": "100 College Dr\nParagould\nAR\n72450",
+  "city": "geon:4125388",
+  "coord": [
+    36.064845,
+    -90.584395
+  ],
+  "web": "www.crc.edu/",
+  "references": [
+    "usunitid:106810",
+    "opeid:00109500"
+  ]
+}

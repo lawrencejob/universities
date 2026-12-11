@@ -4,7 +4,7 @@
   "shortName": "SPbSTU",
   "web": "https://spbstu.ru",
   "founded": "1899",
-  "approximatePopulaton": 16768,
+  "approximatePopulation": 16768,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:498817"
 }

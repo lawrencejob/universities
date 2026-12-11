@@ -1,0 +1,55 @@
+{
+  "id": "norwegian-defence-university-college",
+  "name": "The Norwegian Defence University College",
+  "nameLocal": "Forsvarets høgskole",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n150",
+  "city": "geon:3143244",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.907586,
+    10.737084
+  ],
+  "founded": "2002",
+  "web": "https://www.forsvaret.no/en/organisation/nduc",
+  "references": [
+    "eter:NO0046",
+    "ror:https://ror.org/02vfz9j23",
+    "whed:IAU-022435"
+  ],
+  "approximatePopulation": 894,
+  "shortName": "FHS",
+  "campuses": [
+    {
+      "id": "oslo",
+      "type": "primary",
+      "name": "Oslo",
+      "city": "geon:3143244",
+      "coord": [
+        59.907586,
+        10.737084
+      ],
+      "region": "eunuts3:NO081"
+    },
+    {
+      "id": "trondheim",
+      "name": "Trondheim",
+      "city": "geon:3133880",
+      "region": "eunuts3:NO060",
+      "coord": [
+        63.434078,
+        10.447763
+      ]
+    },
+    {
+      "id": "lillehammer",
+      "name": "Lillehammer",
+      "city": "geon:3147474",
+      "region": "eunuts3:NO020",
+      "coord": [
+        61.152041,
+        10.415617
+      ]
+    }
+  ]
+}

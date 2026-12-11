@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-in-hannover",
+  "name": "University of Applied Sciences in Hannover",
+  "nameLocal": "Private Fachhochschule der Wirtschaft Hannover",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hannover\n30173",
+  "city": "geon:2910831",
+  "region": "eunuts3:DE929",
+  "coord": [
+    52.36629,
+    9.773121
+  ],
+  "founded": "1996",
+  "web": "http://www.fhdw-hannover.de",
+  "references": [
+    "eter:DE0305",
+    "ror:https://ror.org/03z6vda50",
+    "whed:IAU-004941"
+  ],
+  "approximatePopulation": 560,
+  "shortName": "FHDW"
+}

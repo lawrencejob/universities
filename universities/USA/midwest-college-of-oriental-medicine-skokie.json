@@ -1,0 +1,17 @@
+{
+  "id": "midwest-college-of-oriental-medicine-skokie",
+  "countryIsoAlpha3": "USA",
+  "name": "Midwest College of Oriental Medicine-Skokie",
+  "address": "8950 Gross Point Rd. Suite 400\nSkokie\nIL\n60077",
+  "city": "geon:4887398",
+  "coord": [
+    42.044312,
+    -87.754597
+  ],
+  "web": "www.acupuncture.edu/",
+  "system": "acupuncture-center-inc-300120",
+  "references": [
+    "usunitid:439020",
+    "opeid:03061201"
+  ]
+}

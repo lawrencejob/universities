@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "cardiff-university",
   "name": "Cardiff University",
   "shortName": "CU",
   "web": "https://cardiff.ac.uk",
   "founded": "1997",
-  "approximatePopulaton": 26735,
+  "approximatePopulation": 26735,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.48655,
     -3.17891
   ],
-  "city": "cardiff",
+  "city": "geon:2653822",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,5 +21,24 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "cathays-park",
+      "name": "Cathays Park",
+      "city": "geon:2653822",
+      "coord": [
+        51.489,
+        -3.18
+      ]
+    },
+    {
+      "id": "heath-park",
+      "name": "Heath Park",
+      "city": "geon:2653822",
+      "coord": [
+        51.5066,
+        -3.1851
+      ]
+    }
+  ]
 }

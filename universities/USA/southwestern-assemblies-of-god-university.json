@@ -1,0 +1,19 @@
+{
+  "id": "southwestern-assemblies-of-god-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwestern Assemblies of God University",
+  "address": "1200 Sycamore\nWaxahachie\nTX\n75165",
+  "city": "geon:4740328",
+  "coord": [
+    32.40443,
+    -96.853492
+  ],
+  "alternativeNames": [
+    "SAGU"
+  ],
+  "web": "www.sagu.edu/",
+  "references": [
+    "usunitid:228325",
+    "opeid:00361600"
+  ]
+}

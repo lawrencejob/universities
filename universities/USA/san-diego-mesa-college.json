@@ -1,0 +1,17 @@
+{
+  "id": "san-diego-mesa-college",
+  "countryIsoAlpha3": "USA",
+  "name": "San Diego Mesa College",
+  "address": "7250 Mesa College Dr\nSan Diego\nCA\n92111-4998",
+  "city": "geon:5391811",
+  "coord": [
+    32.803825,
+    -117.169165
+  ],
+  "web": "www.sdmesa.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:122375",
+    "opeid:00127500"
+  ]
+}

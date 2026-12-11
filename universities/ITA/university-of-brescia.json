@@ -1,23 +1,22 @@
 {
   "id": "university-of-brescia",
   "name": "University of Brescia",
-  "shortName": "UB",
-  "web": "https://unibs.it",
-  "founded": "1982",
-  "approximatePopulaton": 14479,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    45.53788,
-    10.21725
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Università degli Studi di BRESCIA",
   "countryIsoAlpha3": "ITA",
-  "nearestCity": "Brescia",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Brescia\n25121",
+  "city": "geon:3181554",
+  "region": "eunuts3:ITC47",
+  "coord": [
+    45.53785,
+    10.217285
+  ],
+  "founded": "1982",
+  "web": "http://www.unibs.it",
+  "references": [
+    "eter:IT0012",
+    "ror:https://ror.org/02q2d2610",
+    "whed:IAU-018770"
+  ],
+  "approximatePopulation": 16036,
+  "shortName": "UNIBS"
 }

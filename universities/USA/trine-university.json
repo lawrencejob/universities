@@ -1,0 +1,16 @@
+{
+  "id": "trine-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Trine University",
+  "address": "1 University Ave\nAngola\nIN\n46703-1764",
+  "city": "geon:4917614",
+  "coord": [
+    41.632502,
+    -85.008009
+  ],
+  "web": "www.trine.edu/",
+  "references": [
+    "usunitid:152567",
+    "opeid:00183900"
+  ]
+}

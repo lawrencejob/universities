@@ -1,0 +1,22 @@
+{
+  "id": "wroclaw-school-of-banking",
+  "name": "Wrocław School of Banking",
+  "nameLocal": "Wyższa Szkoła Bankowa we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n53-609",
+  "city": "geon:3081368",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.112976,
+    16.981652
+  ],
+  "founded": "1998",
+  "web": "https://www.wsb.pl/wroclaw/",
+  "references": [
+    "eter:PL0250",
+    "ror:https://ror.org/05m8qn763",
+    "whed:IAU-021385"
+  ],
+  "approximatePopulation": 20145,
+  "shortName": "WSB Wrocław"
+}

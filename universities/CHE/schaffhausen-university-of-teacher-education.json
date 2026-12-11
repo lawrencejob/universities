@@ -1,0 +1,20 @@
+{
+  "id": "schaffhausen-university-of-teacher-education",
+  "name": "Schaffhausen University of Teacher Education",
+  "nameLocal": "Pädagogische Hochschule Schaffhausen",
+  "countryIsoAlpha3": "CHE",
+  "address": "Schaffhausen\n8200",
+  "city": "geon:2658761",
+  "region": "eunuts3:CH052",
+  "coord": [
+    47.707398,
+    8.645286
+  ],
+  "founded": "2003",
+  "web": "http://www.phsh.ch",
+  "references": [
+    "eter:CH0031"
+  ],
+  "approximatePopulation": 195,
+  "shortName": "PH SH"
+}

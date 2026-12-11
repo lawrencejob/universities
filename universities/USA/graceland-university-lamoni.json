@@ -1,0 +1,17 @@
+{
+  "id": "graceland-university-lamoni",
+  "countryIsoAlpha3": "USA",
+  "name": "Graceland University-Lamoni",
+  "address": "1 University Place\nLamoni\nIA\n50140",
+  "city": "Lamoni",
+  "coord": [
+    40.615966,
+    -93.924893
+  ],
+  "web": "www.graceland.edu/",
+  "system": "graceland-university-200600",
+  "references": [
+    "usunitid:153366",
+    "opeid:00186600"
+  ]
+}

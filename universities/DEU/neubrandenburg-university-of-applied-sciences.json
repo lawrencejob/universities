@@ -1,0 +1,21 @@
+{
+  "id": "neubrandenburg-university-of-applied-sciences",
+  "name": "Neubrandenburg University of Applied Sciences",
+  "nameLocal": "Hochschule Neubrandenburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Neubrandenburg\n17033",
+  "city": "geon:2866135",
+  "region": "eunuts3:DE80J",
+  "coord": [
+    53.555756,
+    13.247322
+  ],
+  "founded": "1991",
+  "web": "http://www.hs-nb.de",
+  "references": [
+    "eter:DE0294",
+    "ror:https://ror.org/03b9q7371",
+    "whed:IAU-007450"
+  ],
+  "approximatePopulation": 2189
+}

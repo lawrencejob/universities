@@ -1,0 +1,21 @@
+{
+  "id": "danube-university-krems",
+  "name": "Danube University Krems",
+  "nameLocal": "Universität für Weiterbildung Krems",
+  "countryIsoAlpha3": "AUT",
+  "address": "Krems an der Donau\n3500",
+  "city": "geon:2773549",
+  "region": "eunuts3:AT124",
+  "coord": [
+    48.408152,
+    15.586256
+  ],
+  "founded": "1994",
+  "web": "http://www.donau-uni.ac.at/",
+  "references": [
+    "eter:AT0013",
+    "ror:https://ror.org/03ef4a036",
+    "whed:IAU-003831"
+  ],
+  "approximatePopulation": 7431
+}

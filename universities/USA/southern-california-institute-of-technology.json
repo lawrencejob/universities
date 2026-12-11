@@ -1,0 +1,16 @@
+{
+  "id": "southern-california-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern California Institute of Technology",
+  "address": "525 N. Muller Street\nAnaheim\nCA\n92801-3758",
+  "city": "geon:5323810",
+  "coord": [
+    33.8381,
+    -117.950661
+  ],
+  "web": "https://www.scitech.edu/",
+  "references": [
+    "usunitid:399869",
+    "opeid:03113600"
+  ]
+}

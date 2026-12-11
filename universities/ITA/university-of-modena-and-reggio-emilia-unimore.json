@@ -1,0 +1,45 @@
+{
+  "id": "university-of-modena-and-reggio-emilia-unimore",
+  "name": "University of Modena and Reggio Emilia (UNIMORE)",
+  "nameLocal": "Università degli Studi di MODENA e REGGIO EMILIA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Modena\n41121",
+  "city": "geon:3173331",
+  "region": "eunuts3:ITH54",
+  "coord": [
+    44.645041,
+    10.927861
+  ],
+  "founded": "1175",
+  "web": "https://www.unimore.it",
+  "references": [
+    "eter:IT0042",
+    "ror:https://ror.org/02d4c4y02",
+    "whed:IAU-018759"
+  ],
+  "approximatePopulation": 29463,
+  "shortName": "UNIMORE",
+  "campuses": [
+    {
+      "id": "modena",
+      "type": "primary",
+      "name": "Modena",
+      "city": "geon:3173331",
+      "coord": [
+        44.645041,
+        10.927861
+      ],
+      "region": "eunuts3:ITH54"
+    },
+    {
+      "id": "reggio-emilia",
+      "name": "Reggio Emilia",
+      "city": "geon:3169522",
+      "region": "eunuts3:ITH53",
+      "coord": [
+        44.702303,
+        10.628688
+      ]
+    }
+  ]
+}

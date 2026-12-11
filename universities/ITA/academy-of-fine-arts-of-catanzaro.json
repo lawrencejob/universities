@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-catanzaro",
+  "name": "Academy of fine arts of Catanzaro",
+  "nameLocal": "Accademia delle Belle Arti di Catanzaro",
+  "countryIsoAlpha3": "ITA",
+  "address": "Catanzaro\n88100",
+  "city": "geon:2525059",
+  "region": "eunuts3:ITF63",
+  "coord": [
+    38.918059,
+    16.565781
+  ],
+  "founded": "1972",
+  "web": "http://www.abacatanzaro.it",
+  "references": [
+    "eter:IT0100",
+    "ror:https://ror.org/0459rb715"
+  ],
+  "approximatePopulation": 318
+}

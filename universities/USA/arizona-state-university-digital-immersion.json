@@ -1,0 +1,20 @@
+{
+  "id": "arizona-state-university-digital-immersion",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona State University Digital Immersion",
+  "address": "1365 N Scottsdale Rd\nScottsdale\nAZ\n85257",
+  "city": "geon:5313457",
+  "coord": [
+    33.463517,
+    -111.924487
+  ],
+  "alternativeNames": [
+    "ASU Skysong"
+  ],
+  "web": "www.asu.edu/",
+  "system": "arizona-board-of-regents-104010",
+  "references": [
+    "usunitid:483124",
+    "opeid:00108159"
+  ]
+}

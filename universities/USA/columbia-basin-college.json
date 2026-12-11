@@ -1,0 +1,20 @@
+{
+  "id": "columbia-basin-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbia Basin College",
+  "address": "2600 N 20th Ave\nPasco\nWA\n99301",
+  "city": "geon:5806298",
+  "coord": [
+    46.25216,
+    -119.12103
+  ],
+  "alternativeNames": [
+    "CBC"
+  ],
+  "web": "www.columbiabasin.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:234979",
+    "opeid:00377400"
+  ]
+}

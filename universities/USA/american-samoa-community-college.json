@@ -1,0 +1,19 @@
+{
+  "id": "american-samoa-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "American Samoa Community College",
+  "address": "P.O. Box 2609\nPago Pago\nAS\n96799-2609",
+  "city": "Pago Pago",
+  "coord": [
+    -14.322636,
+    -170.742774
+  ],
+  "alternativeNames": [
+    "ASCC"
+  ],
+  "web": "www.amsamoa.edu/",
+  "references": [
+    "usunitid:240736",
+    "opeid:01001000"
+  ]
+}

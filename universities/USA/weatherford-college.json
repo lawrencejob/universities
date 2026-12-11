@@ -1,0 +1,16 @@
+{
+  "id": "weatherford-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Weatherford College",
+  "address": "225 College Park Drive\nWeatherford\nTX\n76086-5699",
+  "city": "geon:4740364",
+  "coord": [
+    32.74133,
+    -97.792629
+  ],
+  "web": "https://www.wc.edu/",
+  "references": [
+    "usunitid:229799",
+    "opeid:00366400"
+  ]
+}

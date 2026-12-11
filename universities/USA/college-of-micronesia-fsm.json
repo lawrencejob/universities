@@ -1,0 +1,23 @@
+{
+  "id": "college-of-micronesia-fsm",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Micronesia-FSM",
+  "address": "Kolonia\nPohnpei\nFM\n96941",
+  "city": "Pohnpei",
+  "coord": [
+    6.909759,
+    158.158189
+  ],
+  "alternativeNames": [
+    "COM-FSM",
+    "COMFSM",
+    "COM-FSM National",
+    "Sharks",
+    "COM-FSM Palikir"
+  ],
+  "web": "www.comfsm.fm/",
+  "references": [
+    "usunitid:243638",
+    "opeid:01034300"
+  ]
+}

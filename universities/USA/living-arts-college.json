@@ -1,0 +1,19 @@
+{
+  "id": "living-arts-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Living Arts College",
+  "address": "3000 Wakefield Crossing Drive\nRaleigh\nNC\n27614-7076",
+  "city": "geon:4487042",
+  "coord": [
+    35.942892,
+    -78.555726
+  ],
+  "alternativeNames": [
+    "Living Arts College @ School of Communication Arts"
+  ],
+  "web": "living-arts-college.edu/",
+  "references": [
+    "usunitid:421832",
+    "opeid:03109000"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "university-of-siegen",
+  "name": "University of Siegen",
+  "nameLocal": "Universität Siegen",
+  "countryIsoAlpha3": "DEU",
+  "address": "Siegen\n57068",
+  "city": "geon:2832495",
+  "region": "eunuts3:DEA5A",
+  "coord": [
+    50.911295,
+    8.025357
+  ],
+  "founded": "1972",
+  "web": "http://www.uni-siegen.de",
+  "references": [
+    "eter:DE0081",
+    "ror:https://ror.org/02azyry73",
+    "whed:IAU-019367",
+    "eualliance:INT6022"
+  ],
+  "approximatePopulation": 18190,
+  "shortName": "UGS"
+}

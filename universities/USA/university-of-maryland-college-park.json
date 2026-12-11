@@ -1,23 +1,17 @@
 {
   "id": "university-of-maryland-college-park",
-  "name": "University of Maryland, College Park",
-  "shortName": "Maryland CP",
-  "web": "https://umd.edu",
-  "founded": "1856",
-  "approximatePopulaton": 33671,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    38.9869,
-    -76.9426
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "College Park, MD",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Maryland-College Park",
+  "address": " \nCollege Park\nMD\n20742",
+  "city": "geon:4140963",
+  "coord": [
+    38.988178,
+    -76.944721
+  ],
+  "web": "www.umd.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:163286",
+    "opeid:00210300"
+  ]
 }

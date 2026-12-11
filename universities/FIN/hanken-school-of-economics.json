@@ -1,0 +1,45 @@
+{
+  "id": "hanken-school-of-economics",
+  "name": "Hanken School of Economics",
+  "nameLocal": "Svenska handelshögskolan",
+  "countryIsoAlpha3": "FIN",
+  "address": "Helsinki\n101",
+  "city": "geon:658225",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.170742,
+    24.924435
+  ],
+  "founded": "1909",
+  "web": "https://www.hanken.fi/en",
+  "references": [
+    "eter:FI0010",
+    "ror:https://ror.org/026086s92",
+    "whed:IAU-006986"
+  ],
+  "approximatePopulation": 2428,
+  "shortName": "SHH",
+  "campuses": [
+    {
+      "id": "helsinki",
+      "type": "primary",
+      "name": "Helsinki",
+      "city": "geon:658225",
+      "coord": [
+        60.170742,
+        24.924435
+      ],
+      "region": "eunuts3:FI1B1"
+    },
+    {
+      "id": "vaasa",
+      "name": "Vaasa",
+      "city": "geon:632978",
+      "region": "eunuts3:FI195",
+      "coord": [
+        63.099185,
+        21.612209
+      ]
+    }
+  ]
+}

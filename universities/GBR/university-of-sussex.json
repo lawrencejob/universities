@@ -4,14 +4,14 @@
   "shortName": "US",
   "web": "https://www.sussex.ac.uk",
   "founded": "1961",
-  "approximatePopulaton": 16375,
+  "approximatePopulation": 16375,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     50.86705,
     -0.08802
   ],
-  "city": "brighton",
+  "city": "geon:2654710",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +20,20 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "falmer",
+      "name": "Falmer",
+      "city": "geon:2654710",
+      "coord": [
+        50.86705,
+        -0.08802
+      ]
+    }
+  ],
   "address": "Sussex House\nFalmer\nBrighton\nBN1 9RH\nUnited Kingdom",
   "email": "information@sussex.ac.uk",
-  "UKPRN": "10007806"
+  "references": [
+    "ukprn:10007806"
+  ]
 }

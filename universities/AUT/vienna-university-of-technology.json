@@ -1,0 +1,22 @@
+{
+  "id": "vienna-university-of-technology",
+  "name": "Vienna University of Technology",
+  "nameLocal": "Technische Universität Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1040",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.198754,
+    16.3679
+  ],
+  "founded": "1872",
+  "web": "http://www.tuwien.ac.at/",
+  "references": [
+    "eter:AT0005",
+    "ror:https://ror.org/04d836q62",
+    "whed:IAU-016256"
+  ],
+  "approximatePopulation": 22254,
+  "shortName": "TU Wien"
+}

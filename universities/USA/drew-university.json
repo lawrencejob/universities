@@ -1,0 +1,16 @@
+{
+  "id": "drew-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Drew University",
+  "address": "36 Madison Ave\nMadison\nNJ\n07940",
+  "city": "geon:5100748",
+  "coord": [
+    40.761829,
+    -74.424584
+  ],
+  "web": "www.drew.edu/",
+  "references": [
+    "usunitid:184348",
+    "opeid:00260300"
+  ]
+}

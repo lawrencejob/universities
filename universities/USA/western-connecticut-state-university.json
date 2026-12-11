@@ -1,0 +1,20 @@
+{
+  "id": "western-connecticut-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Connecticut State University",
+  "address": "181 White Street\nDanbury\nCT\n06810-6826",
+  "city": "geon:4832353",
+  "coord": [
+    41.400365,
+    -73.444264
+  ],
+  "alternativeNames": [
+    "Western, WCSU"
+  ],
+  "web": "www.wcsu.edu/",
+  "system": "cscau-109010",
+  "references": [
+    "usunitid:130776",
+    "opeid:00138000"
+  ]
+}

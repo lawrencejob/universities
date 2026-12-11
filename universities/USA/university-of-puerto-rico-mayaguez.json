@@ -1,0 +1,27 @@
+{
+  "id": "university-of-puerto-rico-mayaguez",
+  "countryIsoAlpha3": "PRI",
+  "name": "University of Puerto Rico-Mayaguez",
+  "address": "259 Boulevard Alfonso Valdez\nMayaguez\nPR\n00681",
+  "city": "geon:4566385",
+  "coord": [
+    18.211142,
+    -67.139172
+  ],
+  "alternativeNames": [
+    "UPRM",
+    "RUM",
+    "Colegio",
+    "Colegio de Mayag�ez",
+    "UPR-Mayaguez",
+    "CAAM",
+    "Recinto de Mayag�ez",
+    ""
+  ],
+  "web": "https://www.uprm.edu/",
+  "system": "university-of-puerto-rico-172020",
+  "references": [
+    "usunitid:243197",
+    "opeid:00394400"
+  ]
+}

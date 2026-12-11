@@ -1,0 +1,22 @@
+{
+  "id": "chemnitz-university-of-technology",
+  "name": "Chemnitz University of Technology",
+  "nameLocal": "Technische Universität Chemnitz",
+  "countryIsoAlpha3": "DEU",
+  "address": "Chemnitz\n09111",
+  "city": "geon:2940132",
+  "region": "eunuts3:DED41",
+  "coord": [
+    50.839154,
+    12.927496
+  ],
+  "founded": "1836",
+  "web": "http://www.tu-chemnitz.de",
+  "references": [
+    "eter:DE0093",
+    "ror:https://ror.org/00a208s56",
+    "whed:IAU-016246"
+  ],
+  "approximatePopulation": 9172,
+  "shortName": "TU Chemnitz"
+}

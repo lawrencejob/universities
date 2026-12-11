@@ -1,0 +1,21 @@
+{
+  "id": "transilvania-university-of-brasov",
+  "name": "\"Transilvania\" University of Brasov",
+  "nameLocal": "Universitatea \"Transilvania\" din Brașov",
+  "countryIsoAlpha3": "ROU",
+  "address": "Brașov\n500036",
+  "city": "geon:683844",
+  "region": "eunuts3:RO122",
+  "coord": [
+    45.645155,
+    25.589118
+  ],
+  "founded": "1948",
+  "web": "http://www.unitbv.ro",
+  "references": [
+    "eter:RO0006",
+    "ror:https://ror.org/01cg9ws23",
+    "whed:IAU-019472"
+  ],
+  "shortName": "UniTBv"
+}

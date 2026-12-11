@@ -1,0 +1,20 @@
+{
+  "id": "university-of-mitrovica-isa-boletini",
+  "name": "University of Mitrovica “Isa Boletini”",
+  "nameLocal": "Universiteti i Mitrovicёs \"Isa Boletini\"",
+  "countryIsoAlpha3": "XXK",
+  "address": "Mitrovica\n40000",
+  "city": "geon:789225",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.882603,
+    20.859334
+  ],
+  "founded": "1971",
+  "web": "http://umib.net/en/",
+  "references": [
+    "eter:XK0005"
+  ],
+  "approximatePopulation": 894,
+  "shortName": "UMIB"
+}

@@ -1,23 +1,23 @@
 {
   "id": "aalto-university",
   "name": "Aalto University",
-  "shortName": "Aalto U",
-  "web": "https://aalto.fi",
-  "founded": "2010",
-  "approximatePopulaton": 12506,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    60.18666,
-    24.82765
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Aalto-yliopisto",
   "countryIsoAlpha3": "FIN",
-  "nearestCity": "Espoo and Helsinki",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Espoo\n76",
+  "city": "geon:660158",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.184776,
+    24.830952
+  ],
+  "founded": "2010",
+  "web": "http://www.aalto.fi/en/",
+  "references": [
+    "eter:FI0025",
+    "ror:https://ror.org/020hwjq30",
+    "whed:IAU-000010",
+    "eualliance:INT6015"
+  ],
+  "approximatePopulation": 15564,
+  "shortName": "AYO"
 }

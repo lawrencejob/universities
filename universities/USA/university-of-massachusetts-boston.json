@@ -1,0 +1,17 @@
+{
+  "id": "university-of-massachusetts-boston",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Massachusetts-Boston",
+  "address": "100 Morrissey Boulevard\nBoston\nMA\n02125-3393",
+  "city": "geon:4930956",
+  "coord": [
+    42.312881,
+    -71.036865
+  ],
+  "web": "www.umb.edu/",
+  "system": "university-of-massachusetts-125030",
+  "references": [
+    "usunitid:166638",
+    "opeid:00222200"
+  ]
+}

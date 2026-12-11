@@ -1,0 +1,16 @@
+{
+  "id": "hanover-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Hanover College",
+  "address": "517 Ball Drive\nHanover\nIN\n47243",
+  "city": "Hanover",
+  "coord": [
+    38.715642,
+    -85.460051
+  ],
+  "web": "www.hanover.edu/",
+  "references": [
+    "usunitid:150756",
+    "opeid:00180100"
+  ]
+}

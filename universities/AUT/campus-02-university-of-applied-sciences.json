@@ -1,0 +1,22 @@
+{
+  "id": "campus-02-university-of-applied-sciences",
+  "name": "CAMPUS 02 University of Applied Sciences",
+  "nameLocal": "CAMPUS 02 Fachhochschule der Wirtschaft GmbH",
+  "countryIsoAlpha3": "AUT",
+  "address": "Graz\n8010",
+  "city": "geon:2778067",
+  "region": "eunuts3:AT221",
+  "coord": [
+    47.08934,
+    15.440102
+  ],
+  "founded": "1995",
+  "web": "http://www.campus02.at/",
+  "references": [
+    "eter:AT0052",
+    "ror:https://ror.org/02cms1514",
+    "whed:IAU-001944"
+  ],
+  "approximatePopulation": 1492,
+  "shortName": "Campus02"
+}

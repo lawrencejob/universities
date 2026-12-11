@@ -1,0 +1,21 @@
+{
+  "id": "leonardo-da-vinci-engineering-school",
+  "name": "Leonardo da Vinci Engineering School",
+  "nameLocal": "École supérieure d'ingénieurs Léonard-de-Vinci",
+  "countryIsoAlpha3": "FRA",
+  "address": "Courbevoie\n92401",
+  "city": "geon:2988507",
+  "region": "eunuts3:FR105",
+  "coord": [
+    48.895862,
+    2.2364
+  ],
+  "founded": "1995",
+  "web": "https://www.esilv.fr/",
+  "references": [
+    "eter:FR0259",
+    "ror:https://ror.org/04sgy3p75",
+    "whed:IAU-013556"
+  ],
+  "shortName": "ESILV"
+}

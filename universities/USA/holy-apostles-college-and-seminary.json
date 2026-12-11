@@ -1,0 +1,19 @@
+{
+  "id": "holy-apostles-college-and-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Holy Apostles College and Seminary",
+  "address": "33 Prospect Hill Road\nCromwell\nCT\n06416-2005",
+  "city": "geon:4838633",
+  "coord": [
+    41.60682,
+    -72.647853
+  ],
+  "alternativeNames": [
+    "HACS"
+  ],
+  "web": "www.holyapostles.edu/",
+  "references": [
+    "usunitid:129534",
+    "opeid:00138900"
+  ]
+}

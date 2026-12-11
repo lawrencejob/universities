@@ -1,0 +1,16 @@
+{
+  "id": "bacone-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bacone College",
+  "address": "2299 Old Bacone Rd\nMuskogee\nOK\n74403-1597",
+  "city": "geon:4543338",
+  "coord": [
+    35.777082,
+    -95.334046
+  ],
+  "web": "www.bacone.edu/",
+  "references": [
+    "usunitid:206817",
+    "opeid:00314700"
+  ]
+}

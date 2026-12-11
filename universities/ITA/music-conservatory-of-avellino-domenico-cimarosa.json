@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-avellino-domenico-cimarosa",
+  "name": "Music Conservatory of AVELLINO \"Domenico Cimarosa\"",
+  "nameLocal": "Conservatorio di AVELLINO \"Domenico Cimarosa\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Avellino\n83100",
+  "city": "geon:3182650",
+  "region": "eunuts3:ITF34",
+  "coord": [
+    40.916076,
+    14.801015
+  ],
+  "founded": "1971",
+  "web": "http://www.conservatoriocimarosa.org",
+  "references": [
+    "eter:IT0144",
+    "ror:https://ror.org/01p7e9s80"
+  ],
+  "approximatePopulation": 649
+}

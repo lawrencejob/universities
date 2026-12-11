@@ -1,0 +1,64 @@
+{
+  "id": "university-of-burgundy",
+  "name": "University of Burgundy",
+  "nameLocal": "Université de Bourgogne",
+  "countryIsoAlpha3": "FRA",
+  "address": "Dijon\n21078",
+  "city": "geon:3021372",
+  "region": "eunuts3:FRC11",
+  "coord": [
+    47.3218079738,
+    5.06303009583
+  ],
+  "founded": "1722",
+  "web": "http://www.u-bourgogne.fr/",
+  "references": [
+    "eter:FR0018",
+    "ror:https://ror.org/03k1bsr36",
+    "whed:IAU-019567"
+  ],
+  "approximatePopulation": 33648,
+  "campuses": [
+    {
+      "id": "dijon",
+      "type": "primary",
+      "name": "Dijon",
+      "city": "geon:3021372",
+      "coord": [
+        47.3218079738,
+        5.06303009583
+      ],
+      "region": "eunuts3:FRC11"
+    },
+    {
+      "id": "auxerre",
+      "name": "Auxerre",
+      "city": "geon:3035843",
+      "region": "eunuts3:FRC14",
+      "coord": [
+        47.788805,
+        3.592562
+      ]
+    },
+    {
+      "id": "le-creusot",
+      "name": "Le Creusot",
+      "city": "geon:3004427",
+      "region": "eunuts3:FRC13",
+      "coord": [
+        46.806396,
+        4.415113
+      ]
+    },
+    {
+      "id": "nevers",
+      "name": "Nevers",
+      "city": "geon:2990474",
+      "region": "eunuts3:FRC12",
+      "coord": [
+        46.997822,
+        3.171469
+      ]
+    }
+  ]
+}

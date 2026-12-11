@@ -1,0 +1,21 @@
+{
+  "id": "istanbul-esenyurt-university",
+  "name": "İstanbul Esenyurt University",
+  "nameLocal": "İstanbul Esenyurt Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34510",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.020291,
+    28.687458
+  ],
+  "founded": "2013",
+  "web": "https://www.esenyurt.edu.tr/",
+  "references": [
+    "eter:TR0183",
+    "whed:IAU-026693"
+  ],
+  "approximatePopulation": 6209,
+  "shortName": "IESU"
+}

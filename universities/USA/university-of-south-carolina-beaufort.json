@@ -1,0 +1,20 @@
+{
+  "id": "university-of-south-carolina-beaufort",
+  "countryIsoAlpha3": "USA",
+  "name": "University of South Carolina Beaufort",
+  "address": "1 University Boulevard\nBluffton\nSC\n29909",
+  "city": "Bluffton",
+  "coord": [
+    32.303308,
+    -80.973595
+  ],
+  "alternativeNames": [
+    "USC Beaufort"
+  ],
+  "web": "www.uscb.edu/",
+  "system": "university-of-south-carolina-145030",
+  "references": [
+    "usunitid:218654",
+    "opeid:00345000"
+  ]
+}

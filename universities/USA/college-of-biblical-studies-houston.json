@@ -1,0 +1,16 @@
+{
+  "id": "college-of-biblical-studies-houston",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Biblical Studies-Houston",
+  "address": "7000 Regency Square Blvd.\nHouston\nTX\n77036-3211",
+  "city": "geon:4699066",
+  "coord": [
+    29.716676,
+    -95.506559
+  ],
+  "web": "www.cbshouston.edu/",
+  "references": [
+    "usunitid:388520",
+    "opeid:03422400"
+  ]
+}

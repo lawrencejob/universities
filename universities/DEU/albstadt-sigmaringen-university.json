@@ -1,0 +1,45 @@
+{
+  "id": "albstadt-sigmaringen-university",
+  "name": "Albstadt-Sigmaringen University",
+  "nameLocal": "Hochschule Albstadt-Sigmaringen (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Albstadt\n72458",
+  "city": "geon:2958595",
+  "region": "eunuts3:DE143",
+  "coord": [
+    48.210429,
+    9.032648
+  ],
+  "founded": "1971",
+  "web": "http://www.hs-albsig.de",
+  "references": [
+    "eter:DE0186",
+    "ror:https://ror.org/03crxcn36",
+    "whed:IAU-007364"
+  ],
+  "approximatePopulation": 3445,
+  "shortName": "HS-Albsig",
+  "campuses": [
+    {
+      "id": "albstadt",
+      "type": "primary",
+      "name": "Albstadt",
+      "city": "geon:2958595",
+      "coord": [
+        48.210429,
+        9.032648
+      ],
+      "region": "eunuts3:DE143"
+    },
+    {
+      "id": "sigmaringen",
+      "name": "Sigmaringen",
+      "city": "geon:2832232",
+      "region": "eunuts3:DE149",
+      "coord": [
+        48.088331,
+        9.239488
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "miles-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Miles College",
+  "address": "5500 Myron Massey Blvd\nFairfield\nAL\n35064-2621",
+  "city": "geon:4049979",
+  "coord": [
+    33.482442,
+    -86.908751
+  ],
+  "web": "www.miles.edu/",
+  "references": [
+    "usunitid:101675",
+    "opeid:00102800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "university-of-chicago",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Chicago",
+  "address": "5801 S Ellis Ave\nChicago\nIL\n60637",
+  "city": "geon:4887398",
+  "coord": [
+    41.787994,
+    -87.599539
+  ],
+  "web": "www.uchicago.edu/",
+  "references": [
+    "usunitid:144050",
+    "opeid:00177400"
+  ]
+}

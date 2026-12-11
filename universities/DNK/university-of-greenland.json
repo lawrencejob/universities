@@ -1,0 +1,18 @@
+{
+  "id": "university-of-greenland",
+  "name": "University of Greenland",
+  "nameLocal": "Ilisimatusarfik",
+  "countryIsoAlpha3": "DNK",
+  "address": "Nuussuaq\n3905",
+  "city": "Nuussuaq",
+  "region": "eunuts3:DKZZZ",
+  "coord": [
+    64.186111,
+    -51.705556
+  ],
+  "founded": "1989",
+  "web": "http://uk.uni.gl/",
+  "references": [
+    "eter:DK0035"
+  ]
+}

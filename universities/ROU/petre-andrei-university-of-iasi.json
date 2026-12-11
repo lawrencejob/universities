@@ -1,0 +1,21 @@
+{
+  "id": "petre-andrei-university-of-iasi",
+  "name": "\"Petre Andrei\" University of Iasi",
+  "nameLocal": "Universitatea  \"Petre Andrei\" din Iaşi",
+  "countryIsoAlpha3": "ROU",
+  "address": "Iaşi\n700259",
+  "city": "geon:675810",
+  "region": "eunuts3:RO213",
+  "coord": [
+    47.159988,
+    27.60337
+  ],
+  "founded": "2002",
+  "web": "http://www.upa.ro",
+  "references": [
+    "eter:RO0063",
+    "ror:https://ror.org/026qypj38",
+    "whed:IAU-019454"
+  ],
+  "shortName": "UPA"
+}

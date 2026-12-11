@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-bristol",
   "name": "University of Bristol",
   "shortName": "Ubristol",
   "web": "https://www.bristol.ac.uk",
   "founded": "1909",
-  "approximatePopulaton": 23140,
+  "approximatePopulation": 23140,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.4584,
     -2.60298
   ],
-  "city": "bristol",
+  "city": "geon:2654675",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,41 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "clifton",
+      "name": "Clifton Campus",
+      "city": "geon:2654675",
+      "type": "primary",
+      "coord": [
+        51.4584,
+        -2.6029
+      ]
+    },
+    {
+      "id": "langford",
+      "name": "Langford Campus",
+      "type": "secondary",
+      "city": "geon:2654675",
+      "coord": [
+        51.3434,
+        -2.7796
+      ]
+    },
+    {
+      "id": "temple-quarter-enterprise",
+      "name": "Temple Quarter Enterprise Campus",
+      "type": "primary",
+      "city": "geon:2654675",
+      "coord": [
+        51.4483,
+        -2.5803
+      ]
+    }
+  ],
   "address": "Beacon House \nQueen’s Road\nBristol\nBS8 1QU\nUnited Kingdom",
   "email": "governance@bristol.ac.uk",
-  "UKPRN": "10007786"
+  "references": [
+    "ukprn:10007786"
+  ]
 }

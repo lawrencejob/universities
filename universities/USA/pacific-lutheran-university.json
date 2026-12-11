@@ -1,0 +1,19 @@
+{
+  "id": "pacific-lutheran-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific Lutheran University",
+  "address": "12180 Park Ave South\nTacoma\nWA\n98447-0003",
+  "city": "geon:5812944",
+  "coord": [
+    47.14516,
+    -122.440421
+  ],
+  "alternativeNames": [
+    "PLU"
+  ],
+  "web": "www.plu.edu/",
+  "references": [
+    "usunitid:236230",
+    "opeid:00378500"
+  ]
+}

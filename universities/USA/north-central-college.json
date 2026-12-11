@@ -1,0 +1,24 @@
+{
+  "id": "north-central-college",
+  "countryIsoAlpha3": "USA",
+  "name": "North Central College",
+  "address": "30 N Brainard St\nNaperville\nIL\n60540",
+  "city": "geon:4903279",
+  "coord": [
+    41.77576,
+    -88.14279
+  ],
+  "alternativeNames": [
+    "NCC",
+    "North Central",
+    "Cardinals",
+    "North Central University",
+    "University of Naperville",
+    "Naperville University"
+  ],
+  "web": "northcentralcollege.edu/",
+  "references": [
+    "usunitid:147660",
+    "opeid:00173400"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "virginia-union-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Virginia Union University",
+  "address": "1500 N Lombardy St\nRichmond\nVA\n23220",
+  "city": "geon:4781708",
+  "coord": [
+    37.562405,
+    -77.450903
+  ],
+  "alternativeNames": [
+    "VUU"
+  ],
+  "web": "www.vuu.edu/",
+  "references": [
+    "usunitid:234164",
+    "opeid:00376600"
+  ]
+}

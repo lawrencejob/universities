@@ -1,0 +1,45 @@
+{
+  "id": "university-of-music-and-performing-arts-graz",
+  "name": "University of Music and Performing Arts Graz",
+  "nameLocal": "Universität für Musik und darstellende Kunst Graz",
+  "countryIsoAlpha3": "AUT",
+  "address": "Graz\n8010",
+  "city": "geon:2778067",
+  "region": "eunuts3:AT221",
+  "coord": [
+    47.072247,
+    15.449938
+  ],
+  "founded": "1920",
+  "web": "http://www.kug.ac.at/",
+  "references": [
+    "eter:AT0021",
+    "ror:https://ror.org/0541v4g57",
+    "whed:IAU-019337"
+  ],
+  "approximatePopulation": 1439,
+  "shortName": "KUG",
+  "campuses": [
+    {
+      "id": "graz",
+      "type": "primary",
+      "name": "Graz",
+      "city": "geon:2778067",
+      "coord": [
+        47.072247,
+        15.449938
+      ],
+      "region": "eunuts3:AT221"
+    },
+    {
+      "id": "oberschuetzen",
+      "name": "Oberschützen",
+      "city": "Oberschützen",
+      "region": "eunuts3:AT113",
+      "coord": [
+        47.352659,
+        16.208008
+      ]
+    }
+  ]
+}

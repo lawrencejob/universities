@@ -1,0 +1,16 @@
+{
+  "id": "spelman-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Spelman College",
+  "address": "350 Spelman Lane SW\nAtlanta\nGA\n30314-4399",
+  "city": "geon:4180439",
+  "coord": [
+    33.745279,
+    -84.411527
+  ],
+  "web": "www.spelman.edu/",
+  "references": [
+    "usunitid:141060",
+    "opeid:00159400"
+  ]
+}

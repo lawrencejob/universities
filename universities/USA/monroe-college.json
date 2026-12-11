@@ -1,0 +1,16 @@
+{
+  "id": "monroe-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Monroe College",
+  "address": "2501 Jerome Avenue\nBronx\nNY\n10468",
+  "city": "geon:5128581",
+  "coord": [
+    40.864459,
+    -73.900215
+  ],
+  "web": "www.monroecollege.edu/",
+  "references": [
+    "usunitid:193308",
+    "opeid:00479900"
+  ]
+}

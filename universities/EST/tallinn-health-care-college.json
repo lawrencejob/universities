@@ -1,0 +1,44 @@
+{
+  "id": "tallinn-health-care-college",
+  "name": "Tallinn Health Care College",
+  "nameLocal": "Tallinna Tervishoiu Kõrgkool",
+  "countryIsoAlpha3": "EST",
+  "address": "Tallinn\n13418",
+  "city": "geon:588409",
+  "region": "eunuts3:EE001",
+  "coord": [
+    59.408931,
+    24.709395
+  ],
+  "founded": "1940",
+  "web": "http://www.ttk.ee",
+  "references": [
+    "eter:EE0009",
+    "ror:https://ror.org/01y0jpb32"
+  ],
+  "approximatePopulation": 1600,
+  "shortName": "TTHK",
+  "campuses": [
+    {
+      "id": "tallinn",
+      "type": "primary",
+      "name": "Tallinn",
+      "city": "geon:588409",
+      "coord": [
+        59.408931,
+        24.709395
+      ],
+      "region": "eunuts3:EE001"
+    },
+    {
+      "id": "peeri",
+      "name": "Peeri",
+      "city": "geon:591260",
+      "region": "eunuts3:EE00A",
+      "coord": [
+        59.397482,
+        27.347156
+      ]
+    }
+  ]
+}

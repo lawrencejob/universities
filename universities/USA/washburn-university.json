@@ -1,0 +1,16 @@
+{
+  "id": "washburn-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Washburn University",
+  "address": "1700 SW College Avenue\nTopeka\nKS\n66621-0001",
+  "city": "geon:4280539",
+  "coord": [
+    39.033778,
+    -95.702222
+  ],
+  "web": "www.washburn.edu/",
+  "references": [
+    "usunitid:156082",
+    "opeid:00194900"
+  ]
+}

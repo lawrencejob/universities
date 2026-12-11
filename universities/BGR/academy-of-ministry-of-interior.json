@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-ministry-of-interior",
+  "name": "Academy of Ministry of Interior",
+  "nameLocal": "Академия на МВР",
+  "countryIsoAlpha3": "BGR",
+  "address": "Sofia\n1000",
+  "city": "geon:727011",
+  "region": "eunuts3:BG411",
+  "coord": [
+    42.631508,
+    23.370936
+  ],
+  "founded": "1969",
+  "web": "https://www.mvr.bg/academy",
+  "references": [
+    "eter:BG0041",
+    "ror:https://ror.org/0415vh479",
+    "whed:IAU-022551"
+  ],
+  "approximatePopulation": 1439,
+  "shortName": "MVR"
+}

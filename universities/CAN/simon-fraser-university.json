@@ -4,7 +4,7 @@
   "shortName": "SFU",
   "web": "https://sfu.ca",
   "founded": "1965",
-  "approximatePopulaton": 26778,
+  "approximatePopulation": 26778,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:6173331"
 }

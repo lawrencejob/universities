@@ -1,0 +1,45 @@
+{
+  "id": "bochum-university-of-applied-sciences",
+  "name": "Bochum University of Applied Sciences",
+  "nameLocal": "Hochschule Bochum",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bochum\n44801",
+  "city": "geon:2947416",
+  "region": "eunuts3:DEA51",
+  "coord": [
+    51.447564,
+    7.270782
+  ],
+  "founded": "1971",
+  "web": "http://www.hochschule-bochum.de",
+  "references": [
+    "eter:DE0310",
+    "ror:https://ror.org/04x02q560",
+    "whed:IAU-007370"
+  ],
+  "approximatePopulation": 8482,
+  "shortName": "BO",
+  "campuses": [
+    {
+      "id": "bochum",
+      "type": "primary",
+      "name": "Bochum",
+      "city": "geon:2947416",
+      "coord": [
+        51.447564,
+        7.270782
+      ],
+      "region": "eunuts3:DEA51"
+    },
+    {
+      "id": "heiligenhaus",
+      "name": "Heiligenhaus",
+      "city": "geon:2907585",
+      "region": "eunuts3:DEA1C",
+      "coord": [
+        51.327332,
+        6.967116
+      ]
+    }
+  ]
+}

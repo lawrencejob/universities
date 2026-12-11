@@ -1,0 +1,16 @@
+{
+  "id": "central-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Central College",
+  "address": "812 University\nPella\nIA\n50219",
+  "city": "geon:4870915",
+  "coord": [
+    41.401539,
+    -92.922199
+  ],
+  "web": "www.central.edu/",
+  "references": [
+    "usunitid:153108",
+    "opeid:00185000"
+  ]
+}

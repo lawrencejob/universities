@@ -1,0 +1,21 @@
+{
+  "id": "fatih-sultan-mehmet-vakif-university",
+  "name": "Fatih Sultan Mehmet Vakıf University",
+  "nameLocal": "Fatih Sultan Mehmet Vakıf Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34080",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.016233,
+    28.953111
+  ],
+  "founded": "2010",
+  "web": "http://www.fatihsultan.edu.tr///Anasayfa",
+  "references": [
+    "eter:TR0118",
+    "ror:https://ror.org/04mma4681"
+  ],
+  "approximatePopulation": 6921,
+  "shortName": "FSMVU"
+}

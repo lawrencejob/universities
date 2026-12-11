@@ -1,0 +1,20 @@
+{
+  "id": "university-of-mississippi",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Mississippi",
+  "address": "Oxford, Mississippi\nUniversity\nMS\n38677-1848",
+  "city": "geon:4440076",
+  "coord": [
+    34.365529,
+    -89.537434
+  ],
+  "alternativeNames": [
+    "Ole Miss"
+  ],
+  "web": "www.olemiss.edu/",
+  "system": "miohl-128010",
+  "references": [
+    "usunitid:176017",
+    "opeid:00244000"
+  ]
+}

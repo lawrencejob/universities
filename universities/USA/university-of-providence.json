@@ -1,0 +1,20 @@
+{
+  "id": "university-of-providence",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Providence",
+  "address": "1301 20th St S\nGreat Falls\nMT\n59405-4996",
+  "city": "geon:5655240",
+  "coord": [
+    47.490713,
+    -111.270604
+  ],
+  "alternativeNames": [
+    "Previously known as the University of Great Falls (prior to July 2018)"
+  ],
+  "web": "www.uprovidence.edu/",
+  "system": "providence-health-and-services-201140",
+  "references": [
+    "usunitid:180258",
+    "opeid:00252700"
+  ]
+}

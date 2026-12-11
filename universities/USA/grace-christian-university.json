@@ -1,0 +1,16 @@
+{
+  "id": "grace-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Grace Christian University",
+  "address": "1011 Aldon SW\nWyoming\nMI\n49509",
+  "city": "geon:5015618",
+  "coord": [
+    42.919541,
+    -85.692077
+  ],
+  "web": "www.gracechristian.edu/",
+  "references": [
+    "usunitid:170000",
+    "opeid:00226500"
+  ]
+}

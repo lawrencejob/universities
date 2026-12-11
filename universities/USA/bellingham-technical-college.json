@@ -1,0 +1,20 @@
+{
+  "id": "bellingham-technical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Bellingham Technical College",
+  "address": "3028 Lindbergh Ave\nBellingham\nWA\n98225-1599",
+  "city": "geon:5786899",
+  "coord": [
+    48.766189,
+    -122.51216
+  ],
+  "alternativeNames": [
+    "Bellingham Vocational Technical Institute"
+  ],
+  "web": "https://www.btc.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:234696",
+    "opeid:00499900"
+  ]
+}

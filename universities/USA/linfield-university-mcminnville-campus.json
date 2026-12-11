@@ -1,0 +1,42 @@
+{
+  "id": "linfield-university-mcminnville-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Linfield University-McMinnville Campus",
+  "address": "900 SE Baker\nMcMinnville\nOR\n97128-6894",
+  "city": "geon:5739936",
+  "coord": [
+    45.201173,
+    -123.199642
+  ],
+  "alternativeNames": [
+    "Linfield College",
+    "Linfield",
+    "LC",
+    "Lindfield",
+    "Lynfield",
+    "Linnfield",
+    "Lynnfield",
+    "Linfeld",
+    "Lindfield College",
+    "Lynfield College",
+    "Linnfield College",
+    "Lynnfield College",
+    "Linfeld College",
+    "Linfield University",
+    "Lindfield University",
+    "Lynfield University",
+    "Lynnfield University",
+    "Linfeld University",
+    "Linfeild",
+    "Linfeild College",
+    "Linfeild University",
+    "Wildcats",
+    "Mac Campus"
+  ],
+  "web": "https://www.linfield.edu/",
+  "system": "linfield-university-200815",
+  "references": [
+    "usunitid:209065",
+    "opeid:00319800"
+  ]
+}

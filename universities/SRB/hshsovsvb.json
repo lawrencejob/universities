@@ -1,0 +1,19 @@
+{
+  "id": "hshsovsvb",
+  "name": "Highеr School health - sanitary of Vocational Studies Visan - Belgrade (Zemun)",
+  "nameLocal": "Висока здравственo-санитарна школа струковних студија ВИСАН",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11050",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.840327,
+    20.403908
+  ],
+  "founded": "2006",
+  "web": "http://www.vzsvisan.com/",
+  "references": [
+    "eter:RS0031"
+  ],
+  "approximatePopulation": 593
+}

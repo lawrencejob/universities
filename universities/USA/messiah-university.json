@@ -1,0 +1,16 @@
+{
+  "id": "messiah-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Messiah University",
+  "address": "One University Avenue\nMechanicsburg\nPA\n17055",
+  "city": "Mechanicsburg",
+  "coord": [
+    40.156579,
+    -76.988269
+  ],
+  "web": "www.messiah.edu/",
+  "references": [
+    "usunitid:213996",
+    "opeid:00329800"
+  ]
+}

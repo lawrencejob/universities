@@ -1,0 +1,17 @@
+{
+  "id": "langston-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Langston University",
+  "address": "102 Page Hall\nLangston\nOK\n73050",
+  "city": "geon:4538142",
+  "coord": [
+    35.943982,
+    -97.260317
+  ],
+  "web": "www.langston.edu/",
+  "system": "ossohe-140030",
+  "references": [
+    "usunitid:207209",
+    "opeid:00315700"
+  ]
+}

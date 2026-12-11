@@ -1,0 +1,16 @@
+{
+  "id": "curtis-institute-of-music",
+  "countryIsoAlpha3": "USA",
+  "name": "Curtis Institute of Music",
+  "address": "1726 Locust St\nPhiladelphia\nPA\n19103",
+  "city": "geon:4560349",
+  "coord": [
+    39.948857,
+    -75.170727
+  ],
+  "web": "www.curtis.edu/",
+  "references": [
+    "usunitid:211893",
+    "opeid:00325100"
+  ]
+}

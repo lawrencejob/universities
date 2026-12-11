@@ -1,0 +1,17 @@
+{
+  "id": "herzing-university-akron",
+  "countryIsoAlpha3": "USA",
+  "name": "Herzing University-Akron",
+  "address": "1600 South Arlington Street, Suite 100\nAkron\nOH\n44306-3931",
+  "city": "geon:5145476",
+  "coord": [
+    41.02817,
+    -81.493109
+  ],
+  "web": "https://www.herzing.edu/",
+  "system": "herzing-university-ltd-200655",
+  "references": [
+    "usunitid:200785",
+    "opeid:00962105"
+  ]
+}

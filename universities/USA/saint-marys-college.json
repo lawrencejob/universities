@@ -1,0 +1,19 @@
+{
+  "id": "saint-marys-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Mary's College",
+  "address": "133 Le Mans Hall\nNotre Dame\nIN\n46556",
+  "city": "geon:4926563",
+  "coord": [
+    41.707274,
+    -86.256947
+  ],
+  "alternativeNames": [
+    "St. Mary's College   St Mary's College"
+  ],
+  "web": "www.saintmarys.edu/",
+  "references": [
+    "usunitid:152390",
+    "opeid:00183600"
+  ]
+}

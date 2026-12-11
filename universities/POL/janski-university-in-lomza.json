@@ -1,0 +1,21 @@
+{
+  "id": "janski-university-in-lomza",
+  "name": "Jański University in Łomża",
+  "nameLocal": "Uczelnia Jańskiego z siedzibą w Łomży",
+  "countryIsoAlpha3": "POL",
+  "address": "Łomża\n18-400",
+  "city": "geon:766027",
+  "region": "eunuts3:PL842",
+  "coord": [
+    53.18053,
+    22.081776
+  ],
+  "founded": "1997",
+  "web": "http://www.lomza.janski.edu.pl",
+  "references": [
+    "eter:PL0437",
+    "ror:https://ror.org/030bm8r25",
+    "whed:IAU-021565"
+  ],
+  "approximatePopulation": 421
+}

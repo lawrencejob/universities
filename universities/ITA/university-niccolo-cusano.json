@@ -1,0 +1,23 @@
+{
+  "id": "university-niccolo-cusano",
+  "name": "University Niccolò Cusano",
+  "nameLocal": "UNICUSANO Università degli Studi Niccolò Cusano -Telematica Roma",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00166",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.911733,
+    12.394237
+  ],
+  "founded": "2006",
+  "web": "http://www.unicusano.it",
+  "references": [
+    "eter:IT0074",
+    "ror:https://ror.org/032c3ae16",
+    "whed:IAU-022246",
+    "eualliance:INT6022"
+  ],
+  "approximatePopulation": 26300,
+  "shortName": "UNICUSANO"
+}

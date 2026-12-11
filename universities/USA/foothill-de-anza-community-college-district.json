@@ -1,0 +1,17 @@
+{
+  "id": "foothill-de-anza-community-college-district",
+  "countryIsoAlpha3": "USA",
+  "name": "Foothill-De Anza Community College District",
+  "address": "12345 El Monte Rd\nLos Altos Hills\nCA\n94022-4599",
+  "city": "Los Altos Hills",
+  "coord": [
+    37.361664,
+    -122.12796
+  ],
+  "web": "www.fhda.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:114831",
+    "opeid:00902000"
+  ]
+}

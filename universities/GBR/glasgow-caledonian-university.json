@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "glasgow-caledonian-university",
   "name": "Glasgow Caledonian University",
   "shortName": "GCU",
   "web": "https://gcu.ac.uk",
   "founded": "1993",
-  "approximatePopulaton": 13880,
+  "approximatePopulation": 13880,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     55.86616,
     -4.25079
   ],
-  "city": "glasgow",
+  "city": "geon:2648579",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,5 +21,35 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "gcu",
+      "name": "Glasgow",
+      "city": "geon:2648579",
+      "coord": [
+        55.867,
+        -4.25
+      ]
+    },
+    {
+      "id": "gcu-london",
+      "name": "GCU London",
+      "city": "geon:2643743",
+      "coord": [
+        51.518,
+        -0.072
+      ]
+    },
+    {
+      "id": "gcnyc",
+      "name": "GCNYC (Glasgow Caledonian New York College)",
+      "type": "branch",
+      "country": "USA",
+      "city": "geon:5128581",
+      "coord": [
+        40.723,
+        -74.002
+      ]
+    }
+  ]
 }

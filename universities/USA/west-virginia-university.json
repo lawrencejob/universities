@@ -1,23 +1,17 @@
 {
   "id": "west-virginia-university",
-  "name": "West Virginia University",
-  "shortName": "WVU",
-  "web": "https://wvu.edu",
-  "founded": "1867",
-  "approximatePopulaton": 27597,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.63613,
-    -79.95592
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Morgantown, WV",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "West Virginia University",
+  "address": "PO Box 6201\nMorgantown\nWV\n26506",
+  "city": "geon:4815352",
+  "coord": [
+    39.634371,
+    -79.954391
+  ],
+  "web": "www.wvu.edu/",
+  "system": "wvhepc-154080",
+  "references": [
+    "usunitid:238032",
+    "opeid:00382700"
+  ]
 }

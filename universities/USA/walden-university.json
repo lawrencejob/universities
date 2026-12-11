@@ -1,0 +1,17 @@
+{
+  "id": "walden-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Walden University",
+  "address": "100 Washington Avenue South, Suite 900\nMinneapolis\nMN\n55401",
+  "city": "geon:5037649",
+  "coord": [
+    44.98125,
+    -93.265738
+  ],
+  "web": "www.waldenu.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:125231",
+    "opeid:02504200"
+  ]
+}

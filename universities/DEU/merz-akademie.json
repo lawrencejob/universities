@@ -1,0 +1,21 @@
+{
+  "id": "merz-akademie",
+  "name": "Merz Akademie",
+  "nameLocal": "Merz Akademie Hochschule für Gestaltung, Kunst und Medien, Stuttgart (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Stuttgart\n70190",
+  "city": "geon:2825297",
+  "region": "eunuts3:DE111",
+  "coord": [
+    48.789434,
+    9.209595
+  ],
+  "founded": "1918",
+  "web": "http://www.merz-akademie.de",
+  "references": [
+    "eter:DE0216",
+    "ror:https://ror.org/0167r2g29",
+    "whed:IAU-011576"
+  ],
+  "approximatePopulation": 249
+}

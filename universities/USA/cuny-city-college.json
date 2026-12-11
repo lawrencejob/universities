@@ -1,0 +1,23 @@
+{
+  "id": "cuny-city-college",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY City College",
+  "address": "160 Convent Ave\nNew York\nNY\n10031",
+  "city": "geon:5128581",
+  "coord": [
+    40.819846,
+    -73.948542
+  ],
+  "alternativeNames": [
+    "City",
+    "City College",
+    "CCNY",
+    "City College of New York"
+  ],
+  "web": "www.ccny.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190567",
+    "opeid:00268800"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "millersville-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "Millersville University of Pennsylvania",
+  "address": "1 South George Street, Lyle Hall\nMillersville\nPA\n17551-0302",
+  "city": "geon:4559685",
+  "coord": [
+    40.000337,
+    -76.357381
+  ],
+  "web": "www.millersville.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:214041",
+    "opeid:00332500"
+  ]
+}

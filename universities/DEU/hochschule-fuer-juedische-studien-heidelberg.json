@@ -1,0 +1,22 @@
+{
+  "id": "hochschule-fuer-juedische-studien-heidelberg",
+  "name": "Hochschule für jüdische Studien Heidelberg",
+  "nameLocal": "Hochschule für jüdische Studien Heidelberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Heidelberg\n69117",
+  "city": "geon:2907911",
+  "region": "eunuts3:DE125",
+  "coord": [
+    49.410019,
+    8.701641
+  ],
+  "founded": "1979",
+  "web": "http://www.hfjs.eu/profile/index.html",
+  "references": [
+    "eter:DE0015",
+    "ror:https://ror.org/052gzq419",
+    "whed:IAU-019340-007402"
+  ],
+  "approximatePopulation": 89,
+  "shortName": "HfJS"
+}

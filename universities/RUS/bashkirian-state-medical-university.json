@@ -4,7 +4,7 @@
   "shortName": "BSMU",
   "web": "https://bashgmu.ru",
   "founded": "1932",
-  "approximatePopulaton": 7673,
+  "approximatePopulation": 7673,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:479561"
 }

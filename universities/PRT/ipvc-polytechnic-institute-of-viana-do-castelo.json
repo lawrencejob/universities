@@ -1,0 +1,22 @@
+{
+  "id": "ipvc-polytechnic-institute-of-viana-do-castelo",
+  "name": "IPVC - Polytechnic Institute of Viana do Castelo",
+  "nameLocal": "Instituto Politécnico de Viana do Castelo",
+  "countryIsoAlpha3": "PRT",
+  "address": "Viana do Castelo\n4901-909",
+  "city": "geon:2732773",
+  "region": "eunuts3:PT111",
+  "coord": [
+    41.6920361111111,
+    -8.8346416666667
+  ],
+  "founded": "1980",
+  "web": "http://www.ipvc.pt",
+  "references": [
+    "eter:PT0029",
+    "ror:https://ror.org/03w6kry90",
+    "whed:IAU-008818"
+  ],
+  "approximatePopulation": 4843,
+  "shortName": "IPVC"
+}

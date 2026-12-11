@@ -1,0 +1,19 @@
+{
+  "id": "oakwood-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oakwood University",
+  "address": "7000 Adventist Blvd NW\nHuntsville\nAL\n35896",
+  "city": "geon:4068590",
+  "coord": [
+    34.756344,
+    -86.652705
+  ],
+  "alternativeNames": [
+    "OU"
+  ],
+  "web": "https://www2.oakwood.edu/",
+  "references": [
+    "usunitid:101912",
+    "opeid:00103300"
+  ]
+}

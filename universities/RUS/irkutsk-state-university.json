@@ -4,7 +4,7 @@
   "shortName": "ISU",
   "web": "https://isu.ru",
   "founded": "1918",
-  "approximatePopulaton": 12577,
+  "approximatePopulation": 12577,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:2023469"
 }

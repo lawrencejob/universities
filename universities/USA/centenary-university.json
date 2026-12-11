@@ -1,0 +1,16 @@
+{
+  "id": "centenary-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Centenary University",
+  "address": "400 Jefferson St\nHackettstown\nNJ\n07840",
+  "city": "geon:5098745",
+  "coord": [
+    40.84764,
+    -74.833644
+  ],
+  "web": "www.centenaryuniversity.edu/",
+  "references": [
+    "usunitid:183974",
+    "opeid:00259900"
+  ]
+}

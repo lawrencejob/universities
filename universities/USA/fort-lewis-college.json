@@ -1,0 +1,19 @@
+{
+  "id": "fort-lewis-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Fort Lewis College",
+  "address": "1000 Rim Drive\nDurango\nCO\n81301-3999",
+  "city": "geon:5420241",
+  "coord": [
+    37.275939,
+    -107.867422
+  ],
+  "alternativeNames": [
+    "FLC"
+  ],
+  "web": "fortlewis.edu/",
+  "references": [
+    "usunitid:127185",
+    "opeid:00135300"
+  ]
+}

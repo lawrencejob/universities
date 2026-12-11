@@ -1,0 +1,22 @@
+{
+  "id": "university-of-music-saarbruecken",
+  "name": "University of Music Saarbrücken",
+  "nameLocal": "Hochschule für Musik, Saarbrücken",
+  "countryIsoAlpha3": "DEU",
+  "address": "Saarbrücken\n66111",
+  "city": "geon:2842647",
+  "region": "eunuts3:DEC01",
+  "coord": [
+    49.230235,
+    6.99785
+  ],
+  "founded": "1947",
+  "web": "http://www.hfm.saarland.de",
+  "references": [
+    "eter:DE0172",
+    "ror:https://ror.org/029r33q13",
+    "whed:IAU-007418"
+  ],
+  "approximatePopulation": 461,
+  "shortName": "HFM"
+}

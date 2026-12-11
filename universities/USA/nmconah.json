@@ -1,0 +1,20 @@
+{
+  "id": "nmconah",
+  "countryIsoAlpha3": "USA",
+  "name": "Nebraska Methodist College of Nursing & Allied Health",
+  "address": "720 North 87th Street\nOmaha\nNE\n68114-2852",
+  "city": "geon:5074472",
+  "coord": [
+    41.265973,
+    -96.048511
+  ],
+  "alternativeNames": [
+    "Nebraska Methodist College"
+  ],
+  "web": "www.methodistcollege.edu/",
+  "system": "methodist-health-system-200890",
+  "references": [
+    "usunitid:181297",
+    "opeid:00640400"
+  ]
+}

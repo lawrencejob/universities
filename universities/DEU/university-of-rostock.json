@@ -1,0 +1,21 @@
+{
+  "id": "university-of-rostock",
+  "name": "University of Rostock",
+  "nameLocal": "Universität Rostock",
+  "countryIsoAlpha3": "DEU",
+  "address": "Rostock\n18055",
+  "city": "geon:2844588",
+  "region": "eunuts3:DE803",
+  "coord": [
+    54.087949,
+    12.133259
+  ],
+  "founded": "1419",
+  "web": "http://www.uni-rostock.de",
+  "references": [
+    "eter:DE0056",
+    "ror:https://ror.org/03zdwsf69",
+    "whed:IAU-019364"
+  ],
+  "approximatePopulation": 11661
+}

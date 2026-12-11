@@ -1,0 +1,19 @@
+{
+  "id": "western-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Seminary",
+  "address": "5511 SE Hawthorne Blvd\nPortland\nOR\n97215-3367",
+  "city": "geon:5746545",
+  "coord": [
+    45.512091,
+    -122.606374
+  ],
+  "alternativeNames": [
+    "Western Seminary-San Jose  Western Seminary-Sacramento  Western Seminary-Portland"
+  ],
+  "web": "www.westernseminary.edu/",
+  "references": [
+    "usunitid:210368",
+    "opeid:00717800"
+  ]
+}

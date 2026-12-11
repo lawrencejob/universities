@@ -1,0 +1,16 @@
+{
+  "id": "missouri-valley-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Missouri Valley College",
+  "address": "500 E College St\nMarshall\nMO\n65340",
+  "city": "geon:4397211",
+  "coord": [
+    39.108522,
+    -93.190654
+  ],
+  "web": "https://www.moval.edu/",
+  "references": [
+    "usunitid:178369",
+    "opeid:00248900"
+  ]
+}

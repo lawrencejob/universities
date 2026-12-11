@@ -1,0 +1,20 @@
+{
+  "id": "bridgewater-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Bridgewater State University",
+  "address": "131 Summer Street\nBridgewater\nMA\n02325",
+  "city": "geon:4931303",
+  "coord": [
+    41.98749,
+    -70.974553
+  ],
+  "alternativeNames": [
+    "BSU",
+    "Bridgewater State"
+  ],
+  "web": "www.bridgew.edu/",
+  "references": [
+    "usunitid:165024",
+    "opeid:00218300"
+  ]
+}

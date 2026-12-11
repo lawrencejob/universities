@@ -1,0 +1,19 @@
+{
+  "id": "sofia-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Sofia University",
+  "address": "1069 East Meadow Cr\nPalo Alto\nCA\n94303",
+  "city": "geon:5380748",
+  "coord": [
+    37.430325,
+    -122.10866
+  ],
+  "alternativeNames": [
+    "Institute of Transpersonal Psychology"
+  ],
+  "web": "www.sofia.edu/",
+  "references": [
+    "usunitid:110778",
+    "opeid:02267600"
+  ]
+}

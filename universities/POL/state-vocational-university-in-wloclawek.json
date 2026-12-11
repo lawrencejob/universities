@@ -1,0 +1,21 @@
+{
+  "id": "state-vocational-university-in-wloclawek",
+  "name": "State Vocational University in Włocławek",
+  "nameLocal": "Państwowa Uczelnia Zawodowa we Włocławku",
+  "countryIsoAlpha3": "POL",
+  "address": "Włocławek\n87-800",
+  "city": "geon:3081741",
+  "region": "eunuts3:PL619",
+  "coord": [
+    52.657992,
+    19.069794
+  ],
+  "founded": "2002",
+  "web": "http://www.pwsz.wloclawek.pl/",
+  "references": [
+    "eter:PL0124",
+    "ror:https://ror.org/053ya0s96",
+    "whed:IAU-013369"
+  ],
+  "approximatePopulation": 1153
+}

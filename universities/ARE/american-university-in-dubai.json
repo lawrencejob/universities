@@ -1,0 +1,23 @@
+{
+  "id": "american-university-in-dubai",
+  "name": "American University in Dubai",
+  "shortName": "AUD",
+  "web": "https://www.aud.edu",
+  "founded": "1995",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.094,
+    55.1576
+  ],
+  "city": "geon:292223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Dubai",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "college-of-european-and-regional-studies",
+  "name": "College of European and Regional Studies",
+  "nameLocal": "Vysoká škola evropských a regionálních studií, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "České Budějovice\n370 01",
+  "city": "geon:3077916",
+  "region": "eunuts3:CZ031",
+  "coord": [
+    48.972313,
+    14.479641
+  ],
+  "founded": "2003",
+  "web": "http://www.vsers.cz/",
+  "references": [
+    "eter:CZ0053"
+  ],
+  "approximatePopulation": 289,
+  "shortName": "VSER",
+  "campuses": [
+    {
+      "id": "ceske-budejovice",
+      "type": "primary",
+      "name": "České Budějovice",
+      "city": "geon:3077916",
+      "coord": [
+        48.972313,
+        14.479641
+      ],
+      "region": "eunuts3:CZ031"
+    },
+    {
+      "id": "pribram",
+      "name": "Příbram",
+      "city": "geon:3067542",
+      "region": "eunuts3:CZ020",
+      "coord": [
+        49.688079,
+        14.012841
+      ]
+    }
+  ]
+}

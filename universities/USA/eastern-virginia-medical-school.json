@@ -1,0 +1,16 @@
+{
+  "id": "eastern-virginia-medical-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Eastern Virginia Medical School",
+  "address": "700w. Olney\nNorfolk\nVA\n23507",
+  "city": "geon:4776222",
+  "coord": [
+    36.861232,
+    -76.300694
+  ],
+  "web": "www.evms.edu/",
+  "references": [
+    "usunitid:231970",
+    "opeid:01033800"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "maria-sklodowska-curie-medical-university",
+  "name": "Maria Sklodowska-Curie Medical University",
+  "nameLocal": "Uczelnia Medyczna im. Marii Skłodowskiej - Curie w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n00-136",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.297782,
+    21.03255
+  ],
+  "founded": "1997",
+  "web": "http://www.uczelniawarszawska.pl/",
+  "references": [
+    "eter:PL0183",
+    "whed:IAU-016975"
+  ],
+  "approximatePopulation": 733
+}

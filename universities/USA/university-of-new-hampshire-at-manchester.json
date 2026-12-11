@@ -1,0 +1,20 @@
+{
+  "id": "university-of-new-hampshire-at-manchester",
+  "countryIsoAlpha3": "USA",
+  "name": "University of New Hampshire at Manchester",
+  "address": "88 Commercial Street\nManchester\nNH\n03101-1113",
+  "city": "geon:5089178",
+  "coord": [
+    42.987209,
+    -71.468755
+  ],
+  "alternativeNames": [
+    "UNH Manchester"
+  ],
+  "web": "manchester.unh.edu/",
+  "system": "usonh-133020",
+  "references": [
+    "usunitid:183071",
+    "opeid:00258901"
+  ]
+}

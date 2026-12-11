@@ -1,0 +1,22 @@
+{
+  "id": "sirnak-university",
+  "name": "Şırnak University",
+  "nameLocal": "Şırnak Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Şırnak\n73000",
+  "city": "geon:300640",
+  "region": "eunuts3:TRC33",
+  "coord": [
+    37.50491,
+    42.428339
+  ],
+  "founded": "2008",
+  "web": "https://sirnak.edu.tr/tr",
+  "references": [
+    "eter:TR0094",
+    "ror:https://ror.org/01fcvkv23",
+    "whed:IAU-015462"
+  ],
+  "approximatePopulation": 3949,
+  "shortName": "SU"
+}

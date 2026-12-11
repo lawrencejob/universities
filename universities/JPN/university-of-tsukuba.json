@@ -4,7 +4,7 @@
   "shortName": "UT",
   "web": "https://tsukuba.ac.jp",
   "founded": "1973",
-  "approximatePopulaton": 16633,
+  "approximatePopulation": 16633,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:2110683"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "gettysburg-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Gettysburg College",
+  "address": "300 N Washington St\nGettysburg\nPA\n17325",
+  "city": "geon:4558183",
+  "coord": [
+    39.836597,
+    -77.236792
+  ],
+  "web": "https://www.gettysburg.edu/",
+  "references": [
+    "usunitid:212674",
+    "opeid:00326800"
+  ]
+}

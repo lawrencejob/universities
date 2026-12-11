@@ -1,0 +1,45 @@
+{
+  "id": "university-of-economics-prague",
+  "name": "University of Economics, Prague",
+  "nameLocal": "Vysoká škola ekonomická v Praze",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n130 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.08421,
+    14.441195
+  ],
+  "founded": "1953",
+  "web": "http://www.vse.cz/",
+  "references": [
+    "eter:CZ0020",
+    "ror:https://ror.org/029ecwj92",
+    "whed:IAU-021076"
+  ],
+  "approximatePopulation": 13249,
+  "shortName": "VSE",
+  "campuses": [
+    {
+      "id": "prague",
+      "type": "primary",
+      "name": "Prague",
+      "city": "geon:3067696",
+      "coord": [
+        50.08421,
+        14.441195
+      ],
+      "region": "eunuts3:CZ010"
+    },
+    {
+      "id": "prague2",
+      "name": "Prague",
+      "city": "geon:3067696",
+      "region": "eunuts3:CZ042",
+      "coord": [
+        50.020382,
+        14.492369
+      ]
+    }
+  ]
+}

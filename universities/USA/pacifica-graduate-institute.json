@@ -1,0 +1,16 @@
+{
+  "id": "pacifica-graduate-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacifica Graduate Institute",
+  "address": "249 Lambert Rd\nCarpinteria\nCA\n93013",
+  "city": "geon:5334423",
+  "coord": [
+    34.420881,
+    -119.580414
+  ],
+  "web": "www.pacifica.edu/",
+  "references": [
+    "usunitid:115746",
+    "opeid:03126800"
+  ]
+}

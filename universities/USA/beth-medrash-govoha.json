@@ -1,0 +1,16 @@
+{
+  "id": "beth-medrash-govoha",
+  "countryIsoAlpha3": "USA",
+  "name": "Beth Medrash Govoha",
+  "address": "617 6th St\nLakewood\nNJ\n08701-2754",
+  "city": "geon:5100280",
+  "coord": [
+    40.095672,
+    -74.221328
+  ],
+  "web": "yeshivanotices.org/",
+  "references": [
+    "usunitid:183804",
+    "opeid:00794700"
+  ]
+}

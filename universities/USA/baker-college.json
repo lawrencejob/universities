@@ -1,0 +1,17 @@
+{
+  "id": "baker-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Baker College",
+  "address": "1020 S Washington St\nOwosso\nMI\n48867",
+  "city": "geon:5004792",
+  "coord": [
+    42.984804,
+    -84.172404
+  ],
+  "web": "www.baker.edu/",
+  "system": "baker-college-system-200140",
+  "references": [
+    "usunitid:168847",
+    "opeid:00467300"
+  ]
+}

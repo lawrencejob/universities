@@ -1,0 +1,55 @@
+{
+  "id": "transnational-university-limburg",
+  "name": "Transnational University Limburg",
+  "nameLocal": "Transnationale Universiteit Limburg",
+  "countryIsoAlpha3": "NLD",
+  "address": "Maastricht\n6211 LK",
+  "city": "geon:2751283",
+  "region": "eunuts3:NL423",
+  "coord": [
+    50.847142,
+    5.686402
+  ],
+  "founded": "2001",
+  "web": "https://tul.edu/",
+  "references": [
+    "eter:NL0067"
+  ],
+  "approximatePopulation": 506,
+  "shortName": "tUL",
+  "campuses": [
+    {
+      "id": "maastricht",
+      "type": "primary",
+      "name": "Maastricht",
+      "city": "geon:2751283",
+      "coord": [
+        50.847142,
+        5.686402
+      ],
+      "region": "eunuts3:NL423"
+    },
+    {
+      "id": "diepenbeek",
+      "name": "Diepenbeek",
+      "city": "geon:2799412",
+      "country": "BEL",
+      "region": "eunuts3:BE224",
+      "coord": [
+        50.908246,
+        5.406091
+      ]
+    },
+    {
+      "id": "hasselt",
+      "name": "Hasselt",
+      "city": "geon:2796491",
+      "country": "BEL",
+      "region": "eunuts3:BE224",
+      "coord": [
+        50.93346,
+        5.3419586
+      ]
+    }
+  ]
+}

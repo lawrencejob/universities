@@ -1,0 +1,19 @@
+{
+  "id": "spertus-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Spertus College",
+  "address": "610 S Michigan Ave\nChicago\nIL\n60605",
+  "city": "geon:4887398",
+  "coord": [
+    41.873881,
+    -87.624785
+  ],
+  "alternativeNames": [
+    "Spertus Institute of Jewish Studies  Spertus Institute for Jewish Learning and Leadership"
+  ],
+  "web": "www.spertus.edu/",
+  "references": [
+    "usunitid:148982",
+    "opeid:00166300"
+  ]
+}

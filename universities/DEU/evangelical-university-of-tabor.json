@@ -1,0 +1,20 @@
+{
+  "id": "evangelical-university-of-tabor",
+  "name": "Evangelical University of Tabor",
+  "nameLocal": "Evangelische Hochschule Tabor",
+  "countryIsoAlpha3": "DEU",
+  "address": "Marburg\n35039",
+  "city": "geon:2873759",
+  "region": "eunuts3:DE724",
+  "coord": [
+    50.819971,
+    8.784256
+  ],
+  "founded": "2009",
+  "web": "https://www.eh-tabor.de/de",
+  "references": [
+    "eter:DE0892",
+    "whed:IAU-023094"
+  ],
+  "approximatePopulation": 208
+}

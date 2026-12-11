@@ -1,23 +1,22 @@
 {
   "id": "university-of-zurich",
   "name": "University of Zurich",
-  "shortName": "UZH",
-  "web": "https://uzh.ch",
-  "founded": "1833",
-  "approximatePopulaton": 23281,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    47.3742,
-    8.5512
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universität Zürich",
   "countryIsoAlpha3": "CHE",
-  "nearestCity": "Zurich",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Zurich\n8006",
+  "city": "geon:2657896",
+  "region": "eunuts3:CH040",
+  "coord": [
+    47.374327,
+    8.550979
+  ],
+  "founded": "1833",
+  "web": "http://www.uzh.ch",
+  "references": [
+    "eter:CH0009",
+    "ror:https://ror.org/02crff812",
+    "whed:IAU-019377"
+  ],
+  "approximatePopulation": 23037,
+  "shortName": "UZH"
 }

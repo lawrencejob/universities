@@ -1,0 +1,74 @@
+{
+  "id": "ionian-university",
+  "name": "Ionian University",
+  "nameLocal": "Iόνιο Πανεπιστήμιο",
+  "countryIsoAlpha3": "GRC",
+  "address": "Kerkyra\n49100",
+  "city": "geon:2463679",
+  "region": "eunuts3:EL622",
+  "coord": [
+    39.621036,
+    19.923885
+  ],
+  "founded": "1984",
+  "web": "http://www.ionio.gr/central/",
+  "references": [
+    "eter:GR0019",
+    "whed:IAU-009603"
+  ],
+  "approximatePopulation": 7999,
+  "shortName": "ΙΟΝΙΟ",
+  "campuses": [
+    {
+      "id": "kerkyra",
+      "type": "primary",
+      "name": "Kerkyra",
+      "city": "geon:2463679",
+      "coord": [
+        39.621036,
+        19.923885
+      ],
+      "region": "eunuts3:EL622"
+    },
+    {
+      "id": "athens",
+      "name": "Athens",
+      "city": "geon:264371",
+      "region": "eunuts3:EL303",
+      "coord": [
+        37.983339,
+        23.756545
+      ]
+    },
+    {
+      "id": "lefkada",
+      "name": "Lefkada",
+      "city": "geon:258438",
+      "region": "eunuts3:EL624",
+      "coord": [
+        38.825844,
+        20.711828
+      ]
+    },
+    {
+      "id": "zakinthos",
+      "name": "Zakinthos",
+      "city": "geon:251280",
+      "region": "eunuts3:EL621",
+      "coord": [
+        37.765865,
+        20.902663
+      ]
+    },
+    {
+      "id": "kefalonia",
+      "name": "Kefalonia",
+      "city": "geon:264668",
+      "region": "eunuts3:EL623",
+      "coord": [
+        38.180483,
+        20.485624
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "rabbinical-college-of-ohr-shimon-yisroel",
+  "countryIsoAlpha3": "USA",
+  "name": "Rabbinical College of Ohr Shimon Yisroel",
+  "address": "215-217 Hewes St\nBrooklyn\nNY\n11211",
+  "city": "geon:5128581",
+  "coord": [
+    40.704389,
+    -73.956772
+  ],
+  "web": "https://ohr-sy.com/",
+  "references": [
+    "usunitid:405854",
+    "opeid:03129200"
+  ]
+}

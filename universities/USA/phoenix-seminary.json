@@ -1,0 +1,16 @@
+{
+  "id": "phoenix-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Phoenix Seminary",
+  "address": "7901 E. Shea Blvd.\nScottsdale\nAZ\n85260",
+  "city": "geon:5313457",
+  "coord": [
+    33.581645,
+    -111.910665
+  ],
+  "web": "www.ps.edu/",
+  "references": [
+    "usunitid:381459",
+    "opeid:03478400"
+  ]
+}

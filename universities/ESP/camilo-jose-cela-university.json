@@ -1,0 +1,22 @@
+{
+  "id": "camilo-jose-cela-university",
+  "name": "Camilo José Cela University",
+  "nameLocal": "Universidad Camilo José Cela",
+  "countryIsoAlpha3": "ESP",
+  "address": "Villanueva de la Cañada\n28692",
+  "city": "geon:3105247",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.472496,
+    -3.940356
+  ],
+  "founded": "2000",
+  "web": "http://www.ucjc.edu",
+  "references": [
+    "eter:ES0052",
+    "ror:https://ror.org/03f6h9044",
+    "whed:IAU-017262"
+  ],
+  "approximatePopulation": 11558,
+  "shortName": "UCJC"
+}

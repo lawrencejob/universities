@@ -1,0 +1,21 @@
+{
+  "id": "digipen-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "DigiPen Institute of Technology",
+  "address": "9931 Willows Rd NE\nRedmond\nWA\n98052",
+  "city": "geon:5808079",
+  "coord": [
+    47.68871,
+    -122.150603
+  ],
+  "alternativeNames": [
+    "DIT",
+    "DigiPen",
+    ""
+  ],
+  "web": "https://www.digipen.edu/",
+  "references": [
+    "usunitid:443410",
+    "opeid:03724300"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "florida-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida State University",
+  "address": "222 S. Copeland Street\nTallahassee\nFL\n32306-1037",
+  "city": "geon:4174715",
+  "coord": [
+    30.440756,
+    -84.291921
+  ],
+  "alternativeNames": [
+    "Florida State",
+    "F.S.U.",
+    "FSU",
+    "F. S. U.",
+    "Fla. State University",
+    "Fla. State",
+    "Fl State University",
+    "Fl State",
+    "FL State University",
+    "FL State",
+    "Seminoles",
+    "Noles",
+    "Florida State Seminoles",
+    "Florida State University Seminoles",
+    "Fl. State",
+    "Fl. State University",
+    "The Florida State University",
+    "Floridia State University",
+    "Florda State University",
+    "Florida State Univerisity",
+    "Flordia State University",
+    "Florida State Unversity",
+    ""
+  ],
+  "web": "https://www.fsu.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:134097",
+    "opeid:00148900"
+  ]
+}

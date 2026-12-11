@@ -1,23 +1,23 @@
 {
   "id": "michigan-state-university",
-  "name": "Michigan State University",
-  "shortName": "MSU",
-  "web": "https://msu.edu",
-  "founded": "1855",
-  "approximatePopulaton": 45678,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.7019,
-    -84.48216
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "East Lansing, MI",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Michigan State University",
+  "address": " \nEast Lansing\nMI\n48824-1046",
+  "city": "geon:4998830",
+  "coord": [
+    42.73212,
+    -84.476111
+  ],
+  "alternativeNames": [
+    "MSU",
+    "Spartans",
+    "MI State University",
+    "State",
+    "MI State U"
+  ],
+  "web": "https://www.msu.edu/",
+  "references": [
+    "usunitid:171100",
+    "opeid:00229000"
+  ]
 }

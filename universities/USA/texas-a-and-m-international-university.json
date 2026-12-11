@@ -1,0 +1,17 @@
+{
+  "id": "texas-a-and-m-international-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas A & M International University",
+  "address": "5201 University Blvd\nLaredo\nTX\n78041-1900",
+  "city": "geon:4705349",
+  "coord": [
+    27.571172,
+    -99.436043
+  ],
+  "web": "www.tamiu.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:226152",
+    "opeid:00965100"
+  ]
+}

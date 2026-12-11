@@ -1,0 +1,20 @@
+{
+  "id": "east-stroudsburg-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "East Stroudsburg University of Pennsylvania",
+  "address": "200 Prospect Street\nEast Stroudsburg\nPA\n18301-2999",
+  "city": "geon:5188075",
+  "coord": [
+    40.99599,
+    -75.173905
+  ],
+  "alternativeNames": [
+    "East Stroudsburg University"
+  ],
+  "web": "https://www.esu.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:212115",
+    "opeid:00332000"
+  ]
+}

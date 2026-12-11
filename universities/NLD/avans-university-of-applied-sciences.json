@@ -1,0 +1,54 @@
+{
+  "id": "avans-university-of-applied-sciences",
+  "name": "AVANS University of Applied Sciences",
+  "nameLocal": "Avans Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "Breda\n4818 CR",
+  "city": "geon:2758401",
+  "region": "eunuts3:NL411",
+  "coord": [
+    51.584534,
+    4.794808
+  ],
+  "founded": "2004",
+  "web": "http://www.avans.nl/",
+  "references": [
+    "eter:NL0023",
+    "ror:https://ror.org/015d5s513",
+    "whed:IAU-001308"
+  ],
+  "approximatePopulation": 34818,
+  "campuses": [
+    {
+      "id": "breda",
+      "type": "primary",
+      "name": "Breda",
+      "city": "geon:2758401",
+      "coord": [
+        51.584534,
+        4.794808
+      ],
+      "region": "eunuts3:NL411"
+    },
+    {
+      "id": "tilburg",
+      "name": "Tilburg",
+      "city": "geon:2746301",
+      "region": "eunuts3:NL412",
+      "coord": [
+        51.561882,
+        5.057502
+      ]
+    },
+    {
+      "id": "s-hertogenbosch",
+      "name": "’s-Hertogenbosch",
+      "city": "geon:2747351",
+      "region": "eunuts3:NL413",
+      "coord": [
+        51.702151,
+        5.322051
+      ]
+    }
+  ]
+}

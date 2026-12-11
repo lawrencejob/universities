@@ -1,0 +1,27 @@
+{
+  "id": "lsuhscs",
+  "countryIsoAlpha3": "USA",
+  "name": "Louisiana State University Health Sciences Center-Shreveport",
+  "address": "1501 Kings Hwy\nShreveport\nLA\n71103",
+  "city": "geon:4341513",
+  "coord": [
+    32.480683,
+    -93.761018
+  ],
+  "alternativeNames": [
+    "LSUHSC-S",
+    "LSU Health Sciences Center-Shreveport",
+    "LSU Health Sciences Center - Shreveport",
+    "LSU Health Sciences Center in Shreveport",
+    "LSU Health Sciences Center at Shreveport",
+    "Louisiana State University Health Sciences Center at Shreveport",
+    "Louisiana State University Health Sciences Center in Shreveport",
+    "LSU Health Shreveport"
+  ],
+  "web": "www.lsuhs.edu/",
+  "system": "lsus-122020",
+  "references": [
+    "usunitid:435000",
+    "opeid:00806700"
+  ]
+}

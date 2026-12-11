@@ -1,0 +1,19 @@
+{
+  "id": "southern-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern Wesleyan University",
+  "address": "907 Wesleyan Drive\nCentral\nSC\n29630-1020",
+  "city": "geon:4574153",
+  "coord": [
+    34.728068,
+    -82.761586
+  ],
+  "alternativeNames": [
+    "SWU"
+  ],
+  "web": "www.swu.edu/",
+  "references": [
+    "usunitid:217776",
+    "opeid:00342200"
+  ]
+}

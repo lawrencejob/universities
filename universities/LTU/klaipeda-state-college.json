@@ -1,0 +1,21 @@
+{
+  "id": "klaipeda-state-college",
+  "name": "Klaipeda State College",
+  "nameLocal": "Klaipedos valstybine kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Klaipeda\n91274",
+  "city": "geon:598098",
+  "region": "eunuts3:LT023",
+  "coord": [
+    55.72701,
+    21.172778
+  ],
+  "founded": "2009",
+  "web": "http://www.kvk.lt",
+  "references": [
+    "eter:LT0025",
+    "ror:https://ror.org/027sdcz20"
+  ],
+  "approximatePopulation": 2576,
+  "shortName": "KVK"
+}

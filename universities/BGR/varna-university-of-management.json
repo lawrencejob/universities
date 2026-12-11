@@ -1,0 +1,45 @@
+{
+  "id": "varna-university-of-management",
+  "name": "Varna University of Management",
+  "nameLocal": "Висше училище по мениджмънт",
+  "countryIsoAlpha3": "BGR",
+  "address": "Dobrich\n9300",
+  "city": "geon:726050",
+  "region": "eunuts3:BG332",
+  "coord": [
+    43.211943,
+    27.909173
+  ],
+  "founded": "1999",
+  "web": "https://vum.bg",
+  "references": [
+    "eter:BG0015",
+    "ror:https://ror.org/01xaxtt28",
+    "whed:IAU-024480"
+  ],
+  "approximatePopulation": 328,
+  "shortName": "VUM",
+  "campuses": [
+    {
+      "id": "dobrich",
+      "type": "primary",
+      "name": "Dobrich",
+      "city": "geon:726418",
+      "coord": [
+        43.211943,
+        27.909173
+      ],
+      "region": "eunuts3:BG332"
+    },
+    {
+      "id": "varna",
+      "name": "Varna",
+      "city": "geon:726050",
+      "region": "eunuts3:BG331",
+      "coord": [
+        43.211927,
+        27.909178
+      ]
+    }
+  ]
+}

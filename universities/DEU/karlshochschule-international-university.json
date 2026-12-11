@@ -1,0 +1,21 @@
+{
+  "id": "karlshochschule-international-university",
+  "name": "Karlshochschule International University",
+  "nameLocal": "Karlshochschule International University, Karlsruhe (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Karlsruhe\n76133",
+  "city": "geon:2892794",
+  "region": "eunuts3:DE122",
+  "coord": [
+    49.006573,
+    8.394455
+  ],
+  "founded": "1978",
+  "web": "http://www.karlshochschule.de",
+  "references": [
+    "eter:DE0211",
+    "ror:https://ror.org/03yjyed28",
+    "whed:IAU-010147"
+  ],
+  "approximatePopulation": 474
+}

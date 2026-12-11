@@ -1,0 +1,20 @@
+{
+  "id": "faofaoruofa",
+  "name": "Free Academy of fine arts of ROMA \"Rome University of Fine Arts\"",
+  "nameLocal": "Accademia delle Belle Arti legalmente riconosciuta di ROMA \"Rome University of Fine Arts\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00199",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.922491,
+    12.504913
+  ],
+  "founded": "1998",
+  "web": "http://www.unirufa.it",
+  "references": [
+    "eter:IT0131"
+  ],
+  "approximatePopulation": 925,
+  "shortName": "RUFA"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "francis-marion-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Francis Marion University",
+  "address": "4822 East Palmetto Street\nFlorence\nSC\n29506",
+  "city": "geon:4578737",
+  "coord": [
+    34.189777,
+    -79.652854
+  ],
+  "web": "www.fmarion.edu/",
+  "references": [
+    "usunitid:218061",
+    "opeid:00922600"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "baskent-university",
+  "name": "Başkent University",
+  "nameLocal": "Başkent Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06790",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.887742,
+    32.654259
+  ],
+  "founded": "1994",
+  "web": "https://www.baskent.edu.tr/english/",
+  "references": [
+    "eter:TR0110",
+    "ror:https://ror.org/02v9bqx10",
+    "whed:IAU-001505"
+  ],
+  "approximatePopulation": 16896
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-murcia",
+  "name": "University of Murcia",
+  "nameLocal": "Universidad de Murcia",
+  "countryIsoAlpha3": "ESP",
+  "address": "Murcia\n30003",
+  "city": "geon:2513416",
+  "region": "eunuts3:ES620",
+  "coord": [
+    37.982477,
+    -1.127169
+  ],
+  "founded": "1915",
+  "web": "http://www.um.es",
+  "references": [
+    "eter:ES0043",
+    "ror:https://ror.org/03p3aeb86",
+    "whed:IAU-017546"
+  ],
+  "approximatePopulation": 30137,
+  "shortName": "UMU"
+}

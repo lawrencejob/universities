@@ -1,0 +1,16 @@
+{
+  "id": "uta-mesivta-of-kiryas-joel",
+  "countryIsoAlpha3": "USA",
+  "name": "Uta Mesivta of Kiryas Joel",
+  "address": "48 Bakertown Rd Suite 501\nMonroe\nNY\n10950",
+  "city": "geon:5127302",
+  "coord": [
+    41.333864,
+    -74.161179
+  ],
+  "web": "utam.edu/",
+  "references": [
+    "usunitid:446604",
+    "opeid:03802300"
+  ]
+}

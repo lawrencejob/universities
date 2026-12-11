@@ -1,23 +1,22 @@
 {
   "id": "university-of-geneva",
   "name": "University of Geneva",
-  "shortName": "UG",
-  "web": "https://unige.ch",
-  "founded": "1559",
-  "approximatePopulaton": 17271,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    46.19944,
-    6.14507
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Université de Genève",
   "countryIsoAlpha3": "CHE",
-  "nearestCity": "Geneva",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Geneva\n1211",
+  "city": "geon:2660646",
+  "region": "eunuts3:CH013",
+  "coord": [
+    46.199647,
+    6.142225
+  ],
+  "founded": "1835",
+  "web": "http://www.unige.ch",
+  "references": [
+    "eter:CH0004",
+    "ror:https://ror.org/01swzsf04",
+    "whed:IAU-019587"
+  ],
+  "approximatePopulation": 16459,
+  "shortName": "UNIGE"
 }

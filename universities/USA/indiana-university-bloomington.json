@@ -1,0 +1,21 @@
+{
+  "id": "indiana-university-bloomington",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana University-Bloomington",
+  "address": "107 South Indiana Ave.\nBloomington\nIN\n47405-7000",
+  "city": "geon:4254679",
+  "coord": [
+    39.16609,
+    -86.526559
+  ],
+  "alternativeNames": [
+    "IUB",
+    "IU Bloomington"
+  ],
+  "web": "www.indiana.edu/",
+  "system": "indiana-university-118020",
+  "references": [
+    "usunitid:151351",
+    "opeid:00180900"
+  ]
+}

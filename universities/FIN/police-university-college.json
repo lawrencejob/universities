@@ -1,0 +1,20 @@
+{
+  "id": "police-university-college",
+  "name": "Police University college",
+  "nameLocal": "Poliisiammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Tampere\n33721",
+  "city": "geon:634963",
+  "region": "eunuts3:FI197",
+  "coord": [
+    61.452499,
+    23.852862
+  ],
+  "founded": "1986",
+  "web": "http://www.polamk.fi/en",
+  "references": [
+    "eter:FI0557",
+    "ror:https://ror.org/04wkq2s46"
+  ],
+  "approximatePopulation": 1114
+}

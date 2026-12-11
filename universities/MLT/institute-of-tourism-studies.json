@@ -1,0 +1,44 @@
+{
+  "id": "institute-of-tourism-studies",
+  "name": "Institute of Tourism Studies",
+  "nameLocal": "Institute of Tourism Studies",
+  "countryIsoAlpha3": "MLT",
+  "address": "Luqa\nLQA 9023",
+  "city": "geon:2562788",
+  "region": "eunuts3:MT001",
+  "coord": [
+    35.8516923,
+    14.4221483
+  ],
+  "founded": "1987",
+  "web": "http://www.its.edu.mt/",
+  "references": [
+    "eter:MT0003",
+    "whed:IAU-008401"
+  ],
+  "approximatePopulation": 293,
+  "shortName": "ITS",
+  "campuses": [
+    {
+      "id": "luqa",
+      "type": "primary",
+      "name": "Luqa",
+      "city": "geon:2562788",
+      "coord": [
+        35.8516923,
+        14.4221483
+      ],
+      "region": "eunuts3:MT001"
+    },
+    {
+      "id": "qala",
+      "name": "Qala",
+      "city": "geon:8337342",
+      "region": "eunuts3:MT002",
+      "coord": [
+        36.0353275,
+        14.2392988
+      ]
+    }
+  ]
+}

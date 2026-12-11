@@ -1,0 +1,16 @@
+{
+  "id": "college-of-the-florida-keys",
+  "countryIsoAlpha3": "USA",
+  "name": "The College of the Florida Keys",
+  "address": "5901 College Rd\nKey West\nFL\n33040",
+  "city": "geon:4160812",
+  "coord": [
+    24.582748,
+    -81.74446
+  ],
+  "web": "https://www.cfk.edu/",
+  "references": [
+    "usunitid:133960",
+    "opeid:00148500"
+  ]
+}

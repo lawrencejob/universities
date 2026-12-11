@@ -1,0 +1,17 @@
+{
+  "id": "cypress-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Cypress College",
+  "address": "9200 Valley View\nCypress\nCA\n90630-5897",
+  "city": "geon:5341256",
+  "coord": [
+    33.82833,
+    -118.025143
+  ],
+  "web": "www.cypresscollege.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:113236",
+    "opeid:00119300"
+  ]
+}

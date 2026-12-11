@@ -1,23 +1,45 @@
 {
   "id": "university-of-valencia",
   "name": "University of Valencia",
-  "shortName": "UV",
-  "web": "https://uv.es",
-  "founded": "1499",
-  "approximatePopulaton": 49822,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.47933,
-    -0.35936
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universitat de València (Estudi General)",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Valencia, Valencian Community",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "València\n46010",
+  "city": "geon:2509954",
+  "region": "eunuts3:ES523",
+  "coord": [
+    39.479612,
+    -0.364345
+  ],
+  "founded": "1500",
+  "web": "http://www.uv.es",
+  "references": [
+    "eter:ES0028",
+    "ror:https://ror.org/043nxc105",
+    "whed:IAU-019325"
+  ],
+  "approximatePopulation": 44059,
+  "shortName": "UV",
+  "campuses": [
+    {
+      "id": "valencia",
+      "type": "primary",
+      "name": "València",
+      "city": "geon:2509954",
+      "coord": [
+        39.479612,
+        -0.364345
+      ],
+      "region": "eunuts3:ES523"
+    },
+    {
+      "id": "castello-de-la-plana",
+      "name": "Castelló de la Plana",
+      "city": "geon:2519752",
+      "region": "eunuts3:ES522",
+      "coord": [
+        39.999864,
+        -0.040248
+      ]
+    }
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "henry-ford-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Henry Ford College",
+  "address": "5101 Evergreen Rd\nDearborn\nMI\n48128-1495",
+  "city": "geon:4990510",
+  "coord": [
+    42.324639,
+    -83.236056
+  ],
+  "web": "https://www.hfcc.edu/",
+  "references": [
+    "usunitid:170240",
+    "opeid:00227000"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "idaho-college-of-osteopathic-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Idaho College of Osteopathic Medicine",
+  "address": "1401 East Central Drive\nMeridian\nID\n83642",
+  "city": "geon:5600685",
+  "coord": [
+    43.594515,
+    -116.376042
+  ],
+  "alternativeNames": [
+    "ICOM"
+  ],
+  "web": "https://www.idahocom.org/",
+  "references": [
+    "usunitid:493947"
+  ]
+}

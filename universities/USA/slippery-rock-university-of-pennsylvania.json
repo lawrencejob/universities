@@ -1,0 +1,17 @@
+{
+  "id": "slippery-rock-university-of-pennsylvania",
+  "countryIsoAlpha3": "USA",
+  "name": "Slippery Rock University of Pennsylvania",
+  "address": "1 Morrow Way\nSlippery Rock\nPA\n16057-1383",
+  "city": "Slippery Rock",
+  "coord": [
+    41.062719,
+    -80.045965
+  ],
+  "web": "https://www.sru.edu/",
+  "system": "pssohe-142050",
+  "references": [
+    "usunitid:216038",
+    "opeid:00332700"
+  ]
+}

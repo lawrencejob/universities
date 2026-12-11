@@ -4,7 +4,7 @@
   "shortName": "VyatSU",
   "web": "https://vyatsu.ru",
   "founded": "1963",
-  "approximatePopulaton": 11964,
+  "approximatePopulation": 11964,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:548408"
 }

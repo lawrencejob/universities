@@ -1,0 +1,17 @@
+{
+  "id": "san-mateo-county-community-college-district-office",
+  "countryIsoAlpha3": "USA",
+  "name": "San Mateo County Community College District Office",
+  "address": "3401 CSM Drive\nSan Mateo\nCA\n94402",
+  "city": "geon:5392423",
+  "coord": [
+    37.531305,
+    -122.337627
+  ],
+  "web": "www.smccd.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:122782",
+    "opeid:00469700"
+  ]
+}

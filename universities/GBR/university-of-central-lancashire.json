@@ -4,14 +4,14 @@
   "shortName": "UCLan",
   "web": "https://www.uclan.ac.uk",
   "founded": "1992",
-  "approximatePopulaton": 18685,
+  "approximatePopulation": 18685,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     53.7619,
     -2.70844
   ],
-  "city": "preston",
+  "city": "geon:2639912",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Preston\nLancashire\nPR1 2HE\nUnited Kingdom",
   "email": "cenquiries@uclan.ac.uk",
-  "UKPRN": "10007141"
+  "references": [
+    "ukprn:10007141"
+  ]
 }

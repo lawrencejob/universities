@@ -1,0 +1,22 @@
+{
+  "id": "lithuanian-university-of-health-sciences",
+  "name": "Lithuanian University of Health Sciences",
+  "nameLocal": "Lietuvos sveikatos mokslu universitetas",
+  "countryIsoAlpha3": "LTU",
+  "address": "Kaunas\n44307",
+  "city": "geon:598316",
+  "region": "eunuts3:LT022",
+  "coord": [
+    54.894327,
+    23.916604
+  ],
+  "founded": "2010",
+  "web": "http://www.lsmuni.lt",
+  "references": [
+    "eter:LT0047",
+    "ror:https://ror.org/0069bkg23",
+    "whed:IAU-010966"
+  ],
+  "approximatePopulation": null,
+  "shortName": "LSMU"
+}

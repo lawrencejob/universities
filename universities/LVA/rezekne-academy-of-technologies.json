@@ -1,0 +1,22 @@
+{
+  "id": "rezekne-academy-of-technologies",
+  "name": "Rezekne Academy of Technologies",
+  "nameLocal": "Rēzeknes Tehnoloģiju akadēmija",
+  "countryIsoAlpha3": "LVA",
+  "address": "Rezekne\nLV-4601",
+  "city": "geon:456202",
+  "region": "eunuts3:LV005",
+  "coord": [
+    56.512769,
+    27.332821
+  ],
+  "founded": "1993",
+  "web": "http://www.ru.lv",
+  "references": [
+    "eter:LV0013",
+    "ror:https://ror.org/04d6the49",
+    "whed:IAU-013926"
+  ],
+  "approximatePopulation": 1625,
+  "shortName": "RTA"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "metropolitan-university-prague",
+  "name": "Metropolitan University, Prague",
+  "nameLocal": "Metropolitní univerzita v Praze, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n100 31",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.075538,
+    14.4378
+  ],
+  "founded": "2001",
+  "web": "http://www.mup.cz/",
+  "references": [
+    "eter:CZ0039",
+    "ror:https://ror.org/01zdaff53",
+    "whed:IAU-011596"
+  ],
+  "approximatePopulation": 2922,
+  "shortName": "MUP"
+}

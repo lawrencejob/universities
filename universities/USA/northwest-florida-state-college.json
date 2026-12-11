@@ -1,0 +1,19 @@
+{
+  "id": "northwest-florida-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwest Florida State College",
+  "address": "100 College Boulevard\nNiceville\nFL\n32578-1295",
+  "city": "geon:4165995",
+  "coord": [
+    30.540017,
+    -86.47456
+  ],
+  "alternativeNames": [
+    "NWFSC"
+  ],
+  "web": "https://www.nwfsc.edu/",
+  "references": [
+    "usunitid:136233",
+    "opeid:00151000"
+  ]
+}

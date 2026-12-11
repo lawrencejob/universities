@@ -1,0 +1,77 @@
+{
+  "id": "university-of-bologna",
+  "name": "University of Bologna",
+  "nameLocal": "Università degli Studi di BOLOGNA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Bologna\n40126",
+  "city": "geon:3181928",
+  "region": "eunuts3:ITH55",
+  "coord": [
+    44.496894,
+    11.352395
+  ],
+  "founded": "1088",
+  "web": "http://www.unibo.it/",
+  "references": [
+    "eter:IT0009",
+    "ror:https://ror.org/01111rn36",
+    "whed:IAU-018814",
+    "eualliance:INT6014"
+  ],
+  "approximatePopulation": 86262,
+  "shortName": "UNIBO",
+  "campuses": [
+    {
+      "id": "bologna",
+      "type": "primary",
+      "name": "Bologna",
+      "city": "geon:3181928",
+      "coord": [
+        44.496894,
+        11.352395
+      ],
+      "region": "eunuts3:ITH55"
+    },
+    {
+      "id": "cesena",
+      "name": "Cesena",
+      "city": "geon:3178957",
+      "region": "eunuts3:ITH58",
+      "coord": [
+        44.141207,
+        12.244858
+      ]
+    },
+    {
+      "id": "ravenna",
+      "name": "Ravenna",
+      "city": "geon:3169561",
+      "region": "eunuts3:ITH57",
+      "coord": [
+        44.412802,
+        12.200322
+      ]
+    },
+    {
+      "id": "rimini",
+      "name": "Rimini",
+      "city": "geon:3169361",
+      "region": "eunuts3:ITH59",
+      "coord": [
+        44.061509,
+        12.569645
+      ]
+    },
+    {
+      "id": "buenos-aires",
+      "name": "Buenos Aires",
+      "city": "geon:3435910",
+      "country": "ARG",
+      "region": "eunuts3:a",
+      "coord": [
+        -34.596766,
+        -58.38338
+      ]
+    }
+  ]
+}

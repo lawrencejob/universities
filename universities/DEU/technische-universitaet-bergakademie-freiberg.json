@@ -1,0 +1,23 @@
+{
+  "id": "technische-universitaet-bergakademie-freiberg",
+  "name": "Technische Universität Bergakademie Freiberg",
+  "nameLocal": "Technische Universität Bergakademie Freiberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Freiberg\n09599",
+  "city": "geon:2925192",
+  "region": "eunuts3:DED43",
+  "coord": [
+    50.918158,
+    13.340861
+  ],
+  "founded": "1765",
+  "web": "http://www.tu-freiberg.de",
+  "references": [
+    "eter:DE0096",
+    "ror:https://ror.org/031vc2293",
+    "whed:IAU-016243",
+    "eualliance:INT6034"
+  ],
+  "approximatePopulation": 3482,
+  "shortName": "TUBF"
+}

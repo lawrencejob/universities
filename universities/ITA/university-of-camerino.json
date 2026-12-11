@@ -1,0 +1,45 @@
+{
+  "id": "university-of-camerino",
+  "name": "University of Camerino",
+  "nameLocal": "Università degli Studi di CAMERINO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Camerino\n62032",
+  "city": "Camerino",
+  "region": "eunuts3:ITI33",
+  "coord": [
+    43.13565,
+    13.068325
+  ],
+  "founded": "1336",
+  "web": "http://www.unicam.it",
+  "references": [
+    "eter:IT0014",
+    "ror:https://ror.org/0005w8d69",
+    "whed:IAU-018772"
+  ],
+  "approximatePopulation": 7016,
+  "shortName": "UNICAM",
+  "campuses": [
+    {
+      "id": "camerino",
+      "type": "primary",
+      "name": "Camerino",
+      "city": "Camerino",
+      "coord": [
+        43.13565,
+        13.068325
+      ],
+      "region": "eunuts3:ITI33"
+    },
+    {
+      "id": "ascoli-piceno",
+      "name": "Ascoli Piceno",
+      "city": "geon:3182749",
+      "region": "eunuts3:ITI34",
+      "coord": [
+        42.855157,
+        13.578634
+      ]
+    }
+  ]
+}

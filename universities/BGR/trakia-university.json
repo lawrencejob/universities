@@ -1,0 +1,54 @@
+{
+  "id": "trakia-university",
+  "name": "Trakia University",
+  "nameLocal": "Тракийски Университет",
+  "countryIsoAlpha3": "BGR",
+  "address": "Stara Zagora\n6000",
+  "city": "geon:726848",
+  "region": "eunuts3:BG344",
+  "coord": [
+    42.399734,
+    25.571164
+  ],
+  "founded": "1995",
+  "web": "http://www.uni-sz.bg/engl",
+  "references": [
+    "eter:BG0049",
+    "ror:https://ror.org/04p2cym91",
+    "whed:IAU-016833"
+  ],
+  "approximatePopulation": 6288,
+  "campuses": [
+    {
+      "id": "stara-zagora",
+      "type": "primary",
+      "name": "Stara Zagora",
+      "city": "geon:726848",
+      "coord": [
+        42.399734,
+        25.571164
+      ],
+      "region": "eunuts3:BG344"
+    },
+    {
+      "id": "yambol",
+      "name": "Yambol",
+      "city": "geon:725578",
+      "region": "eunuts3:BG343",
+      "coord": [
+        42.475903,
+        26.519139
+      ]
+    },
+    {
+      "id": "haskovo",
+      "name": "Haskovo",
+      "city": "geon:730435",
+      "region": "eunuts3:BG422",
+      "coord": [
+        41.93197,
+        25.562556
+      ]
+    }
+  ]
+}

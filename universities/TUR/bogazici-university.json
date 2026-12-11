@@ -1,23 +1,23 @@
 {
   "id": "bogazici-university",
-  "name": "Bogazici University",
-  "shortName": "BU",
-  "web": "https://boun.edu.tr",
-  "founded": "1971",
-  "approximatePopulaton": 13772,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.08469,
-    29.05095
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "Boğaziçi University",
+  "nameLocal": "Boğaziçi Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Istanbul",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "İstanbul\n34342",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    41.084749,
+    29.051048
+  ],
+  "founded": "1863",
+  "web": "http://www.boun.edu.tr/en-US/Index",
+  "references": [
+    "eter:TR0024",
+    "ror:https://ror.org/03z9tma90",
+    "whed:IAU-001741",
+    "eualliance:INT6039"
+  ],
+  "approximatePopulation": 14934,
+  "shortName": "Boun"
 }

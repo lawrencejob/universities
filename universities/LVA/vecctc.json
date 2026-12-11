@@ -1,0 +1,21 @@
+{
+  "id": "vecctc",
+  "name": "Vocational Education Competence Centre \"Riga Technical College\"",
+  "nameLocal": "Profesionālās izglītības kompetences centrs  \"RĪGAS TEHNISKĀ KOLEDŽA\"",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1084",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.963353,
+    24.164636
+  ],
+  "founded": "1992",
+  "web": "http://www.rtk.lv",
+  "references": [
+    "eter:LV0037",
+    "ror:https://ror.org/036zvka13"
+  ],
+  "approximatePopulation": 557,
+  "shortName": "RTK"
+}

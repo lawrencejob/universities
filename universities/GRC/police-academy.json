@@ -1,0 +1,20 @@
+{
+  "id": "police-academy",
+  "name": "Police Academy",
+  "nameLocal": "Αστυνομικη Ακαδημια",
+  "countryIsoAlpha3": "GRC",
+  "address": "Acharnes\n13671",
+  "city": "geon:264371",
+  "region": "eunuts3:EL305",
+  "coord": [
+    38.111864,
+    23.74401
+  ],
+  "founded": "1994",
+  "web": "http://www.astynomia.gr/index.php?option=ozo_content&perform=view&id=61",
+  "references": [
+    "eter:GR0062",
+    "ror:https://ror.org/05qej6276"
+  ],
+  "shortName": "ASTYNOMIA"
+}

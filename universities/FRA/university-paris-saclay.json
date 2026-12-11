@@ -1,0 +1,22 @@
+{
+  "id": "university-paris-saclay",
+  "name": "University Paris-Saclay",
+  "nameLocal": "Université Paris-saclay",
+  "countryIsoAlpha3": "FRA",
+  "address": "Gif-sur-Yvette\n91990",
+  "city": "geon:3016078",
+  "region": "eunuts3:FR104",
+  "founded": "2020",
+  "web": "https://www.universite-paris-saclay.fr/",
+  "coord": [
+    48.7081,
+    2.1613
+  ],
+  "references": [
+    "eter:FR0369",
+    "ror:https://ror.org/03xjwb503",
+    "whed:IAU-026989",
+    "eualliance:INT6010"
+  ],
+  "approximatePopulation": 35697
+}

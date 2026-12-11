@@ -1,0 +1,23 @@
+{
+  "id": "gulf-medical-university",
+  "name": "Gulf Medical University",
+  "shortName": "GMU",
+  "web": "https://www.gmu.ac.ae",
+  "founded": "1998",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.3988,
+    55.489
+  ],
+  "city": "geon:292932",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Ajman",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

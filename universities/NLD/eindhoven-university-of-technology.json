@@ -1,0 +1,23 @@
+{
+  "id": "eindhoven-university-of-technology",
+  "name": "Eindhoven University of Technology",
+  "nameLocal": "Technische Universiteit Eindhoven",
+  "countryIsoAlpha3": "NLD",
+  "address": "Eindhoven\n5612 AZ",
+  "city": "geon:2756253",
+  "region": "eunuts3:NL414",
+  "coord": [
+    51.448606,
+    5.490674
+  ],
+  "founded": "1956",
+  "web": "http://www.tue.nl/",
+  "references": [
+    "eter:NL0004",
+    "ror:https://ror.org/02c2kyt77",
+    "whed:IAU-016258",
+    "eualliance:INT6035"
+  ],
+  "approximatePopulation": 12873,
+  "shortName": "TUE"
+}

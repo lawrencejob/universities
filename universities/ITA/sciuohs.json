@@ -1,0 +1,20 @@
+{
+  "id": "sciuohs",
+  "name": "Saint Camillus International University of Health Sciences",
+  "nameLocal": "UniCamillus - Saint Camillus International University of Health Sciences",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pescara\n65123",
+  "city": "geon:3171168",
+  "region": "eunuts3:ITF13",
+  "coord": [
+    42.4747326325015,
+    14.2036360046455
+  ],
+  "founded": "2017",
+  "web": "http://www.isiadesign.pe.it",
+  "references": [
+    "eter:IT0251",
+    "ror:https://ror.org/00qvkm315"
+  ],
+  "approximatePopulation": 1683
+}

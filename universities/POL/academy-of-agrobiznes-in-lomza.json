@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-agrobiznes-in-lomza",
+  "name": "The Academy of Agrobiznes in Łomża",
+  "nameLocal": "Wyższa Szkoła Agrobiznesu w Łomży",
+  "countryIsoAlpha3": "POL",
+  "address": "Łomża\n18-402",
+  "city": "geon:766027",
+  "region": "eunuts3:PL842",
+  "coord": [
+    53.172638,
+    22.039628
+  ],
+  "founded": "1996",
+  "web": "http://www.wsa.edu.pl",
+  "references": [
+    "eter:PL0246",
+    "whed:IAU-021380"
+  ],
+  "approximatePopulation": 824,
+  "shortName": "WSA Łomża"
+}

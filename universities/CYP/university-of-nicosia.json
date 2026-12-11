@@ -1,0 +1,22 @@
+{
+  "id": "university-of-nicosia",
+  "name": "University of Nicosia",
+  "nameLocal": "Πανεπιστήμιο Λευκωσίας",
+  "countryIsoAlpha3": "CYP",
+  "address": "Nicosia\n2417",
+  "city": "geon:146268",
+  "region": "eunuts3:CY000",
+  "coord": [
+    35.165796,
+    33.314428
+  ],
+  "founded": "2007",
+  "web": "http://www.unic.ac.cy",
+  "references": [
+    "eter:CY0004",
+    "ror:https://ror.org/04v18t651",
+    "whed:IAU-020338"
+  ],
+  "approximatePopulation": 13762,
+  "shortName": "UNIC"
+}

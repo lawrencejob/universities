@@ -1,0 +1,30 @@
+{
+  "id": "collin-county-community-college-district",
+  "countryIsoAlpha3": "USA",
+  "name": "Collin County Community College District",
+  "address": "3452 Spur 399\nMcKinney\nTX\n75069",
+  "city": "geon:4710178",
+  "coord": [
+    33.16241,
+    -96.63894
+  ],
+  "alternativeNames": [
+    "Collin County Community College District",
+    "Collin County Community College",
+    "Colin County Community College District",
+    "Colin County Community College",
+    "Collin College",
+    "Colin College",
+    "Collin",
+    "Colin",
+    "CCCCD",
+    "CCCC",
+    "Quad C",
+    ""
+  ],
+  "web": "www.collin.edu/",
+  "references": [
+    "usunitid:247834",
+    "opeid:02361400"
+  ]
+}

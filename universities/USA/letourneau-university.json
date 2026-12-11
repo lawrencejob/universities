@@ -1,0 +1,16 @@
+{
+  "id": "letourneau-university",
+  "countryIsoAlpha3": "USA",
+  "name": "LeTourneau University",
+  "address": "2100 S Mobberly Ave\nLongview\nTX\n75602",
+  "city": "geon:4707814",
+  "coord": [
+    32.46632,
+    -94.726394
+  ],
+  "web": "www.letu.edu/",
+  "references": [
+    "usunitid:226231",
+    "opeid:00358400"
+  ]
+}

@@ -1,23 +1,19 @@
 {
   "id": "university-of-delaware",
-  "name": "University of Delaware",
-  "shortName": "UD",
-  "web": "https://udel.edu",
-  "founded": "1743",
-  "approximatePopulaton": 21564,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.67794,
-    -75.75062
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Newark, DE",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Delaware",
+  "address": "104 Hullihen Hall\nNewark\nDE\n19716",
+  "city": "geon:4143861",
+  "coord": [
+    39.679577,
+    -75.752822
+  ],
+  "alternativeNames": [
+    "UD"
+  ],
+  "web": "www.udel.edu/",
+  "references": [
+    "usunitid:130943",
+    "opeid:00143100"
+  ]
 }

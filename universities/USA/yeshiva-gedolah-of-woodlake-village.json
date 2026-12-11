@@ -1,0 +1,19 @@
+{
+  "id": "yeshiva-gedolah-of-woodlake-village",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Gedolah of Woodlake Village",
+  "address": "199 Joe Parker Road\nLakewood\nNJ\n08701-0000",
+  "city": "geon:5100280",
+  "coord": [
+    40.099738,
+    -74.169645
+  ],
+  "alternativeNames": [
+    "Yeshiva Ohr Zechariah"
+  ],
+  "web": "yeshivaohrzechariah.com/",
+  "references": [
+    "usunitid:493707",
+    "opeid:04279600"
+  ]
+}

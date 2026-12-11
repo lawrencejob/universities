@@ -1,0 +1,16 @@
+{
+  "id": "walsh-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Walsh University",
+  "address": "2020 East Maple St\nNorth Canton\nOH\n44720-3396",
+  "city": "geon:5164706",
+  "coord": [
+    40.873908,
+    -81.369931
+  ],
+  "web": "https://www.walsh.edu/",
+  "references": [
+    "usunitid:206437",
+    "opeid:00313500"
+  ]
+}

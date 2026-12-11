@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "london-metropolitan-university",
   "name": "London Metropolitan University",
   "shortName": "London Met",
   "web": "https://www.londonmet.ac.uk",
   "founded": "2002",
-  "approximatePopulaton": 9225,
+  "approximatePopulation": 9225,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.51464,
     -0.06603
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,31 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "holloway",
+      "name": "Holloway",
+      "city": "geon:2643743",
+      "type": "primary",
+      "coord": [
+        51.5526,
+        -0.1113
+      ]
+    },
+    {
+      "id": "aldgate",
+      "name": "Aldgate",
+      "type": "primary",
+      "city": "geon:2643743",
+      "coord": [
+        51.5153,
+        -0.0733
+      ]
+    }
+  ],
   "address": "166-220 Holloway Road\nLondon\nN7 8DB\nUnited Kingdom",
   "email": "uso@londonmet.ac.uk",
-  "UKPRN": "10004048"
+  "references": [
+    "ukprn:10004048"
+  ]
 }

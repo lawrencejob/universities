@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-la-spezia-giacomo-puccini",
+  "name": "Music Conservatory of LA SPEZIA \"Giacomo Puccini\"",
+  "nameLocal": "Conservatorio di LA SPEZIA \"Giacomo Puccini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "La Spezia\n19121",
+  "city": "geon:3175081",
+  "region": "eunuts3:ITC34",
+  "coord": [
+    44.107293,
+    9.824787
+  ],
+  "founded": "1992",
+  "web": "http://www.conssp.it/",
+  "references": [
+    "eter:IT0163",
+    "ror:https://ror.org/031gd3q51"
+  ],
+  "approximatePopulation": 167
+}

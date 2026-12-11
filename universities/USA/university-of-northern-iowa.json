@@ -1,0 +1,20 @@
+{
+  "id": "university-of-northern-iowa",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Northern Iowa",
+  "address": "1227 W 27th St\nCedar Falls\nIA\n50614-0005",
+  "city": "geon:4850699",
+  "coord": [
+    42.514923,
+    -92.459703
+  ],
+  "alternativeNames": [
+    "UNI Panthers Northern Iowa"
+  ],
+  "web": "www.uni.edu/",
+  "system": "board-of-regents-state-of-iowa-119010",
+  "references": [
+    "usunitid:154095",
+    "opeid:00189000"
+  ]
+}

@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "lancaster-university",
   "name": "The University of Lancaster",
   "shortName": "LU",
   "web": "https://www.lancaster.ac.uk",
   "founded": "1964",
-  "approximatePopulaton": 13150,
+  "approximatePopulation": 13150,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     54.01038,
     -2.78771
   ],
-  "city": "lancaster",
+  "city": "geon:2644972",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,64 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "lancaster-university",
+      "name": "Lancaster University Campus",
+      "type": "primary",
+      "city": "geon:2644972",
+      "coord": [
+        54.01,
+        -2.788
+      ]
+    },
+    {
+      "id": "lancaster-university-ghana",
+      "name": "Lancaster University Ghana",
+      "type": "branch",
+      "country": "GHA",
+      "city": "geon:2306104",
+      "coord": [
+        5.645,
+        -0.253
+      ]
+    },
+    {
+      "id": "leipzig",
+      "name": "Lancaster University Leipzig",
+      "type": "branch",
+      "country": "DEU",
+      "city": "geon:2879139",
+      "coord": [
+        51.341,
+        12.378
+      ]
+    },
+    {
+      "id": "lucbjtu",
+      "name": "Lancaster University College - Beijing Jiaotong University, China",
+      "country": "CHN",
+      "city": "geon:1791673",
+      "type": "partnership",
+      "coord": [
+        36.992,
+        121.933
+      ]
+    },
+    {
+      "id": "sunway-university",
+      "name": "Lancaster University and Sunway University",
+      "country": "MYS",
+      "city": "geon:1735161",
+      "coord": [
+        3.067,
+        101.604
+      ]
+    }
+  ],
   "address": "Bailrigg\nLancaster\nLA1 4YW\nUnited Kingdom",
   "email": "ugadmissions@lancaster.ac.uk",
-  "UKPRN": "10007768"
+  "references": [
+    "ukprn:10007768"
+  ]
 }

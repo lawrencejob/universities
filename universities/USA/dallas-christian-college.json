@@ -1,0 +1,16 @@
+{
+  "id": "dallas-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Dallas Christian College",
+  "address": "2700 Christian Pkwy.\nDallas\nTX\n75234-7299",
+  "city": "geon:4684888",
+  "coord": [
+    32.913692,
+    -96.887117
+  ],
+  "web": "www.dallas.edu/",
+  "references": [
+    "usunitid:224244",
+    "opeid:00694100"
+  ]
+}

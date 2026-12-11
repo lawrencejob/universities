@@ -1,0 +1,65 @@
+{
+  "id": "university-of-palermo",
+  "name": "University of Palermo",
+  "nameLocal": "Università degli Studi di PALERMO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Palermo\n90133",
+  "city": "geon:2523920",
+  "region": "eunuts3:ITG12",
+  "coord": [
+    38.118352,
+    13.368983
+  ],
+  "founded": "1806",
+  "web": "http://www.unipa.it/",
+  "references": [
+    "eter:IT0051",
+    "ror:https://ror.org/044k9ta02",
+    "whed:IAU-018789"
+  ],
+  "approximatePopulation": 43260,
+  "shortName": "UNIPA",
+  "campuses": [
+    {
+      "id": "palermo",
+      "type": "primary",
+      "name": "Palermo",
+      "city": "geon:2523920",
+      "coord": [
+        38.118352,
+        13.368983
+      ],
+      "region": "eunuts3:ITG12"
+    },
+    {
+      "id": "agrigento",
+      "name": "Agrigento",
+      "city": "geon:2525764",
+      "region": "eunuts3:ITG14",
+      "coord": [
+        37.303958,
+        13.589699
+      ]
+    },
+    {
+      "id": "caltanissetta",
+      "name": "Caltanissetta",
+      "city": "geon:2525448",
+      "region": "eunuts3:ITG16",
+      "coord": [
+        37.484663,
+        13.989361
+      ]
+    },
+    {
+      "id": "erice",
+      "name": "Erice",
+      "city": "geon:2522876",
+      "region": "eunuts3:ITG11",
+      "coord": [
+        38.033632,
+        12.535181
+      ]
+    }
+  ]
+}

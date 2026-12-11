@@ -1,0 +1,20 @@
+{
+  "id": "appalachian-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Appalachian State University",
+  "address": "287 Rivers St\nBoone\nNC\n28608",
+  "city": "geon:4456703",
+  "coord": [
+    36.215536,
+    -81.680583
+  ],
+  "alternativeNames": [
+    "Appalachian State University"
+  ],
+  "web": "www.appstate.edu/",
+  "system": "university-of-north-carolina-137030",
+  "references": [
+    "usunitid:197869",
+    "opeid:00290600"
+  ]
+}

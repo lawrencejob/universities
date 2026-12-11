@@ -1,0 +1,22 @@
+{
+  "id": "university-of-neuchatel",
+  "name": "University of Neuchâtel",
+  "nameLocal": "Université de Neuchâtel",
+  "countryIsoAlpha3": "CHE",
+  "address": "Neuchâtel\n2000",
+  "city": "geon:2659496",
+  "region": "eunuts3:CH024",
+  "coord": [
+    46.993884,
+    6.938716
+  ],
+  "founded": "1909",
+  "web": "http://www.unine.ch",
+  "references": [
+    "eter:CH0007",
+    "ror:https://ror.org/00vasag41",
+    "whed:IAU-019628"
+  ],
+  "approximatePopulation": 3760,
+  "shortName": "UNINE"
+}

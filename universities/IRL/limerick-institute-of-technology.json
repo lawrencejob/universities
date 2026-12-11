@@ -1,0 +1,23 @@
+{
+  "id": "limerick-institute-of-technology",
+  "name": "Limerick Institute of Technology",
+  "nameLocal": "Limerick Institute of Technology",
+  "countryIsoAlpha3": "IRL",
+  "address": "Limerick\nV94 EC5T",
+  "city": "geon:2962943",
+  "region": "eunuts3:IE051",
+  "coord": [
+    52.674893,
+    -8.648508
+  ],
+  "founded": "1975",
+  "web": "http://www.lit.ie",
+  "references": [
+    "eter:IE0020",
+    "ror:https://ror.org/0269ncv24",
+    "whed:IAU-010973",
+    "eualliance:INT6040"
+  ],
+  "approximatePopulation": 7470,
+  "shortName": "LIT"
+}

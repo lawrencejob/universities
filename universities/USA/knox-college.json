@@ -1,0 +1,16 @@
+{
+  "id": "knox-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Knox College",
+  "address": "2 E South St\nGalesburg\nIL\n61401",
+  "city": "geon:4893392",
+  "coord": [
+    40.943064,
+    -90.373165
+  ],
+  "web": "https://www.knox.edu/",
+  "references": [
+    "usunitid:146427",
+    "opeid:00170400"
+  ]
+}

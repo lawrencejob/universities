@@ -1,0 +1,22 @@
+{
+  "id": "universita-della-valle-daosta",
+  "name": "Università della Valle d’Aosta",
+  "nameLocal": "Università della VALLE D'AOSTA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Aosta\n11100",
+  "city": "geon:3182997",
+  "region": "eunuts3:ITC20",
+  "coord": [
+    45.743202,
+    7.318096
+  ],
+  "founded": "2000",
+  "web": "http://www.univda.it",
+  "references": [
+    "eter:IT0002",
+    "ror:https://ror.org/03126ng80",
+    "whed:IAU-018813"
+  ],
+  "approximatePopulation": 1038,
+  "shortName": "UNIVDA"
+}

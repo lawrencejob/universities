@@ -1,0 +1,22 @@
+{
+  "id": "escp-eap-european-school-of-management",
+  "name": "ESCP-EAP European School of Management",
+  "nameLocal": "ESCP-EAP Europäische Wirtschaftshochschule Berlin",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n14059",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.521261,
+    13.28707
+  ],
+  "founded": "1819",
+  "web": "http://www.escpeurope.eu",
+  "references": [
+    "eter:DE0032",
+    "ror:https://ror.org/01r8xsy94",
+    "whed:IAU-004611"
+  ],
+  "approximatePopulation": 914,
+  "shortName": "ESCP"
+}

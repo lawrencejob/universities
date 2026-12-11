@@ -1,0 +1,16 @@
+{
+  "id": "institute-of-world-politics",
+  "countryIsoAlpha3": "USA",
+  "name": "Institute of World Politics",
+  "address": "1521 16th St NW\nWashington\nDC\n20036",
+  "city": "geon:4140963",
+  "coord": [
+    38.910537,
+    -77.036112
+  ],
+  "web": "www.iwp.edu/",
+  "references": [
+    "usunitid:455804",
+    "opeid:04114400"
+  ]
+}

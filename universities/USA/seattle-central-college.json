@@ -1,0 +1,26 @@
+{
+  "id": "seattle-central-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Seattle Central College",
+  "address": "1701 Broadway Avenue\nSeattle\nWA\n98122",
+  "city": "geon:5809844",
+  "coord": [
+    47.616748,
+    -122.321231
+  ],
+  "alternativeNames": [
+    "Seattle Central College",
+    "Sea Central",
+    "Central Seattle",
+    "SCCC",
+    "SCC",
+    "Seattle CC",
+    "Seattle Central CC"
+  ],
+  "web": "www.seattlecentral.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:236513",
+    "opeid:00378700"
+  ]
+}

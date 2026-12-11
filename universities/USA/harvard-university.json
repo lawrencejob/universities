@@ -1,23 +1,16 @@
 {
   "id": "harvard-university",
-  "name": "Harvard University",
-  "shortName": "Harvard",
-  "web": "https://harvard.edu",
-  "founded": "1636",
-  "approximatePopulaton": 21261,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.37686,
-    -71.11662
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Cambridge, MA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Harvard University",
+  "address": "Massachusetts Hall\nCambridge\nMA\n02138",
+  "city": "geon:4931972",
+  "coord": [
+    42.374471,
+    -71.118313
+  ],
+  "web": "www.harvard.edu/",
+  "references": [
+    "usunitid:166027",
+    "opeid:00215500"
+  ]
 }

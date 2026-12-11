@@ -1,0 +1,55 @@
+{
+  "id": "university-of-southeast-norway",
+  "name": "University of Southeast Norway",
+  "nameLocal": "Universitetet i Sørøst-Norge",
+  "countryIsoAlpha3": "NOR",
+  "address": "Kongsberg\n3616",
+  "city": "geon:3149563",
+  "region": "eunuts3:NO082",
+  "coord": [
+    59.664459,
+    9.644243
+  ],
+  "founded": "2014",
+  "web": "https://www.usn.no/",
+  "references": [
+    "eter:NO0070",
+    "ror:https://ror.org/05ecg5h20",
+    "whed:IAU-007675"
+  ],
+  "approximatePopulation": 18294,
+  "shortName": "USN",
+  "campuses": [
+    {
+      "id": "kongsberg",
+      "type": "primary",
+      "name": "Kongsberg",
+      "city": "geon:3149563",
+      "coord": [
+        59.664459,
+        9.644243
+      ],
+      "region": "eunuts3:NO082"
+    },
+    {
+      "id": "bo",
+      "name": "Bø",
+      "city": "Bø",
+      "region": "eunuts3:NO091",
+      "coord": [
+        59.408933,
+        9.059572
+      ]
+    },
+    {
+      "id": "borre",
+      "name": "Borre",
+      "city": "geon:3151770",
+      "region": "eunuts3:NO091",
+      "coord": [
+        59.36832,
+        10.440987
+      ]
+    }
+  ]
+}

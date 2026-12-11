@@ -1,0 +1,20 @@
+{
+  "id": "texas-a-and-m-university-commerce",
+  "countryIsoAlpha3": "USA",
+  "name": "Texas A & M University-Commerce",
+  "address": "2200 Campbell Stree\nCommerce\nTX\n75429-3011",
+  "city": "geon:4682762",
+  "coord": [
+    33.242112,
+    -95.904579
+  ],
+  "alternativeNames": [
+    "A&M-Commerce"
+  ],
+  "web": "www.tamuc.edu/",
+  "system": "taus-148020",
+  "references": [
+    "usunitid:224554",
+    "opeid:00356500"
+  ]
+}

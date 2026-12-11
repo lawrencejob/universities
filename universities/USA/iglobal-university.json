@@ -1,0 +1,16 @@
+{
+  "id": "iglobal-university",
+  "countryIsoAlpha3": "USA",
+  "name": "IGlobal University",
+  "address": "8133 Leesburg Pike #230\nVienna\nVA\n22182-2734",
+  "city": "geon:4140963",
+  "coord": [
+    38.915226,
+    -77.227315
+  ],
+  "web": "www.igu.edu/",
+  "references": [
+    "usunitid:483780",
+    "opeid:04219000"
+  ]
+}

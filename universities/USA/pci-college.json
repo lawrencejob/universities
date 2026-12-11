@@ -1,0 +1,16 @@
+{
+  "id": "pci-college",
+  "countryIsoAlpha3": "USA",
+  "name": "PCI College",
+  "address": "17215 Studebaker Rd #310\nCerritos\nCA\n90703",
+  "city": "Cerritos",
+  "coord": [
+    33.87475,
+    -118.100169
+  ],
+  "web": "www.pci-ed.com/",
+  "references": [
+    "usunitid:439871",
+    "opeid:03479300"
+  ]
+}

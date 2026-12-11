@@ -1,0 +1,19 @@
+{
+  "id": "hmsovsmmb",
+  "name": "Higher Medical School of Vocational  Studies Milutin Milankovic - Belgrade",
+  "nameLocal": "Висока медицинска школа струковних студија „Милутин Миланковић“",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.768486,
+    20.46768
+  ],
+  "founded": "2005",
+  "web": "http://www.vmsmmilankovic.edu.rs/english/",
+  "references": [
+    "eter:RS0018"
+  ],
+  "approximatePopulation": 371
+}

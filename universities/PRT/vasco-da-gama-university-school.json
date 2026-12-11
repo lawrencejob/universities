@@ -1,0 +1,22 @@
+{
+  "id": "vasco-da-gama-university-school",
+  "name": "Vasco da Gama University School",
+  "nameLocal": "Escola Universitária Vasco da Gama",
+  "countryIsoAlpha3": "PRT",
+  "address": "Coimbra\n3020-210",
+  "city": "geon:2740637",
+  "region": "eunuts3:PT16E",
+  "coord": [
+    40.235476,
+    -8.416354
+  ],
+  "founded": "2001",
+  "web": "http://www.euvg.pt",
+  "references": [
+    "eter:PT0048",
+    "ror:https://ror.org/01114f477",
+    "whed:IAU-004610"
+  ],
+  "approximatePopulation": 485,
+  "shortName": "EUVG"
+}

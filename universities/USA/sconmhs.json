@@ -1,0 +1,16 @@
+{
+  "id": "sconmhs",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwest College of Naturopathic Medicine & Health Sciences",
+  "address": "2140 E Broadway Rd\nTempe\nAZ\n85282",
+  "city": "geon:5317058",
+  "coord": [
+    33.40789,
+    -111.89442
+  ],
+  "web": "www.scnm.edu/",
+  "references": [
+    "usunitid:420246",
+    "opeid:03107000"
+  ]
+}

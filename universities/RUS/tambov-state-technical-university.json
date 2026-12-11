@@ -4,7 +4,7 @@
   "shortName": "TSTU",
   "web": "https://tstu.ru",
   "founded": "1965",
-  "approximatePopulaton": 7480,
+  "approximatePopulation": 7480,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:484646"
 }

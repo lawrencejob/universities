@@ -1,0 +1,21 @@
+{
+  "id": "d-a-tsenov-academy-of-economics",
+  "name": "D.A.Tsenov Academy of Economics",
+  "nameLocal": "Стопанска академия \"Д. А. Ценов\" - Свищов",
+  "countryIsoAlpha3": "BGR",
+  "address": "Svishtov\n5250",
+  "city": "geon:726534",
+  "region": "eunuts3:BG321",
+  "coord": [
+    43.620886,
+    25.344541
+  ],
+  "founded": "1936",
+  "web": "https://www.uni-svishtov.bg/en",
+  "references": [
+    "eter:BG0013",
+    "ror:https://ror.org/02fdpqd66",
+    "whed:IAU-015892"
+  ],
+  "approximatePopulation": 3808
+}

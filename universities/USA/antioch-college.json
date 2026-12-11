@@ -1,0 +1,16 @@
+{
+  "id": "antioch-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Antioch College",
+  "address": "1 Morgan Pl\nYellow Springs\nOH\n45387",
+  "city": "Yellow Springs",
+  "coord": [
+    39.799806,
+    -83.888077
+  ],
+  "web": "antiochcollege.edu/",
+  "references": [
+    "usunitid:483018",
+    "opeid:04244300"
+  ]
+}

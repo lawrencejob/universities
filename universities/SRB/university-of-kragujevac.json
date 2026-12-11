@@ -1,0 +1,74 @@
+{
+  "id": "university-of-kragujevac",
+  "name": "University of Kragujevac",
+  "nameLocal": "Универзитет У Крагујевцу",
+  "countryIsoAlpha3": "SRB",
+  "address": "Kragujevac\n34000",
+  "city": "geon:789128",
+  "region": "eunuts3:RS218",
+  "coord": [
+    44.023382,
+    20.921976
+  ],
+  "founded": "1960",
+  "web": "http://www.kg.ac.rs/eng/index.php",
+  "references": [
+    "eter:RS0004",
+    "ror:https://ror.org/04f7vj627",
+    "whed:IAU-020697"
+  ],
+  "approximatePopulation": 13212,
+  "campuses": [
+    {
+      "id": "kragujevac",
+      "type": "primary",
+      "name": "Kragujevac",
+      "city": "geon:789128",
+      "coord": [
+        44.023382,
+        20.921976
+      ],
+      "region": "eunuts3:RS218"
+    },
+    {
+      "id": "cacak",
+      "name": "Čačak",
+      "city": "geon:792078",
+      "region": "eunuts3:RS214",
+      "coord": [
+        43.8970317,
+        20.344841
+      ]
+    },
+    {
+      "id": "uzice",
+      "name": "Užice",
+      "city": "geon:3188434",
+      "region": "eunuts3:RS211",
+      "coord": [
+        43.856053,
+        19.845855
+      ]
+    },
+    {
+      "id": "vrnjacka-banja",
+      "name": "Vrnjačka Banja",
+      "city": "geon:784141",
+      "region": "eunuts3:RS217",
+      "coord": [
+        43.62598,
+        20.9009
+      ]
+    },
+    {
+      "id": "jagodina",
+      "name": "Jagodina",
+      "city": "geon:789923",
+      "region": "eunuts3:RS215",
+      "coord": [
+        43.977015,
+        21.254208
+      ]
+    }
+  ]
+}

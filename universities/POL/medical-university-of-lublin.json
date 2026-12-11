@@ -1,0 +1,22 @@
+{
+  "id": "medical-university-of-lublin",
+  "name": "Medical University of Lublin",
+  "nameLocal": "Uniwersytet Medyczny w Lublinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Lublin\n20-059",
+  "city": "geon:765876",
+  "region": "eunuts3:PL814",
+  "coord": [
+    51.248169,
+    22.548824
+  ],
+  "founded": "1950",
+  "web": "https://www.umlub.pl/en/",
+  "references": [
+    "eter:PL0009",
+    "ror:https://ror.org/016f61126",
+    "whed:IAU-020724"
+  ],
+  "approximatePopulation": 7150,
+  "shortName": "MUL"
+}

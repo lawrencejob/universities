@@ -1,0 +1,25 @@
+{
+  "id": "covenant-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Covenant Theological Seminary",
+  "address": "12330 Conway Road\nSaint Louis\nMO\n63141-8609",
+  "city": "Saint Louis",
+  "coord": [
+    38.643066,
+    -90.451323
+  ],
+  "alternativeNames": [
+    "Covenant",
+    "Covenant Seminary",
+    "CTS",
+    "Francis Schaeffer Institute",
+    "FSI",
+    "Center for Ministry Leadership",
+    "CML"
+  ],
+  "web": "www.covenantseminary.edu/",
+  "references": [
+    "usunitid:177126",
+    "opeid:00470700"
+  ]
+}

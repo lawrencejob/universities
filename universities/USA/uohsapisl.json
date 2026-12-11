@@ -1,0 +1,19 @@
+{
+  "id": "uohsapisl",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Health Sciences and Pharmacy in St. Louis",
+  "address": "1 Pharmacy Place\nSaint Louis\nMO\n63110-1088",
+  "city": "geon:4407066",
+  "coord": [
+    38.636904,
+    -90.260617
+  ],
+  "alternativeNames": [
+    "St. Louis College of Pharmacy"
+  ],
+  "web": "www.uhsp.edu/",
+  "references": [
+    "usunitid:179265",
+    "opeid:00250400"
+  ]
+}

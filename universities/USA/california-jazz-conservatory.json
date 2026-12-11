@@ -1,0 +1,16 @@
+{
+  "id": "california-jazz-conservatory",
+  "countryIsoAlpha3": "USA",
+  "name": "California Jazz Conservatory",
+  "address": "2087 Addison Street\nBerkeley\nCA\n94704-1268",
+  "city": "geon:5327684",
+  "coord": [
+    37.871235,
+    -122.268878
+  ],
+  "web": "www.cjc.edu/",
+  "references": [
+    "usunitid:486488",
+    "opeid:04237600"
+  ]
+}

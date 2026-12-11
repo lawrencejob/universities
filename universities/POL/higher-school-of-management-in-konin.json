@@ -1,0 +1,21 @@
+{
+  "id": "higher-school-of-management-in-konin",
+  "name": "Higher School of Management in Konin",
+  "nameLocal": "Wyższa Szkoła Kadr Menedżerskich w Koninie",
+  "countryIsoAlpha3": "POL",
+  "address": "Konin\n62-500",
+  "city": "geon:3095321",
+  "region": "eunuts3:PL414",
+  "coord": [
+    52.203951,
+    18.244694
+  ],
+  "founded": "2007",
+  "web": "http://www.wskmkonin.edu.pl",
+  "references": [
+    "eter:PL0344",
+    "whed:IAU-021474"
+  ],
+  "approximatePopulation": 539,
+  "shortName": "WSKM"
+}

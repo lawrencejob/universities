@@ -1,0 +1,19 @@
+{
+  "id": "alabama-college-of-osteopathic-medicine",
+  "countryIsoAlpha3": "USA",
+  "name": "Alabama College of Osteopathic Medicine",
+  "address": "445 Health Sciences Boulevard\nDothan\nAL\n36303-2251",
+  "city": "geon:4059102",
+  "coord": [
+    31.206294,
+    -85.340805
+  ],
+  "alternativeNames": [
+    "ACOM"
+  ],
+  "web": "https://www.acom.edu/",
+  "references": [
+    "usunitid:483975",
+    "opeid:04226700"
+  ]
+}

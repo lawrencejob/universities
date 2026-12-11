@@ -1,0 +1,21 @@
+{
+  "id": "riga-building-college",
+  "name": "Riga Building College",
+  "nameLocal": "Rigas Celtniecibas koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1050",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.943976,
+    24.119627
+  ],
+  "founded": "1995",
+  "web": "http://www.rck.lv",
+  "references": [
+    "eter:LV0035",
+    "ror:https://ror.org/05xgx1b08"
+  ],
+  "approximatePopulation": 354,
+  "shortName": "RCK"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "university-of-bayreuth",
+  "name": "University of Bayreuth",
+  "nameLocal": "Universität Bayreuth",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bayreuth\n95447",
+  "city": "geon:2951825",
+  "region": "eunuts3:DE242",
+  "coord": [
+    49.928777,
+    11.585857
+  ],
+  "founded": "1975",
+  "web": "http://www.uni-bayreuth.de",
+  "references": [
+    "eter:DE0018",
+    "ror:https://ror.org/0234wmv40",
+    "whed:IAU-019315"
+  ],
+  "approximatePopulation": 12730
+}

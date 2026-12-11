@@ -1,0 +1,17 @@
+{
+  "id": "glendale-career-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Glendale Career College",
+  "address": "240 North Brand Boulevard Lower Level\nGlendale\nCA\n91203",
+  "city": "geon:5352423",
+  "coord": [
+    34.149771,
+    -118.254719
+  ],
+  "web": "www.success.edu/",
+  "system": "north-west-college-303480",
+  "references": [
+    "usunitid:115010",
+    "opeid:02338500"
+  ]
+}

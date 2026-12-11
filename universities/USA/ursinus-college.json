@@ -1,0 +1,16 @@
+{
+  "id": "ursinus-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Ursinus College",
+  "address": "601 E. Main St\nCollegeville\nPA\n19426-1000",
+  "city": "geon:5184966",
+  "coord": [
+    40.193023,
+    -75.456505
+  ],
+  "web": "www.ursinus.edu/",
+  "references": [
+    "usunitid:216524",
+    "opeid:00338500"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "university-of-minnesota-morris",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Minnesota-Morris",
+  "address": "309 Behmler Hall\nMorris\nMN\n56267",
+  "city": "geon:5038252",
+  "coord": [
+    45.589775,
+    -95.899729
+  ],
+  "web": "https://morris.umn.edu/",
+  "system": "university-of-minnesota-127020",
+  "references": [
+    "usunitid:174251",
+    "opeid:00238900"
+  ]
+}

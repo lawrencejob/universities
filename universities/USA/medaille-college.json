@@ -1,0 +1,16 @@
+{
+  "id": "medaille-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Medaille College",
+  "address": "18 Agassiz Circle\nBuffalo\nNY\n14214-2695",
+  "city": "geon:5110629",
+  "coord": [
+    42.92856,
+    -78.855941
+  ],
+  "web": "www.medaille.edu/",
+  "references": [
+    "usunitid:192925",
+    "opeid:00277700"
+  ]
+}

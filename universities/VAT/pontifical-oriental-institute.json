@@ -1,0 +1,20 @@
+{
+  "id": "pontifical-oriental-institute",
+  "name": "Pontifical Oriental Institute",
+  "nameLocal": "Pontificio istituto orientale",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00185",
+  "city": "geon:6691831",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.897222,
+    12.499722
+  ],
+  "founded": "1917",
+  "web": "http://www.unipio.org/",
+  "references": [
+    "eter:VA0010",
+    "whed:IAU-013684"
+  ],
+  "shortName": "Orientale"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cumberland-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Cumberland University",
+  "address": "1 Cumberland Square\nLebanon\nTN\n37087",
+  "city": "geon:4636045",
+  "coord": [
+    36.204514,
+    -86.298782
+  ],
+  "alternativeNames": [
+    "CU"
+  ],
+  "web": "www.cumberland.edu/",
+  "references": [
+    "usunitid:219949",
+    "opeid:00348500"
+  ]
+}

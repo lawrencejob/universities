@@ -1,0 +1,22 @@
+{
+  "id": "public-university-of-navarra",
+  "name": "Public University of Navarra",
+  "nameLocal": "Universidad Pública de Navarra",
+  "countryIsoAlpha3": "ESP",
+  "address": "Pamplona\n31006",
+  "city": "geon:3114472",
+  "region": "eunuts3:ES220",
+  "coord": [
+    42.797315,
+    -1.632192
+  ],
+  "founded": "1987",
+  "web": "http://www.unavarra.es",
+  "references": [
+    "eter:ES0045",
+    "ror:https://ror.org/02z0cah89",
+    "whed:IAU-018302"
+  ],
+  "approximatePopulation": 8428,
+  "shortName": "UPNA"
+}

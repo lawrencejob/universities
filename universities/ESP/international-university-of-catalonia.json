@@ -1,0 +1,22 @@
+{
+  "id": "international-university-of-catalonia",
+  "name": "International University of Catalonia",
+  "nameLocal": "Universitat Internacional de Catalunya",
+  "countryIsoAlpha3": "ESP",
+  "address": "Barcelona\n08017",
+  "city": "geon:3128760",
+  "region": "eunuts3:ES511",
+  "coord": [
+    41.405966,
+    2.123666
+  ],
+  "founded": "1997",
+  "web": "http://www.uic.es",
+  "references": [
+    "eter:ES0074",
+    "ror:https://ror.org/00tse2b39",
+    "whed:IAU-019343"
+  ],
+  "approximatePopulation": 4613,
+  "shortName": "UIC"
+}

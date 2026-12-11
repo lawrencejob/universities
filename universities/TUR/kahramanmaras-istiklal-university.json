@@ -1,0 +1,19 @@
+{
+  "id": "kahramanmaras-istiklal-university",
+  "name": "Kahramanmaraş İstiklal University",
+  "nameLocal": "Kahramanmaraş İstiklal Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kahramanmaraş\n46100",
+  "city": "geon:310859",
+  "region": "eunuts3:TR632",
+  "coord": [
+    37.57343538,
+    36.93380109
+  ],
+  "founded": "2018",
+  "web": "https://www.istiklal.edu.tr/gs",
+  "references": [
+    "eter:TR0219"
+  ],
+  "approximatePopulation": 961
+}

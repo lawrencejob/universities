@@ -1,0 +1,19 @@
+{
+  "id": "oral-roberts-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oral Roberts University",
+  "address": "7777 S Lewis Ave.\nTulsa\nOK\n74171",
+  "city": "geon:4553433",
+  "coord": [
+    36.049129,
+    -95.952547
+  ],
+  "alternativeNames": [
+    "ORU"
+  ],
+  "web": "https://oru.edu/",
+  "references": [
+    "usunitid:207582",
+    "opeid:00398500"
+  ]
+}

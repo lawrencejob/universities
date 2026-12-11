@@ -1,23 +1,19 @@
 {
   "id": "rensselaer-polytechnic-institute",
-  "name": "Rensselaer Polytechnic Institute",
-  "shortName": "RPI",
-  "web": "https://rpi.edu",
-  "founded": "1824",
-  "approximatePopulaton": 7417,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.72987,
-    -73.6775
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Troy, NY",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Rensselaer Polytechnic Institute",
+  "address": "110 8th St\nTroy\nNY\n12180-3590",
+  "city": "geon:5141502",
+  "coord": [
+    42.729978,
+    -73.676646
+  ],
+  "alternativeNames": [
+    "RPI, Rensselaer"
+  ],
+  "web": "www.rpi.edu/",
+  "references": [
+    "usunitid:194824",
+    "opeid:00280300"
+  ]
 }

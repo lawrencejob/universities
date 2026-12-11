@@ -1,0 +1,16 @@
+{
+  "id": "american-baptist-college",
+  "countryIsoAlpha3": "USA",
+  "name": "American Baptist College",
+  "address": "1800 Baptist World Ctr Dr\nNashville\nTN\n37207-9980",
+  "city": "geon:4644585",
+  "coord": [
+    36.202623,
+    -86.789912
+  ],
+  "web": "www.abcnash.edu/",
+  "references": [
+    "usunitid:219505",
+    "opeid:01046000"
+  ]
+}

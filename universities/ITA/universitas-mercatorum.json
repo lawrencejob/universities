@@ -1,0 +1,22 @@
+{
+  "id": "universitas-mercatorum",
+  "name": "Universitas Mercatorum",
+  "nameLocal": "Università Telematica \"Universitas MERCATORUM\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00186",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.893811,
+    12.477309
+  ],
+  "founded": "2006",
+  "web": "http://www.unimercatorum.it",
+  "references": [
+    "eter:IT0076",
+    "ror:https://ror.org/03znjxt55",
+    "whed:IAU-019059"
+  ],
+  "approximatePopulation": 18374,
+  "shortName": "UNIMERCATORUM"
+}

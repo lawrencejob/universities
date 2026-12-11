@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "royal-conservatoire-of-scotland",
   "countryIsoAlpha3": "GBR",
   "name": "Royal Conservatoire of Scotland",
@@ -6,5 +7,27 @@
     55.865813,
     -4.257595
   ],
-  "city": "glasgow"
+  "city": "geon:2648579",
+  "campuses": [
+    {
+      "id": "renfrew-street",
+      "name": "Renfrew Street",
+      "type": "primary",
+      "city": "geon:2648579",
+      "coord": [
+        55.8661,
+        -4.2576
+      ]
+    },
+    {
+      "id": "wallace-studios",
+      "name": "Wallace Studios",
+      "type": "primary",
+      "city": "geon:2648579",
+      "coord": [
+        55.8715,
+        -4.2604
+      ]
+    }
+  ]
 }

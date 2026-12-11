@@ -1,0 +1,16 @@
+{
+  "id": "marymount-california-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Marymount California University",
+  "address": "30800 Palos Verdes Drive East\nRancho Palos Verdes\nCA\n90275-6299",
+  "city": "geon:5386035",
+  "coord": [
+    33.734887,
+    -118.333371
+  ],
+  "web": "www.marymountcalifornia.edu/",
+  "references": [
+    "usunitid:118541",
+    "opeid:01047400"
+  ]
+}

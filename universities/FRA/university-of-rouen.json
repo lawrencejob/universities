@@ -1,0 +1,44 @@
+{
+  "id": "university-of-rouen",
+  "name": "University of Rouen",
+  "nameLocal": "Université de Rouen",
+  "countryIsoAlpha3": "FRA",
+  "address": "Mont-Saint-Aignan\n76821",
+  "city": "geon:2982652",
+  "region": "eunuts3:FRD22",
+  "coord": [
+    49.4582526768,
+    1.06894935874
+  ],
+  "founded": "1966",
+  "web": "http://www.univ-rouen.fr/",
+  "references": [
+    "eter:FR0218",
+    "ror:https://ror.org/03nhjew95",
+    "whed:IAU-019642"
+  ],
+  "approximatePopulation": 34336,
+  "campuses": [
+    {
+      "id": "mont-saint-aignan",
+      "type": "primary",
+      "name": "Mont-Saint-Aignan",
+      "city": "geon:2982652",
+      "coord": [
+        49.4582526768,
+        1.06894935874
+      ],
+      "region": "eunuts3:FRD22"
+    },
+    {
+      "id": "evreux",
+      "name": "Évreux",
+      "city": "geon:3019265",
+      "region": "eunuts3:FRD21",
+      "coord": [
+        49.0312140908,
+        1.13818469886
+      ]
+    }
+  ]
+}

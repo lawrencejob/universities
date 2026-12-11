@@ -1,0 +1,19 @@
+{
+  "id": "calvin-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Calvin University",
+  "address": "3201 Burton Street SE\nGrand Rapids\nMI\n49546",
+  "city": "geon:4994358",
+  "coord": [
+    42.929916,
+    -85.587548
+  ],
+  "alternativeNames": [
+    "Calvin"
+  ],
+  "web": "www.calvin.edu/",
+  "references": [
+    "usunitid:169080",
+    "opeid:00224100"
+  ]
+}

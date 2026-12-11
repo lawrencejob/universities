@@ -1,0 +1,20 @@
+{
+  "id": "emporia-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Emporia State University",
+  "address": "1 Kellogg Circle\nEmporia\nKS\n66801-5415",
+  "city": "geon:4271086",
+  "coord": [
+    38.414784,
+    -96.179021
+  ],
+  "alternativeNames": [
+    "ESU E-State"
+  ],
+  "web": "www.emporia.edu/",
+  "system": "kansas-state-university-system-120010",
+  "references": [
+    "usunitid:155025",
+    "opeid:00192700"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-jena",
+  "name": "University of Applied Sciences Jena",
+  "nameLocal": "Ernst-Ebbe-Hochschule Jena",
+  "countryIsoAlpha3": "DEU",
+  "address": "Jena\n07745",
+  "city": "geon:2895044",
+  "region": "eunuts3:DEG03",
+  "coord": [
+    50.918302,
+    11.568668
+  ],
+  "founded": "1991",
+  "web": "https://www.eah-jena.de/de-de",
+  "references": [
+    "eter:DE0371",
+    "ror:https://ror.org/01rfnc002",
+    "whed:IAU-025947"
+  ],
+  "approximatePopulation": 4562,
+  "shortName": "EAH Jena"
+}

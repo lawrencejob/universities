@@ -1,0 +1,16 @@
+{
+  "id": "naval-postgraduate-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Naval Postgraduate School",
+  "address": "1 University Circle\nMonterey\nCA\n93943",
+  "city": "geon:5374361",
+  "coord": [
+    36.597159,
+    -121.874248
+  ],
+  "web": "https://www.nps.edu/",
+  "references": [
+    "usunitid:119678",
+    "opeid:00131000"
+  ]
+}

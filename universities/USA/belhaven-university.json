@@ -1,0 +1,16 @@
+{
+  "id": "belhaven-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Belhaven University",
+  "address": "1500 Peachtree St\nJackson\nMS\n39202",
+  "city": "geon:4431410",
+  "coord": [
+    32.318415,
+    -90.169228
+  ],
+  "web": "www.belhaven.edu/",
+  "references": [
+    "usunitid:175421",
+    "opeid:00239700"
+  ]
+}

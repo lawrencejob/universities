@@ -1,0 +1,21 @@
+{
+  "id": "erasmus-university-college-brussels",
+  "name": "Erasmus University College Brussels",
+  "nameLocal": "Erasmushogeschool Brussel",
+  "countryIsoAlpha3": "BEL",
+  "address": "Anderlecht\n1070",
+  "city": "geon:2803201",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.842239,
+    4.322808
+  ],
+  "founded": "1995",
+  "web": "http://www.erasmushogeschool.be",
+  "references": [
+    "eter:BE0064",
+    "ror:https://ror.org/01767d733",
+    "whed:IAU-004509"
+  ],
+  "approximatePopulation": 6047
+}

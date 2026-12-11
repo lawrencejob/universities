@@ -1,0 +1,19 @@
+{
+  "id": "lubbock-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lubbock Christian University",
+  "address": "5601 19th Street\nLubbock\nTX\n79407-2099",
+  "city": "geon:5525577",
+  "coord": [
+    33.575973,
+    -101.934426
+  ],
+  "alternativeNames": [
+    "LCU"
+  ],
+  "web": "https://www.lcu.edu/",
+  "references": [
+    "usunitid:226383",
+    "opeid:00358600"
+  ]
+}

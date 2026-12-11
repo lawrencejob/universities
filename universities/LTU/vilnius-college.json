@@ -1,0 +1,21 @@
+{
+  "id": "vilnius-college",
+  "name": "Vilnius College",
+  "nameLocal": "Vilniaus kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n08105",
+  "city": "geon:593116",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.696141,
+    25.256903
+  ],
+  "founded": "2000",
+  "web": "http://www.viko.lt",
+  "references": [
+    "eter:LT0020",
+    "ror:https://ror.org/004gnah66"
+  ],
+  "approximatePopulation": 5679,
+  "shortName": "VK"
+}

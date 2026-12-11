@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-trapani-antonio-scontrino",
+  "name": "Music Conservatory of TRAPANI \"Antonio Scontrino\"",
+  "nameLocal": "Conservatorio di TRAPANI \"Antonio Scontrino\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Trapani\n91100",
+  "city": "geon:2522876",
+  "region": "eunuts3:ITG11",
+  "coord": [
+    38.012327,
+    12.56508
+  ],
+  "founded": "2000",
+  "web": "http://www.constp.it/",
+  "references": [
+    "eter:IT0188",
+    "ror:https://ror.org/04ce52x58"
+  ],
+  "approximatePopulation": 346
+}

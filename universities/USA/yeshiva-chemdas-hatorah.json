@@ -1,0 +1,16 @@
+{
+  "id": "yeshiva-chemdas-hatorah",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva Chemdas Hatorah",
+  "address": "950 Massachusetts Avenue\nLakewood\nNJ\n08701-4618",
+  "city": "geon:5100280",
+  "coord": [
+    40.063509,
+    -74.229304
+  ],
+  "web": "www.yeshivachemdashatorah.com/",
+  "references": [
+    "usunitid:491622",
+    "opeid:04264900"
+  ]
+}

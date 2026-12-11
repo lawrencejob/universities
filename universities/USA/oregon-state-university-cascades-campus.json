@@ -1,0 +1,16 @@
+{
+  "id": "oregon-state-university-cascades-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Oregon State University-Cascades Campus",
+  "address": "1500 SW Chandler Avenue\nBend\nOR\n97702",
+  "city": "Bend",
+  "coord": [
+    44.042795,
+    -121.333703
+  ],
+  "web": "https://osucascades.edu/",
+  "references": [
+    "usunitid:440828",
+    "opeid:00321001"
+  ]
+}

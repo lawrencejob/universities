@@ -1,0 +1,19 @@
+{
+  "id": "grinnell-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Grinnell College",
+  "address": "1121 Park Street\nGrinnell\nIA\n50112-1690",
+  "city": "geon:4859343",
+  "coord": [
+    41.747952,
+    -92.722094
+  ],
+  "alternativeNames": [
+    "Grinnell"
+  ],
+  "web": "www.grinnell.edu/",
+  "references": [
+    "usunitid:153384",
+    "opeid:00186800"
+  ]
+}

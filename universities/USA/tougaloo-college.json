@@ -1,0 +1,16 @@
+{
+  "id": "tougaloo-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Tougaloo College",
+  "address": "500 W County Line Rd\nTougaloo\nMS\n39174",
+  "city": "geon:4431410",
+  "coord": [
+    32.403014,
+    -90.16076
+  ],
+  "web": "www.tougaloo.edu/",
+  "references": [
+    "usunitid:176406",
+    "opeid:00243900"
+  ]
+}

@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-cambridge",
-  "name": "The Chancellor, Masters, and Scholars of the University of Cambridge",
+  "name": "University of Cambridge",
   "shortName": "Cambridge",
   "web": "https://www.cam.ac.uk/",
   "founded": "1209",
-  "approximatePopulaton": 19580,
+  "approximatePopulation": 19580,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     52.20433,
     0.11489
   ],
-  "city": "cambridge",
+  "city": "geon:2653941",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +24,7 @@
   "campuses": [],
   "address": "The Old Schools\nTrinity Lane\nCambridge\nCambridgeshire\nCB2 1TN\nUnited Kingdom",
   "email": "communications@admin.cam.ac.uk",
-  "UKPRN": "10007788"
+  "references": [
+    "ukprn:10007788"
+  ]
 }

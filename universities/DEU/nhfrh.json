@@ -1,0 +1,21 @@
+{
+  "id": "nhfrh",
+  "name": "Norddeutsche Hochschule für Rechtspflege, Hildesheim",
+  "nameLocal": "Norddeutsche Hochschule für Rechtspflege, Hildesheim",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hildesheim\n31134",
+  "city": "geon:2904789",
+  "region": "eunuts3:DE925",
+  "coord": [
+    52.144823,
+    9.949184
+  ],
+  "founded": "2007",
+  "web": "http://www.fhr-nord.niedersachsen.de",
+  "references": [
+    "eter:DE0395",
+    "ror:https://ror.org/02743t710"
+  ],
+  "approximatePopulation": 406,
+  "shortName": "HR Nord"
+}

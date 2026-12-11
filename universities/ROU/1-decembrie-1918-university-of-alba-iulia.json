@@ -1,0 +1,21 @@
+{
+  "id": "1-decembrie-1918-university-of-alba-iulia",
+  "name": "\"1 Decembrie 1918\" University of Alba Iulia",
+  "nameLocal": "Universitatea \"1 Decembrie 1918\" din Alba Iulia",
+  "countryIsoAlpha3": "ROU",
+  "address": "Alba Iulia\n510009",
+  "city": "geon:686578",
+  "region": "eunuts3:RO121",
+  "coord": [
+    46.069271,
+    23.572494
+  ],
+  "founded": "1991",
+  "web": "http://www.uab.ro",
+  "references": [
+    "eter:RO0001",
+    "ror:https://ror.org/04577k168",
+    "whed:IAU-019379"
+  ],
+  "shortName": "UAB"
+}

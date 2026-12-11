@@ -1,23 +1,27 @@
 {
   "id": "university-of-arizona",
-  "name": "University of Arizona",
-  "shortName": "U Arizona",
-  "web": "https://arizona.edu",
-  "founded": "1885",
-  "approximatePopulaton": 39635,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    32.23188,
-    -110.95009
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Tucson, AZ",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Arizona",
+  "address": "1401 E University\nTucson\nAZ\n85721-0066",
+  "city": "geon:5318313",
+  "coord": [
+    32.232672,
+    -110.950815
+  ],
+  "alternativeNames": [
+    "The University of Arizona",
+    "UArizona",
+    "U of A",
+    "UofA",
+    "UA",
+    "University of AZ",
+    "Univ. of AZ",
+    "The Univ. of AZ"
+  ],
+  "web": "https://www.arizona.edu/",
+  "system": "arizona-board-of-regents-104010",
+  "references": [
+    "usunitid:104179",
+    "opeid:00108300"
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "keiser-university-ft-lauderdale",
+  "countryIsoAlpha3": "USA",
+  "name": "Keiser University-Ft Lauderdale",
+  "address": "1500 NW 49th St.\nFort Lauderdale\nFL\n33309",
+  "city": "geon:4155966",
+  "coord": [
+    26.185869,
+    -80.163959
+  ],
+  "web": "www.keiseruniversity.edu/",
+  "references": [
+    "usunitid:135081",
+    "opeid:02151900"
+  ]
+}

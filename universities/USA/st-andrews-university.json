@@ -1,0 +1,19 @@
+{
+  "id": "st-andrews-university",
+  "countryIsoAlpha3": "USA",
+  "name": "St. Andrews University",
+  "address": "1700 Dogwood Mile\nLaurinburg\nNC\n28352",
+  "city": "Laurinburg",
+  "coord": [
+    34.74563,
+    -79.478567
+  ],
+  "alternativeNames": [
+    "SAU"
+  ],
+  "web": "www.sa.edu/",
+  "references": [
+    "usunitid:199698",
+    "opeid:00154001"
+  ]
+}

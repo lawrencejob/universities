@@ -1,0 +1,16 @@
+{
+  "id": "roberts-wesleyan-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Roberts Wesleyan College",
+  "address": "2301 Westside Dr\nRochester\nNY\n14624",
+  "city": "geon:5134086",
+  "coord": [
+    43.125755,
+    -77.798498
+  ],
+  "web": "www.roberts.edu/",
+  "references": [
+    "usunitid:194958",
+    "opeid:00280500"
+  ]
+}

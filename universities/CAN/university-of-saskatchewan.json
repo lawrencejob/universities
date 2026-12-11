@@ -4,7 +4,7 @@
   "shortName": "U of S",
   "web": "https://usask.ca",
   "founded": "1907",
-  "approximatePopulaton": 17973,
+  "approximatePopulation": 17973,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:6141256"
 }

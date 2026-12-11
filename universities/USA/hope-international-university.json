@@ -1,0 +1,29 @@
+{
+  "id": "hope-international-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Hope International University",
+  "address": "2500 E Nutwood Ave\nFullerton\nCA\n92831-3199",
+  "city": "geon:5351247",
+  "coord": [
+    33.87616,
+    -117.88573
+  ],
+  "alternativeNames": [
+    "Hope",
+    "HIU",
+    "College of Arts and Sciences",
+    "College of Business and Management",
+    "College of Education",
+    "Pacific Christian of Ministry and Biblical Studies",
+    "College of Psychology and Counseling",
+    "Fullerton",
+    "Orange County",
+    "California",
+    ""
+  ],
+  "web": "www.hiu.edu/",
+  "references": [
+    "usunitid:120537",
+    "opeid:00125200"
+  ]
+}

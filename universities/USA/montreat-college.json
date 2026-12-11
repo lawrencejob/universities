@@ -1,0 +1,16 @@
+{
+  "id": "montreat-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Montreat College",
+  "address": "310 Gaither Circle\nMontreat\nNC\n28757-1267",
+  "city": "geon:4456121",
+  "coord": [
+    35.646577,
+    -82.2976
+  ],
+  "web": "https://www.montreat.edu/",
+  "references": [
+    "usunitid:199032",
+    "opeid:00294800"
+  ]
+}

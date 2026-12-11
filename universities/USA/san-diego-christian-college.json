@@ -1,0 +1,16 @@
+{
+  "id": "san-diego-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "San Diego Christian College",
+  "address": "200 Riverview Parkway\nSantee\nCA\n92071",
+  "city": "geon:5345529",
+  "coord": [
+    32.842404,
+    -116.978112
+  ],
+  "web": "sdcc.edu/",
+  "references": [
+    "usunitid:112084",
+    "opeid:01203100"
+  ]
+}

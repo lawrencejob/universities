@@ -1,0 +1,76 @@
+{
+  "id": "university-of-milan",
+  "name": "University of Milan",
+  "nameLocal": "Università degli Studi di MILANO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20122",
+  "city": "geon:3173435",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.460359,
+    9.194141
+  ],
+  "founded": "1924",
+  "web": "http://www.unimi.it",
+  "references": [
+    "eter:IT0038",
+    "ror:https://ror.org/00wjc7c48",
+    "whed:IAU-018782",
+    "eualliance:INT6001"
+  ],
+  "approximatePopulation": 65216,
+  "shortName": "UNIMI",
+  "campuses": [
+    {
+      "id": "milano",
+      "type": "primary",
+      "name": "Milano",
+      "city": "geon:3173435",
+      "coord": [
+        45.460359,
+        9.194141
+      ],
+      "region": "eunuts3:ITC4C"
+    },
+    {
+      "id": "crema",
+      "name": "Crema",
+      "city": "geon:3177841",
+      "region": "eunuts3:ITC4A",
+      "coord": [
+        45.372335,
+        9.68357
+      ]
+    },
+    {
+      "id": "edolo",
+      "name": "Edolo",
+      "city": "Edolo",
+      "region": "eunuts3:ITC47",
+      "coord": [
+        46.176255,
+        10.33133
+      ]
+    },
+    {
+      "id": "lodi",
+      "name": "Lodi",
+      "city": "geon:3174638",
+      "region": "eunuts3:ITC49",
+      "coord": [
+        45.305672,
+        9.472252
+      ]
+    },
+    {
+      "id": "torraza-coste",
+      "name": "Torraza Coste",
+      "city": "Torraza Coste",
+      "region": "eunuts3:ITC48",
+      "coord": [
+        44.975765,
+        9.087806
+      ]
+    }
+  ]
+}

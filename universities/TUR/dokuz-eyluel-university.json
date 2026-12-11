@@ -1,0 +1,22 @@
+{
+  "id": "dokuz-eyluel-university",
+  "name": "Dokuz Eylül University",
+  "nameLocal": "Dokuz Eylül Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İzmir\n35210",
+  "city": "geon:311046",
+  "region": "eunuts3:TR310",
+  "coord": [
+    38.430823,
+    27.136976
+  ],
+  "founded": "1982",
+  "web": "https://www.deu.edu.tr/en/",
+  "references": [
+    "eter:TR0034",
+    "ror:https://ror.org/00dbd8b73",
+    "whed:IAU-003807"
+  ],
+  "approximatePopulation": 62824,
+  "shortName": "DEU"
+}

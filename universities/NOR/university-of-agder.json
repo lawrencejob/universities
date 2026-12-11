@@ -1,0 +1,45 @@
+{
+  "id": "university-of-agder",
+  "name": "University of Agder",
+  "nameLocal": "Universitetet i Agder",
+  "countryIsoAlpha3": "NOR",
+  "address": "Kristiansand\n4604",
+  "city": "geon:3149318",
+  "region": "eunuts3:NO092",
+  "coord": [
+    58.163832,
+    8.002964
+  ],
+  "founded": "1994",
+  "web": "http://www.uia.no/en",
+  "references": [
+    "eter:NO0007",
+    "ror:https://ror.org/03x297z98",
+    "whed:IAU-019886"
+  ],
+  "approximatePopulation": 13818,
+  "shortName": "UiA",
+  "campuses": [
+    {
+      "id": "kristiansand",
+      "type": "primary",
+      "name": "Kristiansand",
+      "city": "geon:3149318",
+      "coord": [
+        58.163832,
+        8.002964
+      ],
+      "region": "eunuts3:NO092"
+    },
+    {
+      "id": "grimstad",
+      "name": "Grimstad",
+      "city": "geon:3155041",
+      "region": "eunuts3:NO092",
+      "coord": [
+        58.334223,
+        8.576707
+      ]
+    }
+  ]
+}

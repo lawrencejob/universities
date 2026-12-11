@@ -1,0 +1,19 @@
+{
+  "id": "hsovsieots",
+  "name": "Higher school of Vocational Studies in Education of Teachers - Subotica",
+  "nameLocal": "Висока школа струковних студија за образовање васпитача и тренера у Суботици",
+  "countryIsoAlpha3": "SRB",
+  "address": "Subotica\n24000",
+  "city": "geon:3189595",
+  "region": "eunuts3:RS125",
+  "coord": [
+    46.104008,
+    19.682707
+  ],
+  "founded": "1973",
+  "web": "http://www.vsovsu.rs/novi/",
+  "references": [
+    "eter:RS0044"
+  ],
+  "approximatePopulation": 315
+}

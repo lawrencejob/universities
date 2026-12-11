@@ -1,0 +1,16 @@
+{
+  "id": "washington-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Washington College",
+  "address": "300 Washington Ave\nChestertown\nMD\n21620-1438",
+  "city": "geon:4351264",
+  "coord": [
+    39.217329,
+    -76.06878
+  ],
+  "web": "www.washcoll.edu/",
+  "references": [
+    "usunitid:164216",
+    "opeid:00210800"
+  ]
+}

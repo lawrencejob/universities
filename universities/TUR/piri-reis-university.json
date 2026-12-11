@@ -1,0 +1,21 @@
+{
+  "id": "piri-reis-university",
+  "name": "Piri Reis University",
+  "nameLocal": "Piri Reis Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İstanbul\n34940",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.815415,
+    29.290782
+  ],
+  "founded": "2008",
+  "web": "https://www.pirireis.edu.tr",
+  "references": [
+    "eter:TR0150",
+    "ror:https://ror.org/02eq60031",
+    "whed:IAU-013524"
+  ],
+  "approximatePopulation": 4870
+}

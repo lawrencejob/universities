@@ -1,0 +1,20 @@
+{
+  "id": "mcocg",
+  "name": "Music Conservatory of COSENZA \"Stanislao Giacomantonio\"",
+  "nameLocal": "Conservatorio di COSENZA \"Stanislao Giacomantonio\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Cosenza\n87100",
+  "city": "geon:2524907",
+  "region": "eunuts3:ITF61",
+  "coord": [
+    39.28261,
+    16.259869
+  ],
+  "founded": "1970",
+  "web": "http://portale.conservatoriodicosenza.it/",
+  "references": [
+    "eter:IT0155",
+    "ror:https://ror.org/05gd3g169"
+  ],
+  "approximatePopulation": 512
+}

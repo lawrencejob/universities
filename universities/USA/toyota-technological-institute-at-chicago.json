@@ -1,0 +1,19 @@
+{
+  "id": "toyota-technological-institute-at-chicago",
+  "countryIsoAlpha3": "USA",
+  "name": "Toyota Technological Institute at Chicago",
+  "address": "6045 S. Kenwood Avenue\nChicago\nIL\n60637",
+  "city": "geon:4887398",
+  "coord": [
+    41.784721,
+    -87.592682
+  ],
+  "alternativeNames": [
+    "TTIC"
+  ],
+  "web": "www.ttic.edu/",
+  "references": [
+    "usunitid:445054",
+    "opeid:04169500"
+  ]
+}

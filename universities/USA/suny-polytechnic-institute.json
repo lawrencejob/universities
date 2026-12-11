@@ -1,0 +1,20 @@
+{
+  "id": "suny-polytechnic-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY Polytechnic Institute",
+  "address": "100 Seymour Rd\nUtica\nNY\n13502",
+  "city": "geon:5142056",
+  "coord": [
+    43.137701,
+    -75.229841
+  ],
+  "alternativeNames": [
+    "SUNY Poly"
+  ],
+  "web": "www.sunypoly.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196112",
+    "opeid:01167800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "conception-seminary-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Conception Seminary College",
+  "address": "37174 State Hwy V V\nConception\nMO\n64433-0502",
+  "city": "Conception",
+  "coord": [
+    40.24044,
+    -94.682831
+  ],
+  "web": "www.conception.edu/",
+  "references": [
+    "usunitid:177083",
+    "opeid:00246700"
+  ]
+}

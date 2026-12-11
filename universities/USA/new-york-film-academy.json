@@ -1,0 +1,17 @@
+{
+  "id": "new-york-film-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "New York Film Academy",
+  "address": "3300 West Riverside Drive\nBurbank\nCA\n91505",
+  "city": "geon:5331835",
+  "coord": [
+    34.152076,
+    -118.335567
+  ],
+  "web": "www.nyfa.edu/",
+  "system": "new-york-film-academy-303410",
+  "references": [
+    "usunitid:461148",
+    "opeid:04118800"
+  ]
+}

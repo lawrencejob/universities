@@ -1,0 +1,19 @@
+{
+  "id": "thomas-more-teacher-training-academy",
+  "name": "Thomas More Teacher Training Academy",
+  "nameLocal": "Thomas More Hogeschool",
+  "countryIsoAlpha3": "NLD",
+  "address": "Rotterdam\n3033 HJ",
+  "city": "geon:2747891",
+  "region": "eunuts3:NL33C",
+  "coord": [
+    51.925625,
+    4.464044
+  ],
+  "founded": "1962",
+  "web": "http://www.thomasmorehs.nl/",
+  "references": [
+    "eter:NL0061"
+  ],
+  "approximatePopulation": 833
+}

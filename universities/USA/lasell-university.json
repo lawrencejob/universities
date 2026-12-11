@@ -1,0 +1,16 @@
+{
+  "id": "lasell-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Lasell University",
+  "address": "1844 Commonwealth Avenue\nNewton\nMA\n02466",
+  "city": "geon:4930956",
+  "coord": [
+    42.342148,
+    -71.24347
+  ],
+  "web": "www.lasell.edu/",
+  "references": [
+    "usunitid:166391",
+    "opeid:00215800"
+  ]
+}

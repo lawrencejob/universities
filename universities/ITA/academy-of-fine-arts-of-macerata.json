@@ -1,0 +1,20 @@
+{
+  "id": "academy-of-fine-arts-of-macerata",
+  "name": "Academy of fine arts of Macerata",
+  "nameLocal": "Accademia delle Belle Arti di Macerata",
+  "countryIsoAlpha3": "ITA",
+  "address": "Macerata\n62100",
+  "city": "geon:3174380",
+  "region": "eunuts3:ITI33",
+  "coord": [
+    43.301011,
+    13.450745
+  ],
+  "founded": "1972",
+  "web": "http://www.abamc.it",
+  "references": [
+    "eter:IT0106",
+    "ror:https://ror.org/00vxar649"
+  ],
+  "approximatePopulation": 1112
+}

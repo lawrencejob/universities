@@ -1,0 +1,20 @@
+{
+  "id": "green-river-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Green River College",
+  "address": "12401 SE 320th St\nAuburn\nWA\n98092-3622",
+  "city": "geon:5785965",
+  "coord": [
+    47.313648,
+    -122.175819
+  ],
+  "alternativeNames": [
+    "GRC"
+  ],
+  "web": "www.greenriver.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:235343",
+    "opeid:00378000"
+  ]
+}

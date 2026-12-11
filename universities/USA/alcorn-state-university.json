@@ -1,0 +1,17 @@
+{
+  "id": "alcorn-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Alcorn State University",
+  "address": "1000 ASU Dr Ste 359\nAlcorn State\nMS\n39096-7500",
+  "city": "geon:4437982",
+  "coord": [
+    31.877216,
+    -91.142854
+  ],
+  "web": "www.alcorn.edu/",
+  "system": "miohl-128010",
+  "references": [
+    "usunitid:175342",
+    "opeid:00239600"
+  ]
+}

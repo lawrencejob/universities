@@ -4,7 +4,7 @@
   "shortName": "PSU",
   "web": "https://en.psu.ru",
   "founded": "1916",
-  "approximatePopulaton": 9274,
+  "approximatePopulation": 9274,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:511196"
 }

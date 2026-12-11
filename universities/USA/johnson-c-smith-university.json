@@ -1,0 +1,19 @@
+{
+  "id": "johnson-c-smith-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Johnson C Smith University",
+  "address": "100 Beatties Ford Road\nCharlotte\nNC\n28216-5398",
+  "city": "geon:4460243",
+  "coord": [
+    35.243033,
+    -80.857251
+  ],
+  "alternativeNames": [
+    "JCSU"
+  ],
+  "web": "www.jcsu.edu/",
+  "references": [
+    "usunitid:198756",
+    "opeid:00293600"
+  ]
+}

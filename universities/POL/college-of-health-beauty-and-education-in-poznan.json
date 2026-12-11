@@ -1,0 +1,22 @@
+{
+  "id": "college-of-health-beauty-and-education-in-poznan",
+  "name": "College of Health, Beauty and Education in Poznan",
+  "nameLocal": "Wyższa Szkoła Zdrowia, Urody i Edukacji w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n60-133",
+  "city": "geon:3088171",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.39009,
+    16.875736
+  ],
+  "founded": "2000",
+  "web": "http://wszuie.pl/",
+  "references": [
+    "eter:PL0451",
+    "ror:https://ror.org/033hftr56",
+    "whed:IAU-021580"
+  ],
+  "approximatePopulation": 1419,
+  "shortName": "WSZUiE w Poznaniu"
+}

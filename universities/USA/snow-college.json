@@ -1,0 +1,17 @@
+{
+  "id": "snow-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Snow College",
+  "address": "150 E College Ave\nEphraim\nUT\n84627",
+  "city": "geon:5538927",
+  "coord": [
+    39.360177,
+    -111.58296
+  ],
+  "web": "https://www.snow.edu/",
+  "system": "usohe-149020",
+  "references": [
+    "usunitid:230597",
+    "opeid:00367900"
+  ]
+}

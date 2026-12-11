@@ -1,0 +1,21 @@
+{
+  "id": "yueksek-ihtisas-university",
+  "name": "Yüksek İhtisas University",
+  "nameLocal": "Yüksek İhtisas Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06520",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.900385,
+    32.815277
+  ],
+  "founded": "2011",
+  "web": "https://yuksekihtisasuniversitesi.edu.tr/index",
+  "references": [
+    "eter:TR0188",
+    "ror:https://ror.org/04fbjgg20",
+    "whed:IAU-026743"
+  ],
+  "approximatePopulation": 1717
+}

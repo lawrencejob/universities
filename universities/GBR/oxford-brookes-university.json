@@ -1,27 +1,68 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "oxford-brookes-university",
   "name": "Oxford Brookes University",
   "shortName": "OBU",
   "web": "https://www.brookes.ac.uk",
   "founded": "1992",
-  "approximatePopulaton": 14930,
+  "approximatePopulation": 14930,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.75499,
     -1.22427
   ],
-  "city": "oxford",
+  "city": "geon:2640729",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
   "nearestCity": "Oxford, England",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "headington",
+      "name": "Headington Campus",
+      "type": "primary",
+      "city": "geon:2640729",
+      "coord": [
+        51.756,
+        -1.2283
+      ]
+    },
+    {
+      "id": "harcourt-hill",
+      "name": "Harcourt Hill Campus",
+      "type": "primary",
+      "city": "geon:2640729",
+      "coord": [
+        51.7398,
+        -1.2942
+      ]
+    },
+    {
+      "id": "swindon",
+      "name": "Swindon Campus",
+      "city": "geon:2636389",
+      "type": "secondary",
+      "coord": [
+        51.56,
+        -1.817
+      ]
+    },
+    {
+      "id": "wheatley",
+      "name": "Wheatley Campus",
+      "city": "geon:2640729",
+      "type": "primary",
+      "coord": [
+        51.7493,
+        -1.1271
+      ]
+    }
+  ],
   "address": "Gipsy Lane\nHeadington\nOxford\nOX3 0BP\nUnited Kingdom",
   "email": "query@brookes.ac.uk",
-  "UKPRN": "10004930"
+  "references": [
+    "ukprn:10004930"
+  ]
 }

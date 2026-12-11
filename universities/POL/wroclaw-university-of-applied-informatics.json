@@ -1,0 +1,22 @@
+{
+  "id": "wroclaw-university-of-applied-informatics",
+  "name": "The Wrocław University of Applied Informatics",
+  "nameLocal": "Wrocławska Wyższa Szkoła Informatyki Stosowanej we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n54-239",
+  "city": "geon:3081368",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.12819,
+    16.982683
+  ],
+  "founded": "2004",
+  "web": "http://www.horyzont.eu/",
+  "references": [
+    "eter:PL0227",
+    "ror:https://ror.org/03rzt1w70",
+    "whed:IAU-021346"
+  ],
+  "approximatePopulation": 1054,
+  "shortName": "WWSIS"
+}

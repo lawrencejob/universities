@@ -1,0 +1,22 @@
+{
+  "id": "galway-mayo-institute-of-technology",
+  "name": "Galway-Mayo Institute of Technology",
+  "nameLocal": "Galway-Mayo Institute of Technology",
+  "countryIsoAlpha3": "IRL",
+  "address": "Galway\nH91 T8NW",
+  "city": "geon:2964180",
+  "region": "eunuts3:IE042",
+  "coord": [
+    53.278429,
+    -9.011151
+  ],
+  "founded": "1972",
+  "web": "http://www.gmit.ie",
+  "references": [
+    "eter:IE0013",
+    "ror:https://ror.org/024j9sx72",
+    "whed:IAU-007858"
+  ],
+  "approximatePopulation": 6995,
+  "shortName": "GMIT"
+}

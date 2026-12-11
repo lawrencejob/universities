@@ -1,0 +1,16 @@
+{
+  "id": "athens-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Athens State University",
+  "address": "300 N Beaty St\nAthens\nAL\n35611",
+  "city": "geon:4830668",
+  "coord": [
+    34.806793,
+    -86.964698
+  ],
+  "web": "www.athens.edu/",
+  "references": [
+    "usunitid:100812",
+    "opeid:00100800"
+  ]
+}

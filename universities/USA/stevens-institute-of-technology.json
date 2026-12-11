@@ -1,23 +1,19 @@
 {
   "id": "stevens-institute-of-technology",
-  "name": "Stevens Institute of Technology",
-  "shortName": "SIT",
-  "web": "https://stevens.edu",
-  "founded": "1870",
-  "approximatePopulaton": 6178,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.74509,
-    -74.02545
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Hoboken",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Stevens Institute of Technology",
+  "address": "Castle Point On Hudson\nHoboken\nNJ\n07030-5991",
+  "city": "geon:5099133",
+  "coord": [
+    40.744776,
+    -74.025334
+  ],
+  "alternativeNames": [
+    "Stevens"
+  ],
+  "web": "www.stevens.edu/",
+  "references": [
+    "usunitid:186867",
+    "opeid:00263900"
+  ]
 }

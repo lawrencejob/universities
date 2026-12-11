@@ -1,0 +1,21 @@
+{
+  "id": "miguel-torga-institute-of-higher-education-ismt",
+  "name": "Miguel Torga Institute of Higher Education (ISMT)",
+  "nameLocal": "Instituto Superior Miguel Torga",
+  "countryIsoAlpha3": "PRT",
+  "address": "Coimbra\n3000-132",
+  "city": "geon:2740637",
+  "region": "eunuts3:PT16E",
+  "coord": [
+    40.213494,
+    -8.41318
+  ],
+  "founded": "1937",
+  "web": "http://www.ismt.pt",
+  "references": [
+    "eter:PT0071",
+    "ror:https://ror.org/04xkdwy10",
+    "whed:IAU-009033"
+  ],
+  "approximatePopulation": 912
+}

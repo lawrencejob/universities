@@ -1,0 +1,19 @@
+{
+  "id": "goodwin-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Goodwin University",
+  "address": "One Riverside Drive\nEast Hartford\nCT\n06118",
+  "city": "geon:4835797",
+  "coord": [
+    41.742977,
+    -72.64032
+  ],
+  "alternativeNames": [
+    "Goodwin"
+  ],
+  "web": "www.goodwin.edu/",
+  "references": [
+    "usunitid:129154",
+    "opeid:02244900"
+  ]
+}

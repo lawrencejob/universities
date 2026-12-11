@@ -1,0 +1,16 @@
+{
+  "id": "newberry-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Newberry College",
+  "address": "2100 College St\nNewberry\nSC\n29108",
+  "city": "geon:4589207",
+  "coord": [
+    34.285868,
+    -81.619777
+  ],
+  "web": "www.newberry.edu/",
+  "references": [
+    "usunitid:218414",
+    "opeid:00344000"
+  ]
+}

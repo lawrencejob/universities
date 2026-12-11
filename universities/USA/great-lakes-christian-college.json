@@ -1,0 +1,16 @@
+{
+  "id": "great-lakes-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Great Lakes Christian College",
+  "address": "6211 W Willow Hwy\nLansing\nMI\n48917-1299",
+  "city": "geon:4998830",
+  "coord": [
+    42.754249,
+    -84.638714
+  ],
+  "web": "www.glcc.edu/",
+  "references": [
+    "usunitid:170091",
+    "opeid:00226900"
+  ]
+}

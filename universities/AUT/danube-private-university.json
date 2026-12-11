@@ -1,0 +1,22 @@
+{
+  "id": "danube-private-university",
+  "name": "Danube Private University",
+  "nameLocal": "Danube Private University",
+  "countryIsoAlpha3": "AUT",
+  "address": "Krems an der Donau\n3500",
+  "city": "geon:2773549",
+  "region": "eunuts3:AT124",
+  "coord": [
+    48.400414,
+    15.575868
+  ],
+  "founded": "2009",
+  "web": "https://www.dp-uni.ac.at/en/home",
+  "references": [
+    "eter:AT0069",
+    "ror:https://ror.org/054ebrh70",
+    "whed:IAU-023178"
+  ],
+  "approximatePopulation": 1819,
+  "shortName": "DPU"
+}

@@ -1,23 +1,23 @@
 {
   "id": "aristotle-university-of-thessaloniki",
   "name": "Aristotle University of Thessaloniki",
-  "shortName": "AUTh",
-  "web": "https://auth.gr",
-  "founded": "1925",
-  "approximatePopulaton": 47133,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.63086,
-    22.95918
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης",
   "countryIsoAlpha3": "GRC",
-  "nearestCity": "Thessaloniki",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Thessaloniki\n54124",
+  "city": "geon:734077",
+  "region": "eunuts3:EL522",
+  "coord": [
+    40.630828,
+    22.959222
+  ],
+  "founded": "1925",
+  "web": "http://www.auth.gr/",
+  "references": [
+    "eter:GR0021",
+    "ror:https://ror.org/02j61yw88",
+    "whed:IAU-001077",
+    "eualliance:INT6008"
+  ],
+  "approximatePopulation": 88413,
+  "shortName": "AUTH (ΑΠΘ)"
 }

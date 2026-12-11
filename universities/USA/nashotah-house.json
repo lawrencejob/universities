@@ -1,0 +1,16 @@
+{
+  "id": "nashotah-house",
+  "countryIsoAlpha3": "USA",
+  "name": "Nashotah House",
+  "address": "2777 Mission Rd\nNashotah\nWI\n53058-9793",
+  "city": "Nashotah",
+  "coord": [
+    43.082193,
+    -88.423743
+  ],
+  "web": "www.nashotah.edu/",
+  "references": [
+    "usunitid:239424",
+    "opeid:00387400"
+  ]
+}

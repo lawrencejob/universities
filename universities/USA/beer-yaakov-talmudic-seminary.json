@@ -1,0 +1,16 @@
+{
+  "id": "beer-yaakov-talmudic-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Be'er Yaakov Talmudic Seminary",
+  "address": "12 Truman Avenue\nSpring Valley\nNY\n10977",
+  "city": "geon:5128581",
+  "coord": [
+    41.138206,
+    -74.029573
+  ],
+  "web": "www.byts.edu/",
+  "references": [
+    "usunitid:476717",
+    "opeid:04192800"
+  ]
+}

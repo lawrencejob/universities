@@ -1,0 +1,16 @@
+{
+  "id": "manchester-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Manchester University",
+  "address": "604 E. College Ave\nNorth Manchester\nIN\n46962",
+  "city": "geon:4924246",
+  "coord": [
+    41.010549,
+    -85.762643
+  ],
+  "web": "www.manchester.edu/",
+  "references": [
+    "usunitid:151777",
+    "opeid:00182000"
+  ]
+}

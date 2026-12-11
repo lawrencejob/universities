@@ -1,0 +1,19 @@
+{
+  "id": "oglethorpe-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oglethorpe University",
+  "address": "4484 Peachtree Road, NE\nAtlanta\nGA\n30319-2797",
+  "city": "geon:4180439",
+  "coord": [
+    33.875441,
+    -84.333687
+  ],
+  "alternativeNames": [
+    "Oglethorpe"
+  ],
+  "web": "oglethorpe.edu/",
+  "references": [
+    "usunitid:140696",
+    "opeid:00158600"
+  ]
+}

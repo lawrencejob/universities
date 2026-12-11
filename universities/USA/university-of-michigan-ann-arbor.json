@@ -1,0 +1,23 @@
+{
+  "id": "university-of-michigan-ann-arbor",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Michigan-Ann Arbor",
+  "address": "503 Thompson Street\nAnn Arbor\nMI\n48109",
+  "city": "geon:4984247",
+  "coord": [
+    42.275921,
+    -83.742769
+  ],
+  "alternativeNames": [
+    "U of Michigan",
+    "U of M",
+    "Univ of Michigan",
+    "U Michigan Ann Arbor",
+    "University of Michigan Ann Arbor"
+  ],
+  "web": "https://umich.edu/",
+  "references": [
+    "usunitid:170976",
+    "opeid:00232500"
+  ]
+}

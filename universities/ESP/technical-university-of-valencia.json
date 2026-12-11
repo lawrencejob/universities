@@ -1,0 +1,46 @@
+{
+  "id": "technical-university-of-valencia",
+  "name": "Technical University of Valencia",
+  "nameLocal": "Universidad Politécnica de Valencia",
+  "countryIsoAlpha3": "ESP",
+  "address": "València\n46022",
+  "city": "geon:2509954",
+  "region": "eunuts3:ES523",
+  "coord": [
+    39.482369,
+    -0.343578
+  ],
+  "founded": "1971",
+  "web": "http://www.upv.es",
+  "references": [
+    "eter:ES0027",
+    "ror:https://ror.org/01460j859",
+    "whed:IAU-018236",
+    "eualliance:INT6029"
+  ],
+  "approximatePopulation": 25021,
+  "shortName": "UPV",
+  "campuses": [
+    {
+      "id": "valencia",
+      "type": "primary",
+      "name": "València",
+      "city": "geon:2509954",
+      "coord": [
+        39.482369,
+        -0.343578
+      ],
+      "region": "eunuts3:ES523"
+    },
+    {
+      "id": "alcoy",
+      "name": "Alcoy",
+      "city": "geon:2522098",
+      "region": "eunuts3:ES521",
+      "coord": [
+        38.694778,
+        -0.475966
+      ]
+    }
+  ]
+}

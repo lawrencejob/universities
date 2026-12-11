@@ -1,0 +1,22 @@
+{
+  "id": "university-of-technology-of-compiegne",
+  "name": "University of technology of compiègne",
+  "nameLocal": "Université de technologie de Compiègne",
+  "countryIsoAlpha3": "FRA",
+  "address": "Compiègne\n60206",
+  "city": "geon:3024066",
+  "region": "eunuts3:FRE22",
+  "coord": [
+    49.415244,
+    2.819106
+  ],
+  "founded": "1972",
+  "web": "http://www.utc.fr/",
+  "references": [
+    "eter:FR0130",
+    "ror:https://ror.org/04y5kwa70",
+    "whed:IAU-019652"
+  ],
+  "approximatePopulation": 6695,
+  "shortName": "UTC"
+}

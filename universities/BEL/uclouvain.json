@@ -1,0 +1,76 @@
+{
+  "id": "uclouvain",
+  "name": "UCLouvain",
+  "nameLocal": "Université catholique de Louvain",
+  "countryIsoAlpha3": "BEL",
+  "address": "Louvain-La-Neuve\n1348",
+  "city": "geon:2792073",
+  "region": "eunuts3:BE310",
+  "coord": [
+    50.669698,
+    4.61559
+  ],
+  "founded": "1425",
+  "web": "http://www.uclouvain.be",
+  "references": [
+    "eter:BE0007",
+    "ror:https://ror.org/02495e989",
+    "whed:IAU-019519",
+    "eualliance:INT6024"
+  ],
+  "approximatePopulation": 31270,
+  "shortName": "UCLouvain",
+  "campuses": [
+    {
+      "id": "louvain-la-neuve",
+      "type": "primary",
+      "name": "Louvain-La-Neuve",
+      "city": "geon:2792073",
+      "coord": [
+        50.669698,
+        4.61559
+      ],
+      "region": "eunuts3:BE310"
+    },
+    {
+      "id": "mons",
+      "name": "Mons",
+      "city": "geon:2790869",
+      "region": "eunuts3:BE323",
+      "coord": [
+        50.452763,
+        3.981192
+      ]
+    },
+    {
+      "id": "brussels",
+      "name": "Brussels",
+      "city": "geon:2800866",
+      "region": "eunuts3:BE100",
+      "coord": [
+        50.8513627,
+        4.4545065
+      ]
+    },
+    {
+      "id": "charleroi",
+      "name": "Charleroi",
+      "city": "geon:2800481",
+      "region": "eunuts3:BE32B",
+      "coord": [
+        50.4081231,
+        4.448293
+      ]
+    },
+    {
+      "id": "tournai",
+      "name": "Tournai",
+      "city": "geon:2785341",
+      "region": "eunuts3:BE328",
+      "coord": [
+        50.606155,
+        3.397565
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "northern-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northern State University",
+  "address": "1200 S Jay St\nAberdeen\nSD\n57401-7198",
+  "city": "geon:5225857",
+  "coord": [
+    45.450829,
+    -98.484728
+  ],
+  "alternativeNames": [
+    "NSU"
+  ],
+  "web": "www.northern.edu/",
+  "system": "south-dakota-board-of-regents-146020",
+  "references": [
+    "usunitid:219259",
+    "opeid:00346600"
+  ]
+}

@@ -1,23 +1,22 @@
 {
   "id": "university-of-lodz",
-  "name": "University of Lodz",
-  "shortName": "UL",
-  "web": "https://uni.lodz.pl",
-  "founded": "1945",
-  "approximatePopulaton": 24758,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    51.77206,
-    19.47402
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "University of Łódź",
+  "nameLocal": "Uniwersytet Łódzki",
   "countryIsoAlpha3": "POL",
-  "nearestCity": "Lodz",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Łódź\n90-131",
+  "city": "geon:3093133",
+  "region": "eunuts3:PL711",
+  "coord": [
+    51.772618,
+    19.474755
+  ],
+  "founded": "1945",
+  "web": "http://www.uni.lodz.pl/index.php",
+  "references": [
+    "eter:PL0194",
+    "ror:https://ror.org/05cq64r17",
+    "whed:IAU-020740"
+  ],
+  "approximatePopulation": 24739,
+  "shortName": "UL"
 }

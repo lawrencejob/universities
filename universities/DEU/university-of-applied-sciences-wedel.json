@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-wedel",
+  "name": "University of Applied Sciences, Wedel",
+  "nameLocal": "Private Fachhochschule Wedel",
+  "countryIsoAlpha3": "DEU",
+  "address": "Wedel\n22880",
+  "city": "geon:2813464",
+  "region": "eunuts3:DEF09",
+  "coord": [
+    53.578378,
+    9.728181
+  ],
+  "founded": "1948",
+  "web": "http://www.fh-wedel.de",
+  "references": [
+    "eter:DE0369",
+    "ror:https://ror.org/00bwfj843",
+    "whed:IAU-004973"
+  ],
+  "approximatePopulation": 1290,
+  "shortName": "FH Wedel"
+}

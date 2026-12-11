@@ -1,0 +1,20 @@
+{
+  "id": "hfvurm",
+  "name": "Hochschule für öffentliche Verwaltung und Rechtspflege Meißen (FH)",
+  "nameLocal": "Hochschule für öffentliche Verwaltung und Rechtspflege Meißen (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Meißen\n01662",
+  "city": "geon:2872155",
+  "region": "eunuts3:DED2E",
+  "coord": [
+    51.158581,
+    13.488633
+  ],
+  "founded": "1992",
+  "web": "https://www.hsf.sachsen.de/",
+  "references": [
+    "eter:DE0405"
+  ],
+  "approximatePopulation": 1011,
+  "shortName": "FHSV"
+}

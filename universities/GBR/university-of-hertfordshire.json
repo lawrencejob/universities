@@ -4,14 +4,14 @@
   "shortName": "UH",
   "web": "https://www.herts.ac.uk",
   "founded": "1992",
-  "approximatePopulaton": 19530,
+  "approximatePopulation": 19530,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.76152,
     -0.24702
   ],
-  "city": "hatfield",
+  "city": "geon:2647349",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "Hatfield\nHertfordshire\nAL10 9AB\nUnited Kingdom",
   "email": "ask@herts.ac.uk",
-  "UKPRN": "10007147"
+  "references": [
+    "ukprn:10007147"
+  ]
 }

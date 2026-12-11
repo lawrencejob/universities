@@ -1,0 +1,44 @@
+{
+  "id": "le-mans-university",
+  "name": "Le Mans University",
+  "nameLocal": "Le Mans Université",
+  "countryIsoAlpha3": "FRA",
+  "address": "Le Mans\n72085",
+  "city": "geon:3003603",
+  "region": "eunuts3:FRG04",
+  "coord": [
+    48.0151995608,
+    0.157486721257
+  ],
+  "founded": "1977",
+  "web": "http://www.univ-lemans.fr/",
+  "references": [
+    "eter:FR0169",
+    "ror:https://ror.org/0406t3m57",
+    "whed:IAU-019699"
+  ],
+  "approximatePopulation": 9920,
+  "campuses": [
+    {
+      "id": "le-mans",
+      "type": "primary",
+      "name": "Le Mans",
+      "city": "geon:3003603",
+      "coord": [
+        48.0151995608,
+        0.157486721257
+      ],
+      "region": "eunuts3:FRG04"
+    },
+    {
+      "id": "laval",
+      "name": "Laval",
+      "city": "geon:3005866",
+      "region": "eunuts3:FRG03",
+      "coord": [
+        48.086307,
+        -0.756854
+      ]
+    }
+  ]
+}

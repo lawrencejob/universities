@@ -1,0 +1,19 @@
+{
+  "id": "concordia-university-saint-paul",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia University-Saint Paul",
+  "address": "1282 Concordia Ave\nSaint Paul\nMN\n55104-5494",
+  "city": "geon:5045360",
+  "coord": [
+    44.949759,
+    -93.154861
+  ],
+  "alternativeNames": [
+    "Concordia-St. Paul"
+  ],
+  "web": "https://www.csp.edu/",
+  "references": [
+    "usunitid:173328",
+    "opeid:00234700"
+  ]
+}

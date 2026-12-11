@@ -1,0 +1,16 @@
+{
+  "id": "endicott-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Endicott College",
+  "address": "376 Hale Street\nBeverly\nMA\n01915",
+  "city": "geon:4930505",
+  "coord": [
+    42.553296,
+    -70.840847
+  ],
+  "web": "www.endicott.edu/",
+  "references": [
+    "usunitid:165699",
+    "opeid:00214800"
+  ]
+}

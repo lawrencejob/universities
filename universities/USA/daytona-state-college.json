@@ -1,0 +1,19 @@
+{
+  "id": "daytona-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Daytona State College",
+  "address": "1200 W. International Speedway Blvd.\nDaytona Beach\nFL\n32114",
+  "city": "geon:4152872",
+  "coord": [
+    29.203275,
+    -81.049685
+  ],
+  "alternativeNames": [
+    "DSC"
+  ],
+  "web": "www.daytonastate.edu/",
+  "references": [
+    "usunitid:133386",
+    "opeid:00147500"
+  ]
+}

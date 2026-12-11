@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-in-eberswalde",
+  "name": "University of Applied Sciences in Eberswalde",
+  "nameLocal": "Hochschule für nachhaltige Entwicklung Eberswalde (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Eberswalde\n16225",
+  "city": "geon:2933882",
+  "region": "eunuts3:DE405",
+  "coord": [
+    52.832702,
+    13.816793
+  ],
+  "founded": "1992",
+  "web": "https://www.hnee.de/en/University/University-for-Sustainable-Development-Eberswalde-E1145.htm",
+  "references": [
+    "eter:DE0265",
+    "ror:https://ror.org/01ge5zt06",
+    "whed:IAU-007427"
+  ],
+  "approximatePopulation": 2299,
+  "shortName": "HNEE"
+}

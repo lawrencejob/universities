@@ -1,23 +1,20 @@
 {
   "id": "boston-university",
-  "name": "Boston University",
-  "shortName": "BU / Boston U",
-  "web": "https://bu.edu",
-  "founded": "1839",
-  "approximatePopulaton": 26510,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.35045,
-    -71.10541
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Boston, MA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Boston University",
+  "address": "One Silber Way\nBoston\nMA\n02215",
+  "city": "geon:4930956",
+  "coord": [
+    42.351118,
+    -71.107942
+  ],
+  "alternativeNames": [
+    "BU",
+    "Boston U"
+  ],
+  "web": "www.bu.edu/",
+  "references": [
+    "usunitid:164988",
+    "opeid:00213000"
+  ]
 }

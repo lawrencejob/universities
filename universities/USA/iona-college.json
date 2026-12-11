@@ -1,0 +1,16 @@
+{
+  "id": "iona-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Iona College",
+  "address": "715 North Ave\nNew Rochelle\nNY\n10801-1890",
+  "city": "geon:5128549",
+  "coord": [
+    40.925725,
+    -73.788046
+  ],
+  "web": "www.iona.edu/",
+  "references": [
+    "usunitid:191931",
+    "opeid:00273700"
+  ]
+}

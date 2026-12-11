@@ -1,0 +1,19 @@
+{
+  "id": "mioreecnmpem",
+  "name": "Music Institute of REGGIO EMILIA e CASTELNOVO NE' MONTI \"Achille Peri e Merulo\"",
+  "nameLocal": "Istituto Superiore di Studi Musicali di REGGIO EMILIA e CASTELNOVO NE' MONTI \"Achille Peri e Merulo\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Reggio Emilia\n42100",
+  "city": "geon:3169522",
+  "region": "eunuts3:ITH53",
+  "coord": [
+    44.698694,
+    10.637355
+  ],
+  "founded": "1926",
+  "web": "http://www.istitutoperi.com",
+  "references": [
+    "eter:IT0246"
+  ],
+  "approximatePopulation": 190
+}

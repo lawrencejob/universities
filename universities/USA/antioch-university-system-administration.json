@@ -1,0 +1,17 @@
+{
+  "id": "antioch-university-system-administration",
+  "countryIsoAlpha3": "USA",
+  "name": "Antioch University-System Administration",
+  "address": "900 Dayton Street\nYellow Springs\nOH\n45387",
+  "city": "Yellow Springs",
+  "coord": [
+    39.80321,
+    -83.908684
+  ],
+  "web": "www.antioch.edu/",
+  "system": "antioch-university-200080",
+  "references": [
+    "usunitid:440138",
+    "opeid:00301000"
+  ]
+}

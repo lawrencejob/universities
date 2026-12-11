@@ -1,0 +1,17 @@
+{
+  "id": "international-baptist-college-and-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "International Baptist College and Seminary",
+  "address": "2211 W Germann Road\nChandler\nAZ\n85286",
+  "city": "geon:5289282",
+  "coord": [
+    33.273788,
+    -111.879629
+  ],
+  "web": "www.ibcs.edu/ibc/",
+  "system": "tri-city-baptist-ministries-201510",
+  "references": [
+    "usunitid:436614",
+    "opeid:03347300"
+  ]
+}

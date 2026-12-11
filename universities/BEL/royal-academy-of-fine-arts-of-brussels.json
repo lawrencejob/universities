@@ -1,0 +1,22 @@
+{
+  "id": "royal-academy-of-fine-arts-of-brussels",
+  "name": "Royal Academy of fine-Arts of Brussels",
+  "nameLocal": "Académie royale des Beaux-Arts de la Ville de Bruxelles - École supérieure des Arts",
+  "countryIsoAlpha3": "BEL",
+  "address": "Brussels\n1000",
+  "city": "geon:2800866",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.843661,
+    4.347247
+  ],
+  "founded": "1999",
+  "web": "http://www.arba-esa.be",
+  "references": [
+    "eter:BE0033",
+    "ror:https://ror.org/0200zrw72",
+    "whed:IAU-000065"
+  ],
+  "approximatePopulation": 525,
+  "shortName": "ARBA-ESA"
+}

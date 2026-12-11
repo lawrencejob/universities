@@ -1,0 +1,76 @@
+{
+  "id": "university-of-the-aegean",
+  "name": "University of the Aegean",
+  "nameLocal": "Πανεπιστήμιο Αιγαίου",
+  "countryIsoAlpha3": "GRC",
+  "address": "Lesvos\n81100",
+  "city": "geon:256866",
+  "region": "eunuts3:EL411",
+  "coord": [
+    39.085119,
+    26.568989
+  ],
+  "founded": "1984",
+  "web": "http://www.aegean.gr/",
+  "references": [
+    "eter:GR0024",
+    "ror:https://ror.org/03zsp3p94",
+    "whed:IAU-013318",
+    "eualliance:INT6031"
+  ],
+  "approximatePopulation": 21719,
+  "shortName": "AEGEAN",
+  "campuses": [
+    {
+      "id": "lesvos",
+      "type": "primary",
+      "name": "Lesvos",
+      "city": "geon:256866",
+      "coord": [
+        39.085119,
+        26.568989
+      ],
+      "region": "eunuts3:EL411"
+    },
+    {
+      "id": "chios",
+      "name": "Chios",
+      "city": "geon:259973",
+      "region": "eunuts3:EL413",
+      "coord": [
+        38.366261,
+        26.139313
+      ]
+    },
+    {
+      "id": "neo-karlovasi",
+      "name": "Neo Karlovasi",
+      "city": "geon:256492",
+      "region": "eunuts3:EL412",
+      "coord": [
+        37.79602,
+        26.704935
+      ]
+    },
+    {
+      "id": "rhodes",
+      "name": "Rhodes",
+      "city": "geon:400666",
+      "region": "eunuts3:EL421",
+      "coord": [
+        36.438642,
+        28.227212
+      ]
+    },
+    {
+      "id": "syros",
+      "name": "Syros",
+      "city": "geon:262603",
+      "region": "eunuts3:EL422",
+      "coord": [
+        37.445527,
+        24.941629
+      ]
+    }
+  ]
+}

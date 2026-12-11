@@ -1,0 +1,20 @@
+{
+  "id": "solano-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Solano Community College",
+  "address": "4000 Suisun Valley Rd\nFairfield\nCA\n94534-3197",
+  "city": "geon:5347335",
+  "coord": [
+    38.235881,
+    -122.122368
+  ],
+  "alternativeNames": [
+    "Solano College"
+  ],
+  "web": "www.solano.edu/",
+  "system": "cccs-106010",
+  "references": [
+    "usunitid:123563",
+    "opeid:00129200"
+  ]
+}

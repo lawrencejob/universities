@@ -1,0 +1,20 @@
+{
+  "id": "lokman-hekim-university",
+  "name": "Lokman Hekim University",
+  "nameLocal": "Lokman Hekim Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ankara\n06510",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.91192573,
+    32.78981636
+  ],
+  "founded": "2017",
+  "web": "https://www.lokmanhekim.edu.tr/",
+  "references": [
+    "eter:TR0223",
+    "ror:https://ror.org/04v8ap992"
+  ],
+  "approximatePopulation": 2065
+}

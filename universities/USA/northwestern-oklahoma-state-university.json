@@ -1,0 +1,23 @@
+{
+  "id": "northwestern-oklahoma-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwestern Oklahoma State University",
+  "address": "709 Oklahoma Blvd\nAlva\nOK\n73717-2799",
+  "city": "geon:4529308",
+  "coord": [
+    36.796658,
+    -98.667673
+  ],
+  "alternativeNames": [
+    "NWOSU",
+    "Northwestern Okla State",
+    "Northwestern Oklahoma State",
+    ""
+  ],
+  "web": "www.nwosu.edu/",
+  "system": "rusoo-140050",
+  "references": [
+    "usunitid:207306",
+    "opeid:00316300"
+  ]
+}

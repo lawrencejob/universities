@@ -1,0 +1,16 @@
+{
+  "id": "pacific-rim-christian-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Pacific Rim Christian University",
+  "address": "2223 Hoonee Pl.\nHonolulu\nHI\n96819-2228",
+  "city": "geon:5856195",
+  "coord": [
+    21.328198,
+    -157.888379
+  ],
+  "web": "https://www.pacrim.edu/#home",
+  "references": [
+    "usunitid:457484",
+    "opeid:04252700"
+  ]
+}

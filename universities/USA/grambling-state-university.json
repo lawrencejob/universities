@@ -1,0 +1,20 @@
+{
+  "id": "grambling-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Grambling State University",
+  "address": "403 Main Street\nGrambling\nLA\n71245",
+  "city": "geon:4326074",
+  "coord": [
+    32.523797,
+    -92.713245
+  ],
+  "alternativeNames": [
+    "GSU, Grambling"
+  ],
+  "web": "www.gram.edu/",
+  "system": "university-of-louisiana-system-122040",
+  "references": [
+    "usunitid:159009",
+    "opeid:00200600"
+  ]
+}

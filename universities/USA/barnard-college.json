@@ -1,0 +1,19 @@
+{
+  "id": "barnard-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Barnard College",
+  "address": "3009 Broadway\nNew York\nNY\n10027-6598",
+  "city": "geon:5128581",
+  "coord": [
+    40.810098,
+    -73.963346
+  ],
+  "alternativeNames": [
+    "Barnard"
+  ],
+  "web": "www.barnard.edu/",
+  "references": [
+    "usunitid:189097",
+    "opeid:00270800"
+  ]
+}

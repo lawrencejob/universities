@@ -1,0 +1,20 @@
+{
+  "id": "hsovsiicops",
+  "name": "Higher school of Vocational Studies ICEPS - International Centre of Proffesional Studies",
+  "nameLocal": "Висока струковна школа ИЦЕПС - Интернационални центар за професионалне струдије",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.799258,
+    20.463665
+  ],
+  "founded": "2005",
+  "web": "https://international.iceps.edu.rs/",
+  "references": [
+    "eter:RS0049"
+  ],
+  "approximatePopulation": 488,
+  "shortName": "ICEPS"
+}

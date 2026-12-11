@@ -1,0 +1,19 @@
+{
+  "id": "roger-williams-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Roger Williams University",
+  "address": "One Old Ferry Road\nBristol\nRI\n02809-2921",
+  "city": "geon:5221077",
+  "coord": [
+    41.650214,
+    -71.260374
+  ],
+  "alternativeNames": [
+    "RWU"
+  ],
+  "web": "https://www.rwu.edu/",
+  "references": [
+    "usunitid:217518",
+    "opeid:00341000"
+  ]
+}

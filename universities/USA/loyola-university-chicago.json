@@ -1,0 +1,16 @@
+{
+  "id": "loyola-university-chicago",
+  "countryIsoAlpha3": "USA",
+  "name": "Loyola University Chicago",
+  "address": "1032 W. Sheridan Rd\nChicago\nIL\n60660",
+  "city": "geon:4887398",
+  "coord": [
+    42.000765,
+    -87.656872
+  ],
+  "web": "https://www.luc.edu/",
+  "references": [
+    "usunitid:146719",
+    "opeid:00171000"
+  ]
+}

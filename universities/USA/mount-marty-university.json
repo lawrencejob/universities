@@ -1,0 +1,16 @@
+{
+  "id": "mount-marty-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Marty University",
+  "address": "1105 W. 8th Street\nYankton\nSD\n57078-3724",
+  "city": "geon:5233053",
+  "coord": [
+    42.874475,
+    -97.409904
+  ],
+  "web": "www.mountmarty.edu/",
+  "references": [
+    "usunitid:219198",
+    "opeid:00346500"
+  ]
+}

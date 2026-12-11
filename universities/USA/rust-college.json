@@ -1,0 +1,16 @@
+{
+  "id": "rust-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Rust College",
+  "address": "150 Rust Avenue\nHolly Springs\nMS\n38635",
+  "city": "geon:4430104",
+  "coord": [
+    34.776862,
+    -89.446999
+  ],
+  "web": "www.rustcollege.edu/",
+  "references": [
+    "usunitid:176318",
+    "opeid:00243300"
+  ]
+}

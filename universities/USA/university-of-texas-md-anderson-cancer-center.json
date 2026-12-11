@@ -1,0 +1,25 @@
+{
+  "id": "university-of-texas-md-anderson-cancer-center",
+  "countryIsoAlpha3": "USA",
+  "name": "The University of Texas MD Anderson Cancer Center",
+  "address": "1515 Holcombe Blvd.\nHouston\nTX\n77030-4009",
+  "city": "geon:4699066",
+  "coord": [
+    29.707016,
+    -95.396804
+  ],
+  "alternativeNames": [
+    "MD Anderson Cancer Center",
+    "MD Anderson Hospital",
+    "MD Anderson Hospital and Tumor Institute",
+    "MDACC",
+    "UTMDACC",
+    "Anderson Cancer Center"
+  ],
+  "web": "www.mdanderson.org/",
+  "system": "university-of-texas-system-148060",
+  "references": [
+    "usunitid:416801",
+    "opeid:02555400"
+  ]
+}

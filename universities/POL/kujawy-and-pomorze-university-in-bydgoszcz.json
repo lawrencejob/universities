@@ -1,0 +1,22 @@
+{
+  "id": "kujawy-and-pomorze-university-in-bydgoszcz",
+  "name": "Kujawy and Pomorze University in Bydgoszcz",
+  "nameLocal": "Kujawsko-Pomorska Szkoła Wyższa w Bydgoszczy",
+  "countryIsoAlpha3": "POL",
+  "address": "Bydgoszcz\n85-023",
+  "city": "geon:3102014",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.119175,
+    18.021003
+  ],
+  "founded": "2000",
+  "web": "http://www.kpsw.edu.pl/",
+  "references": [
+    "eter:PL0074",
+    "ror:https://ror.org/02m1x7h09",
+    "whed:IAU-010588"
+  ],
+  "approximatePopulation": 2237,
+  "shortName": "KPSW"
+}

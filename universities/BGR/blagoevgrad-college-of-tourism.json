@@ -1,0 +1,20 @@
+{
+  "id": "blagoevgrad-college-of-tourism",
+  "name": "Blagoevgrad College of Tourism",
+  "nameLocal": "Колеж по туризъм - Благоевград",
+  "countryIsoAlpha3": "BGR",
+  "address": "Blagoevgrad\n2700",
+  "city": "geon:733191",
+  "region": "eunuts3:BG413",
+  "coord": [
+    42.016739,
+    23.095995
+  ],
+  "founded": "2003",
+  "web": "http://cotur.bg/en/",
+  "references": [
+    "eter:BG0003",
+    "ror:https://ror.org/018xbyb32"
+  ],
+  "approximatePopulation": 556
+}

@@ -1,0 +1,21 @@
+{
+  "id": "oslo-school-of-architecture-and-design",
+  "name": "The Oslo School of Architecture and Design",
+  "nameLocal": "Arkitektur- og designhøgskolen i Oslo",
+  "countryIsoAlpha3": "NOR",
+  "address": "Oslo\n175",
+  "city": "geon:3143244",
+  "region": "eunuts3:NO081",
+  "coord": [
+    59.925667,
+    10.750705
+  ],
+  "founded": "1961",
+  "web": "http://aho.no/en/",
+  "references": [
+    "eter:NO0008",
+    "ror:https://ror.org/04a7x2s11"
+  ],
+  "approximatePopulation": 798,
+  "shortName": "AHO"
+}

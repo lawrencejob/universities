@@ -1,0 +1,54 @@
+{
+  "id": "folkwang-university-of-the-arts",
+  "name": "Folkwang University of the Arts",
+  "nameLocal": "Folkwang Universität der Künste",
+  "countryIsoAlpha3": "DEU",
+  "address": "Essen\n45239",
+  "city": "geon:2928810",
+  "region": "eunuts3:DEA13",
+  "coord": [
+    51.386864,
+    7.004642
+  ],
+  "founded": "1927",
+  "web": "http://www.folkwang-uni.de",
+  "references": [
+    "eter:DE0166",
+    "ror:https://ror.org/03gf02c22",
+    "whed:IAU-006381"
+  ],
+  "approximatePopulation": 1688,
+  "campuses": [
+    {
+      "id": "essen",
+      "type": "primary",
+      "name": "Essen",
+      "city": "geon:2928810",
+      "coord": [
+        51.386864,
+        7.004642
+      ],
+      "region": "eunuts3:DEA13"
+    },
+    {
+      "id": "duisburg",
+      "name": "Duisburg",
+      "city": "geon:2934691",
+      "region": "eunuts3:DEA12",
+      "coord": [
+        51.431987,
+        6.765962
+      ]
+    },
+    {
+      "id": "dortmund",
+      "name": "Dortmund",
+      "city": "geon:2935517",
+      "region": "eunuts3:DEA52",
+      "coord": [
+        51.516988,
+        7.465358
+      ]
+    }
+  ]
+}

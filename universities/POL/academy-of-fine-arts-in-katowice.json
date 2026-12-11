@@ -1,0 +1,21 @@
+{
+  "id": "academy-of-fine-arts-in-katowice",
+  "name": "Academy of Fine Arts in Katowice",
+  "nameLocal": "Akademia Sztuk Pięknych w Katowicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Katowice\n40-074",
+  "city": "geon:3096472",
+  "region": "eunuts3:PL22A",
+  "coord": [
+    50.254322,
+    19.000591
+  ],
+  "founded": "2001",
+  "web": "http://asp.katowice.pl",
+  "references": [
+    "eter:PL0029",
+    "ror:https://ror.org/01b33j376",
+    "whed:IAU-000662"
+  ],
+  "approximatePopulation": 516
+}

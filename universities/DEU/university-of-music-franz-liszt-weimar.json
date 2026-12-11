@@ -1,0 +1,22 @@
+{
+  "id": "university-of-music-franz-liszt-weimar",
+  "name": "University of Music Franz Liszt Weimar",
+  "nameLocal": "Hochschule für Musik Franz Liszt Weimar",
+  "countryIsoAlpha3": "DEU",
+  "address": "Weimar\n99423",
+  "city": "geon:2812482",
+  "region": "eunuts3:DEG05",
+  "coord": [
+    50.978382,
+    11.331488
+  ],
+  "founded": "1872",
+  "web": "http://www.hfm-weimar.de",
+  "references": [
+    "eter:DE0184",
+    "ror:https://ror.org/000evwg49",
+    "whed:IAU-007414"
+  ],
+  "approximatePopulation": 765,
+  "shortName": "HFM Weimar"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "new-england-conservatory-of-music",
+  "countryIsoAlpha3": "USA",
+  "name": "The New England Conservatory of Music",
+  "address": "290 Huntington Ave\nBoston\nMA\n02115-5018",
+  "city": "geon:4930956",
+  "coord": [
+    42.340946,
+    -71.08629
+  ],
+  "web": "https://necmusic.edu/",
+  "references": [
+    "usunitid:167057",
+    "opeid:00219400"
+  ]
+}

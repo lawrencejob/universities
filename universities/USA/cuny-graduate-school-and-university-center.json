@@ -1,0 +1,22 @@
+{
+  "id": "cuny-graduate-school-and-university-center",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY Graduate School and University Center",
+  "address": "365 Fifth Ave\nNew York\nNY\n10016",
+  "city": "geon:5128581",
+  "coord": [
+    40.748612,
+    -73.983822
+  ],
+  "alternativeNames": [
+    "The Graduate Center",
+    "CUNY Graduate Center",
+    "The Graduate Center of the City University of New York"
+  ],
+  "web": "www.gc.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190576",
+    "opeid:00476500"
+  ]
+}

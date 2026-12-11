@@ -4,7 +4,7 @@
   "shortName": "NCFU",
   "web": "https://ncfu.ru",
   "founded": "2012",
-  "approximatePopulaton": 22847,
+  "approximatePopulation": 22847,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:487846"
 }

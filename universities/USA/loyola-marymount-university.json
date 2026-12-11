@@ -1,0 +1,16 @@
+{
+  "id": "loyola-marymount-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Loyola Marymount University",
+  "address": "One Lmu Drive\nLos Angeles\nCA\n90045-2659",
+  "city": "geon:5368361",
+  "coord": [
+    33.97085,
+    -118.415744
+  ],
+  "web": "https://www.lmu.edu/",
+  "references": [
+    "usunitid:117946",
+    "opeid:01164900"
+  ]
+}

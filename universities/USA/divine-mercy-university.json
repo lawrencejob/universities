@@ -1,0 +1,19 @@
+{
+  "id": "divine-mercy-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Divine Mercy University",
+  "address": "45154 Underwood Lane\nSterling\nVA\n20166",
+  "city": "geon:4781530",
+  "coord": [
+    38.979728,
+    -77.437576
+  ],
+  "alternativeNames": [
+    "DMU"
+  ],
+  "web": "www.divinemercy.edu/",
+  "references": [
+    "usunitid:445869",
+    "opeid:03872400"
+  ]
+}

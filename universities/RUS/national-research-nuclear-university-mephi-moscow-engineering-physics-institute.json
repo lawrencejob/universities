@@ -4,7 +4,7 @@
   "shortName": "MEPHI",
   "web": "https://mephi.ru/eng",
   "founded": "1942",
-  "approximatePopulaton": 5797,
+  "approximatePopulation": 5797,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

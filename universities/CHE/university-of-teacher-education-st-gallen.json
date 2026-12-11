@@ -1,0 +1,21 @@
+{
+  "id": "university-of-teacher-education-st-gallen",
+  "name": "University of Teacher Education St. Gallen",
+  "nameLocal": "Pädagogische Hochschule St.Gallen",
+  "countryIsoAlpha3": "CHE",
+  "address": "Sankt Gallen\n9000",
+  "city": "geon:2658822",
+  "region": "eunuts3:CH055",
+  "coord": [
+    47.430364,
+    9.382454
+  ],
+  "founded": "2007",
+  "web": "http://www.phsg.ch",
+  "references": [
+    "eter:CH0029",
+    "whed:IAU-013243"
+  ],
+  "approximatePopulation": 1247,
+  "shortName": "PH SG"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-economics-and-culture",
+  "name": "University of Economics and Culture",
+  "nameLocal": "Ekonomikas un kulturas augstskola",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1019",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.937891,
+    24.157073
+  ],
+  "founded": "1998",
+  "web": "http://www.augstskola.lv/?lng=eng",
+  "references": [
+    "eter:LV0029",
+    "ror:https://ror.org/05tyb9s14",
+    "whed:IAU-004448"
+  ],
+  "approximatePopulation": null,
+  "shortName": "EKA/UCEC"
+}

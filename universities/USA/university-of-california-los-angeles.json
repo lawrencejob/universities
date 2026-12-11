@@ -1,23 +1,20 @@
 {
   "id": "university-of-california-los-angeles",
-  "name": "University of California, Los Angeles",
-  "shortName": "UCLA",
-  "web": "https://ucla.edu",
-  "founded": "1919",
-  "approximatePopulaton": 42509,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    34.06885,
-    -118.44522
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Los Angeles, CA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of California-Los Angeles",
+  "address": "405 Hilgard Ave\nLos Angeles\nCA\n90095-1405",
+  "city": "geon:5368361",
+  "coord": [
+    34.07178,
+    -118.442179
+  ],
+  "alternativeNames": [
+    "UCLA"
+  ],
+  "web": "www.ucla.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110662",
+    "opeid:00131500"
+  ]
 }

@@ -1,0 +1,19 @@
+{
+  "id": "midland-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Midland University",
+  "address": "900 N. Clarkson St.\nFremont\nNE\n68025",
+  "city": "geon:5068725",
+  "coord": [
+    41.43674,
+    -96.488008
+  ],
+  "alternativeNames": [
+    "MidlandU"
+  ],
+  "web": "https://www.midlandu.edu/",
+  "references": [
+    "usunitid:181330",
+    "opeid:00255300"
+  ]
+}

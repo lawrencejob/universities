@@ -4,7 +4,7 @@
   "shortName": "TvSTU",
   "web": "https://tstu.tver.ru",
   "founded": "1922",
-  "approximatePopulaton": 3482,
+  "approximatePopulation": 3482,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:480060"
 }

@@ -1,0 +1,19 @@
+{
+  "id": "milligan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Milligan University",
+  "address": "1 Blowers Blvd.\nMilligan\nTN\n37682",
+  "city": "geon:4633419",
+  "coord": [
+    36.300147,
+    -82.29407
+  ],
+  "alternativeNames": [
+    "Milligan"
+  ],
+  "web": "www.milligan.edu/",
+  "references": [
+    "usunitid:486901",
+    "opeid:00351100"
+  ]
+}

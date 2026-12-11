@@ -1,0 +1,19 @@
+{
+  "id": "rocky-mountain-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Rocky Mountain College",
+  "address": "1511 Poly Drive\nBillings\nMT\n59102-1796",
+  "city": "geon:5640350",
+  "coord": [
+    45.796522,
+    -108.554075
+  ],
+  "alternativeNames": [
+    "RMC"
+  ],
+  "web": "https://www.rocky.edu/",
+  "references": [
+    "usunitid:180595",
+    "opeid:00253400"
+  ]
+}

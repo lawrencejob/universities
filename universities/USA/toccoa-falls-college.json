@@ -1,0 +1,16 @@
+{
+  "id": "toccoa-falls-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Toccoa Falls College",
+  "address": "107 Kincaid Drive\nToccoa Falls\nGA\n30598",
+  "city": "geon:4226722",
+  "coord": [
+    34.593414,
+    -83.357617
+  ],
+  "web": "https://tfc.edu/",
+  "references": [
+    "usunitid:141185",
+    "opeid:00159600"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "fachhochschule-dresden-priv-fh",
+  "name": "Fachhochschule Dresden (Priv. FH)",
+  "nameLocal": "Fachhochschule Dresden (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Dresden\n01069",
+  "city": "geon:2935022",
+  "region": "eunuts3:DED21",
+  "coord": [
+    51.047088,
+    13.755083
+  ],
+  "founded": "2010",
+  "web": "http://www.fh-dresden.eu/",
+  "references": [
+    "eter:DE0445"
+  ],
+  "approximatePopulation": 530,
+  "shortName": "FHD"
+}

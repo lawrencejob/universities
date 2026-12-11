@@ -1,0 +1,21 @@
+{
+  "id": "finnish-national-defence-university",
+  "name": "Finnish National Defence University",
+  "nameLocal": "Maanpuolustuskorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Helsinki\n861",
+  "city": "geon:658225",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.153907,
+    25.054709
+  ],
+  "founded": "1993",
+  "web": "http://maanpuolustuskorkeakoulu.fi/en/frontpage",
+  "references": [
+    "eter:FI0024",
+    "ror:https://ror.org/04avm2781"
+  ],
+  "approximatePopulation": 802,
+  "shortName": "MPKK"
+}

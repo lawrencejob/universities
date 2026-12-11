@@ -1,0 +1,19 @@
+{
+  "id": "afiotgsoem",
+  "countryIsoAlpha3": "USA",
+  "name": "Air Force Institute of Technology-Graduate School of Engineering & Management",
+  "address": "2950 Hobson Way\nWright-Patterson AFB\nOH\n45433-7765",
+  "city": "Wright-Patterson AFB",
+  "coord": [
+    39.782221,
+    -84.082618
+  ],
+  "alternativeNames": [
+    "AFIT"
+  ],
+  "web": "www.afit.edu/",
+  "references": [
+    "usunitid:200697",
+    "opeid:00300900"
+  ]
+}

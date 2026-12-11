@@ -1,0 +1,21 @@
+{
+  "id": "nordakademie-university-of-applied-sciences",
+  "name": "NORDAKADEMIE University of Applied Sciences",
+  "nameLocal": "NORDAKADEMIE Hochschule der Wirtschaft",
+  "countryIsoAlpha3": "DEU",
+  "address": "Elmshorn\n25337",
+  "city": "geon:2930821",
+  "region": "eunuts3:DEF09",
+  "coord": [
+    53.75366,
+    9.671975
+  ],
+  "founded": "1992",
+  "web": "http://www.nordakademie.de",
+  "references": [
+    "eter:DE0367",
+    "ror:https://ror.org/003r76697",
+    "whed:IAU-012757"
+  ],
+  "approximatePopulation": 2737
+}

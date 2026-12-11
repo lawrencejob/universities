@@ -1,0 +1,17 @@
+{
+  "id": "southwest-acupuncture-college-boulder",
+  "countryIsoAlpha3": "USA",
+  "name": "Southwest Acupuncture College-Boulder",
+  "address": "6630 Gunpark Dr Suite 200\nBoulder\nCO\n80301",
+  "city": "geon:5574991",
+  "coord": [
+    40.069443,
+    -105.199471
+  ],
+  "web": "www.acupuncturecollege.edu/",
+  "system": "human-capital-incorporated-302365",
+  "references": [
+    "usunitid:436261",
+    "opeid:02622002"
+  ]
+}

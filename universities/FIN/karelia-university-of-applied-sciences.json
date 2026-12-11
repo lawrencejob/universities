@@ -1,0 +1,22 @@
+{
+  "id": "karelia-university-of-applied-sciences",
+  "name": "Karelia University of Applied Sciences",
+  "nameLocal": "Karelia-ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Joensuu\n80200",
+  "city": "geon:655808",
+  "region": "eunuts3:FI1D3",
+  "coord": [
+    62.59625,
+    29.777826
+  ],
+  "founded": "1992",
+  "web": "http://www.karelia.fi/en/",
+  "references": [
+    "eter:FI0469",
+    "ror:https://ror.org/00db2vc28",
+    "whed:IAU-013551",
+    "eualliance:INT6038"
+  ],
+  "approximatePopulation": 3984
+}

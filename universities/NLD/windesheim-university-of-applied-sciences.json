@@ -1,0 +1,43 @@
+{
+  "id": "windesheim-university-of-applied-sciences",
+  "name": "Windesheim University of Applied Sciences",
+  "nameLocal": "Christelijke Hogeschool Windesheim",
+  "countryIsoAlpha3": "NLD",
+  "address": "Zwolle\n8017 CA",
+  "city": "geon:2743477",
+  "region": "eunuts3:NL211",
+  "coord": [
+    52.499547,
+    6.079989
+  ],
+  "founded": "1986",
+  "web": "http://www.windesheim.nl/",
+  "references": [
+    "eter:NL0028",
+    "whed:IAU-007488"
+  ],
+  "approximatePopulation": 26271,
+  "campuses": [
+    {
+      "id": "zwolle",
+      "type": "primary",
+      "name": "Zwolle",
+      "city": "geon:2743477",
+      "coord": [
+        52.499547,
+        6.079989
+      ],
+      "region": "eunuts3:NL211"
+    },
+    {
+      "id": "almere",
+      "name": "Almere",
+      "city": "geon:2759879",
+      "region": "eunuts3:NL230",
+      "coord": [
+        52.370415,
+        5.222164
+      ]
+    }
+  ]
+}

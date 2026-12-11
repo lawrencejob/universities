@@ -1,0 +1,22 @@
+{
+  "id": "bbw-university-of-applied-sciences",
+  "name": "bbw University of Applied Sciences",
+  "nameLocal": "bbw Hochschule Berlin (Priv. FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n10625",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.511655,
+    13.314937
+  ],
+  "founded": "2007",
+  "web": "http://www.bbw-hochschule.de",
+  "references": [
+    "eter:DE0251",
+    "ror:https://ror.org/03afcx965",
+    "whed:IAU-001506"
+  ],
+  "approximatePopulation": 1195,
+  "shortName": "BBW"
+}

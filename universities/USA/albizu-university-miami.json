@@ -1,0 +1,19 @@
+{
+  "id": "albizu-university-miami",
+  "countryIsoAlpha3": "USA",
+  "name": "Albizu University-Miami",
+  "address": "2173 N.W. 99th Avenue\nMiami\nFL\n33172-2209",
+  "city": "geon:4164138",
+  "coord": [
+    25.794178,
+    -80.356315
+  ],
+  "alternativeNames": [
+    "Albizu University-Miami"
+  ],
+  "web": "https://www.albizu.edu/",
+  "references": [
+    "usunitid:132842",
+    "opeid:01072401"
+  ]
+}

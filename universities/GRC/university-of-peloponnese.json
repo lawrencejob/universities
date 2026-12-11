@@ -1,0 +1,75 @@
+{
+  "id": "university-of-peloponnese",
+  "name": "University of Peloponnese",
+  "nameLocal": "Πανεπιστήμιο Πελοποννήσου",
+  "countryIsoAlpha3": "GRC",
+  "address": "Tripoli\n22100",
+  "city": "geon:252601",
+  "region": "eunuts3:EL651",
+  "coord": [
+    37.512478,
+    22.368195
+  ],
+  "founded": "2000",
+  "web": "http://www.uop.gr/",
+  "references": [
+    "eter:GR0006",
+    "ror:https://ror.org/04d4d3c02",
+    "whed:IAU-020563"
+  ],
+  "approximatePopulation": 13330,
+  "shortName": "UOP",
+  "campuses": [
+    {
+      "id": "tripoli",
+      "type": "primary",
+      "name": "Tripoli",
+      "city": "geon:252601",
+      "coord": [
+        37.512478,
+        22.368195
+      ],
+      "region": "eunuts3:EL651"
+    },
+    {
+      "id": "kalamata",
+      "name": "Kalamata",
+      "city": "geon:261604",
+      "region": "eunuts3:EL653",
+      "coord": [
+        37.041098,
+        22.123661
+      ]
+    },
+    {
+      "id": "korinthos",
+      "name": "Korinthos",
+      "city": "geon:259289",
+      "region": "eunuts3:EL652",
+      "coord": [
+        37.941081,
+        22.933394
+      ]
+    },
+    {
+      "id": "nafplio",
+      "name": "Nafplio",
+      "city": "geon:256637",
+      "region": "eunuts3:EL651",
+      "coord": [
+        37.565785,
+        22.798795
+      ]
+    },
+    {
+      "id": "kalamata2",
+      "name": "Kalamata",
+      "city": "geon:261604",
+      "region": "eunuts3:EL653",
+      "coord": [
+        37.061766,
+        22.063135
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "kmuomsip",
+  "name": "Karol Marcinkowski University of Medical Sciences in Poznań",
+  "nameLocal": "Uniwersytet Medyczny im. Karola Marcinkowskiego w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n61-701",
+  "city": "geon:3088171",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.409778,
+    16.919004
+  ],
+  "founded": "1950",
+  "web": "http://www.ump.edu.pl",
+  "references": [
+    "eter:PL0196",
+    "ror:https://ror.org/02zbb2597",
+    "whed:IAU-020722"
+  ],
+  "approximatePopulation": 7887,
+  "shortName": "UMP"
+}

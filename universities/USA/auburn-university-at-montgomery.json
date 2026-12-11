@@ -1,0 +1,23 @@
+{
+  "id": "auburn-university-at-montgomery",
+  "countryIsoAlpha3": "USA",
+  "name": "Auburn University at Montgomery",
+  "address": "7440 East Drive\nMontgomery\nAL\n36117-3596",
+  "city": "geon:4076784",
+  "coord": [
+    32.36736,
+    -86.177544
+  ],
+  "alternativeNames": [
+    "AUM",
+    "",
+    "Auburn University at Montgomery",
+    "Auburn Montgomery"
+  ],
+  "web": "www.aum.edu/",
+  "system": "auburn-university-101040",
+  "references": [
+    "usunitid:100830",
+    "opeid:00831000"
+  ]
+}

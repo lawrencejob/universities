@@ -1,0 +1,85 @@
+{
+  "id": "university-of-orleans",
+  "name": "University of Orléans",
+  "nameLocal": "Université d'Orléans",
+  "countryIsoAlpha3": "FRA",
+  "address": "Orléans\n45067",
+  "city": "geon:2989317",
+  "region": "eunuts3:FRB06",
+  "coord": [
+    47.8501963689,
+    1.9335124446
+  ],
+  "founded": "1971",
+  "web": "http://www.univ-orleans.fr/",
+  "references": [
+    "eter:FR0092",
+    "ror:https://ror.org/014zrew76",
+    "whed:IAU-019562",
+    "eualliance:INT6022"
+  ],
+  "approximatePopulation": 20381,
+  "campuses": [
+    {
+      "id": "orleans",
+      "type": "primary",
+      "name": "Orléans",
+      "city": "geon:2989317",
+      "coord": [
+        47.8501963689,
+        1.9335124446
+      ],
+      "region": "eunuts3:FRB06"
+    },
+    {
+      "id": "blois",
+      "name": "Blois",
+      "city": "geon:3032213",
+      "region": "eunuts3:FRB05",
+      "coord": [
+        47.592405281,
+        1.33981751534
+      ]
+    },
+    {
+      "id": "bourges",
+      "name": "Bourges",
+      "city": "geon:3031005",
+      "region": "eunuts3:FRB01",
+      "coord": [
+        47.0986116127,
+        2.4168174874
+      ]
+    },
+    {
+      "id": "chartres",
+      "name": "Chartres",
+      "city": "geon:3026467",
+      "region": "eunuts3:FRB02",
+      "coord": [
+        48.435559,
+        1.48717
+      ]
+    },
+    {
+      "id": "chateauroux",
+      "name": "Châteauroux",
+      "city": "geon:3026204",
+      "region": "eunuts3:FRB03",
+      "coord": [
+        46.8097507474,
+        1.6904168356
+      ]
+    },
+    {
+      "id": "fondettes",
+      "name": "Fondettes",
+      "city": "geon:2972191",
+      "region": "eunuts3:FRB04",
+      "coord": [
+        47.3938812806,
+        0.63853058326
+      ]
+    }
+  ]
+}

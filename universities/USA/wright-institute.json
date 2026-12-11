@@ -1,0 +1,16 @@
+{
+  "id": "wright-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "The Wright Institute",
+  "address": "2728 Durant Ave\nBerkeley\nCA\n94704-1796",
+  "city": "geon:5327684",
+  "coord": [
+    37.868221,
+    -122.253168
+  ],
+  "web": "www.wi.edu/",
+  "references": [
+    "usunitid:126012",
+    "opeid:00884600"
+  ]
+}

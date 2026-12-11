@@ -1,23 +1,22 @@
 {
   "id": "hacettepe-university",
   "name": "Hacettepe University",
-  "shortName": "HU",
-  "web": "https://hacettepe.edu.tr",
-  "founded": "1967",
-  "approximatePopulaton": 51530,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.93176,
-    32.86261
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Hacettepe Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Ankara",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Ankara\n06800",
+  "city": "geon:323786",
+  "region": "eunuts3:TR510",
+  "coord": [
+    39.931837,
+    32.863357
+  ],
+  "founded": "1967",
+  "web": "https://www.hacettepe.edu.tr/english/",
+  "references": [
+    "eter:TR0050",
+    "ror:https://ror.org/04kwvgz42",
+    "whed:IAU-006925"
+  ],
+  "approximatePopulation": 48448,
+  "shortName": "HU"
 }

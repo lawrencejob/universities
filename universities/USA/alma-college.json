@@ -1,0 +1,16 @@
+{
+  "id": "alma-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Alma College",
+  "address": "614 W Superior\nAlma\nMI\n48801-1599",
+  "city": "geon:4984049",
+  "coord": [
+    43.38004,
+    -84.672053
+  ],
+  "web": "alma.edu/",
+  "references": [
+    "usunitid:168591",
+    "opeid:00223600"
+  ]
+}

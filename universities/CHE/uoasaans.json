@@ -1,0 +1,75 @@
+{
+  "id": "uoasaans",
+  "name": "University of Applied Sciences and Arts Northwestern Switzerland",
+  "nameLocal": "Fachhochschule Nordwestschweiz",
+  "countryIsoAlpha3": "CHE",
+  "address": "Windisch\n5210",
+  "city": "geon:2657976",
+  "region": "eunuts3:CH033",
+  "coord": [
+    47.476722,
+    8.217699
+  ],
+  "founded": "1997",
+  "web": "http://www.fhnw.ch",
+  "references": [
+    "eter:CH0015",
+    "ror:https://ror.org/04mq2g308",
+    "whed:IAU-004959"
+  ],
+  "approximatePopulation": 14387,
+  "shortName": "FHNW",
+  "campuses": [
+    {
+      "id": "windisch",
+      "type": "primary",
+      "name": "Windisch",
+      "city": "geon:2657976",
+      "coord": [
+        47.476722,
+        8.217699
+      ],
+      "region": "eunuts3:CH033"
+    },
+    {
+      "id": "windisch2",
+      "name": "Windisch",
+      "city": "geon:2657976",
+      "region": "eunuts3:CH033",
+      "coord": [
+        47.481407,
+        8.211645
+      ]
+    },
+    {
+      "id": "muttenz",
+      "name": "Muttenz",
+      "city": "geon:2659522",
+      "region": "eunuts3:CH032",
+      "coord": [
+        47.533921,
+        7.638557
+      ]
+    },
+    {
+      "id": "basel",
+      "name": "Basel",
+      "city": "geon:2661604",
+      "region": "eunuts3:CH031",
+      "coord": [
+        47.546013,
+        7.594648
+      ]
+    },
+    {
+      "id": "olten",
+      "name": "Olten",
+      "city": "geon:2659297",
+      "region": "eunuts3:CH023",
+      "coord": [
+        47.347922,
+        7.907947
+      ]
+    }
+  ]
+}

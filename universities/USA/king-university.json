@@ -1,0 +1,16 @@
+{
+  "id": "king-university",
+  "countryIsoAlpha3": "USA",
+  "name": "King University",
+  "address": "1350 King College Rd\nBristol\nTN\n37620-2699",
+  "city": "geon:4748993",
+  "coord": [
+    36.585309,
+    -82.159421
+  ],
+  "web": "https://www.king.edu/",
+  "references": [
+    "usunitid:220516",
+    "opeid:00349600"
+  ]
+}

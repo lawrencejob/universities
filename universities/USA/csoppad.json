@@ -1,0 +1,17 @@
+{
+  "id": "csoppad",
+  "countryIsoAlpha3": "USA",
+  "name": "Chicago School of Professional Psychology at Dallas",
+  "address": "2101 Waterview Parkway\nRichardson\nTX\n75080-2208",
+  "city": "geon:4722625",
+  "coord": [
+    32.979753,
+    -96.75721
+  ],
+  "web": "https://www.thechicagoschool.edu/dallas/",
+  "system": "tcsopp-201460",
+  "references": [
+    "usunitid:492607",
+    "opeid:02155311"
+  ]
+}

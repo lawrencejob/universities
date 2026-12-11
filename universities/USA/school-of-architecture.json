@@ -1,0 +1,16 @@
+{
+  "id": "school-of-architecture",
+  "countryIsoAlpha3": "USA",
+  "name": "The School of Architecture",
+  "address": "6433 E. Doubletree Ranch Rd.\nParadise Valley\nAZ\n85253",
+  "city": "geon:5308655",
+  "coord": [
+    33.566649,
+    -111.941953
+  ],
+  "web": "https://theschoolofarchitecture.edu/",
+  "references": [
+    "usunitid:104665",
+    "opeid:02533200"
+  ]
+}

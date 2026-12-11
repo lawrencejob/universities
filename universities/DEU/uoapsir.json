@@ -1,0 +1,19 @@
+{
+  "id": "uoapsir",
+  "name": "University of Applied Police Sciences in Rothenburg",
+  "nameLocal": "Hochschule der Sächsischen Polizei, Rothenburg/OL. (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Rothenburg/Oberlausitz\n02929",
+  "city": "geon:2844062",
+  "region": "eunuts3:DED2D",
+  "coord": [
+    51.354478,
+    14.964356
+  ],
+  "founded": "1994",
+  "web": "https://www.polizei.sachsen.de/de/polfh.htm",
+  "references": [
+    "eter:DE0406"
+  ],
+  "approximatePopulation": 602
+}

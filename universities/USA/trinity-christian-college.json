@@ -1,0 +1,16 @@
+{
+  "id": "trinity-christian-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Trinity Christian College",
+  "address": "6601 W College Dr\nPalos Heights\nIL\n60463-0929",
+  "city": "geon:4905259",
+  "coord": [
+    41.667687,
+    -87.783973
+  ],
+  "web": "www.trnty.edu/",
+  "references": [
+    "usunitid:149505",
+    "opeid:00177100"
+  ]
+}

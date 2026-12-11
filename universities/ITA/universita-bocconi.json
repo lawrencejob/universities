@@ -1,0 +1,23 @@
+{
+  "id": "universita-bocconi",
+  "name": "Università Bocconi",
+  "nameLocal": "Università Commerciale \"Luigi Bocconi\" MILANO",
+  "countryIsoAlpha3": "ITA",
+  "address": "Milano\n20136",
+  "city": "geon:3173435",
+  "region": "eunuts3:ITC4C",
+  "coord": [
+    45.448812,
+    9.18985
+  ],
+  "founded": "1902",
+  "web": "http://www.unibocconi.it",
+  "references": [
+    "eter:IT0037",
+    "ror:https://ror.org/05crjpb27",
+    "whed:IAU-018757",
+    "eualliance:INT6004"
+  ],
+  "approximatePopulation": 14741,
+  "shortName": "UNIBOCCONI"
+}

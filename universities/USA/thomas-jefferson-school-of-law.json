@@ -1,0 +1,16 @@
+{
+  "id": "thomas-jefferson-school-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "Thomas Jefferson School of Law",
+  "address": "701 B Street - Suite 110\nSan Diego\nCA\n92101",
+  "city": "geon:5391811",
+  "coord": [
+    32.717595,
+    -117.157862
+  ],
+  "web": "www.tjsl.edu/",
+  "references": [
+    "usunitid:126049",
+    "opeid:01085400"
+  ]
+}

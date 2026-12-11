@@ -1,0 +1,16 @@
+{
+  "id": "citadel-military-college-of-south-carolina",
+  "countryIsoAlpha3": "USA",
+  "name": "Citadel Military College of South Carolina",
+  "address": "171 Moultrie St\nCharleston\nSC\n29409",
+  "city": "geon:4574324",
+  "coord": [
+    32.797183,
+    -79.958775
+  ],
+  "web": "www.citadel.edu/",
+  "references": [
+    "usunitid:217864",
+    "opeid:00342300"
+  ]
+}

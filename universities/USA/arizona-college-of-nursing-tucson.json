@@ -1,0 +1,16 @@
+{
+  "id": "arizona-college-of-nursing-tucson",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona College of Nursing-Tucson",
+  "address": "5285 East Williams Circle, Suite 1000\nTucson\nAZ\n85711",
+  "city": "geon:5318313",
+  "coord": [
+    32.22113,
+    -110.880434
+  ],
+  "web": "https://www.arizonacollege.edu/",
+  "references": [
+    "usunitid:495448",
+    "opeid:03115007"
+  ]
+}

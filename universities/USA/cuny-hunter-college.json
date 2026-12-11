@@ -1,0 +1,21 @@
+{
+  "id": "cuny-hunter-college",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY Hunter College",
+  "address": "695 Park Ave\nNew York\nNY\n10065",
+  "city": "geon:5128581",
+  "coord": [
+    40.768669,
+    -73.964795
+  ],
+  "alternativeNames": [
+    "Hunter",
+    "Hunter College"
+  ],
+  "web": "www.hunter.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190594",
+    "opeid:00268900"
+  ]
+}

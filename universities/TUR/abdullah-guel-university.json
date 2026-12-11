@@ -1,0 +1,22 @@
+{
+  "id": "abdullah-guel-university",
+  "name": "Abdullah Gül University",
+  "nameLocal": "Abdullah Gül Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kayseri\n38080",
+  "city": "geon:308464",
+  "region": "eunuts3:TR721",
+  "coord": [
+    38.737122,
+    35.473537
+  ],
+  "founded": "2010",
+  "web": "http://www.agu.edu.tr/",
+  "references": [
+    "eter:TR0002",
+    "ror:https://ror.org/00zdyy359",
+    "whed:IAU-024819"
+  ],
+  "approximatePopulation": 2321,
+  "shortName": "AGU"
+}

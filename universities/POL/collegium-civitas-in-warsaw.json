@@ -1,0 +1,21 @@
+{
+  "id": "collegium-civitas-in-warsaw",
+  "name": "Collegium Civitas in Warsaw",
+  "nameLocal": "Collegium Civitas w Warszawie",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n00-901",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.231813,
+    21.006252
+  ],
+  "founded": "1997",
+  "web": "https://www.civitas.edu.pl/en/",
+  "references": [
+    "eter:PL0047",
+    "ror:https://ror.org/045r0qf45",
+    "whed:IAU-003056"
+  ],
+  "approximatePopulation": 3235
+}

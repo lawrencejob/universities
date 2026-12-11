@@ -1,23 +1,75 @@
 {
   "id": "university-of-montpellier",
   "name": "University of Montpellier",
-  "shortName": "UM",
-  "web": "https://umontpellier.fr",
-  "founded": "1289",
-  "approximatePopulaton": 39703,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    43.61572,
-    3.87201
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Université de Montpellier",
   "countryIsoAlpha3": "FRA",
-  "nearestCity": "Montpellier",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Montpellier\n34090",
+  "city": "geon:2992166",
+  "region": "eunuts3:FRJ13",
+  "coord": [
+    43.6158383948,
+    3.872043286
+  ],
+  "founded": "2015",
+  "web": "http://www.umontpellier.fr/",
+  "references": [
+    "eter:FR0323",
+    "ror:https://ror.org/051escj72",
+    "whed:IAU-019784",
+    "eualliance:INT6003"
+  ],
+  "approximatePopulation": 49514,
+  "campuses": [
+    {
+      "id": "montpellier",
+      "type": "primary",
+      "name": "Montpellier",
+      "city": "geon:2992166",
+      "coord": [
+        43.6158383948,
+        3.872043286
+      ],
+      "region": "eunuts3:FRJ13"
+    },
+    {
+      "id": "albaret-sainte-marie",
+      "name": "Albaret-Sainte-Marie",
+      "city": "Albaret-Sainte-Marie",
+      "region": "eunuts3:FRJ14",
+      "coord": [
+        44.8738015707,
+        3.25604879199
+      ]
+    },
+    {
+      "id": "carcassonne",
+      "name": "Carcassonne",
+      "city": "geon:3028641",
+      "region": "eunuts3:FRJ11",
+      "coord": [
+        43.2086335455,
+        2.36988058629
+      ]
+    },
+    {
+      "id": "nimes",
+      "name": "Nîmes",
+      "city": "geon:2990363",
+      "region": "eunuts3:FRJ12",
+      "coord": [
+        43.8211568886,
+        4.32081002036
+      ]
+    },
+    {
+      "id": "perpignan",
+      "name": "Perpignan",
+      "city": "geon:2992166",
+      "region": "eunuts3:FRJ15",
+      "coord": [
+        43.6043154415,
+        3.89917691814
+      ]
+    }
+  ]
 }

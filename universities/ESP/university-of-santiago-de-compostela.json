@@ -1,23 +1,45 @@
 {
   "id": "university-of-santiago-de-compostela",
   "name": "University of Santiago de Compostela",
-  "shortName": "USC",
-  "web": "https://nusc.es",
-  "founded": "1495",
-  "approximatePopulaton": 24968,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.87966,
-    -8.54551
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universidad de Santiago de Compostela",
   "countryIsoAlpha3": "ESP",
-  "nearestCity": "Santiago de Compostela, Galicia",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Santiago de Compostela\n15705",
+  "city": "geon:3109642",
+  "region": "eunuts3:ES111",
+  "coord": [
+    42.880941,
+    -8.545443
+  ],
+  "founded": "1495",
+  "web": "http://www.usc.es",
+  "references": [
+    "eter:ES0035",
+    "ror:https://ror.org/030eybx10",
+    "whed:IAU-017610"
+  ],
+  "approximatePopulation": 22290,
+  "shortName": "USC",
+  "campuses": [
+    {
+      "id": "santiago-de-compostela",
+      "type": "primary",
+      "name": "Santiago de Compostela",
+      "city": "geon:3109642",
+      "coord": [
+        42.880941,
+        -8.545443
+      ],
+      "region": "eunuts3:ES111"
+    },
+    {
+      "id": "lugo",
+      "name": "Lugo",
+      "city": "geon:3117814",
+      "region": "eunuts3:ES112",
+      "coord": [
+        43.009265,
+        -7.559132
+      ]
+    }
+  ]
 }

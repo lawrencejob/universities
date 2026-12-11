@@ -1,0 +1,16 @@
+{
+  "id": "winebrenner-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Winebrenner Theological Seminary",
+  "address": "950 North Main Street - 2nd Floor\nFindlay\nOH\n45840",
+  "city": "geon:5153924",
+  "coord": [
+    41.052464,
+    -83.650711
+  ],
+  "web": "winebrenner.edu/",
+  "references": [
+    "usunitid:206516",
+    "opeid:00406000"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "buomapt",
+  "name": "\"Victor Babes\" University of Medicine and Pharmacy Timisoara",
+  "nameLocal": "Universitatea de Medicină și Farmacie \"Victor Babeș\" din Timișoara",
+  "countryIsoAlpha3": "ROU",
+  "address": "Timișoara\n300041",
+  "city": "geon:665087",
+  "region": "eunuts3:RO424",
+  "coord": [
+    45.757232,
+    21.236583
+  ],
+  "founded": "1945",
+  "web": "http://www.umft.ro",
+  "references": [
+    "eter:RO0040",
+    "ror:https://ror.org/00afdp487",
+    "whed:IAU-019408"
+  ],
+  "shortName": "UMFT"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "belmont-abbey-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Belmont Abbey College",
+  "address": "100 Belmont-Mt Holly Road\nBelmont\nNC\n28012-1802",
+  "city": "geon:4454860",
+  "coord": [
+    35.260651,
+    -81.041315
+  ],
+  "alternativeNames": [
+    "BAC"
+  ],
+  "web": "www.belmontabbeycollege.edu/",
+  "references": [
+    "usunitid:197984",
+    "opeid:00291000"
+  ]
+}

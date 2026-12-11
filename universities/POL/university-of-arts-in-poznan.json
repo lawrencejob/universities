@@ -1,0 +1,21 @@
+{
+  "id": "university-of-arts-in-poznan",
+  "name": "University of Arts in Poznań",
+  "nameLocal": "Uniwersytet Artystyczny w Poznaniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Poznań\n60-967",
+  "city": "geon:3088171",
+  "region": "eunuts3:PL415",
+  "coord": [
+    52.410048,
+    16.928768
+  ],
+  "founded": "1919",
+  "web": "http://uap.edu.pl/",
+  "references": [
+    "eter:PL0030",
+    "ror:https://ror.org/04af78111",
+    "whed:IAU-020710"
+  ],
+  "approximatePopulation": 1437
+}

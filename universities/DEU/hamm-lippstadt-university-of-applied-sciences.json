@@ -1,0 +1,45 @@
+{
+  "id": "hamm-lippstadt-university-of-applied-sciences",
+  "name": "Hamm-Lippstadt University of Applied Sciences",
+  "nameLocal": "Hochschule Hamm-Lippstadt",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamm\n59063",
+  "city": "geon:2911240",
+  "region": "eunuts3:DEA54",
+  "coord": [
+    51.682426,
+    7.840329
+  ],
+  "founded": "2009",
+  "web": "http://www.hshl.de/en/",
+  "references": [
+    "eter:DE0418",
+    "ror:https://ror.org/001rdde17",
+    "whed:IAU-023132"
+  ],
+  "approximatePopulation": 5971,
+  "shortName": "HSHL",
+  "campuses": [
+    {
+      "id": "hamm",
+      "type": "primary",
+      "name": "Hamm",
+      "city": "geon:2911240",
+      "coord": [
+        51.682426,
+        7.840329
+      ],
+      "region": "eunuts3:DEA54"
+    },
+    {
+      "id": "lippstadt",
+      "name": "Lippstadt",
+      "city": "geon:2876865",
+      "region": "eunuts3:DEA5B",
+      "coord": [
+        51.673584,
+        8.363258
+      ]
+    }
+  ]
+}

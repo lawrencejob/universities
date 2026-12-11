@@ -1,0 +1,19 @@
+{
+  "id": "spartanburg-methodist-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Spartanburg Methodist College",
+  "address": "1000 Powell Mill Road\nSpartanburg\nSC\n29301-5899",
+  "city": "geon:4597200",
+  "coord": [
+    34.955117,
+    -81.970863
+  ],
+  "alternativeNames": [
+    "SMC"
+  ],
+  "web": "https://www.smcsc.edu/",
+  "references": [
+    "usunitid:218821",
+    "opeid:00344700"
+  ]
+}

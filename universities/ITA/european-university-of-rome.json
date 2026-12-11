@@ -1,0 +1,22 @@
+{
+  "id": "european-university-of-rome",
+  "name": "European University of Rome",
+  "nameLocal": "Università degli Studi EUROPEA di ROMA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00163",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.879654,
+    12.392933
+  ],
+  "founded": "2005",
+  "web": "https://www.universitaeuropeadiroma.it/",
+  "references": [
+    "eter:IT0071",
+    "ror:https://ror.org/011at3t25",
+    "whed:IAU-018816"
+  ],
+  "approximatePopulation": 1912,
+  "shortName": "UNIER"
+}

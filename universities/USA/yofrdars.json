@@ -1,0 +1,16 @@
+{
+  "id": "yofrdars",
+  "countryIsoAlpha3": "USA",
+  "name": "Yeshiva of Far Rockaway Derech Ayson Rabbinical Seminary",
+  "address": "802 Hicksville Rd\nFar Rockaway\nNY\n11691-5219",
+  "city": "geon:5116917",
+  "coord": [
+    40.60049,
+    -73.743901
+  ],
+  "web": "https://www.yofr.org/",
+  "references": [
+    "usunitid:190752",
+    "opeid:04119600"
+  ]
+}

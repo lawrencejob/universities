@@ -1,10 +1,12 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "st-marys-university-college",
+  "approximatePopulation": 1000,
   "countryIsoAlpha3": "GBR",
   "name": "St Mary's University College",
   "coord": [
     54.593162,
     -5.961323
   ],
-  "city": "belfast"
+  "city": "geon:2655984"
 }

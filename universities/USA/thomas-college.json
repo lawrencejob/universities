@@ -1,0 +1,16 @@
+{
+  "id": "thomas-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Thomas College",
+  "address": "180 W River Rd\nWaterville\nME\n04901-5097",
+  "city": "geon:4982236",
+  "coord": [
+    44.524909,
+    -69.664734
+  ],
+  "web": "www.thomas.edu/",
+  "references": [
+    "usunitid:161563",
+    "opeid:00205200"
+  ]
+}

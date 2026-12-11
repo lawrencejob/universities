@@ -1,0 +1,55 @@
+{
+  "id": "online-university-giustino-fortunato",
+  "name": "Online University \"Giustino Fortunato\"",
+  "nameLocal": "Università Telematica \"GIUSTINO FORTUNATO\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Benevento\n82100",
+  "city": "geon:3182179",
+  "region": "eunuts3:ITF32",
+  "coord": [
+    41.127839,
+    14.781491
+  ],
+  "founded": "2006",
+  "web": "http://www.unifortunato.eu",
+  "references": [
+    "eter:IT0007",
+    "ror:https://ror.org/0592q0v50",
+    "whed:IAU-018826"
+  ],
+  "approximatePopulation": 2627,
+  "shortName": "UNIFORTUNATO",
+  "campuses": [
+    {
+      "id": "benevento",
+      "type": "primary",
+      "name": "Benevento",
+      "city": "geon:3182179",
+      "coord": [
+        41.127839,
+        14.781491
+      ],
+      "region": "eunuts3:ITF32"
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "region": "eunuts3:ITI43",
+      "coord": [
+        41.91531,
+        12.521384
+      ]
+    },
+    {
+      "id": "milano",
+      "name": "Milano",
+      "city": "geon:3173435",
+      "region": "eunuts3:ITC4C",
+      "coord": [
+        45.456244,
+        9.201893
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "morris-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Morris College",
+  "address": "100 West College Street\nSumter\nSC\n29150-3599",
+  "city": "geon:4597948",
+  "coord": [
+    33.938574,
+    -80.346155
+  ],
+  "web": "https://www.morris.edu/",
+  "references": [
+    "usunitid:218399",
+    "opeid:00343900"
+  ]
+}

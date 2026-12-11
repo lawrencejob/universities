@@ -1,0 +1,19 @@
+{
+  "id": "california-institute-of-the-arts",
+  "countryIsoAlpha3": "USA",
+  "name": "California Institute of the Arts",
+  "address": "24700 W McBean Pky\nValencia\nCA\n91355-2397",
+  "city": "geon:5405288",
+  "coord": [
+    34.39327,
+    -118.566837
+  ],
+  "alternativeNames": [
+    "CalArts"
+  ],
+  "web": "https://www.calarts.edu/",
+  "references": [
+    "usunitid:111081",
+    "opeid:00113200"
+  ]
+}

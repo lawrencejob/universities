@@ -4,7 +4,7 @@
   "shortName": "PNTU",
   "web": "https://pntu.edu.ua",
   "founded": "1930",
-  "approximatePopulaton": 4835,
+  "approximatePopulation": 4835,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:696643"
 }

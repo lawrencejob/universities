@@ -1,0 +1,45 @@
+{
+  "id": "wtuoas",
+  "name": "Weihenstephan-Triesdorf University of Applied Sciences",
+  "nameLocal": "Hochschule für angewandte Wissenschafte Weihenstephan-Triesdorf",
+  "countryIsoAlpha3": "DEU",
+  "address": "Freising\n85354",
+  "city": "geon:2925034",
+  "region": "eunuts3:DE21B",
+  "coord": [
+    48.395742,
+    11.730672
+  ],
+  "founded": "1971",
+  "web": "http://www.hswt.de",
+  "references": [
+    "eter:DE0236",
+    "ror:https://ror.org/00gzkxz88",
+    "whed:IAU-007464"
+  ],
+  "approximatePopulation": 6122,
+  "shortName": "HSWT",
+  "campuses": [
+    {
+      "id": "freising",
+      "type": "primary",
+      "name": "Freising",
+      "city": "geon:2925034",
+      "coord": [
+        48.395742,
+        11.730672
+      ],
+      "region": "eunuts3:DE21B"
+    },
+    {
+      "id": "weidenbach",
+      "name": "Weidenbach",
+      "city": "Weidenbach",
+      "region": "eunuts3:DE256",
+      "coord": [
+        49.203223,
+        10.654048
+      ]
+    }
+  ]
+}

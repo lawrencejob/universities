@@ -1,0 +1,22 @@
+{
+  "id": "indiana-university-kokomo",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana University-Kokomo",
+  "address": "2300 S Washington St\nKokomo\nIN\n46902-9003",
+  "city": "geon:4922388",
+  "coord": [
+    40.460062,
+    -86.132048
+  ],
+  "alternativeNames": [
+    "IU Kokomo",
+    "IUK",
+    "IU KO"
+  ],
+  "web": "www.iuk.edu/",
+  "system": "indiana-university-118020",
+  "references": [
+    "usunitid:151333",
+    "opeid:00181400"
+  ]
+}

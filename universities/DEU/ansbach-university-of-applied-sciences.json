@@ -1,0 +1,21 @@
+{
+  "id": "ansbach-university-of-applied-sciences",
+  "name": "Ansbach University of Applied Sciences",
+  "nameLocal": "Hochschule für angewandte Wissenschaften Ansbach",
+  "countryIsoAlpha3": "DEU",
+  "address": "Ansbach\n91522",
+  "city": "geon:2955936",
+  "region": "eunuts3:DE251",
+  "coord": [
+    49.306609,
+    10.567048
+  ],
+  "founded": "1996",
+  "web": "http://www.hs-ansbach.de",
+  "references": [
+    "eter:DE0222",
+    "ror:https://ror.org/0167rnj42",
+    "whed:IAU-004923"
+  ],
+  "approximatePopulation": 3542
+}

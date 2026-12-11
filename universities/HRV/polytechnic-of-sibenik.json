@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-of-sibenik",
+  "name": "Polytechnic of Šibenik",
+  "nameLocal": "Veleučilište u Šibeniku",
+  "countryIsoAlpha3": "HRV",
+  "address": "Šibenik\n22000",
+  "city": "geon:3190941",
+  "region": "eunuts3:HR034",
+  "coord": [
+    43.729282,
+    15.904614
+  ],
+  "founded": "2006",
+  "web": "http://www.vus.hr",
+  "references": [
+    "eter:HR0016",
+    "ror:https://ror.org/04sv2e820",
+    "whed:IAU-022605"
+  ],
+  "approximatePopulation": 712
+}

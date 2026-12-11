@@ -1,0 +1,56 @@
+{
+  "id": "transport-and-telecommunication-institute",
+  "name": "Transport and Telecommunication Institute",
+  "nameLocal": "Transporta un sakaru instituts",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1003",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.939487,
+    24.155983
+  ],
+  "founded": "1999",
+  "web": "http://www.tsi.lv",
+  "references": [
+    "eter:LV0031",
+    "ror:https://ror.org/01628w679",
+    "whed:IAU-016836"
+  ],
+  "approximatePopulation": 2157,
+  "shortName": "TSI",
+  "campuses": [
+    {
+      "id": "riga",
+      "type": "primary",
+      "name": "Riga",
+      "city": "geon:456172",
+      "coord": [
+        56.939487,
+        24.155983
+      ],
+      "region": "eunuts3:LV006"
+    },
+    {
+      "id": "daugavpils",
+      "name": "Daugavpils",
+      "city": "geon:460413",
+      "region": "eunuts3:LV005",
+      "coord": [
+        55.87701,
+        26.533266
+      ]
+    },
+    {
+      "id": "gurgoan",
+      "name": "Gurgoan",
+      "city": "geon:1270642",
+      "country": "IND",
+      "region": "eunuts3:a",
+      "coord": [
+        28.413276,
+        77.04419
+      ]
+    }
+  ]
+}

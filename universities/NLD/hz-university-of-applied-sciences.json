@@ -1,0 +1,45 @@
+{
+  "id": "hz-university-of-applied-sciences",
+  "name": "HZ University of Applied Sciences",
+  "nameLocal": "Hogeschool Zeeland",
+  "countryIsoAlpha3": "NLD",
+  "address": "Vlissingen\n4382 NW",
+  "city": "geon:2745392",
+  "region": "eunuts3:NL342",
+  "coord": [
+    51.449772,
+    3.589565
+  ],
+  "founded": "1987",
+  "web": "http://hz.nl",
+  "references": [
+    "eter:NL0051",
+    "ror:https://ror.org/047cqa323",
+    "whed:IAU-007490"
+  ],
+  "approximatePopulation": 5096,
+  "shortName": "HZ",
+  "campuses": [
+    {
+      "id": "vlissingen",
+      "type": "primary",
+      "name": "Vlissingen",
+      "city": "geon:2745392",
+      "coord": [
+        51.449772,
+        3.589565
+      ],
+      "region": "eunuts3:NL342"
+    },
+    {
+      "id": "roosendaal",
+      "name": "Roosendaal",
+      "city": "geon:2747930",
+      "region": "eunuts3:NL411",
+      "coord": [
+        51.528872,
+        4.455201
+      ]
+    }
+  ]
+}

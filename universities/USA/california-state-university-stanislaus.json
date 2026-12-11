@@ -1,0 +1,20 @@
+{
+  "id": "california-state-university-stanislaus",
+  "countryIsoAlpha3": "USA",
+  "name": "California State University-Stanislaus",
+  "address": "One University Circle\nTurlock\nCA\n95382-0299",
+  "city": "geon:5404024",
+  "coord": [
+    37.52577,
+    -120.852511
+  ],
+  "alternativeNames": [
+    "Stanislaus State"
+  ],
+  "web": "https://www.csustan.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110495",
+    "opeid:00115700"
+  ]
+}

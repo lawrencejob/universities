@@ -1,0 +1,22 @@
+{
+  "id": "mucsuil",
+  "name": "Molde University College, Specialized University in Logistics",
+  "nameLocal": "Høgskolen i Molde",
+  "countryIsoAlpha3": "NOR",
+  "address": "Molde\n6410",
+  "city": "geon:3145580",
+  "region": "eunuts3:NO0A3",
+  "coord": [
+    62.736598,
+    7.109319
+  ],
+  "founded": "1994",
+  "web": "http://www.himolde.no/english/Sider/side.aspx",
+  "references": [
+    "eter:NO0025",
+    "ror:https://ror.org/00kxjcd28",
+    "whed:IAU-007681"
+  ],
+  "approximatePopulation": 2970,
+  "shortName": "HiMolde"
+}

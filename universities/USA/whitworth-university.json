@@ -1,0 +1,20 @@
+{
+  "id": "whitworth-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Whitworth University",
+  "address": "300 W Hawthorne Rd\nSpokane\nWA\n99251",
+  "city": "geon:5811696",
+  "coord": [
+    47.753358,
+    -117.416714
+  ],
+  "alternativeNames": [
+    "Whitworth College"
+  ],
+  "web": "www.whitworth.edu/",
+  "system": "whitworth-university-201570",
+  "references": [
+    "usunitid:237066",
+    "opeid:00380400"
+  ]
+}

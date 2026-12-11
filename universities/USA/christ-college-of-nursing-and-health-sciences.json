@@ -1,0 +1,16 @@
+{
+  "id": "christ-college-of-nursing-and-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "The Christ College of Nursing and Health Sciences",
+  "address": "2139 Auburn Avenue\nCincinnati\nOH\n45219-2989",
+  "city": "geon:4508722",
+  "coord": [
+    39.121821,
+    -84.509564
+  ],
+  "web": "https://www.thechristcollege.edu/",
+  "references": [
+    "usunitid:201821",
+    "opeid:00648900"
+  ]
+}

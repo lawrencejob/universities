@@ -1,0 +1,20 @@
+{
+  "id": "college-of-nursing",
+  "name": "The College of Nursing",
+  "nameLocal": "Vysoká škola zdravotnická, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n150 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.0715353,
+    14.39532
+  ],
+  "founded": "2004",
+  "web": "http://www.vszdrav.cz/",
+  "references": [
+    "eter:CZ0060"
+  ],
+  "approximatePopulation": 472,
+  "shortName": "VSZ"
+}

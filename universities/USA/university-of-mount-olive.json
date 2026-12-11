@@ -1,0 +1,16 @@
+{
+  "id": "university-of-mount-olive",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Mount Olive",
+  "address": "634 Henderson St\nMount Olive\nNC\n28365-0919",
+  "city": "Mount Olive",
+  "coord": [
+    35.208166,
+    -78.069388
+  ],
+  "web": "https://www.umo.edu/",
+  "references": [
+    "usunitid:199069",
+    "opeid:00294900"
+  ]
+}

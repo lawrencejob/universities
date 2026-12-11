@@ -1,0 +1,21 @@
+{
+  "id": "alexander-dubcek-university-of-trencin-in-trencin",
+  "name": "Alexander Dubček University of Trenčín in Trenčín",
+  "nameLocal": "Trenčianska Univerzita Alexandra Dubčeka v Trenčíne",
+  "countryIsoAlpha3": "SVK",
+  "address": "Trenčín\n911 50",
+  "city": "geon:3057140",
+  "region": "eunuts3:SK022",
+  "coord": [
+    48.898681,
+    18.047569
+  ],
+  "founded": "1997",
+  "web": "http://www.tnuni.sk",
+  "references": [
+    "eter:SK0020",
+    "whed:IAU-016839"
+  ],
+  "approximatePopulation": 2300,
+  "shortName": "TUAD"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "music-conservatory-of-adria-ro-antonio-buzzolla",
+  "name": "Music Conservatory of ADRIA (RO) \"Antonio Buzzolla\"",
+  "nameLocal": "Conservatorio di ADRIA (RO) \"Antonio Buzzolla\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Adria\n45011",
+  "city": "geon:3183466",
+  "region": "eunuts3:ITH37",
+  "coord": [
+    45.058796,
+    12.054845
+  ],
+  "founded": "1877",
+  "web": "http://www.conservatorioadria.it",
+  "references": [
+    "eter:IT0142"
+  ],
+  "approximatePopulation": 209
+}

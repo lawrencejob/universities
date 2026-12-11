@@ -1,0 +1,54 @@
+{
+  "id": "uoteobjaf",
+  "name": "University of teacher Education of Bern, Jura and Fribourg",
+  "nameLocal": "Haute école pédagogique BEJUNE",
+  "countryIsoAlpha3": "CHE",
+  "address": "Délémont\n2800",
+  "city": "geon:2661035",
+  "region": "eunuts3:CH025",
+  "coord": [
+    47.362533,
+    7.352284
+  ],
+  "founded": "2001",
+  "web": "http://www.hep-bejune.ch",
+  "references": [
+    "eter:CH0024",
+    "whed:IAU-007088"
+  ],
+  "approximatePopulation": 694,
+  "shortName": "BEJUNE",
+  "campuses": [
+    {
+      "id": "delemont",
+      "type": "primary",
+      "name": "Délémont",
+      "city": "geon:2661035",
+      "coord": [
+        47.362533,
+        7.352284
+      ],
+      "region": "eunuts3:CH025"
+    },
+    {
+      "id": "la-chaux-de-fonds",
+      "name": "La Chaux-de-Fonds",
+      "city": "geon:2660076",
+      "region": "eunuts3:CH024",
+      "coord": [
+        47.107801,
+        6.824227
+      ]
+    },
+    {
+      "id": "biel",
+      "name": "Biel",
+      "city": "geon:2661513",
+      "region": "eunuts3:CH021",
+      "coord": [
+        47.138294,
+        7.26804
+      ]
+    }
+  ]
+}

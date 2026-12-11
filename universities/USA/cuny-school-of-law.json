@@ -1,0 +1,21 @@
+{
+  "id": "cuny-school-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY School of Law",
+  "address": "2 Court Square\nLong Island City\nNY\n11101",
+  "city": "geon:5128581",
+  "coord": [
+    40.747797,
+    -73.943621
+  ],
+  "alternativeNames": [
+    "Law School",
+    "CUNY Law School"
+  ],
+  "web": "www.law.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190682",
+    "opeid:03191300"
+  ]
+}

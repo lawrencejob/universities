@@ -1,0 +1,20 @@
+{
+  "id": "merchant-marine-academy-of-epirus",
+  "name": "Merchant Marine Academy of Epirus",
+  "nameLocal": "Ακαδημίες Εμπορικού Ναυτικού Ηπείρου",
+  "countryIsoAlpha3": "GRC",
+  "address": "Preveza\n48100",
+  "city": "geon:254698",
+  "region": "eunuts3:EL541",
+  "coord": [
+    38.970089,
+    20.756012
+  ],
+  "founded": "1998",
+  "web": "m",
+  "references": [
+    "eter:GR0049"
+  ],
+  "approximatePopulation": 531,
+  "shortName": "AEN IP"
+}

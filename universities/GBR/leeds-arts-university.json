@@ -1,0 +1,11 @@
+{
+  "$schema": "../../misc/university.schema.json",
+  "id": "leeds-arts-university",
+  "countryIsoAlpha3": "GBR",
+  "name": "Leeds Arts University",
+  "coord": [
+    53.808429,
+    -1.551775
+  ],
+  "city": "geon:2644688"
+}

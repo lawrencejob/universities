@@ -1,0 +1,16 @@
+{
+  "id": "sinte-gleska-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Sinte Gleska University",
+  "address": "E. Highway 18,  101 Antelope Lake Circle\nMission\nSD\n57555-0105",
+  "city": "Mission",
+  "coord": [
+    43.298878,
+    -100.622549
+  ],
+  "web": "www.sintegleska.edu/",
+  "references": [
+    "usunitid:219374",
+    "opeid:02143700"
+  ]
+}

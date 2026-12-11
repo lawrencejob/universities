@@ -1,0 +1,21 @@
+{
+  "id": "concordia-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Concordia College",
+  "address": "171 White Plains Rd\nBronxville\nNY\n10708-1998",
+  "city": "geon:5128581",
+  "coord": [
+    40.943382,
+    -73.82202
+  ],
+  "alternativeNames": [
+    "Concordia-New York",
+    "Concordia",
+    ""
+  ],
+  "web": "www.concordia-ny.edu/",
+  "references": [
+    "usunitid:190248",
+    "opeid:00270900"
+  ]
+}

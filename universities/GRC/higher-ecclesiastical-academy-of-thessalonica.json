@@ -1,0 +1,21 @@
+{
+  "id": "higher-ecclesiastical-academy-of-thessalonica",
+  "name": "Higher Ecclesiastical Academy Of Thessalonica",
+  "nameLocal": "Ανωτατη Εκκλησιαστικη Ακαδημια Θεσσαλονικης",
+  "countryIsoAlpha3": "GRC",
+  "address": "Thessaloniki\n54250",
+  "city": "geon:734077",
+  "region": "eunuts3:EL522",
+  "coord": [
+    40.640063,
+    22.944419
+  ],
+  "founded": "1958",
+  "web": "http://erasmus.aeath.gr/index.php/en/",
+  "references": [
+    "eter:GR0058",
+    "ror:https://ror.org/03rvrbb45"
+  ],
+  "approximatePopulation": 796,
+  "shortName": "AEATH"
+}

@@ -4,14 +4,14 @@
   "shortName": "Oxford",
   "web": "https://www.ox.ac.uk",
   "founded": "1096",
-  "approximatePopulaton": 20630,
+  "approximatePopulation": 20630,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     51.75482,
     -1.25432
   ],
-  "city": "oxford",
+  "city": "geon:2640729",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "University Offices\nWellington Square\nOxford\nOX1 2JD\nUnited Kingdom",
   "email": "public.affairs@admin.ox.ac.uk",
-  "UKPRN": "10007774"
+  "references": [
+    "ukprn:10007774"
+  ]
 }

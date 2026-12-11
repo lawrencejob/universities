@@ -1,0 +1,16 @@
+{
+  "id": "beth-medrash-meor-yitzchok",
+  "countryIsoAlpha3": "USA",
+  "name": "Beth Medrash Meor Yitzchok",
+  "address": "85 Dykstras Way East\nMonsey\nNY\n10952-4023",
+  "city": "geon:5127315",
+  "coord": [
+    41.100906,
+    -74.060843
+  ],
+  "web": "https://bethmedrashmeoryitzchok.com/",
+  "references": [
+    "usunitid:486196",
+    "opeid:04210400"
+  ]
+}

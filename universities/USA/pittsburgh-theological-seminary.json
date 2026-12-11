@@ -1,0 +1,16 @@
+{
+  "id": "pittsburgh-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Pittsburgh Theological Seminary",
+  "address": "616 N Highland Ave\nPittsburgh\nPA\n15206-2596",
+  "city": "geon:5206379",
+  "coord": [
+    40.467347,
+    -79.921397
+  ],
+  "web": "https://www.pts.edu/",
+  "references": [
+    "usunitid:215424",
+    "opeid:00335600"
+  ]
+}

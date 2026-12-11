@@ -1,23 +1,55 @@
 {
   "id": "democritus-university-of-thrace",
   "name": "Democritus University of Thrace",
-  "shortName": "DUTH",
-  "web": "https://duth.gr",
-  "founded": "1973",
-  "approximatePopulaton": 30414,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    41.14372,
-    24.88937
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Δημοκρίτειο Πανεπιστήμιο Θράκης",
   "countryIsoAlpha3": "GRC",
-  "nearestCity": "Xanthi, Komotini, Alexandroupoli, Orestiada, Greece",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Komotini\n69100",
+  "city": "geon:735640",
+  "region": "eunuts3:EL513",
+  "coord": [
+    41.143283,
+    25.378558
+  ],
+  "founded": "1973",
+  "web": "http://www.duth.gr/",
+  "references": [
+    "eter:GR0022",
+    "ror:https://ror.org/03bfqnx40",
+    "whed:IAU-003735"
+  ],
+  "approximatePopulation": 30960,
+  "shortName": "DUTH (ΔΠΘ)",
+  "campuses": [
+    {
+      "id": "komotini",
+      "type": "primary",
+      "name": "Komotini",
+      "city": "geon:735640",
+      "coord": [
+        41.143283,
+        25.378558
+      ],
+      "region": "eunuts3:EL513"
+    },
+    {
+      "id": "nea-chili",
+      "name": "Nea Chili",
+      "city": "geon:736928",
+      "region": "eunuts3:EL511",
+      "coord": [
+        40.849252,
+        25.835086
+      ]
+    },
+    {
+      "id": "xanthi",
+      "name": "Xanthi",
+      "city": "geon:733840",
+      "region": "eunuts3:EL512",
+      "coord": [
+        41.14211,
+        24.890159
+      ]
+    }
+  ]
 }

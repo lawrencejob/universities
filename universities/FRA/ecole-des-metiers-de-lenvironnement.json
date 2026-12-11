@@ -1,0 +1,21 @@
+{
+  "id": "ecole-des-metiers-de-lenvironnement",
+  "name": "École des métiers de l'environnement",
+  "nameLocal": "École des métiers de l'environnement",
+  "countryIsoAlpha3": "FRA",
+  "address": "Bruz\n35170",
+  "city": "geon:2983990",
+  "region": "eunuts3:FRH03",
+  "coord": [
+    48.044275,
+    -1.745633
+  ],
+  "founded": "1992",
+  "web": "http://www.ecole-eme.fr/",
+  "references": [
+    "eter:FR0066",
+    "ror:https://ror.org/021wv9p83",
+    "whed:IAU-028515"
+  ],
+  "shortName": "EME"
+}

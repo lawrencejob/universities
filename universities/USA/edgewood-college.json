@@ -1,0 +1,16 @@
+{
+  "id": "edgewood-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Edgewood College",
+  "address": "1000 Edgewood College Drive\nMadison\nWI\n53711-1997",
+  "city": "geon:5261457",
+  "coord": [
+    43.057059,
+    -89.422884
+  ],
+  "web": "www.edgewood.edu/",
+  "references": [
+    "usunitid:238661",
+    "opeid:00384800"
+  ]
+}

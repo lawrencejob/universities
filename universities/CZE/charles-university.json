@@ -1,0 +1,46 @@
+{
+  "id": "charles-university",
+  "name": "Charles University",
+  "nameLocal": "Univerzita Karlova",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n110 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.08712,
+    14.423489
+  ],
+  "founded": "1348",
+  "web": "http://www.cuni.cz/",
+  "references": [
+    "eter:CZ0014",
+    "ror:https://ror.org/024d6js02",
+    "whed:IAU-020671",
+    "eualliance:INT6001"
+  ],
+  "approximatePopulation": 42224,
+  "shortName": "UK",
+  "campuses": [
+    {
+      "id": "prague",
+      "type": "primary",
+      "name": "Prague",
+      "city": "geon:3067696",
+      "coord": [
+        50.08712,
+        14.423489
+      ],
+      "region": "eunuts3:CZ010"
+    },
+    {
+      "id": "plzen",
+      "name": "Plzeň",
+      "city": "geon:3068160",
+      "region": "eunuts3:CZ032",
+      "coord": [
+        49.745122,
+        13.371808
+      ]
+    }
+  ]
+}

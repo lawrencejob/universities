@@ -1,0 +1,17 @@
+{
+  "id": "spokane-falls-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Spokane Falls Community College",
+  "address": "3410 W Whistalks Way\nSpokane\nWA\n99224-5288",
+  "city": "geon:5811696",
+  "coord": [
+    47.676741,
+    -117.463538
+  ],
+  "web": "https://sfcc.spokane.edu/",
+  "system": "wsbfcatc-153020",
+  "references": [
+    "usunitid:236708",
+    "opeid:00954400"
+  ]
+}

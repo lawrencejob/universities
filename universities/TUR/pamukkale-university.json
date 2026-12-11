@@ -1,0 +1,22 @@
+{
+  "id": "pamukkale-university",
+  "name": "Pamukkale University",
+  "nameLocal": "Pamukkale Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Denizli\n20160",
+  "city": "geon:317109",
+  "region": "eunuts3:TR322",
+  "coord": [
+    37.738168,
+    29.104008
+  ],
+  "founded": "1992",
+  "web": "http://www.pau.edu.tr/pau/en",
+  "references": [
+    "eter:TR0087",
+    "ror:https://ror.org/01etz1309",
+    "whed:IAU-013307"
+  ],
+  "approximatePopulation": 48947,
+  "shortName": "PAU"
+}

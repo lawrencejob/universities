@@ -1,0 +1,20 @@
+{
+  "id": "university-of-gjilan-kadri-zeka",
+  "name": "University of Gjilan \"Kadri Zeka\"",
+  "nameLocal": "Universiteti \"Kadri Zeka\"",
+  "countryIsoAlpha3": "XXK",
+  "address": "Gjilan\n60000",
+  "city": "geon:790674",
+  "region": "eunuts3:XK000",
+  "coord": [
+    42.469657,
+    21.464156
+  ],
+  "founded": "1975",
+  "web": "https://www.uni-gjilan.net/en/",
+  "references": [
+    "eter:XK0007"
+  ],
+  "approximatePopulation": 801,
+  "shortName": "UKZ"
+}

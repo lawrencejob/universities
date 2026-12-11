@@ -1,0 +1,42 @@
+{
+  "id": "nyenrode-business-university",
+  "name": "Nyenrode Business University",
+  "nameLocal": "Nyenrode Business Universiteit",
+  "countryIsoAlpha3": "NLD",
+  "address": "Breukelen\n3621 BG",
+  "city": "geon:2758333",
+  "region": "eunuts3:NL310",
+  "coord": [
+    52.16165,
+    5.004905
+  ],
+  "founded": "1946",
+  "web": "http://www.nyenrode.nl",
+  "references": [
+    "eter:NL0016",
+    "whed:IAU-012934"
+  ],
+  "campuses": [
+    {
+      "id": "breukelen",
+      "type": "primary",
+      "name": "Breukelen",
+      "city": "geon:2758333",
+      "coord": [
+        52.16165,
+        5.004905
+      ],
+      "region": "eunuts3:NL310"
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "city": "geon:2759794",
+      "region": "eunuts3:NL329",
+      "coord": [
+        52.370681,
+        4.885121
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "college-of-social-and-media-studies-in-torun",
+  "name": "College of Social and Media Studies in Toruń",
+  "nameLocal": "Wyższa Szkoła Kultury Społecznej i Medialnej w Toruniu",
+  "countryIsoAlpha3": "POL",
+  "address": "Toruń\n87-100",
+  "city": "geon:3083271",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.024163,
+    18.583243
+  ],
+  "founded": "2001",
+  "web": "http://www.wsksim.edu.pl/",
+  "references": [
+    "eter:PL0352",
+    "ror:https://ror.org/04wfkgd43",
+    "whed:IAU-021481"
+  ],
+  "approximatePopulation": 472,
+  "shortName": "WSKSiM"
+}

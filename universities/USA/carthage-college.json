@@ -1,0 +1,19 @@
+{
+  "id": "carthage-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Carthage College",
+  "address": "2001 Alford Park Dr\nKenosha\nWI\n53140-1994",
+  "city": "geon:5258393",
+  "coord": [
+    42.622969,
+    -87.820924
+  ],
+  "alternativeNames": [
+    "Carthage"
+  ],
+  "web": "www.carthage.edu/",
+  "references": [
+    "usunitid:238476",
+    "opeid:00383900"
+  ]
+}

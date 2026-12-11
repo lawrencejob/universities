@@ -1,0 +1,23 @@
+{
+  "id": "university-of-cadiz",
+  "name": "University of Cádiz",
+  "nameLocal": "Universidad de Cádiz",
+  "countryIsoAlpha3": "ESP",
+  "address": "Cádiz\n11001",
+  "city": "geon:2520600",
+  "region": "eunuts3:ES612",
+  "coord": [
+    36.533857,
+    -6.297816
+  ],
+  "founded": "1979",
+  "web": "http://www.uca.es",
+  "references": [
+    "eter:ES0002",
+    "ror:https://ror.org/04mxxkb11",
+    "whed:IAU-017409",
+    "eualliance:INT6013"
+  ],
+  "approximatePopulation": 21286,
+  "shortName": "UCA"
+}

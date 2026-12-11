@@ -1,0 +1,19 @@
+{
+  "id": "davis-and-elkins-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Davis & Elkins College",
+  "address": "100 Campus Dr\nElkins\nWV\n26241-3996",
+  "city": "geon:4805033",
+  "coord": [
+    38.931232,
+    -79.846022
+  ],
+  "alternativeNames": [
+    "Davis and Elkins College, D&E College, D&E"
+  ],
+  "web": "www.dewv.edu/",
+  "references": [
+    "usunitid:237358",
+    "opeid:00381100"
+  ]
+}

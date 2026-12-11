@@ -1,0 +1,19 @@
+{
+  "id": "guam-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Guam Community College",
+  "address": "1 Sesame Street\nMangilao\nGU\n96913",
+  "city": "Mangilao",
+  "coord": [
+    13.440649,
+    144.808944
+  ],
+  "alternativeNames": [
+    "GCC"
+  ],
+  "web": "www.guamcc.edu/",
+  "references": [
+    "usunitid:240745",
+    "opeid:01536100"
+  ]
+}

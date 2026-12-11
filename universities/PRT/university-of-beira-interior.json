@@ -1,0 +1,23 @@
+{
+  "id": "university-of-beira-interior",
+  "name": "University of Beira Interior",
+  "nameLocal": "Universidade da Beira Interior",
+  "countryIsoAlpha3": "PRT",
+  "address": "Covilhã\n6201-001",
+  "city": "geon:2740313",
+  "region": "eunuts3:PT16J",
+  "coord": [
+    40.2733694444444,
+    -7.5089305555556
+  ],
+  "founded": "1979",
+  "web": "http://www.ubi.pt",
+  "references": [
+    "eter:PT0004",
+    "ror:https://ror.org/03nf36p02",
+    "whed:IAU-018535",
+    "eualliance:INT6044"
+  ],
+  "approximatePopulation": 7056,
+  "shortName": "UBI"
+}

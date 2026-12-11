@@ -12,7 +12,7 @@
             "shortName": "US",
             "web": "https://www.sussex.ac.uk",
             "founded": "1961",
-            "approximatePopulaton": 16375,
+            "approximatePopulation": 16375,
             "normalisedRanking": null,
             "modesOfStudy": [],
             "coord": [
@@ -93,8 +93,8 @@
                 "1961"
             ]
         },
-        "approximatePopulaton": {
-            "$id": "#/properties/approximatePopulaton",
+        "approximatePopulation": {
+            "$id": "#/properties/approximatePopulation",
             "type": "integer",
             "title": "Last known student population count",
             "description": "Best guess of the number of students studying at this university when last checked.",
@@ -135,7 +135,7 @@
             "items": {
                 "$id": "#properties/modesOfStudy/items",
                 "type": "string",
-                "enum": ["undergraduate", "postgraduate-taught", "postgraduate-research"]
+                "enum": ["undergraduate", "postgraduate-taught", "postgraduate-research", "phd", "dprof"]
             }
         },
         "coord": {
@@ -151,6 +151,7 @@
                 ]
             ],
             "additionalItems": false,
+            "minItems": 2,
             "items": [
                 { "type": "number" },
                 { "type": "number" }
@@ -263,7 +264,52 @@
                 []
             ],
             "items": {
-                "$id": "#/properties/campuses/items"
+                "$id": "#/properties/campuses/items",
+                "type": "object",
+                "required": ["id", "name", "city", "coord"],
+                "properties": {
+                    "id": {
+                        "title": "The ID of the campus, unique inside the university",
+                        "type": "string",
+                        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                    },
+                    "name": {
+                        "title": "The name of the campus, as referred to by the university",
+                        "type": "string"
+                    },
+                    "country": {
+                        "type": "string",
+                        "pattern": "[A-Z]{3}",
+                        "title": "Country (ISO Alpha 3)",
+                        "description": "The country code that the campus is in"
+                    },
+                    "city": {
+                        "type": "string",
+                        "title": "Nearest city",
+                        "description": "The nearest major city to which the campus is near",
+                        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                    },
+                    "coord": {
+                        "type": "array",
+                        "title": "Geo-point on the campus",
+                        "description": "Coordinates as numbers in form: Latitude, Longitude",
+                        "default": [],
+                        "examples": [
+                            []
+                        ],
+                        "additionalItems": false,
+                        "minItems": 2,
+                        "items": [
+                            { "type": "number" },
+                            { "type": "number" }
+                        ]
+                    },
+                    "type": {
+                        "title": "The type of the campus, relationship to the university",
+                        "type": "string",
+                        "enum": ["primary", "secondary", "branch", "residential", "hospital", "partnership"]
+                    }
+                }
             }
         },
         "address": {

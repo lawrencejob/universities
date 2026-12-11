@@ -1,0 +1,16 @@
+{
+  "id": "beth-hamedrash-shaarei-yosher-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "Beth Hamedrash Shaarei Yosher Institute",
+  "address": "4102 16th Ave\nBrooklyn\nNY\n11204",
+  "city": "geon:5128581",
+  "coord": [
+    40.635444,
+    -73.981202
+  ],
+  "web": "bhsy.edu/",
+  "references": [
+    "usunitid:189273",
+    "opeid:01119200"
+  ]
+}

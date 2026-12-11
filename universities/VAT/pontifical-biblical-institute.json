@@ -1,0 +1,46 @@
+{
+  "id": "pontifical-biblical-institute",
+  "name": "Pontifical Biblical Institute",
+  "nameLocal": "Pontificio Istituto Biblico",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00187",
+  "city": "geon:6691831",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.898785,
+    12.483665
+  ],
+  "founded": "1909",
+  "web": "https://www.biblico.it",
+  "references": [
+    "eter:VA0009",
+    "ror:https://ror.org/00j0emq76",
+    "whed:IAU-013681"
+  ],
+  "shortName": "Biblico",
+  "campuses": [
+    {
+      "id": "rome",
+      "type": "primary",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "country": "ITA",
+      "coord": [
+        41.898785,
+        12.483665
+      ],
+      "region": "eunuts3:ITI43"
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "city": "geon:281184",
+      "country": "ISR",
+      "region": "eunuts3:a",
+      "coord": [
+        31.783333,
+        35.2166667
+      ]
+    }
+  ]
+}

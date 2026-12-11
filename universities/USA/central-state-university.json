@@ -1,0 +1,17 @@
+{
+  "id": "central-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Central State University",
+  "address": "1400 Brush Row Rd\nWilberforce\nOH\n45384-1004",
+  "city": "Wilberforce",
+  "coord": [
+    39.715787,
+    -83.880186
+  ],
+  "web": "www.centralstate.edu/",
+  "system": "university-system-of-ohio-139090",
+  "references": [
+    "usunitid:201690",
+    "opeid:00302600"
+  ]
+}

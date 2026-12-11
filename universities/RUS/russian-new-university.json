@@ -4,7 +4,7 @@
   "shortName": "RosNOU",
   "web": "https://rosnou.ru",
   "founded": "1991",
-  "approximatePopulaton": 3053,
+  "approximatePopulation": 3053,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

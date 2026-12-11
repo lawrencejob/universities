@@ -1,0 +1,16 @@
+{
+  "id": "albertus-magnus-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Albertus Magnus College",
+  "address": "700 Prospect St\nNew Haven\nCT\n06511-1189",
+  "city": "geon:4839366",
+  "coord": [
+    41.332519,
+    -72.923848
+  ],
+  "web": "https://www.albertus.edu/",
+  "references": [
+    "usunitid:128498",
+    "opeid:00137400"
+  ]
+}

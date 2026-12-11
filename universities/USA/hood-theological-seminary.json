@@ -1,0 +1,17 @@
+{
+  "id": "hood-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Hood Theological Seminary",
+  "address": "1810 Lutheran Synod Drive\nSalisbury\nNC\n28144",
+  "city": "geon:4489985",
+  "coord": [
+    35.644603,
+    -80.480643
+  ],
+  "web": "www.hoodseminary.edu/",
+  "system": "htsbot-200680",
+  "references": [
+    "usunitid:443076",
+    "opeid:03663300"
+  ]
+}

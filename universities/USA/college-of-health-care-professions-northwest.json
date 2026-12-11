@@ -1,0 +1,17 @@
+{
+  "id": "college-of-health-care-professions-northwest",
+  "countryIsoAlpha3": "USA",
+  "name": "The College of Health Care Professions-Northwest",
+  "address": "12230 Northwest Freeway\nHouston\nTX\n77092",
+  "city": "geon:4699066",
+  "coord": [
+    29.799602,
+    -95.454298
+  ],
+  "web": "www.chcp.edu/",
+  "system": "empowerment-healthcare-schools-301920",
+  "references": [
+    "usunitid:392257",
+    "opeid:03128100"
+  ]
+}

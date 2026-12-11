@@ -1,0 +1,20 @@
+{
+  "id": "edp-university-of-puerto-rico-inc-san-sebastian",
+  "countryIsoAlpha3": "PRI",
+  "name": "EDP University of Puerto Rico Inc-San Sebastian",
+  "address": "Betances # 49\nSan Sebastian\nPR\n00685",
+  "city": "geon:4568175",
+  "coord": [
+    18.338036,
+    -66.992287
+  ],
+  "alternativeNames": [
+    "EDP"
+  ],
+  "web": "www.edpuniversity.edu/",
+  "system": "euopri-200530",
+  "references": [
+    "usunitid:241836",
+    "opeid:02165101"
+  ]
+}

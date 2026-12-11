@@ -1,0 +1,17 @@
+{
+  "id": "strayer-university-new-jersey",
+  "countryIsoAlpha3": "USA",
+  "name": "Strayer University-New Jersey",
+  "address": "242 Old New Brunswick Road\nPiscataway\nNJ\n08854",
+  "city": "geon:5102713",
+  "coord": [
+    40.554506,
+    -74.474974
+  ],
+  "web": "www.strayer.edu/campus-locations/new-jersey/cherry-hill",
+  "system": "strategic-education-inc-304370",
+  "references": [
+    "usunitid:453215",
+    "opeid:00145985"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "esa-saint-luc-bruxelles",
+  "name": "ESA Saint-Luc Bruxelles",
+  "nameLocal": "Ecole supérieure des Arts - Saint-Luc de Bruxelles",
+  "countryIsoAlpha3": "BEL",
+  "address": "Brussels\n1060",
+  "city": "geon:2800866",
+  "region": "eunuts3:BE100",
+  "coord": [
+    50.8259076,
+    4.3519499
+  ],
+  "founded": "1882",
+  "web": "http://www.stluc-bruxelles-esa.be",
+  "references": [
+    "eter:BE0094",
+    "ror:https://ror.org/02zwsc421",
+    "whed:IAU-004316"
+  ],
+  "approximatePopulation": 778,
+  "shortName": "ESA Saint-Luc Bruxelles"
+}

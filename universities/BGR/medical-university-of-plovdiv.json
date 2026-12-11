@@ -1,0 +1,22 @@
+{
+  "id": "medical-university-of-plovdiv",
+  "name": "Medical University of Plovdiv",
+  "nameLocal": "Медицински университет - Пловдив",
+  "countryIsoAlpha3": "BGR",
+  "address": "Plovdiv\n4000",
+  "city": "geon:728193",
+  "region": "eunuts3:BG421",
+  "coord": [
+    42.139783,
+    24.735167
+  ],
+  "founded": "1945",
+  "web": "https://mu-plovdiv.bg/en/",
+  "references": [
+    "eter:BG0020",
+    "ror:https://ror.org/02kzxd152",
+    "whed:IAU-011519"
+  ],
+  "approximatePopulation": 6695,
+  "shortName": "MU - Plovdiv"
+}

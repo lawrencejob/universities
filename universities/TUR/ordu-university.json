@@ -1,0 +1,21 @@
+{
+  "id": "ordu-university",
+  "name": "Ordu University",
+  "nameLocal": "Ordu Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Ordu\n52200",
+  "city": "geon:741100",
+  "region": "eunuts3:TR902",
+  "coord": [
+    40.975725,
+    37.969126
+  ],
+  "founded": "2006",
+  "web": "https://www.odu.edu.tr",
+  "references": [
+    "eter:TR0084",
+    "ror:https://ror.org/04r0hn449",
+    "whed:IAU-013108"
+  ],
+  "approximatePopulation": 16456
+}

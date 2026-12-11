@@ -1,0 +1,21 @@
+{
+  "id": "unicorn-university",
+  "name": "Unicorn University",
+  "nameLocal": "Unicorn Vysoká škola, s.r.o.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n130 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.086879,
+    14.463089
+  ],
+  "founded": "2006",
+  "web": "http://www.unicorncollege.cz/",
+  "references": [
+    "eter:CZ0066",
+    "ror:https://ror.org/05jpnvr67"
+  ],
+  "approximatePopulation": 550,
+  "shortName": "UU"
+}

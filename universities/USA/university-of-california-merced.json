@@ -1,0 +1,20 @@
+{
+  "id": "university-of-california-merced",
+  "countryIsoAlpha3": "USA",
+  "name": "University of California-Merced",
+  "address": "5200 North Lake Road\nMerced\nCA\n95343-5603",
+  "city": "geon:5372253",
+  "coord": [
+    37.366237,
+    -120.424944
+  ],
+  "alternativeNames": [
+    "UC Merced"
+  ],
+  "web": "ucmerced.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:445188",
+    "opeid:04127100"
+  ]
+}

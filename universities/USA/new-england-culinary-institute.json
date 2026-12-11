@@ -1,0 +1,15 @@
+{
+  "id": "new-england-culinary-institute",
+  "countryIsoAlpha3": "USA",
+  "name": "New England Culinary Institute",
+  "address": "62 Ridge Street, 2nd Floor\nMontpelier\nVT\n05602",
+  "city": "geon:5238685",
+  "coord": [
+    44.261307,
+    -72.575081
+  ],
+  "references": [
+    "usunitid:230977",
+    "opeid:02254000"
+  ]
+}

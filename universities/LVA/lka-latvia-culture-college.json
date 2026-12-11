@@ -1,0 +1,20 @@
+{
+  "id": "lka-latvia-culture-college",
+  "name": "LKA Latvia Culture College",
+  "nameLocal": "LKA Latvijas Kultūras koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1011",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.954879,
+    24.135054
+  ],
+  "founded": "2002",
+  "web": "http://www.kulturaskoledza.lv",
+  "references": [
+    "eter:LV0039"
+  ],
+  "approximatePopulation": 261,
+  "shortName": "LKA"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-institute-of-braganca",
+  "name": "Polytechnic Institute of Bragança",
+  "nameLocal": "Instituto Politécnico de Bragança",
+  "countryIsoAlpha3": "PRT",
+  "address": "Bragança\n5300-253",
+  "city": "geon:2742027",
+  "region": "eunuts3:PT11E",
+  "coord": [
+    41.7981972222222,
+    -6.7674277777778
+  ],
+  "founded": "1983",
+  "web": "http://www.ipb.pt",
+  "references": [
+    "eter:PT0017",
+    "ror:https://ror.org/00prsav78",
+    "whed:IAU-008808"
+  ],
+  "approximatePopulation": 8714
+}

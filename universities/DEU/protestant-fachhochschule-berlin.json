@@ -1,0 +1,22 @@
+{
+  "id": "protestant-fachhochschule-berlin",
+  "name": "Protestant Fachhochschule Berlin",
+  "nameLocal": "Evangelische Hochschule Berlin (FH)",
+  "countryIsoAlpha3": "DEU",
+  "address": "Berlin\n14167",
+  "city": "geon:2950159",
+  "region": "eunuts3:DE300",
+  "coord": [
+    52.423497,
+    13.262848
+  ],
+  "founded": "1904",
+  "web": "https://www.eh-berlin.de/startseite.html",
+  "references": [
+    "eter:DE0262",
+    "ror:https://ror.org/007bw6q41",
+    "whed:IAU-004887"
+  ],
+  "approximatePopulation": 1670,
+  "shortName": "EHB"
+}

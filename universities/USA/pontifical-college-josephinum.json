@@ -1,0 +1,16 @@
+{
+  "id": "pontifical-college-josephinum",
+  "countryIsoAlpha3": "USA",
+  "name": "Pontifical College Josephinum",
+  "address": "7625 N High Street\nColumbus\nOH\n43235-1499",
+  "city": "geon:4509177",
+  "coord": [
+    40.120735,
+    -83.018829
+  ],
+  "web": "www.pcj.edu/",
+  "references": [
+    "usunitid:205027",
+    "opeid:00311300"
+  ]
+}

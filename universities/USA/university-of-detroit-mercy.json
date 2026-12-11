@@ -1,0 +1,19 @@
+{
+  "id": "university-of-detroit-mercy",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Detroit Mercy",
+  "address": "4001 W McNichols Rd\nDetroit\nMI\n48221-3038",
+  "city": "geon:4990729",
+  "coord": [
+    42.414222,
+    -83.139158
+  ],
+  "alternativeNames": [
+    "Detroit Mercy, UDM, U of D, University of Detroit"
+  ],
+  "web": "https://www.udmercy.edu/",
+  "references": [
+    "usunitid:169716",
+    "opeid:00232300"
+  ]
+}

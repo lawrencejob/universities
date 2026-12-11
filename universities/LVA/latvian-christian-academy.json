@@ -1,0 +1,21 @@
+{
+  "id": "latvian-christian-academy",
+  "name": "Latvian Christian Academy",
+  "nameLocal": "Latvijas Kristiga akademija",
+  "countryIsoAlpha3": "LVA",
+  "address": "Jurmala\nLV-2010",
+  "city": "geon:459201",
+  "region": "eunuts3:LV007",
+  "coord": [
+    56.980041,
+    23.859264
+  ],
+  "founded": "1993",
+  "web": "http://www.kra.lv",
+  "references": [
+    "eter:LV0024",
+    "ror:https://ror.org/04aw3qn55",
+    "whed:IAU-010859"
+  ],
+  "approximatePopulation": 150
+}

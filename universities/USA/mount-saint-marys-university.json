@@ -1,0 +1,16 @@
+{
+  "id": "mount-saint-marys-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Saint Mary's University",
+  "address": "12001 Chalon Rd\nLos Angeles\nCA\n90049-1599",
+  "city": "geon:5368361",
+  "coord": [
+    34.085315,
+    -118.482879
+  ],
+  "web": "https://www.msmu.edu/",
+  "references": [
+    "usunitid:119173",
+    "opeid:00124300"
+  ]
+}

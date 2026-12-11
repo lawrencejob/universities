@@ -1,0 +1,39 @@
+{
+  "id": "university-of-illinois-urbana-champaign",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Illinois Urbana-Champaign",
+  "address": "601 E John Street\nChampaign\nIL\n61820-5711",
+  "city": "geon:4887158",
+  "coord": [
+    40.104718,
+    -88.229114
+  ],
+  "alternativeNames": [
+    "Illinois",
+    "Illinios",
+    "Ilinois",
+    "Ilinios",
+    "Urbana",
+    "Champaign",
+    "Champagne",
+    "Champaign-Urbana",
+    "Champagne-Urbana",
+    "Urbana-Champaign",
+    "Urbana-Champagne",
+    "University of Illinois at Urbana",
+    "University of Illinois at Champaign",
+    "University of Illinois at Champagne",
+    "University of Illinois at Champaign-Urbana",
+    "University of Illinois at Champagne-Urbana",
+    "UIUC",
+    "UICU",
+    "University of Illinois at UC",
+    "University of Illinois at CU"
+  ],
+  "web": "www.illinois.edu/",
+  "system": "uoibot-117040",
+  "references": [
+    "usunitid:145637",
+    "opeid:00177500"
+  ]
+}

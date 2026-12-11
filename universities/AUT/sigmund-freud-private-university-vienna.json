@@ -1,0 +1,89 @@
+{
+  "id": "sigmund-freud-private-university-vienna",
+  "name": "Sigmund Freud Private University Vienna",
+  "nameLocal": "Sigmund Freud Privatuniversität Wien",
+  "countryIsoAlpha3": "AUT",
+  "address": "Vienna\n1020",
+  "city": "geon:2761369",
+  "region": "eunuts3:AT130",
+  "coord": [
+    48.215287,
+    16.40512
+  ],
+  "founded": "2003",
+  "web": "http://www.sfu.ac.at/",
+  "references": [
+    "eter:AT0032",
+    "ror:https://ror.org/04hwbg047",
+    "whed:IAU-015424"
+  ],
+  "approximatePopulation": 4786,
+  "shortName": "SFU",
+  "campuses": [
+    {
+      "id": "vienna",
+      "type": "primary",
+      "name": "Vienna",
+      "city": "geon:2761369",
+      "coord": [
+        48.215287,
+        16.40512
+      ],
+      "region": "eunuts3:AT130"
+    },
+    {
+      "id": "linz",
+      "name": "Linz",
+      "city": "geon:2772400",
+      "region": "eunuts3:AT312",
+      "coord": [
+        48.307327,
+        14.287504
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "city": "geon:2950159",
+      "country": "DEU",
+      "region": "eunuts3:DE300",
+      "coord": [
+        52.483121,
+        13.393663
+      ]
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "city": "geon:2988507",
+      "country": "FRA",
+      "region": "eunuts3:FR101",
+      "coord": [
+        48.886429,
+        2.301457
+      ]
+    },
+    {
+      "id": "ljubljana",
+      "name": "Ljubljana",
+      "city": "geon:3196359",
+      "country": "SVN",
+      "region": "eunuts3:SI041",
+      "coord": [
+        46.099791,
+        14.458098
+      ]
+    },
+    {
+      "id": "milano",
+      "name": "Milano",
+      "city": "geon:3173435",
+      "country": "ITA",
+      "region": "eunuts3:ITC4C",
+      "coord": [
+        45.449857,
+        9.168105
+      ]
+    }
+  ]
+}

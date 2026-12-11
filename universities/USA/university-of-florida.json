@@ -1,23 +1,17 @@
 {
   "id": "university-of-florida",
-  "name": "University of Florida",
-  "shortName": "Florida / UF",
-  "web": "https://ufl.edu",
-  "founded": "1853",
-  "approximatePopulaton": 46632,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    29.64367,
-    -82.35489
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Gainesville, FL",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of Florida",
+  "address": "Tigert Hall\nGainesville\nFL\n32611",
+  "city": "geon:4156404",
+  "coord": [
+    29.64629,
+    -82.347911
+  ],
+  "web": "www.ufl.edu/",
+  "system": "susof-112090",
+  "references": [
+    "usunitid:134130",
+    "opeid:00153500"
+  ]
 }

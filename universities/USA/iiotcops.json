@@ -1,0 +1,19 @@
+{
+  "id": "iiotcops",
+  "countryIsoAlpha3": "USA",
+  "name": "Indiana Institute of Technology-College of Professional Studies",
+  "address": "1600 E. Washington Blvd.\nFort Wayne\nIN\n46803",
+  "city": "geon:4920423",
+  "coord": [
+    41.076613,
+    -85.115424
+  ],
+  "alternativeNames": [
+    "Indiana Tech - CPS"
+  ],
+  "web": "cps.indianatech.edu/",
+  "references": [
+    "usunitid:492962",
+    "opeid:00180500"
+  ]
+}

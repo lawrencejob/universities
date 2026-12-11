@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-novara-guido-cantelli",
+  "name": "Music Conservatory of NOVARA \"Guido Cantelli\"",
+  "nameLocal": "Conservatorio di NOVARA \"Guido Cantelli\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Novara\n28100",
+  "city": "geon:3172189",
+  "region": "eunuts3:ITC15",
+  "coord": [
+    45.444424,
+    8.62023
+  ],
+  "founded": "1996",
+  "web": "http://consno.it/",
+  "references": [
+    "eter:IT0173",
+    "ror:https://ror.org/05hfa9864"
+  ],
+  "approximatePopulation": 308
+}

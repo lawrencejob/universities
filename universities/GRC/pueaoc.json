@@ -1,0 +1,20 @@
+{
+  "id": "pueaoc",
+  "name": "Patriarchal University Ecclesiastical Academy of Crete",
+  "nameLocal": "ΠΑΤΡΙΑΡΧΙΚΗ ΑΝΩΤΑΤΗ ΕΚΚΛΗΣΙΑΣΤΙΚΗ ΑΚΑΔΗΜΙΑ ΚΡΗΤΗΣ",
+  "countryIsoAlpha3": "GRC",
+  "address": "Heraklion\n71307",
+  "city": "geon:261745",
+  "region": "eunuts3:EL431",
+  "coord": [
+    35.324928,
+    25.145057
+  ],
+  "founded": "2006",
+  "web": "http://www.aeahk.gr/",
+  "references": [
+    "eter:GR0060"
+  ],
+  "approximatePopulation": 680,
+  "shortName": "AEAHK"
+}

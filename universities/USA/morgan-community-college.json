@@ -1,0 +1,17 @@
+{
+  "id": "morgan-community-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Morgan Community College",
+  "address": "920 Barlow Road\nFort  Morgan\nCO\n80701",
+  "city": "geon:5577158",
+  "coord": [
+    40.258792,
+    -103.771822
+  ],
+  "web": "https://www.morgancc.edu/",
+  "system": "cccs-108010",
+  "references": [
+    "usunitid:127617",
+    "opeid:00998100"
+  ]
+}

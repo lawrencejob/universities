@@ -1,0 +1,53 @@
+{
+  "id": "kaiserslautern-university-of-applied-sciences",
+  "name": "Kaiserslautern University of Applied Sciences",
+  "nameLocal": "Hochschule Kaiserslautern",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kaiserslautern\n67659",
+  "city": "geon:2894003",
+  "region": "eunuts3:DEB32",
+  "coord": [
+    49.446915,
+    7.75877
+  ],
+  "founded": "1996",
+  "web": "https://www.hs-kl-offline.de/",
+  "references": [
+    "eter:DE0337",
+    "ror:https://ror.org/05dkqa017"
+  ],
+  "approximatePopulation": 6261,
+  "campuses": [
+    {
+      "id": "kaiserslautern",
+      "type": "primary",
+      "name": "Kaiserslautern",
+      "city": "geon:2894003",
+      "coord": [
+        49.446915,
+        7.75877
+      ],
+      "region": "eunuts3:DEB32"
+    },
+    {
+      "id": "pirmasens",
+      "name": "Pirmasens",
+      "city": "geon:2853574",
+      "region": "eunuts3:DEB37",
+      "coord": [
+        49.211566,
+        7.601949
+      ]
+    },
+    {
+      "id": "zweibruecken",
+      "name": "Zweibrücken",
+      "city": "geon:2803620",
+      "region": "eunuts3:DEB3A",
+      "coord": [
+        49.261933,
+        7.360801
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "university-of-economics-in-katowice",
+  "name": "University of Economics in Katowice",
+  "nameLocal": "Uniwersytet Ekonomiczny w Katowicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Katowice\n40-287",
+  "city": "geon:3096472",
+  "region": "eunuts3:PL22A",
+  "coord": [
+    50.258437,
+    19.04473
+  ],
+  "founded": "1937",
+  "web": "https://www.ue.katowice.pl/",
+  "references": [
+    "eter:PL0001",
+    "ror:https://ror.org/01vxt3d40",
+    "whed:IAU-020711"
+  ],
+  "approximatePopulation": 8534,
+  "campuses": [
+    {
+      "id": "katowice",
+      "type": "primary",
+      "name": "Katowice",
+      "city": "geon:3096472",
+      "coord": [
+        50.258437,
+        19.04473
+      ],
+      "region": "eunuts3:PL22A"
+    },
+    {
+      "id": "rybnik",
+      "name": "Rybnik",
+      "city": "geon:3086586",
+      "region": "eunuts3:PL227",
+      "coord": [
+        50.09888,
+        18.539171
+      ]
+    }
+  ]
+}

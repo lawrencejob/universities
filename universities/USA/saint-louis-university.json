@@ -1,0 +1,16 @@
+{
+  "id": "saint-louis-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Saint Louis University",
+  "address": "One North Grand Blvd\nSaint Louis\nMO\n63103-2097",
+  "city": "geon:4407066",
+  "coord": [
+    38.636801,
+    -90.2351
+  ],
+  "web": "www.slu.edu/",
+  "references": [
+    "usunitid:179159",
+    "opeid:00250600"
+  ]
+}

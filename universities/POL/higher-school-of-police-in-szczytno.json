@@ -1,0 +1,22 @@
+{
+  "id": "higher-school-of-police-in-szczytno",
+  "name": "Higher School of Police in Szczytno",
+  "nameLocal": "Wyższa Szkoła Policji w Szczytnie",
+  "countryIsoAlpha3": "POL",
+  "address": "Szczytno\n12-100",
+  "city": "geon:757357",
+  "region": "eunuts3:PL622",
+  "coord": [
+    53.561711,
+    21.012817
+  ],
+  "founded": "1954",
+  "web": "http://www.wspol.edu.pl",
+  "references": [
+    "eter:PL0384",
+    "ror:https://ror.org/020ck1591",
+    "whed:IAU-021512"
+  ],
+  "approximatePopulation": 2067,
+  "shortName": "WSPol"
+}

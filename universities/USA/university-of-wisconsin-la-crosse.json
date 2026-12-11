@@ -1,0 +1,17 @@
+{
+  "id": "university-of-wisconsin-la-crosse",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-La Crosse",
+  "address": "1725 State St\nLa Crosse\nWI\n54601-9959",
+  "city": "geon:5258957",
+  "coord": [
+    43.81568,
+    -91.23186
+  ],
+  "web": "www.uwlax.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:240329",
+    "opeid:00391900"
+  ]
+}

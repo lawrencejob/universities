@@ -1,0 +1,21 @@
+{
+  "id": "university-of-le-havre",
+  "name": "University of Le Havre",
+  "nameLocal": "Université du Havre",
+  "countryIsoAlpha3": "FRA",
+  "address": "Le Havre\n76063",
+  "city": "geon:3003796",
+  "region": "eunuts3:FRD22",
+  "coord": [
+    49.4958588322,
+    0.12911440161
+  ],
+  "founded": "1984",
+  "web": "http://www.univ-lehavre.fr/",
+  "references": [
+    "eter:FR0220",
+    "ror:https://ror.org/05v509s40",
+    "whed:IAU-019695"
+  ],
+  "approximatePopulation": 7793
+}

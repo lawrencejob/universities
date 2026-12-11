@@ -1,0 +1,16 @@
+{
+  "id": "seton-hall-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Seton Hall University",
+  "address": "400 S Orange Ave\nSouth Orange\nNJ\n07079-2697",
+  "city": "geon:5101798",
+  "coord": [
+    40.742336,
+    -74.246027
+  ],
+  "web": "https://www.shu.edu/",
+  "references": [
+    "usunitid:186584",
+    "opeid:00263200"
+  ]
+}

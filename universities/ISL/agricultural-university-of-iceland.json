@@ -1,0 +1,55 @@
+{
+  "id": "agricultural-university-of-iceland",
+  "name": "Agricultural University of Iceland",
+  "nameLocal": "Landbúnaðarháskóli íslands",
+  "countryIsoAlpha3": "ISL",
+  "address": "Hvanneyri\n311",
+  "city": "geon:3418076",
+  "region": "eunuts3:IS002",
+  "coord": [
+    64.560912,
+    -21.770392
+  ],
+  "founded": "2005",
+  "web": "http://www.lbhi.is/study_aui",
+  "references": [
+    "eter:IS0001",
+    "ror:https://ror.org/035s3f323",
+    "whed:IAU-010833"
+  ],
+  "approximatePopulation": 274,
+  "shortName": "LBHI",
+  "campuses": [
+    {
+      "id": "hvanneyri",
+      "type": "primary",
+      "name": "Hvanneyri",
+      "city": "Hvanneyri",
+      "coord": [
+        64.560912,
+        -21.770392
+      ],
+      "region": "eunuts3:IS002"
+    },
+    {
+      "id": "reykjavik",
+      "name": "Reykjavík",
+      "city": "geon:3413829",
+      "region": "eunuts3:IS001",
+      "coord": [
+        64.126521,
+        -21.817439
+      ]
+    },
+    {
+      "id": "hveragerdi",
+      "name": "Hveragerði",
+      "city": "Hveragerði",
+      "region": "eunuts3:IS002",
+      "coord": [
+        64.044584,
+        -21.13655
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rosenheim-university-of-applied-sciences",
+  "name": "Rosenheim University of Applied Sciences",
+  "nameLocal": "Hochschule für angewandte Wissenschaften Rosenheim",
+  "countryIsoAlpha3": "DEU",
+  "address": "Rosenheim\n83024",
+  "city": "geon:2844988",
+  "region": "eunuts3:DE213",
+  "coord": [
+    47.86745,
+    12.107295
+  ],
+  "founded": "1971",
+  "web": "https://www.th-rosenheim.de/",
+  "references": [
+    "eter:DE0235",
+    "ror:https://ror.org/03hbmgt12",
+    "whed:IAU-007461"
+  ],
+  "approximatePopulation": 6339
+}

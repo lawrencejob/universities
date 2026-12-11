@@ -1,0 +1,20 @@
+{
+  "id": "chamberlain-university-virginia",
+  "countryIsoAlpha3": "USA",
+  "name": "Chamberlain University-Virginia",
+  "address": "1951 Kidwell Drive\nVienna\nVA\n22182",
+  "city": "geon:4140963",
+  "coord": [
+    38.910459,
+    -77.220505
+  ],
+  "alternativeNames": [
+    "Chamberlain College of Nursing-Tysons Corner"
+  ],
+  "web": "https://www.chamberlain.edu/",
+  "system": "adtalem-global-education-300012",
+  "references": [
+    "usunitid:460871",
+    "opeid:00638506"
+  ]
+}

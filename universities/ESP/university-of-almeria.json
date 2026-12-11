@@ -1,0 +1,22 @@
+{
+  "id": "university-of-almeria",
+  "name": "University of Almeria",
+  "nameLocal": "Universidad de Almería",
+  "countryIsoAlpha3": "ESP",
+  "address": "Almería\n04120",
+  "city": "geon:2521886",
+  "region": "eunuts3:ES611",
+  "coord": [
+    36.838551,
+    -2.402719
+  ],
+  "founded": "1993",
+  "web": "http://www.ual.es",
+  "references": [
+    "eter:ES0001",
+    "ror:https://ror.org/003d3xx08",
+    "whed:IAU-017388"
+  ],
+  "approximatePopulation": 12915,
+  "shortName": "UAL"
+}

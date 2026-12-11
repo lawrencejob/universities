@@ -1,0 +1,22 @@
+{
+  "id": "university-of-augsburg",
+  "name": "University of Augsburg",
+  "nameLocal": "Universität Augsburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Augsburg\n86159",
+  "city": "geon:2954172",
+  "region": "eunuts3:DE271",
+  "coord": [
+    48.332103,
+    10.895846
+  ],
+  "founded": "1970",
+  "web": "http://www.uni-augsburg.de",
+  "references": [
+    "eter:DE0016",
+    "ror:https://ror.org/03p14d497",
+    "whed:IAU-019312"
+  ],
+  "approximatePopulation": 19674,
+  "shortName": "UNiA"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "polytechnic-institute-of-viseu",
+  "name": "Polytechnic Institute of Viseu",
+  "nameLocal": "Instituto Politécnico de Viseu",
+  "countryIsoAlpha3": "PRT",
+  "address": "Viseu\n3504-510",
+  "city": "geon:2732265",
+  "region": "eunuts3:PT16G",
+  "coord": [
+    40.6475333333333,
+    -7.9200666666667
+  ],
+  "founded": "1979",
+  "web": "http://www.ipv.pt",
+  "references": [
+    "eter:PT0030",
+    "ror:https://ror.org/0235kxk33",
+    "whed:IAU-008819"
+  ],
+  "approximatePopulation": 5776,
+  "shortName": "IPV",
+  "campuses": [
+    {
+      "id": "viseu",
+      "type": "primary",
+      "name": "Viseu",
+      "city": "geon:2732265",
+      "coord": [
+        40.6475333333333,
+        -7.9200666666667
+      ],
+      "region": "eunuts3:PT16G"
+    },
+    {
+      "id": "lamego",
+      "name": "Lamego",
+      "city": "geon:2738459",
+      "region": "eunuts3:PT11D",
+      "coord": [
+        41.096692,
+        -7.808206
+      ]
+    }
+  ]
+}

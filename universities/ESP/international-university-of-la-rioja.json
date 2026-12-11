@@ -1,0 +1,22 @@
+{
+  "id": "international-university-of-la-rioja",
+  "name": "International University of La Rioja",
+  "nameLocal": "Universidad Internacional de la Rioja",
+  "countryIsoAlpha3": "ESP",
+  "address": "Logroño\n26000",
+  "city": "geon:3118150",
+  "region": "eunuts3:ES230",
+  "coord": [
+    42.459877,
+    -2.44929
+  ],
+  "founded": "2009",
+  "web": "http://www.unir.net",
+  "references": [
+    "eter:ES0064",
+    "ror:https://ror.org/029gnnp81",
+    "whed:IAU-017864"
+  ],
+  "approximatePopulation": 43867,
+  "shortName": "UNIR"
+}

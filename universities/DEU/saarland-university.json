@@ -1,0 +1,46 @@
+{
+  "id": "saarland-university",
+  "name": "Saarland University",
+  "nameLocal": "Universität des Saarlandes Saarbrücken",
+  "countryIsoAlpha3": "DEU",
+  "address": "Saarbrücken\n66123",
+  "city": "geon:2842647",
+  "region": "eunuts3:DEC01",
+  "coord": [
+    49.25492,
+    7.040773
+  ],
+  "founded": "1948",
+  "web": "http://www.uni-saarland.de",
+  "references": [
+    "eter:DE0092",
+    "ror:https://ror.org/01jdpyv68",
+    "whed:IAU-019329",
+    "eualliance:INT6041"
+  ],
+  "approximatePopulation": 14824,
+  "shortName": "UdS",
+  "campuses": [
+    {
+      "id": "saarbruecken",
+      "type": "primary",
+      "name": "Saarbrücken",
+      "city": "geon:2842647",
+      "coord": [
+        49.25492,
+        7.040773
+      ],
+      "region": "eunuts3:DEC01"
+    },
+    {
+      "id": "homburg",
+      "name": "Homburg",
+      "city": "geon:2899449",
+      "region": "eunuts3:DEC05",
+      "coord": [
+        49.304477,
+        7.349172
+      ]
+    }
+  ]
+}

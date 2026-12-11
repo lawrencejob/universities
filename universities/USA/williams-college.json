@@ -1,0 +1,24 @@
+{
+  "id": "williams-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Williams College",
+  "address": "880 Main St\nWilliamstown\nMA\n01267",
+  "city": "Williamstown",
+  "coord": [
+    42.712725,
+    -73.203132
+  ],
+  "alternativeNames": [
+    "Williams",
+    "William College",
+    "William",
+    "Williams College",
+    "Wiliams College",
+    "Wiliams"
+  ],
+  "web": "https://www.williams.edu/",
+  "references": [
+    "usunitid:168342",
+    "opeid:00222900"
+  ]
+}

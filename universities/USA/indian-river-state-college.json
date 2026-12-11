@@ -1,0 +1,16 @@
+{
+  "id": "indian-river-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Indian River State College",
+  "address": "3209 Virginia Ave\nFort Pierce\nFL\n34981-5596",
+  "city": "geon:4169171",
+  "coord": [
+    27.42416,
+    -80.358682
+  ],
+  "web": "www.irsc.edu/",
+  "references": [
+    "usunitid:134608",
+    "opeid:00149300"
+  ]
+}

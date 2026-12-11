@@ -1,0 +1,16 @@
+{
+  "id": "california-western-school-of-law",
+  "countryIsoAlpha3": "USA",
+  "name": "California Western School of Law",
+  "address": "225 Cedar St\nSan Diego\nCA\n92101-3046",
+  "city": "geon:5391811",
+  "coord": [
+    32.722192,
+    -117.162416
+  ],
+  "web": "https://www.cwsl.edu/",
+  "references": [
+    "usunitid:111391",
+    "opeid:01310300"
+  ]
+}

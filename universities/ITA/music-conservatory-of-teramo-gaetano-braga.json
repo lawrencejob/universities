@@ -1,0 +1,19 @@
+{
+  "id": "music-conservatory-of-teramo-gaetano-braga",
+  "name": "Music Conservatory of TERAMO \"Gaetano Braga\"",
+  "nameLocal": "Conservatorio di TERAMO \"Gaetano Braga\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Teramo\n64100",
+  "city": "geon:3165803",
+  "region": "eunuts3:ITF12",
+  "coord": [
+    42.657503,
+    13.709196
+  ],
+  "founded": "1939",
+  "web": "http://www.istitutobraga.it",
+  "references": [
+    "eter:IT0215"
+  ],
+  "approximatePopulation": 237
+}

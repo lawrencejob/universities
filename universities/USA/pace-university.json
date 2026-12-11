@@ -1,0 +1,19 @@
+{
+  "id": "pace-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Pace University",
+  "address": "1 Pace Plaza\nNew York\nNY\n10038-1598",
+  "city": "geon:5128581",
+  "coord": [
+    40.711014,
+    -74.004719
+  ],
+  "alternativeNames": [
+    "Pace University"
+  ],
+  "web": "www.pace.edu/",
+  "references": [
+    "usunitid:194310",
+    "opeid:00279100"
+  ]
+}

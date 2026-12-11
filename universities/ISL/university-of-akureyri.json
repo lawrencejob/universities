@@ -1,0 +1,21 @@
+{
+  "id": "university-of-akureyri",
+  "name": "University of Akureyri",
+  "nameLocal": "Háskólinn á Akureyri",
+  "countryIsoAlpha3": "ISL",
+  "address": "Akureyri\n600",
+  "city": "geon:2633274",
+  "region": "eunuts3:IS002",
+  "coord": [
+    65.685463,
+    -18.12232
+  ],
+  "founded": "1987",
+  "web": "http://english.unak.is/",
+  "references": [
+    "eter:IS0006",
+    "ror:https://ror.org/01gnd8r41"
+  ],
+  "approximatePopulation": 2478,
+  "shortName": "UNAK"
+}

@@ -1,14 +1,47 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "buckinghamshire-new-university",
   "countryIsoAlpha3": "GBR",
   "name": "Buckinghamshire New University",
   "coord": [
-    51.628497,
-    -0.753097
+    51.6285,
+    -0.7531
   ],
-  "city": "high-wycombe",
+  "city": "geon:2646914",
   "address": "Queen Alexandra Road\nHigh Wycombe\nBuckinghamshire\nHP11 2JZ\nUnited Kingdom",
   "email": "Vice-Chancellors@Bucks.ac.uk",
-  "UKPRN": "10000975",
-  "web": "https://www.bucks.ac.uk"
+  "web": "https://www.bucks.ac.uk",
+  "campuses": [
+    {
+      "id": "high-wycombe",
+      "name": "High Wycombe Campus",
+      "city": "geon:2646914",
+      "coord": [
+        51.6278,
+        -0.7532
+      ],
+      "type": "primary"
+    },
+    {
+      "id": "uxbridge",
+      "name": "Uxbridge Campus",
+      "city": "geon:2643743",
+      "coord": [
+        51.55,
+        -0.4831
+      ]
+    },
+    {
+      "id": "aylesbury",
+      "name": "Aylesbury Campus",
+      "city": "geon:2656719",
+      "coord": [
+        51.814,
+        -0.809
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10000975"
+  ]
 }

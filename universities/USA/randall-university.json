@@ -1,0 +1,16 @@
+{
+  "id": "randall-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Randall University",
+  "address": "3701 S. I-35 Frontage Road\nMoore\nOK\n73160",
+  "city": "geon:4542975",
+  "coord": [
+    35.300757,
+    -97.491107
+  ],
+  "web": "www.ru.edu/",
+  "references": [
+    "usunitid:207157",
+    "opeid:01026600"
+  ]
+}

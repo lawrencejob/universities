@@ -1,0 +1,20 @@
+{
+  "id": "university-of-public-administration-kehl",
+  "name": "University of Public Administration Kehl",
+  "nameLocal": "Hochschule für öffentliche Verwaltung Kehl",
+  "countryIsoAlpha3": "DEU",
+  "address": "Kehl\n77694",
+  "city": "geon:2891951",
+  "region": "eunuts3:DE134",
+  "coord": [
+    48.575018,
+    7.817648
+  ],
+  "founded": "1971",
+  "web": "http://www.hs-kehl.de",
+  "references": [
+    "eter:DE0377",
+    "ror:https://ror.org/01hqp1g48"
+  ],
+  "approximatePopulation": 1366
+}

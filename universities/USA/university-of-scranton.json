@@ -1,0 +1,16 @@
+{
+  "id": "university-of-scranton",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Scranton",
+  "address": "800 Linden Street\nScranton\nPA\n18510-4699",
+  "city": "geon:5211303",
+  "coord": [
+    41.406556,
+    -75.656915
+  ],
+  "web": "www.scranton.edu/",
+  "references": [
+    "usunitid:215929",
+    "opeid:00338400"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "state-higher-vocational-school-in-glogow",
+  "name": "State Higher Vocational School in Głogów",
+  "nameLocal": "Państwowa Wyższa Szkoła Zawodowa w Głogowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Głogów\n67-200",
+  "city": "geon:3099213",
+  "region": "eunuts3:PL516",
+  "coord": [
+    51.661119,
+    16.096593
+  ],
+  "founded": "2004",
+  "web": "http://pwsz.glogow.pl/",
+  "references": [
+    "eter:PL0107",
+    "ror:https://ror.org/04wthrp69",
+    "whed:IAU-013355"
+  ],
+  "approximatePopulation": 592
+}

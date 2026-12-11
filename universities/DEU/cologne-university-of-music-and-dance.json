@@ -1,0 +1,45 @@
+{
+  "id": "cologne-university-of-music-and-dance",
+  "name": "Cologne University of Music and Dance",
+  "nameLocal": "Hochschule für Musik und Tanz Köln",
+  "countryIsoAlpha3": "DEU",
+  "address": "Cologne\n50668",
+  "city": "geon:2886242",
+  "region": "eunuts3:DEA23",
+  "coord": [
+    50.947893,
+    6.960949
+  ],
+  "founded": "1850",
+  "web": "https://www.hfmt-koeln.de/",
+  "references": [
+    "eter:DE0168",
+    "ror:https://ror.org/05256tw11",
+    "whed:IAU-007420"
+  ],
+  "approximatePopulation": 1493,
+  "shortName": "HFMT Koeln",
+  "campuses": [
+    {
+      "id": "cologne",
+      "type": "primary",
+      "name": "Cologne",
+      "city": "geon:2886242",
+      "coord": [
+        50.947893,
+        6.960949
+      ],
+      "region": "eunuts3:DEA23"
+    },
+    {
+      "id": "wuppertal",
+      "name": "Wuppertal",
+      "city": "geon:2805753",
+      "region": "eunuts3:DEA1A",
+      "coord": [
+        51.27235,
+        7.195405
+      ]
+    }
+  ]
+}

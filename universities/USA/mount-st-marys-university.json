@@ -1,0 +1,22 @@
+{
+  "id": "mount-st-marys-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount St. Mary's University",
+  "address": "16300 Old Emmitsburg Road\nEmmitsburg\nMD\n21727-7799",
+  "city": "Emmitsburg",
+  "coord": [
+    39.681705,
+    -77.351887
+  ],
+  "alternativeNames": [
+    "Mount St. Mary's",
+    "The Mount",
+    "Mount Saint Mary's University",
+    "Mount Saint Mary's"
+  ],
+  "web": "https://msmary.edu/",
+  "references": [
+    "usunitid:163462",
+    "opeid:00208600"
+  ]
+}

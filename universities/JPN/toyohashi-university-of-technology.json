@@ -4,7 +4,7 @@
   "shortName": "Toyohashi Tech, TUT",
   "web": "https://tut.ac.jp",
   "founded": "1976",
-  "approximatePopulaton": 2059,
+  "approximatePopulation": 2059,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1849846"
 }

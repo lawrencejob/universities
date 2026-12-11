@@ -1,0 +1,21 @@
+{
+  "id": "wageningen-university-and-research-centre",
+  "name": "Wageningen University and Research Centre",
+  "nameLocal": "Wageningen Universiteit",
+  "countryIsoAlpha3": "NLD",
+  "address": "Wageningen\n6708 PB",
+  "city": "geon:2745088",
+  "region": "eunuts3:NL221",
+  "coord": [
+    51.986366,
+    5.667998
+  ],
+  "founded": "1918",
+  "web": "http://www.wageningenur.nl/",
+  "references": [
+    "eter:NL0013",
+    "whed:IAU-021110"
+  ],
+  "approximatePopulation": 12896,
+  "shortName": "WU"
+}

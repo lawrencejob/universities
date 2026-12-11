@@ -1,0 +1,20 @@
+{
+  "id": "uoasrw",
+  "name": "University of Applied Sciences Ravensburg-Weingarten",
+  "nameLocal": "Hochschule Ravensburg-Weingarten",
+  "countryIsoAlpha3": "DEU",
+  "address": "Weingarten\n88250",
+  "city": "geon:2812204",
+  "region": "eunuts3:DE148",
+  "coord": [
+    47.811493,
+    9.648973
+  ],
+  "founded": "1964",
+  "web": "http://www.hs-weingarten.de",
+  "references": [
+    "eter:DE0199",
+    "ror:https://ror.org/00s4rmz74"
+  ],
+  "approximatePopulation": 3784
+}

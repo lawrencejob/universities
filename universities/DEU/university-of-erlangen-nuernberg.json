@@ -1,0 +1,46 @@
+{
+  "id": "university-of-erlangen-nuernberg",
+  "name": "University of Erlangen-Nürnberg",
+  "nameLocal": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Erlangen\n91054",
+  "city": "geon:2929567",
+  "region": "eunuts3:DE252",
+  "coord": [
+    49.597925,
+    11.004568
+  ],
+  "founded": "1743",
+  "web": "https://www.fau.eu/",
+  "references": [
+    "eter:DE0020",
+    "ror:https://ror.org/00f7hpc57",
+    "whed:IAU-006429",
+    "eualliance:INT6027"
+  ],
+  "approximatePopulation": 36720,
+  "shortName": "FAU",
+  "campuses": [
+    {
+      "id": "erlangen",
+      "type": "primary",
+      "name": "Erlangen",
+      "city": "geon:2929567",
+      "coord": [
+        49.597925,
+        11.004568
+      ],
+      "region": "eunuts3:DE252"
+    },
+    {
+      "id": "nuremberg",
+      "name": "Nuremberg",
+      "city": "geon:2861650",
+      "region": "eunuts3:DE254",
+      "coord": [
+        49.458598,
+        11.086071
+      ]
+    }
+  ]
+}

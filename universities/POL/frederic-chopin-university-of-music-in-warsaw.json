@@ -1,0 +1,45 @@
+{
+  "id": "frederic-chopin-university-of-music-in-warsaw",
+  "name": "The Frederic Chopin University of Music in Warsaw",
+  "nameLocal": "Uniwersytet Muzyczny Fryderyka Chopina",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n00-368",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.235703,
+    21.022295
+  ],
+  "founded": "1810",
+  "web": "http://www.chopin.edu.pl",
+  "references": [
+    "eter:PL0200",
+    "ror:https://ror.org/029xngd29",
+    "whed:IAU-020727"
+  ],
+  "approximatePopulation": 1069,
+  "shortName": "UMFC",
+  "campuses": [
+    {
+      "id": "warszawa",
+      "type": "primary",
+      "name": "Warszawa",
+      "city": "geon:756135",
+      "coord": [
+        52.235703,
+        21.022295
+      ],
+      "region": "eunuts3:PL911"
+    },
+    {
+      "id": "bialystok",
+      "name": "Białystok",
+      "city": "geon:776069",
+      "region": "eunuts3:PL841",
+      "coord": [
+        53.109539,
+        23.147525
+      ]
+    }
+  ]
+}

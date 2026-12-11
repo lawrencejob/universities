@@ -1,0 +1,19 @@
+{
+  "id": "seminole-state-college-of-florida",
+  "countryIsoAlpha3": "USA",
+  "name": "Seminole State College of Florida",
+  "address": "100 Weldon Blvd\nSanford\nFL\n32773-6199",
+  "city": "geon:4172086",
+  "coord": [
+    28.745482,
+    -81.308003
+  ],
+  "alternativeNames": [
+    "Seminole State"
+  ],
+  "web": "https://www.seminolestate.edu/",
+  "references": [
+    "usunitid:137209",
+    "opeid:00152000"
+  ]
+}

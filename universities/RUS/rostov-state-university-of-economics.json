@@ -4,7 +4,7 @@
   "shortName": "RSUE",
   "web": "https://en.rsue.ru",
   "founded": "1931",
-  "approximatePopulaton": 19255,
+  "approximatePopulation": 19255,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:501175"
 }

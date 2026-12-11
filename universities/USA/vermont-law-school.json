@@ -1,0 +1,19 @@
+{
+  "id": "vermont-law-school",
+  "countryIsoAlpha3": "USA",
+  "name": "Vermont Law School",
+  "address": "164 Chelsea Street\nSouth Royalton\nVT\n05068-0096",
+  "city": "South Royalton",
+  "coord": [
+    43.821406,
+    -72.520919
+  ],
+  "alternativeNames": [
+    "VLS"
+  ],
+  "web": "www.vermontlaw.edu/",
+  "references": [
+    "usunitid:231147",
+    "opeid:01193400"
+  ]
+}

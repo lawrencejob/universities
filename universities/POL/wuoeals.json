@@ -1,0 +1,21 @@
+{
+  "id": "wuoeals",
+  "name": "Wrocław University of Environmental And Life Sciences",
+  "nameLocal": "Uniwersytet Przyrodniczy we Wrocławiu",
+  "countryIsoAlpha3": "POL",
+  "address": "Wrocław\n50-375",
+  "city": "geon:3081368",
+  "region": "eunuts3:PL514",
+  "coord": [
+    51.111411,
+    17.064165
+  ],
+  "founded": "1951",
+  "web": "http://www.up.wroc.pl",
+  "references": [
+    "eter:PL0205",
+    "ror:https://ror.org/05cs8k179",
+    "whed:IAU-020734"
+  ],
+  "approximatePopulation": 8188
+}

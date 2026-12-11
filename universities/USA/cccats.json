@@ -1,0 +1,19 @@
+{
+  "id": "cccats",
+  "countryIsoAlpha3": "USA",
+  "name": "Charlotte Christian College and Theological Seminary",
+  "address": "7520 East Independence Blvd, Suite 100\nCharlotte\nNC\n28227-9446",
+  "city": "geon:4460243",
+  "coord": [
+    35.159664,
+    -80.737194
+  ],
+  "alternativeNames": [
+    "CCCTS"
+  ],
+  "web": "www.charlottechristian.edu/",
+  "references": [
+    "usunitid:444778",
+    "opeid:03827300"
+  ]
+}

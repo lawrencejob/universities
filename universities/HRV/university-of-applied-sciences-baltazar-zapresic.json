@@ -1,0 +1,21 @@
+{
+  "id": "university-of-applied-sciences-baltazar-zapresic",
+  "name": "University of Applied Sciences Baltazar Zaprešić",
+  "nameLocal": "Veleučilište s pravom javnosti BALTAZAR ZAPREŠIĆ",
+  "countryIsoAlpha3": "HRV",
+  "address": "Zaprešić\n10290",
+  "city": "geon:3186886",
+  "region": "eunuts3:HR065",
+  "coord": [
+    45.865363,
+    15.80077
+  ],
+  "founded": "2001",
+  "web": "https://www.bak.hr/en",
+  "references": [
+    "eter:HR0028",
+    "ror:https://ror.org/01k6gm036",
+    "whed:IAU-020932"
+  ],
+  "approximatePopulation": 1826
+}

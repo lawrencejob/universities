@@ -1,0 +1,16 @@
+{
+  "id": "austin-community-college-district",
+  "countryIsoAlpha3": "USA",
+  "name": "Austin Community College District",
+  "address": "5930 Middle Fiskville Rd\nAustin\nTX\n78752",
+  "city": "geon:4671654",
+  "coord": [
+    30.322744,
+    -97.712505
+  ],
+  "web": "www.austincc.edu/",
+  "references": [
+    "usunitid:222992",
+    "opeid:01201500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "desales-university",
+  "countryIsoAlpha3": "USA",
+  "name": "DeSales University",
+  "address": "2755 Station Avenue\nCenter Valley\nPA\n18034-9568",
+  "city": "geon:5178127",
+  "coord": [
+    40.539091,
+    -75.375608
+  ],
+  "web": "www.desales.edu/",
+  "references": [
+    "usunitid:210739",
+    "opeid:00398600"
+  ]
+}

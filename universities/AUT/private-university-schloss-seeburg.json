@@ -1,0 +1,21 @@
+{
+  "id": "private-university-schloss-seeburg",
+  "name": "Private University Schloss Seeburg",
+  "nameLocal": "Privatuniversität Schloss Seeburg",
+  "countryIsoAlpha3": "AUT",
+  "address": "Seekirchen am Wallersee\n5201",
+  "city": "geon:2766824",
+  "region": "eunuts3:AT323",
+  "coord": [
+    47.903196,
+    13.136132
+  ],
+  "founded": "2007",
+  "web": "http://www.uni-seeburg.at/",
+  "references": [
+    "eter:AT0034",
+    "ror:https://ror.org/01pmm8272",
+    "whed:IAU-023179"
+  ],
+  "approximatePopulation": 951
+}

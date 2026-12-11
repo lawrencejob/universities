@@ -1,0 +1,16 @@
+{
+  "id": "florida-memorial-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida Memorial University",
+  "address": "15800 NW 42 Avenue\nMiami Gardens\nFL\n33054-6199",
+  "city": "geon:4164167",
+  "coord": [
+    25.918278,
+    -80.270753
+  ],
+  "web": "www.fmuniv.edu/",
+  "references": [
+    "usunitid:133979",
+    "opeid:00148600"
+  ]
+}

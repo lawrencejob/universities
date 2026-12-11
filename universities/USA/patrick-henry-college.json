@@ -1,0 +1,19 @@
+{
+  "id": "patrick-henry-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Patrick Henry College",
+  "address": "10 Patrick Henry Circle\nPurcellville\nVA\n20132",
+  "city": "geon:4780641",
+  "coord": [
+    39.138687,
+    -77.690939
+  ],
+  "alternativeNames": [
+    "PHC"
+  ],
+  "web": "https://www.phc.edu/",
+  "references": [
+    "usunitid:451927",
+    "opeid:03951300"
+  ]
+}

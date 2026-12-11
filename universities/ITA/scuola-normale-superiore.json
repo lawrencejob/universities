@@ -1,0 +1,46 @@
+{
+  "id": "scuola-normale-superiore",
+  "name": "Scuola Normale Superiore",
+  "nameLocal": "Scuola Normale Superiore di PISA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pisa\n56126",
+  "city": "geon:3170647",
+  "region": "eunuts3:ITI17",
+  "coord": [
+    43.719607,
+    10.400331
+  ],
+  "founded": "1810",
+  "web": "http://www.sns.it",
+  "references": [
+    "eter:IT0057",
+    "ror:https://ror.org/03aydme10",
+    "whed:IAU-014588",
+    "eualliance:INT6027"
+  ],
+  "approximatePopulation": 0,
+  "shortName": "SNS",
+  "campuses": [
+    {
+      "id": "pisa",
+      "type": "primary",
+      "name": "Pisa",
+      "city": "geon:3170647",
+      "coord": [
+        43.719607,
+        10.400331
+      ],
+      "region": "eunuts3:ITI17"
+    },
+    {
+      "id": "firenze",
+      "name": "Firenze",
+      "city": "geon:3176959",
+      "region": "eunuts3:ITI14",
+      "coord": [
+        43.77126,
+        11.251721
+      ]
+    }
+  ]
+}

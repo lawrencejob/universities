@@ -1,0 +1,22 @@
+{
+  "id": "university-of-sassari",
+  "name": "University of Sassari",
+  "nameLocal": "Università degli Studi di SASSARI",
+  "countryIsoAlpha3": "ITA",
+  "address": "Sassari\n07100",
+  "city": "geon:3167096",
+  "region": "eunuts3:ITG2D",
+  "coord": [
+    40.724908,
+    8.559827
+  ],
+  "founded": "1617",
+  "web": "http://www.uniss.it",
+  "references": [
+    "eter:IT0078",
+    "ror:https://ror.org/01bnjbv91",
+    "whed:IAU-018797"
+  ],
+  "approximatePopulation": 13851,
+  "shortName": "UNISS"
+}

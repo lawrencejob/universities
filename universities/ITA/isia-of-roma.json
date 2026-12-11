@@ -1,0 +1,43 @@
+{
+  "id": "isia-of-roma",
+  "name": "ISIA of Roma",
+  "nameLocal": "Istituto Superiore per le Industrie Artistiche (ISIA) di ROMA",
+  "countryIsoAlpha3": "ITA",
+  "address": "Rome\n00186",
+  "city": "geon:3169070",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.900107,
+    12.476282
+  ],
+  "founded": "1973",
+  "web": "http://www.isiaroma.it/",
+  "references": [
+    "eter:IT0219",
+    "ror:https://ror.org/051x4k077"
+  ],
+  "approximatePopulation": 345,
+  "campuses": [
+    {
+      "id": "rome",
+      "type": "primary",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "coord": [
+        41.900107,
+        12.476282
+      ],
+      "region": "eunuts3:ITI43"
+    },
+    {
+      "id": "pordenone",
+      "name": "Pordenone",
+      "city": "geon:3170147",
+      "region": "eunuts3:ITH41",
+      "coord": [
+        45.951423,
+        12.680182
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cuny-john-jay-college-of-criminal-justice",
+  "countryIsoAlpha3": "USA",
+  "name": "CUNY John Jay College of Criminal Justice",
+  "address": "524 W 59th St\nNew York\nNY\n10019",
+  "city": "geon:5128581",
+  "coord": [
+    40.770351,
+    -73.98841
+  ],
+  "alternativeNames": [
+    "John Jay",
+    "John Jay College of Criminal Justice"
+  ],
+  "web": "www.jjay.cuny.edu/",
+  "system": "city-university-of-new-york-136010",
+  "references": [
+    "usunitid:190600",
+    "opeid:00269300"
+  ]
+}

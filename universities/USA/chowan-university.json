@@ -1,0 +1,16 @@
+{
+  "id": "chowan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Chowan University",
+  "address": "One University Place\nMurfreesboro\nNC\n27855",
+  "city": "Murfreesboro",
+  "coord": [
+    36.436258,
+    -77.099141
+  ],
+  "web": "https://www.chowan.edu/",
+  "references": [
+    "usunitid:198303",
+    "opeid:00291600"
+  ]
+}

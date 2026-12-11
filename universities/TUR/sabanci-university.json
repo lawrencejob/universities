@@ -1,23 +1,21 @@
 {
   "id": "sabanci-university",
-  "name": "Sabanci University",
-  "shortName": "SU",
-  "web": "https://sabanciuniv.edu",
-  "founded": "1994",
-  "approximatePopulaton": 3687,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.89241,
-    29.37721
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "Sabancı University",
+  "nameLocal": "Sabancı Üniversitesi",
   "countryIsoAlpha3": "TUR",
-  "nearestCity": "Istanbul",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "İstanbul\n34956",
+  "city": "geon:745044",
+  "region": "eunuts3:TR100",
+  "coord": [
+    40.890052,
+    29.37466
+  ],
+  "founded": "1994",
+  "web": "https://www.sabanciuniv.edu/en",
+  "references": [
+    "eter:TR0151",
+    "ror:https://ror.org/049asqa32",
+    "whed:IAU-014174"
+  ],
+  "approximatePopulation": 4933
 }

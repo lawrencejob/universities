@@ -1,0 +1,19 @@
+{
+  "id": "aultman-college-of-nursing-and-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Aultman College of Nursing and Health Sciences",
+  "address": "2600 6th St SW\nCanton\nOH\n44710-1797",
+  "city": "geon:5149222",
+  "coord": [
+    40.796186,
+    -81.404053
+  ],
+  "alternativeNames": [
+    "Aultman College"
+  ],
+  "web": "https://www.aultmancollege.edu/",
+  "references": [
+    "usunitid:201177",
+    "opeid:00648700"
+  ]
+}

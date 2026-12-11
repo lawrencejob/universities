@@ -1,0 +1,19 @@
+{
+  "id": "adventhealth-university",
+  "countryIsoAlpha3": "USA",
+  "name": "AdventHealth University",
+  "address": "671 Winyah Drive\nOrlando\nFL\n32803",
+  "city": "geon:4167147",
+  "coord": [
+    28.576142,
+    -81.367687
+  ],
+  "alternativeNames": [
+    "Florida Hospital College"
+  ],
+  "web": "www.ahu.edu/",
+  "references": [
+    "usunitid:133872",
+    "opeid:03115500"
+  ]
+}

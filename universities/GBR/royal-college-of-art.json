@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "royal-college-of-art",
   "countryIsoAlpha3": "GBR",
   "name": "Royal College of Art (The)",
@@ -6,9 +7,40 @@
     51.501354,
     -0.178473
   ],
-  "city": "london",
+  "city": "geon:2643743",
   "address": "Kensington Gore\nLondon\nSW7 2EU\nUnited Kingdom",
   "email": "info@rca.ac.uk",
-  "UKPRN": "10007777",
-  "web": "https://www.rca.ac.uk/"
+  "web": "https://www.rca.ac.uk/",
+  "campuses": [
+    {
+      "id": "battersea",
+      "city": "geon:2643743",
+      "name": "Battersea",
+      "coord": [
+        51.4793,
+        -0.1702
+      ]
+    },
+    {
+      "id": "kensington",
+      "city": "geon:2643743",
+      "name": "Kensington",
+      "coord": [
+        51.5011,
+        -0.1792
+      ]
+    },
+    {
+      "id": "white-city",
+      "city": "geon:2643743",
+      "name": "White City",
+      "coord": [
+        51.5131,
+        -0.2286
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10007777"
+  ]
 }

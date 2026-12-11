@@ -1,0 +1,16 @@
+{
+  "id": "austin-presbyterian-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Austin Presbyterian Theological Seminary",
+  "address": "100 E 27th St\nAustin\nTX\n78705-5711",
+  "city": "geon:4671654",
+  "coord": [
+    30.29201,
+    -97.736958
+  ],
+  "web": "https://www.austinseminary.edu/",
+  "references": [
+    "usunitid:223001",
+    "opeid:00354400"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "isparta-university-of-applied-sciences",
+  "name": "Isparta University of Applied Sciences",
+  "nameLocal": "Isparta Uygulamalı Bilimler Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Isparta\n32200",
+  "city": "geon:311073",
+  "region": "eunuts3:TR612",
+  "coord": [
+    37.77953303,
+    30.54929852
+  ],
+  "founded": "2018",
+  "web": "https://isparta.edu.tr/",
+  "references": [
+    "eter:TR0213",
+    "ror:https://ror.org/02hmy9x20"
+  ],
+  "approximatePopulation": 25207
+}

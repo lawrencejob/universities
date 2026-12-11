@@ -1,23 +1,132 @@
 {
   "id": "technical-university-of-munich",
   "name": "Technical University of Munich",
-  "shortName": "TUM",
-  "web": "https://tum.de",
-  "founded": "1868",
-  "approximatePopulaton": 32377,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    48.14967,
-    11.56789
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Technische Universität München",
   "countryIsoAlpha3": "DEU",
-  "nearestCity": "Munich",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Munich\n80333",
+  "city": "geon:2867714",
+  "region": "eunuts3:DE212",
+  "coord": [
+    48.148677,
+    11.568449
+  ],
+  "founded": "1868",
+  "web": "https://www.tum.de/",
+  "references": [
+    "eter:DE0022",
+    "ror:https://ror.org/02kkvpp62",
+    "whed:IAU-016255",
+    "eualliance:INT6035"
+  ],
+  "approximatePopulation": 41746,
+  "shortName": "TUM",
+  "campuses": [
+    {
+      "id": "munich",
+      "type": "primary",
+      "name": "Munich",
+      "city": "geon:2867714",
+      "coord": [
+        48.148677,
+        11.568449
+      ],
+      "region": "eunuts3:DE212"
+    },
+    {
+      "id": "garching-bei-muenchen",
+      "name": "Garching bei München",
+      "city": "geon:2922582",
+      "region": "eunuts3:DE21H",
+      "coord": [
+        48.264859,
+        11.668882
+      ]
+    },
+    {
+      "id": "freising",
+      "name": "Freising",
+      "city": "geon:2925034",
+      "region": "eunuts3:DE21B",
+      "coord": [
+        48.395103,
+        11.728631
+      ]
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "city": "geon:1880252",
+      "region": "eunuts3:a",
+      "country": "SGP",
+      "coord": [
+        1.307827,
+        103.777893
+      ]
+    },
+    {
+      "id": "beijing",
+      "name": "Beijing",
+      "city": "geon:1816670",
+      "country": "CHN",
+      "region": "eunuts3:a",
+      "coord": [
+        39.982339,
+        116.353643
+      ]
+    },
+    {
+      "id": "mumbai",
+      "name": "Mumbai",
+      "city": "geon:1275339",
+      "country": "IND",
+      "region": "eunuts3:a",
+      "coord": [
+        18.916435,
+        72.81708
+      ]
+    },
+    {
+      "id": "cairo",
+      "name": "Cairo",
+      "city": "geon:360630",
+      "country": "EGY",
+      "region": "eunuts3:a",
+      "coord": [
+        30.060906,
+        31.219485
+      ]
+    },
+    {
+      "id": "sao-paulo",
+      "name": "São Paulo",
+      "city": "geon:3448439",
+      "country": "BRA",
+      "region": "eunuts3:a",
+      "coord": [
+        -23.631418,
+        -46.709289
+      ]
+    },
+    {
+      "id": "san-francisco",
+      "name": "San Francisco",
+      "city": "geon:5391959",
+      "country": "USA",
+      "region": "eunuts3:a",
+      "coord": [
+        37.790421,
+        -122.402511
+      ]
+    },
+    {
+      "id": "straubing",
+      "name": "Straubing",
+      "city": "geon:2826099",
+      "region": "eunuts3:DE223",
+      "coord": [
+        48.884425,
+        12.582995
+      ]
+    }
+  ]
 }

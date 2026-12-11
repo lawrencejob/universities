@@ -1,0 +1,16 @@
+{
+  "id": "mount-aloysius-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Mount Aloysius College",
+  "address": "7373 Admiral Peary Hwy\nCresson\nPA\n16630-1999",
+  "city": "Cresson",
+  "coord": [
+    40.459679,
+    -78.600898
+  ],
+  "web": "www.mtaloy.edu/",
+  "references": [
+    "usunitid:214166",
+    "opeid:00330200"
+  ]
+}

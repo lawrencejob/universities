@@ -1,0 +1,20 @@
+{
+  "id": "columbus-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Columbus State University",
+  "address": "4225 University Ave\nColumbus\nGA\n31907-5645",
+  "city": "geon:4188985",
+  "coord": [
+    32.50096,
+    -84.94106
+  ],
+  "alternativeNames": [
+    "CSU, Columbus State"
+  ],
+  "web": "www.columbusstate.edu/",
+  "system": "university-system-of-georgia-113020",
+  "references": [
+    "usunitid:139366",
+    "opeid:00156100"
+  ]
+}

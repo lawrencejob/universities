@@ -1,0 +1,65 @@
+{
+  "id": "cardenal-herrera-ceu-university",
+  "name": "Cardenal Herrera-CEU University",
+  "nameLocal": "Universidad Cardenal Herrera-CEU",
+  "countryIsoAlpha3": "ESP",
+  "address": "Alfara del Patriarca\n46115",
+  "city": "geon:2509954",
+  "region": "eunuts3:ES523",
+  "coord": [
+    39.547303,
+    -0.386832
+  ],
+  "founded": "1970",
+  "web": "http://www.uchceu.es",
+  "references": [
+    "eter:ES0053",
+    "ror:https://ror.org/01tnh0829",
+    "whed:IAU-017265"
+  ],
+  "approximatePopulation": 9324,
+  "shortName": "UCH",
+  "campuses": [
+    {
+      "id": "alfara-del-patriarca",
+      "type": "primary",
+      "name": "Alfara del Patriarca",
+      "city": "geon:2509954",
+      "coord": [
+        39.547303,
+        -0.386832
+      ],
+      "region": "eunuts3:ES523"
+    },
+    {
+      "id": "alicante",
+      "name": "Alicante",
+      "city": "geon:2521978",
+      "region": "eunuts3:ES521",
+      "coord": [
+        38.342433,
+        -0.4898
+      ]
+    },
+    {
+      "id": "castello-de-la-plana",
+      "name": "Castelló de la Plana",
+      "city": "geon:2519752",
+      "region": "eunuts3:ES522",
+      "coord": [
+        39.977625,
+        -0.075377
+      ]
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "city": "geon:3117735",
+      "region": "eunuts3:ES300",
+      "coord": [
+        40.442185,
+        -3.718561
+      ]
+    }
+  ]
+}

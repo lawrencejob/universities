@@ -1,0 +1,22 @@
+{
+  "id": "san-pablo-ceu-university",
+  "name": "San Pablo-CEU University",
+  "nameLocal": "Universidad San Pablo-CEU",
+  "countryIsoAlpha3": "ESP",
+  "address": "Madrid\n28003",
+  "city": "geon:3117735",
+  "region": "eunuts3:ES300",
+  "coord": [
+    40.443772,
+    -3.717395
+  ],
+  "founded": "1993",
+  "web": "http://www.uspceu.es",
+  "references": [
+    "eter:ES0071",
+    "ror:https://ror.org/00tvate34",
+    "whed:IAU-017349"
+  ],
+  "approximatePopulation": 8825,
+  "shortName": "UCEU"
+}

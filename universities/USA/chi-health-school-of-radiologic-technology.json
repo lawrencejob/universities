@@ -1,0 +1,20 @@
+{
+  "id": "chi-health-school-of-radiologic-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "CHI Health School of Radiologic Technology",
+  "address": "6901 North 72nd St\nOmaha\nNE\n68122",
+  "city": "geon:5074472",
+  "coord": [
+    41.32206,
+    -96.020431
+  ],
+  "alternativeNames": [
+    "Alegent Creighton Health School of Radiologic Technology  Bergan Mercy School of Radiologic Technology  Immanuel Medical Center School of Radiologic Technology  Emmanuel Medical Center School of Radiologic Technology"
+  ],
+  "web": "www.chihealth.com/school-of-radiologic-technology",
+  "system": "alegent-health-200040",
+  "references": [
+    "usunitid:181145",
+    "opeid:00849200"
+  ]
+}

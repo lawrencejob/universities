@@ -1,0 +1,22 @@
+{
+  "id": "tischner-european-university-in-cracow",
+  "name": "Tischner European University in Cracow",
+  "nameLocal": "Wyższa Szkoła Europejska im. Ks. Józefa Tischnera w Krakowie",
+  "countryIsoAlpha3": "POL",
+  "address": "Kraków\n31-033",
+  "city": "geon:3094802",
+  "region": "eunuts3:PL213",
+  "coord": [
+    50.061899,
+    19.94482
+  ],
+  "founded": "2003",
+  "web": "http://www.wse.krakow.pl/",
+  "references": [
+    "eter:PL0285",
+    "ror:https://ror.org/04489kh59",
+    "whed:IAU-021420"
+  ],
+  "approximatePopulation": 1686,
+  "shortName": "WSE"
+}

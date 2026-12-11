@@ -1,0 +1,22 @@
+{
+  "id": "vaud-university-of-teacher-education",
+  "name": "Vaud University of Teacher Education",
+  "nameLocal": "Haute école pédagogique du Canton de Vaud",
+  "countryIsoAlpha3": "CHE",
+  "address": "Lausanne\n1014",
+  "city": "geon:2659994",
+  "region": "eunuts3:CH011",
+  "coord": [
+    46.512857,
+    6.621594
+  ],
+  "founded": "2001",
+  "web": "http://www.hepl.ch",
+  "references": [
+    "eter:CH0021",
+    "ror:https://ror.org/01bvm0h13",
+    "whed:IAU-007089"
+  ],
+  "approximatePopulation": 2448,
+  "shortName": "HEP Vaud"
+}

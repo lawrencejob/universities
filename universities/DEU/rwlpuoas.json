@@ -1,0 +1,22 @@
+{
+  "id": "rwlpuoas",
+  "name": "Rheinland-Westfalen-Lippe Protestant University of Applied Sciences",
+  "nameLocal": "Evangelische Hochschule Rheinland-Westfalen-Lippe",
+  "countryIsoAlpha3": "DEU",
+  "address": "Bochum\n44803",
+  "city": "geon:2947416",
+  "region": "eunuts3:DEA51",
+  "coord": [
+    51.473786,
+    7.253031
+  ],
+  "founded": "1971",
+  "web": "https://www.evh-bochum.de/welcome.html",
+  "references": [
+    "eter:DE0334",
+    "ror:https://ror.org/03vz3qc29",
+    "whed:IAU-004886"
+  ],
+  "approximatePopulation": 2603,
+  "shortName": "EvH RWL"
+}

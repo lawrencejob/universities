@@ -1,0 +1,19 @@
+{
+  "id": "lake-sumter-state-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Lake-Sumter State College",
+  "address": "9501 US Hwy 441\nLeesburg\nFL\n34788-8751",
+  "city": "Leesburg",
+  "coord": [
+    28.828649,
+    -81.797193
+  ],
+  "alternativeNames": [
+    "LSSC"
+  ],
+  "web": "www.lssc.edu/",
+  "references": [
+    "usunitid:135188",
+    "opeid:00150200"
+  ]
+}

@@ -1,23 +1,16 @@
 {
   "id": "lehigh-university",
-  "name": "Lehigh University",
-  "shortName": "Lehigh",
-  "web": "https://lehigh.edu",
-  "founded": "1865",
-  "approximatePopulaton": 6545,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    40.60679,
-    -75.3782
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Bethlehem, PA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Lehigh University",
+  "address": "27 Memorial Drive West\nBethlehem\nPA\n18015",
+  "city": "geon:5180225",
+  "coord": [
+    40.606822,
+    -75.380236
+  ],
+  "web": "www.lehigh.edu/",
+  "references": [
+    "usunitid:213543",
+    "opeid:00328900"
+  ]
 }

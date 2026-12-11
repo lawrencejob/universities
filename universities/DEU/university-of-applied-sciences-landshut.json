@@ -1,0 +1,22 @@
+{
+  "id": "university-of-applied-sciences-landshut",
+  "name": "University of Applied Sciences Landshut",
+  "nameLocal": "Hochschule für angewandte Wissenschaften Landshut",
+  "countryIsoAlpha3": "DEU",
+  "address": "Landshut\n84036",
+  "city": "geon:2881485",
+  "region": "eunuts3:DE221",
+  "coord": [
+    48.556237,
+    12.198522
+  ],
+  "founded": "1978",
+  "web": "https://www.haw-landshut.de/",
+  "references": [
+    "eter:DE0230",
+    "ror:https://ror.org/056z5bx32",
+    "whed:IAU-007442"
+  ],
+  "approximatePopulation": 4490,
+  "shortName": "HAW Landshut"
+}

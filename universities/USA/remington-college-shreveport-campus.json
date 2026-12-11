@@ -1,0 +1,17 @@
+{
+  "id": "remington-college-shreveport-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Remington College-Shreveport Campus",
+  "address": "2106 Bert Kouns Industrial Loop\nShreveport\nLA\n71101",
+  "city": "geon:4341513",
+  "coord": [
+    32.403166,
+    -93.793578
+  ],
+  "web": "https://www.remingtoncollege.edu/locations/shreveport/",
+  "system": "remington-college-inc-201170",
+  "references": [
+    "usunitid:451866",
+    "opeid:03026513"
+  ]
+}

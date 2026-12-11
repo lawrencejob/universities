@@ -1,0 +1,17 @@
+{
+  "id": "tsbavcolav",
+  "countryIsoAlpha3": "USA",
+  "name": "The Santa Barbara and Ventura Colleges of Law at Ventura",
+  "address": "4475 Market St\nVentura\nCA\n93003",
+  "city": "geon:5405878",
+  "coord": [
+    34.25747,
+    -119.232988
+  ],
+  "web": "https://www.collegesoflaw.edu/",
+  "system": "tsbavcol-201490",
+  "references": [
+    "usunitid:125037",
+    "opeid:04250100"
+  ]
+}

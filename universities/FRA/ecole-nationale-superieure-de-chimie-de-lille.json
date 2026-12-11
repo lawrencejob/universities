@@ -1,0 +1,20 @@
+{
+  "id": "ecole-nationale-superieure-de-chimie-de-lille",
+  "name": "École nationale supérieure de chimie de Lille",
+  "nameLocal": "École nationale supérieure de chimie de Lille",
+  "countryIsoAlpha3": "FRA",
+  "address": "Villeneuve-d'Ascq\n59652",
+  "city": "geon:2998324",
+  "region": "eunuts3:FRE11",
+  "coord": [
+    50.6095221001,
+    3.13711007597
+  ],
+  "founded": "1894",
+  "web": "http://www.ensc-lille.fr/",
+  "references": [
+    "eter:FR0112",
+    "ror:https://ror.org/041yg4h55"
+  ],
+  "shortName": "ENS Chimie Lille"
+}

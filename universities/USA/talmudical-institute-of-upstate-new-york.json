@@ -1,0 +1,16 @@
+{
+  "id": "talmudical-institute-of-upstate-new-york",
+  "countryIsoAlpha3": "USA",
+  "name": "Talmudical Institute of Upstate New York",
+  "address": "769 Park Ave\nRochester\nNY\n14607-3046",
+  "city": "geon:5134086",
+  "coord": [
+    43.147062,
+    -77.574943
+  ],
+  "web": "https://www.tiuny.org/",
+  "references": [
+    "usunitid:196440",
+    "opeid:02550600"
+  ]
+}

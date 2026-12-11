@@ -1,0 +1,17 @@
+{
+  "id": "ohio-university-chillicothe-campus",
+  "countryIsoAlpha3": "USA",
+  "name": "Ohio University-Chillicothe Campus",
+  "address": "101 University Drive\nChillicothe\nOH\n45601-0629",
+  "city": "geon:4828890",
+  "coord": [
+    39.329404,
+    -83.002175
+  ],
+  "web": "https://www.ohio.edu/chillicothe/",
+  "system": "ohio-university-139060",
+  "references": [
+    "usunitid:204820",
+    "opeid:00310005"
+  ]
+}

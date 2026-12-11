@@ -1,23 +1,20 @@
 {
   "id": "university-of-california-san-diego",
-  "name": "University of California, San Diego",
-  "shortName": "UC San Diego",
-  "web": "https://ucsd.edu",
-  "founded": "1960",
-  "approximatePopulaton": 33579,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    32.88011,
-    -117.23404
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "La Jolla, CA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of California-San Diego",
+  "address": "9500 Gilman Dr\nLa Jolla\nCA\n92093",
+  "city": "geon:5391811",
+  "coord": [
+    32.877749,
+    -117.235866
+  ],
+  "alternativeNames": [
+    "UCSD  UC San Diego"
+  ],
+  "web": "www.ucsd.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110680",
+    "opeid:00131700"
+  ]
 }

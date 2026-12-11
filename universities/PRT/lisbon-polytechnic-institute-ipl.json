@@ -1,0 +1,21 @@
+{
+  "id": "lisbon-polytechnic-institute-ipl",
+  "name": "Lisbon Polytechnic Institute (IPL)",
+  "nameLocal": "Instituto Politécnico de Lisboa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1549-020",
+  "city": "geon:2267057",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.74955,
+    -9.1933
+  ],
+  "founded": "1979",
+  "web": "http://www.ipl.pt",
+  "references": [
+    "eter:PT0023",
+    "ror:https://ror.org/04ea70f07",
+    "whed:IAU-008812"
+  ],
+  "approximatePopulation": 13759
+}

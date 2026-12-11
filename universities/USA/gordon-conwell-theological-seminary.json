@@ -1,0 +1,19 @@
+{
+  "id": "gordon-conwell-theological-seminary",
+  "countryIsoAlpha3": "USA",
+  "name": "Gordon-Conwell Theological Seminary",
+  "address": "130 Essex St\nSouth Hamilton\nMA\n01982",
+  "city": "geon:4930505",
+  "coord": [
+    42.613475,
+    -70.846387
+  ],
+  "alternativeNames": [
+    "GCTS/Gordon-Conwell Seminary/Gordon Cromwell Theological Seminary"
+  ],
+  "web": "www.gordonconwell.edu/",
+  "references": [
+    "usunitid:165945",
+    "opeid:00974700"
+  ]
+}

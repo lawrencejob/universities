@@ -1,0 +1,16 @@
+{
+  "id": "wade-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Wade College",
+  "address": "1950 N. Stemmons Freeway, Suite 4080 Dallas INFOMART\nDallas\nTX\n75207",
+  "city": "geon:4684888",
+  "coord": [
+    32.800854,
+    -96.819516
+  ],
+  "web": "https://www.wadecollege.edu/",
+  "references": [
+    "usunitid:226879",
+    "opeid:01013000"
+  ]
+}

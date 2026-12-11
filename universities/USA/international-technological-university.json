@@ -1,0 +1,19 @@
+{
+  "id": "international-technological-university",
+  "countryIsoAlpha3": "USA",
+  "name": "International Technological University",
+  "address": "3120 Scott Blvd\nSanta Clara\nCA\n95054",
+  "city": "geon:5393015",
+  "coord": [
+    37.377192,
+    -121.963426
+  ],
+  "alternativeNames": [
+    "ITU"
+  ],
+  "web": "https://www.itu.edu/",
+  "references": [
+    "usunitid:443128",
+    "opeid:03622300"
+  ]
+}

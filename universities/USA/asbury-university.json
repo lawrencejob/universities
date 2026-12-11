@@ -1,0 +1,19 @@
+{
+  "id": "asbury-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Asbury University",
+  "address": "1 Macklem Dr\nWilmore\nKY\n40390-1198",
+  "city": "geon:4313628",
+  "coord": [
+    37.862029,
+    -84.662606
+  ],
+  "alternativeNames": [
+    "Asbury College"
+  ],
+  "web": "https://www.asbury.edu/",
+  "references": [
+    "usunitid:156213",
+    "opeid:00195200"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "university-of-colorado-boulder",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Colorado Boulder",
+  "address": "Regent Drive at Broadway\nBoulder\nCO\n80309-0017",
+  "city": "geon:5574991",
+  "coord": [
+    40.008781,
+    -105.270823
+  ],
+  "alternativeNames": [
+    "U of Colorado",
+    "Univ of Colorado",
+    "University of Colorado",
+    "U of CO",
+    "Univ of CO",
+    "University of CO",
+    "Boulder",
+    "CU",
+    "CU-Boulder",
+    "UCB",
+    "CUB",
+    "Colorado",
+    "Colorado University",
+    "U of Colo",
+    "Univ of Colo",
+    "University of Colo",
+    "Colo",
+    "Buffs",
+    "Buffalos",
+    "Buffaloes",
+    "CU at Boulder",
+    "Golden Buffs",
+    "University of Colorado at Boulder"
+  ],
+  "web": "www.colorado.edu/",
+  "system": "university-of-colorado-108040",
+  "references": [
+    "usunitid:126614",
+    "opeid:00137000"
+  ]
+}

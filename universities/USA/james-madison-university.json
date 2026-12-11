@@ -1,0 +1,19 @@
+{
+  "id": "james-madison-university",
+  "countryIsoAlpha3": "USA",
+  "name": "James Madison University",
+  "address": "800 South Main Street\nHarrisonburg\nVA\n22807",
+  "city": "geon:4763231",
+  "coord": [
+    38.436311,
+    -78.870484
+  ],
+  "alternativeNames": [
+    "JMU"
+  ],
+  "web": "www.jmu.edu/",
+  "references": [
+    "usunitid:232423",
+    "opeid:00372100"
+  ]
+}

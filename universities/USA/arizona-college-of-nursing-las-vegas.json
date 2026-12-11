@@ -1,0 +1,16 @@
+{
+  "id": "arizona-college-of-nursing-las-vegas",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona College of Nursing-Las Vegas",
+  "address": "8363 West Sunset Road, Suite 200\nLas Vegas\nNV\n89113",
+  "city": "geon:5506956",
+  "coord": [
+    36.067353,
+    -115.274149
+  ],
+  "web": "https://www.arizonacollege.edu/",
+  "references": [
+    "usunitid:487375",
+    "opeid:03115002"
+  ]
+}

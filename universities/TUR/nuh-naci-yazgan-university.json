@@ -1,0 +1,22 @@
+{
+  "id": "nuh-naci-yazgan-university",
+  "name": "Nuh Naci Yazgan University",
+  "nameLocal": "Nuh Naci Yazgan Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Kayseri\n38100",
+  "city": "geon:308464",
+  "region": "eunuts3:TR721",
+  "coord": [
+    38.785694,
+    35.406275
+  ],
+  "founded": "2009",
+  "web": "https://www.nny.edu.tr/#",
+  "references": [
+    "eter:TR0147",
+    "ror:https://ror.org/030xrqd09",
+    "whed:IAU-012929"
+  ],
+  "approximatePopulation": 2534,
+  "shortName": "NYY"
+}

@@ -1,23 +1,16 @@
 {
   "id": "northwestern-university",
-  "name": "Northwestern University",
-  "shortName": "NU",
-  "web": "https://northwestern.edu",
-  "founded": "1851",
-  "approximatePopulaton": 17951,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    42.05646,
-    -87.67523
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Evanston, IL",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Northwestern University",
+  "address": "633 Clark St\nEvanston\nIL\n60208",
+  "city": "geon:4891382",
+  "coord": [
+    42.050356,
+    -87.679858
+  ],
+  "web": "www.northwestern.edu/",
+  "references": [
+    "usunitid:147767",
+    "opeid:00173900"
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "western-new-mexico-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western New Mexico University",
+  "address": "1000 W. College Ave\nSilver City\nNM\n88061",
+  "city": "geon:5491487",
+  "coord": [
+    32.7767,
+    -108.283284
+  ],
+  "web": "www.wnmu.edu/",
+  "references": [
+    "usunitid:188304",
+    "opeid:00266400"
+  ]
+}

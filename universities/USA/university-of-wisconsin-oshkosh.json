@@ -1,0 +1,17 @@
+{
+  "id": "university-of-wisconsin-oshkosh",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Wisconsin-Oshkosh",
+  "address": "800 Algoma Blvd\nOshkosh\nWI\n54901",
+  "city": "geon:5265838",
+  "coord": [
+    44.026206,
+    -88.549369
+  ],
+  "web": "https://www.uwosh.edu/",
+  "system": "university-of-wisconsin-system-155010",
+  "references": [
+    "usunitid:240365",
+    "opeid:00392000"
+  ]
+}

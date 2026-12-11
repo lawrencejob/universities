@@ -1,0 +1,21 @@
+{
+  "id": "state-police-college",
+  "name": "State Police College",
+  "nameLocal": "Valsts Policijas koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1006",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.995257,
+    24.178287
+  ],
+  "founded": "2006",
+  "web": "http://www.policijas.koledza.gov.lv",
+  "references": [
+    "eter:LV0052",
+    "ror:https://ror.org/04zkp0k73"
+  ],
+  "approximatePopulation": 393,
+  "shortName": "VPK"
+}

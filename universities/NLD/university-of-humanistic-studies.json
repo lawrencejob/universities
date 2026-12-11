@@ -1,0 +1,22 @@
+{
+  "id": "university-of-humanistic-studies",
+  "name": "University of Humanistic Studies",
+  "nameLocal": "Universiteit voor Humanistiek",
+  "countryIsoAlpha3": "NLD",
+  "address": "Utrecht\n3512 HD",
+  "city": "geon:2745912",
+  "region": "eunuts3:NL310",
+  "coord": [
+    52.091725,
+    5.1256
+  ],
+  "founded": "1989",
+  "web": "http://www.uvh.nl/",
+  "references": [
+    "eter:NL0015",
+    "ror:https://ror.org/04w5ec154",
+    "whed:IAU-023222"
+  ],
+  "approximatePopulation": 572,
+  "shortName": "UvH"
+}

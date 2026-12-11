@@ -1,0 +1,16 @@
+{
+  "id": "college-of-southern-idaho",
+  "countryIsoAlpha3": "USA",
+  "name": "College of Southern Idaho",
+  "address": "315 Falls Ave.\nTwin Falls\nID\n83301",
+  "city": "geon:5610810",
+  "coord": [
+    42.579837,
+    -114.473901
+  ],
+  "web": "www.csi.edu/",
+  "references": [
+    "usunitid:142559",
+    "opeid:00161900"
+  ]
+}

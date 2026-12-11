@@ -1,0 +1,19 @@
+{
+  "id": "california-institute-of-technology",
+  "countryIsoAlpha3": "USA",
+  "name": "California Institute of Technology",
+  "address": "1200 E California Blvd\nPasadena\nCA\n91125",
+  "city": "geon:5381396",
+  "coord": [
+    34.137349,
+    -118.125878
+  ],
+  "alternativeNames": [
+    "Caltech"
+  ],
+  "web": "www.caltech.edu/",
+  "references": [
+    "usunitid:110404",
+    "opeid:00113100"
+  ]
+}

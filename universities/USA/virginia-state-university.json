@@ -1,0 +1,19 @@
+{
+  "id": "virginia-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Virginia State University",
+  "address": "1 Hayden Drive\nPetersburg\nVA\n23806",
+  "city": "geon:4778626",
+  "coord": [
+    37.234692,
+    -77.419026
+  ],
+  "alternativeNames": [
+    "VSU"
+  ],
+  "web": "www.vsu.edu/",
+  "references": [
+    "usunitid:234155",
+    "opeid:00376400"
+  ]
+}

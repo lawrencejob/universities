@@ -1,0 +1,67 @@
+{
+  "id": "pontifical-university-antonianum",
+  "name": "Pontifical University Antonianum",
+  "nameLocal": "Pontificia Università Antonianum",
+  "countryIsoAlpha3": "VAT",
+  "address": "Rome\n00185",
+  "city": "geon:6691831",
+  "region": "eunuts3:ITI43",
+  "coord": [
+    41.889167,
+    12.504167
+  ],
+  "founded": "1890",
+  "web": "http://www.antonianum.eu",
+  "references": [
+    "eter:VA0001",
+    "ror:https://ror.org/059xffm27"
+  ],
+  "shortName": "Antonianum",
+  "campuses": [
+    {
+      "id": "rome",
+      "type": "primary",
+      "name": "Rome",
+      "city": "geon:3169070",
+      "country": "ITA",
+      "coord": [
+        41.889167,
+        12.504167
+      ],
+      "region": "eunuts3:ITI43"
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "city": "geon:281184",
+      "country": "ISR",
+      "region": "eunuts3:a",
+      "coord": [
+        31.783333333,
+        35.21666667
+      ]
+    },
+    {
+      "id": "murcia",
+      "name": "Murcia",
+      "city": "Murcia",
+      "country": "ESP",
+      "region": "eunuts3:ES620",
+      "coord": [
+        38.001,
+        -1.833333333333
+      ]
+    },
+    {
+      "id": "venezia",
+      "name": "Venezia",
+      "city": "geon:3164603",
+      "country": "ITA",
+      "region": "eunuts3:ITH35",
+      "coord": [
+        45.439722,
+        12.331944
+      ]
+    }
+  ]
+}

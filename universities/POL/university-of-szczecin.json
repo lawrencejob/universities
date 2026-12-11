@@ -1,0 +1,22 @@
+{
+  "id": "university-of-szczecin",
+  "name": "University of Szczecin",
+  "nameLocal": "Uniwersytet Szczeciński",
+  "countryIsoAlpha3": "POL",
+  "address": "Szczecin\n70-453",
+  "city": "geon:3083829",
+  "region": "eunuts3:PL424",
+  "coord": [
+    53.436505,
+    14.54472
+  ],
+  "founded": "1985",
+  "web": "http://usz.edu.pl/",
+  "references": [
+    "eter:PL0208",
+    "ror:https://ror.org/05vmz5070",
+    "whed:IAU-020737"
+  ],
+  "approximatePopulation": 11096,
+  "shortName": "US"
+}

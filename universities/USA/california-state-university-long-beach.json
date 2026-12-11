@@ -1,23 +1,20 @@
 {
   "id": "california-state-university-long-beach",
-  "name": "California State University, Long Beach",
-  "shortName": "CSULB / The Beach",
-  "web": "https://csulb.edu",
-  "founded": "1949",
-  "approximatePopulaton": 30440,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    33.78383,
-    -118.1141
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Long Beach, CA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "California State University-Long Beach",
+  "address": "1250 Bellflower Blvd\nLong Beach\nCA\n90840-0115",
+  "city": "geon:5367929",
+  "coord": [
+    33.782818,
+    -118.11204
+  ],
+  "alternativeNames": [
+    "Cal State Long Beach"
+  ],
+  "web": "www.csulb.edu/",
+  "system": "california-state-university-106020",
+  "references": [
+    "usunitid:110583",
+    "opeid:00113900"
+  ]
 }

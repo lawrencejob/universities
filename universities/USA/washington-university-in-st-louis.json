@@ -1,23 +1,19 @@
 {
   "id": "washington-university-in-st-louis",
-  "name": "Washington University in St. Louis",
-  "shortName": "Wash. U. / WUSTL",
-  "web": "https://nwustl.edu",
-  "founded": "1853",
-  "approximatePopulaton": 13984,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    38.64879,
-    -90.31074
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "St. Louis, MO",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Washington University in St Louis",
+  "address": "One Brookings Drive\nSaint Louis\nMO\n63130-4899",
+  "city": "geon:4407066",
+  "coord": [
+    38.647929,
+    -90.310604
+  ],
+  "alternativeNames": [
+    "WashU"
+  ],
+  "web": "www.wustl.edu/",
+  "references": [
+    "usunitid:179867",
+    "opeid:00252000"
+  ]
 }

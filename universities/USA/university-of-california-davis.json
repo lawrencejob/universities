@@ -1,23 +1,20 @@
 {
   "id": "university-of-california-davis",
-  "name": "University of California, Davis",
-  "shortName": "UC Davis",
-  "web": "https://ucdavis.edu",
-  "founded": "1959",
-  "approximatePopulaton": 39164,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    38.53825,
-    -121.76175
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Davis, CA",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "University of California-Davis",
+  "address": "One Shields Avenue\nDavis\nCA\n95616-8678",
+  "city": "geon:5341704",
+  "coord": [
+    38.539667,
+    -121.749567
+  ],
+  "alternativeNames": [
+    "UC Davis"
+  ],
+  "web": "ucdavis.edu/",
+  "system": "university-of-california-106080",
+  "references": [
+    "usunitid:110644",
+    "opeid:00131300"
+  ]
 }

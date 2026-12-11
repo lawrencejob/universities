@@ -1,0 +1,20 @@
+{
+  "id": "art-institute-of-atlanta",
+  "countryIsoAlpha3": "USA",
+  "name": "The Art Institute of Atlanta",
+  "address": "6600 Peachtree Dunwoody Rd., N.E., 100 Embassy Row\nAtlanta\nGA\n30328-1635",
+  "city": "geon:4180439",
+  "coord": [
+    33.936024,
+    -84.355252
+  ],
+  "alternativeNames": [
+    "Ai Atlanta"
+  ],
+  "web": "www.artinstitutes.edu/atlanta",
+  "system": "education-principle-foundation-301825",
+  "references": [
+    "usunitid:138813",
+    "opeid:00927000"
+  ]
+}

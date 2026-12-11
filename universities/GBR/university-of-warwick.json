@@ -4,14 +4,14 @@
   "shortName": "Warwick",
   "web": "https://www.warwick.ac.uk",
   "founded": "1965",
-  "approximatePopulaton": 22430,
+  "approximatePopulation": 22430,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     52.3792,
     -1.56143
   ],
-  "city": "coventry",
+  "city": "geon:2652221",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -23,5 +23,7 @@
   "campuses": [],
   "address": "University House\nKirby Corner Road\nCoventry\nCV4 8UW\nUnited Kingdom",
   "email": "",
-  "UKPRN": "10007163"
+  "references": [
+    "ukprn:10007163"
+  ]
 }

@@ -1,17 +1,18 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "durham-university",
   "name": "University of Durham",
   "shortName": "Durham",
   "web": "https://www.durham.ac.uk",
   "founded": "1832",
-  "approximatePopulaton": 17360,
+  "approximatePopulation": 17360,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
     54.76498,
     -1.57822
   ],
-  "city": "durham",
+  "city": "geon:2650628",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "GBR",
@@ -20,8 +21,30 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": [],
+  "campuses": [
+    {
+      "id": "queens-campus",
+      "name": "Queen's Campus",
+      "city": "geon:2642607",
+      "coord": [
+        54.562,
+        -1.302
+      ]
+    },
+    {
+      "id": "durham-city",
+      "name": "Durham City",
+      "city": "geon:2650628",
+      "type": "primary",
+      "coord": [
+        54.765,
+        -1.578
+      ]
+    }
+  ],
   "address": "The Palatine Centre\nStockton Road\nDurham\nCounty Durham\nDH1 3LE\nUnited Kingdom",
   "email": "university.secretary@durham.ac.uk",
-  "UKPRN": "10007143"
+  "references": [
+    "ukprn:10007143"
+  ]
 }

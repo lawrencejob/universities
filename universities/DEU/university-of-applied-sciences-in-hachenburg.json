@@ -1,0 +1,19 @@
+{
+  "id": "university-of-applied-sciences-in-hachenburg",
+  "name": "University of Applied Sciences in Hachenburg",
+  "nameLocal": "Hochschule der Deutschen Bundesbank Hachenburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hachenburg\n57627",
+  "city": "geon:2912921",
+  "region": "eunuts3:DEB1B",
+  "coord": [
+    50.661456,
+    7.825337
+  ],
+  "founded": "1976",
+  "web": "http://www.hochschule-bundesbank.de",
+  "references": [
+    "eter:DE0402"
+  ],
+  "approximatePopulation": 430
+}

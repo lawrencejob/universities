@@ -1,0 +1,19 @@
+{
+  "id": "northwest-nazarene-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Northwest Nazarene University",
+  "address": "623 S. University Blvd.\nNampa\nID\n83686-5897",
+  "city": "geon:5601933",
+  "coord": [
+    43.562411,
+    -116.565783
+  ],
+  "alternativeNames": [
+    "Northwest Nazarene University/Northwest Nazarene College/NNU/NNC/Northwest Nazarene University"
+  ],
+  "web": "https://www.nnu.edu/",
+  "references": [
+    "usunitid:142461",
+    "opeid:00162400"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "heidelberg-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Heidelberg University",
+  "address": "310 E Market St\nTiffin\nOH\n44883-2462",
+  "city": "geon:4509177",
+  "coord": [
+    41.114833,
+    -83.168387
+  ],
+  "alternativeNames": [
+    "Heidelburg College",
+    "Hiedelberg College",
+    "Hiedelburg College",
+    "Heidleberg College",
+    "Heidleburg College",
+    "The 'Berg",
+    "Heidelberg University",
+    "Hiedelberg University",
+    "Heidelburg University"
+  ],
+  "web": "https://www.heidelberg.edu/",
+  "references": [
+    "usunitid:203085",
+    "opeid:00304800"
+  ]
+}

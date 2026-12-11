@@ -1,0 +1,16 @@
+{
+  "id": "johnson-and-wales-university-north-miami",
+  "countryIsoAlpha3": "USA",
+  "name": "Johnson & Wales University-North Miami",
+  "address": "1701 NE 127th St\nNorth Miami\nFL\n33181",
+  "city": "geon:4164138",
+  "coord": [
+    25.894337,
+    -80.164797
+  ],
+  "web": "https://www.jwu.edu/campuses/north-miami/index.html",
+  "references": [
+    "usunitid:414823",
+    "opeid:00340403"
+  ]
+}

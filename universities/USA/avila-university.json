@@ -1,0 +1,16 @@
+{
+  "id": "avila-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Avila University",
+  "address": "11901 Wornall Rd\nKansas City\nMO\n64145-1698",
+  "city": "geon:4393217",
+  "coord": [
+    38.91339,
+    -94.591758
+  ],
+  "web": "https://www.avila.edu/",
+  "references": [
+    "usunitid:176628",
+    "opeid:00244900"
+  ]
+}

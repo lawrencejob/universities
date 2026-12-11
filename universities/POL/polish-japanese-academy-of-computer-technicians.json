@@ -1,0 +1,55 @@
+{
+  "id": "polish-japanese-academy-of-computer-technicians",
+  "name": "Polish-Japanese Academy of Computer Technicians",
+  "nameLocal": "Polsko-Japońska Akademia Technik Komputerowych",
+  "countryIsoAlpha3": "POL",
+  "address": "Warszawa\n02-008",
+  "city": "geon:756135",
+  "region": "eunuts3:PL911",
+  "coord": [
+    52.223913,
+    20.993951
+  ],
+  "founded": "1994",
+  "web": "http://www.pja.edu.pl/en/",
+  "references": [
+    "eter:PL0150",
+    "ror:https://ror.org/01v542j61",
+    "whed:IAU-013627"
+  ],
+  "approximatePopulation": 6520,
+  "shortName": "PJWSTK",
+  "campuses": [
+    {
+      "id": "warszawa",
+      "type": "primary",
+      "name": "Warszawa",
+      "city": "geon:756135",
+      "coord": [
+        52.223913,
+        20.993951
+      ],
+      "region": "eunuts3:PL911"
+    },
+    {
+      "id": "gdansk",
+      "name": "Gdańsk",
+      "city": "geon:3099434",
+      "region": "eunuts3:PL633",
+      "coord": [
+        54.331743,
+        18.633121
+      ]
+    },
+    {
+      "id": "bytom",
+      "name": "Bytom",
+      "city": "geon:3101950",
+      "region": "eunuts3:PL228",
+      "coord": [
+        50.353485,
+        18.917043
+      ]
+    }
+  ]
+}

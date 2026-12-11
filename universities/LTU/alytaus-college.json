@@ -1,0 +1,21 @@
+{
+  "id": "alytaus-college",
+  "name": "Alytaus College",
+  "nameLocal": "Alytaus kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Alytus\n62252",
+  "city": "geon:601084",
+  "region": "eunuts3:LT021",
+  "coord": [
+    54.400118,
+    24.067397
+  ],
+  "founded": "2000",
+  "web": "http://alytauskolegija.lt/en/",
+  "references": [
+    "eter:LT0027",
+    "ror:https://ror.org/00wf4k745"
+  ],
+  "approximatePopulation": null,
+  "shortName": "AK"
+}

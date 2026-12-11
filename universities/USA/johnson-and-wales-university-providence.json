@@ -1,0 +1,17 @@
+{
+  "id": "johnson-and-wales-university-providence",
+  "countryIsoAlpha3": "USA",
+  "name": "Johnson & Wales University-Providence",
+  "address": "8 Abbott Park Place\nProvidence\nRI\n02903-3703",
+  "city": "geon:5224151",
+  "coord": [
+    41.819956,
+    -71.41277
+  ],
+  "web": "https://www.jwu.edu/campuses/providence/",
+  "system": "johnson-and-wales-university-200780",
+  "references": [
+    "usunitid:217235",
+    "opeid:00340400"
+  ]
+}

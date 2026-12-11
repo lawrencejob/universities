@@ -1,0 +1,21 @@
+{
+  "id": "emanuel-university-of-oradea",
+  "name": "\"Emanuel\" University of Oradea",
+  "nameLocal": "Universitatea „Emanuel” din Oradea",
+  "countryIsoAlpha3": "ROU",
+  "address": "Oradea\n410597",
+  "city": "geon:671768",
+  "region": "eunuts3:RO111",
+  "coord": [
+    47.0260525284047,
+    21.9557456161024
+  ],
+  "founded": "1990",
+  "web": "http://www.emanuel.ro",
+  "references": [
+    "eter:RO0091",
+    "ror:https://ror.org/02aayd667",
+    "whed:IAU-019437"
+  ],
+  "shortName": "UEO"
+}

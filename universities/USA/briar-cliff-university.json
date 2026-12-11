@@ -1,0 +1,16 @@
+{
+  "id": "briar-cliff-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Briar Cliff University",
+  "address": "3303 Rebecca Street\nSioux City\nIA\n51104",
+  "city": "geon:4876523",
+  "coord": [
+    42.526443,
+    -96.428444
+  ],
+  "web": "www.briarcliff.edu/",
+  "references": [
+    "usunitid:152992",
+    "opeid:00184600"
+  ]
+}

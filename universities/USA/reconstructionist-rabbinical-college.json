@@ -1,0 +1,19 @@
+{
+  "id": "reconstructionist-rabbinical-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Reconstructionist Rabbinical College",
+  "address": "1299 Church Rd\nWyncote\nPA\n19095-1898",
+  "city": "geon:4560349",
+  "coord": [
+    40.087689,
+    -75.149506
+  ],
+  "alternativeNames": [
+    "RRC"
+  ],
+  "web": "www.rrc.edu/",
+  "references": [
+    "usunitid:215619",
+    "opeid:02273400"
+  ]
+}

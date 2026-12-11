@@ -1,0 +1,22 @@
+{
+  "id": "university-of-belgrade",
+  "name": "University of Belgrade",
+  "nameLocal": "Универзитет У Београду",
+  "countryIsoAlpha3": "SRB",
+  "address": "Belgrade\n11000",
+  "city": "geon:792680",
+  "region": "eunuts3:RS110",
+  "coord": [
+    44.817939,
+    20.450714
+  ],
+  "founded": "1905",
+  "web": "http://www.bg.ac.rs",
+  "references": [
+    "eter:RS0001",
+    "ror:https://ror.org/02qsmb048",
+    "whed:IAU-020694",
+    "eualliance:INT6024"
+  ],
+  "approximatePopulation": 87820
+}

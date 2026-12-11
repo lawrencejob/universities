@@ -1,0 +1,20 @@
+{
+  "id": "silesian-higher-medical-school-in-katowice",
+  "name": "Silesian Higher Medical School in Katowice",
+  "nameLocal": "Śląska Wyższa Szkoła Medyczna w Katowicach",
+  "countryIsoAlpha3": "POL",
+  "address": "Katowice\n40-085",
+  "city": "geon:3096472",
+  "region": "eunuts3:PL22A",
+  "coord": [
+    50.263555,
+    19.013666
+  ],
+  "founded": "2008",
+  "web": "http://www.swsm.pl/",
+  "references": [
+    "eter:PL0177",
+    "whed:IAU-017016"
+  ],
+  "approximatePopulation": 2051
+}

@@ -1,0 +1,17 @@
+{
+  "id": "unitek-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Unitek College",
+  "address": "4670 Auto Mall Pkwy\nFremont\nCA\n94538",
+  "city": "geon:5350734",
+  "coord": [
+    37.50904,
+    -121.961761
+  ],
+  "web": "unitekcollege.edu/",
+  "system": "unitek-information-systems-304780",
+  "references": [
+    "usunitid:459204",
+    "opeid:04169700"
+  ]
+}

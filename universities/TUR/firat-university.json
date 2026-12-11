@@ -1,0 +1,22 @@
+{
+  "id": "firat-university",
+  "name": "Fırat University",
+  "nameLocal": "Fırat Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Elazığ\n23119",
+  "city": "geon:315808",
+  "region": "eunuts3:TRB12",
+  "coord": [
+    38.677798,
+    39.201946
+  ],
+  "founded": "1975",
+  "web": "http://www.firat.edu.tr/en",
+  "references": [
+    "eter:TR0042",
+    "ror:https://ror.org/05teb7b63",
+    "whed:IAU-006349"
+  ],
+  "approximatePopulation": 39996,
+  "shortName": "FU"
+}

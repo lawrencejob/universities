@@ -1,0 +1,44 @@
+{
+  "id": "university-of-the-arts-helsinki",
+  "name": "University of the Arts Helsinki",
+  "nameLocal": "Taideyliopisto",
+  "countryIsoAlpha3": "FIN",
+  "address": "Helsinki\n100",
+  "city": "geon:658225",
+  "region": "eunuts3:FI1B1",
+  "coord": [
+    60.17386,
+    24.931296
+  ],
+  "founded": "2013",
+  "web": "http://www.uniarts.fi",
+  "references": [
+    "eter:FI0027",
+    "ror:https://ror.org/05anqtc62",
+    "whed:IAU-022382"
+  ],
+  "approximatePopulation": 1700,
+  "campuses": [
+    {
+      "id": "helsinki",
+      "type": "primary",
+      "name": "Helsinki",
+      "city": "geon:658225",
+      "coord": [
+        60.17386,
+        24.931296
+      ],
+      "region": "eunuts3:FI1B1"
+    },
+    {
+      "id": "kuopio",
+      "name": "Kuopio",
+      "city": "geon:650224",
+      "region": "eunuts3:FI1D2",
+      "coord": [
+        62.888289,
+        27.678696
+      ]
+    }
+  ]
+}

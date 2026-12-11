@@ -1,0 +1,22 @@
+{
+  "id": "pedagogical-university-tyrol",
+  "name": "Pedagogical University Tyrol",
+  "nameLocal": "Pädagogische Hochschule Tirol",
+  "countryIsoAlpha3": "AUT",
+  "address": "Innsbruck\n6010",
+  "city": "geon:2775220",
+  "region": "eunuts3:AT332",
+  "coord": [
+    47.253412,
+    11.395287
+  ],
+  "founded": "2007",
+  "web": "http://www.ph-tirol.ac.at/",
+  "references": [
+    "eter:AT0043",
+    "ror:https://ror.org/000fpja48",
+    "whed:IAU-027022"
+  ],
+  "approximatePopulation": 1188,
+  "shortName": "PHT"
+}

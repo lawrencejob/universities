@@ -1,0 +1,16 @@
+{
+  "id": "cleveland-state-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Cleveland State University",
+  "address": "2121 Euclid Avenue\nCleveland\nOH\n44115-2214",
+  "city": "geon:5150529",
+  "coord": [
+    41.502281,
+    -81.674355
+  ],
+  "web": "www.csuohio.edu/",
+  "references": [
+    "usunitid:202134",
+    "opeid:00303200"
+  ]
+}

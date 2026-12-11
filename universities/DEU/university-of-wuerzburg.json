@@ -1,0 +1,22 @@
+{
+  "id": "university-of-wuerzburg",
+  "name": "University of Würzburg",
+  "nameLocal": "Julius-Maximilians-Universität Würzburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Würzburg\n97070",
+  "city": "geon:2805615",
+  "region": "eunuts3:DE263",
+  "coord": [
+    49.788197,
+    9.935264
+  ],
+  "founded": "1402",
+  "web": "http://www.uni-wuerzburg.de",
+  "references": [
+    "eter:DE0027",
+    "ror:https://ror.org/00fbnyb24",
+    "whed:IAU-010001"
+  ],
+  "approximatePopulation": 25912,
+  "shortName": "JMU"
+}

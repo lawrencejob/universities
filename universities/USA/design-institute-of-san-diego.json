@@ -1,0 +1,16 @@
+{
+  "id": "design-institute-of-san-diego",
+  "countryIsoAlpha3": "USA",
+  "name": "Design Institute of San Diego",
+  "address": "8555 Commerce Ave\nSan Diego\nCA\n92121",
+  "city": "geon:5391811",
+  "coord": [
+    32.880926,
+    -117.167374
+  ],
+  "web": "www.disd.edu/",
+  "references": [
+    "usunitid:113582",
+    "opeid:02298000"
+  ]
+}

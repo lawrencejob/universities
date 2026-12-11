@@ -1,0 +1,16 @@
+{
+  "id": "nossi-college-of-art",
+  "countryIsoAlpha3": "USA",
+  "name": "Nossi College of Art",
+  "address": "590 Creative Way\nNashville\nTN\n37115",
+  "city": "geon:4644585",
+  "coord": [
+    36.24323,
+    -86.738561
+  ],
+  "web": "https://www.nossi.edu/",
+  "references": [
+    "usunitid:368452",
+    "opeid:02578200"
+  ]
+}

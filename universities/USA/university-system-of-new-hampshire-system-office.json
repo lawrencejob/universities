@@ -1,0 +1,17 @@
+{
+  "id": "university-system-of-new-hampshire-system-office",
+  "countryIsoAlpha3": "USA",
+  "name": "University System of New Hampshire System Office",
+  "address": "5 Chenell Drive, Suite 301\nConcord\nNH\n03301-8503",
+  "city": "geon:5084868",
+  "coord": [
+    43.212833,
+    -71.494937
+  ],
+  "web": "www.usnh.edu/",
+  "system": "usonh-133020",
+  "references": [
+    "usunitid:183327",
+    "opeid:00802700"
+  ]
+}

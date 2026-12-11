@@ -1,0 +1,20 @@
+{
+  "id": "hsohotprcl",
+  "name": "Higher School of Health of The Portuguese Red Cross - Lisbon",
+  "nameLocal": "Escola Superior de Saúde da Cruz Vermelha Portuguesa - Lisboa",
+  "countryIsoAlpha3": "PRT",
+  "address": "Lisboa\n1350-125",
+  "city": "geon:2267057",
+  "region": "eunuts3:PT170",
+  "coord": [
+    38.7114334617413,
+    -9.1750431060791
+  ],
+  "founded": "1948",
+  "web": "http://www.esscvp.eu/",
+  "references": [
+    "eter:PT0104",
+    "ror:https://ror.org/0120ae790"
+  ],
+  "approximatePopulation": 892
+}

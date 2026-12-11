@@ -1,0 +1,16 @@
+{
+  "id": "oklahoma-city-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Oklahoma City University",
+  "address": "2501 N Blackwelder\nOklahoma City\nOK\n73106-1402",
+  "city": "geon:4544349",
+  "coord": [
+    35.495271,
+    -97.541242
+  ],
+  "web": "www.okcu.edu/",
+  "references": [
+    "usunitid:207458",
+    "opeid:00316600"
+  ]
+}

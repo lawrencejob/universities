@@ -1,0 +1,16 @@
+{
+  "id": "everglades-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Everglades University",
+  "address": "5002 T-Rex Avenue, Suite 100\nBoca Raton\nFL\n33431",
+  "city": "geon:4153071",
+  "coord": [
+    26.391218,
+    -80.108331
+  ],
+  "web": "https://www.evergladesuniversity.edu/",
+  "references": [
+    "usunitid:385619",
+    "opeid:03108500"
+  ]
+}

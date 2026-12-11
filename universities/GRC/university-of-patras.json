@@ -1,23 +1,45 @@
 {
   "id": "university-of-patras",
   "name": "University of Patras",
-  "shortName": "No information",
-  "web": "https://upatras.gr",
-  "founded": "1964",
-  "approximatePopulaton": 25636,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    38.28921,
-    21.78537
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Πανεπιστήμιο Πατρών",
   "countryIsoAlpha3": "GRC",
-  "nearestCity": "Patras",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Patra\n26504",
+  "city": "geon:255683",
+  "region": "eunuts3:EL632",
+  "coord": [
+    38.28923,
+    21.785369
+  ],
+  "founded": "1964",
+  "web": "http://www.upatras.gr/",
+  "references": [
+    "eter:GR0016",
+    "ror:https://ror.org/017wvtq80",
+    "whed:IAU-013321"
+  ],
+  "approximatePopulation": 43035,
+  "shortName": "UP",
+  "campuses": [
+    {
+      "id": "patra",
+      "type": "primary",
+      "name": "Patra",
+      "city": "geon:255683",
+      "coord": [
+        38.28923,
+        21.785369
+      ],
+      "region": "eunuts3:EL632"
+    },
+    {
+      "id": "agrinio",
+      "name": "Agrinio",
+      "city": "geon:265560",
+      "region": "eunuts3:EL631",
+      "coord": [
+        38.61236,
+        21.415276
+      ]
+    }
+  ]
 }

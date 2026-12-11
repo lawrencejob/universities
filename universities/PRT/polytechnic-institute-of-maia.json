@@ -1,0 +1,21 @@
+{
+  "id": "polytechnic-institute-of-maia",
+  "name": "Polytechnic Institute of Maia",
+  "nameLocal": "Instituto Politécnico da Maia",
+  "countryIsoAlpha3": "PRT",
+  "address": "Maia\n4475-690",
+  "city": "geon:2738014",
+  "region": "eunuts3:PT11A",
+  "coord": [
+    41.267713,
+    -8.618001
+  ],
+  "founded": "2015",
+  "web": "http://www.ipmaia.pt",
+  "references": [
+    "eter:PT0142",
+    "whed:IAU-026964"
+  ],
+  "approximatePopulation": 1268,
+  "shortName": "IPMAIA"
+}

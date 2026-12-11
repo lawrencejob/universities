@@ -1,0 +1,20 @@
+{
+  "id": "savonia-university-of-applied-sciences",
+  "name": "Savonia University of Applied Sciences",
+  "nameLocal": "Savonia ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Kuopio\n70201",
+  "city": "geon:650224",
+  "region": "eunuts3:FI1D2",
+  "coord": [
+    62.889325,
+    27.629418
+  ],
+  "founded": "1998",
+  "web": "http://portal.savonia.fi/amk/en/",
+  "references": [
+    "eter:FI0537",
+    "ror:https://ror.org/0238fqd79"
+  ],
+  "approximatePopulation": 7417
+}

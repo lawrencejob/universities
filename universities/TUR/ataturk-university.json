@@ -4,7 +4,7 @@
   "shortName": "AU",
   "web": "https://atauni.edu.tr",
   "founded": "1957",
-  "approximatePopulaton": 56219,
+  "approximatePopulation": 56219,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:315368"
 }

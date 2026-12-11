@@ -1,0 +1,21 @@
+{
+  "id": "rcmcorsu",
+  "name": "Red Cross Medical College of Riga Stradinš University",
+  "nameLocal": "Rigas Stradina universitates Sarkana Krusta medicinas koledža",
+  "countryIsoAlpha3": "LVA",
+  "address": "Riga\nLV-1009",
+  "city": "geon:456172",
+  "region": "eunuts3:LV006",
+  "coord": [
+    56.955452,
+    24.151345
+  ],
+  "founded": "2004",
+  "web": "http://www.rcmc.lv",
+  "references": [
+    "eter:LV0050",
+    "ror:https://ror.org/03nadks56"
+  ],
+  "approximatePopulation": 593,
+  "shortName": "RSU SKMK"
+}

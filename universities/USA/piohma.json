@@ -1,0 +1,19 @@
+{
+  "id": "piohma",
+  "countryIsoAlpha3": "USA",
+  "name": "Phoenix Institute of Herbal Medicine & Acupuncture",
+  "address": "301 E Bethany Home Rd Ste A100\nPhoenix\nAZ\n85012",
+  "city": "geon:5308655",
+  "coord": [
+    33.52289,
+    -112.068783
+  ],
+  "alternativeNames": [
+    "PIHMA College & Clinic"
+  ],
+  "web": "www.pihma.edu/",
+  "references": [
+    "usunitid:447698",
+    "opeid:03617500"
+  ]
+}

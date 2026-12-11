@@ -1,0 +1,20 @@
+{
+  "id": "malta-leadership-institute",
+  "name": "Malta Leadership Institute",
+  "nameLocal": "Malta Leadership Institute",
+  "countryIsoAlpha3": "MLT",
+  "address": "Birkirkara\nBRK 9022",
+  "city": "geon:2563191",
+  "region": "eunuts3:MT001",
+  "coord": [
+    35.9032876543707,
+    14.4739161840688
+  ],
+  "founded": "2017",
+  "web": "https://maltaleadershipinstitute.com/",
+  "references": [
+    "eter:MT0006"
+  ],
+  "approximatePopulation": 665,
+  "shortName": "MLI"
+}

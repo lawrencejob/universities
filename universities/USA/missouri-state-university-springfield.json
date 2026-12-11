@@ -1,0 +1,17 @@
+{
+  "id": "missouri-state-university-springfield",
+  "countryIsoAlpha3": "USA",
+  "name": "Missouri State University-Springfield",
+  "address": "901 S National Avenue\nSpringfield\nMO\n65897",
+  "city": "geon:4409896",
+  "coord": [
+    37.199258,
+    -93.281281
+  ],
+  "web": "www.missouristate.edu/",
+  "system": "missouri-state-university-129080",
+  "references": [
+    "usunitid:179566",
+    "opeid:00250300"
+  ]
+}

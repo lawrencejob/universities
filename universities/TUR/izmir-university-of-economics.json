@@ -1,0 +1,22 @@
+{
+  "id": "izmir-university-of-economics",
+  "name": "İzmir University of Economics",
+  "nameLocal": "İzmir Ekonomi Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "İzmir\n35330",
+  "city": "geon:311046",
+  "region": "eunuts3:TR310",
+  "coord": [
+    38.38829,
+    27.045076
+  ],
+  "founded": "2001",
+  "web": "https://www.ieu.edu.tr/en",
+  "references": [
+    "eter:TR0138",
+    "ror:https://ror.org/04hjr4202",
+    "whed:IAU-009722"
+  ],
+  "approximatePopulation": 9877,
+  "shortName": "IUE"
+}

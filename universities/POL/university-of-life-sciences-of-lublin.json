@@ -1,0 +1,21 @@
+{
+  "id": "university-of-life-sciences-of-lublin",
+  "name": "University of Life Sciences of Lublin",
+  "nameLocal": "Uniwersytet Przyrodniczy w Lublinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Lublin\n20-950",
+  "city": "geon:765876",
+  "region": "eunuts3:PL814",
+  "coord": [
+    51.243736,
+    22.540203
+  ],
+  "founded": "1955",
+  "web": "http://www.up.lublin.pl",
+  "references": [
+    "eter:PL0203",
+    "ror:https://ror.org/03hq67y94",
+    "whed:IAU-020732"
+  ],
+  "approximatePopulation": 7418
+}

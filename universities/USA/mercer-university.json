@@ -1,0 +1,16 @@
+{
+  "id": "mercer-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Mercer University",
+  "address": "1501 Mercer University Drive\nMacon\nGA\n31207",
+  "city": "Macon",
+  "coord": [
+    32.831787,
+    -83.648295
+  ],
+  "web": "https://www.mercer.edu/",
+  "references": [
+    "usunitid:140447",
+    "opeid:00158000"
+  ]
+}

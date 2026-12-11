@@ -1,0 +1,16 @@
+{
+  "id": "baptist-bible-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Baptist Bible College",
+  "address": "628 E Kearney\nSpringfield\nMO\n65803-3498",
+  "city": "geon:4409896",
+  "coord": [
+    37.239696,
+    -93.284286
+  ],
+  "web": "www.gobbc.edu/",
+  "references": [
+    "usunitid:176664",
+    "opeid:01320800"
+  ]
+}

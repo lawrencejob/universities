@@ -1,0 +1,22 @@
+{
+  "id": "university-of-vincent-pol-in-lublin",
+  "name": "University of Vincent Pol in Lublin",
+  "nameLocal": "Wyższa Szkoła Społeczno-Przyrodnicza im. Wincentego Pola w Lublinie",
+  "countryIsoAlpha3": "POL",
+  "address": "Lublin\n20-816",
+  "city": "geon:765876",
+  "region": "eunuts3:PL814",
+  "coord": [
+    51.269853,
+    22.557143
+  ],
+  "founded": "2000",
+  "web": "http://www.wssp.edu.pl/",
+  "references": [
+    "eter:PL0398",
+    "ror:https://ror.org/03xmtk846",
+    "whed:IAU-021528"
+  ],
+  "approximatePopulation": 8266,
+  "shortName": "WSSP"
+}

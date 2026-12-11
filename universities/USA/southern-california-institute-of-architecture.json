@@ -1,0 +1,19 @@
+{
+  "id": "southern-california-institute-of-architecture",
+  "countryIsoAlpha3": "USA",
+  "name": "Southern California Institute of Architecture",
+  "address": "960 E. 3rd Street\nLos Angeles\nCA\n90013-1822",
+  "city": "geon:5368361",
+  "coord": [
+    34.044215,
+    -118.232799
+  ],
+  "alternativeNames": [
+    "SCI-Arc"
+  ],
+  "web": "www.sciarc.edu/",
+  "references": [
+    "usunitid:123952",
+    "opeid:02075800"
+  ]
+}

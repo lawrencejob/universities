@@ -4,7 +4,7 @@
   "shortName": "MSPU",
   "web": "https://mpgu.su",
   "founded": "1872",
-  "approximatePopulaton": 21292,
+  "approximatePopulation": 21292,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:524901"
 }

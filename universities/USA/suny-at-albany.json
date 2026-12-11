@@ -1,0 +1,20 @@
+{
+  "id": "suny-at-albany",
+  "countryIsoAlpha3": "USA",
+  "name": "SUNY at Albany",
+  "address": "1400 Washington Avenue\nAlbany\nNY\n12222",
+  "city": "geon:5106834",
+  "coord": [
+    42.685489,
+    -73.824662
+  ],
+  "alternativeNames": [
+    "University at Albany, SUNY"
+  ],
+  "web": "www.albany.edu/",
+  "system": "suonys-136040",
+  "references": [
+    "usunitid:196060",
+    "opeid:00283500"
+  ]
+}

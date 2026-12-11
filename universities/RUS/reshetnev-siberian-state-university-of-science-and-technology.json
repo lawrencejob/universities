@@ -4,7 +4,7 @@
   "shortName": "Reshetnev University",
   "web": "https://sibsau.ru",
   "founded": "1960",
-  "approximatePopulaton": 12727,
+  "approximatePopulation": 12727,
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
@@ -19,5 +19,6 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [],
+  "city": "geon:1502026"
 }

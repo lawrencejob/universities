@@ -1,0 +1,65 @@
+{
+  "id": "university-of-franche-comte",
+  "name": "University of Franche-Comté",
+  "nameLocal": "Université de Franche-Comté",
+  "countryIsoAlpha3": "FRA",
+  "address": "Besançon\n25030",
+  "city": "geon:3033123",
+  "region": "eunuts3:FRC21",
+  "coord": [
+    47.2405907374,
+    6.02308808798
+  ],
+  "founded": "1423",
+  "web": "http://www.univ-fcomte.fr/",
+  "references": [
+    "eter:FR0022",
+    "ror:https://ror.org/03pcc9z86",
+    "whed:IAU-019583"
+  ],
+  "approximatePopulation": 24592,
+  "shortName": "UFC",
+  "campuses": [
+    {
+      "id": "besancon",
+      "type": "primary",
+      "name": "Besançon",
+      "city": "geon:3033123",
+      "coord": [
+        47.2405907374,
+        6.02308808798
+      ],
+      "region": "eunuts3:FRC21"
+    },
+    {
+      "id": "belfort",
+      "name": "Belfort",
+      "city": "geon:3033791",
+      "region": "eunuts3:FRC24",
+      "coord": [
+        47.64356,
+        6.840086
+      ]
+    },
+    {
+      "id": "lons-le-saunier",
+      "name": "Lons-le-Saunier",
+      "city": "geon:2997626",
+      "region": "eunuts3:FRC22",
+      "coord": [
+        46.672163,
+        5.545376
+      ]
+    },
+    {
+      "id": "vaivre-et-montoille",
+      "name": "Vaivre-et-Montoille",
+      "city": "geon:2969562",
+      "region": "eunuts3:FRC23",
+      "coord": [
+        47.6286838214,
+        6.12245041605
+      ]
+    }
+  ]
+}

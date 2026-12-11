@@ -1,23 +1,19 @@
 {
   "id": "colorado-school-of-mines",
-  "name": "Colorado School of Mines",
-  "shortName": "Mines / CSM",
-  "web": "https://mines.edu",
-  "founded": "1874",
-  "approximatePopulaton": 5898,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    39.7511,
-    -105.22249
-  ],
-  "campusType": null,
-  "region": null,
   "countryIsoAlpha3": "USA",
-  "nearestCity": "Golden, CO",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "name": "Colorado School of Mines",
+  "address": "1500 Illinois St\nGolden\nCO\n80401",
+  "city": "geon:5419384",
+  "coord": [
+    39.751443,
+    -105.223364
+  ],
+  "alternativeNames": [
+    "Mines"
+  ],
+  "web": "www.mines.edu/",
+  "references": [
+    "usunitid:126775",
+    "opeid:00134800"
+  ]
 }

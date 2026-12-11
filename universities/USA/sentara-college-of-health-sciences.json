@@ -1,0 +1,19 @@
+{
+  "id": "sentara-college-of-health-sciences",
+  "countryIsoAlpha3": "USA",
+  "name": "Sentara College of Health Sciences",
+  "address": "1441 Crossways Blvd, Suite 105\nChesapeake\nVA\n23320",
+  "city": "geon:4776222",
+  "coord": [
+    36.777043,
+    -76.243308
+  ],
+  "alternativeNames": [
+    "Sentara College"
+  ],
+  "web": "www.sentara.edu/",
+  "references": [
+    "usunitid:232885",
+    "opeid:03106500"
+  ]
+}

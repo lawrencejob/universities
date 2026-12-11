@@ -1,0 +1,16 @@
+{
+  "id": "lake-forest-graduate-school-of-management",
+  "countryIsoAlpha3": "USA",
+  "name": "Lake Forest Graduate School of Management",
+  "address": "1905 W. Field Court\nLake Forest\nIL\n60045",
+  "city": "geon:4899012",
+  "coord": [
+    42.243432,
+    -87.893204
+  ],
+  "web": "www.lfgsm.edu/",
+  "references": [
+    "usunitid:146490",
+    "opeid:02319200"
+  ]
+}

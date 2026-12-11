@@ -1,0 +1,64 @@
+{
+  "id": "teiotii",
+  "name": "Technological Educational Institute of the Ionian Islands",
+  "nameLocal": "Τεχνολογικό Εκπαιδευτικό Ίδρυμα Ιονίων Νήσων",
+  "countryIsoAlpha3": "GRC",
+  "address": "Kefalonia\n28100",
+  "city": "geon:264668",
+  "region": "eunuts3:EL623",
+  "coord": [
+    38.180483,
+    20.485624
+  ],
+  "founded": "2003",
+  "web": "http://www.teiion.gr/",
+  "references": [
+    "eter:GR0026",
+    "ror:https://ror.org/02arv0f08"
+  ],
+  "approximatePopulation": 4459,
+  "shortName": "ΤΕΙΙΟΝ",
+  "campuses": [
+    {
+      "id": "kefalonia",
+      "type": "primary",
+      "name": "Kefalonia",
+      "city": "geon:264668",
+      "coord": [
+        38.180483,
+        20.485624
+      ],
+      "region": "eunuts3:EL623"
+    },
+    {
+      "id": "athens",
+      "name": "Athens",
+      "city": "geon:264371",
+      "region": "eunuts3:EL303",
+      "coord": [
+        37.983339,
+        23.756545
+      ]
+    },
+    {
+      "id": "lefkada",
+      "name": "Lefkada",
+      "city": "geon:258438",
+      "region": "eunuts3:EL624",
+      "coord": [
+        38.825844,
+        20.711828
+      ]
+    },
+    {
+      "id": "zakinthos",
+      "name": "Zakinthos",
+      "city": "geon:251280",
+      "region": "eunuts3:EL621",
+      "coord": [
+        37.765865,
+        20.902663
+      ]
+    }
+  ]
+}

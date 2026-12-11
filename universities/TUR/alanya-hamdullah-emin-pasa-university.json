@@ -1,0 +1,22 @@
+{
+  "id": "alanya-hamdullah-emin-pasa-university",
+  "name": "Alanya Hamdullah Emin Paşa University",
+  "nameLocal": "Alanya Hamdullah Emin Paşa Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Alanya\n07400",
+  "city": "geon:324190",
+  "region": "eunuts3:TR611",
+  "coord": [
+    36.54822,
+    32.032133
+  ],
+  "founded": "2011",
+  "web": "http://www.ahep.edu.tr/en",
+  "references": [
+    "eter:TR0105",
+    "ror:https://ror.org/02sbnnp08",
+    "whed:IAU-024822"
+  ],
+  "approximatePopulation": 378,
+  "shortName": "AHEP"
+}

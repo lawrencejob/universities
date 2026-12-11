@@ -1,0 +1,65 @@
+{
+  "id": "marche-polytechnic-university",
+  "name": "Marche Polytechnic University",
+  "nameLocal": "Università Politecnica delle MARCHE",
+  "countryIsoAlpha3": "ITA",
+  "address": "Ancona\n60121",
+  "city": "geon:3183089",
+  "region": "eunuts3:ITI32",
+  "coord": [
+    43.617252,
+    13.513054
+  ],
+  "founded": "1969",
+  "web": "http://www.univpm.it",
+  "references": [
+    "eter:IT0001",
+    "ror:https://ror.org/00x69rs40",
+    "whed:IAU-018821"
+  ],
+  "approximatePopulation": 15770,
+  "shortName": "UNIVPM",
+  "campuses": [
+    {
+      "id": "ancona",
+      "type": "primary",
+      "name": "Ancona",
+      "city": "geon:3183089",
+      "coord": [
+        43.617252,
+        13.513054
+      ],
+      "region": "eunuts3:ITI32"
+    },
+    {
+      "id": "ascoli-piceno",
+      "name": "Ascoli Piceno",
+      "city": "geon:3182749",
+      "region": "eunuts3:ITI34",
+      "coord": [
+        42.851065,
+        13.618022
+      ]
+    },
+    {
+      "id": "macerata",
+      "name": "Macerata",
+      "city": "geon:3165595",
+      "region": "eunuts3:ITI33",
+      "coord": [
+        43.204651,
+        13.232658
+      ]
+    },
+    {
+      "id": "pesaro",
+      "name": "Pesaro",
+      "city": "geon:3171173",
+      "region": "eunuts3:ITI31",
+      "coord": [
+        43.917252,
+        12.912993
+      ]
+    }
+  ]
+}

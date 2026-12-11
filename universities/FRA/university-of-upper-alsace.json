@@ -1,0 +1,23 @@
+{
+  "id": "university-of-upper-alsace",
+  "name": "University of Upper Alsace",
+  "nameLocal": "Université de Haute-Alsace",
+  "countryIsoAlpha3": "FRA",
+  "address": "Mulhouse\n68093",
+  "city": "geon:2991214",
+  "region": "eunuts3:FRF12",
+  "coord": [
+    47.7322605277,
+    7.31485214304
+  ],
+  "founded": "1975",
+  "web": "http://www.uha.fr/",
+  "references": [
+    "eter:FR0150",
+    "ror:https://ror.org/04k8k6n84",
+    "whed:IAU-019589",
+    "eualliance:INT6008"
+  ],
+  "approximatePopulation": 9460,
+  "shortName": "UHA"
+}

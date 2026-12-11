@@ -1,0 +1,22 @@
+{
+  "id": "university-of-liechtenstein",
+  "name": "University of Liechtenstein",
+  "nameLocal": "Universität Liechtenstein",
+  "countryIsoAlpha3": "LIE",
+  "address": "Vaduz\n9490",
+  "city": "geon:3042030",
+  "region": "eunuts3:LI000",
+  "coord": [
+    47.149667,
+    9.51619
+  ],
+  "founded": "1992",
+  "web": "http://www.uni.li",
+  "references": [
+    "eter:LI0001",
+    "ror:https://ror.org/01qjrx392",
+    "whed:IAU-019350"
+  ],
+  "approximatePopulation": 668,
+  "shortName": "Uni LI"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "le-moyne-owen-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Le Moyne-Owen College",
+  "address": "807 Walker Ave\nMemphis\nTN\n38126-6595",
+  "city": "geon:4641239",
+  "coord": [
+    35.118641,
+    -90.034101
+  ],
+  "web": "www.loc.edu/",
+  "references": [
+    "usunitid:220604",
+    "opeid:00350100"
+  ]
+}

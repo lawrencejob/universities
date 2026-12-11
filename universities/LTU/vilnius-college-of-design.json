@@ -1,0 +1,21 @@
+{
+  "id": "vilnius-college-of-design",
+  "name": "Vilnius College of Design",
+  "nameLocal": "Vilniaus dizaino kolegija",
+  "countryIsoAlpha3": "LTU",
+  "address": "Vilnius\n03202",
+  "city": "geon:593116",
+  "region": "eunuts3:LT011",
+  "coord": [
+    54.670294,
+    25.262767
+  ],
+  "founded": "1997",
+  "web": "http://www.dizainokolegija.lt",
+  "references": [
+    "eter:LT0043",
+    "ror:https://ror.org/052f72b28"
+  ],
+  "approximatePopulation": 422,
+  "shortName": "VDK"
+}

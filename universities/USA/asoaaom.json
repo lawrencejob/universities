@@ -1,0 +1,19 @@
+{
+  "id": "asoaaom",
+  "countryIsoAlpha3": "USA",
+  "name": "Arizona School of Acupuncture and Oriental Medicine",
+  "address": "2856 E Fort Lowell Rd\nTucson\nAZ\n85716-1518",
+  "city": "geon:5318313",
+  "coord": [
+    32.264559,
+    -110.929118
+  ],
+  "alternativeNames": [
+    "ASAOM"
+  ],
+  "web": "www.asaom.edu/",
+  "references": [
+    "usunitid:446039",
+    "opeid:03695500"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "duesseldorf-university-of-applied-sciences",
+  "name": "Düsseldorf University of Applied Sciences",
+  "nameLocal": "Hochschule Düsseldorf",
+  "countryIsoAlpha3": "DEU",
+  "address": "Düsseldorf\n40476",
+  "city": "geon:2934246",
+  "region": "eunuts3:DEA11",
+  "coord": [
+    51.247396,
+    6.79151
+  ],
+  "founded": "1971",
+  "web": "https://www.hs-duesseldorf.de/en",
+  "references": [
+    "eter:DE0313",
+    "ror:https://ror.org/00ftx0026",
+    "whed:IAU-004935"
+  ],
+  "approximatePopulation": 11371,
+  "shortName": "HSD"
+}

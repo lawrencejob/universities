@@ -1,0 +1,20 @@
+{
+  "id": "music-conservatory-of-trieste-giuseppe-tartini",
+  "name": "Music Conservatory of TRIESTE \"Giuseppe Tartini\"",
+  "nameLocal": "Conservatorio di TRIESTE \"Giuseppe Tartini\"",
+  "countryIsoAlpha3": "ITA",
+  "address": "Trieste\n34123",
+  "city": "geon:3165185",
+  "region": "eunuts3:ITH44",
+  "coord": [
+    45.65557,
+    13.774919
+  ],
+  "founded": "1932",
+  "web": "http://www.conservatorio.trieste.it",
+  "references": [
+    "eter:IT0190",
+    "ror:https://ror.org/03kzgzp82"
+  ],
+  "approximatePopulation": 491
+}

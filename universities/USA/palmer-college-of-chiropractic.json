@@ -1,0 +1,17 @@
+{
+  "id": "palmer-college-of-chiropractic",
+  "countryIsoAlpha3": "USA",
+  "name": "Palmer College of Chiropractic",
+  "address": "1000 Brady St\nDavenport\nIA\n52803-5287",
+  "city": "geon:4853423",
+  "coord": [
+    41.529021,
+    -90.574607
+  ],
+  "web": "www.palmer.edu/",
+  "system": "palmer-college-foundation-201040",
+  "references": [
+    "usunitid:154174",
+    "opeid:01230000"
+  ]
+}

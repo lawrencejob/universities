@@ -1,0 +1,22 @@
+{
+  "id": "university-of-gastronomic-sciences",
+  "name": "University of Gastronomic Sciences",
+  "nameLocal": "Università degli Studi di SCIENZE GASTRONOMICHE",
+  "countryIsoAlpha3": "ITA",
+  "address": "Pollenzo\n12042",
+  "city": "geon:3181631",
+  "region": "eunuts3:ITC16",
+  "coord": [
+    44.683259,
+    7.895103
+  ],
+  "founded": "2004",
+  "web": "http://www.unisg.it",
+  "references": [
+    "eter:IT0011",
+    "ror:https://ror.org/044npx850",
+    "whed:IAU-018815"
+  ],
+  "approximatePopulation": 480,
+  "shortName": "UNISG"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "university-of-economics-and-management",
+  "name": "University of Economics and Management",
+  "nameLocal": "Vysoká škola ekonomie a managementu, o.p.s.",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n158 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.054781,
+    14.358335
+  ],
+  "founded": "2001",
+  "web": "http://www.vsem.cz/",
+  "references": [
+    "eter:CZ0045",
+    "ror:https://ror.org/0397v9r66",
+    "whed:IAU-021077"
+  ],
+  "approximatePopulation": 2092,
+  "shortName": "VSEM"
+}

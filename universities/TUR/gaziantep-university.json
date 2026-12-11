@@ -1,0 +1,22 @@
+{
+  "id": "gaziantep-university",
+  "name": "Gaziantep University",
+  "nameLocal": "Gaziantep Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Gaziantep\n27310",
+  "city": "geon:314830",
+  "region": "eunuts3:TRC11",
+  "coord": [
+    37.036037,
+    37.314095
+  ],
+  "founded": "1987",
+  "web": "https://www.gantep.edu.tr/en/",
+  "references": [
+    "eter:TR0045",
+    "ror:https://ror.org/020vvc407",
+    "whed:IAU-006594"
+  ],
+  "approximatePopulation": 43295,
+  "shortName": "GAUN"
+}

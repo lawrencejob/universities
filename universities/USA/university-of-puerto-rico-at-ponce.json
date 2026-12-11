@@ -1,0 +1,20 @@
+{
+  "id": "university-of-puerto-rico-at-ponce",
+  "countryIsoAlpha3": "PRI",
+  "name": "University of Puerto Rico at Ponce",
+  "address": "2151 Santiago de los Caballeros Avenue\nPonce\nPR\n00716-9996",
+  "city": "geon:4566880",
+  "coord": [
+    17.993314,
+    -66.606215
+  ],
+  "alternativeNames": [
+    "UPR-Ponce"
+  ],
+  "web": "www.uprp.edu/",
+  "system": "university-of-puerto-rico-172020",
+  "references": [
+    "usunitid:243212",
+    "opeid:00965200"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "university-of-baltimore",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Baltimore",
+  "address": "Charles at Mount Royal\nBaltimore\nMD\n21201-5720",
+  "city": "geon:4347778",
+  "coord": [
+    39.305834,
+    -76.616591
+  ],
+  "alternativeNames": [
+    "UBalt"
+  ],
+  "web": "www.ubalt.edu/",
+  "system": "university-system-of-maryland-124010",
+  "references": [
+    "usunitid:161873",
+    "opeid:00210200"
+  ]
+}

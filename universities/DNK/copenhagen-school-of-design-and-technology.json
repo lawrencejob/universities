@@ -1,0 +1,44 @@
+{
+  "id": "copenhagen-school-of-design-and-technology",
+  "name": "The Copenhagen School of Design and Technology",
+  "nameLocal": "Københavns Erhvervsakademie (KEA)",
+  "countryIsoAlpha3": "DNK",
+  "address": "Copenhagen\n2200",
+  "city": "geon:2618425",
+  "region": "eunuts3:DK011",
+  "coord": [
+    55.69151317,
+    12.5551276
+  ],
+  "founded": "2008",
+  "web": "http://www.kea.dk/en/",
+  "references": [
+    "eter:DK0023",
+    "ror:https://ror.org/00j1xwp39"
+  ],
+  "approximatePopulation": 5403,
+  "shortName": "KEA",
+  "campuses": [
+    {
+      "id": "copenhagen",
+      "type": "primary",
+      "name": "Copenhagen",
+      "city": "geon:2618425",
+      "coord": [
+        55.69151317,
+        12.5551276
+      ],
+      "region": "eunuts3:DK011"
+    },
+    {
+      "id": "hellerup",
+      "name": "Hellerup",
+      "city": "geon:2618425",
+      "region": "eunuts3:DK012",
+      "coord": [
+        55.73062,
+        12.578502
+      ]
+    }
+  ]
+}

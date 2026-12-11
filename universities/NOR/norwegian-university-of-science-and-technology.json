@@ -1,23 +1,56 @@
 {
   "id": "norwegian-university-of-science-and-technology",
-  "name": "Norwegian University of Science and Technology",
-  "shortName": "NTNU",
-  "web": "https://ntnu.edu",
-  "founded": "1996",
-  "approximatePopulaton": 36050,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    63.41947,
-    10.40211
-  ],
-  "campusType": null,
-  "region": null,
+  "name": "The Norwegian University of Science and Technology",
+  "nameLocal": "Norges teknisk-naturvitenskapelige universitet",
   "countryIsoAlpha3": "NOR",
-  "nearestCity": "Trondheim",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Trondheim\n7491",
+  "city": "geon:3133880",
+  "region": "eunuts3:NO060",
+  "coord": [
+    63.419499,
+    10.402077
+  ],
+  "founded": "1996",
+  "web": "http://www.ntnu.edu/",
+  "references": [
+    "eter:NO0004",
+    "ror:https://ror.org/05xg72x27",
+    "whed:IAU-012763",
+    "eualliance:INT6029"
+  ],
+  "approximatePopulation": 42835,
+  "shortName": "NTNU",
+  "campuses": [
+    {
+      "id": "trondheim",
+      "type": "primary",
+      "name": "Trondheim",
+      "city": "geon:3133880",
+      "coord": [
+        63.419499,
+        10.402077
+      ],
+      "region": "eunuts3:NO060"
+    },
+    {
+      "id": "gjovik",
+      "name": "Gjøvik",
+      "city": "geon:3155573",
+      "region": "eunuts3:NO020",
+      "coord": [
+        60.789732,
+        10.682193
+      ]
+    },
+    {
+      "id": "alesund",
+      "name": "Ålesund",
+      "city": "geon:3163392",
+      "region": "eunuts3:NO0A3",
+      "coord": [
+        62.472173,
+        6.235352
+      ]
+    }
+  ]
 }

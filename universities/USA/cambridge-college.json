@@ -1,0 +1,16 @@
+{
+  "id": "cambridge-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Cambridge College",
+  "address": "500 Rutherford Avenue\nBoston\nMA\n02129",
+  "city": "geon:4930956",
+  "coord": [
+    42.381091,
+    -71.072646
+  ],
+  "web": "www.cambridgecollege.edu/",
+  "references": [
+    "usunitid:165167",
+    "opeid:02182900"
+  ]
+}

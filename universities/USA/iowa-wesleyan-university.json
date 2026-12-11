@@ -1,0 +1,16 @@
+{
+  "id": "iowa-wesleyan-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Iowa Wesleyan University",
+  "address": "601 N Main Street\nMount Pleasant\nIA\n52641",
+  "city": "geon:4868205",
+  "coord": [
+    40.973791,
+    -91.552459
+  ],
+  "web": "https://www.iw.edu/",
+  "references": [
+    "usunitid:153621",
+    "opeid:00187100"
+  ]
+}

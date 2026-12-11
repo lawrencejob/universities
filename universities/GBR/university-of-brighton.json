@@ -1,4 +1,5 @@
 {
+  "$schema": "../../misc/university.schema.json",
   "id": "university-of-brighton",
   "countryIsoAlpha3": "GBR",
   "name": "University of Brighton",
@@ -6,9 +7,53 @@
     50.842454,
     -0.11917
   ],
-  "city": "brighton",
+  "city": "geon:2654710",
   "address": "Mithras House\nLewes Road\nBrighton\nBN2 4AT\nUnited Kingdom",
   "email": "registrar@brighton.ac.uk",
-  "UKPRN": "10000886",
-  "web": "https://www.brighton.ac.uk"
+  "web": "https://www.brighton.ac.uk",
+  "campuses": [
+    {
+      "id": "moulsecoombe",
+      "type": "primary",
+      "city": "geon:2654710",
+      "name": "Moulescoombe",
+      "coord": [
+        50.84592,
+        -0.1187
+      ]
+    },
+    {
+      "id": "city",
+      "name": "City Campus",
+      "city": "geon:2654710",
+      "type": "secondary",
+      "coord": [
+        50.82432,
+        -0.1354
+      ]
+    },
+    {
+      "id": "falmer",
+      "city": "geon:2654710",
+      "name": "Falmer",
+      "type": "primary",
+      "coord": [
+        50.85984,
+        -0.087
+      ]
+    },
+    {
+      "id": "eastbourne",
+      "city": "geon:2654710",
+      "name": "Eastbourne",
+      "type": "secondary",
+      "coord": [
+        50.75495,
+        0.2652
+      ]
+    }
+  ],
+  "references": [
+    "ukprn:10000886"
+  ]
 }

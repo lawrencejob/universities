@@ -1,0 +1,22 @@
+{
+  "id": "vaasa-university-of-applied-sciences",
+  "name": "Vaasa University of Applied Sciences",
+  "nameLocal": "Vaasan ammattikorkeakoulu",
+  "countryIsoAlpha3": "FIN",
+  "address": "Vaasa\n65200",
+  "city": "geon:632978",
+  "region": "eunuts3:FI195",
+  "coord": [
+    63.10642,
+    21.591697
+  ],
+  "founded": "1996",
+  "web": "http://www.puv.fi/en/",
+  "references": [
+    "eter:FI0627",
+    "ror:https://ror.org/00dde9829",
+    "whed:IAU-020807"
+  ],
+  "approximatePopulation": 3237,
+  "shortName": "VAMK"
+}

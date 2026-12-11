@@ -1,0 +1,19 @@
+{
+  "id": "california-institute-of-integral-studies",
+  "countryIsoAlpha3": "USA",
+  "name": "California Institute of Integral Studies",
+  "address": "1453 Mission Street\nSan Francisco\nCA\n94103",
+  "city": "geon:5391959",
+  "coord": [
+    37.774924,
+    -122.416102
+  ],
+  "alternativeNames": [
+    "CIIS"
+  ],
+  "web": "www.ciis.edu/",
+  "references": [
+    "usunitid:110316",
+    "opeid:01215400"
+  ]
+}

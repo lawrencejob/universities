@@ -1,0 +1,45 @@
+{
+  "id": "hof-university-of-applied-sciences",
+  "name": "Hof University of Applied Sciences",
+  "nameLocal": "Hochschule für Angewandte Wissenschaften Hof",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hof\n95028",
+  "city": "geon:2902768",
+  "region": "eunuts3:DE244",
+  "coord": [
+    50.325352,
+    11.940909
+  ],
+  "founded": "1994",
+  "web": "http://www.hof-university.de",
+  "references": [
+    "eter:DE0227",
+    "ror:https://ror.org/04q5vv384",
+    "whed:IAU-007386"
+  ],
+  "approximatePopulation": 3404,
+  "shortName": "HOF",
+  "campuses": [
+    {
+      "id": "hof",
+      "type": "primary",
+      "name": "Hof",
+      "city": "geon:2902768",
+      "coord": [
+        50.325352,
+        11.940909
+      ],
+      "region": "eunuts3:DE244"
+    },
+    {
+      "id": "muenchberg",
+      "name": "Münchberg",
+      "city": "geon:2867726",
+      "region": "eunuts3:DE249",
+      "coord": [
+        50.192565,
+        11.780769
+      ]
+    }
+  ]
+}

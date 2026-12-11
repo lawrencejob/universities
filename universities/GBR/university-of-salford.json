@@ -6,9 +6,10 @@
     53.483487,
     -2.270651
   ],
-  "city": "salford",
+  "city": "geon:2638671",
   "address": "The Crescent\nSalford\nM5 4WT\nUnited Kingdom",
-  "email": "https://www.salford.ac.uk/contact-us",
-  "UKPRN": "10007156",
-  "web": "https://www.salford.ac.uk"
+  "web": "https://www.salford.ac.uk",
+  "references": [
+    "ukprn:10007156"
+  ]
 }

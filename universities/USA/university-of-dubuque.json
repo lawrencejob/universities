@@ -1,0 +1,16 @@
+{
+  "id": "university-of-dubuque",
+  "countryIsoAlpha3": "USA",
+  "name": "University of Dubuque",
+  "address": "2000 University Ave\nDubuque\nIA\n52001",
+  "city": "geon:4854529",
+  "coord": [
+    42.49726,
+    -90.693428
+  ],
+  "web": "www.dbq.edu/",
+  "references": [
+    "usunitid:153278",
+    "opeid:00189100"
+  ]
+}

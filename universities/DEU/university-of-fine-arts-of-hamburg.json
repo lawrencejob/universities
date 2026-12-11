@@ -1,0 +1,22 @@
+{
+  "id": "university-of-fine-arts-of-hamburg",
+  "name": "University of Fine Arts of Hamburg",
+  "nameLocal": "Hochschule für Bildende Künste Hamburg",
+  "countryIsoAlpha3": "DEU",
+  "address": "Hamburg\n22081",
+  "city": "geon:2911298",
+  "region": "eunuts3:DE600",
+  "coord": [
+    53.567452,
+    10.031542
+  ],
+  "founded": "1767",
+  "web": "http://www.hfbk-hamburg.de",
+  "references": [
+    "eter:DE0155",
+    "ror:https://ror.org/045gdxt02",
+    "whed:IAU-007393"
+  ],
+  "approximatePopulation": 905,
+  "shortName": "HFBK"
+}

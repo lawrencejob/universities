@@ -1,0 +1,22 @@
+{
+  "id": "academy-of-arts-architecture-and-design-in-prague",
+  "name": "Academy of Arts, Architecture and Design in Prague",
+  "nameLocal": "Vysoká škola umělecko-průmyslová v Praze",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n110 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.088705,
+    14.414923
+  ],
+  "founded": "1885",
+  "web": "http://www.vsup.cz/",
+  "references": [
+    "eter:CZ0024",
+    "ror:https://ror.org/02ea0g317",
+    "whed:IAU-021096"
+  ],
+  "approximatePopulation": 442,
+  "shortName": "VSUP"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bolu-abant-izzet-baysal-university",
+  "name": "Bolu Abant İzzet Baysal University",
+  "nameLocal": "Bolu Abant İzzet Baysal Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Bolu\n14030",
+  "city": "geon:750516",
+  "region": "eunuts3:TR424",
+  "coord": [
+    40.714293,
+    31.513035
+  ],
+  "founded": "1992",
+  "web": "http://www.ibu.edu.tr/en",
+  "references": [
+    "eter:TR0001",
+    "ror:https://ror.org/01x1kqx83",
+    "whed:IAU-000018"
+  ],
+  "approximatePopulation": 31096
+}

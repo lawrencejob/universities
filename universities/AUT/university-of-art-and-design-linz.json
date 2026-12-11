@@ -1,0 +1,44 @@
+{
+  "id": "university-of-art-and-design-linz",
+  "name": "University of Art and Design Linz",
+  "nameLocal": "Universität für künstlerische und industrielle Gestaltung Linz",
+  "countryIsoAlpha3": "AUT",
+  "address": "Linz\n4020",
+  "city": "geon:2772400",
+  "region": "eunuts3:AT312",
+  "coord": [
+    48.306922,
+    14.28653
+  ],
+  "founded": "1973",
+  "web": "http://www.ufg.ac.at/",
+  "references": [
+    "eter:AT0022",
+    "ror:https://ror.org/02as55378",
+    "whed:IAU-019336"
+  ],
+  "approximatePopulation": 1020,
+  "campuses": [
+    {
+      "id": "linz",
+      "type": "primary",
+      "name": "Linz",
+      "city": "geon:2772400",
+      "coord": [
+        48.306922,
+        14.28653
+      ],
+      "region": "eunuts3:AT312"
+    },
+    {
+      "id": "vienna",
+      "name": "Vienna",
+      "city": "geon:2761369",
+      "region": "eunuts3:AT130",
+      "coord": [
+        48.213802,
+        16.359037
+      ]
+    }
+  ]
+}

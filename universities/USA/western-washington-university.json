@@ -1,0 +1,20 @@
+{
+  "id": "western-washington-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Western Washington University",
+  "address": "516 High Street\nBellingham\nWA\n98225-9008",
+  "city": "geon:5786899",
+  "coord": [
+    48.737812,
+    -122.485734
+  ],
+  "alternativeNames": [
+    "Western Washington State College",
+    "Western Washington College of Education"
+  ],
+  "web": "wwu.edu/",
+  "references": [
+    "usunitid:237011",
+    "opeid:00380200"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "florida-southern-college",
+  "countryIsoAlpha3": "USA",
+  "name": "Florida Southern College",
+  "address": "111 Lake Hollingsworth Dr\nLakeland\nFL\n33801-5698",
+  "city": "geon:4161438",
+  "coord": [
+    28.032443,
+    -81.948203
+  ],
+  "alternativeNames": [
+    "Florida Southern",
+    "FSC"
+  ],
+  "web": "www.flsouthern.edu/",
+  "references": [
+    "usunitid:134079",
+    "opeid:00148800"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "west-virginia-university-at-parkersburg",
+  "countryIsoAlpha3": "USA",
+  "name": "West Virginia University at Parkersburg",
+  "address": "300 Campus Drive\nParkersburg\nWV\n26104",
+  "city": "geon:4817641",
+  "coord": [
+    39.216379,
+    -81.506192
+  ],
+  "web": "www.wvup.edu/",
+  "references": [
+    "usunitid:237686",
+    "opeid:00382800"
+  ]
+}

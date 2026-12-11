@@ -1,0 +1,55 @@
+{
+  "id": "college-of-entrepreneurship-and-law",
+  "name": "College of Entrepreneurship and Law",
+  "nameLocal": "Vysoká škola podnikání a práva",
+  "countryIsoAlpha3": "CZE",
+  "address": "Prague\n150 00",
+  "city": "geon:3067696",
+  "region": "eunuts3:CZ010",
+  "coord": [
+    50.070055,
+    14.408147
+  ],
+  "founded": "2015",
+  "web": "https://www.vspp.cz/",
+  "references": [
+    "eter:CZ0077",
+    "ror:https://ror.org/016emmf09",
+    "whed:IAU-021092"
+  ],
+  "approximatePopulation": 1302,
+  "shortName": "VSPP",
+  "campuses": [
+    {
+      "id": "prague",
+      "type": "primary",
+      "name": "Prague",
+      "city": "geon:3067696",
+      "coord": [
+        50.070055,
+        14.408147
+      ],
+      "region": "eunuts3:CZ010"
+    },
+    {
+      "id": "brno",
+      "name": "Brno",
+      "city": "geon:3078610",
+      "region": "eunuts3:CZ063",
+      "coord": [
+        49.210241,
+        16.615877
+      ]
+    },
+    {
+      "id": "slezska-ostrava",
+      "name": "Slezská Ostrava",
+      "city": "geon:3068799",
+      "region": "eunuts3:CZ080",
+      "coord": [
+        49.84406,
+        18.315329
+      ]
+    }
+  ]
+}

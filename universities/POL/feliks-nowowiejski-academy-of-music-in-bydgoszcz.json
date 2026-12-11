@@ -1,0 +1,21 @@
+{
+  "id": "feliks-nowowiejski-academy-of-music-in-bydgoszcz",
+  "name": "The Feliks Nowowiejski Academy of Music in Bydgoszcz",
+  "nameLocal": "Akademia Muzyczna im. Feliksa Nowowiejskiego w Bydgoszczy",
+  "countryIsoAlpha3": "POL",
+  "address": "Bydgoszcz\n85-008",
+  "city": "geon:3102014",
+  "region": "eunuts3:PL613",
+  "coord": [
+    53.129964,
+    18.009818
+  ],
+  "founded": "1974",
+  "web": "http://www.amuz.bydgoszcz.pl",
+  "references": [
+    "eter:PL0013",
+    "ror:https://ror.org/04x60fh82",
+    "whed:IAU-000646"
+  ],
+  "approximatePopulation": 621
+}

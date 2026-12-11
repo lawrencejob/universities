@@ -1,0 +1,20 @@
+{
+  "id": "united-states-merchant-marine-academy",
+  "countryIsoAlpha3": "USA",
+  "name": "United States Merchant Marine Academy",
+  "address": "300 Steamboat Road\nKings Point\nNY\n11024-1634",
+  "city": "geon:5128581",
+  "coord": [
+    40.81357,
+    -73.763004
+  ],
+  "alternativeNames": [
+    "USMMA",
+    "Kings Point"
+  ],
+  "web": "https://www.usmma.edu/",
+  "references": [
+    "usunitid:197027",
+    "opeid:00289200"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "california-intercontinental-university",
+  "countryIsoAlpha3": "USA",
+  "name": "California Intercontinental University",
+  "address": "2601 Main Street, Suite 250\nIrvine\nCA\n92614",
+  "city": "geon:5359777",
+  "coord": [
+    33.682223,
+    -117.840674
+  ],
+  "web": "https://www.caluniversity.edu/",
+  "references": [
+    "usunitid:485546",
+    "opeid:04244000"
+  ]
+}

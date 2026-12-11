@@ -1,0 +1,19 @@
+{
+  "id": "hollins-university",
+  "countryIsoAlpha3": "USA",
+  "name": "Hollins University",
+  "address": "7916 Williamson Rd NW\nRoanoke\nVA\n24020",
+  "city": "geon:4782167",
+  "coord": [
+    37.354201,
+    -79.943277
+  ],
+  "alternativeNames": [
+    "Hollins College"
+  ],
+  "web": "www.hollins.edu/",
+  "references": [
+    "usunitid:232308",
+    "opeid:00371500"
+  ]
+}

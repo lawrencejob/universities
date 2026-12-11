@@ -1,0 +1,22 @@
+{
+  "id": "harran-university",
+  "name": "Harran University",
+  "nameLocal": "Harran Üniversitesi",
+  "countryIsoAlpha3": "TUR",
+  "address": "Şanlıurfa\n63300",
+  "city": "geon:298333",
+  "region": "eunuts3:TRC21",
+  "coord": [
+    37.175559,
+    38.799322
+  ],
+  "founded": "1992",
+  "web": "https://www.harran.edu.tr/default.aspx",
+  "references": [
+    "eter:TR0052",
+    "ror:https://ror.org/057qfs197",
+    "whed:IAU-007031"
+  ],
+  "approximatePopulation": 25602,
+  "shortName": "HRU"
+}

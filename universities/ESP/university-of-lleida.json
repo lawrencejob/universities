@@ -1,0 +1,55 @@
+{
+  "id": "university-of-lleida",
+  "name": "University of Lleida",
+  "nameLocal": "Universitat de Lleida",
+  "countryIsoAlpha3": "ESP",
+  "address": "Lleida\n25003",
+  "city": "geon:3118514",
+  "region": "eunuts3:ES513",
+  "coord": [
+    41.614769,
+    0.619622
+  ],
+  "founded": "1992",
+  "web": "http://www.udl.cat",
+  "references": [
+    "eter:ES0019",
+    "ror:https://ror.org/050c3cw24",
+    "whed:IAU-019324"
+  ],
+  "approximatePopulation": 10273,
+  "shortName": "UDL",
+  "campuses": [
+    {
+      "id": "lleida",
+      "type": "primary",
+      "name": "Lleida",
+      "city": "geon:3118514",
+      "coord": [
+        41.614769,
+        0.619622
+      ],
+      "region": "eunuts3:ES513"
+    },
+    {
+      "id": "igualada",
+      "name": "Igualada",
+      "city": "geon:3120431",
+      "region": "eunuts3:ES511",
+      "coord": [
+        41.585967,
+        1.593779
+      ]
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "city": "geon:3117735",
+      "region": "eunuts3:ES300",
+      "coord": [
+        40.431937,
+        -3.691531
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "slptsosi",
+  "name": "San Luigi Papal Theological Seminary of Southern Italy",
+  "nameLocal": "Pontificia Facoltà Teologica dell'Italia Meridionale, San Luigi",
+  "countryIsoAlpha3": "VAT",
+  "address": "Naples\n80131",
+  "city": "Naples",
+  "region": "eunuts3:ITF33",
+  "coord": [
+    40.83333333,
+    14.25
+  ],
+  "founded": "1969",
+  "web": "http://www.pftim.it",
+  "references": [
+    "eter:VA0012"
+  ],
+  "shortName": "PFTIM"
+}

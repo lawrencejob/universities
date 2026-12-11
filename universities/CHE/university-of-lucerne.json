@@ -1,23 +1,22 @@
 {
   "id": "university-of-lucerne",
   "name": "University of Lucerne",
-  "shortName": "UNILU",
-  "web": "https://unilu.ch",
-  "founded": "2000",
-  "approximatePopulaton": 2780,
-  "normalisedRanking": null,
-  "modesOfStudy": [],
-  "coord": [
-    47.0494,
-    8.31251
-  ],
-  "campusType": null,
-  "region": null,
+  "nameLocal": "Universität Luzern",
   "countryIsoAlpha3": "CHE",
-  "nearestCity": "Lucerne",
-  "airports": [],
-  "weatherSummary": null,
-  "vibe": null,
-  "facts": [],
-  "campuses": []
+  "address": "Luzern\n6002",
+  "city": "geon:2659811",
+  "region": "eunuts3:CH061",
+  "coord": [
+    47.049437,
+    8.312341
+  ],
+  "founded": "2000",
+  "web": "http://www.unilu.ch",
+  "references": [
+    "eter:CH0006",
+    "ror:https://ror.org/00kgrkn83",
+    "whed:IAU-019351"
+  ],
+  "approximatePopulation": 2812,
+  "shortName": "UNILU"
 }
