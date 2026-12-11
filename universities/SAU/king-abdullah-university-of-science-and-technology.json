@@ -1,0 +1,34 @@
+{
+  "id": "king-abdullah-university-of-science-and-technology",
+  "name": "King Abdullah University of Science and Technology",
+  "shortName": "KAUST",
+  "web": "https://www.kaust.edu.sa",
+  "founded": "2009",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    22.3126,
+    39.1105
+  ],
+  "city": "geon:103035",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Thuwal",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "thuwal",
+      "type": "primary",
+      "name": "Thuwal",
+      "city": "geon:103035",
+      "coord": [
+        22.3126,
+        39.1105
+      ]
+    }
+  ]
+}

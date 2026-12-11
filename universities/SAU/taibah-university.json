@@ -1,0 +1,54 @@
+{
+  "id": "taibah-university",
+  "name": "Taibah University",
+  "shortName": "TU",
+  "web": "https://www.taibahu.edu.sa",
+  "founded": "2003",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.4857,
+    39.5385
+  ],
+  "city": "geon:109223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Medina",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "madinah",
+      "type": "primary",
+      "name": "Madinah",
+      "city": "geon:109223",
+      "coord": [
+        24.4857,
+        39.5385
+      ]
+    },
+    {
+      "id": "yanbu",
+      "type": "secondary",
+      "name": "Yanbu",
+      "city": "geon:100425",
+      "coord": [
+        24.0895,
+        38.0618
+      ]
+    },
+    {
+      "id": "al-ula",
+      "type": "secondary",
+      "name": "Al-Ula",
+      "city": "geon:108841",
+      "coord": [
+        26.6085,
+        37.9232
+      ]
+    }
+  ]
+}

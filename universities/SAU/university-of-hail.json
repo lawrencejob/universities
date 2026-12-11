@@ -1,0 +1,34 @@
+{
+  "id": "university-of-hail",
+  "name": "University of Hail",
+  "shortName": "UOH",
+  "web": "https://uoh.edu.sa",
+  "founded": "2005",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    27.6636,
+    41.7084
+  ],
+  "city": "geon:106281",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Ha'il",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "hail",
+      "type": "primary",
+      "name": "Hail",
+      "city": "geon:106281",
+      "coord": [
+        27.6636,
+        41.7084
+      ]
+    }
+  ]
+}

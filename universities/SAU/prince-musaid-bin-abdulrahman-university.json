@@ -1,0 +1,103 @@
+{
+  "id": "prince-musaid-bin-abdulrahman-university",
+  "name": "Prince Musaid bin Abdulrahman University",
+  "web": "https://seu.edu.sa",
+  "founded": "2011",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.6877,
+    46.7219
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.6877,
+        46.7219
+      ]
+    },
+    {
+      "id": "jeddah",
+      "type": "secondary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.4901,
+        39.1862
+      ]
+    },
+    {
+      "id": "dammam",
+      "type": "secondary",
+      "name": "Dammam",
+      "city": "geon:110336",
+      "coord": [
+        26.4344,
+        50.1033
+      ]
+    },
+    {
+      "id": "medina",
+      "type": "secondary",
+      "name": "Medina",
+      "city": "geon:109223",
+      "coord": [
+        24.4686,
+        39.6142
+      ]
+    },
+    {
+      "id": "abha",
+      "type": "secondary",
+      "name": "Abha",
+      "city": "geon:110690",
+      "coord": [
+        18.2164,
+        42.5053
+      ]
+    },
+    {
+      "id": "al-ahsa",
+      "type": "secondary",
+      "name": "Al-Ahsa",
+      "city": "geon:109571",
+      "coord": [
+        25.3647,
+        49.5876
+      ]
+    },
+    {
+      "id": "tabuk",
+      "type": "secondary",
+      "name": "Tabuk",
+      "city": "geon:101628",
+      "coord": [
+        28.3998,
+        36.5715
+      ]
+    },
+    {
+      "id": "jazan",
+      "type": "secondary",
+      "name": "Jazan",
+      "city": "geon:105299",
+      "coord": [
+        16.8892,
+        42.5511
+      ]
+    }
+  ]
+}

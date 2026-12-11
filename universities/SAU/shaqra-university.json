@@ -1,0 +1,64 @@
+{
+  "id": "shaqra-university",
+  "name": "Shaqra University",
+  "shortName": "SU",
+  "web": "https://www.su.edu.sa",
+  "founded": "2009",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.1735,
+    45.1432
+  ],
+  "city": "geon:104376",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Shaqra",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "shaqra",
+      "type": "primary",
+      "name": "Shaqra",
+      "city": "geon:104376",
+      "coord": [
+        25.1735,
+        45.1432
+      ]
+    },
+    {
+      "id": "ad-dawadimi",
+      "type": "secondary",
+      "name": "Ad Dawadimi",
+      "city": "geon:110325",
+      "coord": [
+        24.5077,
+        44.3924
+      ]
+    },
+    {
+      "id": "afif",
+      "type": "secondary",
+      "name": "Afif",
+      "city": "geon:110250",
+      "coord": [
+        23.9065,
+        42.9172
+      ]
+    },
+    {
+      "id": "sajir",
+      "type": "secondary",
+      "name": "Sajir",
+      "city": "geon:108121",
+      "coord": [
+        25.1825,
+        44.5996
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ibn-rushd-college-for-management-sciences",
+  "name": "Ibn Rushd College for Management Sciences",
+  "web": "http://www.ibnrushd.edu.sa",
+  "founded": "1999",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    18.2146,
+    42.5221
+  ],
+  "city": "geon:110690",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Abha",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "abha",
+      "type": "primary",
+      "name": "Abha",
+      "city": "geon:110690",
+      "coord": [
+        18.2146,
+        42.5221
+      ]
+    }
+  ]
+}

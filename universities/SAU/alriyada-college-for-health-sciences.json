@@ -1,0 +1,33 @@
+{
+  "id": "alriyada-college-for-health-sciences",
+  "name": "Alriyada College for Health Sciences",
+  "web": "https://www.alriyada.edu.sa",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    21.4901,
+    39.1862
+  ],
+  "city": "geon:105343",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Jeddah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "jeddah",
+      "type": "primary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.4901,
+        39.1862
+      ]
+    }
+  ]
+}

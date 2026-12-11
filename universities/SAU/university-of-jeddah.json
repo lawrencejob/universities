@@ -1,0 +1,34 @@
+{
+  "id": "university-of-jeddah",
+  "name": "University of Jeddah",
+  "shortName": "UJ",
+  "web": "https://www.uj.edu.sa",
+  "founded": "2014",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    21.8918,
+    39.2582
+  ],
+  "city": "geon:105343",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Jeddah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "jeddah",
+      "type": "primary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.8918,
+        39.2582
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ibn-sina-national-college-for-medical-studies",
+  "name": "Ibn Sina National College for Medical Studies",
+  "web": "https://ibnsina.edu.sa",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    21.4461,
+    39.2085
+  ],
+  "city": "geon:105343",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Jeddah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "jeddah",
+      "type": "primary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.4461,
+        39.2085
+      ]
+    }
+  ]
+}

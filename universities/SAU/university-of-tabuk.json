@@ -1,0 +1,64 @@
+{
+  "id": "university-of-tabuk",
+  "name": "University of Tabuk",
+  "shortName": "UT",
+  "web": "https://www.ut.edu.sa",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    28.3844,
+    36.4811
+  ],
+  "city": "geon:101628",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Tabuk",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "tabuk",
+      "type": "primary",
+      "name": "Tabuk",
+      "city": "geon:101628",
+      "coord": [
+        28.3844,
+        36.4811
+      ]
+    },
+    {
+      "id": "duba",
+      "type": "secondary",
+      "name": "Duba",
+      "city": "geon:106909",
+      "coord": [
+        27.3513,
+        35.6901
+      ]
+    },
+    {
+      "id": "al-wajh",
+      "type": "secondary",
+      "name": "Al Wajh",
+      "city": "geon:108773",
+      "coord": [
+        26.2455,
+        36.4525
+      ]
+    },
+    {
+      "id": "umluj",
+      "type": "secondary",
+      "name": "Umluj",
+      "city": "geon:100926",
+      "coord": [
+        25.0213,
+        37.2685
+      ]
+    }
+  ]
+}

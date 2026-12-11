@@ -1,0 +1,33 @@
+{
+  "id": "riyadh-university-of-arts",
+  "name": "Riyadh University of Arts",
+  "web": "https://rua.edu.sa",
+  "founded": "2026",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.6877,
+    46.7219
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.6877,
+        46.7219
+      ]
+    }
+  ]
+}

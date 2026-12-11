@@ -11,9 +11,32 @@
   "alternativeNames": [
     "UNH"
   ],
-  "web": "www.newhaven.edu/",
+  "web": "https://www.newhaven.edu/",
   "references": [
     "usunitid:129941",
     "opeid:00139700"
+  ],
+  "campuses": [
+    {
+      "id": "west-haven",
+      "type": "primary",
+      "name": "West Haven",
+      "city": "geon:4839366",
+      "coord": [
+        41.291314,
+        -72.961472
+      ]
+    },
+    {
+      "id": "riyadh",
+      "type": "branch",
+      "name": "University of New Haven – Riyadh (Misk City)",
+      "city": "geon:108410",
+      "country": "SAU",
+      "coord": [
+        24.6984,
+        46.5859
+      ]
+    }
   ]
 }

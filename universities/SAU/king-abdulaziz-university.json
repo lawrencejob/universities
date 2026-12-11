@@ -8,9 +8,10 @@
   "normalisedRanking": null,
   "modesOfStudy": [],
   "coord": [
-    21.52773,
-    39.18594
+    21.4939,
+    39.2503
   ],
+  "city": "geon:105343",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "SAU",
@@ -19,5 +20,26 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "jeddah",
+      "type": "primary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.4939,
+        39.2503
+      ]
+    },
+    {
+      "id": "rabigh",
+      "type": "secondary",
+      "name": "Rabigh",
+      "city": "geon:103035",
+      "coord": [
+        22.7986,
+        39.0349
+      ]
+    }
+  ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "najran-university",
+  "name": "Najran University",
+  "shortName": "NU",
+  "web": "https://www.nu.edu.sa",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    17.4933,
+    44.1277
+  ],
+  "city": "geon:103630",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Najran",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "najran",
+      "type": "primary",
+      "name": "Najran",
+      "city": "geon:103630",
+      "coord": [
+        17.4933,
+        44.1277
+      ]
+    }
+  ]
+}

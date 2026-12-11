@@ -1,0 +1,44 @@
+{
+  "id": "umm-al-qura-university",
+  "name": "Umm Al-Qura University",
+  "shortName": "UQU",
+  "web": "https://uqu.edu.sa",
+  "founded": "1981",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    21.33,
+    39.9522
+  ],
+  "city": "geon:104515",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Mecca",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "makkah",
+      "type": "primary",
+      "name": "Makkah (Al-Abidiyah)",
+      "city": "geon:104515",
+      "coord": [
+        21.33,
+        39.9522
+      ]
+    },
+    {
+      "id": "al-jumum",
+      "type": "secondary",
+      "name": "Al-Jumum",
+      "city": "geon:109417",
+      "coord": [
+        21.6195,
+        39.6966
+      ]
+    }
+  ]
+}

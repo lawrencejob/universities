@@ -1,0 +1,34 @@
+{
+  "id": "arab-open-university-saudi-arabia",
+  "name": "Arab Open University – Saudi Arabia",
+  "shortName": "AOU",
+  "web": "https://www.arabou.edu.sa",
+  "founded": "2002",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.6877,
+    46.7219
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.6877,
+        46.7219
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "imam-mohammad-ibn-saud-islamic-university",
+  "name": "Imam Mohammad Ibn Saud Islamic University",
+  "shortName": "IMSIU",
+  "web": "https://imamu.edu.sa",
+  "founded": "1974",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.8149,
+    46.7114
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.8149,
+        46.7114
+      ]
+    }
+  ]
+}

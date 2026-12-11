@@ -1,0 +1,33 @@
+{
+  "id": "university-of-prince-mugrin",
+  "name": "University of Prince Mugrin",
+  "shortName": "UPM",
+  "web": "https://www.upm.edu.sa",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.4799,
+    39.7096
+  ],
+  "city": "geon:109223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Medina",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "medina",
+      "type": "primary",
+      "name": "Medina",
+      "city": "geon:109223",
+      "coord": [
+        24.4799,
+        39.7096
+      ]
+    }
+  ]
+}

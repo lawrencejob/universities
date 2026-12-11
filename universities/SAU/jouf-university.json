@@ -1,0 +1,54 @@
+{
+  "id": "jouf-university",
+  "name": "Jouf University",
+  "shortName": "JU",
+  "web": "https://www.ju.edu.sa",
+  "founded": "2005",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    29.7957,
+    40.0617
+  ],
+  "city": "geon:102527",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Sakakah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "sakaka",
+      "type": "primary",
+      "name": "Sakaka",
+      "city": "geon:102527",
+      "coord": [
+        29.7957,
+        40.0617
+      ]
+    },
+    {
+      "id": "al-qurayyat",
+      "type": "secondary",
+      "name": "Al-Qurayyat",
+      "city": "geon:108648",
+      "coord": [
+        31.3318,
+        37.3428
+      ]
+    },
+    {
+      "id": "tabarjal",
+      "type": "secondary",
+      "name": "Tabarjal",
+      "city": "geon:101631",
+      "coord": [
+        30.4999,
+        38.216
+      ]
+    }
+  ]
+}

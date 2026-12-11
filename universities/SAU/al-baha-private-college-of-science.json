@@ -1,0 +1,33 @@
+{
+  "id": "al-baha-private-college-of-science",
+  "name": "Al-Baha Private College of Science",
+  "web": "https://bpcs.edu.sa",
+  "founded": "2004",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    20.0129,
+    41.4677
+  ],
+  "city": "geon:109953",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Al Bahah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "al-bahah",
+      "type": "primary",
+      "name": "Al Bahah",
+      "city": "geon:109953",
+      "coord": [
+        20.0129,
+        41.4677
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "qassim-university",
+  "name": "Qassim University",
+  "shortName": "QU",
+  "web": "https://qu.edu.sa",
+  "founded": "2004",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    26.3489,
+    43.7438
+  ],
+  "city": "geon:107304",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Buraydah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "al-mulida",
+      "type": "primary",
+      "name": "Al-Mulida",
+      "city": "geon:107304",
+      "coord": [
+        26.3489,
+        43.7438
+      ]
+    },
+    {
+      "id": "unaizah",
+      "type": "secondary",
+      "name": "Unaizah",
+      "city": "geon:107304",
+      "coord": [
+        26.0843,
+        43.9935
+      ]
+    },
+    {
+      "id": "ar-rass",
+      "type": "secondary",
+      "name": "Ar Rass",
+      "city": "geon:108435",
+      "coord": [
+        25.8694,
+        43.4973
+      ]
+    },
+    {
+      "id": "al-bukayriyah",
+      "type": "secondary",
+      "name": "Al Bukayriyah",
+      "city": "geon:109878",
+      "coord": [
+        26.1392,
+        43.6578
+      ]
+    },
+    {
+      "id": "al-mithnab",
+      "type": "secondary",
+      "name": "Al Mithnab",
+      "city": "geon:109131",
+      "coord": [
+        25.8601,
+        44.2223
+      ]
+    }
+  ]
+}

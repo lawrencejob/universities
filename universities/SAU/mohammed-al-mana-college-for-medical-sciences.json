@@ -1,0 +1,33 @@
+{
+  "id": "mohammed-al-mana-college-for-medical-sciences",
+  "name": "Mohammed Al-Mana College for Medical Sciences",
+  "web": "http://www.machs.edu.sa",
+  "founded": "2003",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    26.3766,
+    50.1841
+  ],
+  "city": "geon:110336",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Dammam",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "dammam",
+      "type": "primary",
+      "name": "Dammam",
+      "city": "geon:110336",
+      "coord": [
+        26.3766,
+        50.1841
+      ]
+    }
+  ]
+}

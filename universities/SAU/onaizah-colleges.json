@@ -1,0 +1,32 @@
+{
+  "id": "onaizah-colleges",
+  "name": "Onaizah Colleges",
+  "web": "http://www.oc.edu.sa",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    26.126,
+    44.0646
+  ],
+  "city": "geon:107304",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Unaizah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "unaizah",
+      "type": "primary",
+      "name": "Unaizah",
+      "city": "geon:107304",
+      "coord": [
+        26.126,
+        44.0646
+      ]
+    }
+  ]
+}

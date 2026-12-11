@@ -1,0 +1,32 @@
+{
+  "id": "alasala-colleges",
+  "name": "Alasala Colleges",
+  "web": "https://alasala.edu.sa",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    26.373,
+    49.9757
+  ],
+  "city": "geon:110336",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Dammam",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "dammam",
+      "type": "primary",
+      "name": "Dammam",
+      "city": "geon:110336",
+      "coord": [
+        26.373,
+        49.9757
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "jeddah-international-college",
+  "name": "Jeddah International College",
+  "web": "https://www.jicollege.edu.sa",
+  "founded": "2015",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    21.7902,
+    39.149
+  ],
+  "city": "geon:105343",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Jeddah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "jeddah",
+      "type": "primary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.7902,
+        39.149
+      ]
+    }
+  ]
+}

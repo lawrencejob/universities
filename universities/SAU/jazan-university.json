@@ -1,0 +1,84 @@
+{
+  "id": "jazan-university",
+  "name": "Jazan University",
+  "shortName": "JU",
+  "web": "https://www.jazanu.edu.sa",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    16.928,
+    42.589
+  ],
+  "city": "geon:105299",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Jizan",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "jazan",
+      "type": "primary",
+      "name": "Jazan",
+      "city": "geon:105299",
+      "coord": [
+        16.928,
+        42.589
+      ]
+    },
+    {
+      "id": "sabya",
+      "type": "secondary",
+      "name": "Sabya",
+      "city": "geon:102651",
+      "coord": [
+        17.1495,
+        42.6254
+      ]
+    },
+    {
+      "id": "abu-arish",
+      "type": "secondary",
+      "name": "Abu Arish",
+      "city": "geon:110619",
+      "coord": [
+        16.9689,
+        42.8325
+      ]
+    },
+    {
+      "id": "samtah",
+      "type": "secondary",
+      "name": "Samtah",
+      "city": "geon:102451",
+      "coord": [
+        16.596,
+        42.9444
+      ]
+    },
+    {
+      "id": "farasan",
+      "type": "secondary",
+      "name": "Farasan",
+      "city": "geon:106744",
+      "coord": [
+        16.7022,
+        42.1183
+      ]
+    },
+    {
+      "id": "ad-darb",
+      "type": "secondary",
+      "name": "Ad Darb",
+      "city": "geon:110328",
+      "coord": [
+        17.7229,
+        42.2526
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "gulf-colleges",
+  "name": "Gulf Colleges",
+  "web": "http://gulf.edu.sa",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    28.4028,
+    45.9464
+  ],
+  "city": "geon:106297",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Hafar Al-Batin",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "hafar-al-batin",
+      "type": "primary",
+      "name": "Hafar Al-Batin",
+      "city": "geon:106297",
+      "coord": [
+        28.4028,
+        45.9464
+      ]
+    }
+  ]
+}

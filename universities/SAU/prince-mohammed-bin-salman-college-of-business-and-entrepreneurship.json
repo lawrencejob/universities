@@ -1,0 +1,34 @@
+{
+  "id": "prince-mohammed-bin-salman-college-of-business-and-entrepreneurship",
+  "name": "Prince Mohammed Bin Salman College of Business and Entrepreneurship",
+  "shortName": "MBSC",
+  "web": "https://www.mbsc.edu.sa",
+  "founded": "2016",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    22.45,
+    39.12
+  ],
+  "city": "geon:103035",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "King Abdullah Economic City",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "king-abdullah-economic-city",
+      "type": "primary",
+      "name": "King Abdullah Economic City",
+      "city": "geon:103035",
+      "coord": [
+        22.45,
+        39.12
+      ]
+    }
+  ]
+}
