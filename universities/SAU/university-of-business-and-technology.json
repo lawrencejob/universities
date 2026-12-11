@@ -1,0 +1,34 @@
+{
+  "id": "university-of-business-and-technology",
+  "name": "University of Business and Technology",
+  "shortName": "UBT",
+  "web": "https://www.ubt.edu.sa",
+  "founded": "2000",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    21.8571,
+    39.0601
+  ],
+  "city": "geon:105343",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Jeddah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "jeddah",
+      "type": "primary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.8571,
+        39.0601
+      ]
+    }
+  ]
+}

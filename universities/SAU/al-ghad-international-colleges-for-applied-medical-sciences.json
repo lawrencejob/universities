@@ -1,0 +1,32 @@
+{
+  "id": "al-ghad-international-colleges-for-applied-medical-sciences",
+  "name": "Al-Ghad International Colleges for Applied Medical Sciences",
+  "web": "https://gc.edu.sa",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.7725,
+    46.676
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.7725,
+        46.676
+      ]
+    }
+  ]
+}

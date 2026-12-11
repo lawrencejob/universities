@@ -11,6 +11,7 @@
     24.71626,
     46.61913
   ],
+  "city": "geon:108410",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "SAU",
@@ -19,5 +20,16 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh (Diriyah campus)",
+      "city": "geon:108410",
+      "coord": [
+        24.7163,
+        46.6191
+      ]
+    }
+  ]
 }

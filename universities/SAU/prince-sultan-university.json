@@ -1,0 +1,34 @@
+{
+  "id": "prince-sultan-university",
+  "name": "Prince Sultan University",
+  "shortName": "PSU",
+  "web": "https://www.psu.edu.sa",
+  "founded": "1999",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.7361,
+    46.6991
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.7361,
+        46.6991
+      ]
+    }
+  ]
+}

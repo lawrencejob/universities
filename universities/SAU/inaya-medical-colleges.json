@@ -1,0 +1,33 @@
+{
+  "id": "inaya-medical-colleges",
+  "name": "Inaya Medical Colleges",
+  "web": "https://www.inaya.edu.sa",
+  "founded": "2011",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.8641,
+    46.5836
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.8641,
+        46.5836
+      ]
+    }
+  ]
+}

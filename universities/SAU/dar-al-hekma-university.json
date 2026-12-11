@@ -1,0 +1,33 @@
+{
+  "id": "dar-al-hekma-university",
+  "name": "Dar Al-Hekma University",
+  "web": "https://www.dah.edu.sa",
+  "founded": "1999",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    21.4886,
+    39.2285
+  ],
+  "city": "geon:105343",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Jeddah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "jeddah",
+      "type": "primary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.4886,
+        39.2285
+      ]
+    }
+  ]
+}

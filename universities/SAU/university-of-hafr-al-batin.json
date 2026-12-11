@@ -1,0 +1,44 @@
+{
+  "id": "university-of-hafr-al-batin",
+  "name": "University of Hafr Al Batin",
+  "shortName": "UOHB",
+  "web": "https://www.uhb.edu.sa",
+  "founded": "2014",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    28.2416,
+    45.9462
+  ],
+  "city": "geon:106297",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Hafar Al-Batin",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "hafr-al-batin",
+      "type": "primary",
+      "name": "Hafr Al Batin",
+      "city": "geon:106297",
+      "coord": [
+        28.2416,
+        45.9462
+      ]
+    },
+    {
+      "id": "al-khafji",
+      "type": "secondary",
+      "name": "Al Khafji",
+      "city": "geon:109380",
+      "coord": [
+        28.4391,
+        48.4913
+      ]
+    }
+  ]
+}

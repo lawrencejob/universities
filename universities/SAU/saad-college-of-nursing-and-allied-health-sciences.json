@@ -1,0 +1,33 @@
+{
+  "id": "saad-college-of-nursing-and-allied-health-sciences",
+  "name": "SAAD College of Nursing and Allied Health Sciences",
+  "web": "http://www.saadcollege.edu.sa",
+  "founded": "2007",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    26.3026,
+    50.1982
+  ],
+  "city": "geon:109323",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Khobar",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "khobar",
+      "type": "primary",
+      "name": "Khobar",
+      "city": "geon:109323",
+      "coord": [
+        26.3026,
+        50.1982
+      ]
+    }
+  ]
+}

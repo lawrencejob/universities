@@ -1,0 +1,54 @@
+{
+  "id": "king-khalid-university",
+  "name": "King Khalid University",
+  "shortName": "KKU",
+  "web": "https://www.kku.edu.sa",
+  "founded": "1998",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    18.2495,
+    42.5597
+  ],
+  "city": "geon:110690",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Abha",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "abha",
+      "type": "primary",
+      "name": "Abha",
+      "city": "geon:110690",
+      "coord": [
+        18.2495,
+        42.5597
+      ]
+    },
+    {
+      "id": "khamis-mushait",
+      "type": "secondary",
+      "name": "Khamis Mushait",
+      "city": "geon:105072",
+      "coord": [
+        18.3,
+        42.7333
+      ]
+    },
+    {
+      "id": "al-majardah",
+      "type": "secondary",
+      "name": "Al-Majardah",
+      "city": "geon:399518",
+      "coord": [
+        19.1236,
+        41.9111
+      ]
+    }
+  ]
+}

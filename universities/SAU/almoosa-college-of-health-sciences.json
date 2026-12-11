@@ -1,0 +1,33 @@
+{
+  "id": "almoosa-college-of-health-sciences",
+  "name": "Almoosa College of Health Sciences",
+  "web": "https://www.almoosacollege.edu.sa",
+  "founded": "2020",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.408,
+    49.5656
+  ],
+  "city": "geon:109101",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Al Mubarraz",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "al-mubarraz",
+      "type": "primary",
+      "name": "Al Mubarraz",
+      "city": "geon:109101",
+      "coord": [
+        25.408,
+        49.5656
+      ]
+    }
+  ]
+}

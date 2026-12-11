@@ -1,0 +1,44 @@
+{
+  "id": "majmaah-university",
+  "name": "Majmaah University",
+  "shortName": "MU",
+  "web": "https://www.mu.edu.sa",
+  "founded": "2009",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.8645,
+    45.4167
+  ],
+  "city": "geon:396550",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Al Majma'ah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "al-majmaah",
+      "type": "primary",
+      "name": "Al Majma'ah",
+      "city": "geon:396550",
+      "coord": [
+        25.8645,
+        45.4167
+      ]
+    },
+    {
+      "id": "az-zulfi",
+      "type": "secondary",
+      "name": "Az Zulfi",
+      "city": "geon:107781",
+      "coord": [
+        26.2995,
+        44.8154
+      ]
+    }
+  ]
+}

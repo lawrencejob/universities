@@ -1,0 +1,44 @@
+{
+  "id": "northern-border-university",
+  "name": "Northern Border University",
+  "shortName": "NBU",
+  "web": "https://www.nbu.edu.sa",
+  "founded": "2007",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    30.9159,
+    41.0793
+  ],
+  "city": "geon:108512",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Arar",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "arar",
+      "type": "primary",
+      "name": "Arar",
+      "city": "geon:108512",
+      "coord": [
+        30.9159,
+        41.0793
+      ]
+    },
+    {
+      "id": "turaif",
+      "type": "secondary",
+      "name": "Turaif",
+      "city": "geon:101312",
+      "coord": [
+        31.6725,
+        38.6637
+      ]
+    }
+  ]
+}

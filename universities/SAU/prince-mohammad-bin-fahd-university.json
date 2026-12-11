@@ -1,0 +1,34 @@
+{
+  "id": "prince-mohammad-bin-fahd-university",
+  "name": "Prince Mohammad Bin Fahd University",
+  "shortName": "PMU",
+  "web": "https://www.pmu.edu.sa",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    26.1445,
+    50.0888
+  ],
+  "city": "geon:109323",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Khobar",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "khobar",
+      "type": "primary",
+      "name": "Khobar",
+      "city": "geon:109323",
+      "coord": [
+        26.1445,
+        50.0888
+      ]
+    }
+  ]
+}

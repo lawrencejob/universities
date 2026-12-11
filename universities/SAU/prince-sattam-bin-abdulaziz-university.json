@@ -1,0 +1,44 @@
+{
+  "id": "prince-sattam-bin-abdulaziz-university",
+  "name": "Prince Sattam bin Abdulaziz University",
+  "shortName": "PSAU",
+  "web": "https://www.psau.edu.sa",
+  "founded": "2009",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.147,
+    47.272
+  ],
+  "city": "geon:109353",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Al Kharj",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "al-kharj",
+      "type": "primary",
+      "name": "Al Kharj",
+      "city": "geon:109353",
+      "coord": [
+        24.147,
+        47.272
+      ]
+    },
+    {
+      "id": "as-sulayyil",
+      "type": "secondary",
+      "name": "As Sulayyil",
+      "city": "geon:108048",
+      "coord": [
+        20.4607,
+        45.5779
+      ]
+    }
+  ]
+}

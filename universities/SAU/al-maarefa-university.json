@@ -1,0 +1,33 @@
+{
+  "id": "al-maarefa-university",
+  "name": "Al-Maarefa University",
+  "web": "https://www.um.edu.sa",
+  "founded": "2009",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.7578,
+    46.5772
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh-diriyah",
+      "type": "primary",
+      "name": "Riyadh (Diriyah)",
+      "city": "geon:108410",
+      "coord": [
+        24.7578,
+        46.5772
+      ]
+    }
+  ]
+}

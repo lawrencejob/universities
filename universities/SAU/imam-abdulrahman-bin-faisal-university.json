@@ -1,0 +1,54 @@
+{
+  "id": "imam-abdulrahman-bin-faisal-university",
+  "name": "Imam Abdulrahman Bin Faisal University",
+  "shortName": "IAU",
+  "web": "https://www.iau.edu.sa",
+  "founded": "1975",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    26.3939,
+    50.1894
+  ],
+  "city": "geon:110336",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Dammam",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "dammam",
+      "type": "primary",
+      "name": "Dammam",
+      "city": "geon:110336",
+      "coord": [
+        26.3939,
+        50.1894
+      ]
+    },
+    {
+      "id": "qatif",
+      "type": "secondary",
+      "name": "Qatif",
+      "city": "geon:108927",
+      "coord": [
+        26.5654,
+        50.0089
+      ]
+    },
+    {
+      "id": "jubail",
+      "type": "secondary",
+      "name": "Jubail",
+      "city": "geon:109435",
+      "coord": [
+        27.0174,
+        49.6225
+      ]
+    }
+  ]
+}

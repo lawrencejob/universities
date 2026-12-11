@@ -1,0 +1,43 @@
+{
+  "id": "vision-colleges",
+  "name": "Vision Colleges",
+  "web": "https://vision.edu.sa",
+  "founded": "2009",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.7921,
+    46.8046
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.7921,
+        46.8046
+      ]
+    },
+    {
+      "id": "jeddah",
+      "type": "secondary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.6584,
+        39.2048
+      ]
+    }
+  ]
+}

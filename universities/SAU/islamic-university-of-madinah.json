@@ -1,0 +1,34 @@
+{
+  "id": "islamic-university-of-madinah",
+  "name": "Islamic University of Madinah",
+  "shortName": "IU",
+  "web": "https://www.iu.edu.sa",
+  "founded": "1961",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.4806,
+    39.5647
+  ],
+  "city": "geon:109223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Medina",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "madinah",
+      "type": "primary",
+      "name": "Madinah",
+      "city": "geon:109223",
+      "coord": [
+        24.4806,
+        39.5647
+      ]
+    }
+  ]
+}

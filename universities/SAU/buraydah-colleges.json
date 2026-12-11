@@ -1,0 +1,33 @@
+{
+  "id": "buraydah-colleges",
+  "name": "Buraydah Colleges",
+  "web": "https://www.bpc.edu.sa",
+  "founded": "2008",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    26.3762,
+    43.8091
+  ],
+  "city": "geon:107304",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Buraydah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "buraydah",
+      "type": "primary",
+      "name": "Buraydah",
+      "city": "geon:107304",
+      "coord": [
+        26.3762,
+        43.8091
+      ]
+    }
+  ]
+}

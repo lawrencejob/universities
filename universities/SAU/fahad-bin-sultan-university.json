@@ -1,0 +1,34 @@
+{
+  "id": "fahad-bin-sultan-university",
+  "name": "Fahad Bin Sultan University",
+  "shortName": "FBSU",
+  "web": "https://www.fbsu.edu.sa",
+  "founded": "2003",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    28.4625,
+    36.5024
+  ],
+  "city": "geon:101628",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Tabuk",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "tabuk",
+      "type": "primary",
+      "name": "Tabuk",
+      "city": "geon:101628",
+      "coord": [
+        28.4625,
+        36.5024
+      ]
+    }
+  ]
+}

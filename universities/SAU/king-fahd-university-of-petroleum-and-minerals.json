@@ -11,6 +11,7 @@
     26.30713,
     50.14595
   ],
+  "city": "geon:107797",
   "campusType": null,
   "region": null,
   "countryIsoAlpha3": "SAU",
@@ -19,5 +20,16 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "dhahran",
+      "type": "primary",
+      "name": "Dhahran",
+      "city": "geon:107797",
+      "coord": [
+        26.3071,
+        50.146
+      ]
+    }
+  ]
 }

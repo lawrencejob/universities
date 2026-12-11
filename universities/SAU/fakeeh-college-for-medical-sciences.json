@@ -1,0 +1,32 @@
+{
+  "id": "fakeeh-college-for-medical-sciences",
+  "name": "Fakeeh College for Medical Sciences",
+  "web": "https://fakeehcollege.edu.sa",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    21.4901,
+    39.1862
+  ],
+  "city": "geon:105343",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Jeddah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "jeddah",
+      "type": "primary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.4901,
+        39.1862
+      ]
+    }
+  ]
+}

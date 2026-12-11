@@ -1,0 +1,33 @@
+{
+  "id": "al-fayha-college",
+  "name": "Al-Fayha College",
+  "web": "https://fayha.edu.sa",
+  "founded": "2022",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    27.115,
+    49.5462
+  ],
+  "city": "geon:109435",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Jubail",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "jubail",
+      "type": "primary",
+      "name": "Jubail",
+      "city": "geon:109435",
+      "coord": [
+        27.115,
+        49.5462
+      ]
+    }
+  ]
+}

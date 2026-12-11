@@ -1,0 +1,54 @@
+{
+  "id": "university-of-bisha",
+  "name": "University of Bisha",
+  "shortName": "UB",
+  "web": "https://www.ub.edu.sa",
+  "founded": "2014",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    20.0278,
+    42.6131
+  ],
+  "city": "geon:103369",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Bisha",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "bisha",
+      "type": "primary",
+      "name": "Bisha",
+      "city": "geon:103369",
+      "coord": [
+        20.0278,
+        42.6131
+      ]
+    },
+    {
+      "id": "an-namas",
+      "type": "secondary",
+      "name": "An Namas",
+      "city": "geon:108617",
+      "coord": [
+        19.1455,
+        42.1201
+      ]
+    },
+    {
+      "id": "balqarn",
+      "type": "secondary",
+      "name": "Balqarn",
+      "city": "geon:11670045",
+      "coord": [
+        19.5773,
+        41.9636
+      ]
+    }
+  ]
+}

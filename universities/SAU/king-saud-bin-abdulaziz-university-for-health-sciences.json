@@ -1,0 +1,54 @@
+{
+  "id": "king-saud-bin-abdulaziz-university-for-health-sciences",
+  "name": "King Saud bin Abdulaziz University for Health Sciences",
+  "shortName": "KSAU-HS",
+  "web": "https://www.ksau-hs.edu.sa",
+  "founded": "2005",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.7523,
+    46.8578
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.7523,
+        46.8578
+      ]
+    },
+    {
+      "id": "jeddah",
+      "type": "secondary",
+      "name": "Jeddah",
+      "city": "geon:105343",
+      "coord": [
+        21.4901,
+        39.1862
+      ]
+    },
+    {
+      "id": "al-ahsa",
+      "type": "secondary",
+      "name": "Al-Ahsa",
+      "city": "geon:109571",
+      "coord": [
+        25.3647,
+        49.5876
+      ]
+    }
+  ]
+}

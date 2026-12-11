@@ -1,0 +1,43 @@
+{
+  "id": "alfaisal-university",
+  "name": "Alfaisal University",
+  "web": "https://www.alfaisal.edu",
+  "founded": "2002",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.6642,
+    46.6764
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.6642,
+        46.6764
+      ]
+    },
+    {
+      "id": "jeddah",
+      "type": "secondary",
+      "name": "Prince Sultan College of Business (Jeddah)",
+      "city": "geon:105343",
+      "coord": [
+        21.5332,
+        39.1712
+      ]
+    }
+  ]
+}

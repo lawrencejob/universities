@@ -1,0 +1,33 @@
+{
+  "id": "northern-college-of-nursing",
+  "name": "Northern College of Nursing",
+  "web": "https://nec.edu.sa",
+  "founded": "2021",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    30.9877,
+    41.0293
+  ],
+  "city": "geon:108512",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Arar",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "arar",
+      "type": "primary",
+      "name": "Arar",
+      "city": "geon:108512",
+      "coord": [
+        30.9877,
+        41.0293
+      ]
+    }
+  ]
+}

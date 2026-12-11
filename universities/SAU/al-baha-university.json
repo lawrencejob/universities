@@ -1,0 +1,34 @@
+{
+  "id": "al-baha-university",
+  "name": "Al-Baha University",
+  "shortName": "BU",
+  "web": "https://bu.edu.sa",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    20.0129,
+    41.4677
+  ],
+  "city": "geon:109953",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Al Bahah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "al-baha",
+      "type": "primary",
+      "name": "Al Baha",
+      "city": "geon:109953",
+      "coord": [
+        20.0129,
+        41.4677
+      ]
+    }
+  ]
+}

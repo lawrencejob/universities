@@ -1,0 +1,44 @@
+{
+  "id": "taif-university",
+  "name": "Taif University",
+  "shortName": "TU",
+  "web": "https://www.tu.edu.sa",
+  "founded": "2003",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    21.4328,
+    40.4939
+  ],
+  "city": "geon:107968",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Taif",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "al-hawiyah",
+      "type": "primary",
+      "name": "Al-Hawiyah (Taif)",
+      "city": "geon:107968",
+      "coord": [
+        21.4328,
+        40.4939
+      ]
+    },
+    {
+      "id": "turabah",
+      "type": "secondary",
+      "name": "Turabah",
+      "city": "geon:101322",
+      "coord": [
+        21.2141,
+        41.6331
+      ]
+    }
+  ]
+}

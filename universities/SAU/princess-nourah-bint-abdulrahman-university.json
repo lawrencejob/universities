@@ -1,0 +1,34 @@
+{
+  "id": "princess-nourah-bint-abdulrahman-university",
+  "name": "Princess Nourah bint Abdulrahman University",
+  "shortName": "PNU",
+  "web": "https://www.pnu.edu.sa",
+  "founded": "1970",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.846,
+    46.72
+  ],
+  "city": "geon:108410",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Riyadh",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "riyadh",
+      "type": "primary",
+      "name": "Riyadh",
+      "city": "geon:108410",
+      "coord": [
+        24.846,
+        46.72
+      ]
+    }
+  ]
+}

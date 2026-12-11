@@ -1,0 +1,33 @@
+{
+  "id": "mustaqbal-university",
+  "name": "Mustaqbal University",
+  "web": "https://uom.edu.sa",
+  "founded": "2003",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    26.326,
+    43.975
+  ],
+  "city": "geon:107304",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "SAU",
+  "nearestCity": "Buraydah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "buraydah",
+      "type": "primary",
+      "name": "Buraydah",
+      "city": "geon:107304",
+      "coord": [
+        26.326,
+        43.975
+      ]
+    }
+  ]
+}
