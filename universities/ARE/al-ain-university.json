@@ -1,0 +1,44 @@
+{
+  "id": "al-ain-university",
+  "name": "Al Ain University",
+  "shortName": "AAU",
+  "web": "https://www.aau.ac.ae",
+  "founded": "2004",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.2005,
+    55.744
+  ],
+  "city": "geon:292913",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Al Ain",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": [
+    {
+      "id": "al-ain",
+      "type": "primary",
+      "name": "Al Ain",
+      "city": "geon:292913",
+      "coord": [
+        24.2005,
+        55.744
+      ]
+    },
+    {
+      "id": "abu-dhabi",
+      "type": "secondary",
+      "name": "Abu Dhabi",
+      "city": "geon:292968",
+      "coord": [
+        24.388,
+        54.525
+      ]
+    }
+  ]
+}

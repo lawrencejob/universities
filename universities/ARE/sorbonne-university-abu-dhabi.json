@@ -1,0 +1,22 @@
+{
+  "id": "sorbonne-university-abu-dhabi",
+  "name": "Sorbonne University Abu Dhabi",
+  "web": "https://www.sorbonne.ae",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.4973,
+    54.4066
+  ],
+  "city": "geon:292968",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Abu Dhabi",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

@@ -19,5 +19,27 @@
   "weatherSummary": null,
   "vibe": null,
   "facts": [],
-  "campuses": []
+  "campuses": [
+    {
+      "id": "glasgow",
+      "type": "primary",
+      "name": "Glasgow",
+      "city": "geon:2648579",
+      "coord": [
+        55.86283,
+        -4.24283
+      ]
+    },
+    {
+      "id": "uae",
+      "type": "branch",
+      "name": "Strathclyde Business School UAE",
+      "city": "geon:292223",
+      "country": "ARE",
+      "coord": [
+        25.095,
+        55.156
+      ]
+    }
+  ]
 }

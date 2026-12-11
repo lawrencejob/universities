@@ -1,0 +1,22 @@
+{
+  "id": "dubai-police-academy",
+  "name": "Dubai Police Academy",
+  "web": "https://www.dubaipolice.gov.ae",
+  "founded": "1987",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.1126,
+    55.1728
+  ],
+  "city": "geon:292223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Dubai",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

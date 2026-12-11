@@ -1,0 +1,23 @@
+{
+  "id": "ras-al-khaimah-medical-and-health-sciences-university",
+  "name": "RAK Medical and Health Sciences University",
+  "shortName": "RAKMHSU",
+  "web": "https://www.rakmhsu.ac.ae",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.765,
+    55.937
+  ],
+  "city": "geon:291074",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Ras Al Khaimah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

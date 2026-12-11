@@ -1,0 +1,23 @@
+{
+  "id": "university-of-wollongong-in-dubai",
+  "name": "University of Wollongong in Dubai",
+  "shortName": "UOWD",
+  "web": "https://www.uowdubai.ac.ae",
+  "founded": "1993",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.1013,
+    55.1636
+  ],
+  "city": "geon:292223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Dubai",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

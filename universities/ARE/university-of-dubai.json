@@ -1,0 +1,23 @@
+{
+  "id": "university-of-dubai",
+  "name": "University of Dubai",
+  "shortName": "UD",
+  "web": "https://www.ud.ac.ae",
+  "founded": "1997",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.1303,
+    55.4202
+  ],
+  "city": "geon:292223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Dubai",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

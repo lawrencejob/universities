@@ -1,0 +1,23 @@
+{
+  "id": "khalifa-university",
+  "name": "Khalifa University of Science and Technology",
+  "shortName": "Khalifa University",
+  "web": "https://www.ku.ac.ae",
+  "founded": "2007",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    24.4467,
+    54.3946
+  ],
+  "city": "geon:292968",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Abu Dhabi",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

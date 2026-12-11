@@ -1,0 +1,23 @@
+{
+  "id": "university-of-sharjah",
+  "name": "University of Sharjah",
+  "shortName": "UoS",
+  "web": "https://www.sharjah.ac.ae",
+  "founded": "1997",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.2876,
+    55.4829
+  ],
+  "city": "geon:292672",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Sharjah",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

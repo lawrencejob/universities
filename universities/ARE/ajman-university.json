@@ -1,0 +1,23 @@
+{
+  "id": "ajman-university",
+  "name": "Ajman University",
+  "shortName": "AU",
+  "web": "https://www.ajman.ac.ae",
+  "founded": "1988",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.4161,
+    55.5058
+  ],
+  "city": "geon:292932",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Ajman",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

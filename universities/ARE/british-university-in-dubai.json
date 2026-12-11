@@ -1,0 +1,23 @@
+{
+  "id": "british-university-in-dubai",
+  "name": "The British University in Dubai",
+  "shortName": "BUiD",
+  "web": "https://www.buid.ac.ae",
+  "founded": "2003",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.1207,
+    55.4155
+  ],
+  "city": "geon:292223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Dubai",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}

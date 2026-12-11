@@ -1,0 +1,23 @@
+{
+  "id": "american-university-in-the-emirates",
+  "name": "American University in the Emirates",
+  "shortName": "AUE",
+  "web": "https://aue.ae",
+  "founded": "2006",
+  "normalisedRanking": null,
+  "modesOfStudy": [],
+  "coord": [
+    25.1295,
+    55.4175
+  ],
+  "city": "geon:292223",
+  "campusType": null,
+  "region": null,
+  "countryIsoAlpha3": "ARE",
+  "nearestCity": "Dubai",
+  "airports": [],
+  "weatherSummary": null,
+  "vibe": null,
+  "facts": [],
+  "campuses": []
+}
